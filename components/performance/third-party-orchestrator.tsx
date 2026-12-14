@@ -3,7 +3,6 @@
 import { useEffect, useState } from 'react';
 import type { PerformanceFlags } from '@/lib/edge-config/types';
 import { DEFAULT_PERFORMANCE_FLAGS } from '@/lib/edge-config/types';
-import { DeferredAnalytics } from '@/components/performance/deferred-analytics';
 import { DeferredWidgets } from '@/components/performance/deferred-widgets';
 
 /**
@@ -32,9 +31,6 @@ export function ThirdPartyOrchestrator({
 
   return (
     <>
-      {flags.enableVercelAnalytics ? (
-        <DeferredAnalytics interactionOnly={interactionOnly} />
-      ) : null}
       <DeferredWidgets
         enableChatbot={flags.enableChatbot}
         interactionOnly={interactionOnly}

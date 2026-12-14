@@ -43,3 +43,26 @@ test('Move does not initialize or transmit Google Analytics', () => {
   assert.ok(deferredGuard !== -1 && deferredScript !== -1 && deferredGuard < deferredScript);
   assert.match(deferred, /resolveGaMeasurementIdForHost\(host\)\.hub === 'move'/);
 });
+
+test('Vercel Analytics and Speed Insights are not mounted', () => {
+  const analyticsHits = [];
+  const speedHits = [];
+  for (const tree of trees) {
+    for (const file of walk(join(root, tree), [])) {
+      const text = readFileSync(file, 'utf8');
+      const base = file.split(/[/\\]/).pop();
+      if (text.includes('DeferredAnalytics') && base !== 'deferred-analytics.tsx') {
+        analyticsHits.push(file);
+      }
+      if (
+        text.includes('DeferredSpeedInsights') &&
+        base !== 'deferred-analytics.tsx' &&
+        base !== 'deferred-speed-insights.tsx'
+      ) {
+        speedHits.push(file);
+      }
+    }
+  }
+  assert.deepEqual(analyticsHits, []);
+  assert.deepEqual(speedHits, []);
+});
