@@ -44,6 +44,9 @@ declare global {
  * Single init via window.__MTH_GA_INIT; trackers mount only after ready.
  */
 function injectGa4(measurementId: string, hub: GaHub) {
+  // Move does not initialize or transmit Google Analytics. The built-in
+  // measurement id must not load when the env value is missing.
+  if (hub === 'move') return;
   if (typeof window === 'undefined' || window.__MTH_GA_INIT) return;
   window.__MTH_GA_INIT = true;
 
@@ -100,13 +103,13 @@ export function GoogleAnalytics({ measurementId, hub }: Props) {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    if (!isGaConfigured(measurementId)) return;
+    if (hub === 'move' || !isGaConfigured(measurementId)) return;
     let cancelled = false;
     let idleId: number | undefined;
     let maxId: ReturnType<typeof setTimeout> | undefined;
 
     const enable = () => {
-      if (cancelled) return;
+      if (cancelled || hub === 'move') return;
       injectGa4(measurementId, hub);
       setReady(true);
     };
@@ -128,7 +131,7 @@ export function GoogleAnalytics({ measurementId, hub }: Props) {
     };
   }, [measurementId, hub]);
 
-  if (!isGaConfigured(measurementId) || !ready) {
+  if (hub === 'move' || !isGaConfigured(measurementId) || !ready) {
     return null;
   }
 

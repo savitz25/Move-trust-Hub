@@ -24,7 +24,6 @@ export const PRIORITY_RESEARCH_EVENTS = [
   'verify_dot_lookup_complete',
   'calculator_complete',
   'compare_session_multi',
-  'save_my_move_mover',
   'save_my_move_inventory',
   'save_my_move_comparison',
   'save_my_move_return',

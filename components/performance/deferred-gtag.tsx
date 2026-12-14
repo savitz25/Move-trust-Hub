@@ -27,6 +27,8 @@ export function DeferredGtag({ interactionOnly = true }: Props) {
   });
 
   useEffect(() => {
+    const host = typeof window !== 'undefined' ? window.location.host : null;
+    if (resolveGaMeasurementIdForHost(host).hub === 'move') return;
     // If root GA already initialized for this host, do nothing.
     if (typeof window !== 'undefined' && window.__MTH_GA_MEASUREMENT_ID) {
       return;
@@ -48,7 +50,7 @@ export function DeferredGtag({ interactionOnly = true }: Props) {
 
     const host = typeof window !== 'undefined' ? window.location.host : null;
     const { measurementId, hub } = resolveGaMeasurementIdForHost(host);
-    if (!measurementId) return;
+    if (!measurementId || hub === 'move') return;
 
     // Belt-and-suspenders: never inject Move stream on insurance host via this path.
     if (hub === 'insurance' && measurementId === GA_MEASUREMENT_ID_MOVE_CANONICAL) {

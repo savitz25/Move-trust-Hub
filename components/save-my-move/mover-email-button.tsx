@@ -6,7 +6,6 @@ import { useSaveMyMove } from '@/components/save-my-move/save-my-move-provider';
 import { saveMoverAction } from '@/actions/save-my-move';
 import { emailMoverDetailsClient } from '@/lib/save-my-move/email-mover-client';
 import { stashPendingSaveAction } from '@/lib/save-my-move/pending-action';
-import { trackSaveMyMoveMover } from '@/components/ga-events';
 import { toast } from 'sonner';
 import { cn } from '@/lib/utils';
 
@@ -46,7 +45,6 @@ export function MoverEmailButton({
       if (!saved) {
         await saveMoverAction({ companySlug });
         markMoverSaved(companySlug);
-        trackSaveMyMoveMover({ company_slug: companySlug });
       }
 
       const emailResult = await emailMoverDetailsClient(companySlug);

@@ -15,7 +15,6 @@ import {
 } from '@/lib/save-my-move/local-shortlist';
 import { directParentSync, planSave, planUnsave, saveControlDisabled, unsaveReachesParent, type SaveBusy } from '@/lib/save-my-move/save-control';
 import { browserDirectPorts, parentSync, resumeDirect, startDirect, type DirectIntent } from '@/lib/my-trusthub/direct-save';
-import { trackSaveMyMoveMover } from '@/components/ga-events';
 import {
   captureMyTrustHubSaveConfirmed,
   captureMyTrustHubSaveFailed,
@@ -166,7 +165,6 @@ export function SaveMoverButton({
       deviceSaved = true;
       setLocalSaved(true);
       markMoverSaved(companySlug);
-      trackSaveMyMoveMover({ company_slug: companySlug });
 
       if (direct) {
         // The device Save above is already complete. My TrustHub sync is additive.

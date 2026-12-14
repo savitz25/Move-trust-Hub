@@ -28,7 +28,6 @@ import { getLocalSavedMoverSlugs } from '@/lib/save-my-move/local-shortlist';
 import {
   trackSaveMyMoveComparison,
   trackSaveMyMoveInventory,
-  trackSaveMyMoveMover,
 } from '@/components/ga-events';
 import { emailMoverDetailsClient } from '@/lib/save-my-move/email-mover-client';
 import { toast } from 'sonner';
@@ -91,7 +90,6 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
             companyName: pending.payload.companyName,
           });
           markMoverSaved(pending.payload.companySlug);
-          trackSaveMyMoveMover({ company_slug: pending.payload.companySlug });
           const cloud = await saveMoverAction({ companySlug: pending.payload.companySlug });
           if (pending.payload.sendEmail) {
             const emailResult = await emailMoverDetailsClient(pending.payload.companySlug);

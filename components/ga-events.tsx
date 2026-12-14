@@ -122,12 +122,6 @@ export function trackSaveMyMoveInventory(params: { item_count: number }) {
   });
 }
 
-export function trackSaveMyMoveMover(params: { company_slug: string }) {
-  trackGaEvent('save_my_move_mover', {
-    company_slug: params.company_slug,
-  });
-}
-
 export function trackSaveMyMoveComparison(params: { mover_count: number }) {
   trackGaEvent('save_my_move_comparison', {
     mover_count: params.mover_count,
