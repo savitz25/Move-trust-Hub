@@ -7,6 +7,7 @@ import { createIsolatedMoveRuntime, isolatedConfig, PARENT_FORM_PATH, type Isola
 import { TRANSFER_VERSION_V3, manifestDigest, type GuestStageInput } from './vendor/v2-3-profile-transfer';
 import type { TransferRecord } from './profile-save-adapter';
 import { handleSourceCallback, SOURCE_CALLBACK_PATH } from './source-callback-http';
+import { sourceFailureCode } from './source-failure';
 const ref=(c:string)=>c.repeat(43), hash=(s:string)=>createHash('sha256').update(s).digest('hex');
 const manifest:GuestStageInput={version:TRANSFER_VERSION_V3,sourceHub:'move',audience:'ask',selected:[{
   localItemId:'hindman-isaacs-moving-storage-inc',revision:'a'.repeat(64),digest:'a'.repeat(64),
@@ -183,4 +184,61 @@ test('S12 callback acknowledgment never confirms browser Save; malformed/forged 
   assert.equal(response.status,200);assert.deepEqual(await response.json(),{ok:true});
   assert.equal(f.saved!.accountContextRef,ref('a'));assert.equal(f.saved!.projectRef,ref('p'));
   assert.equal((await handleSourceCallback(request([{...receipt,accountContextRef:ref('z')}]),bound)).status,403);
+});
+
+test('S13 a held ticket lock is a busy read; a free lock still returns the snapshot; diagnostics stay closed', async () => {
+  const secret = 'person@example.com ' + ref('c') + ' caraway-moving-inc';
+  assert.equal(sourceFailureCode(new Error(secret)), 'other');
+  assert.equal(sourceFailureCode(Object.assign(new Error(secret), { code: '55P03' })), 'sqlstate_55P03');
+  assert.equal(sourceFailureCode(new Error('timeout exceeded when trying to connect')), 'timeout');
+  assert.equal(sourceFailureCode(new Error('source_busy_retry')), 'source_busy_retry');
+  const lines: string[] = [];
+  const warn = console.warn;
+  console.warn = (line?: unknown) => { lines.push(String(line)); };
+  try {
+    const liveRecord = () => ({ ...record(), expiresAt: Date.now() + 300000, parentStage: { ...record().parentStage, expiresAt: Date.now() + 300000 } });
+    const f = sqlFixture();
+    await new PostgresTransferStore(f.pool, 'dedicated').putIfAbsent(hash(ref('x')), liveRecord());
+    f.lock();
+    const p = ports(); p.pool = f.pool; p.verifySourceCaller = async () => ({ browserProof: ref('b') });
+    const bound = createIsolatedMoveRuntime(env, p)!;
+    const request = () => new Request(env.MTH_MOVE_PARENT_SAVE_MOVE_ORIGIN + SOURCE_CALLBACK_PATH, {
+      method: 'POST', headers: { 'content-type': 'application/json', 'x-vercel-id': 'busy-read-0001' },
+      body: JSON.stringify({ action: 'source', continuationRef: ref('c') }),
+    });
+    const busy = await handleSourceCallback(request(), bound);
+    assert.equal(busy.status, 503);
+    assert.equal(busy.headers.get('retry-after'), '1');
+    assert.deepEqual(await busy.json(), { ok: false, error: 'busy' });
+    const logged = JSON.parse(lines.at(-1)!);
+    assert.deepEqual(Object.keys(logged).sort(), ['action', 'code', 'event', 'requestId']);
+    assert.equal(logged.event, 'my_trusthub_move_source_failure');
+    assert.equal(logged.action, 'source');
+    assert.equal(logged.code, 'source_busy_retry');
+    assert.equal(logged.requestId, 'busy-read-0001');
+    assert.doesNotMatch(lines.at(-1)!, /@|caraway|continuationRef/i);
+    assert.doesNotMatch(lines.at(-1)!, new RegExp(ref('c')));
+
+    const dirty = sqlFixture();
+    const dirtyPool = { connect: async () => { throw new Error(secret); } };
+    const q = ports(); q.pool = dirtyPool; q.verifySourceCaller = async () => ({ browserProof: ref('b') });
+    const failed = createIsolatedMoveRuntime(env, q)!;
+    const hidden = await handleSourceCallback(request(), failed);
+    assert.equal(hidden.status, 503);
+    assert.equal(hidden.headers.get('retry-after'), null);
+    assert.deepEqual(await hidden.json(), { ok: false, error: 'unavailable' });
+    assert.equal(JSON.parse(lines.at(-1)!).code, 'other');
+    assert.doesNotMatch(lines.at(-1)!, /@|caraway/i);
+    assert.doesNotMatch(lines.at(-1)!, new RegExp(ref('c')));
+    assert.equal(dirty.queries.length, 0);
+
+    const g = sqlFixture();
+    await new PostgresTransferStore(g.pool, 'dedicated').putIfAbsent(hash(ref('x')), liveRecord());
+    const openPorts = ports(); openPorts.pool = g.pool; openPorts.verifySourceCaller = async () => ({ browserProof: ref('b') });
+    const open = createIsolatedMoveRuntime(env, openPorts)!;
+    const ok = await handleSourceCallback(request(), open);
+    assert.equal(ok.status, 200);
+    assert.equal(ok.headers.get('retry-after'), null);
+    assert.equal((await ok.json()).result.requestPrefix, ref('r'));
+  } finally { console.warn = warn; }
 });
