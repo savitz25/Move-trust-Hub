@@ -1,4 +1,5 @@
 import { enabled } from './profile-save-adapter';
+import { moveSourceDiagnostic, sourceFailureCode } from './source-failure';
 import type { createIsolatedMoveRuntime } from './isolated-runtime';
 import { isSelectedItem, type ItemReceipt } from './vendor/v2-3-profile-transfer';
 
@@ -11,7 +12,7 @@ export const SOURCE_CALLBACK_PATH='/api/my-trusthub/profile-save/source';
 type Runtime=NonNullable<ReturnType<typeof createIsolatedMoveRuntime>>;
 const headers={'Cache-Control':'private, no-store, max-age=0','Referrer-Policy':'no-referrer',
   'X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex, nofollow, noarchive'};
-const reply=(body:unknown,status:number)=>Response.json(body,{status,headers});
+const reply=(body:unknown,status:number,extra?:Record<string,string>)=>Response.json(body,{status,headers:{...headers,...extra}});
 const opaque=(v:unknown)=>typeof v==='string'&&/^[A-Za-z0-9_-]{43}$/.test(v);
 const object=(v:unknown):v is Record<string,unknown>=>!!v&&typeof v==='object'&&!Array.isArray(v);
 const exact=(v:Record<string,unknown>,keys:string[])=>Object.keys(v).length===keys.length&&keys.every(k=>Object.hasOwn(v,k));
@@ -35,6 +36,7 @@ export async function handleSourceCallback(request:Request,runtime:Runtime|null)
     request.headers.get('content-type')?.split(';')[0].trim()!=='application/json')return reply({ok:false,error:'invalid'},400);
   // Verification receives a bounded reconstruction, including the unchanged raw
   // body bytes and headers. Do not tee an unbounded request into a clone buffer.
+  let tracedAction='other';
   try {
     const reader=request.body?.getReader();if(!reader)return reply({ok:false,error:'invalid'},400);
     const chunks:Uint8Array[]=[];let size=0;
@@ -44,6 +46,7 @@ export async function handleSourceCallback(request:Request,runtime:Runtime|null)
     const bytes=Buffer.concat(chunks);
     let body:unknown;try{body=JSON.parse(bytes.toString('utf8'));}catch{return reply({ok:false,error:'invalid'},400);}
     if(!object(body)||typeof body.action!=='string')return reply({ok:false,error:'invalid'},400);
+    if(body.action==='resolve'||body.action==='source'||body.action==='acknowledge')tracedAction=body.action;
     const proof=new Request(request.url,{method:'POST',headers:request.headers,body:bytes,signal:request.signal});
     if(body.action==='resolve'&&exact(body,['action','profile'])) {
       const profile=body.profile;
@@ -67,6 +70,10 @@ export async function handleSourceCallback(request:Request,runtime:Runtime|null)
     return reply({ok:false,error:'invalid'},400);
   }catch(error){
     const unauthorized=error instanceof Error&&['unauthorized_source_ack','invalid_source_ack','source_account_changed'].includes(error.message);
+    if(!unauthorized){
+      moveSourceDiagnostic(request,tracedAction,error);
+      if(sourceFailureCode(error)==='source_busy_retry')return reply({ok:false,error:'busy'},503,{'Retry-After':'1'});
+    }
     return reply({ok:false,error:unauthorized?'unauthorized':'unavailable'},unauthorized?403:503);
   }
 }

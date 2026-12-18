@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { handoffTargetAllowed, parentSync, resumeDirect, startDirect, type DirectPorts } from './direct-save';
+import { deviceResumeCopy, handoffTargetAllowed, parentSync, resumeDirect, startDirect, type DirectPorts } from './direct-save';
 import { handleMoveProfileSave, type HttpDependencies } from './profile-save-http';
 import type { MoveProfileSaveAdapter } from './profile-save-adapter';
 import { isSelection } from './selection';
@@ -239,6 +239,21 @@ test('the hand-off posts only to the production Ask form or a reviewed preview h
 test('the Keep step is gone from the profile Save control', () => {
   const button = readFileSync('components/save-my-move/save-mover-button.tsx', 'utf8');
   assert.doesNotMatch(button, /KeepInMyTrustHub|Keep this in My TrustHub|Confirm Save/);
+});
+
+test('a failed account save is not reported as saved to My TrustHub', () => {
+  assert.equal(deviceResumeCopy({ intent: 'save', outcome: 'confirmed', signedIn: true }), 'account_saved');
+  assert.equal(deviceResumeCopy({ intent: 'save', outcome: 'not_confirmed', signedIn: false }), 'sign_in');
+  assert.equal(deviceResumeCopy({ intent: 'save', outcome: 'unknown', signedIn: false }), 'device_only');
+  assert.equal(deviceResumeCopy({ intent: 'save', outcome: 'not_confirmed', signedIn: true }), 'account_unconfirmed');
+  assert.equal(deviceResumeCopy({ intent: 'save', outcome: 'unknown', signedIn: true }), 'account_unconfirmed');
+  assert.equal(deviceResumeCopy({ intent: 'save_signin', outcome: 'not_confirmed', signedIn: true }), 'account_unconfirmed');
+  const button = readFileSync('components/save-my-move/save-mover-button.tsx', 'utf8');
+  const failed = button.slice(button.indexOf("copy === 'account_unconfirmed'"), button.indexOf("copy === 'device_only'"));
+  assert.match(failed, /My TrustHub did not confirm this Save/);
+  assert.doesNotMatch(failed, /saved to My TrustHub/i);
+  assert.doesNotMatch(failed, /Sign in/);
+  assert.match(button, /saved \? 'Saved' : busy === 'save' \? 'Saving…' : 'Save'/);
 });
 
 test('the profile Save control is one toggle: no separate Unsave control beside Saved', () => {

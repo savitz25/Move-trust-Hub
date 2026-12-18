@@ -24,6 +24,14 @@ export type ParentSync = 'synced' | 'unknown';
  * Unsave removed it). `not_confirmed`: the parent did not act on it. `unknown`:
  * the outcome could not be read. */
 export type DirectOutcome = { intent: DirectIntent; outcome: 'confirmed' | 'not_confirmed' | 'unknown' };
+/** What the profile may say after a hand-off. An account claim exists only when the parent acknowledged it. */
+export function deviceResumeCopy(input: { intent: DirectIntent; outcome: DirectOutcome['outcome']; signedIn: boolean }): 'account_saved' | 'sign_in' | 'device_only' | 'account_unconfirmed' {
+  if (input.outcome === 'confirmed') return 'account_saved';
+  if (input.intent === 'unsave') return 'account_unconfirmed';
+  if (!input.signedIn && input.outcome === 'not_confirmed') return 'sign_in';
+  if (input.signedIn) return 'account_unconfirmed';
+  return 'device_only';
+}
 type KeyValue = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
 export type DirectPorts = {
   /** Same-origin BFF call. Rejects on any non-2xx response. */
