@@ -44,8 +44,10 @@ import type { MyMoveDashboardPayload } from '@/lib/save-my-move/dashboard-types'
 import {
   listLocalSavedMovers,
   removeLocalSavedMover,
+  updateLocalSavedMoverNotes,
   type LocalSavedMover,
 } from '@/lib/save-my-move/local-shortlist';
+import { clearAccountPartition } from '@/lib/save-my-move/device-partition';
 import { useCompareStore } from '@/store/compare-store';
 import { trackPdfDownloaded } from '@/components/ga-events';
 import { toast } from 'sonner';
@@ -207,22 +209,26 @@ export function MyMoveDashboard({
       ? emptyHqPayload(user)
       : null);
 
-  /** Cloud movers + device-only shortlist rows not yet in cloud */
+  const accountListKnown = Boolean(user) && !demo && data != null && !cloudWarning && !data?.cloudSyncWarning && !dataLoading;
   const displayMovers = useMemo(() => {
-    const cloud = viewData?.movers ?? [];
-    const cloudSlugs = new Set(cloud.map((m) => m.company_slug));
-    const localOnly = localMovers
-      .filter((m) => !cloudSlugs.has(m.companySlug))
-      .map((m) => ({
-        id: `local:${m.companySlug}`,
-        company_slug: m.companySlug,
-        notes: m.notes ?? null,
-        created_at: m.savedAt,
-        updated_at: m.savedAt,
-        _localName: m.companyName,
-        _local: true as const,
-      }));
-    return [...cloud.map((m) => ({ ...m, _local: false as const, _localName: undefined as string | undefined })), ...localOnly];
+    const cloud = (viewData?.movers ?? []).map((m) => ({
+      ...m,
+      _local: false as const,
+      _localName: undefined as string | undefined,
+      sourceLabel: 'Account' as const,
+    }));
+    const localRows = localMovers.map((m) => ({
+      id: `local:${m.origin ?? 'guest'}:${m.companySlug}`,
+      company_slug: m.companySlug,
+      notes: m.notes ?? null,
+      created_at: m.savedAt,
+      updated_at: m.savedAt,
+      _localName: m.companyName,
+      _local: true as const,
+      sourceLabel: 'This device' as const,
+      origin: m.origin,
+    }));
+    return { account: cloud, deviceOnly: localRows };
   }, [viewData?.movers, localMovers]);
 
   const readiness = useMemo(() => {
@@ -290,9 +296,12 @@ export function MyMoveDashboard({
         <ul className="space-y-3">
           {localMovers.map((mover) => (
             <li key={mover.companySlug} className="flex items-center justify-between gap-4 rounded-xl border p-4">
-              <Link href={`/companies/${mover.companySlug}`} className="font-medium hover:underline">
-                {mover.companyName || mover.companySlug}
-              </Link>
+              <span className="min-w-0">
+                <Link href={`/companies/${mover.companySlug}`} className="font-medium hover:underline">
+                  {mover.companyName || mover.companySlug}
+                </Link>
+                <span className="mt-1 block text-xs text-muted-foreground">This device</span>
+              </span>
               <Button type="button" variant="outline" size="sm"
                 aria-label={`Remove ${mover.companyName || mover.companySlug} from this device`}
                 onClick={() => {
@@ -336,8 +345,8 @@ export function MyMoveDashboard({
         <div className="rounded-2xl border border-dashed bg-muted/20 p-6 text-center sm:p-8">
           <h2 className="text-lg font-semibold">Keep movers from any profile</h2>
           <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">
-            Save a mover on its profile, then choose “Keep this in My TrustHub”. No separate Move
-            account is needed.
+            Save a mover on its profile. That one Save keeps it on this device. My Move
+            remains the workspace for plans, inventories, reports, comparisons, and notes.
           </p>
           <Button asChild className="mt-4" variant="outline">
             <Link prefetch={false} href="/companies">Find movers</Link>
@@ -460,6 +469,13 @@ export function MyMoveDashboard({
     setDeleting(true);
     try {
       await deleteAccountAction();
+      try {
+        if (user?.id) {
+          clearAccountPartition(localStorage, user.id, ['mth-local-saved-movers', 'mth-my-move-plans-library-v1']);
+        }
+      } catch {
+        // A non-uuid id is not a device partition. The account delete already finished.
+      }
       toast.success('Account deleted');
       window.location.href = '/';
     } catch {
@@ -724,7 +740,7 @@ export function MyMoveDashboard({
               </Link>
               . Research only — no ranking and no lead form.
             </p>
-            {displayMovers.length === 0 ? (
+            {displayMovers.account.length === 0 && displayMovers.deviceOnly.length === 0 ? (
               <MoveHqEmptyState
                 icon={Heart}
                 title="No saved movers"
@@ -739,38 +755,54 @@ export function MyMoveDashboard({
               />
             ) : (
               <div className="space-y-3">
-                {displayMovers.map((mover) => (
-                  <MoverCard
-                    key={mover.id}
-                    id={mover.id}
-                    companySlug={mover.company_slug}
-                    companyName={
-                      mover._localName ??
-                      shell.companyNames[mover.company_slug] ??
-                      mover.company_slug.replace(/-/g, ' ')
-                    }
-                    summary={shell.companySummaries[mover.company_slug]}
-                    notes={mover.notes}
-                    selected={selectedMovers.includes(mover.company_slug)}
-                    onToggleSelect={toggleMoverSelect}
-                    onNotesChange={(id, notes) =>
-                      isDemoMode || String(id).startsWith('local:')
-                        ? Promise.resolve(toast.message('Notes sync when cloud shortlist is available'))
-                        : updateMoverNotesAction(id, notes).then(() => toast.success('Notes saved'))
-                    }
-                    onRemove={async (id) => {
-                      if (String(id).startsWith('local:')) {
-                        removeLocalSavedMover(mover.company_slug);
-                        setLocalMoversTick((n) => n + 1);
-                        toast.success('Removed from this device');
-                        return;
+                {accountListKnown && displayMovers.account.length === 0 ? (
+                  <p className="text-sm text-muted-foreground">None saved in this Move account.</p>
+                ) : null}
+                {[...displayMovers.account, ...displayMovers.deviceOnly].map((mover, index) => (
+                  <div key={mover.id}>
+                    {index === displayMovers.account.length && displayMovers.deviceOnly.length > 0 ? (
+                      <h3 className="pb-3 pt-2 text-sm font-semibold text-muted-foreground">On this device only</h3>
+                    ) : null}
+                    <MoverCard
+                      id={mover.id}
+                      companySlug={mover.company_slug}
+                      companyName={
+                        mover._localName ??
+                        shell.companyNames[mover.company_slug] ??
+                        mover.company_slug.replace(/-/g, ' ')
                       }
-                      removeLocalSavedMover(mover.company_slug);
-                      setLocalMoversTick((n) => n + 1);
-                      await refreshAfter(() => removeSavedMoverAction(id));
-                    }}
-                    demo={isDemoMode}
-                  />
+                      summary={shell.companySummaries[mover.company_slug]}
+                      notes={mover.notes}
+                      sourceLabel={mover.sourceLabel}
+                      selected={selectedMovers.includes(mover.company_slug)}
+                      onToggleSelect={toggleMoverSelect}
+                      onNotesChange={(id, notes) => {
+                        if (isDemoMode) return Promise.resolve();
+                        if (String(id).startsWith('local:')) {
+                          const saved = updateLocalSavedMoverNotes(mover.company_slug, notes);
+                          if (!saved) {
+                            toast.error('Could not save notes on this device');
+                            return Promise.resolve();
+                          }
+                          setLocalMoversTick((n) => n + 1);
+                          toast.success('Notes saved on this device');
+                          return Promise.resolve();
+                        }
+                        return updateMoverNotesAction(id, notes).then(() => toast.success('Notes saved'));
+                      }}
+                      onRemove={async (id) => {
+                        if (String(id).startsWith('local:')) {
+                          const origin = id.includes(':account:') ? 'account' : 'guest';
+                          removeLocalSavedMover(mover.company_slug, origin);
+                          setLocalMoversTick((n) => n + 1);
+                          toast.success('Removed from this device');
+                          return;
+                        }
+                        await refreshAfter(() => removeSavedMoverAction(id));
+                      }}
+                      demo={isDemoMode}
+                    />
+                  </div>
                 ))}
               </div>
             )}

@@ -10,6 +10,12 @@ import {
 import { Button } from '@/components/ui/button';
 import { mergeLocalDataAction } from '@/actions/save-my-move';
 import {
+  clearDurableImportAttempt,
+  deviceImportFingerprint,
+  durableImportAttemptId,
+  recoverConflictedImportAttempt,
+} from '@/lib/save-my-move/guest-import-plan';
+import {
   getLocalMergePayload,
   dismissMergeForSession,
   clearLocalMergeStorage,
@@ -22,6 +28,13 @@ type LocalMergeDialogProps = {
   onOpenChange: (open: boolean) => void;
 };
 
+function fingerprintFor(payload: ReturnType<typeof getLocalMergePayload>): string {
+  return deviceImportFingerprint({
+    inventory: payload.inventory ?? null,
+    compareSlugs: payload.compareSlugs ?? null,
+  });
+}
+
 export function LocalMergeDialog({ open, onOpenChange }: LocalMergeDialogProps) {
   const [merging, setMerging] = useState(false);
   const payload = getLocalMergePayload();
@@ -31,16 +44,26 @@ export function LocalMergeDialog({ open, onOpenChange }: LocalMergeDialogProps) 
   const handleMerge = async () => {
     setMerging(true);
     try {
+      const fingerprint = fingerprintFor(payload);
+      const attemptId = durableImportAttemptId(localStorage, fingerprint, () => crypto.randomUUID());
+      if (!attemptId) throw new Error('missing attempt');
       await mergeLocalDataAction({
         inventory: payload.inventory,
         compareSlugs: payload.compareSlugs,
+        attemptId,
       });
+      clearDurableImportAttempt(localStorage, fingerprint);
       trackSaveMyMoveMerge({ merged_inventory: hasInventory, merged_compare: hasCompare });
       clearLocalMergeStorage();
       toast.success('Saved to your account');
       onOpenChange(false);
-    } catch {
-      toast.error('Could not save local data');
+    } catch (error) {
+      const message = error instanceof Error ? error.message : '';
+      if (message.includes('import_attempt_conflict')) {
+        toast.error(recoverConflictedImportAttempt(localStorage, fingerprintFor(payload)).message);
+      } else {
+        toast.error('Could not save local data');
+      }
     } finally {
       setMerging(false);
     }

@@ -2,7 +2,7 @@
 
 import { revalidatePath } from 'next/cache';
 import { createClient } from '@/lib/supabase/server';
-import { getAuthenticatedUser } from '@/lib/save-my-move/auth';
+import { enforceCustomerResearch, getAuthenticatedUser } from '@/lib/save-my-move/auth';
 import { computeMoveReadiness } from '@/lib/my-move-plan/readiness';
 import type { MyMovePlanState } from '@/lib/my-move-plan/types';
 
@@ -111,6 +111,9 @@ export async function upsertCloudMovePlanAction(input: {
 }): Promise<{ success: boolean; cloudId?: string; error?: string }> {
   const user = await getAuthenticatedUser();
   if (!user) return { success: false, error: 'Sign in required' };
+  if (!(await enforceCustomerResearch(user)).ok) {
+    return { success: false, error: 'This Move session cannot change saved research.' };
+  }
 
   const readiness = computeMoveReadiness(input.plan);
   const supabase = await createClient();
@@ -167,6 +170,9 @@ export async function deleteCloudMovePlanAction(
 ): Promise<{ success: boolean; error?: string }> {
   const user = await getAuthenticatedUser();
   if (!user) return { success: false, error: 'Sign in required' };
+  if (!(await enforceCustomerResearch(user)).ok) {
+    return { success: false, error: 'This Move session cannot change saved research.' };
+  }
 
   const supabase = await createClient();
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -191,6 +197,9 @@ export async function archiveCloudMovePlanAction(
 ): Promise<{ success: boolean; error?: string }> {
   const user = await getAuthenticatedUser();
   if (!user) return { success: false, error: 'Sign in required' };
+  if (!(await enforceCustomerResearch(user)).ok) {
+    return { success: false, error: 'This Move session cannot change saved research.' };
+  }
 
   const supabase = await createClient();
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

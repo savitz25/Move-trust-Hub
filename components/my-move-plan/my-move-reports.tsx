@@ -36,6 +36,7 @@ import {
   upsertLocalWithCloudId,
   type MovePlanRecord,
 } from '@/lib/my-move-plan/plan-library';
+import { localPlansToInsert } from '@/lib/my-move-plan/plan-sync';
 import { saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { planWorkspaceHref } from '@/lib/my-move-plan/return-path';
 import {
@@ -110,21 +111,18 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
           setCloudPlansWarning(null);
         }
         // Empty cloud array is success — never treat as error
-        if (cloud.length) {
-          mergeCloudPlansIntoLocal(cloud);
-        }
-        // Push local-only plans up (ignore individual cloud errors)
-        const local = listLocalPlans({ includeArchived: true });
-        for (const p of local) {
-          if (p.cloudId) continue;
-          if (!p.plan.fromPlace && p.plan.inventory.length === 0) continue;
-          const res = await upsertCloudMovePlanAction({
-            name: p.name,
-            plan: p.plan,
-            archived: p.archived,
-          });
-          if (res.success && res.cloudId) {
-            upsertLocalWithCloudId(p.id, res.cloudId);
+        if (!error) {
+          if (cloud.length) mergeCloudPlansIntoLocal(cloud);
+          const local = listLocalPlans({ includeArchived: true });
+          for (const p of localPlansToInsert(local, cloud)) {
+            const res = await upsertCloudMovePlanAction({
+              name: p.name,
+              plan: { ...p.plan, devicePlanId: p.id },
+              archived: p.archived,
+            });
+            if (res.success && res.cloudId) {
+              upsertLocalWithCloudId(p.id, res.cloudId);
+            }
           }
         }
         if (!cancelled) {

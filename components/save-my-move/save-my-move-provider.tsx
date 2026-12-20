@@ -4,6 +4,7 @@ import {
   useCallback,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from 'react';
 import type { User } from '@supabase/supabase-js';
@@ -25,6 +26,8 @@ import {
   saveMoverAction,
 } from '@/actions/save-my-move';
 import { getLocalSavedMoverSlugs } from '@/lib/save-my-move/local-shortlist';
+import { rememberAccountPartition } from '@/lib/save-my-move/device-partition';
+import { applySlugRead } from '@/lib/save-my-move/saved-mover-reconciliation';
 import {
   trackSaveMyMoveComparison,
   trackSaveMyMoveInventory,
@@ -43,12 +46,19 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
   const [redirectPath, setRedirectPath] = useState('/my-move');
   const [modalContext, setModalContext] = useState<SaveMyMoveContext>('dashboard');
   const [showMerge, setShowMerge] = useState(false);
+  const slugEpoch = useRef(0);
+
+  useEffect(() => {
+    rememberAccountPartition(user?.id ?? null);
+  }, [user]);
+  const appliedSlugEpoch = useRef(0);
 
   const markMoverSaved = useCallback((companySlug: string) => {
     setSavedMoverSlugs((prev) => new Set(prev).add(companySlug));
   }, []);
 
   const markMoverUnsaved = useCallback((companySlug: string) => {
+    appliedSlugEpoch.current = ++slugEpoch.current;
     setSavedMoverSlugs((prev) => {
       if (!prev.has(companySlug)) return prev;
       const next = new Set(prev);
@@ -129,27 +139,41 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
 
   useEffect(() => {
     let cancelled = false;
+    const generation = ++slugEpoch.current;
 
-    // Always seed from device local shortlist (guest + cloud soft-fallback)
     const local = getLocalSavedMoverSlugs();
-    if (local.length) {
-      setSavedMoverSlugs((prev) => new Set([...prev, ...local]));
-    }
-
     if (!user) {
+      appliedSlugEpoch.current = generation;
+      setSavedMoverSlugs(new Set(local));
       return () => {
         cancelled = true;
       };
     }
 
     getSavedMoverSlugsAction()
-      .then((slugs) => {
+      .then((result) => {
         if (cancelled) return;
-        const merged = getLocalSavedMoverSlugs();
-        setSavedMoverSlugs(new Set([...slugs, ...merged]));
+        const decision = applySlugRead({
+          generation,
+          appliedGeneration: appliedSlugEpoch.current,
+          accountSlugs: result.ok ? result.slugs : null,
+          deviceSlugs: getLocalSavedMoverSlugs(),
+        });
+        if (decision.ignored) return;
+        appliedSlugEpoch.current = decision.appliedGeneration;
+        setSavedMoverSlugs(new Set(decision.layers.savedControlSlugs));
       })
       .catch(() => {
-        // keep local-only
+        if (cancelled) return;
+        const decision = applySlugRead({
+          generation,
+          appliedGeneration: appliedSlugEpoch.current,
+          accountSlugs: null,
+          deviceSlugs: getLocalSavedMoverSlugs(),
+        });
+        if (decision.ignored) return;
+        appliedSlugEpoch.current = decision.appliedGeneration;
+        setSavedMoverSlugs(new Set(decision.layers.savedControlSlugs));
       });
 
     return () => {

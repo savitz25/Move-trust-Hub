@@ -6,12 +6,16 @@ import { AuthErrorToast } from '@/components/save-my-move/auth-error-toast';
 import { HandoffStatusBanner } from '@/components/save-my-move/handoff-status-banner';
 import { getAuthenticatedUser } from '@/lib/save-my-move/auth';
 import { getMyMovePasswordStatus } from '@/lib/save-my-move/password';
-import { getMyMoveDashboardData } from '@/actions/save-my-move';
+import { getMoveAccountActivity, getMyMoveDashboardData } from '@/actions/save-my-move';
+import { presentMoveAccountActivity, type MoveAccountCounts } from '@/lib/save-my-move/account-activity';
+import { AccountActivitySummary } from '@/components/save-my-move/account-activity-summary';
 import {
   ResearchNextSteps,
   type ResearchNextLink,
 } from '@/components/research/research-next-steps';
 import { MyMovePlanWizard } from '@/components/my-move-plan/my-move-plan-wizard';
+import { ReturnToMyTrustHub } from '@/components/save-my-move/return-to-my-trusthub';
+import { centralReturnRuntime, myMovePathWithReturn, safeCentralReturn } from '@/lib/save-my-move/central-return';
 
 const MY_MOVE_RESEARCH: ResearchNextLink[] = [
   {
@@ -68,32 +72,48 @@ export const metadata = {
 };
 
 type PageProps = {
-  searchParams: Promise<{ demo?: string; from?: string; to?: string }>;
+  searchParams: Promise<{
+    demo?: string | string[];
+    from?: string | string[];
+    to?: string | string[];
+    mth_return?: string | string[];
+  }>;
 };
+
+function firstQuery(value: string | string[] | undefined): string | undefined {
+  return Array.isArray(value) ? value[0] : value;
+}
 
 export default async function MyMovePage({ searchParams }: PageProps) {
   const params = await searchParams;
-  const demo = params.demo === '1';
-  const planFrom = typeof params.from === 'string' ? params.from.trim().slice(0, 80) : '';
-  const planTo = typeof params.to === 'string' ? params.to.trim().slice(0, 80) : '';
+  const demo = firstQuery(params.demo) === '1';
+  const planFrom = (firstQuery(params.from) ?? '').trim().slice(0, 80);
+  const planTo = (firstQuery(params.to) ?? '').trim().slice(0, 80);
+  const runtime = centralReturnRuntime();
+  const centralReturn = safeCentralReturn(firstQuery(params.mth_return), runtime);
 
   const user = await getAuthenticatedUser();
   let initialData = null;
   let passwordEnabled = false;
+  let accountActivity: MoveAccountCounts | null = null;
 
   if (user && !demo) {
     const pw = await getMyMovePasswordStatus();
     if (pw?.shouldOfferCreatePassword) {
-      redirect('/my-move/create-password?next=%2Fmy-move');
+      redirect(`/my-move/create-password?next=${encodeURIComponent(myMovePathWithReturn(centralReturn, runtime))}`);
     }
     passwordEnabled = pw?.passwordEnabled ?? false;
 
     // Soft-fail: empty arrays are success; never leave signed-in users without a shell
     try {
-      initialData = await getMyMoveDashboardData();
+      [initialData, accountActivity] = await Promise.all([
+        getMyMoveDashboardData(),
+        getMoveAccountActivity(),
+      ]);
     } catch (err) {
       console.error('[my-move page] getMyMoveDashboardData', err);
       initialData = null;
+      accountActivity = null;
     }
     if (!initialData) {
       initialData = {
@@ -104,12 +124,14 @@ export default async function MyMovePage({ searchParams }: PageProps) {
         comparisons: [],
         companyNames: {},
         companySummaries: {},
+        cloudSyncWarning: 'Cloud plans unavailable. Tools on this device still work.',
       };
     }
   }
 
   return (
     <div className="container mx-auto px-4 py-8 md:py-12 max-w-6xl">
+      <ReturnToMyTrustHub href={centralReturn} runtime={runtime} />
       <Suspense fallback={null}>
         <HandoffStatusBanner />
       </Suspense>
@@ -134,6 +156,7 @@ export default async function MyMovePage({ searchParams }: PageProps) {
       <Suspense fallback={null}>
         <AuthErrorToast />
       </Suspense>
+      {user && !demo ? <AccountActivitySummary metrics={presentMoveAccountActivity(accountActivity)} /> : null}
       <MyMoveDashboard
         initialData={initialData}
         demo={demo}

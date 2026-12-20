@@ -21,6 +21,8 @@ export type MyMovePlanState = {
   preset: MovePresetId | null;
   inventory: PlanInventoryItem[];
   updatedAt: string;
+  /** Stable device id copied onto an account payload so sync does not insert twice. */
+  devicePlanId?: string;
 };
 
 export const MY_MOVE_PLAN_STORAGE_KEY = 'mth-my-move-plan-v1';

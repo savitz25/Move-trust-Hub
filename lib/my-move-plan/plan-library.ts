@@ -11,6 +11,8 @@ import {
   type MyMovePlanState,
 } from '@/lib/my-move-plan/types';
 import { loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { activeAccountPartition, HIDDEN_UNKNOWN_OWNER_KEY, storageKeyFor } from '@/lib/save-my-move/device-partition';
+import { adoptHiddenByCloudId, mergeCloudIntoPlans, type SyncNotice } from '@/lib/my-move-plan/plan-sync';
 
 export const PLAN_LIBRARY_KEY = 'mth-my-move-plans-library-v1';
 export const ACTIVE_PLAN_ID_KEY = 'mth-my-move-plan-active-id';
@@ -25,6 +27,8 @@ export type MovePlanRecord = {
   readiness: number;
   /** Present when synced from Supabase */
   cloudId?: string | null;
+  /** Set when an account copy was not allowed to replace this device plan. */
+  syncNotice?: string | null;
 };
 
 function newId(): string {
@@ -76,35 +80,73 @@ export function planStats(plan: MyMovePlanState) {
   };
 }
 
-function readLibraryRaw(): MovePlanRecord[] {
-  if (typeof window === 'undefined') return [];
+function normalizePlan(record: MovePlanRecord): MovePlanRecord {
+  return {
+    ...record,
+    plan: {
+      ...EMPTY_PLAN_STATE,
+      ...record.plan,
+      shortlist: Array.isArray(record.plan.shortlist) ? record.plan.shortlist : [],
+      inventory: Array.isArray(record.plan.inventory) ? record.plan.inventory : [],
+    },
+    archived: Boolean(record.archived),
+    readiness: typeof record.readiness === 'number' ? record.readiness : computeMoveReadiness(record.plan),
+  };
+}
+
+function readPlanKey(key: string): MovePlanRecord[] {
+  if (typeof localStorage === 'undefined') return [];
   try {
-    const raw = localStorage.getItem(PLAN_LIBRARY_KEY);
+    const raw = localStorage.getItem(key);
     if (!raw) return [];
     const parsed = JSON.parse(raw) as MovePlanRecord[];
     if (!Array.isArray(parsed)) return [];
-    return parsed
-      .filter((p) => p && typeof p.id === 'string' && p.plan)
-      .map((p) => ({
-        ...p,
-        plan: {
-          ...EMPTY_PLAN_STATE,
-          ...p.plan,
-          shortlist: Array.isArray(p.plan.shortlist) ? p.plan.shortlist : [],
-          inventory: Array.isArray(p.plan.inventory) ? p.plan.inventory : [],
-        },
-        archived: Boolean(p.archived),
-        readiness: typeof p.readiness === 'number' ? p.readiness : computeMoveReadiness(p.plan),
-      }));
+    return parsed.filter((plan) => plan && typeof plan.id === 'string' && plan.plan).map(normalizePlan);
+  } catch {
+    return [];
+  }
+}
+
+function writePlanKey(key: string, records: MovePlanRecord[]): void {
+  if (typeof localStorage === 'undefined') return;
+  localStorage.setItem(key, JSON.stringify(records));
+}
+
+function readLibraryRaw(): MovePlanRecord[] {
+  if (typeof localStorage === 'undefined') return [];
+  try {
+    const stored = readPlanKey(PLAN_LIBRARY_KEY);
+    const guest = stored.filter((plan) => !plan.cloudId);
+    const legacy = stored.filter((plan) => plan.cloudId);
+    if (legacy.length > 0) {
+      const hidden = readPlanKey(HIDDEN_UNKNOWN_OWNER_KEY);
+      const seen = new Set(hidden.map((plan) => plan.id));
+      writePlanKey(HIDDEN_UNKNOWN_OWNER_KEY, [...hidden, ...legacy.filter((plan) => !seen.has(plan.id))]);
+      writePlanKey(PLAN_LIBRARY_KEY, guest);
+    }
+    const accountId = activeAccountPartition();
+    if (!accountId) return guest;
+    return [...guest, ...readPlanKey(storageKeyFor(PLAN_LIBRARY_KEY, accountId))];
   } catch {
     return [];
   }
 }
 
 function writeLibrary(records: MovePlanRecord[]): void {
-  if (typeof window === 'undefined') return;
+  if (typeof localStorage === 'undefined') return;
   try {
-    localStorage.setItem(PLAN_LIBRARY_KEY, JSON.stringify(records));
+    const guest = records.filter((plan) => !plan.cloudId);
+    const accountRows = records.filter((plan) => plan.cloudId);
+    writePlanKey(PLAN_LIBRARY_KEY, guest);
+    const accountId = activeAccountPartition();
+    if (accountId) {
+      writePlanKey(storageKeyFor(PLAN_LIBRARY_KEY, accountId), accountRows);
+      return;
+    }
+    if (accountRows.length === 0) return;
+    const hidden = readPlanKey(HIDDEN_UNKNOWN_OWNER_KEY);
+    const seen = new Set(hidden.map((plan) => plan.id));
+    writePlanKey(HIDDEN_UNKNOWN_OWNER_KEY, [...hidden, ...accountRows.filter((plan) => !seen.has(plan.id))]);
   } catch {
     // quota
   }
@@ -242,7 +284,7 @@ export function renameLocalPlan(id: string, name: string): void {
   writeLibrary(library);
 }
 
-/** Merge cloud rows into local library (by cloudId). */
+/** Merge cloud rows without letting an equal or newer account copy replace a device plan. */
 export function mergeCloudPlansIntoLocal(
   cloudRows: Array<{
     id: string;
@@ -252,53 +294,34 @@ export function mergeCloudPlansIntoLocal(
     created_at: string;
     updated_at: string;
   }>
-): void {
+): SyncNotice[] {
   const library = readLibraryRaw();
-  const byCloud = new Map(
-    library.filter((p) => p.cloudId).map((p) => [p.cloudId as string, p] as const)
-  );
-
-  for (const row of cloudRows) {
-    const existing = byCloud.get(row.id);
-    const plan: MyMovePlanState = {
+  const accountId = activeAccountPartition();
+  if (accountId && typeof localStorage !== 'undefined') {
+    const hidden = readPlanKey(HIDDEN_UNKNOWN_OWNER_KEY);
+    const adopted = adoptHiddenByCloudId(hidden, cloudRows.map((row) => row.id));
+    if (adopted.adopt.length > 0) {
+      writePlanKey(HIDDEN_UNKNOWN_OWNER_KEY, adopted.remain);
+      const accountKey = storageKeyFor(PLAN_LIBRARY_KEY, accountId);
+      writePlanKey(accountKey, [...readPlanKey(accountKey), ...adopted.adopt]);
+    }
+  }
+  const visible = readLibraryRaw();
+  const merged = mergeCloudIntoPlans(visible.length > 0 ? visible : library, cloudRows.map((row) => ({
+    ...row,
+    plan: {
       ...EMPTY_PLAN_STATE,
       ...row.plan,
       shortlist: Array.isArray(row.plan?.shortlist) ? row.plan.shortlist : [],
       inventory: Array.isArray(row.plan?.inventory) ? row.plan.inventory : [],
-    };
-    if (existing) {
-      const idx = library.findIndex((p) => p.id === existing.id);
-      if (idx >= 0) {
-        // Prefer newer updated_at
-        const localT = new Date(existing.updatedAt).getTime();
-        const cloudT = new Date(row.updated_at).getTime();
-        if (cloudT >= localT) {
-          library[idx] = {
-            ...existing,
-            name: row.name,
-            plan,
-            archived: row.archived,
-            updatedAt: row.updated_at,
-            createdAt: row.created_at,
-            readiness: computeMoveReadiness(plan),
-            cloudId: row.id,
-          };
-        }
-      }
-    } else {
-      library.push({
-        id: newId(),
-        cloudId: row.id,
-        name: row.name,
-        plan,
-        archived: row.archived,
-        createdAt: row.created_at,
-        updatedAt: row.updated_at,
-        readiness: computeMoveReadiness(plan),
-      });
-    }
-  }
-  writeLibrary(library);
+    },
+  })));
+  const withReadiness = merged.records.map((record) => ({
+    ...record,
+    readiness: record.cloudId && record.readiness === 0 ? computeMoveReadiness(record.plan) : record.readiness,
+  }));
+  writeLibrary(withReadiness);
+  return merged.notices;
 }
 
 export function upsertLocalWithCloudId(

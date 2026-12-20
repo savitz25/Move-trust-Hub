@@ -3,18 +3,24 @@ import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 import { MyMoveReports } from '@/components/my-move-plan/my-move-reports';
 import { NetworkHandoff } from '@/components/network/network-handoff';
 import { Button } from '@/components/ui/button';
+import { ReturnToMyTrustHub } from '@/components/save-my-move/return-to-my-trusthub';
+import { centralReturnRuntime } from '@/lib/save-my-move/central-return';
 
-export const metadata = buildResourceMetadata(
-  '/my-move/reports',
-  'My Move Reports — Saved Plans',
-  'View and manage all of your Move Trust Hub move plans: routes, inventories, and shortlists.'
-);
+export const metadata = {
+  ...buildResourceMetadata(
+    '/my-move/reports',
+    'My Move Reports — Saved Plans',
+    'View and manage all of your Move Trust Hub move plans: routes, inventories, and shortlists.'
+  ),
+  robots: { index: false, follow: false },
+};
 
 export const dynamic = 'force-dynamic';
 
 export default function MyMoveReportsPage() {
   return (
     <div className="container mx-auto max-w-4xl px-4 py-8 md:py-12">
+      <ReturnToMyTrustHub runtime={centralReturnRuntime()} />
       <div className="mb-6 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
         <Link href="/my-move" className="hover:text-primary hover:underline">
           My Move

@@ -20,6 +20,7 @@ type MoverCardProps = {
   onNotesChange: (id: string, notes: string) => Promise<void>;
   onRemove: (id: string) => Promise<void>;
   demo?: boolean;
+  sourceLabel?: 'This device' | 'Account';
 };
 
 function companyInitials(name: string): string {
@@ -40,6 +41,7 @@ export function MoverCard({
   onNotesChange,
   onRemove,
   demo = false,
+  sourceLabel,
 }: MoverCardProps) {
   const [notesOpen, setNotesOpen] = useState(Boolean(notes?.trim()));
 
@@ -81,6 +83,9 @@ export function MoverCard({
                   <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
                 </Link>
               )}
+              {sourceLabel ? (
+                <p className="mt-1 text-xs font-medium text-muted-foreground">{sourceLabel}</p>
+              ) : null}
               <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
                 {summary?.isVerified && (
                   <span className="inline-flex items-center gap-1 rounded-full bg-primary/50/10 px-2 py-0.5 text-[#E04410] font-medium">

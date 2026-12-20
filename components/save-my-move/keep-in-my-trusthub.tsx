@@ -128,7 +128,7 @@ export function KeepInMyTrustHub({companySlug}:{companySlug:string}) {
   return <span className="inline-flex max-w-72 flex-col gap-1.5" data-mth-keep="true">
     <span className="inline-flex flex-wrap items-center gap-1.5">
       <button type="button" className={control} aria-disabled={busy}
-        aria-busy={busy} aria-describedby={statusId} onClick={()=>void run(false)}>Keep this in My TrustHub</button>
+        aria-busy={busy} aria-describedby={statusId} onClick={()=>void run(false)}>Open My TrustHub</button>
       {hasTicket?<button type="button" className={secondary} aria-disabled={busy} onClick={()=>void run(true)}>Check My TrustHub save</button>:null}
     </span>
     <span id={statusId} role="status" aria-live="polite" className="text-xs text-muted-foreground">{message}</span>
