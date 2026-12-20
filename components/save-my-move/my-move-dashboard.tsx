@@ -561,13 +561,18 @@ export function MyMoveDashboard({
     }
     const inv = shell.inventories.find((i) => i.id === id);
     if (!inv) return;
-    await saveInventoryAction({
-      id,
-      name,
-      inventory: items,
-      mode: inv.mode ?? 'room',
-      movePreset: inv.move_preset,
-    });
+    try {
+      await saveInventoryAction({
+        id,
+        name,
+        inventory: items,
+        mode: inv.mode ?? 'room',
+        movePreset: inv.move_preset,
+      });
+    } catch {
+      toast.error('The account did not rename this inventory.');
+      return;
+    }
     toast.success('Inventory renamed');
     window.location.reload();
   };
@@ -584,12 +589,17 @@ export function MyMoveDashboard({
     }
     const inv = shell.inventories.find((i) => i.id === id);
     if (!inv) return;
-    await saveInventoryAction({
-      name: `${name} (copy)`,
-      inventory: items,
-      mode: inv.mode ?? 'room',
-      movePreset,
-    });
+    try {
+      await saveInventoryAction({
+        name: `${name} (copy)`,
+        inventory: items,
+        mode: inv.mode ?? 'room',
+        movePreset,
+      });
+    } catch {
+      toast.error('The account did not duplicate this inventory.');
+      return;
+    }
     toast.success('Inventory duplicated');
     window.location.reload();
   };
@@ -788,7 +798,10 @@ export function MyMoveDashboard({
                           toast.success('Notes saved on this device');
                           return Promise.resolve();
                         }
-                        return updateMoverNotesAction(id, notes).then(() => toast.success('Notes saved'));
+                        return updateMoverNotesAction(id, notes).then(
+                          () => toast.success('Notes saved'),
+                          () => toast.error('The account did not save these notes.')
+                        );
                       }}
                       onRemove={async (id) => {
                         if (String(id).startsWith('local:')) {
