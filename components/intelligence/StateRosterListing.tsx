@@ -5,9 +5,13 @@ const number = new Intl.NumberFormat('en-US');
 
 export function StateRosterListing({ model }: { model: StateRosterListingModel }) {
   const showProfiles = model.rows.some((row) => row.profileHref);
+  const showDates = model.rows.some((row) => row.bulletinDate);
   return (
     <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
       <h1 className="max-w-4xl text-3xl font-semibold tracking-tight text-[#0A2540] sm:text-4xl">{model.title}</h1>
+      {model.header ? (
+        <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#0A2540]" data-listing-header>{model.header}</p>
+      ) : null}
       <p className="mt-4 text-3xl font-semibold tabular-nums text-[#0A2540]" data-listing-count={model.listingCount}>
         {number.format(model.listingCount)}
       </p>
@@ -33,6 +37,7 @@ export function StateRosterListing({ model }: { model: StateRosterListingModel }
           </caption>
           <thead className="bg-muted/40 text-xs uppercase tracking-wide text-muted-foreground">
             <tr>
+              {showDates ? <th scope="col" className="px-3 py-2 font-semibold">Bulletin date</th> : null}
               <th scope="col" className="px-3 py-2 font-semibold">Name</th>
               <th scope="col" className="px-3 py-2 font-semibold">{model.identifierHeading}</th>
               <th scope="col" className="px-3 py-2 font-semibold">Status</th>
@@ -41,7 +46,8 @@ export function StateRosterListing({ model }: { model: StateRosterListingModel }
           </thead>
           <tbody>
             {model.rows.map((row, index) => (
-              <tr key={`${row.identifier}-${index}`} className="border-t border-border align-top">
+              <tr key={`${row.bulletinDate ?? ''}-${row.identifier}-${index}`} className="border-t border-border align-top">
+                {showDates ? <td className="px-3 py-2 font-mono text-xs">{row.bulletinDate}</td> : null}
                 <td className="px-3 py-2">{row.name}</td>
                 <td className="px-3 py-2 font-mono text-xs">{row.identifier}</td>
                 <td className="px-3 py-2">{row.status}</td>

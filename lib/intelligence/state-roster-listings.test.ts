@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { coloradoPermitListing } from './colorado-permit-listings';
-import { buildMoveHomepageEvidenceInventory } from './move-home-evidence-inventory';
+import { buildMoveHomepageEvidenceInventory, HOMEPAGE_UNACQUIRED_ROSTER_KEYS } from './move-home-evidence-inventory';
+import { NY_BULLETIN_OBSERVATION_HEADER, newYorkBulletinListings } from './new-york-bulletin-listings';
 import { pennsylvaniaOperatorListings } from './pennsylvania-operator-listings';
 import { STATE_LISTING_GRAIN } from './state-roster-listing';
 import { virginiaHouseholdGoodsListings } from './virginia-household-goods-listings';
@@ -22,8 +23,15 @@ test('homepage View now destinations open the acquired state lists', () => {
   assert.equal(byKey.va_dmv_property_carrier_listings.value, 4916);
   assert.equal(byKey.pa_puc_hhg_operator_list_rows.destination, '/pennsylvania/operators');
   assert.equal(byKey.pa_puc_hhg_operator_list_rows.value, 269);
-  assert.equal(byKey.florida_fdacs_im_registrations.destination, '/florida');
-  assert.equal(byKey.florida_fdacs_im_active_registrations.destination, '/florida');
+  assert.equal(byKey.ny_dot_2026_hhg_bulletin_observations.destination, '/new-york/bulletin');
+  assert.equal(byKey.ny_dot_2026_hhg_bulletin_observations.value, 108);
+  assert.equal(HOMEPAGE_UNACQUIRED_ROSTER_KEYS.has('ny_current_hhg_roster'), true);
+  assert.equal(HOMEPAGE_UNACQUIRED_ROSTER_KEYS.has('ny_dot_2026_hhg_bulletin_observations'), false);
+  assert.equal(byKey.ny_current_hhg_roster, undefined);
+  assert.equal(byKey.florida_fdacs_im_registrations.destination, '/florida/registrations');
+  assert.equal(byKey.florida_fdacs_im_active_registrations.destination, '/florida/registrations?status=active');
+  assert.equal(byKey.florida_fdacs_mb_active_registrations.destination, '/florida/moving-brokers');
+  assert.equal(byKey.florida_fdacs_verified_identity_links.destination, '/florida/verified-links');
   assert.equal(byKey.florida_hq_publishable_profiles.destination, '/companies?hqState=FL');
 });
 
@@ -61,4 +69,31 @@ test('Colorado, Virginia, and Pennsylvania lists keep the acquired grain and cou
   assert.equal(property.rows.filter((row) => row.identifier === 'Blank on the listing').length, 1);
   assert.equal(pennsylvania.rows.some((row) => row.name.includes('&amp;')), false);
   assert.equal(pennsylvania.rows.some((row) => row.name.includes('&')), true);
+});
+
+test('New York bulletin list keeps the re-collected observations and explains the homepage 108', () => {
+  const model = newYorkBulletinListings();
+  const cases = new Set(model.rows.map((row) => row.identifier));
+
+  assert.equal(model.path, '/new-york/bulletin');
+  assert.equal(model.header, NY_BULLETIN_OBSERVATION_HEADER);
+  assert.match(model.header, /bulletin application observations/);
+  assert.match(model.header, /not a current authorized mover/);
+  assert.match(model.header, /not a unique company/);
+  assert.match(model.header, /not an FMCSA profile/);
+  assert.match(model.header, /not a ranking/);
+  assert.equal(model.listingCount, 27);
+  assert.equal(model.rows.length, 27);
+  assert.equal(cases.size, 25);
+  assert.equal(model.rows.filter((row) => row.identifier === '43527').length, 2);
+  assert.equal(model.rows.filter((row) => row.identifier === '43561').length, 2);
+  assert.equal(model.rows[0].bulletinDate, '2026-01-14');
+  assert.equal(model.rows[0].identifier, '43403');
+  assert.equal(model.rows[0].name, 'Baya Con Baya Inc.');
+  assert.equal(model.rows[0].status, 'New Service');
+  assert.equal(model.rows.every((row) => row.profileHref === null && row.bulletinDate && row.name && row.identifier), true);
+  assert.match(model.notes.join(' '), /homepage card shows 108/);
+  assert.match(model.notes.join(' '), /Property, except household goods/);
+  assert.match(model.notes.join(' '), /SHA-256/);
+  assert.doesNotMatch(JSON.stringify(model), /best mover|get a quote|hire a|trusted mover|recommended mover/i);
 });

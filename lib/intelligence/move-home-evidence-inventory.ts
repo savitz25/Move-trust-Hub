@@ -55,7 +55,7 @@ const meta: Record<string, Pick<MoveHomepageMeasure, 'family' | 'entityClass' | 
   co_puc_suspended_household_goods_permit_listings: { family: 'REGULATORY', entityClass: 'Suspended Colorado PUC HHG listing', destination: '/colorado/permits?status=suspended', acceptedArtifact: 'move-co-state-intel-v1' },
   va_dmv_household_goods_carrier_listings: { family: 'STATE_AUTHORITY', entityClass: 'Virginia DMV Household Goods Carrier certificate listing', destination: '/virginia/household-goods', acceptedArtifact: 'move-va-state-intel-v1' },
   va_dmv_property_carrier_listings: { family: 'STATE_AUTHORITY', entityClass: 'Virginia DMV Property Carrier permit listing', destination: '/virginia/property-carriers', acceptedArtifact: 'move-va-state-intel-v1' },
-  ny_dot_2026_hhg_bulletin_observations: { family: 'STATE_AUTHORITY', entityClass: 'NYSDOT Weekly Bulletin household-goods application observation', destination: '/new-york', acceptedArtifact: 'move-ny-state-intel-v1' },
+  ny_dot_2026_hhg_bulletin_observations: { family: 'STATE_AUTHORITY', entityClass: 'NYSDOT Weekly Bulletin household-goods application observation', destination: '/new-york/bulletin', acceptedArtifact: 'move-ny-state-intel-v1' },
   or_odot_authorized_hhg_list_rows: { family: 'STATE_AUTHORITY', entityClass: 'ODOT CCD authorized household-goods list row', destination: '/oregon/authorized', acceptedArtifact: 'move-or-state-intel-v1' },
   pa_puc_hhg_operator_list_rows: { family: 'STATE_AUTHORITY', entityClass: 'PA PUC active Household Goods Operators list row', destination: '/pennsylvania/operators', acceptedArtifact: 'move-pa-state-intel-v1' },
   nc_ncuc_hhg_c_number_identities: { family: 'STATE_AUTHORITY', entityClass: 'NCUC household-goods C-number identity', destination: '/north-carolina/c-numbers', acceptedArtifact: 'move-nc-state-intel-v1' },
@@ -95,6 +95,7 @@ const STATE_MEASURE_LIST_DESTINATIONS: Record<string, string> = {
   va_dmv_household_goods_carrier_listings: '/virginia/household-goods',
   va_dmv_property_carrier_listings: '/virginia/property-carriers',
   pa_puc_hhg_operator_list_rows: '/pennsylvania/operators',
+  ny_dot_2026_hhg_bulletin_observations: '/new-york/bulletin',
 };
 
 /**

@@ -6,6 +6,7 @@ export type StateRosterRow = {
   identifier: string;
   status: string;
   profileHref: string | null;
+  bulletinDate?: string;
 };
 
 export type StateRosterLink = {
@@ -19,6 +20,7 @@ export type StateRosterListingModel = {
   listingCount: number;
   countLabel: string;
   identifierHeading: string;
+  header?: string;
   rows: StateRosterRow[];
   notes: string[];
   related: StateRosterLink[];

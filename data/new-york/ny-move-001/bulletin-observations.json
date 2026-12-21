@@ -1,0 +1,173 @@
+{
+  "source": "NYSDOT Weekly Bulletin of Motor Carrier Applications",
+  "archiveUrl": "https://dot.ny.gov/divisions/operations/modal/weekly-bulletin",
+  "windowStart": "2026-01-07",
+  "windowEnd": "2026-09-09",
+  "issuesAcquired": 36,
+  "sourcePdfSha256Matched": 36,
+  "retrievedAt": "2026-12-21",
+  "rows": [
+    {
+      "bulletinDate": "2026-01-14",
+      "caseNumber": "43403",
+      "applicant": "Baya Con Baya Inc.",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-01-28",
+      "caseNumber": "43396",
+      "applicant": "Sayak USA Inc",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-01-28",
+      "caseNumber": "43419",
+      "applicant": "Spina’s Moving Services LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-02-04",
+      "caseNumber": "40244",
+      "applicant": "Piece of Cake Moving + Storage LLC",
+      "applicationType": "Extension"
+    },
+    {
+      "bulletinDate": "2026-02-18",
+      "caseNumber": "43442",
+      "applicant": "Hitman Moving LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-02-25",
+      "caseNumber": "43447",
+      "applicant": "CKS Motion Group, LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-03-04",
+      "caseNumber": "2939",
+      "applicant": "Dimon and Sons Transportation Corp.",
+      "applicationType": "Transfer of Authority"
+    },
+    {
+      "bulletinDate": "2026-03-18",
+      "caseNumber": "43464",
+      "applicant": "Richthemover LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-03-25",
+      "caseNumber": "43443",
+      "applicant": "The Moving Genie LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-03-25",
+      "caseNumber": "43472",
+      "applicant": "Voltoverse Movers LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-03-25",
+      "caseNumber": "43477",
+      "applicant": "Remove and Go, Inc.",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-03-25",
+      "caseNumber": "43480",
+      "applicant": "Hercules Moving Heroes Inc.",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-05-06",
+      "caseNumber": "43522",
+      "applicant": "Michel Cleaning Pros, LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-05-13",
+      "caseNumber": "43527",
+      "applicant": "Keepsake Moving and Storage, LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-05-13",
+      "caseNumber": "43536",
+      "applicant": "Lovely Moving and Storage LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-06-17",
+      "caseNumber": "43562",
+      "applicant": "Desmond Moving & Storage Solutions LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-06-24",
+      "caseNumber": "43569",
+      "applicant": "Marathon Relocation LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-07-01",
+      "caseNumber": "43527",
+      "applicant": "Keepsake Moving And Storage, LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-07-08",
+      "caseNumber": "43561",
+      "applicant": "Mini Mack Moves LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-07-15",
+      "caseNumber": "43594",
+      "applicant": "Moving Magic LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-07-22",
+      "caseNumber": "43611",
+      "applicant": "Esquire Moving LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-08-05",
+      "caseNumber": "43615",
+      "applicant": "Wrap-It Moving LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-08-05",
+      "caseNumber": "43621",
+      "applicant": "Lucifer Construction 518 LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-08-12",
+      "caseNumber": "43561",
+      "applicant": "Mini Mack Moves LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-08-26",
+      "caseNumber": "1921",
+      "applicant": "Day & Meyer, Murray & Young Corp.",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-09-09",
+      "caseNumber": "43222",
+      "applicant": "MoveInMovers LLC",
+      "applicationType": "New Service"
+    },
+    {
+      "bulletinDate": "2026-09-09",
+      "caseNumber": "43617",
+      "applicant": "GLOBAL TRANS VANLINES LLC",
+      "applicationType": "New Service"
+    }
+  ]
+}
