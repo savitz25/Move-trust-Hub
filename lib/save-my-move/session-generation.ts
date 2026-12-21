@@ -19,6 +19,9 @@ export type BoundDecision =
 export type ResearchDenyReason =
   | "LINK_MISSING"
   | "LINK_REVOKED"
+  | "LINK_AMBIGUOUS"
+  | "LINK_QUERY_FAILED"
+  | "LINK_UNREADABLE"
   | "SESSION_GENERATION_MISMATCH"
   | "SESSION_REVOKED_BEFORE_IAT";
 
@@ -34,8 +37,19 @@ export type ConsumerLinkState = {
   revokedBeforeAt: number | null;
 };
 
-/** A failed link read. Federated sessions fail closed. Native sessions do not. */
-export type LinkRead = ConsumerLinkState | null | "unreadable";
+/**
+ * null is a confirmed absent row, including an identity table that is not
+ * migrated yet. malformed, ambiguous, and query_failed are not that proof.
+ * Federated sessions are denied for every one of those. Native sessions are
+ * allowed only for a confirmed absence or a readable verified_ownership row
+ * or an active new_specialist_account row.
+ */
+export type LinkRead = ConsumerLinkState | null | "malformed" | "ambiguous" | "query_failed";
+
+export type IdentityLinkQuery = {
+  data: unknown;
+  error: { code?: string; message?: string } | null;
+};
 
 export function recordSessionGeneration(metadata: Record<string, unknown>, generation: number): Record<string, unknown> {
   if (!Number.isInteger(generation) || generation < 0) {
@@ -91,16 +105,95 @@ type SessionClaims = {
   generation: number | null;
 };
 
+function metadataRecord(appMetadata: unknown): Record<string, unknown> | "unreadable" {
+  if (appMetadata == null) return {};
+  if (typeof appMetadata === "string") {
+    try {
+      const parsed = JSON.parse(appMetadata) as unknown;
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) return parsed as Record<string, unknown>;
+    } catch {
+      return "unreadable";
+    }
+    return "unreadable";
+  }
+  if (typeof appMetadata !== "object" || Array.isArray(appMetadata)) return "unreadable";
+  return appMetadata as Record<string, unknown>;
+}
+
+/** Federated when the marker is true, any other non-false marker is present, or session_generation is present. Null and false stay native. */
+export function isFederatedMetadata(appMetadata: unknown): boolean {
+  const record = metadataRecord(appMetadata);
+  if (record === "unreadable") return true;
+  if (record.mth_federated === true) return true;
+  if (record.mth_federated != null && record.mth_federated !== false) return true;
+  return record.session_generation !== undefined && record.session_generation !== null;
+}
+
 function sessionClaims(appMetadata: unknown): SessionClaims {
-  const record = appMetadata && typeof appMetadata === "object" ? appMetadata as Record<string, unknown> : {};
+  const record = metadataRecord(appMetadata);
+  if (record === "unreadable") return { federated: true, generation: null };
   const raw = record.session_generation;
   const generation = typeof raw === "number" && Number.isInteger(raw) && raw >= 0
     ? raw
     : typeof raw === "string" && /^[0-9]+$/.test(raw)
       ? Number(raw)
       : null;
-  const federated = record.mth_federated === true || (raw !== undefined && raw !== null);
+  const federated = isFederatedMetadata(record);
   return { federated, generation: federated ? generation : null };
+}
+
+export function identityStoreMissing(error: { code?: string; message?: string } | null): boolean {
+  if (!error) return false;
+  const message = error.message ?? "";
+  return error.code === "42P01"
+    || error.code === "PGRST205"
+    || (/consumer_identity_links/i.test(message) && /does not exist|schema cache/i.test(message));
+}
+
+function generationValue(value: unknown): number | null {
+  if (typeof value === "number" && Number.isInteger(value) && value >= 0) return value;
+  if (typeof value === "string" && /^[0-9]+$/.test(value)) return Number(value);
+  return null;
+}
+
+function revokedBeforeValue(value: unknown): number | null | "malformed" {
+  if (value == null) return null;
+  const parsed = Math.floor(new Date(String(value)).getTime() / 1000);
+  return Number.isFinite(parsed) ? parsed : "malformed";
+}
+
+export function normalizeConsumerLink(row: unknown): ConsumerLinkState | "malformed" {
+  if (!row || typeof row !== "object" || Array.isArray(row)) return "malformed";
+  const record = row as Record<string, unknown>;
+  const method = record.method === "verified_ownership" || record.method === "new_specialist_account" ? record.method : null;
+  const generation = generationValue(record.session_generation);
+  const revokedBefore = revokedBeforeValue(record.revoked_before_at);
+  if (!method || generation == null || revokedBefore === "malformed") return "malformed";
+  return {
+    method,
+    revoked: record.revoked_at != null,
+    sessionGeneration: generation,
+    revokedBeforeAt: revokedBefore,
+  };
+}
+
+/** Classify one link query. This function does not open a connection. */
+export function classifyIdentityLinkRead(query: IdentityLinkQuery): LinkRead {
+  if (query.error?.code === "PGRST116") return "ambiguous";
+  if (query.error) return identityStoreMissing(query.error) ? null : "query_failed";
+  if (Array.isArray(query.data)) {
+    if (query.data.length === 0) return null;
+    if (query.data.length > 1) return "ambiguous";
+    return normalizeConsumerLink(query.data[0]);
+  }
+  if (query.data == null) return null;
+  return normalizeConsumerLink(query.data);
+}
+
+function denyStatus(link: Exclude<LinkRead, ConsumerLinkState | null>): ResearchDenyReason {
+  if (link === "ambiguous") return "LINK_AMBIGUOUS";
+  if (link === "query_failed") return "LINK_QUERY_FAILED";
+  return "LINK_UNREADABLE";
 }
 
 function allow(): ResearchDecision {
@@ -124,13 +217,16 @@ export function customerResearchDecisionFromLink(
   iat: number | null = null,
 ): ResearchDecision {
   const claims = sessionClaims(appMetadata);
+  if (typeof link === "string") {
+    return deny(denyStatus(link));
+  }
   if (!claims.federated) {
-    if (link === "unreadable" || link == null) return allow();
+    if (link == null) return allow();
     if (link.method === "verified_ownership") return allow();
     if (link.method === "new_specialist_account") return link.revoked ? deny("LINK_REVOKED") : allow();
-    return deny("LINK_MISSING");
+    return deny("LINK_UNREADABLE");
   }
-  if (link === "unreadable" || link == null) return deny("LINK_MISSING");
+  if (link == null) return deny("LINK_MISSING");
   if (link.revoked) return deny("LINK_REVOKED");
   if (claims.generation == null || claims.generation !== link.sessionGeneration) {
     return deny("SESSION_GENERATION_MISMATCH");

@@ -1,18 +1,17 @@
 /**
  * Local Move consumer for specialist identity assertions.
- * The public key is the synthetic fixture published by Ask.
+ * Callers that are allowed to verify pass the test-only public key.
+ * This module does not embed that key.
  * This module does not call generateLink and does not answer unless
  * MTH_SPECIALIST_IDENTITY_SYNTHETIC=local-test. VERCEL_ENV=production is refused.
  * Production keys are not read. Email never selects an account.
  * Move consumer_identity_links is the only link table. This process is the
  * in-memory stand-in until that draft is applied.
  * A new specialist is a Move user uuid created before the link. new:{central}
- * is not a move_user_id. The public fixture is selected only after the
- * local-test gate. A missing key does not verify.
+ * is not a move_user_id. A missing verification key does not verify.
  */
 import { createHash, createPublicKey, randomUUID, verify } from "node:crypto";
 
-export const SYNTHETIC_TEST_PUBLIC_SPKI = "MCowBQYDK2VwAyEAgYvu85jq2iujgcFS74cJMfK3WQlmY4GTrD5YYJXNiQI=";
 export const SYNTHETIC_MOVE_AUDIENCE = "https://synthetic.movetrusthub.test";
 /** Bound for a Move access JWT. A short lifetime is not revocation. */
 export const MOVE_ACCESS_JWT_MAX_SECONDS = 600;
@@ -113,9 +112,13 @@ export function specialistSession(sessionId: string, now: number) {
   return { ok: true as const, session };
 }
 
-export function postSpecialistConsume(input: unknown, env: Record<string, string | undefined>): EndpointResult {
+export function postSpecialistConsume(
+  input: unknown,
+  env: Record<string, string | undefined>,
+  publicSpki?: string | null,
+): EndpointResult {
   if (!syntheticIdentityRuntimeAllowed(env)) return disabled();
-  const verified = verifyIncoming(input, "move.workspace:continue", localVerificationKey(env));
+  const verified = verifyIncoming(input, "move.workspace:continue", publicSpki ?? null);
   if (!verified.ok) return { status: verified.status, body: { ok: false, reason: verified.reason } };
   const { claims, now } = verified;
   if (consumedJti.has(claims.jti)) return { status: 403, body: { ok: false, reason: "replayed" } };
@@ -197,9 +200,13 @@ export function postSpecialistConsume(input: unknown, env: Record<string, string
   };
 }
 
-export function postSpecialistSessionRevoke(input: unknown, env: Record<string, string | undefined>): EndpointResult {
+export function postSpecialistSessionRevoke(
+  input: unknown,
+  env: Record<string, string | undefined>,
+  publicSpki?: string | null,
+): EndpointResult {
   if (!syntheticIdentityRuntimeAllowed(env)) return disabled();
-  const verified = verifyIncoming(input, "move.session:revoke", localVerificationKey(env));
+  const verified = verifyIncoming(input, "move.session:revoke", publicSpki ?? null);
   if (!verified.ok) return { status: verified.status, body: { ok: false, reason: verified.reason } };
   const { claims } = verified;
   if (consumedJti.has(claims.jti)) return { status: 403, body: { ok: false, reason: "replayed" } };
@@ -264,11 +271,6 @@ function parseClaims(body: string): Claims | null {
   } catch {
     return null;
   }
-}
-
-function localVerificationKey(env: Record<string, string | undefined>): string | null {
-  if (!syntheticIdentityRuntimeAllowed(env)) return null;
-  return SYNTHETIC_TEST_PUBLIC_SPKI;
 }
 
 function provisionMoveUserThenLink(centralSubject: string): string | null {

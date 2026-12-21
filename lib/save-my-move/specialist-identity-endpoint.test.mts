@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import { createHash, createPrivateKey, sign } from "node:crypto";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 
+import { SYNTHETIC_TEST_PRIVATE_PKCS8, SYNTHETIC_TEST_PUBLIC_SPKI } from "./specialist-identity-test-only-key.ts";
 import {
   MOVE_ACCESS_JWT_MAX_SECONDS,
   postSpecialistConsume,
@@ -12,8 +14,17 @@ import {
   specialistSession,
 } from "./specialist-identity-endpoint.ts";
 
-const PRIVATE = "MC4CAQAwBQYDK2VwBCIEIKKgizt8imbOhjFXt9rg7IAvTYnhH++cGoaUt3pe6kng";
+const PRIVATE = SYNTHETIC_TEST_PRIVATE_PKCS8;
+const PUBLIC = SYNTHETIC_TEST_PUBLIC_SPKI;
 const ENV = { MTH_SPECIALIST_IDENTITY_SYNTHETIC: "local-test" };
+
+function consume(input: unknown, env: Record<string, string | undefined> = ENV) {
+  return postSpecialistConsume(input, env, PUBLIC);
+}
+
+function revokeWithKey(input: unknown, env: Record<string, string | undefined> = ENV) {
+  return postSpecialistSessionRevoke(input, env, PUBLIC);
+}
 const NOW = 1_700_000_000_000;
 const COOKIE = "cookie-value";
 
@@ -43,15 +54,36 @@ function signed(overrides: Record<string, unknown> = {}) {
   return { assertion: body, signature: sign(null, Buffer.from(body), key).toString("base64"), nonceCookie: COOKIE, now: NOW };
 }
 
+test("a missing verification key does not accept the synthetic signature", () => {
+  resetSyntheticMoveIdentity();
+  const refused = postSpecialistConsume(signed(), ENV);
+  assert.equal(refused.status, 403);
+  assert.equal(refused.body.reason, "signature_rejected");
+  const revoked = postSpecialistSessionRevoke(signed({ purpose: "move.session:revoke" }), ENV);
+  assert.equal(revoked.status, 403);
+  assert.equal(revoked.body.reason, "signature_rejected");
+});
+
+test("production identity modules do not embed the synthetic key material", () => {
+  const endpoint = readFileSync(new URL("./specialist-identity-endpoint.ts", import.meta.url), "utf8");
+  const consumeRoute = readFileSync(new URL("../../app/api/specialist-identity/consume/route.ts", import.meta.url), "utf8");
+  const revokeRoute = readFileSync(new URL("../../app/api/specialist-identity/revoke/route.ts", import.meta.url), "utf8");
+  for (const source of [endpoint, consumeRoute, revokeRoute]) {
+    assert.equal(source.includes(SYNTHETIC_TEST_PRIVATE_PKCS8), false);
+    assert.equal(source.includes(SYNTHETIC_TEST_PUBLIC_SPKI), false);
+    assert.equal(source.includes("specialist-identity-test-only-key"), false);
+  }
+});
+
 test("a verified new customer is created, a collision is not linked, and an unverified email is refused", () => {
   resetSyntheticMoveIdentity();
   assert.equal(selectExistingByEmail().reason, "email_lookup_refused");
   assert.equal(selectExistingByEmail().selectedSpecialistSubject, null);
-  const unverified = postSpecialistConsume(signed({ jti: "jti-unverified", email: "same@example.com", emailVerified: false }), ENV);
+  const unverified = consume(signed({ jti: "jti-unverified", email: "same@example.com", emailVerified: false }), ENV);
   assert.equal(unverified.status, 403);
   assert.equal(unverified.body.reason, "email_unverified");
-  assert.equal(postSpecialistConsume(signed({ jti: "jti-unverified", email: "same@example.com", emailVerified: true }), ENV).body.reason, "replayed");
-  const collision = postSpecialistConsume({
+  assert.equal(consume(signed({ jti: "jti-unverified", email: "same@example.com", emailVerified: true }), ENV).body.reason, "replayed");
+  const collision = consume({
     ...signed({ jti: "jti-collision", email: "same@example.com", emailVerified: true }),
     existingSpecialistSubjectForEmail: "move-existing",
   }, ENV);
@@ -61,7 +93,7 @@ test("a verified new customer is created, a collision is not linked, and an unve
   assert.equal(collision.body.specialistSubject, null);
   assert.equal(collision.body.registrationRequired, false);
   assert.equal(collision.body.specialistLoginRequired, true);
-  const opened = postSpecialistConsume(signed({ jti: "jti-new", email: "same@example.com", emailVerified: true }), ENV);
+  const opened = consume(signed({ jti: "jti-new", email: "same@example.com", emailVerified: true }), ENV);
   assert.equal(opened.status, 200);
   assert.match(String(opened.body.specialistSubject), /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i);
   assert.equal(opened.body.provisionOrder, "user_then_link");
@@ -74,13 +106,13 @@ test("a verified new customer is created, a collision is not linked, and an unve
   assert.equal(opened.body.appMetadata && (opened.body.appMetadata as { session_generation: number }).session_generation, 0);
   const accessWindow = Number(opened.body.moveAccessExpiresAt) - NOW;
   assert.ok(accessWindow <= MOVE_ACCESS_JWT_MAX_SECONDS * 1000);
-  assert.equal(postSpecialistConsume(signed({ jti: "jti-new", email: "same@example.com", emailVerified: true }), ENV).body.reason, "replayed");
-  assert.equal(postSpecialistConsume(signed({ jti: "jti-prod", email: "same@example.com", emailVerified: true }), { VERCEL_ENV: "production", MTH_SPECIALIST_IDENTITY_SYNTHETIC: "local-test" }).status, 404);
+  assert.equal(consume(signed({ jti: "jti-new", email: "same@example.com", emailVerified: true }), ENV).body.reason, "replayed");
+  assert.equal(consume(signed({ jti: "jti-prod", email: "same@example.com", emailVerified: true }), { VERCEL_ENV: "production", MTH_SPECIALIST_IDENTITY_SYNTHETIC: "local-test" }).status, 404);
 });
 
 test("central sign-out refuses the next session before the signed pass expires", () => {
   resetSyntheticMoveIdentity();
-  const opened = postSpecialistConsume(signed({ jti: "jti-open", email: "new@example.com", emailVerified: true }), ENV);
+  const opened = consume(signed({ jti: "jti-open", email: "new@example.com", emailVerified: true }), ENV);
   assert.equal(opened.status, 200);
   const sessionId = String(opened.body.sessionId);
   assert.equal(specialistSession(sessionId, NOW + 2_000).ok, true);
@@ -91,13 +123,13 @@ test("central sign-out refuses the next session before the signed pass expires",
     exp: NOW + 60_000,
     centralExp: NOW + 60_000,
   });
-  assert.equal(postSpecialistSessionRevoke({ ...revoke, now: NOW + 2_000 }, ENV).status, 200);
+  assert.equal(revokeWithKey({ ...revoke, now: NOW + 2_000 }, ENV).status, 200);
   assert.deepEqual(specialistSession(sessionId, NOW + 2_000), { ok: false, reason: "revoked" });
   assert.ok(NOW + 60 * 60 * 1000 > NOW + 2_000);
-  const again = postSpecialistConsume(signed({ jti: "jti-next", email: "new@example.com", emailVerified: true }), ENV);
+  const again = consume(signed({ jti: "jti-next", email: "new@example.com", emailVerified: true }), ENV);
   assert.equal(again.status, 403);
   assert.equal(again.body.reason, "signed_out");
-  const fresh = postSpecialistConsume({
+  const fresh = consume({
     ...signed({ jti: "jti-fresh", email: "new@example.com", emailVerified: true }),
     freshCentralSignIn: true,
   }, ENV);
@@ -111,7 +143,7 @@ test("central sign-out refuses the next session before the signed pass expires",
 test("unlink blocks a later session and a verified link is not replaced by email", () => {
   resetSyntheticMoveIdentity();
   rememberVerifiedLink("central-b", "move-b");
-  const opened = postSpecialistConsume({
+  const opened = consume({
     ...signed({ sub: "central-b", jti: "jti-b", email: "same@example.com", emailVerified: true }),
     existingSpecialistSubjectForEmail: "move-other",
   }, ENV);
@@ -125,8 +157,8 @@ test("unlink blocks a later session and a verified link is not replaced by email
     exp: NOW + 60_000,
     centralExp: NOW + 60_000,
   });
-  postSpecialistSessionRevoke(unlink, ENV);
-  const blocked = postSpecialistConsume({
+  revokeWithKey(unlink, ENV);
+  const blocked = consume({
     ...signed({ sub: "central-b", jti: "jti-after", email: "same@example.com", emailVerified: true }),
     freshCentralSignIn: true,
     existingSpecialistSubjectForEmail: "move-other",

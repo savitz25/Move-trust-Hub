@@ -39,6 +39,12 @@ import {
   upsertLocalWithCloudId,
   type MovePlanRecord,
 } from '@/lib/my-move-plan/plan-library';
+import {
+  archiveDevicePlanAfterAccount,
+  deleteDevicePlanAfterAccount,
+  renameDevicePlanAfterAccount,
+  saveDevicePlanAfterAccount,
+} from '@/lib/my-move-plan/account-write-order';
 import { localPlansToInsert } from '@/lib/my-move-plan/plan-sync';
 import { loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { planWorkspaceHref } from '@/lib/my-move-plan/return-path';
@@ -181,30 +187,35 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
 
   async function handleDelete(id: string, cloudId?: string | null) {
     if (!window.confirm('Delete this move plan permanently?')) return;
-    if (cloudId && user) {
-      const res = await deleteCloudMovePlanAction(cloudId);
-      if (!res.success) {
-        toast.error('The account did not delete this plan. It is still on this device.');
-        setMenuId(null);
-        return;
-      }
+    const outcome = await deleteDevicePlanAfterAccount({
+      cloudId,
+      signedIn: Boolean(user),
+      deleteAccount: deleteCloudMovePlanAction,
+      deleteDevice: () => deleteLocalPlan(id),
+    });
+    if (outcome === 'kept') {
+      toast.error('The account did not delete this plan. It is still on this device.');
+      setMenuId(null);
+      return;
     }
-    deleteLocalPlan(id);
     refresh();
     toast.success('Plan deleted');
     setMenuId(null);
   }
 
   async function handleArchive(id: string, archived: boolean, cloudId?: string | null) {
-    if (cloudId && user) {
-      const res = await archiveCloudMovePlanAction(cloudId, archived);
-      if (!res.success) {
-        toast.error('The account did not change this plan. This device copy is unchanged.');
-        setMenuId(null);
-        return;
-      }
+    const outcome = await archiveDevicePlanAfterAccount({
+      cloudId,
+      signedIn: Boolean(user),
+      archived,
+      archiveAccount: archiveCloudMovePlanAction,
+      archiveDevice: () => archiveLocalPlan(id, archived),
+    });
+    if (outcome === 'kept') {
+      toast.error('The account did not change this plan. This device copy is unchanged.');
+      setMenuId(null);
+      return;
     }
-    archiveLocalPlan(id, archived);
     refresh();
     toast.success(archived ? 'Plan archived' : 'Plan restored');
     setMenuId(null);
@@ -215,26 +226,23 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
     const next = window.prompt('Rename plan', current?.name ?? '');
     const name = next?.trim();
     if (!name || !current) return;
-    if (user) {
-      const res = await upsertCloudMovePlanAction({
-        cloudId: cloudId ?? current.cloudId,
-        name,
-        plan: current.plan,
-        archived: current.archived,
-      });
-      if (!res.success) {
-        toast.error('The account did not rename this plan. This device name is unchanged.');
-        setMenuId(null);
-        return;
-      }
-      renameLocalPlan(id, name);
-      if (res.cloudId) upsertLocalWithCloudId(id, res.cloudId);
-      refresh();
-      toast.success('Plan renamed');
+    const outcome = await renameDevicePlanAfterAccount({
+      cloudId: cloudId ?? current.cloudId,
+      signedIn: Boolean(user),
+      name,
+      plan: current.plan,
+      archived: current.archived,
+      renameAccount: (payload) => upsertCloudMovePlanAction(payload),
+      renameDevice: (nextCloudId) => {
+        renameLocalPlan(id, name);
+        if (nextCloudId) upsertLocalWithCloudId(id, nextCloudId);
+      },
+    });
+    if (outcome === 'kept') {
+      toast.error('The account did not rename this plan. This device name is unchanged.');
       setMenuId(null);
       return;
     }
-    renameLocalPlan(id, name);
     refresh();
     toast.success('Plan renamed');
     setMenuId(null);
@@ -255,22 +263,28 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
     const activeId = getActivePlanId();
     const existing = activeId ? getLocalPlan(activeId) : null;
     startTransition(async () => {
-      const res = await upsertCloudMovePlanAction({
-        cloudId: existing?.cloudId,
-        name: existing?.name?.trim() || buildPlanName(session),
-        plan: session,
-        archived: existing?.archived ?? false,
+      const outcome = await saveDevicePlanAfterAccount({
+        saveAccount: () => upsertCloudMovePlanAction({
+          cloudId: existing?.cloudId,
+          name: existing?.name?.trim() || buildPlanName(session),
+          plan: session,
+          archived: existing?.archived ?? false,
+        }),
+        writeDevice: (cloudId) => {
+          const rec = snapshotSessionPlanToLibrary();
+          if (!rec) return false;
+          upsertLocalWithCloudId(rec.id, cloudId);
+          return true;
+        },
       });
-      if (!res.success || !res.cloudId) {
+      if (outcome === 'kept') {
         toast.error('The account did not save this plan. This device copy is unchanged.');
         return;
       }
-      const rec = snapshotSessionPlanToLibrary();
-      if (!rec) {
+      if (outcome === 'account_only') {
         toast.error('The account saved this plan. This device copy was not updated.');
         return;
       }
-      upsertLocalWithCloudId(rec.id, res.cloudId);
       toast.success('Plan saved to your account');
       refresh();
     });

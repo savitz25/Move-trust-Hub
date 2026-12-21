@@ -3,6 +3,7 @@ import test from "node:test";
 
 import {
   MOVE_ACCESS_JWT_MAX_SECONDS,
+  classifyIdentityLinkRead,
   customerResearchDecision,
   customerResearchDecisionFromLink,
   planVerifiedOwnershipUnlink,
@@ -53,9 +54,45 @@ test("native Move sign-in is allowed with no link and after verified unlink", ()
     { ok: true, reason: "ALLOW" },
   );
   assert.deepEqual(
-    customerResearchDecisionFromLink({ provider: "email" }, "unreadable"),
+    customerResearchDecisionFromLink({ provider: "email", mth_federated: null, session_generation: null }, null),
     { ok: true, reason: "ALLOW" },
   );
+});
+
+test("an unreadable, ambiguous, or failed link read is denied for native and federated sessions", () => {
+  for (const link of ["malformed", "ambiguous", "query_failed"] as const) {
+    assert.equal(customerResearchDecisionFromLink({ provider: "email" }, link).ok, false, link);
+    assert.equal(customerResearchDecisionFromLink({ mth_federated: true, session_generation: 2 }, link).ok, false, link);
+  }
+  assert.deepEqual(customerResearchDecisionFromLink({ provider: "email" }, "ambiguous"), { ok: false, reason: "LINK_AMBIGUOUS" });
+  assert.deepEqual(customerResearchDecisionFromLink({ mth_federated: true, session_generation: 2 }, "query_failed"), { ok: false, reason: "LINK_QUERY_FAILED" });
+  assert.deepEqual(customerResearchDecisionFromLink({ mth_federated: "true" }, null), { ok: false, reason: "LINK_MISSING" });
+  assert.deepEqual(customerResearchDecisionFromLink("not-json", null), { ok: false, reason: "LINK_MISSING" });
+  assert.deepEqual(
+    customerResearchDecisionFromLink({ mth_federated: true, session_generation: 2 }, null),
+    { ok: false, reason: "LINK_MISSING" },
+  );
+});
+
+test("link query classification fails closed without a database connection", () => {
+  const row = {
+    method: "verified_ownership",
+    revoked_at: "2026-12-20T00:00:00.000Z",
+    session_generation: 2,
+    revoked_before_at: "2026-12-20T00:00:00.000Z",
+  };
+  assert.equal(classifyIdentityLinkRead({ data: null, error: null }), null);
+  assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "42P01", message: "consumer_identity_links does not exist" } }), null);
+  assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "PGRST205", message: "schema cache" } }), null);
+  assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "PGRST116", message: "multiple rows" } }), "ambiguous");
+  assert.equal(classifyIdentityLinkRead({ data: [row, row], error: null }), "ambiguous");
+  assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "57014", message: "canceling statement" } }), "query_failed");
+  assert.equal(classifyIdentityLinkRead({ data: { method: "email_match", session_generation: 1 }, error: null }), "malformed");
+  assert.equal(classifyIdentityLinkRead({ data: { ...row, revoked_before_at: "not-a-time" }, error: null }), "malformed");
+  const readable = classifyIdentityLinkRead({ data: row, error: null });
+  assert.equal(typeof readable, "object");
+  assert.equal(customerResearchDecisionFromLink({ provider: "email" }, readable).ok, true);
+  assert.equal(customerResearchDecisionFromLink({ mth_federated: true, session_generation: 2 }, readable).ok, false);
 });
 
 test("a federated claim without a matching active link is denied", () => {
@@ -68,8 +105,8 @@ test("a federated claim without a matching active link is denied", () => {
     { ok: false, reason: "LINK_MISSING" },
   );
   assert.deepEqual(
-    customerResearchDecisionFromLink({ mth_federated: true, session_generation: 2 }, "unreadable"),
-    { ok: false, reason: "LINK_MISSING" },
+    customerResearchDecisionFromLink({ mth_federated: true, session_generation: 2 }, "malformed"),
+    { ok: false, reason: "LINK_UNREADABLE" },
   );
   assert.deepEqual(
     customerResearchDecisionFromLink({ mth_federated: true, session_generation: 2 }, { ...activeVerified, revoked: true }, 1_800),
