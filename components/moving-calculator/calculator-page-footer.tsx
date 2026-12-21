@@ -36,6 +36,12 @@ function CalculatorPageFooterInner() {
         </p>
         <ul className="list-disc pl-5 space-y-1.5">
           <li>
+            <Link href="/auto-transport" className="text-primary font-medium hover:underline">
+              Auto Transport Calculator
+            </Link>{' '}
+            — estimate open or enclosed car shipping by ZIP
+          </li>
+          <li>
             <Link href="/companies" className="text-primary font-medium hover:underline">
               Browse the FMCSA mover directory
             </Link>{' '}

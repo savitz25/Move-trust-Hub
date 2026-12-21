@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { HomeIntelEvents } from '@/components/home/home-intel-events';
+import { HomeCalculatorsBand } from '@/components/home/home-calculators-band';
 import { HomeIntelHero } from '@/components/home/home-intel-hero';
 import { HomePlanSection } from '@/components/home/home-plan-section';
 import { HomePlaybook } from '@/components/home/home-playbook';
@@ -32,6 +33,7 @@ export async function HomePage({
       <HomeIntelHero
         profileCount={payload.metrics.find((m) => m.id === 'dir_publishable_profiles')?.value ?? null}
       />
+      <HomeCalculatorsBand />
       <MoveEvidenceShowcase />
       <MoveNationalIntelligence payload={payload} />
 

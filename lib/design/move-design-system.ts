@@ -48,7 +48,7 @@ export const MOVE_HEADER_NAV = [
 ] as const;
 
 export const MOVE_HEADER_CTA = {
-  label: 'Calculator',
+  label: 'Moving Calculator',
   href: '/moving-calculator',
 } as const;
 
@@ -121,6 +121,7 @@ export const MOVE_FOOTER_COLUMNS = [
     title: 'Tools & Trust',
     links: [
       { href: '/moving-calculator', label: 'Moving Calculator' },
+      { href: '/auto-transport', label: 'Auto Transport Calculator' },
       { href: '/verify-dot', label: 'Verify DOT' },
       { href: '/about/how-we-score-movers', label: 'Research methodology' },
       { href: '/resources', label: 'Guides' },

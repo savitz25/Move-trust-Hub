@@ -123,6 +123,7 @@ export const HUBS: Record<HubId, HubConfig> = {
         title: 'TOOLS & TRUST',
         links: [
           { href: '/moving-calculator', label: 'Moving Calculator' },
+          { href: '/auto-transport', label: 'Auto Transport Calculator' },
           { href: '/verify-dot', label: 'Verify DOT' },
           { href: '/about/how-we-score-movers', label: 'Research methodology' },
           { href: '/resources', label: 'Guides' },

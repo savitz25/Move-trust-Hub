@@ -32,6 +32,31 @@ export const BY_STATE_QUICK_LINKS = [
 
 export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
   {
+    id: 'calculators',
+    label: 'Calculators',
+    href: '/moving-calculator',
+    panelWidth: 'sm',
+    columns: [
+      {
+        title: 'Free planning tools',
+        links: [
+          {
+            label: 'Moving Calculator',
+            href: '/moving-calculator',
+            description: 'Room-by-room inventory, cubic feet, weight, and truck size.',
+          },
+          {
+            label: 'Auto Transport Calculator',
+            href: '/auto-transport',
+            description: 'Open or enclosed car shipping estimate by ZIP code.',
+          },
+        ],
+      },
+    ],
+    cta: { label: 'Open moving calculator →', href: '/moving-calculator' },
+    note: 'Planning estimates only — not quotes, rankings, or a lead form.',
+  },
+  {
     id: 'find-movers',
     label: 'Find Movers',
     href: '/companies',

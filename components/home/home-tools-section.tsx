@@ -3,14 +3,19 @@ import { Card } from '@/components/ui/card';
 
 const TOOLS = [
   {
+    href: '/moving-calculator',
+    title: 'Moving Calculator',
+    body: 'Build a room-by-room inventory and estimate cubic feet, weight, and truck size.',
+  },
+  {
+    href: '/auto-transport',
+    title: 'Auto Transport Calculator',
+    body: 'Estimate open or enclosed car shipping by pickup and delivery ZIP.',
+  },
+  {
     href: '/verify-dot',
     title: 'Verify a USDOT number',
     body: 'Look up USDOT or MC and open the official FMCSA SAFER record.',
-  },
-  {
-    href: '/moving-calculator',
-    title: 'Moving calculator',
-    body: 'Build a room-by-room inventory and estimate cubic feet and truck size.',
   },
   {
     href: '/compare',

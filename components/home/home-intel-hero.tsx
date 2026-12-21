@@ -39,6 +39,18 @@ export function HomeIntelHero({ profileCount = null }: { profileCount?: number |
 
         <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
           <a
+            href="/moving-calculator"
+            className="move-cta inline-flex h-11 min-w-[12rem] items-center justify-center rounded-xl px-5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          >
+            Moving Calculator
+          </a>
+          <a
+            href="/auto-transport"
+            className="inline-flex h-11 items-center justify-center rounded-xl border border-border bg-white px-5 text-sm font-semibold text-[#0A2540] hover:border-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          >
+            Auto Transport Calculator
+          </a>
+          <a
             href="#moving-intelligence"
             className="move-cta inline-flex h-11 min-w-[12rem] items-center justify-center rounded-xl px-5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
             data-intel-event="move_intel_explore"

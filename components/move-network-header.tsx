@@ -9,7 +9,6 @@ import { MoveMegaMenu } from '@/components/nav/move-mega-menu';
 import { useMyTrustHubHref } from '@/components/my-trusthub/my-trusthub-origin';
 import { MyMoveNavLink } from '@/components/save-my-move/my-move-nav-link';
 import { SwitchHubMenu } from '@/components/switch-hub-menu';
-import { MOVE_HEADER_CTA } from '@/lib/design/move-design-system';
 import { MOVE_MEGA_NAV } from '@/lib/nav/move-mega-menu-config';
 
 /**
@@ -95,11 +94,21 @@ export function MoveNetworkHeader() {
             const active =
               pathname === item.href ||
               pathname.startsWith(`${item.href}/`) ||
+              (item.id === 'calculators' &&
+                (pathname.startsWith('/moving-calculator') ||
+                  pathname.startsWith('/auto-transport'))) ||
               (item.id === 'by-state' && pathname.startsWith('/local-movers')) ||
-              (item.id === 'find-movers' &&
-                (pathname.startsWith('/companies') || pathname.startsWith('/auto-transport')));
+              (item.id === 'find-movers' && pathname.startsWith('/companies'));
             return <MoveMegaMenu key={item.id} item={item} active={active} />;
           })}
+          <Link
+            prefetch={false}
+            href="/auto-transport"
+            className="th-btn-secondary !h-11 !px-3 !text-sm whitespace-nowrap"
+            aria-current={pathname.startsWith('/auto-transport') ? 'page' : undefined}
+          >
+            Auto Transport
+          </Link>
         </nav>
 
         <div className="th-header-actions">
@@ -141,7 +150,23 @@ export function MoveNetworkHeader() {
             aria-label="Move Trust Hub menu"
           >
             <nav aria-label="Mobile" className="flex flex-col">
-              {MOVE_MEGA_NAV.map((item) => (
+              <Link
+                prefetch={false}
+                href="/moving-calculator"
+                className="th-drawer-link"
+                onClick={() => setOpen(false)}
+              >
+                Moving Calculator
+              </Link>
+              <Link
+                prefetch={false}
+                href="/auto-transport"
+                className="th-drawer-link"
+                onClick={() => setOpen(false)}
+              >
+                Auto Transport Calculator
+              </Link>
+              {MOVE_MEGA_NAV.filter((item) => item.id !== 'calculators').map((item) => (
                 <Link
                   key={item.href}
                   prefetch={false}
@@ -152,14 +177,7 @@ export function MoveNetworkHeader() {
                   {item.label}
                 </Link>
               ))}
-              <Link
-                prefetch={false}
-                href={MOVE_HEADER_CTA.href}
-                className="th-drawer-link"
-                onClick={() => setOpen(false)}
-              >
-                {MOVE_HEADER_CTA.label}
-              </Link>
+
               <MoveCanonicalAccountEntry variant="drawer" onNavigate={() => setOpen(false)} />
               <Link prefetch={false} href="/my-move" className="th-drawer-link" onClick={() => setOpen(false)}>
                 My Move

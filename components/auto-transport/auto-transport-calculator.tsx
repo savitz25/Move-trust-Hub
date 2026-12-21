@@ -106,7 +106,12 @@ export function AutoTransportCalculator() {
             </h1>
             <p className="text-muted-foreground max-w-2xl mx-auto leading-relaxed">
               Enter your pickup and delivery ZIP codes to estimate open or enclosed car shipping
-              costs, then request quotes from vetted carriers.
+              costs. Estimates are for research only — not a booking or a lead form.
+            </p>
+            <p className="mt-3 text-sm">
+              <Link href="/moving-calculator" className="font-semibold text-primary hover:underline">
+                Moving a household too? Open the moving calculator
+              </Link>
             </p>
           </div>
 
