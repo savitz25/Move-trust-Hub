@@ -7,7 +7,9 @@ import { STATEWIDE_ROUTES } from '@/lib/seo/statewide-routes';
 const number = new Intl.NumberFormat('en-US');
 
 function MeasureTrace({ measure }: { measure: MoveHomepageMeasure }) {
-  return <details className="mt-3 text-xs text-muted-foreground">
+  return <div className="mt-4">
+    <Link prefetch={false} href={measure.destination} data-intel-event="move_intel_view_now" className="move-cta inline-flex h-10 min-w-[7.5rem] items-center justify-center rounded-xl px-4 text-sm font-semibold text-white">View now</Link>
+    <details className="mt-3 text-xs text-muted-foreground">
     <summary className="inline-flex min-h-10 cursor-pointer items-center font-semibold text-primary hover:underline" data-intel-event="move_intel_trace_number">Trace this measure</summary>
     <dl className="grid gap-2 rounded-xl border border-border bg-muted/30 p-3 sm:grid-cols-2">
       <div><dt className="font-semibold text-foreground">What it counts</dt><dd>{measure.trace.counts}</dd></div>
@@ -22,8 +24,8 @@ function MeasureTrace({ measure }: { measure: MoveHomepageMeasure }) {
       <div><dt className="font-semibold text-foreground">Publication context</dt><dd>{measure.publicationStatus.replaceAll('_', ' ')}</dd></div>
       <div><dt className="font-semibold text-foreground">Accepted artifact</dt><dd>{measure.acceptedArtifact}</dd></div>
     </dl>
-    <Link href={measure.destination} className="mt-2 inline-flex font-semibold text-primary hover:underline">Open related research →</Link>
-  </details>;
+    </details>
+  </div>;
 }
 
 export function MoveEvidenceShowcase() {
@@ -48,12 +50,12 @@ export function MoveEvidenceShowcase() {
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-orange-300">Official evidence · separate grains</p>
       <h2 id="moat-heading" className="mt-2 max-w-4xl text-3xl font-semibold tracking-tight sm:text-4xl">A mover directory is only the first layer.</h2>
       <p className="mt-4 max-w-3xl text-sm leading-relaxed text-slate-200 sm:text-base">MoveTrustHub connects federal mover identity with authority, operating role, state household-goods systems, regulatory evidence, and consumer rules. Incompatible evidence families are never added together.</p>
-      <ul className="mt-7 grid gap-px overflow-hidden rounded-2xl border border-white/15 bg-white/15 sm:grid-cols-2 lg:grid-cols-4">{highlights.map((m) => <li key={m.key} className="bg-[#0A2540] p-5"><p className="break-words text-3xl font-semibold tabular-nums">{m.value === null ? 'Unknown' : number.format(m.value)}</p><p className="mt-1 text-sm font-medium text-slate-100">{m.label}</p><p className="mt-2 text-xs leading-relaxed text-slate-300">{m.description}</p></li>)}</ul>
+      <ul className="mt-7 grid gap-px overflow-hidden rounded-2xl border border-white/15 bg-white/15 sm:grid-cols-2 lg:grid-cols-4">{highlights.map((m) => <li key={m.key} className="bg-[#0A2540] p-5"><p className="break-words text-3xl font-semibold tabular-nums">{m.value === null ? 'Unknown' : number.format(m.value)}</p><p className="mt-1 text-sm font-medium text-slate-100">{m.label}</p><p className="mt-2 text-xs leading-relaxed text-slate-300">{m.description}</p><Link prefetch={false} href={m.destination} data-intel-event="move_intel_view_now" className="move-cta mt-4 inline-flex h-9 items-center justify-center rounded-xl px-3 text-sm font-semibold text-white">View now</Link></li>)}</ul>
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
         <div className="w-full">
           <p className="text-sm font-semibold text-white">Featured state authority</p>
           <p className="mt-1 max-w-3xl text-xs leading-relaxed text-slate-300">Chosen for published household-goods roster depth. These counts are not unique companies and are not added to the directory above. States without an acquired roster stay in the full list and are not shown as zero.</p>
-          <ul className="mt-3 grid gap-3 sm:grid-cols-2">{featuredStates.map((measure) => <li key={measure.key} className="rounded-2xl border border-white/15 bg-white/5 p-4"><p className="text-2xl font-semibold tabular-nums">{number.format(measure.value ?? 0)}</p><p className="mt-1 text-sm font-medium text-slate-100">{measure.label}</p><p className="mt-1 text-xs text-slate-300">{measure.grain.replaceAll('_', ' ')}</p>{(measure.sourceAsOf || measure.snapshotAsOf) ? <p className="mt-1 text-xs text-slate-300">{measure.sourceAsOf ? 'Source as of' : 'Snapshot'} {(measure.sourceAsOf ?? measure.snapshotAsOf ?? '').slice(0, 10)}</p> : null}<p className="mt-1 text-xs text-slate-300">Does not count: {measure.trace.doesNotCount}</p><Link href={measure.destination} data-intel-event="move_intel_state_click" className="mt-3 inline-flex min-h-9 items-center text-sm font-semibold text-orange-300 no-underline hover:underline">Review the published evidence</Link></li>)}</ul>
+          <ul className="mt-3 grid gap-3 sm:grid-cols-2">{featuredStates.map((measure) => <li key={measure.key} className="rounded-2xl border border-white/15 bg-white/5 p-4"><p className="text-2xl font-semibold tabular-nums">{number.format(measure.value ?? 0)}</p><p className="mt-1 text-sm font-medium text-slate-100">{measure.label}</p><p className="mt-1 text-xs text-slate-300">{measure.grain.replaceAll('_', ' ')}</p>{(measure.sourceAsOf || measure.snapshotAsOf) ? <p className="mt-1 text-xs text-slate-300">{measure.sourceAsOf ? 'Source as of' : 'Snapshot'} {(measure.sourceAsOf ?? measure.snapshotAsOf ?? '').slice(0, 10)}</p> : null}<p className="mt-1 text-xs text-slate-300">Does not count: {measure.trace.doesNotCount}</p><Link href={measure.destination} data-intel-event="move_intel_view_now" className="move-cta mt-3 inline-flex h-9 items-center justify-center rounded-xl px-3 text-sm font-semibold text-white">View now</Link><Link href={measure.destination} data-intel-event="move_intel_state_click" className="mt-2 inline-flex min-h-9 items-center text-sm font-semibold text-orange-300 no-underline hover:underline">Review the published evidence</Link></li>)}</ul>
         </div>
         <a href="#state-intelligence" className="inline-flex min-h-10 items-center font-semibold text-orange-300 hover:underline">Explore the {MOVE_HOMEPAGE_STATE_CARDS.length} intelligence profiles →</a>
         <Link href="/states" className="inline-flex min-h-10 items-center font-semibold text-orange-300 hover:underline">Browse all {STATEWIDE_ROUTES.length} published state research destinations →</Link>
