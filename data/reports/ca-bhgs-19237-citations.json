@@ -1,0 +1,1195 @@
+﻿{
+    "version":  "ca-bhgs-19237-acquired-rows-v1",
+    "source":  "California Department of Consumer Affairs, Bureau of Household Goods and Services enforcement lookup",
+    "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+    "rows":  [
+                 {
+                     "id":  "BHGS-19237-003",
+                     "name":  "ALL AMERICAN MOVING SERVICES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/05/2026",
+                     "location":  "MERCED"
+                 },
+                 {
+                     "id":  "BHGS-19237-004",
+                     "name":  "JS TRANSPORTATION \u0026 REMOVAL INC.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "03/19/2026",
+                     "location":  "CHULA VISTA"
+                 },
+                 {
+                     "id":  "BHGS-19237-005",
+                     "name":  "A COUPLE GREAT MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "03/25/2026",
+                     "location":  "SACRAMENTO"
+                 },
+                 {
+                     "id":  "BHGS-19237-006",
+                     "name":  "AN AN MOVING LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "03/16/2026",
+                     "location":  "ANAHEIM"
+                 },
+                 {
+                     "id":  "BHGS-19237-007",
+                     "name":  "BEAST MODE MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "04/09/2025",
+                     "location":  "MODESTO"
+                 },
+                 {
+                     "id":  "BHGS-19237-008",
+                     "name":  "MERCED MOVING HELPERS INC.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/14/2025",
+                     "location":  "MERCED"
+                 },
+                 {
+                     "id":  "BHGS-19237-009",
+                     "name":  "RIGHT TIME MOVING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "06/03/2025",
+                     "location":  "CONCORD"
+                 },
+                 {
+                     "id":  "BHGS-19237-010",
+                     "name":  "FEDERAL MOVING AND STORAGE LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/01/2024",
+                     "location":  "HOUSTON, TX"
+                 },
+                 {
+                     "id":  "BHGS-19237-011",
+                     "name":  "MOVING SPECIALIST US",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/05/2024",
+                     "location":  "HOUSTON, TX"
+                 },
+                 {
+                     "id":  "BHGS-19237-012",
+                     "name":  "SUPREME MOVERS LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/24/2024",
+                     "location":  "OAKLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-013",
+                     "name":  "GREEK MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/03/2022",
+                     "location":  "YUCAIPA"
+                 },
+                 {
+                     "id":  "BHGS-19237-014",
+                     "name":  "LEADERSHIP LOGISTICS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/12/2022",
+                     "location":  "PACOLMA"
+                 },
+                 {
+                     "id":  "BHGS-19237-015",
+                     "name":  "ALL TOGETHER MOVING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "03/17/2022",
+                     "location":  "SAN ANSELMO"
+                 },
+                 {
+                     "id":  "BHGS-19237-016",
+                     "name":  "ALWAYS MOVING USA INC., DBA ALWAYS MOVING INC.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/04/2022",
+                     "location":  "HOSCHTON, GA"
+                 },
+                 {
+                     "id":  "BHGS-19237-017",
+                     "name":  "ALWAYS AFFORDABLE MOVING AND STORAGE INC DBA EAST COAST VAN LINES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/04/2022",
+                     "location":  "METUCHEN"
+                 },
+                 {
+                     "id":  "BHGS-19237-018",
+                     "name":  "BAY AREA DISASTER RELIEF INC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/04/2022",
+                     "location":  "WALNUT CREEK"
+                 },
+                 {
+                     "id":  "BHGS-19237-019",
+                     "name":  "HUIZAR, ADAN JR. DBA M\u0026M MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "03/22/2022",
+                     "location":  "MANTECA"
+                 },
+                 {
+                     "id":  "BHGS-19237-020",
+                     "name":  "VALS MOVING AND STORAGE",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "04/07/2022",
+                     "location":  "WOODLAND HILLS"
+                 },
+                 {
+                     "id":  "BHGS-19237-021",
+                     "name":  "WISE BUSINESS SOLUTIONS INC DBA ALPINE MOVING \u0026 STORAGE",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/09/2022",
+                     "location":  "LAS VEGAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-022",
+                     "name":  "COBRA VAN LINES LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "06/16/2022",
+                     "location":  "NORWOOD"
+                 },
+                 {
+                     "id":  "BHGS-19237-023",
+                     "name":  "AIR 7 SEAS TRANSPORT LOGISTICS LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "07/01/2022",
+                     "location":  "MILPITAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-024",
+                     "name":  "SAFEWAY MOVING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/09/2023",
+                     "location":  "NEW CHICAGO, IN"
+                 },
+                 {
+                     "id":  "BHGS-19237-025",
+                     "name":  "PEOPLE MOVERS CALIFORNIA INC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/17/2022",
+                     "location":  "MCCLELLAN PARK"
+                 },
+                 {
+                     "id":  "BHGS-19237-026",
+                     "name":  "FLASH MOVING \u0026 STORAGE",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/30/2022",
+                     "location":  "LOS ANGELES"
+                 },
+                 {
+                     "id":  "BHGS-19237-027",
+                     "name":  "PACK N GO, LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/02/2022",
+                     "location":  "SACRAMENTO"
+                 },
+                 {
+                     "id":  "BHGS-19237-028",
+                     "name":  "BUDGET MOVING \u0026 HAULING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/09/2023",
+                     "location":  "NORTH HIGHLANDS"
+                 },
+                 {
+                     "id":  "BHGS-19237-029",
+                     "name":  "PEAK VANLINES LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/02/2022",
+                     "location":  "DULUTH, GA"
+                 },
+                 {
+                     "id":  "BHGS-19237-030",
+                     "name":  "ZANO MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/02/2022",
+                     "location":  "HOLLYWOOD, FL"
+                 },
+                 {
+                     "id":  "BHGS-19237-031",
+                     "name":  "WESTERN VAN LINES INC.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/13/2023",
+                     "location":  "BOISE, ID"
+                 },
+                 {
+                     "id":  "BHGS-19237-032",
+                     "name":  "MB TRANSPORTATION SERVICES LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/04/2023",
+                     "location":  "ARLINGTON, TX"
+                 },
+                 {
+                     "id":  "BHGS-19237-033",
+                     "name":  "MSJ DELIVERY \u0026 MOVING SERVICES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "03/08/2023",
+                     "location":  "SAN DIEGO"
+                 },
+                 {
+                     "id":  "BHGS-19237-034",
+                     "name":  "RHINO MOVING, LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/06/2022",
+                     "location":  "SAN DIEGO"
+                 },
+                 {
+                     "id":  "BHGS-19237-035",
+                     "name":  "PRIME TRANSPORTATION DBA PT VAN LINES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/19/2022",
+                     "location":  "LAS VEGAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-036",
+                     "name":  "MOVER VAN LINES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/04/2023",
+                     "location":  "LAS VEGAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-037",
+                     "name":  "INTERNATIONAL LUCKY MOVING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/04/2023",
+                     "location":  "NEWARK"
+                 },
+                 {
+                     "id":  "BHGS-19237-038",
+                     "name":  "A COUPLE GREAT MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/04/2023",
+                     "location":  "SACRAMENTO"
+                 },
+                 {
+                     "id":  "BHGS-19237-039",
+                     "name":  "A1A MOVERS, LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/04/2023",
+                     "location":  "MIAMI, FL"
+                 },
+                 {
+                     "id":  "BHGS-19237-040",
+                     "name":  "TRUKET, LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/20/2022",
+                     "location":  "PETALUMA"
+                 },
+                 {
+                     "id":  "BHGS-19237-041",
+                     "name":  "USA LOGISTICS INC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/19/2023",
+                     "location":  "VAN NUYS"
+                 },
+                 {
+                     "id":  "BHGS-19237-042",
+                     "name":  "PROSPERITY MOVING AND STORAGE",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/18/2023",
+                     "location":  "BRISBANE"
+                 },
+                 {
+                     "id":  "BHGS-19237-043",
+                     "name":  "ALLSTATE MOVING LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/09/2023",
+                     "location":  "KENT"
+                 },
+                 {
+                     "id":  "BHGS-19237-044",
+                     "name":  "CALIFORNIA EXODUS MOVING AND STORAGE LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/09/2023",
+                     "location":  "CLEVELAND"
+                 },
+                 {
+                     "id":  "BHGS-19237-045",
+                     "name":  "U-TRUST MOVING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/15/2023",
+                     "location":  "N. LAS VEGAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-046",
+                     "name":  "SHUPE SHIPPING, LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "03/27/2023",
+                     "location":  "MORRISTOWN"
+                 },
+                 {
+                     "id":  "BHGS-19237-047",
+                     "name":  "FIRST CLASS MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/01/2023",
+                     "location":  "MT. PROSPECT"
+                 },
+                 {
+                     "id":  "BHGS-19237-048",
+                     "name":  "MOVING SPECIALISTS US LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/01/2023",
+                     "location":  "TORRANCE"
+                 },
+                 {
+                     "id":  "BHGS-19237-049",
+                     "name":  "COBRA VAN LINES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/01/2023",
+                     "location":  "NORWOOD"
+                 },
+                 {
+                     "id":  "BHGS-19237-050",
+                     "name":  "SAFE AND FAST MOVERS INC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "04/27/2023",
+                     "location":  "CORONA"
+                 },
+                 {
+                     "id":  "BHGS-19237-051",
+                     "name":  "MC PROFESSIONAL AND EASY MOVING LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/09/2023",
+                     "location":  "LOS ANGELES"
+                 },
+                 {
+                     "id":  "BHGS-19237-052",
+                     "name":  "ALLSTATE MOVING LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/26/2023",
+                     "location":  "KENT"
+                 },
+                 {
+                     "id":  "BHGS-19237-053",
+                     "name":  "ARMSTRONG MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/16/2023",
+                     "location":  "ROSEVILLE"
+                 },
+                 {
+                     "id":  "BHGS-19237-054",
+                     "name":  "UNIVERSAL MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/25/2023",
+                     "location":  "SACRAMENTO"
+                 },
+                 {
+                     "id":  "BHGS-19237-055",
+                     "name":  "FRSTEAM CONTENTS SPECIALIST",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "06/06/2023",
+                     "location":  "CHULA VISTA"
+                 },
+                 {
+                     "id":  "BHGS-19237-056",
+                     "name":  "A + MOVERS USA",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "06/28/2023",
+                     "location":  "ROSEVILLE"
+                 },
+                 {
+                     "id":  "BHGS-19237-057",
+                     "name":  "RHINO MOVING, LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "06/27/2023",
+                     "location":  "SAN DIEGO"
+                 },
+                 {
+                     "id":  "BHGS-19237-058",
+                     "name":  "R\u0026R MOVING \u0026 STORAGE INC.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/15/2023",
+                     "location":  "VAN NUYS"
+                 },
+                 {
+                     "id":  "BHGS-19237-059",
+                     "name":  "JUST CONTENTS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "07/18/2023",
+                     "location":  "PICO RIVERA"
+                 },
+                 {
+                     "id":  "BHGS-19237-060",
+                     "name":  "DEE�S MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/14/2023",
+                     "location":  "WOODLAND"
+                 },
+                 {
+                     "id":  "BHGS-19237-061",
+                     "name":  "WARRIORS MOVING LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "07/24/2023",
+                     "location":  "LOS ANGELES"
+                 },
+                 {
+                     "id":  "BHGS-19237-062",
+                     "name":  "CALIFORNIA EXODUS MOVING \u0026 STORAGE LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/12/2023",
+                     "location":  "CLEVELAND,"
+                 },
+                 {
+                     "id":  "BHGS-19237-063",
+                     "name":  "ROADRUNNER TRANSIT DBA ROADRUNNER MOVING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/09/2023",
+                     "location":  "MILPITAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-064",
+                     "name":  "PURELY MOVE, LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/08/2023",
+                     "location":  "ADA"
+                 },
+                 {
+                     "id":  "BHGS-19237-065",
+                     "name":  "ALLTRUST MOVERS CORP DBA ALLTRUST MOVING \u0026 STORAGE",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/23/2023",
+                     "location":  "BIRMINGHAM, AL"
+                 },
+                 {
+                     "id":  "BHGS-19237-066",
+                     "name":  "LEVIC MOVING \u0026 STORAGE CORP: DBA LEVIC VANLINES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/15/2023",
+                     "location":  "SAN JOSE"
+                 },
+                 {
+                     "id":  "BHGS-19237-067",
+                     "name":  "MOVING NATION LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/15/2023",
+                     "location":  "HOLLYWOOD, FL"
+                 },
+                 {
+                     "id":  "BHGS-19237-068",
+                     "name":  "CA MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/16/2023",
+                     "location":  "SAN JOSE"
+                 },
+                 {
+                     "id":  "BHGS-19237-069",
+                     "name":  "MARKET STREET MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/23/2023",
+                     "location":  "SAN FRANCISCO"
+                 },
+                 {
+                     "id":  "BHGS-19237-070",
+                     "name":  "SOS MOVING LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/28/2023",
+                     "location":  "LOS ANGELES"
+                 },
+                 {
+                     "id":  "BHGS-19237-071",
+                     "name":  "AH SERVICES INC. DBA INSTA MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/28/2023",
+                     "location":  "BIRMINGHAM, AL"
+                 },
+                 {
+                     "id":  "BHGS-19237-072",
+                     "name":  "AMERICA PACKING SERVICES /APS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/01/2023",
+                     "location":  "GROVER BEACH"
+                 },
+                 {
+                     "id":  "BHGS-19237-073",
+                     "name":  "BURBANK MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/08/2023",
+                     "location":  "BURBANK"
+                 },
+                 {
+                     "id":  "BHGS-19237-074",
+                     "name":  "SAFEWAY MOVING INC.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/18/2023",
+                     "location":  "FORT LAUDERDALE"
+                 },
+                 {
+                     "id":  "BHGS-19237-075",
+                     "name":  "SOCAL REMOVALS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/04/2023",
+                     "location":  "HAWAIIAN GARDENS"
+                 },
+                 {
+                     "id":  "BHGS-19237-076",
+                     "name":  "MOVES MADE EASY",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/03/2023",
+                     "location":  "CITRUS HEIGHTS"
+                 },
+                 {
+                     "id":  "BHGS-19237-077",
+                     "name":  "LOADRANS LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/17/2024",
+                     "location":  "LOS ANGELES"
+                 },
+                 {
+                     "id":  "BHGS-19237-078",
+                     "name":  "BEST AMERICAN MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/13/2023",
+                     "location":  "SACRAMENTO"
+                 },
+                 {
+                     "id":  "BHGS-19237-079",
+                     "name":  "ALL WAYS TRANSPORTATION INC.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/08/2023",
+                     "location":  "NORTHRIDGE"
+                 },
+                 {
+                     "id":  "BHGS-19237-080",
+                     "name":  "INDEPENDENT VAN LINES CORP.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/24/2023",
+                     "location":  "LOS ANGELES"
+                 },
+                 {
+                     "id":  "BHGS-19237-081",
+                     "name":  "GUARANTEED MOVERS, LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/14/2023",
+                     "location":  "ROSEVILLE"
+                 },
+                 {
+                     "id":  "BHGS-19237-082",
+                     "name":  "INTERNATIONAL LUCKY MOVING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/29/2023",
+                     "location":  "NEWARK"
+                 },
+                 {
+                     "id":  "BHGS-19237-083",
+                     "name":  "GOOD EARTH STAGING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/29/2023",
+                     "location":  "HAYWARD"
+                 },
+                 {
+                     "id":  "BHGS-19237-084",
+                     "name":  "DOMUS LOGISTICS INC. DBA: NEXT STOP MOVING \u0026 STORAGE",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/22/2024",
+                     "location":  "GEORGETOWN, TX"
+                 },
+                 {
+                     "id":  "BHGS-19237-085",
+                     "name":  "MOVING SPECIALISTS US",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/12/2024",
+                     "location":  "TORRANCE"
+                 },
+                 {
+                     "id":  "BHGS-19237-086",
+                     "name":  "SOCAL ELITE MOVING AND STORAGE",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "01/19/2024",
+                     "location":  "HUNTINGTON BEACH"
+                 },
+                 {
+                     "id":  "BHGS-19237-087",
+                     "name":  "CALIFORNIA MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/29/2024",
+                     "location":  "SOUTH SAN FRANCISCO"
+                 },
+                 {
+                     "id":  "BHGS-19237-088",
+                     "name":  "UNIVERSAL MOVERS, LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "04/09/2024",
+                     "location":  "HAYWARD"
+                 },
+                 {
+                     "id":  "BHGS-19237-089",
+                     "name":  "TOP NOTCH MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "04/23/2024",
+                     "location":  "SALINAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-090",
+                     "name":  "SOLID MOVING SYSTEMS DBA THE MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "05/29/2024",
+                     "location":  "SACRAMENTO"
+                 },
+                 {
+                     "id":  "BHGS-19237-091",
+                     "name":  "D \u0026 L MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/20/2024",
+                     "location":  "CAMPBELL"
+                 },
+                 {
+                     "id":  "BHGS-19237-093",
+                     "name":  "CRITICAL CONTROL",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/11/2024",
+                     "location":  "PETALUMA"
+                 },
+                 {
+                     "id":  "BHGS-19237-094",
+                     "name":  "CALIFORNIA BAY MOVERS LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/14/2024",
+                     "location":  "SAN JOSE"
+                 },
+                 {
+                     "id":  "BHGS-19237-095",
+                     "name":  "CNJ TRUCKING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/17/2024",
+                     "location":  "GARDENA"
+                 },
+                 {
+                     "id":  "BHGS-19237-097",
+                     "name":  "HOME AGAIN CONTENTS RESTORATION INC. (WBN HOME DESIGN INC)",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/18/2024",
+                     "location":  "SUN VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-098",
+                     "name":  "HOME AGAIN CONTENTS RESTORATION INC. (WBN HOME DESIGN INC)",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/19/2024",
+                     "location":  "SUN VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-099",
+                     "name":  "HOME AGAIN CONTENTS RESTORATION INC. (WBN HOME DESIGN INC)",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/20/2024",
+                     "location":  "SUN VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-100",
+                     "name":  "HOME AGAIN CONTENTS RESTORATION INC. (WBN HOME DESIGN INC)",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/21/2024",
+                     "location":  "SUN VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-101",
+                     "name":  "HOME AGAIN CONTENTS RESTORATION INC. (WBN HOME DESIGN INC)",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/22/2024",
+                     "location":  "SUN VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-102",
+                     "name":  "HOME AGAIN CONTENTS RESTORATION INC. (WBN HOME DESIGN INC)",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/23/2024",
+                     "location":  "SUN VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-103",
+                     "name":  "HOME AGAIN CONTENTS RESTORATION INC. (WBN HOME DESIGN INC)",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/24/2024",
+                     "location":  "SUN VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-104",
+                     "name":  "HOME AGAIN CONTENTS RESTORATION INC. (WBN HOME DESIGN INC)",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/25/2024",
+                     "location":  "SUN VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-105",
+                     "name":  "EDUARDO MOVES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/17/2024",
+                     "location":  "NAPA"
+                 },
+                 {
+                     "id":  "BHGS-19237-106",
+                     "name":  "INTERNATIONAL VAN LINES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/16/2024",
+                     "location":  "HAYWARD"
+                 },
+                 {
+                     "id":  "BHGS-19237-107",
+                     "name":  "ABC MOVERS LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "07/03/2025",
+                     "location":  "SPRING VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-109",
+                     "name":  "FIRST CLASS MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "07/31/2025",
+                     "location":  "SPRINGFIELD"
+                 },
+                 {
+                     "id":  "BHGS-19237-110",
+                     "name":  "SHADDAI MOVING \u0026 DELIVERY INC.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/08/2025",
+                     "location":  "LANCASTER"
+                 },
+                 {
+                     "id":  "BHGS-19237-112",
+                     "name":  "VANGUARD LINES LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "08/19/2025",
+                     "location":  "NORTHRIDGE"
+                 },
+                 {
+                     "id":  "BHGS-19237-113",
+                     "name":  "SUPER JET VAN LINES",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/04/2025",
+                     "location":  "LAS VEGAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-114",
+                     "name":  "SHAV LLC DBA PACK \u0026 LOAD MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/16/2025",
+                     "location":  "SACRAMENTO"
+                 },
+                 {
+                     "id":  "BHGS-19237-115",
+                     "name":  "SOUTH BAY MOVING SYSTEMS, INC. DBA SOUTHBAY MOVING SYSTEMS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/09/2025",
+                     "location":  "SALINAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-116",
+                     "name":  "BAKERSFIELD F \u0026 F MOVING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/23/2025",
+                     "location":  "BAKERSFIELD"
+                 },
+                 {
+                     "id":  "BHGS-19237-117",
+                     "name":  "COZY BEAR MOVING",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/15/2025",
+                     "location":  "SAN DIEGO"
+                 },
+                 {
+                     "id":  "BHGS-19237-118",
+                     "name":  "AIRSHIP2PH",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/21/2025",
+                     "location":  "SAN BRUNO"
+                 },
+                 {
+                     "id":  "BHGS-19237-120",
+                     "name":  "CHIARELLA TRANSPORTATION AND RELOCATION SERVICE INC.",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/28/2025",
+                     "location":  "PORTLAND"
+                 },
+                 {
+                     "id":  "BHGS-19237-121",
+                     "name":  "FRS TEAM BY CUSTOM COMMERCIAL",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/29/2025",
+                     "location":  "HAYWARD"
+                 },
+                 {
+                     "id":  "BHGS-19237-125",
+                     "name":  "CAISHEN MOVING CO. #H",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/29/2025",
+                     "location":  "EL MONTE"
+                 },
+                 {
+                     "id":  "BHGS-19237-127",
+                     "name":  "NOBLE MOVING AND STORAGE",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/27/2025",
+                     "location":  "FAIRFIELD"
+                 },
+                 {
+                     "id":  "BHGS-19237-128",
+                     "name":  "SHAKA MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "09/05/2025",
+                     "location":  "SANTA CRUZ"
+                 },
+                 {
+                     "id":  "BHGS-19237-130",
+                     "name":  "CALIFORNIA MOVERS",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/05/2025",
+                     "location":  "MERCED"
+                 },
+                 {
+                     "id":  "BHGS-19237-131",
+                     "name":  "TOP TIER APPLIANCE INSTALLATIONS LLC",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/24/2025",
+                     "location":  "HICKMAN"
+                 },
+                 {
+                     "id":  "BHGS-19237-132",
+                     "name":  "KZ2 MOVING COMPANY",
+                     "status":  "UNLICENSED",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/16/2025",
+                     "location":  "SAN FRANCISCO"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-001",
+                     "name":  "SMART MOVING LLC",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "02/04/2026",
+                     "location":  "FREMONT"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-002",
+                     "name":  "CHIARELLA TRANSPORTATION AND RELOCATION SERVICE INC. DBA WEST COAST EXPRESS",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "03/02/2026",
+                     "location":  "PORTLAND"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-003",
+                     "name":  "BUZZ MOVING DBA CALIFORNIA MOVERS",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/08/2024",
+                     "location":  "SANFRANCISCO"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-004",
+                     "name":  "UNIVERSAL MOVERS LLC",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/17/2024",
+                     "location":  "HAYWARD"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-005",
+                     "name":  "SOUTH BAY MOVING SYSTEMS, INC. DBA SOUTHBAY MOVING SYSTEMS",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "07/16/2025",
+                     "location":  "SALINAS"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-006",
+                     "name":  "CIAO BELLA MOVING CO LLC",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "07/29/2025",
+                     "location":  "NORWALK"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-007",
+                     "name":  "BARAHONA\u0027S PROFESSIONAL MOVING \u0026 STORAGE LLC",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/20/2025",
+                     "location":  "SUN VALLEY"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-008",
+                     "name":  "CZ VENTURES LLC DBA COLLEGE HUNKS",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/29/2025",
+                     "location":  "SAN DIEGO"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-009",
+                     "name":  "ELMISA MOVE \u0026 JUNK CORP",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/29/2025",
+                     "location":  "POWAY"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-010",
+                     "name":  "CLUTCH MOVING COMPANY",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "10/30/2025",
+                     "location":  "SAN FRANCISCO"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-011",
+                     "name":  "CHEAP MOVERS CLUB LLC",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "11/24/2025",
+                     "location":  "UNION CITY"
+                 },
+                 {
+                     "id":  "BHGS-19237-CAL-T-012",
+                     "name":  "SF EZ MOVING LLC",
+                     "status":  "CAL-T",
+                     "sourceNote":  "Official California BHGS enforcement table, section 19237; exact CAL-T match. Citation is not a revocation and any fine is not confirmed paid.",
+                     "sourceUrl":  "https://bhgs.dca.ca.gov/enforcement/lookup.shtml",
+                     "date":  "12/18/2025",
+                     "location":  "DALY CITY"
+                 }
+             ]
+}

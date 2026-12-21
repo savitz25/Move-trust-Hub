@@ -1,4 +1,4 @@
-import network from '@/data/home/move-network-metrics-v1.json';
+﻿import network from '@/data/home/move-network-metrics-v1.json';
 import type { MoveNetworkMetric,MoveNetworkMetricsV1,PublicationStatus } from '@/lib/metrics/move-network-metrics-v1';
 export const MOVE_EVIDENCE_FAMILY_LABELS = {
   MOVER_IDENTITY: 'Mover & transport identity',
@@ -39,12 +39,12 @@ const meta: Record<string, Pick<MoveHomepageMeasure, 'family' | 'entityClass' | 
   florida_fdacs_verified_identity_links: { family: 'MOVER_IDENTITY', entityClass: 'Verified state-to-profile link', destination: '/florida', acceptedArtifact: 'Florida state-authority snapshot' },
   florida_public_contact_observations: { family: 'BUSINESS_EVIDENCE', entityClass: 'Public business-contact observation', destination: '/florida', acceptedArtifact: 'Florida contact-observation snapshot' },
   nj_pmw_authority_roster: { family: 'STATE_AUTHORITY', entityClass: 'NJ PM/PW/PC authority roster', destination: '/new-jersey', acceptedArtifact: 'nj-move-002-public-snapshot' },
-  nj_operation_safe_move_novs_acquired: { family: 'REGULATORY', entityClass: 'Notice-of-violation row', destination: '/new-jersey', acceptedArtifact: 'nj-move-002-public-snapshot' },
+  nj_operation_safe_move_novs_acquired: { family: 'REGULATORY', entityClass: 'Notice-of-violation row', destination: '/new-jersey/notices', acceptedArtifact: 'nj-move-002-public-snapshot' },
   nj_hq_publishable_profiles: { family: 'BUSINESS_EVIDENCE', entityClass: 'Federal profile with New Jersey HQ', destination: '/companies?hqState=NJ', acceptedArtifact: 'move-network-metrics-v1' },
   ca_cal_t_household_mover_universe: { family: 'STATE_AUTHORITY', entityClass: 'CAL-T permit roster', destination: '/california', acceptedArtifact: 'ca-move-001 accepted snapshot' },
-  ca_bhgs_19237_citation_rows: { family: 'REGULATORY', entityClass: 'BHGS citation row', destination: '/california', acceptedArtifact: 'ca-move-001 accepted snapshot' },
-  ca_bhgs_19237_unlicensed_rows: { family: 'REGULATORY', entityClass: 'BHGS citation row without CAL-T', destination: '/california', acceptedArtifact: 'ca-move-001 accepted snapshot' },
-  ca_bhgs_19237_exact_cal_t_rows: { family: 'REGULATORY', entityClass: 'BHGS citation row with exact CAL-T', destination: '/california', acceptedArtifact: 'ca-move-001 accepted snapshot' },
+  ca_bhgs_19237_citation_rows: { family: 'REGULATORY', entityClass: 'BHGS citation row', destination: '/california/citations', acceptedArtifact: 'ca-move-001 accepted snapshot' },
+  ca_bhgs_19237_unlicensed_rows: { family: 'REGULATORY', entityClass: 'BHGS citation row without CAL-T', destination: '/california/citations?status=unlicensed', acceptedArtifact: 'ca-move-001 accepted snapshot' },
+  ca_bhgs_19237_exact_cal_t_rows: { family: 'REGULATORY', entityClass: 'BHGS citation row with exact CAL-T', destination: '/california/citations?status=cal-t', acceptedArtifact: 'ca-move-001 accepted snapshot' },
   ca_hq_publishable_profiles: { family: 'BUSINESS_EVIDENCE', entityClass: 'Federal profile with California HQ', destination: '/companies?hqState=CA', acceptedArtifact: 'move-network-metrics-v1' },
   tx_txdmv_household_goods_mover_universe: { family: 'STATE_AUTHORITY', entityClass: 'TxDMV certificate roster', destination: '/texas', acceptedArtifact: 'move-tx-state-intel-v1' },
   wa_utc_active_household_goods_directory_results: { family: 'STATE_AUTHORITY', entityClass: 'Active UTC HTML directory result', destination: '/washington', acceptedArtifact: 'move-wa-state-intel-v1' },
