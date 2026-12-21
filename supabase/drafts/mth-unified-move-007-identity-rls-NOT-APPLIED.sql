@@ -222,7 +222,16 @@ begin
   v_fed := coalesce((v_app ->> 'mth_federated')::boolean, false);
   v_gen_text := v_app ->> 'session_generation';
 
-  if not v_fed and v_gen_text is null then
+  -- A provision stamp is not a native session. This shortcut does not treat
+  -- an unreadable link as absence: the function is installed with the table.
+  -- A marker-free native session stays allowed without a link row.
+  if not v_fed
+     and v_gen_text is null
+     and (
+       v_app -> 'mth_provision_ask_sub' is null
+       or v_app -> 'mth_provision_ask_sub' = 'null'::jsonb
+     )
+  then
     return true;
   end if;
 
@@ -245,6 +254,29 @@ $$;
 
 revoke all on function public.mth_session_is_active() from public, anon;
 grant execute on function public.mth_session_is_active() to authenticated;
+
+-- User-id session revocation. GoTrue admin signOut requires the subject's
+-- access token, which an Ask unlink request does not carry. NOT APPLIED.
+create or replace function public.mth_revoke_move_sessions(p_user_id uuid)
+returns void
+language plpgsql
+security definer
+set search_path = auth, pg_catalog
+as $$
+begin
+  if p_user_id is null then
+    raise exception 'user_required';
+  end if;
+  update auth.refresh_tokens
+  set revoked = true
+  where user_id::text = p_user_id::text;
+  delete from auth.sessions
+  where user_id::text = p_user_id::text;
+end;
+$$;
+
+revoke all on function public.mth_revoke_move_sessions(uuid) from public, anon, authenticated;
+grant execute on function public.mth_revoke_move_sessions(uuid) to service_role;
 
 -- Replace saved_* policies. Names of the live policies are dropped by scan
 -- because this draft was not allowed to re-read production.
@@ -308,6 +340,7 @@ revoke all on table public.network_auth_handoffs from public, anon, authenticate
 -- drop policy if exists saved_movers_owner_active on public.saved_movers;
 -- drop policy if exists saved_inventories_owner_active on public.saved_inventories;
 -- drop policy if exists saved_move_plans_owner_active on public.saved_move_plans;
+-- drop function if exists public.mth_revoke_move_sessions(uuid);
 -- drop function if exists public.mth_session_is_active();
 -- drop function if exists public.mth_link_new_specialist_account(text, uuid, timestamptz);
 -- drop function if exists public.mth_acquire_provision_lease(text, uuid, integer);

@@ -5,7 +5,7 @@ import { createAdminClient } from '@/lib/supabase/admin';
 import {
   classifyIdentityLinkRead,
   customerResearchDecisionFromLink,
-  isFederatedMetadata,
+  linkReadWhenIdentityReaderUnavailable,
   type LinkRead,
   type ResearchDecision,
 } from '@/lib/save-my-move/session-generation';
@@ -69,9 +69,7 @@ async function readConsumerIdentityLink(user: ResearchUser): Promise<LinkRead> {
   try {
     admin = createAdminClient();
   } catch {
-    // No admin client is configured. Native Move sign-in stays available.
-    // A federated claim cannot be checked, so it fails closed.
-    return isFederatedMetadata(user.app_metadata) ? 'query_failed' : null;
+    return linkReadWhenIdentityReaderUnavailable();
   }
   try {
     const { data, error } = await (admin as unknown as {

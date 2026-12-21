@@ -1,8 +1,9 @@
 /**
  * Customer-research revocation for Unified Move Candidate 7.
- * Federated sessions (mth_federated or session_generation) are allowed only
- * while the Move link is active, the generation matches, and the JWT iat is
- * not older than revoked_before_at. Native Move sessions carry neither claim.
+ * Federated sessions (mth_federated, session_generation, or mth_provision_ask_sub)
+ * are allowed only while the Move link is active, the generation matches, and
+ * the JWT iat is not older than revoked_before_at. Native Move sessions carry
+ * none of those markers.
  * A 600-second access-token bound is recorded for later Auth settings. It is
  * not enforced here. R-AUTH jwt_exp stays unmeasured and is not changed.
  * This module does not read a hosted database.
@@ -21,6 +22,7 @@ export type ResearchDenyReason =
   | "LINK_REVOKED"
   | "LINK_AMBIGUOUS"
   | "LINK_QUERY_FAILED"
+  | "LINK_STORE_UNAVAILABLE"
   | "LINK_UNREADABLE"
   | "SESSION_GENERATION_MISMATCH"
   | "SESSION_REVOKED_BEFORE_IAT";
@@ -38,13 +40,20 @@ export type ConsumerLinkState = {
 };
 
 /**
- * null is a confirmed absent row, including an identity table that is not
- * migrated yet. malformed, ambiguous, and query_failed are not that proof.
- * Federated sessions are denied for every one of those. Native sessions are
- * allowed only for a confirmed absence or a readable verified_ownership row
- * or an active new_specialist_account row.
+ * null is a confirmed absent row: the query succeeded and returned nothing.
+ * store_not_installed is only the relation itself missing (42P01), so no
+ * revoked specialist row can be hiding. store_unavailable is an unreadable
+ * store: schema cache, a missing column, or no admin client. Those are not
+ * absence. Native allow requires a confirmed absence or a readable row.
  */
-export type LinkRead = ConsumerLinkState | null | "malformed" | "ambiguous" | "query_failed";
+export type LinkRead =
+  | ConsumerLinkState
+  | null
+  | "malformed"
+  | "ambiguous"
+  | "query_failed"
+  | "store_unavailable"
+  | "store_not_installed";
 
 export type IdentityLinkQuery = {
   data: unknown;
@@ -120,12 +129,13 @@ function metadataRecord(appMetadata: unknown): Record<string, unknown> | "unread
   return appMetadata as Record<string, unknown>;
 }
 
-/** Federated when the marker is true, any other non-false marker is present, or session_generation is present. Null and false stay native. */
+/** Protected when a federated marker, session_generation, or the provision stamp is present. Null and false stay native. */
 export function isFederatedMetadata(appMetadata: unknown): boolean {
   const record = metadataRecord(appMetadata);
   if (record === "unreadable") return true;
   if (record.mth_federated === true) return true;
   if (record.mth_federated != null && record.mth_federated !== false) return true;
+  if (record.mth_provision_ask_sub != null) return true;
   return record.session_generation !== undefined && record.session_generation !== null;
 }
 
@@ -142,12 +152,31 @@ function sessionClaims(appMetadata: unknown): SessionClaims {
   return { federated, generation: federated ? generation : null };
 }
 
+/**
+ * True only when Postgres reports that the identity relation itself is absent.
+ * A missing column, a schema-cache miss, or an unspecified 42P01 is not absence.
+ */
 export function identityStoreMissing(error: { code?: string; message?: string } | null): boolean {
-  if (!error) return false;
+  if (error?.code !== "42P01") return false;
   const message = error.message ?? "";
-  return error.code === "42P01"
+  if (/column/i.test(message) || /schema cache/i.test(message)) return false;
+  return /does not exist/i.test(message) && /consumer_identity_links|relation/i.test(message);
+}
+
+/** The store cannot be read. Authorization is not established. */
+export function identityStoreUnavailable(error: { code?: string; message?: string } | null): boolean {
+  if (!error || identityStoreMissing(error)) return false;
+  const message = error.message ?? "";
+  return error.code === "PGRST204"
     || error.code === "PGRST205"
-    || (/consumer_identity_links/i.test(message) && /does not exist|schema cache/i.test(message));
+    || error.code === "42703"
+    || /schema cache/i.test(message)
+    || (/column/i.test(message) && /does not exist/i.test(message));
+}
+
+/** No admin reader is configured, so a revoked shell cannot be distinguished. */
+export function linkReadWhenIdentityReaderUnavailable(): "store_unavailable" {
+  return "store_unavailable";
 }
 
 function generationValue(value: unknown): number | null {
@@ -180,7 +209,11 @@ export function normalizeConsumerLink(row: unknown): ConsumerLinkState | "malfor
 /** Classify one link query. This function does not open a connection. */
 export function classifyIdentityLinkRead(query: IdentityLinkQuery): LinkRead {
   if (query.error?.code === "PGRST116") return "ambiguous";
-  if (query.error) return identityStoreMissing(query.error) ? null : "query_failed";
+  if (query.error) {
+    if (identityStoreMissing(query.error)) return "store_not_installed";
+    if (identityStoreUnavailable(query.error)) return "store_unavailable";
+    return "query_failed";
+  }
   if (Array.isArray(query.data)) {
     if (query.data.length === 0) return null;
     if (query.data.length > 1) return "ambiguous";
@@ -193,6 +226,8 @@ export function classifyIdentityLinkRead(query: IdentityLinkQuery): LinkRead {
 function denyStatus(link: Exclude<LinkRead, ConsumerLinkState | null>): ResearchDenyReason {
   if (link === "ambiguous") return "LINK_AMBIGUOUS";
   if (link === "query_failed") return "LINK_QUERY_FAILED";
+  if (link === "store_unavailable") return "LINK_STORE_UNAVAILABLE";
+  if (link === "store_not_installed") return "LINK_MISSING";
   return "LINK_UNREADABLE";
 }
 
@@ -217,6 +252,9 @@ export function customerResearchDecisionFromLink(
   iat: number | null = null,
 ): ResearchDecision {
   const claims = sessionClaims(appMetadata);
+  if (link === "store_not_installed") {
+    return claims.federated ? deny("LINK_MISSING") : allow();
+  }
   if (typeof link === "string") {
     return deny(denyStatus(link));
   }
@@ -240,4 +278,32 @@ export function customerResearchDecisionFromLink(
 /** No link row supplied. Native sessions are allowed. Federated sessions are not. */
 export function customerResearchDecision(appMetadata: unknown): ResearchDecision {
   return customerResearchDecisionFromLink(appMetadata, null, null);
+}
+
+/**
+ * Mirror of the NOT APPLIED draft public.mth_session_is_active.
+ * A marker-free session is active without a link row. A provision stamp is
+ * not marker-free. This function does not open a database connection and is
+ * not a live PostgREST or RLS result.
+ */
+export function unappliedDraftSessionIsActive(input: {
+  appMetadata: unknown;
+  link: { revoked: boolean; sessionGeneration: number; revokedBeforeAt: number | null } | null;
+  iat: number | null;
+}): boolean {
+  const record = metadataRecord(input.appMetadata);
+  if (record === "unreadable") return false;
+  const fed = record.mth_federated;
+  if (fed != null && fed !== false && fed !== true && fed !== "true" && fed !== "false") return false;
+  const federated = fed === true || fed === "true";
+  const provisionPresent = record.mth_provision_ask_sub != null;
+  const rawGeneration = record.session_generation;
+  if (rawGeneration != null && typeof rawGeneration !== "string" && typeof rawGeneration !== "number") return false;
+  const generationText = rawGeneration == null ? null : String(rawGeneration);
+  if (!federated && !provisionPresent && generationText == null) return true;
+  if (generationText == null || !/^[0-9]+$/.test(generationText)) return false;
+  const generation = Number(generationText);
+  if (!input.link || input.link.revoked || input.link.sessionGeneration !== generation) return false;
+  if (input.link.revokedBeforeAt != null && (input.iat == null || input.iat < input.link.revokedBeforeAt)) return false;
+  return true;
 }

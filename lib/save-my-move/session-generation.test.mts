@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 
 import {
@@ -6,10 +7,14 @@ import {
   classifyIdentityLinkRead,
   customerResearchDecision,
   customerResearchDecisionFromLink,
+  identityStoreMissing,
+  identityStoreUnavailable,
+  linkReadWhenIdentityReaderUnavailable,
   planVerifiedOwnershipUnlink,
   recordSessionGeneration,
   researchMutationAllowed,
   stripFederatedAppMetadata,
+  unappliedDraftSessionIsActive,
   type ConsumerLinkState,
 } from "./session-generation.ts";
 
@@ -60,7 +65,7 @@ test("native Move sign-in is allowed with no link and after verified unlink", ()
 });
 
 test("an unreadable, ambiguous, or failed link read is denied for native and federated sessions", () => {
-  for (const link of ["malformed", "ambiguous", "query_failed"] as const) {
+  for (const link of ["malformed", "ambiguous", "query_failed", "store_unavailable"] as const) {
     assert.equal(customerResearchDecisionFromLink({ provider: "email" }, link).ok, false, link);
     assert.equal(customerResearchDecisionFromLink({ mth_federated: true, session_generation: 2 }, link).ok, false, link);
   }
@@ -82,8 +87,8 @@ test("link query classification fails closed without a database connection", () 
     revoked_before_at: "2026-12-20T00:00:00.000Z",
   };
   assert.equal(classifyIdentityLinkRead({ data: null, error: null }), null);
-  assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "42P01", message: "consumer_identity_links does not exist" } }), null);
-  assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "PGRST205", message: "schema cache" } }), null);
+  assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "42P01", message: "relation \"public.consumer_identity_links\" does not exist" } }), "store_not_installed");
+  assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "PGRST205", message: "schema cache" } }), "store_unavailable");
   assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "PGRST116", message: "multiple rows" } }), "ambiguous");
   assert.equal(classifyIdentityLinkRead({ data: [row, row], error: null }), "ambiguous");
   assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "57014", message: "canceling statement" } }), "query_failed");
@@ -93,6 +98,88 @@ test("link query classification fails closed without a database connection", () 
   assert.equal(typeof readable, "object");
   assert.equal(customerResearchDecisionFromLink({ provider: "email" }, readable).ok, true);
   assert.equal(customerResearchDecisionFromLink({ mth_federated: true, session_generation: 2 }, readable).ok, false);
+});
+
+test("an identity-store error does not accept a revoked specialist session as native", () => {
+  const revokedShell: ConsumerLinkState = {
+    method: "new_specialist_account",
+    revoked: true,
+    sessionGeneration: 4,
+    revokedBeforeAt: 1_800,
+  };
+  const relationMissing = { code: "42P01", message: "relation \"public.consumer_identity_links\" does not exist" };
+  const bareMissing = { code: "42P01", message: "does not exist" };
+  const missingColumn = { code: "42703", message: "column consumer_identity_links.revoked_before_at does not exist" };
+  const columnCodedAsRelation = { code: "42P01", message: "column consumer_identity_links.revoked_before_at does not exist" };
+  const schemaCache = { code: "PGRST204", message: "Could not query the schema cache" };
+  assert.equal(identityStoreMissing(relationMissing), true);
+  assert.equal(identityStoreMissing(bareMissing), false);
+  assert.equal(identityStoreMissing(missingColumn), false);
+  assert.equal(identityStoreMissing(columnCodedAsRelation), false);
+  assert.equal(identityStoreUnavailable(missingColumn), true);
+  assert.equal(identityStoreUnavailable(columnCodedAsRelation), true);
+  assert.equal(identityStoreUnavailable(schemaCache), true);
+  assert.equal(identityStoreUnavailable(relationMissing), false);
+  assert.equal(classifyIdentityLinkRead({ data: null, error: relationMissing }), "store_not_installed");
+  assert.equal(classifyIdentityLinkRead({ data: null, error: bareMissing }), "query_failed");
+  assert.equal(classifyIdentityLinkRead({ data: null, error: missingColumn }), "store_unavailable");
+  assert.equal(classifyIdentityLinkRead({ data: null, error: schemaCache }), "store_unavailable");
+  assert.equal(classifyIdentityLinkRead({ data: null, error: { code: "PGRST205", message: "schema cache" } }), "store_unavailable");
+  assert.deepEqual(customerResearchDecisionFromLink({ provider: "email" }, "store_not_installed"), { ok: true, reason: "ALLOW" });
+  assert.deepEqual(
+    customerResearchDecisionFromLink({ provider: "email", mth_provision_ask_sub: "ask-subject" }, "store_not_installed"),
+    { ok: false, reason: "LINK_MISSING" },
+  );
+  assert.deepEqual(
+    customerResearchDecisionFromLink({ provider: "email", mth_provision_ask_sub: "ask-subject" }, null),
+    { ok: false, reason: "LINK_MISSING" },
+  );
+  assert.deepEqual(customerResearchDecisionFromLink({ provider: "email" }, "store_unavailable"), { ok: false, reason: "LINK_STORE_UNAVAILABLE" });
+  assert.deepEqual(
+    customerResearchDecisionFromLink({ mth_federated: true, session_generation: 4 }, "store_unavailable"),
+    { ok: false, reason: "LINK_STORE_UNAVAILABLE" },
+  );
+  assert.equal(linkReadWhenIdentityReaderUnavailable(), "store_unavailable");
+  assert.deepEqual(
+    customerResearchDecisionFromLink({ provider: "email" }, linkReadWhenIdentityReaderUnavailable()),
+    { ok: false, reason: "LINK_STORE_UNAVAILABLE" },
+  );
+  assert.deepEqual(customerResearchDecisionFromLink({ provider: "email" }, revokedShell), { ok: false, reason: "LINK_REVOKED" });
+  assert.deepEqual(
+    customerResearchDecisionFromLink(
+      { provider: "email", mth_provision_ask_sub: "ask-subject" },
+      { ...revokedShell, revoked: false },
+    ),
+    { ok: false, reason: "SESSION_GENERATION_MISMATCH" },
+  );
+  const auth = readFileSync(new URL("./auth.ts", import.meta.url), "utf8");
+  assert.equal(auth.includes("linkReadWhenIdentityReaderUnavailable"), true);
+  assert.equal(auth.includes("isFederatedMetadata"), false);
+});
+
+test("the unapplied session predicate fails closed for a stale generation and a provision stamp", () => {
+  const active = { revoked: false, sessionGeneration: 1, revokedBeforeAt: 1_700 };
+  assert.equal(unappliedDraftSessionIsActive({ appMetadata: { provider: "email" }, link: null, iat: 1_800 }), true);
+  assert.equal(unappliedDraftSessionIsActive({
+    appMetadata: { provider: "email", mth_provision_ask_sub: "ask-subject" },
+    link: null,
+    iat: 1_800,
+  }), false);
+  assert.equal(unappliedDraftSessionIsActive({
+    appMetadata: { mth_federated: true, session_generation: 0 },
+    link: { revoked: true, sessionGeneration: 1, revokedBeforeAt: 1_800 },
+    iat: 1_900,
+  }), false);
+  assert.equal(unappliedDraftSessionIsActive({
+    appMetadata: { mth_federated: true, session_generation: 0 },
+    link: active,
+    iat: 1_800,
+  }), false);
+  assert.equal(unappliedDraftSessionIsActive({
+    appMetadata: { mth_federated: true, session_generation: 1 },
+    link: active,
+    iat: 1_800,
+  }), true);
 });
 
 test("a federated claim without a matching active link is denied", () => {
