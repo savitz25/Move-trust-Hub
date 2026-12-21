@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { count, exactCountHeader } from "../lib/metrics/accepted-contract";
 import {
   buildMoveHomepageEvidenceInventory,
+  isHomepageInventoryMeasure,
   MOVE_HOMEPAGE_STATE_CARDS,
 } from "../lib/intelligence/move-home-evidence-inventory";
 const m = JSON.parse(
@@ -73,7 +74,7 @@ test("All accepted expansion capabilities feed the homepage contract", () => {
       for (const key of cap.metricKeys) assert.ok(metric(key));
   }
   const home = buildMoveHomepageEvidenceInventory(m);
-  assert.equal(home.length, m.metrics.length);
+  assert.equal(home.length, m.metrics.filter(isHomepageInventoryMeasure).length);
   for (const r of home) assert.equal(r.value, metric(r.key).value);
   assert.deepEqual(MOVE_HOMEPAGE_STATE_CARDS, m.homepageStateCards);
 });

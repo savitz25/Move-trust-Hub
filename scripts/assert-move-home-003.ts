@@ -1,13 +1,14 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { buildMoveHomepageEvidenceInventory, MOVE_EVIDENCE_FAMILY_LABELS, MOVE_HOMEPAGE_STATE_CARDS } from '../lib/intelligence/move-home-evidence-inventory';
+import { buildMoveHomepageEvidenceInventory, isHomepageInventoryMeasure, MOVE_EVIDENCE_FAMILY_LABELS, MOVE_HOMEPAGE_STATE_CARDS } from '../lib/intelligence/move-home-evidence-inventory';
 import { loadMoveNetworkMetrics } from '../lib/metrics/load-network-metrics';
 
 const root = process.cwd();
 const metrics = loadMoveNetworkMetrics();
 const inventory = buildMoveHomepageEvidenceInventory(metrics);
 const byKey = Object.fromEntries(inventory.map((row) => [row.key, row]));
+const byMetric = Object.fromEntries(metrics.metrics.map((row) => [row.key, row]));
 const homepage = readFileSync(join(root, 'components/intelligence/MoveEvidenceShowcase.tsx'), 'utf8');
 const page = readFileSync(join(root, 'app/(move)/page.tsx'), 'utf8');
 
@@ -16,18 +17,19 @@ assert.deepEqual(metrics.network.publishedStateIntelligencePaths, MOVE_HOMEPAGE_
 assert.deepEqual(MOVE_HOMEPAGE_STATE_CARDS.map((s) => s.href), ['/florida', '/new-jersey', '/california', '/texas', '/washington', '/colorado', '/virginia', '/new-york', '/illinois', '/oregon']);
 assert.ok(!MOVE_HOMEPAGE_STATE_CARDS.some((s) => s.href === '/arizona'));
 assert.equal(Object.keys(MOVE_EVIDENCE_FAMILY_LABELS).length, 9);
-assert.equal(inventory.length, metrics.metrics.length);
+assert.equal(inventory.length, metrics.metrics.filter(isHomepageInventoryMeasure).length);
 assert.ok(inventory.every((m) => ['PUBLIC', 'PUBLIC_PARTIAL', 'PUBLIC_UNKNOWN'].includes(m.publicationStatus)));
 assert.throws(() => buildMoveHomepageEvidenceInventory({ ...metrics, metrics: [{ ...metrics.metrics[0], publicationStatus: 'INTERNAL' }] }), /not publication eligible/);
 assert.throws(() => buildMoveHomepageEvidenceInventory({ ...metrics, metrics: [{ ...metrics.metrics[0], publicationStatus: 'REJECTED' }] }), /not publication eligible/);
-assert.equal(byKey.tx_txdmv_household_goods_mover_universe.value, null);
-assert.match(byKey.tx_txdmv_household_goods_mover_universe.description, /unknown, not zero/i);
+assert.equal(byMetric.tx_txdmv_household_goods_mover_universe.value, null);
+assert.match(byMetric.tx_txdmv_household_goods_mover_universe.description, /unknown, not zero/i);
 assert.equal(byKey.wa_utc_active_household_goods_directory_results.value, 284);
 assert.equal(byKey.co_puc_active_household_goods_permit_listings.value, 203);
 assert.notEqual(byKey.co_puc_active_household_goods_permit_listings.value, metrics.federalDirectory.publishableProfiles);
 assert.match(byKey.wa_utc_active_household_goods_directory_results.description, /not a bulk roster/i);
-assert.equal(byKey.nj_pmw_authority_roster.value, null);
-assert.equal(byKey.ca_cal_t_household_mover_universe.value, null);
+assert.equal(byMetric.nj_pmw_authority_roster.value, null);
+assert.equal(byMetric.ca_cal_t_household_mover_universe.value, null);
+for (const key of ['nj_pmw_authority_roster', 'ca_cal_t_household_mover_universe', 'tx_txdmv_household_goods_mover_universe']) assert.equal(byKey[key], undefined, `${key} is not a homepage card`);
 assert.notEqual(byKey.florida_fdacs_im_active_registrations.value, metrics.florida.hqPublishable);
 assert.match(byKey.nj_operation_safe_move_novs_acquired.description, /not a final order/i);
 assert.match(byKey.ca_bhgs_19237_citation_rows.description, /not.*movers|not California movers/i);

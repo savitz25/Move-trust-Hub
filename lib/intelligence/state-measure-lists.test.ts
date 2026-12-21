@@ -43,24 +43,6 @@ test('View now opens the list page for these measures, and the route exists', ()
   }
 });
 
-test('measures without acquired rows keep their state page destination', () => {
-  const unchanged: Record<string, string> = {
-    wa_utc_active_household_goods_directory_results: '/washington',
-    wa_utc_household_goods_bulk_roster: '/washington',
-    ny_dot_2026_hhg_bulletin_observations: '/new-york',
-    ca_cal_t_household_mover_universe: '/california',
-    tx_txdmv_household_goods_mover_universe: '/texas',
-    oh_puco_hhg_certificate_universe: '/ohio',
-    mn_hhg_permit_universe: '/minnesota',
-    tn_intrastate_authority_universe: '/tennessee',
-    nj_pmw_authority_roster: '/new-jersey',
-  };
-  for (const [key, destination] of Object.entries(unchanged)) {
-    const measure = inventory.find((m) => m.key === key);
-    if (measure) assert.equal(measure.destination, destination, key);
-  }
-});
-
 test('lists label the grain and carry no lead-gen language', () => {
   const component = readFileSync(join(root, 'components/intelligence/StateMeasureListPage.tsx'), 'utf8');
   for (const list of lists) {

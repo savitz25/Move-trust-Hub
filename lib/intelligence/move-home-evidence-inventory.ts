@@ -97,8 +97,30 @@ const STATE_MEASURE_LIST_DESTINATIONS: Record<string, string> = {
   pa_puc_hhg_operator_list_rows: '/pennsylvania/operators',
 };
 
+/**
+ * Roster measures with no acquired rows (NOT ACQUIRED, REQUEST ONLY, UNKNOWN).
+ * They stay in the network metrics contract and on their state pages, but are
+ * not homepage inventory cards. A key returns to the homepage only when it has
+ * a value.
+ */
+export const HOMEPAGE_UNACQUIRED_ROSTER_KEYS: ReadonlySet<string> = new Set([
+  'nj_pmw_authority_roster',
+  'ca_cal_t_household_mover_universe',
+  'tx_txdmv_household_goods_mover_universe',
+  'wa_utc_household_goods_bulk_roster',
+  'oh_puco_hhg_certificate_universe',
+  'mn_hhg_permit_universe',
+  'tn_intrastate_authority_universe',
+  'il_current_hhg_roster',
+  'ny_current_hhg_roster',
+]);
+
+export function isHomepageInventoryMeasure(measure: { key: string; value: number | null }): boolean {
+  return !(HOMEPAGE_UNACQUIRED_ROSTER_KEYS.has(measure.key) && measure.value === null);
+}
+
 export function buildMoveHomepageEvidenceInventory(metrics: MoveNetworkMetricsV1): MoveHomepageMeasure[] {
-  return metrics.metrics.map((measure) => {
+  return metrics.metrics.filter(isHomepageInventoryMeasure).map((measure) => {
     if (!allowed.has(measure.publicationStatus)) throw new Error(`Homepage metric ${measure.key} is not publication eligible`);
     const projection = measure.presentation ?? meta[measure.key];
     if (!projection) throw new Error(`Homepage metric ${measure.key} lacks inventory metadata`);
