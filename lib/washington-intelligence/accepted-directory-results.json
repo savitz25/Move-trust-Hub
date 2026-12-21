@@ -1,0 +1,3416 @@
+{
+  "source": {
+    "url": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1",
+    "filter": "Industry = Household Goods Carriers (exposed_select_industry=568); Regulatory status = Active (regulatory_status=1)",
+    "retrievedAt": "2026-12-21T17:59:33.393Z",
+    "headerTotal": 276,
+    "pageSize": 50,
+    "pages": [
+      {
+        "page": 0,
+        "url": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1&page=0",
+        "headerText": "Displaying 1 - 50 of 276",
+        "start": 1,
+        "end": 50,
+        "rowCount": 50,
+        "sha256": "f87c3fbf2158fd5728c7b3535e7aff09864817b9cfd6898521de0790ac3cc5e6"
+      },
+      {
+        "page": 1,
+        "url": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1&page=1",
+        "headerText": "Displaying 51 - 100 of 276",
+        "start": 51,
+        "end": 100,
+        "rowCount": 50,
+        "sha256": "a35ef69770cbc65777d9ee77fbcdc0b45766ced146e146e59c4c334e0e8b32fd"
+      },
+      {
+        "page": 2,
+        "url": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1&page=2",
+        "headerText": "Displaying 101 - 150 of 276",
+        "start": 101,
+        "end": 150,
+        "rowCount": 50,
+        "sha256": "c9e8c7c49484adb47efacb2f8883e2740ef890978df8374de3e0a707c17caa20"
+      },
+      {
+        "page": 3,
+        "url": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1&page=3",
+        "headerText": "Displaying 151 - 200 of 276",
+        "start": 151,
+        "end": 200,
+        "rowCount": 50,
+        "sha256": "b702eb346df708038a88ad59da2d5981b3f8666bb24e4d71f016baf34469ea98"
+      },
+      {
+        "page": 4,
+        "url": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1&page=4",
+        "headerText": "Displaying 201 - 250 of 276",
+        "start": 201,
+        "end": 250,
+        "rowCount": 50,
+        "sha256": "7b389562de93b1bd550909369df967cc717e805dd1c695364d9bfdd63c0ed7ca"
+      },
+      {
+        "page": 5,
+        "url": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1&page=5",
+        "headerText": "Displaying 251 - 276 of 276",
+        "start": 251,
+        "end": 276,
+        "rowCount": 26,
+        "sha256": "5c43b8b43bcee2d6f2aa4fa1025cabf121465bfbdf70ea3b52872418f0b675b2"
+      }
+    ],
+    "acceptedHeaderCount": 284,
+    "acceptedHeaderText": "Displaying 1 - 50 of 284",
+    "acceptedHeaderRetrievedAt": "2026-09-04T16:52:37.571398+00:00",
+    "note": "This file is the paginated Active HTML directory recollection. It is not the downloadable bulk roster. The homepage card keeps the 2026-09-04 header count of 284. Repeated UTC IDs are separate directory result rows and are stored as returned.",
+    "repeatedUtcIdGroups": 7
+  },
+  "rows": [
+    {
+      "resultIndex": 1,
+      "utcId": "22841",
+      "name": "7Lenora, LLC",
+      "dba": [
+        "DonateKitsap"
+      ],
+      "ubi": "604606868",
+      "usdot": "4004306",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49374"
+    },
+    {
+      "resultIndex": 2,
+      "utcId": "19874",
+      "name": "A Perfect Mover LLC",
+      "dba": [
+        "A Perfect Mover"
+      ],
+      "ubi": "604321980",
+      "usdot": "3264337",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46379"
+    },
+    {
+      "resultIndex": 3,
+      "utcId": "17298",
+      "name": "A2B Moving & Storage LLC",
+      "dba": [],
+      "ubi": "603335999",
+      "usdot": "1941425",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43780"
+    },
+    {
+      "resultIndex": 4,
+      "utcId": "13593",
+      "name": "ABLE MOVING, INC.",
+      "dba": [],
+      "ubi": "602410289",
+      "usdot": "1910143",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40028"
+    },
+    {
+      "resultIndex": 5,
+      "utcId": "14785",
+      "name": "Access Gentle Moving Corp.",
+      "dba": [
+        "Access Gentle Moving"
+      ],
+      "ubi": "602502002",
+      "usdot": "1370158",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41220"
+    },
+    {
+      "resultIndex": 6,
+      "utcId": "22909",
+      "name": "Accurate NW Moves LLC",
+      "dba": [],
+      "ubi": "604728226",
+      "usdot": "3700672",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49443"
+    },
+    {
+      "resultIndex": 7,
+      "utcId": "11429",
+      "name": "ACE Relocation Systems, Inc.",
+      "dba": [],
+      "ubi": "313012882",
+      "usdot": "1052359",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/37864"
+    },
+    {
+      "resultIndex": 8,
+      "utcId": "16430",
+      "name": "Adam's Moving and Delivery Service, LLC",
+      "dba": [],
+      "ubi": "602536995",
+      "usdot": "1594129",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42865"
+    },
+    {
+      "resultIndex": 9,
+      "utcId": "23676",
+      "name": "Affordable Movers LLC",
+      "dba": [],
+      "ubi": "604154680",
+      "usdot": "4204695",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50219"
+    },
+    {
+      "resultIndex": 10,
+      "utcId": "16002",
+      "name": "Air Van Moving & Storage Inc.",
+      "dba": [
+        "Air Van NorthAmerican"
+      ],
+      "ubi": "600464824",
+      "usdot": "1215456",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42437"
+    },
+    {
+      "resultIndex": 11,
+      "utcId": "22528",
+      "name": "Akerman, Paul James",
+      "dba": [
+        "PaultheMover"
+      ],
+      "ubi": "604812709",
+      "usdot": "4086136",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49057"
+    },
+    {
+      "resultIndex": 12,
+      "utcId": "3152",
+      "name": "Alaska Coast Transport, Inc.",
+      "dba": [
+        "Act Port Services"
+      ],
+      "ubi": "600497199",
+      "usdot": "230283",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/29587"
+    },
+    {
+      "resultIndex": 13,
+      "utcId": "15485",
+      "name": "Alaska Seavan Inc.",
+      "dba": [
+        "Mitchell Moving & Storage"
+      ],
+      "ubi": "600020390",
+      "usdot": "12103",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41920"
+    },
+    {
+      "resultIndex": 14,
+      "utcId": "14870",
+      "name": "All Ready Moving, LLC",
+      "dba": [
+        "All Ready Moving & Storage"
+      ],
+      "ubi": "602341394",
+      "usdot": "2083124",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41305"
+    },
+    {
+      "resultIndex": 15,
+      "utcId": "15850",
+      "name": "All Star Transfer, Laron Williams Inc.",
+      "dba": [],
+      "ubi": "601550951",
+      "usdot": "533989",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42285"
+    },
+    {
+      "resultIndex": 16,
+      "utcId": "13663",
+      "name": "Alliance Moving, Inc.",
+      "dba": [],
+      "ubi": "602286211",
+      "usdot": "1127257",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40098"
+    },
+    {
+      "resultIndex": 17,
+      "utcId": "6954",
+      "name": "Allied Van Lines, Inc.",
+      "dba": [
+        "Sirva Inc."
+      ],
+      "ubi": "409008902",
+      "usdot": "76235",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/33389"
+    },
+    {
+      "resultIndex": 18,
+      "utcId": "15993",
+      "name": "Allwest Transportation, Inc.",
+      "dba": [
+        "Allwest Moving and Storage"
+      ],
+      "ubi": "601331470",
+      "usdot": "1277174",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42428"
+    },
+    {
+      "resultIndex": 19,
+      "utcId": "16015",
+      "name": "ALOHA JOE MOVERS, LLC",
+      "dba": [
+        "ALOHA JOE MOVERS"
+      ],
+      "ubi": "602240622",
+      "usdot": "1913611",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42450"
+    },
+    {
+      "resultIndex": 20,
+      "utcId": "20607",
+      "name": "Americam Movers LLC",
+      "dba": [],
+      "ubi": "604430839",
+      "usdot": "3288640",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47118"
+    },
+    {
+      "resultIndex": 21,
+      "utcId": "16079",
+      "name": "American Moving Co Inc",
+      "dba": [],
+      "ubi": "602753501",
+      "usdot": "1009960",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42514"
+    },
+    {
+      "resultIndex": 22,
+      "utcId": "19097",
+      "name": "AMS Moving & Storage of Portland, LLC",
+      "dba": [
+        "All My Sons Moving & Storage"
+      ],
+      "ubi": "602840329",
+      "usdot": "902467",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45586"
+    },
+    {
+      "resultIndex": 23,
+      "utcId": "17751",
+      "name": "ANC Movers Inc.",
+      "dba": [],
+      "ubi": "603525219",
+      "usdot": "2877082",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/44237"
+    },
+    {
+      "resultIndex": 24,
+      "utcId": "9614",
+      "name": "ART NORDANG TRUCKING INC",
+      "dba": [],
+      "ubi": "249001073",
+      "usdot": "038491",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/36049"
+    },
+    {
+      "resultIndex": 25,
+      "utcId": "23855",
+      "name": "Asap Movers LLC",
+      "dba": [
+        "Asap Movers"
+      ],
+      "ubi": "605311619",
+      "usdot": "4119742",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50399"
+    },
+    {
+      "resultIndex": 26,
+      "utcId": "19675",
+      "name": "ASD Ventures Inc.",
+      "dba": [
+        "College Hunks Hauling Junk & Moving"
+      ],
+      "ubi": "604287195",
+      "usdot": "3151264",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46177"
+    },
+    {
+      "resultIndex": 27,
+      "utcId": "13954",
+      "name": "ASM LLC",
+      "dba": [
+        "All Service Moving"
+      ],
+      "ubi": "603093984",
+      "usdot": "1863079",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40389"
+    },
+    {
+      "resultIndex": 28,
+      "utcId": "24846",
+      "name": "ASM Seattle S LLC",
+      "dba": [
+        "All Service Moving"
+      ],
+      "ubi": "605812664",
+      "usdot": "5523307",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51403"
+    },
+    {
+      "resultIndex": 29,
+      "utcId": "3869",
+      "name": "AUSMUS TRUCKING INC",
+      "dba": [
+        "A T I",
+        "ATI"
+      ],
+      "ubi": "601364214",
+      "usdot": "027497",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/30304"
+    },
+    {
+      "resultIndex": 30,
+      "utcId": "14836",
+      "name": "B & Z Moving LLC",
+      "dba": [],
+      "ubi": "603273063",
+      "usdot": "2377026",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41271"
+    },
+    {
+      "resultIndex": 31,
+      "utcId": "19727",
+      "name": "Backbreakers NW, LLC",
+      "dba": [],
+      "ubi": "603297599",
+      "usdot": "3166061",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46229"
+    },
+    {
+      "resultIndex": 32,
+      "utcId": "13658",
+      "name": "Ballard Preferred Moving, Inc.",
+      "dba": [],
+      "ubi": "601701478",
+      "usdot": "2106847",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40093"
+    },
+    {
+      "resultIndex": 33,
+      "utcId": "16351",
+      "name": "Bellingham Transfer & Storage, Inc.",
+      "dba": [
+        "Move Northwest",
+        "Olympic Move Group"
+      ],
+      "ubi": "600062942",
+      "usdot": "2308242",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42786"
+    },
+    {
+      "resultIndex": 34,
+      "utcId": "24299",
+      "name": "Bernd Moving & Storage, LLC",
+      "dba": [],
+      "ubi": "605341915",
+      "usdot": "4373607",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50846"
+    },
+    {
+      "resultIndex": 35,
+      "utcId": "19914",
+      "name": "Bhare Pac LLC",
+      "dba": [
+        "College Hunks Hauling Junk & Moving"
+      ],
+      "ubi": "604247444",
+      "usdot": "3118702",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46419"
+    },
+    {
+      "resultIndex": 36,
+      "utcId": "13468",
+      "name": "Big Al's Specialty Movers, Inc.",
+      "dba": [],
+      "ubi": "602362040",
+      "usdot": "1057263",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/39903"
+    },
+    {
+      "resultIndex": 37,
+      "utcId": "20545",
+      "name": "Bigfoot Moving Service LLC",
+      "dba": [],
+      "ubi": "603496238",
+      "usdot": "2631022",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47056"
+    },
+    {
+      "resultIndex": 38,
+      "utcId": "23637",
+      "name": "Blue Mountain Moving LLC",
+      "dba": [],
+      "ubi": "604958726",
+      "usdot": "3964261",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50180"
+    },
+    {
+      "resultIndex": 39,
+      "utcId": "7005",
+      "name": "Boush Moving & Storage, Inc.",
+      "dba": [],
+      "ubi": "275003780",
+      "usdot": "1890562",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/33440"
+    },
+    {
+      "resultIndex": 40,
+      "utcId": "18048",
+      "name": "Boxes and Packaging Inc.",
+      "dba": [
+        "Quick Move Transport and Storage"
+      ],
+      "ubi": "603486383",
+      "usdot": "2944590",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/44535"
+    },
+    {
+      "resultIndex": 41,
+      "utcId": "23998",
+      "name": "Bravo Moving & Storage LLC",
+      "dba": [],
+      "ubi": "605645444",
+      "usdot": "4336604",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50543"
+    },
+    {
+      "resultIndex": 42,
+      "utcId": "16021",
+      "name": "BUDGET MOVING, INC.",
+      "dba": [
+        "BUDGET MOVING"
+      ],
+      "ubi": "602313472",
+      "usdot": "2071367",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42456"
+    },
+    {
+      "resultIndex": 43,
+      "utcId": "24736",
+      "name": "Cal's Moving Help, LLC",
+      "dba": [
+        "Cal's Moving & Storage"
+      ],
+      "ubi": "606217331",
+      "usdot": "3311673",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51292"
+    },
+    {
+      "resultIndex": 44,
+      "utcId": "16080",
+      "name": "Can't Stop Moving, LLC",
+      "dba": [],
+      "ubi": "603129934",
+      "usdot": "1934023",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42515"
+    },
+    {
+      "resultIndex": 45,
+      "utcId": "24447",
+      "name": "Caravan Moving LLC",
+      "dba": [],
+      "ubi": "605961431",
+      "usdot": "4476646",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50995"
+    },
+    {
+      "resultIndex": 46,
+      "utcId": "14772",
+      "name": "Cascade Moving & Storage Inc.",
+      "dba": [],
+      "ubi": "600288786",
+      "usdot": "1699274",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41207"
+    },
+    {
+      "resultIndex": 47,
+      "utcId": "13691",
+      "name": "Cement Distributors, Inc",
+      "dba": [],
+      "ubi": "600165802",
+      "usdot": "193147",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40126"
+    },
+    {
+      "resultIndex": 48,
+      "utcId": "13187",
+      "name": "Central Moving & Storage LLC",
+      "dba": [],
+      "ubi": "601883287",
+      "usdot": "1181454",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/39622"
+    },
+    {
+      "resultIndex": 49,
+      "utcId": "22501",
+      "name": "Central Washington Movers LLC",
+      "dba": [],
+      "ubi": "604701537",
+      "usdot": "3845201",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49030"
+    },
+    {
+      "resultIndex": 50,
+      "utcId": "10244",
+      "name": "Chelan Transfer Co., Inc",
+      "dba": [],
+      "ubi": "042000002",
+      "usdot": "27961",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/36679"
+    },
+    {
+      "resultIndex": 51,
+      "utcId": "17497",
+      "name": "Cherish Moving LLC",
+      "dba": [],
+      "ubi": "603335119",
+      "usdot": "2440980",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43980"
+    },
+    {
+      "resultIndex": 52,
+      "utcId": "19251",
+      "name": "CHHJ Seattle LLC",
+      "dba": [
+        "College Hunks Hauling Junk & Moving"
+      ],
+      "ubi": "604190746",
+      "usdot": "2725956",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45744"
+    },
+    {
+      "resultIndex": 53,
+      "utcId": "19251",
+      "name": "CHHJ Seattle LLC",
+      "dba": [
+        "College Hunks Hauling Junk & Moving"
+      ],
+      "ubi": "604190746",
+      "usdot": "3074631",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45744"
+    },
+    {
+      "resultIndex": 54,
+      "utcId": "10719",
+      "name": "Chip's Moving & Delivery II Inc.",
+      "dba": [
+        "Chip's Moving & Delivery"
+      ],
+      "ubi": "602891477",
+      "usdot": "2081332",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/37154"
+    },
+    {
+      "resultIndex": 55,
+      "utcId": "15599",
+      "name": "Chipman Moving & Storage, Inc.",
+      "dba": [
+        "Chipman Relocations",
+        "Chipman Relocation & Logistics"
+      ],
+      "ubi": "600354852",
+      "usdot": "2014603",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42034"
+    },
+    {
+      "resultIndex": 56,
+      "utcId": "23244",
+      "name": "Chuys Moving LLC",
+      "dba": [
+        "Chuys Moving"
+      ],
+      "ubi": "605216091",
+      "usdot": "4070807",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49781"
+    },
+    {
+      "resultIndex": 57,
+      "utcId": "15711",
+      "name": "Clerget Brothers Inc",
+      "dba": [],
+      "ubi": "600551796",
+      "usdot": "1865233",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42146"
+    },
+    {
+      "resultIndex": 58,
+      "utcId": "17974",
+      "name": "Clutter Inc.",
+      "dba": [
+        "Clutter LLC"
+      ],
+      "ubi": "603572359",
+      "usdot": "2719785",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/44460"
+    },
+    {
+      "resultIndex": 59,
+      "utcId": "14987",
+      "name": "Coleman American Moving Services of Washington, LLC",
+      "dba": [],
+      "ubi": "602841686",
+      "usdot": "1891374",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41422"
+    },
+    {
+      "resultIndex": 60,
+      "utcId": "16176",
+      "name": "COLUMBIA PACIFIC TRANSPORT CO.",
+      "dba": [],
+      "ubi": "034001963",
+      "usdot": "027971",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42611"
+    },
+    {
+      "resultIndex": 61,
+      "utcId": "20810",
+      "name": "Comfortable Moving LLC",
+      "dba": [
+        "Comfortable Moving"
+      ],
+      "ubi": "604557412",
+      "usdot": "3236736",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47323"
+    },
+    {
+      "resultIndex": 62,
+      "utcId": "23898",
+      "name": "Connor's Hauling Service LLC",
+      "dba": [],
+      "ubi": "605282145",
+      "usdot": "4303428",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50443"
+    },
+    {
+      "resultIndex": 63,
+      "utcId": "15995",
+      "name": "Continental Van Lines, Inc.",
+      "dba": [
+        "Continental"
+      ],
+      "ubi": "578018805",
+      "usdot": "11997",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42430"
+    },
+    {
+      "resultIndex": 64,
+      "utcId": "16004",
+      "name": "Corporate Moving Systems, Inc.",
+      "dba": [
+        "CMS Relocation & Logistics",
+        "Mesa Moving of Washington"
+      ],
+      "ubi": "601026643",
+      "usdot": "505087",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42439"
+    },
+    {
+      "resultIndex": 65,
+      "utcId": "19304",
+      "name": "Diarra Moving & Delivery Services LLC",
+      "dba": [],
+      "ubi": "604193147",
+      "usdot": "3069351",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45798"
+    },
+    {
+      "resultIndex": 66,
+      "utcId": "18336",
+      "name": "Dolly, Inc.",
+      "dba": [
+        "Dolly"
+      ],
+      "ubi": "603437688",
+      "usdot": "N/A",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/44824"
+    },
+    {
+      "resultIndex": 67,
+      "utcId": "18336",
+      "name": "Dolly, Inc.",
+      "dba": [
+        "Dolly"
+      ],
+      "ubi": "603437688",
+      "usdot": "Under 16,001",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/44824"
+    },
+    {
+      "resultIndex": 68,
+      "utcId": "21794",
+      "name": "Door To Door Moving, LLC",
+      "dba": [],
+      "ubi": "604785471",
+      "usdot": "3722201",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/48313"
+    },
+    {
+      "resultIndex": 69,
+      "utcId": "20852",
+      "name": "Dubonosov, Artur",
+      "dba": [
+        "Piano Moving Art"
+      ],
+      "ubi": "604527994",
+      "usdot": "3205132",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47365"
+    },
+    {
+      "resultIndex": 70,
+      "utcId": "11432",
+      "name": "EAGLE TRANSFER CO.,INC",
+      "dba": [
+        "EAGLE TRANSFER CO."
+      ],
+      "ubi": "048005423",
+      "usdot": "312922",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/37867"
+    },
+    {
+      "resultIndex": 71,
+      "utcId": "24231",
+      "name": "Eagle Van Lines, Inc.",
+      "dba": [],
+      "ubi": "605883298",
+      "usdot": "388638",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50777"
+    },
+    {
+      "resultIndex": 72,
+      "utcId": "21318",
+      "name": "Easy Company Moving LLC",
+      "dba": [
+        "Easy Company Moving"
+      ],
+      "ubi": "604685204",
+      "usdot": "3003858",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47834"
+    },
+    {
+      "resultIndex": 73,
+      "utcId": "24952",
+      "name": "EasyMove Seattle LLC",
+      "dba": [],
+      "ubi": "606302868",
+      "usdot": "9320256",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51510"
+    },
+    {
+      "resultIndex": 74,
+      "utcId": "16091",
+      "name": "Effort Enterprises of Tacoma, Inc.",
+      "dba": [
+        "Atlantic Relocation Systems"
+      ],
+      "ubi": "603277851",
+      "usdot": "2385545",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42526"
+    },
+    {
+      "resultIndex": 75,
+      "utcId": "24146",
+      "name": "Elegant Moving LLC",
+      "dba": [],
+      "ubi": "604906646",
+      "usdot": "4184342",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50692"
+    },
+    {
+      "resultIndex": 76,
+      "utcId": "15439",
+      "name": "Elmer's Express, LLC",
+      "dba": [
+        "Elmer's Express Delivery"
+      ],
+      "ubi": "603359312",
+      "usdot": "2025911",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41874"
+    },
+    {
+      "resultIndex": 77,
+      "utcId": "17945",
+      "name": "Eric's Small Moves & Delivery LLC",
+      "dba": [],
+      "ubi": "604035938",
+      "usdot": "2943697",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/44431"
+    },
+    {
+      "resultIndex": 78,
+      "utcId": "23014",
+      "name": "Established Moving & Storage of Seattle LLC",
+      "dba": [
+        "All My Sons Moving & Storage"
+      ],
+      "ubi": "605011189",
+      "usdot": "4006516",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49548"
+    },
+    {
+      "resultIndex": 79,
+      "utcId": "14564",
+      "name": "Evergreen Moving Systems, Inc.",
+      "dba": [],
+      "ubi": "600061567",
+      "usdot": "2068471",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40999"
+    },
+    {
+      "resultIndex": 80,
+      "utcId": "15998",
+      "name": "EVERGREEN TRANSFER & STORAGE, INC.",
+      "dba": [],
+      "ubi": "601704681",
+      "usdot": "1186062",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42433"
+    },
+    {
+      "resultIndex": 81,
+      "utcId": "15851",
+      "name": "EXPERT MOVING & STORAGE INC.",
+      "dba": [],
+      "ubi": "601413804",
+      "usdot": "513369",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42286"
+    },
+    {
+      "resultIndex": 82,
+      "utcId": "9307",
+      "name": "Express Installation Services, Inc.",
+      "dba": [],
+      "ubi": "602707451",
+      "usdot": "1859215",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/35742"
+    },
+    {
+      "resultIndex": 83,
+      "utcId": "22516",
+      "name": "Fabulous Movers LLC",
+      "dba": [],
+      "ubi": "604919452",
+      "usdot": "3901646",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49045"
+    },
+    {
+      "resultIndex": 84,
+      "utcId": "23653",
+      "name": "Felton Moving LLC",
+      "dba": [],
+      "ubi": "604812157",
+      "usdot": "4200845",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50196"
+    },
+    {
+      "resultIndex": 85,
+      "utcId": "13295",
+      "name": "Filon, Pavel S.",
+      "dba": [
+        "Rainier Delivery",
+        "Rainbow Movers"
+      ],
+      "ubi": "603085972",
+      "usdot": "2153459",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/39730"
+    },
+    {
+      "resultIndex": 86,
+      "utcId": "16692",
+      "name": "First Due Inc.",
+      "dba": [
+        "First Due Movers"
+      ],
+      "ubi": "602985701",
+      "usdot": "1990914",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43171"
+    },
+    {
+      "resultIndex": 87,
+      "utcId": "19772",
+      "name": "Five Stars Delivery LLC",
+      "dba": [],
+      "ubi": "604225769",
+      "usdot": "3098829",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46274"
+    },
+    {
+      "resultIndex": 88,
+      "utcId": "24339",
+      "name": "Flex Storage Inc",
+      "dba": [],
+      "ubi": "605896789",
+      "usdot": "4148650",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50886"
+    },
+    {
+      "resultIndex": 89,
+      "utcId": "14784",
+      "name": "Gentle Giant Moving Company (West), LLC",
+      "dba": [
+        "Gentle Giant Moving & Storage"
+      ],
+      "ubi": "602447158",
+      "usdot": "373544",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41219"
+    },
+    {
+      "resultIndex": 90,
+      "utcId": "21970",
+      "name": "Gentle John's Moving of Oregon Inc",
+      "dba": [
+        "Gentle John's Moving"
+      ],
+      "ubi": "604825560",
+      "usdot": "3443547",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/48494"
+    },
+    {
+      "resultIndex": 91,
+      "utcId": "18850",
+      "name": "Glavin Moving Company",
+      "dba": [],
+      "ubi": "604098912",
+      "usdot": "2486455",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45339"
+    },
+    {
+      "resultIndex": 92,
+      "utcId": "20566",
+      "name": "GM Move Transport LLC",
+      "dba": [],
+      "ubi": "604440432",
+      "usdot": "3295516",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47077"
+    },
+    {
+      "resultIndex": 93,
+      "utcId": "13611",
+      "name": "Golden Port Services, Inc.",
+      "dba": [],
+      "ubi": "603129117",
+      "usdot": "2197278",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40046"
+    },
+    {
+      "resultIndex": 94,
+      "utcId": "13595",
+      "name": "Golden Services, LLC",
+      "dba": [],
+      "ubi": "601779635",
+      "usdot": "687820",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40030"
+    },
+    {
+      "resultIndex": 95,
+      "utcId": "24613",
+      "name": "Grandma's Boy Moving LLC",
+      "dba": [],
+      "ubi": "606015058",
+      "usdot": "3377176",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51166"
+    },
+    {
+      "resultIndex": 96,
+      "utcId": "15988",
+      "name": "Groat Bros Inc.",
+      "dba": [
+        "Ridgefield Woodwaste Co."
+      ],
+      "ubi": "600056141",
+      "usdot": "249090",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42423"
+    },
+    {
+      "resultIndex": 97,
+      "utcId": "20059",
+      "name": "GS Moving Services LLC",
+      "dba": [
+        "Eco-Movers"
+      ],
+      "ubi": "604374615",
+      "usdot": "3227005",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46565"
+    },
+    {
+      "resultIndex": 98,
+      "utcId": "13364",
+      "name": "Gus & Jack Moving Company LLC",
+      "dba": [
+        "Sno-King Moving Co."
+      ],
+      "ubi": "603104659",
+      "usdot": "2256235",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/39799"
+    },
+    {
+      "resultIndex": 99,
+      "utcId": "16253",
+      "name": "Hansen Bros. Transfer & Storage Co. Inc.",
+      "dba": [],
+      "ubi": "600025086",
+      "usdot": "8257",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42688"
+    },
+    {
+      "resultIndex": 100,
+      "utcId": "16378",
+      "name": "HAROLD LEMAY ENTERPRISES, INC.",
+      "dba": [
+        "BUTLERS COVE REFUSE SERVICE",
+        "CITY SANITARY CO.",
+        "EGH DISPOSAL",
+        "HARBOR DISPOSAL CO.",
+        "JOE'S REFUSE SERVICE",
+        "LAKEWOOD REFUSE SERVICE",
+        "PACIFIC DISPOSAL",
+        "PIERCE COUNTY REFUSE",
+        "RURAL GARBAGE SERVICE",
+        "WHITE PASS GARBAGE CO.",
+        "ABERDEEN SANITATION COMPANY"
+      ],
+      "ubi": "278036061",
+      "usdot": "545444",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42813"
+    },
+    {
+      "resultIndex": 101,
+      "utcId": "17288",
+      "name": "Help-U-Move, Inc.",
+      "dba": [
+        "Help-U-Move"
+      ],
+      "ubi": "602209789",
+      "usdot": "482337",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43770"
+    },
+    {
+      "resultIndex": 102,
+      "utcId": "23691",
+      "name": "Heritage Moving Solutions, LLC",
+      "dba": [],
+      "ubi": "605523568",
+      "usdot": "4271365",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50234"
+    },
+    {
+      "resultIndex": 103,
+      "utcId": "16088",
+      "name": "Hi-Line Moving Services, Inc.",
+      "dba": [],
+      "ubi": "603206316",
+      "usdot": "877828",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42523"
+    },
+    {
+      "resultIndex": 104,
+      "utcId": "14778",
+      "name": "Hill Moving Services, Inc.",
+      "dba": [
+        "Hill Moving Services"
+      ],
+      "ubi": "601662500",
+      "usdot": "534666",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41213"
+    },
+    {
+      "resultIndex": 105,
+      "utcId": "6608",
+      "name": "Hogland Transfer Co. (A Corp.)",
+      "dba": [],
+      "ubi": "313010945",
+      "usdot": "0008264",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/33043"
+    },
+    {
+      "resultIndex": 106,
+      "utcId": "20321",
+      "name": "Home2Home Moving LLC",
+      "dba": [],
+      "ubi": "604467560",
+      "usdot": "3295264",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46829"
+    },
+    {
+      "resultIndex": 107,
+      "utcId": "17651",
+      "name": "Homestead Move and Estate Services LLC",
+      "dba": [],
+      "ubi": "603408392",
+      "usdot": "2811502",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/44137"
+    },
+    {
+      "resultIndex": 108,
+      "utcId": "22974",
+      "name": "Huge Moving & Storage Inc",
+      "dba": [
+        "Royalty Moving & Storage"
+      ],
+      "ubi": "605117720",
+      "usdot": "4040232",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49508"
+    },
+    {
+      "resultIndex": 109,
+      "utcId": "21294",
+      "name": "Hylan, Nicholas",
+      "dba": [
+        "Hylan Moving"
+      ],
+      "ubi": "604543272",
+      "usdot": "3528122",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47810"
+    },
+    {
+      "resultIndex": 110,
+      "utcId": "23051",
+      "name": "Immediate Relocation Services LLC",
+      "dba": [],
+      "ubi": "604803328",
+      "usdot": "3981908",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49586"
+    },
+    {
+      "resultIndex": 111,
+      "utcId": "23929",
+      "name": "InMove LLC",
+      "dba": [],
+      "ubi": "605330099",
+      "usdot": "4271830",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50474"
+    },
+    {
+      "resultIndex": 112,
+      "utcId": "16290",
+      "name": "Interstate Wood Products, Inc.",
+      "dba": [],
+      "ubi": "601048319",
+      "usdot": "74749",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42725"
+    },
+    {
+      "resultIndex": 113,
+      "utcId": "24900",
+      "name": "Its A Snap Movers Inc",
+      "dba": [],
+      "ubi": "606227843",
+      "usdot": "991409",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51458"
+    },
+    {
+      "resultIndex": 114,
+      "utcId": "24241",
+      "name": "J-Lask LLC",
+      "dba": [
+        "Legend Junk Removal"
+      ],
+      "ubi": "604525685",
+      "usdot": "3829584",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50787"
+    },
+    {
+      "resultIndex": 115,
+      "utcId": "8977",
+      "name": "Jayhawk Enterprises, Inc.",
+      "dba": [
+        "Sound Moving & Storage Puget Sound Transfer & Storage Puget Sound Excursions"
+      ],
+      "ubi": "600334384",
+      "usdot": "430203",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/35412"
+    },
+    {
+      "resultIndex": 116,
+      "utcId": "24566",
+      "name": "JD's Moving LLC",
+      "dba": [],
+      "ubi": "605957408",
+      "usdot": "4274207",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51118"
+    },
+    {
+      "resultIndex": 117,
+      "utcId": "13669",
+      "name": "JIM'S TRANSFER INC",
+      "dba": [
+        "DEVRIES MOVING, PACKING & STORAGE"
+      ],
+      "ubi": "328028324",
+      "usdot": "3154189",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40104"
+    },
+    {
+      "resultIndex": 118,
+      "utcId": "21656",
+      "name": "Job4Movers LLC",
+      "dba": [],
+      "ubi": "604385045",
+      "usdot": "3304220",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/48175"
+    },
+    {
+      "resultIndex": 119,
+      "utcId": "22921",
+      "name": "John Frank LLC",
+      "dba": [],
+      "ubi": "604956155",
+      "usdot": "3936984",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49455"
+    },
+    {
+      "resultIndex": 120,
+      "utcId": "24841",
+      "name": "John Volken Academy WA LLC",
+      "dba": [
+        "Academy Movers"
+      ],
+      "ubi": "606082602",
+      "usdot": "4571722",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51398"
+    },
+    {
+      "resultIndex": 121,
+      "utcId": "16684",
+      "name": "Johnson's Hauling LLC",
+      "dba": [
+        "Johnson's Hauling & Moving"
+      ],
+      "ubi": "603091319",
+      "usdot": "2522898",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43163"
+    },
+    {
+      "resultIndex": 122,
+      "utcId": "15163",
+      "name": "Jordan River Moving, LLC",
+      "dba": [
+        "Jordan River Moving & Storage",
+        "SeaPort Moving & Storage"
+      ],
+      "ubi": "602545240",
+      "usdot": "901418",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41598"
+    },
+    {
+      "resultIndex": 123,
+      "utcId": "19589",
+      "name": "Joy Moving Company, Inc.",
+      "dba": [],
+      "ubi": "603615165",
+      "usdot": "3131167",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46091"
+    },
+    {
+      "resultIndex": 124,
+      "utcId": "20261",
+      "name": "Kastl Express LLC",
+      "dba": [],
+      "ubi": "604193545",
+      "usdot": "3215621",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46769"
+    },
+    {
+      "resultIndex": 125,
+      "utcId": "20778",
+      "name": "Keep Moving Inc.",
+      "dba": [],
+      "ubi": "604238899",
+      "usdot": "3110677",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47291"
+    },
+    {
+      "resultIndex": 126,
+      "utcId": "20622",
+      "name": "Keystone Hauling Services, LLC",
+      "dba": [
+        "College Hunks Hauling Junk and Moving",
+        "College H.U.N.K.S Moving",
+        "College H.U.N.K.S Hauling Junk & Moving"
+      ],
+      "ubi": "604464613",
+      "usdot": "3339968",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47133"
+    },
+    {
+      "resultIndex": 127,
+      "utcId": "20850",
+      "name": "Kingdom Mover LLC",
+      "dba": [
+        "Kingdom Movers"
+      ],
+      "ubi": "604387066",
+      "usdot": "3251897",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47363"
+    },
+    {
+      "resultIndex": 128,
+      "utcId": "21336",
+      "name": "KLM Movers LLC",
+      "dba": [
+        "KLM Movers"
+      ],
+      "ubi": "604686063",
+      "usdot": "1750795",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47852"
+    },
+    {
+      "resultIndex": 129,
+      "utcId": "19030",
+      "name": "Lake Union Movers, LLC",
+      "dba": [],
+      "ubi": "604075722",
+      "usdot": "3054912",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45519"
+    },
+    {
+      "resultIndex": 130,
+      "utcId": "9054",
+      "name": "Larry Trapp Trucking, Inc.",
+      "dba": [],
+      "ubi": "601290980",
+      "usdot": "13172",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/35489"
+    },
+    {
+      "resultIndex": 131,
+      "utcId": "22276",
+      "name": "Let's Move LLC",
+      "dba": [
+        "Let's Move"
+      ],
+      "ubi": "604549261",
+      "usdot": "03691011",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/48802"
+    },
+    {
+      "resultIndex": 132,
+      "utcId": "24527",
+      "name": "Lilac Movers LLC",
+      "dba": [],
+      "ubi": "605962679",
+      "usdot": "4478542",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51077"
+    },
+    {
+      "resultIndex": 133,
+      "utcId": "13428",
+      "name": "Lincoln Moving & Storage Co Inc",
+      "dba": [],
+      "ubi": "178005503",
+      "usdot": "153161",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/39863"
+    },
+    {
+      "resultIndex": 134,
+      "utcId": "22562",
+      "name": "Magik Corp.",
+      "dba": [
+        "Magik Relocation"
+      ],
+      "ubi": "604863196",
+      "usdot": "3433024",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49092"
+    },
+    {
+      "resultIndex": 135,
+      "utcId": "23582",
+      "name": "Managed Moves LLC",
+      "dba": [
+        "Managed Moves"
+      ],
+      "ubi": "605431630",
+      "usdot": "2899598",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50121"
+    },
+    {
+      "resultIndex": 136,
+      "utcId": "21217",
+      "name": "Mar One Piano LLC",
+      "dba": [
+        "A-1 Pianos, A-1 Piano Movers & Storage"
+      ],
+      "ubi": "604421099",
+      "usdot": "3299710",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47731"
+    },
+    {
+      "resultIndex": 137,
+      "utcId": "16001",
+      "name": "Mark Doubravsky Trucking, Inc.",
+      "dba": [],
+      "ubi": "602050770",
+      "usdot": "894898",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42436"
+    },
+    {
+      "resultIndex": 138,
+      "utcId": "14781",
+      "name": "MARTINSON PIANO MOVING, LLC",
+      "dba": [],
+      "ubi": "602137924",
+      "usdot": "1946632",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41216"
+    },
+    {
+      "resultIndex": 139,
+      "utcId": "9682",
+      "name": "McNeight Express, Inc.",
+      "dba": [],
+      "ubi": "601098421",
+      "usdot": "78149",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/36117"
+    },
+    {
+      "resultIndex": 140,
+      "utcId": "19945",
+      "name": "Mendez Movers LLC",
+      "dba": [],
+      "ubi": "604196927",
+      "usdot": "3170358",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46450"
+    },
+    {
+      "resultIndex": 141,
+      "utcId": "3691",
+      "name": "Mercer Trucking Company, Inc.",
+      "dba": [],
+      "ubi": "329006360",
+      "usdot": "027479",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/30126"
+    },
+    {
+      "resultIndex": 142,
+      "utcId": "11736",
+      "name": "Merchant's Parcel Delivery, Inc.",
+      "dba": [
+        "Olympic Move Group",
+        "Move Northwest",
+        "Lile Moving & Storage"
+      ],
+      "ubi": "181006883",
+      "usdot": "527782",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/38171"
+    },
+    {
+      "resultIndex": 143,
+      "utcId": "24239",
+      "name": "Mercury Moving LLC",
+      "dba": [],
+      "ubi": "605731862",
+      "usdot": "4389893",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50785"
+    },
+    {
+      "resultIndex": 144,
+      "utcId": "15333",
+      "name": "Metropolitan Movers, Inc.",
+      "dba": [
+        "(The) Family Movers, Metropolitan / Family Movers"
+      ],
+      "ubi": "278048169",
+      "usdot": "1006044",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41768"
+    },
+    {
+      "resultIndex": 145,
+      "utcId": "6920",
+      "name": "Middle-State Hauling Co. Inc.",
+      "dba": [],
+      "ubi": "192001612",
+      "usdot": "304293",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/33355"
+    },
+    {
+      "resultIndex": 146,
+      "utcId": "22052",
+      "name": "Millennium Moving & Installing, LLC",
+      "dba": [],
+      "ubi": "604660070",
+      "usdot": "3557845",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/48577"
+    },
+    {
+      "resultIndex": 147,
+      "utcId": "16043",
+      "name": "Mironenko Brothers, Inc.",
+      "dba": [
+        "Good Old Movers"
+      ],
+      "ubi": "602813062",
+      "usdot": "1356585",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42478"
+    },
+    {
+      "resultIndex": 148,
+      "utcId": "16048",
+      "name": "Motivated Movers, Inc.",
+      "dba": [],
+      "ubi": "602567294",
+      "usdot": "2142405",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42483"
+    },
+    {
+      "resultIndex": 149,
+      "utcId": "23773",
+      "name": "Mount Si Logistics LLC",
+      "dba": [
+        "Mount Si Movers",
+        "Mount Si Junk Removal"
+      ],
+      "ubi": "605536837",
+      "usdot": "4240318",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50317"
+    },
+    {
+      "resultIndex": 150,
+      "utcId": "16258",
+      "name": "Mountain Trucking Co., Inc.",
+      "dba": [
+        "Mountain Moving & Storage",
+        "M&E Transportation"
+      ],
+      "ubi": "601692636",
+      "usdot": "885643",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42693"
+    },
+    {
+      "resultIndex": 151,
+      "utcId": "21124",
+      "name": "Move Dudes LLC",
+      "dba": [],
+      "ubi": "604630036",
+      "usdot": "3459411",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47638"
+    },
+    {
+      "resultIndex": 152,
+      "utcId": "24293",
+      "name": "Move It Sis, LLC",
+      "dba": [],
+      "ubi": "605915472",
+      "usdot": "4443394",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50840"
+    },
+    {
+      "resultIndex": 153,
+      "utcId": "21991",
+      "name": "Move Me Do, LLC",
+      "dba": [
+        "TOUGH COOKIE MOVING"
+      ],
+      "ubi": "604743374",
+      "usdot": "3666304",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/48515"
+    },
+    {
+      "resultIndex": 154,
+      "utcId": "14506",
+      "name": "Movher, LLC",
+      "dba": [],
+      "ubi": "603037300",
+      "usdot": "1972158",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40941"
+    },
+    {
+      "resultIndex": 155,
+      "utcId": "15992",
+      "name": "MOVING & STORAGE SOLUTIONS, INC.",
+      "dba": [],
+      "ubi": "601791747",
+      "usdot": "833293",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42427"
+    },
+    {
+      "resultIndex": 156,
+      "utcId": "23601",
+      "name": "Moving Cab Corporation",
+      "dba": [
+        "Moving Cab"
+      ],
+      "ubi": "605231854",
+      "usdot": "4079187",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50141"
+    },
+    {
+      "resultIndex": 157,
+      "utcId": "19985",
+      "name": "Moving Clear Services LLC",
+      "dba": [],
+      "ubi": "604329683",
+      "usdot": "3212907",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46490"
+    },
+    {
+      "resultIndex": 158,
+      "utcId": "24754",
+      "name": "Moving Commandos LLC",
+      "dba": [],
+      "ubi": "606215942",
+      "usdot": "4575568",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51311"
+    },
+    {
+      "resultIndex": 159,
+      "utcId": "21189",
+      "name": "Moving Hands Coalition LLC",
+      "dba": [],
+      "ubi": "604564481",
+      "usdot": "3326703",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47703"
+    },
+    {
+      "resultIndex": 160,
+      "utcId": "23410",
+      "name": "MTMOVERS LLC",
+      "dba": [],
+      "ubi": "605309518",
+      "usdot": "4150908",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49949"
+    },
+    {
+      "resultIndex": 161,
+      "utcId": "22614",
+      "name": "My Brothers Moving and Transportation LLC",
+      "dba": [
+        "My Brothers Moving"
+      ],
+      "ubi": "604845018",
+      "usdot": "1952611",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49146"
+    },
+    {
+      "resultIndex": 162,
+      "utcId": "24655",
+      "name": "My Grandma's Movers LLC",
+      "dba": [],
+      "ubi": "606032595",
+      "usdot": "4529820",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51209"
+    },
+    {
+      "resultIndex": 163,
+      "utcId": "16086",
+      "name": "Nava, Steven Jr.",
+      "dba": [
+        "Mover's for the Baby Boomers"
+      ],
+      "ubi": "603016588",
+      "usdot": "2277912",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42521"
+    },
+    {
+      "resultIndex": 164,
+      "utcId": "16249",
+      "name": "Neighbors Moving & Storage of Seattle, LLC",
+      "dba": [
+        "Neighbors Relocation Services"
+      ],
+      "ubi": "602276471",
+      "usdot": "1207187",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42684"
+    },
+    {
+      "resultIndex": 165,
+      "utcId": "24711",
+      "name": "Neon Giant LLC",
+      "dba": [
+        "Neon Giant"
+      ],
+      "ubi": "606013881",
+      "usdot": "4508147",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51266"
+    },
+    {
+      "resultIndex": 166,
+      "utcId": "19358",
+      "name": "New Horizons Moving LLC",
+      "dba": [],
+      "ubi": "604085993",
+      "usdot": "2980931",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45855"
+    },
+    {
+      "resultIndex": 167,
+      "utcId": "13898",
+      "name": "New World Van Lines of Washington, Inc.",
+      "dba": [],
+      "ubi": "603187887",
+      "usdot": "2443652",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40333"
+    },
+    {
+      "resultIndex": 168,
+      "utcId": "5952",
+      "name": "Nippon Express USA Inc.",
+      "dba": [
+        "Seattle Branch, Air Division",
+        "Nippon Express USA, Inc. ('Nittsu')"
+      ],
+      "ubi": "600284943",
+      "usdot": "275341",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/32387"
+    },
+    {
+      "resultIndex": 169,
+      "utcId": "5952",
+      "name": "Nippon Express USA Inc.",
+      "dba": [
+        "Seattle Branch, Air Division",
+        "Nippon Express USA, Inc. ('Nittsu')"
+      ],
+      "ubi": "600284943",
+      "usdot": "743210",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/32387"
+    },
+    {
+      "resultIndex": 170,
+      "utcId": "15513",
+      "name": "Northwest Movers Central, LLC",
+      "dba": [
+        "Move Northwest, Olympic Move Group"
+      ],
+      "ubi": "603311974",
+      "usdot": "2447936",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41948"
+    },
+    {
+      "resultIndex": 171,
+      "utcId": "15514",
+      "name": "Northwest Movers, LLC",
+      "dba": [
+        "Move Northwest",
+        "Olympic Move Group"
+      ],
+      "ubi": "603259388",
+      "usdot": "2416564",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41949"
+    },
+    {
+      "resultIndex": 172,
+      "utcId": "7796",
+      "name": "Northwestern Hauling, Inc.",
+      "dba": [],
+      "ubi": "600351934",
+      "usdot": "597086",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/34231"
+    },
+    {
+      "resultIndex": 173,
+      "utcId": "13597",
+      "name": "Nowadnick and Sons, Inc.",
+      "dba": [
+        "Olympic Moving & Storage III"
+      ],
+      "ubi": "600127454",
+      "usdot": "163212",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40032"
+    },
+    {
+      "resultIndex": 174,
+      "utcId": "24564",
+      "name": "O'Neill Transfer and Storage Co, Inc.",
+      "dba": [],
+      "ubi": "606096483",
+      "usdot": "103317",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51116"
+    },
+    {
+      "resultIndex": 175,
+      "utcId": "21276",
+      "name": "Octopus Movers Services LLC",
+      "dba": [
+        "Octopus Movers"
+      ],
+      "ubi": "604628947",
+      "usdot": "3180566",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47792"
+    },
+    {
+      "resultIndex": 176,
+      "utcId": "10032",
+      "name": "Old School Movers LLC",
+      "dba": [
+        "Old School Movers"
+      ],
+      "ubi": "602623054",
+      "usdot": "1825294",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/36467"
+    },
+    {
+      "resultIndex": 177,
+      "utcId": "13598",
+      "name": "Olympic Moving & Storage II, LLC",
+      "dba": [
+        "Tim's Moving & Storage"
+      ],
+      "ubi": "601899998",
+      "usdot": "1085688",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40033"
+    },
+    {
+      "resultIndex": 178,
+      "utcId": "16470",
+      "name": "Olympic Moving and Storage, Inc.",
+      "dba": [
+        "Olympic Movers"
+      ],
+      "ubi": "601560076",
+      "usdot": "586615",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42905"
+    },
+    {
+      "resultIndex": 179,
+      "utcId": "14613",
+      "name": "On The Go Moving, LLC",
+      "dba": [
+        "On The Go Moving and Storage"
+      ],
+      "ubi": "603061859",
+      "usdot": "2120054",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41048"
+    },
+    {
+      "resultIndex": 180,
+      "utcId": "13603",
+      "name": "One Crusiero Way, Inc",
+      "dba": [
+        "Master Transit"
+      ],
+      "ubi": "602326103",
+      "usdot": "742572",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40038"
+    },
+    {
+      "resultIndex": 181,
+      "utcId": "13604",
+      "name": "Orcas Island Freight Lines Inc.",
+      "dba": [
+        "Orcas Island Freight Lines"
+      ],
+      "ubi": "601249848",
+      "usdot": "8318",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40039"
+    },
+    {
+      "resultIndex": 182,
+      "utcId": "23920",
+      "name": "Osharov, Nikita",
+      "dba": [
+        "Piano Moving Craft"
+      ],
+      "ubi": "605210792",
+      "usdot": "4304216",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50465"
+    },
+    {
+      "resultIndex": 183,
+      "utcId": "16839",
+      "name": "Pacific Relocation Services of Washington, LLC",
+      "dba": [
+        "A&E Relocation Services"
+      ],
+      "ubi": "603439434",
+      "usdot": "2575653",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43319"
+    },
+    {
+      "resultIndex": 184,
+      "utcId": "20835",
+      "name": "Pack It Up Moving LLC",
+      "dba": [
+        "Pack It Up Moving"
+      ],
+      "ubi": "604353316",
+      "usdot": "3048663",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47348"
+    },
+    {
+      "resultIndex": 185,
+      "utcId": "24409",
+      "name": "Pardis Bros LLC",
+      "dba": [
+        "Pardis Bros"
+      ],
+      "ubi": "605581199",
+      "usdot": "4486046",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50957"
+    },
+    {
+      "resultIndex": 186,
+      "utcId": "3170",
+      "name": "Paul's Transfer, Inc.",
+      "dba": [],
+      "ubi": "397019025",
+      "usdot": "304531",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/29605"
+    },
+    {
+      "resultIndex": 187,
+      "utcId": "24399",
+      "name": "PDX Movers LLC",
+      "dba": [],
+      "ubi": "605958558",
+      "usdot": "2353055",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50947"
+    },
+    {
+      "resultIndex": 188,
+      "utcId": "5681",
+      "name": "PENINSULA TRUCK LINES INC",
+      "dba": [],
+      "ubi": "578002946",
+      "usdot": null,
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/32116"
+    },
+    {
+      "resultIndex": 189,
+      "utcId": "13608",
+      "name": "Perez Move Management, Inc.",
+      "dba": [],
+      "ubi": "602399691",
+      "usdot": "1611186",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40043"
+    },
+    {
+      "resultIndex": 190,
+      "utcId": "16200",
+      "name": "PMC Moving, LLC",
+      "dba": [],
+      "ubi": "602951104",
+      "usdot": "2015694",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42635"
+    },
+    {
+      "resultIndex": 191,
+      "utcId": "12221",
+      "name": "Pom-Arleau Transfer and Storage Corp.",
+      "dba": [],
+      "ubi": "600076131",
+      "usdot": "27489",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/38656"
+    },
+    {
+      "resultIndex": 192,
+      "utcId": "7396",
+      "name": "Pozzi Brothers Transportation Inc.",
+      "dba": [],
+      "ubi": "173005375",
+      "usdot": "8334",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/33831"
+    },
+    {
+      "resultIndex": 193,
+      "utcId": "15999",
+      "name": "Pratt Moving & Storage, Inc.",
+      "dba": [
+        "Town & Campus Pickup & Delivery Svc."
+      ],
+      "ubi": "600165116",
+      "usdot": "27491",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42434"
+    },
+    {
+      "resultIndex": 194,
+      "utcId": "24712",
+      "name": "Priceline Moving & Storage LLC",
+      "dba": [
+        "Seattle Moving & Storage"
+      ],
+      "ubi": "604892746",
+      "usdot": "4025637",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51267"
+    },
+    {
+      "resultIndex": 195,
+      "utcId": "9618",
+      "name": "Priestley & Sons Moving & Storage, Inc.",
+      "dba": [],
+      "ubi": "602732185",
+      "usdot": "103323",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/36053"
+    },
+    {
+      "resultIndex": 196,
+      "utcId": "17267",
+      "name": "Pro Movers LLC",
+      "dba": [
+        "Groovin Movin"
+      ],
+      "ubi": "603525207",
+      "usdot": "2824383",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43749"
+    },
+    {
+      "resultIndex": 197,
+      "utcId": "19721",
+      "name": "Pro Piano Move Inc.",
+      "dba": [],
+      "ubi": "604255433",
+      "usdot": "3157489",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46223"
+    },
+    {
+      "resultIndex": 198,
+      "utcId": "14799",
+      "name": "Puget Sound Delivery Guys, LLC",
+      "dba": [],
+      "ubi": "602669581",
+      "usdot": "2094707",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41234"
+    },
+    {
+      "resultIndex": 199,
+      "utcId": "16199",
+      "name": "Puget Sound Moving, Inc.",
+      "dba": [],
+      "ubi": "602907250",
+      "usdot": "1885649",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42634"
+    },
+    {
+      "resultIndex": 200,
+      "utcId": "24465",
+      "name": "Pyramid Group Inc",
+      "dba": [
+        "Sound Moving NW"
+      ],
+      "ubi": "605935222",
+      "usdot": "4501511",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51013"
+    },
+    {
+      "resultIndex": 201,
+      "utcId": "23585",
+      "name": "Radford, Neil Raymond",
+      "dba": [
+        "AMC Moving"
+      ],
+      "ubi": "604390522",
+      "usdot": "Coming",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50125"
+    },
+    {
+      "resultIndex": 202,
+      "utcId": "24095",
+      "name": "Rainy Side Movers LLC",
+      "dba": [
+        "Two Men and a Truck Seattle"
+      ],
+      "ubi": "605762717",
+      "usdot": "4361000",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50641"
+    },
+    {
+      "resultIndex": 203,
+      "utcId": "14401",
+      "name": "RBT Moving LLC",
+      "dba": [
+        "You Move Me Portland"
+      ],
+      "ubi": "603265914",
+      "usdot": "2388358",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40836"
+    },
+    {
+      "resultIndex": 204,
+      "utcId": "21092",
+      "name": "RenoRelo Worldwide, LLC",
+      "dba": [
+        "ProRelo Group, LLC"
+      ],
+      "ubi": "604624128",
+      "usdot": "3387545",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47606"
+    },
+    {
+      "resultIndex": 205,
+      "utcId": "22365",
+      "name": "Rex Robinson Enterprises LLC",
+      "dba": [
+        "Dan the Moving Man"
+      ],
+      "ubi": "604811747",
+      "usdot": "1909844",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/48894"
+    },
+    {
+      "resultIndex": 206,
+      "utcId": "19046",
+      "name": "Reyes, Fabian",
+      "dba": [
+        "Reyes Moving"
+      ],
+      "ubi": "603611942",
+      "usdot": "4573997",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45535"
+    },
+    {
+      "resultIndex": 207,
+      "utcId": "24245",
+      "name": "Righteous Moving Services LLC",
+      "dba": [
+        "Righteous Moving Services"
+      ],
+      "ubi": "605 796 364",
+      "usdot": "4416034",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50791"
+    },
+    {
+      "resultIndex": 208,
+      "utcId": "13844",
+      "name": "RJ Burton Relocation Services, LLC",
+      "dba": [],
+      "ubi": "603020915",
+      "usdot": "2041524",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40279"
+    },
+    {
+      "resultIndex": 209,
+      "utcId": "24912",
+      "name": "Roadway Moving of Chicago Inc",
+      "dba": [
+        "Roadway Moving"
+      ],
+      "ubi": "606275244",
+      "usdot": "9839762",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51470"
+    },
+    {
+      "resultIndex": 210,
+      "utcId": "17433",
+      "name": "Robany Work Services LLC",
+      "dba": [],
+      "ubi": "603462973",
+      "usdot": "2571648",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43916"
+    },
+    {
+      "resultIndex": 211,
+      "utcId": "20601",
+      "name": "Rocket Van Lines LLC",
+      "dba": [
+        "Rocket Pro Movers"
+      ],
+      "ubi": "604754749",
+      "usdot": "3306190",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47112"
+    },
+    {
+      "resultIndex": 212,
+      "utcId": "19171",
+      "name": "Romans, Joseph Michael",
+      "dba": [
+        "Best Choice Piano Move",
+        "R Flagg Enterprises"
+      ],
+      "ubi": "604176450",
+      "usdot": "3056321",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45660"
+    },
+    {
+      "resultIndex": 213,
+      "utcId": "24534",
+      "name": "Same Day Moving LLC",
+      "dba": [],
+      "ubi": "605621728",
+      "usdot": "4333424",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51084"
+    },
+    {
+      "resultIndex": 214,
+      "utcId": "23010",
+      "name": "San Juan Moving Company",
+      "dba": [],
+      "ubi": "605083943",
+      "usdot": "4030647",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49544"
+    },
+    {
+      "resultIndex": 215,
+      "utcId": "18043",
+      "name": "Seattle Moves & More LLC",
+      "dba": [],
+      "ubi": "603553495",
+      "usdot": "2962927",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/44530"
+    },
+    {
+      "resultIndex": 216,
+      "utcId": "15933",
+      "name": "Seattle's Best Moving and Delivery LLC",
+      "dba": [
+        "Best Moving and Delivery/Seattle's Best Moving",
+        "Simple Moving & Delivery",
+        "Best Moving and Storage",
+        "Simple Moving & Storage",
+        "Awesome Movers",
+        "Awesome Movers Seattle",
+        "Bellevue Movers",
+        "Bothell Movers",
+        "Everett Movers",
+        "Federal Way Movers",
+        "Kent Movers",
+        "Medina Movers",
+        "Mercer Island Movers",
+        "Mill Creek Movers",
+        "Moveable Moving Service",
+        "Redmond Movers",
+        "Simple Movers"
+      ],
+      "ubi": "603129858",
+      "usdot": "2174950",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42368"
+    },
+    {
+      "resultIndex": 217,
+      "utcId": "7411",
+      "name": "Sell, William L.",
+      "dba": [],
+      "ubi": "600030534",
+      "usdot": "866508",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/33846"
+    },
+    {
+      "resultIndex": 218,
+      "utcId": "22830",
+      "name": "Shapira Moving and Storage LLC",
+      "dba": [],
+      "ubi": "604977918",
+      "usdot": "3967325",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49363"
+    },
+    {
+      "resultIndex": 219,
+      "utcId": "24261",
+      "name": "Simply Contents Northwest LLC",
+      "dba": [],
+      "ubi": "605346940",
+      "usdot": "4363667",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50808"
+    },
+    {
+      "resultIndex": 220,
+      "utcId": "15086",
+      "name": "Smooth Moves LLC",
+      "dba": [],
+      "ubi": "602989976",
+      "usdot": "2013092",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41521"
+    },
+    {
+      "resultIndex": 221,
+      "utcId": "8301",
+      "name": "Spaeth Transfer Inc.",
+      "dba": [],
+      "ubi": "181009021",
+      "usdot": "864601",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/34736"
+    },
+    {
+      "resultIndex": 222,
+      "utcId": "16009",
+      "name": "Specialty Moving, Inc.",
+      "dba": [
+        "Zimmerman Moving and Storage"
+      ],
+      "ubi": "601587965",
+      "usdot": "2029697",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42444"
+    },
+    {
+      "resultIndex": 223,
+      "utcId": "6532",
+      "name": "Speedy Movers LLC",
+      "dba": [],
+      "ubi": "604471977",
+      "usdot": "1008991",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/32967"
+    },
+    {
+      "resultIndex": 224,
+      "utcId": "6532",
+      "name": "Speedy Movers LLC",
+      "dba": [],
+      "ubi": "604471977",
+      "usdot": "2459380",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/32967"
+    },
+    {
+      "resultIndex": 225,
+      "utcId": "17552",
+      "name": "Spokane Movers, Inc.",
+      "dba": [],
+      "ubi": "603576662",
+      "usdot": "781293",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/44035"
+    },
+    {
+      "resultIndex": 226,
+      "utcId": "19539",
+      "name": "Spokane Professional Movers LLC",
+      "dba": [
+        "Spokane Pro Movers"
+      ],
+      "ubi": "604239805",
+      "usdot": "3111146",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46041"
+    },
+    {
+      "resultIndex": 227,
+      "utcId": "12874",
+      "name": "Stanley G. Alexander, Inc.",
+      "dba": [
+        "Alexander's Mobility Services"
+      ],
+      "ubi": "602867293",
+      "usdot": "1821551",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/39309"
+    },
+    {
+      "resultIndex": 228,
+      "utcId": "23261",
+      "name": "Staveland Entities LLC",
+      "dba": [
+        "Moving Made EZ"
+      ],
+      "ubi": "605231040",
+      "usdot": "4071700",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49799"
+    },
+    {
+      "resultIndex": 229,
+      "utcId": "21025",
+      "name": "Stevens Moving & Storage, Inc.",
+      "dba": [],
+      "ubi": "602454900",
+      "usdot": "72029",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47539"
+    },
+    {
+      "resultIndex": 230,
+      "utcId": "24184",
+      "name": "Stress Free Moving LLC",
+      "dba": [],
+      "ubi": "605396778",
+      "usdot": "4389396",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50730"
+    },
+    {
+      "resultIndex": 231,
+      "utcId": "23627",
+      "name": "Suddath Moving & Storage, LLC",
+      "dba": [
+        "Suddath Workplace Solutions"
+      ],
+      "ubi": "605326837",
+      "usdot": "3527089",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50169"
+    },
+    {
+      "resultIndex": 232,
+      "utcId": "20017",
+      "name": "Sunny Side Moving LLC",
+      "dba": [
+        "Two Men and a Truck"
+      ],
+      "ubi": "604349796",
+      "usdot": "3211658",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46523"
+    },
+    {
+      "resultIndex": 233,
+      "utcId": "19739",
+      "name": "Suseyi Holdings LLC",
+      "dba": [
+        "Suseyi Pro Moving"
+      ],
+      "ubi": "604279398",
+      "usdot": "2547762",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46241"
+    },
+    {
+      "resultIndex": 234,
+      "utcId": "22091",
+      "name": "SWAGG LLC",
+      "dba": [
+        "Shields Transition Services"
+      ],
+      "ubi": "604405025",
+      "usdot": "3530991",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/48616"
+    },
+    {
+      "resultIndex": 235,
+      "utcId": "24817",
+      "name": "Synergy Senior Solutions LLC",
+      "dba": [],
+      "ubi": "606253773",
+      "usdot": "7119951",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51374"
+    },
+    {
+      "resultIndex": 236,
+      "utcId": "10252",
+      "name": "T & T TRUCKING INC",
+      "dba": [
+        "GREEN VALLEY TRUCKING"
+      ],
+      "ubi": "578043485",
+      "usdot": "147127",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/36687"
+    },
+    {
+      "resultIndex": 237,
+      "utcId": "16005",
+      "name": "Tacoma Moving & Storage Co.",
+      "dba": [
+        "Tacoma Motorfreight Service, T M S, T M S Motorfreight Service"
+      ],
+      "ubi": "600473659",
+      "usdot": "312895",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42440"
+    },
+    {
+      "resultIndex": 238,
+      "utcId": "24195",
+      "name": "TeamWorx Moving LLC",
+      "dba": [],
+      "ubi": "604925039",
+      "usdot": "3878178",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50741"
+    },
+    {
+      "resultIndex": 239,
+      "utcId": "19158",
+      "name": "Theis, Jake",
+      "dba": [
+        "Royal Moving"
+      ],
+      "ubi": "603588621",
+      "usdot": "3056953",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45647"
+    },
+    {
+      "resultIndex": 240,
+      "utcId": "14698",
+      "name": "Three Star Moving",
+      "dba": [],
+      "ubi": "603259630",
+      "usdot": "2273603",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41133"
+    },
+    {
+      "resultIndex": 241,
+      "utcId": "24434",
+      "name": "Trefethen & Co LLC",
+      "dba": [
+        "Bader and Olson",
+        "Cadogan Tate Seattle"
+      ],
+      "ubi": "602775224",
+      "usdot": "2114900",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50982"
+    },
+    {
+      "resultIndex": 242,
+      "utcId": "7862",
+      "name": "TRI-CITY UNITED, INC.",
+      "dba": [
+        "LARSEN TRANSFER CO."
+      ],
+      "ubi": "600643098",
+      "usdot": "26510",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/34297"
+    },
+    {
+      "resultIndex": 243,
+      "utcId": "23126",
+      "name": "Triple 7 Movers of Washington LLC",
+      "dba": [],
+      "ubi": "605171254",
+      "usdot": "4069586",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/49661"
+    },
+    {
+      "resultIndex": 244,
+      "utcId": "6896",
+      "name": "Triple T Trucking, Inc.",
+      "dba": [
+        "City Transfer Co"
+      ],
+      "ubi": "601664266",
+      "usdot": "639381",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/33331"
+    },
+    {
+      "resultIndex": 245,
+      "utcId": "24621",
+      "name": "Trysky Inc",
+      "dba": [],
+      "ubi": "605160571",
+      "usdot": "4139286",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51174"
+    },
+    {
+      "resultIndex": 246,
+      "utcId": "24704",
+      "name": "TS Moving Services LLC",
+      "dba": [],
+      "ubi": "606133305",
+      "usdot": "2976092",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51259"
+    },
+    {
+      "resultIndex": 247,
+      "utcId": "11417",
+      "name": "Tucci & Sons, Inc.",
+      "dba": [],
+      "ubi": "278021315",
+      "usdot": "492224",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/37852"
+    },
+    {
+      "resultIndex": 248,
+      "utcId": "11417",
+      "name": "Tucci & Sons, Inc.",
+      "dba": [],
+      "ubi": "278021315",
+      "usdot": "138",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/37852"
+    },
+    {
+      "resultIndex": 249,
+      "utcId": "19243",
+      "name": "Two Men and a Moving Van LLC",
+      "dba": [
+        "Move for Less"
+      ],
+      "ubi": "604173351",
+      "usdot": "3073774",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45734"
+    },
+    {
+      "resultIndex": 250,
+      "utcId": "14687",
+      "name": "UNITED MOVING & STORAGE, INC.",
+      "dba": [
+        "UNITED MOVING & STORAGE"
+      ],
+      "ubi": "181010518",
+      "usdot": "295017",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41122"
+    },
+    {
+      "resultIndex": 251,
+      "utcId": "19783",
+      "name": "Uplift Movers LLC",
+      "dba": [],
+      "ubi": "604305123",
+      "usdot": "3169291",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46285"
+    },
+    {
+      "resultIndex": 252,
+      "utcId": "24671",
+      "name": "Upper Left Freight Company",
+      "dba": [
+        "Summit Moving"
+      ],
+      "ubi": "605918125",
+      "usdot": "4415425",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51226"
+    },
+    {
+      "resultIndex": 253,
+      "utcId": "17335",
+      "name": "Urbin Attic LLC",
+      "dba": [],
+      "ubi": "603540053",
+      "usdot": "2821472",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43817"
+    },
+    {
+      "resultIndex": 254,
+      "utcId": "20736",
+      "name": "Vashon Trucking, Inc.",
+      "dba": [],
+      "ubi": "179000030",
+      "usdot": "80577",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47249"
+    },
+    {
+      "resultIndex": 255,
+      "utcId": "20736",
+      "name": "Vashon Trucking, Inc.",
+      "dba": [],
+      "ubi": "179000030",
+      "usdot": "0080577",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/47249"
+    },
+    {
+      "resultIndex": 256,
+      "utcId": "16941",
+      "name": "Vasquez, Alan",
+      "dba": [
+        "Integrity Moving and Delivery Services",
+        "Integrity Piano Moving Services"
+      ],
+      "ubi": "603469951",
+      "usdot": "2549251",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43421"
+    },
+    {
+      "resultIndex": 257,
+      "utcId": "24944",
+      "name": "Vics Quality Delivery LLC",
+      "dba": [],
+      "ubi": "606107053",
+      "usdot": "9191974",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/51502"
+    },
+    {
+      "resultIndex": 258,
+      "utcId": "19784",
+      "name": "Vincent Carroll LLC",
+      "dba": [
+        "Vincent Pro Moving"
+      ],
+      "ubi": "604282159",
+      "usdot": "3172219",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46286"
+    },
+    {
+      "resultIndex": 259,
+      "utcId": "14452",
+      "name": "Warriors Moving LLC",
+      "dba": [],
+      "ubi": "603291124",
+      "usdot": "1981385",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40887"
+    },
+    {
+      "resultIndex": 260,
+      "utcId": "9537",
+      "name": "Washington Trucking, Inc.",
+      "dba": [],
+      "ubi": "319008495",
+      "usdot": "80580",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/35972"
+    },
+    {
+      "resultIndex": 261,
+      "utcId": "19375",
+      "name": "Washingtons Movers LLC",
+      "dba": [],
+      "ubi": "604122387",
+      "usdot": "3018197",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/45873"
+    },
+    {
+      "resultIndex": 262,
+      "utcId": "15511",
+      "name": "West Coast Piano Moving and Storage, LLC",
+      "dba": [],
+      "ubi": "602776668",
+      "usdot": "1304320",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41946"
+    },
+    {
+      "resultIndex": 263,
+      "utcId": "23716",
+      "name": "West Pro Moving Services Inc.",
+      "dba": [
+        "WPMS"
+      ],
+      "ubi": "604992346",
+      "usdot": "4210243",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/50259"
+    },
+    {
+      "resultIndex": 264,
+      "utcId": "16840",
+      "name": "Western Transfer of Washington, LLC",
+      "dba": [
+        "Morgan Transfer Moving and Storage"
+      ],
+      "ubi": "603439437",
+      "usdot": "2575693",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43320"
+    },
+    {
+      "resultIndex": 265,
+      "utcId": "15996",
+      "name": "Western Van Lines, Inc.",
+      "dba": [
+        "Western Van & Storage Co."
+      ],
+      "ubi": "600361923",
+      "usdot": "482319",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/42431"
+    },
+    {
+      "resultIndex": 266,
+      "utcId": "19606",
+      "name": "Whidbey Logistics LLC",
+      "dba": [
+        "Whidbey Moving and Storage"
+      ],
+      "ubi": "603619833",
+      "usdot": "2931343",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/46108"
+    },
+    {
+      "resultIndex": 267,
+      "utcId": "17232",
+      "name": "Willamette Express LTD",
+      "dba": [],
+      "ubi": "602759853",
+      "usdot": "1080376",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/43713"
+    },
+    {
+      "resultIndex": 268,
+      "utcId": "14392",
+      "name": "Willamette Valley Moving, Inc.",
+      "dba": [],
+      "ubi": "603072032",
+      "usdot": "945885",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40827"
+    },
+    {
+      "resultIndex": 269,
+      "utcId": "14802",
+      "name": "Wise Choice Movers, LLC",
+      "dba": [],
+      "ubi": "603231865",
+      "usdot": "2272706",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/41237"
+    },
+    {
+      "resultIndex": 270,
+      "utcId": "9451",
+      "name": "Woodland Truck Line, Inc.",
+      "dba": [],
+      "ubi": "086001161",
+      "usdot": "45034",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/35886"
+    },
+    {
+      "resultIndex": 271,
+      "utcId": "9451",
+      "name": "Woodland Truck Line, Inc.",
+      "dba": [],
+      "ubi": "086001161",
+      "usdot": "045034",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/35886"
+    },
+    {
+      "resultIndex": 272,
+      "utcId": "7629",
+      "name": "Workspace Development LLC",
+      "dba": [
+        "Bank & Office Interiors"
+      ],
+      "ubi": "602011715",
+      "usdot": "1114846",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/34064"
+    },
+    {
+      "resultIndex": 273,
+      "utcId": "13596",
+      "name": "YAKIMA TRANSFER & STORAGE CO.",
+      "dba": [],
+      "ubi": "600371277",
+      "usdot": "1064270",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/40031"
+    },
+    {
+      "resultIndex": 274,
+      "utcId": "9527",
+      "name": "Yamato Transport U.S.A., Inc.",
+      "dba": [],
+      "ubi": "601017165",
+      "usdot": "260219",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/35962"
+    },
+    {
+      "resultIndex": 275,
+      "utcId": "21618",
+      "name": "Zen Moving PLLP",
+      "dba": [
+        "Pure Moving Company",
+        "Man With a Truck Moving",
+        "Movertron Moving"
+      ],
+      "ubi": "604640391",
+      "usdot": "3472265",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/48136"
+    },
+    {
+      "resultIndex": 276,
+      "utcId": "12005",
+      "name": "ZIP TRUCK LINES INC",
+      "dba": [],
+      "ubi": "600078687",
+      "usdot": "13059",
+      "industry": "Household Goods Carriers",
+      "status": "Active",
+      "companyPath": "/company/38440"
+    }
+  ]
+}

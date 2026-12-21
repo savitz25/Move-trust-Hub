@@ -66,7 +66,7 @@ const meta: Record<string, Pick<MoveHomepageMeasure, 'family' | 'entityClass' | 
   ca_bhgs_19237_exact_cal_t_rows: { family: 'REGULATORY', entityClass: 'BHGS citation row with exact CAL-T', destination: '/california', acceptedArtifact: 'ca-move-001 accepted snapshot' },
   ca_hq_publishable_profiles: { family: 'BUSINESS_EVIDENCE', entityClass: 'Federal profile with California HQ', destination: '/companies?state=CA', acceptedArtifact: 'move-network-metrics-v1' },
   tx_txdmv_household_goods_mover_universe: { family: 'STATE_AUTHORITY', entityClass: 'TxDMV certificate roster', destination: '/texas', acceptedArtifact: 'move-tx-state-intel-v1' },
-  wa_utc_active_household_goods_directory_results: { family: 'STATE_AUTHORITY', entityClass: 'Active UTC HTML directory result', destination: '/washington', acceptedArtifact: 'move-wa-state-intel-v1' },
+  wa_utc_active_household_goods_directory_results: { family: 'STATE_AUTHORITY', entityClass: 'Active UTC HTML directory result', destination: '/washington/directory', acceptedArtifact: 'move-wa-state-intel-v1' },
   wa_utc_household_goods_bulk_roster: { family: 'STATE_AUTHORITY', entityClass: 'UTC downloadable roster', destination: '/washington', acceptedArtifact: 'move-wa-state-intel-v1' },
   co_puc_active_household_goods_permit_listings: { family: 'STATE_AUTHORITY', entityClass: 'Active Colorado PUC HHG permit listing', destination: '/colorado', acceptedArtifact: 'move-co-state-intel-v1' },
   co_puc_revoked_household_goods_permit_listings: { family: 'REGULATORY', entityClass: 'Revoked Colorado PUC HHG listing', destination: '/colorado', acceptedArtifact: 'move-co-state-intel-v1' },
