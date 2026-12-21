@@ -55,14 +55,14 @@ const meta: Record<string, Pick<MoveHomepageMeasure, 'family' | 'entityClass' | 
   va_dmv_household_goods_carrier_listings: { family: 'STATE_AUTHORITY', entityClass: 'Virginia DMV Household Goods Carrier certificate listing', destination: '/virginia', acceptedArtifact: 'move-va-state-intel-v1' },
   va_dmv_property_carrier_listings: { family: 'STATE_AUTHORITY', entityClass: 'Virginia DMV Property Carrier permit listing', destination: '/virginia', acceptedArtifact: 'move-va-state-intel-v1' },
   ny_dot_2026_hhg_bulletin_observations: { family: 'STATE_AUTHORITY', entityClass: 'NYSDOT Weekly Bulletin household-goods application observation', destination: '/new-york', acceptedArtifact: 'move-ny-state-intel-v1' },
-  or_odot_authorized_hhg_list_rows: { family: 'STATE_AUTHORITY', entityClass: 'ODOT CCD authorized household-goods list row', destination: '/oregon', acceptedArtifact: 'move-or-state-intel-v1' },
+  or_odot_authorized_hhg_list_rows: { family: 'STATE_AUTHORITY', entityClass: 'ODOT CCD authorized household-goods list row', destination: '/oregon/authorized', acceptedArtifact: 'move-or-state-intel-v1' },
   pa_puc_hhg_operator_list_rows: { family: 'STATE_AUTHORITY', entityClass: 'PA PUC active Household Goods Operators list row', destination: '/pennsylvania', acceptedArtifact: 'move-pa-state-intel-v1' },
-  nc_ncuc_hhg_c_number_identities: { family: 'STATE_AUTHORITY', entityClass: 'NCUC household-goods C-number identity', destination: '/north-carolina', acceptedArtifact: 'move-nc-state-intel-v1' },
+  nc_ncuc_hhg_c_number_identities: { family: 'STATE_AUTHORITY', entityClass: 'NCUC household-goods C-number identity', destination: '/north-carolina/c-numbers', acceptedArtifact: 'move-nc-state-intel-v1' },
   oh_puco_hhg_certificate_universe: { family: 'STATE_AUTHORITY', entityClass: 'PUCO household-goods certificate roster', destination: '/ohio', acceptedArtifact: 'move-oh-state-intel-v1' },
-  ga_dps_hhg_mca_identities: { family: 'STATE_AUTHORITY', entityClass: 'Georgia DPS household-goods MCA identity', destination: '/georgia', acceptedArtifact: 'move-ga-state-intel-v1' },
-  ma_dpu_hhg_certificate_identities: { family: 'STATE_AUTHORITY', entityClass: 'Massachusetts DPU household-goods certificate identity', destination: '/massachusetts', acceptedArtifact: 'move-ma-state-intel-v1' },
+  ga_dps_hhg_mca_identities: { family: 'STATE_AUTHORITY', entityClass: 'Georgia DPS household-goods MCA identity', destination: '/georgia/mca', acceptedArtifact: 'move-ga-state-intel-v1' },
+  ma_dpu_hhg_certificate_identities: { family: 'STATE_AUTHORITY', entityClass: 'Massachusetts DPU household-goods certificate identity', destination: '/massachusetts/certificates', acceptedArtifact: 'move-ma-state-intel-v1' },
   tn_intrastate_authority_universe: { family: 'STATE_AUTHORITY', entityClass: 'Tennessee Intrastate Authority roster', destination: '/tennessee', acceptedArtifact: 'move-tn-state-intel-v1' },
-  nv_nta_hhg_cpcn_identities: { family: 'STATE_AUTHORITY', entityClass: 'Nevada NTA household-goods CPCN identity', destination: '/nevada', acceptedArtifact: 'move-nv-state-intel-v1' },
+  nv_nta_hhg_cpcn_identities: { family: 'STATE_AUTHORITY', entityClass: 'Nevada NTA household-goods CPCN identity', destination: '/nevada/cpcn', acceptedArtifact: 'move-nv-state-intel-v1' },
   mn_hhg_permit_universe: { family: 'STATE_AUTHORITY', entityClass: 'Minnesota Household Goods Mover Permit roster', destination: '/minnesota', acceptedArtifact: 'move-mn-state-intel-v1' },
   published_state_intelligence_pages: { family: 'PUBLIC_SURFACES', entityClass: 'Published specialist state page', destination: '#state-intelligence', acceptedArtifact: 'canonical state publication model' },
 };
@@ -77,12 +77,21 @@ const DIRECTORY_LIST_DESTINATIONS: Record<string, string> = {
   ca_hq_publishable_profiles: '/companies?hqState=CA',
 };
 
+/** Acquired state measures with a row list page. Wins over snapshot presentation. */
+const STATE_MEASURE_LIST_DESTINATIONS: Record<string, string> = {
+  or_odot_authorized_hhg_list_rows: '/oregon/authorized',
+  nc_ncuc_hhg_c_number_identities: '/north-carolina/c-numbers',
+  ga_dps_hhg_mca_identities: '/georgia/mca',
+  ma_dpu_hhg_certificate_identities: '/massachusetts/certificates',
+  nv_nta_hhg_cpcn_identities: '/nevada/cpcn',
+};
+
 export function buildMoveHomepageEvidenceInventory(metrics: MoveNetworkMetricsV1): MoveHomepageMeasure[] {
   return metrics.metrics.map((measure) => {
     if (!allowed.has(measure.publicationStatus)) throw new Error(`Homepage metric ${measure.key} is not publication eligible`);
     const projection = measure.presentation ?? meta[measure.key];
     if (!projection) throw new Error(`Homepage metric ${measure.key} lacks inventory metadata`);
-    const destination = DIRECTORY_LIST_DESTINATIONS[measure.key] ?? projection.destination;
+    const destination = DIRECTORY_LIST_DESTINATIONS[measure.key] ?? STATE_MEASURE_LIST_DESTINATIONS[measure.key] ?? projection.destination;
     return { ...measure, ...projection, destination };
   });
 }
