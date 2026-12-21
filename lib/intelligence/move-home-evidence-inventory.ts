@@ -1,4 +1,4 @@
-﻿import network from '@/data/home/move-network-metrics-v1.json';
+import network from '@/data/home/move-network-metrics-v1.json';
 import type { MoveNetworkMetric,MoveNetworkMetricsV1,PublicationStatus } from '@/lib/metrics/move-network-metrics-v1';
 export const MOVE_EVIDENCE_FAMILY_LABELS = {
   MOVER_IDENTITY: 'Mover & transport identity',
