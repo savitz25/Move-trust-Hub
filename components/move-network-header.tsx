@@ -94,21 +94,16 @@ export function MoveNetworkHeader() {
             const active =
               pathname === item.href ||
               pathname.startsWith(`${item.href}/`) ||
-              (item.id === 'calculators' &&
+              (item.id === 'moving-tools' &&
                 (pathname.startsWith('/moving-calculator') ||
-                  pathname.startsWith('/auto-transport'))) ||
+                  pathname.startsWith('/auto-transport') ||
+                  pathname.startsWith('/verify-dot'))) ||
               (item.id === 'by-state' && pathname.startsWith('/local-movers')) ||
-              (item.id === 'find-movers' && pathname.startsWith('/companies'));
+              (item.id === 'find-movers' &&
+                pathname.startsWith('/companies') &&
+                !pathname.startsWith('/auto-transport'));
             return <MoveMegaMenu key={item.id} item={item} active={active} />;
           })}
-          <Link
-            prefetch={false}
-            href="/auto-transport"
-            className="th-btn-secondary !h-11 !px-3 !text-sm whitespace-nowrap"
-            aria-current={pathname.startsWith('/auto-transport') ? 'page' : undefined}
-          >
-            Auto Transport
-          </Link>
         </nav>
 
         <div className="th-header-actions">
@@ -166,7 +161,7 @@ export function MoveNetworkHeader() {
               >
                 Auto Transport Calculator
               </Link>
-              {MOVE_MEGA_NAV.filter((item) => item.id !== 'calculators').map((item) => (
+              {MOVE_MEGA_NAV.map((item) => (
                 <Link
                   key={item.href}
                   prefetch={false}

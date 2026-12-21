@@ -32,31 +32,6 @@ export const BY_STATE_QUICK_LINKS = [
 
 export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
   {
-    id: 'calculators',
-    label: 'Calculators',
-    href: '/moving-calculator',
-    panelWidth: 'sm',
-    columns: [
-      {
-        title: 'Free planning tools',
-        links: [
-          {
-            label: 'Moving Calculator',
-            href: '/moving-calculator',
-            description: 'Room-by-room inventory, cubic feet, weight, and truck size.',
-          },
-          {
-            label: 'Auto Transport Calculator',
-            href: '/auto-transport',
-            description: 'Open or enclosed car shipping estimate by ZIP code.',
-          },
-        ],
-      },
-    ],
-    cta: { label: 'Open moving calculator →', href: '/moving-calculator' },
-    note: 'Planning estimates only — not quotes, rankings, or a lead form.',
-  },
-  {
     id: 'find-movers',
     label: 'Find Movers',
     href: '/companies',
@@ -184,11 +159,26 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
     note: 'Independent side-by-side research — not a booking marketplace.',
   },
   {
-    id: 'verify-dot',
-    label: 'Verify DOT',
+    id: 'moving-tools',
+    label: 'Moving Tools',
     href: '/verify-dot',
-    panelWidth: 'sm',
+    panelWidth: 'md',
     columns: [
+      {
+        title: 'Calculators',
+        links: [
+          {
+            label: 'Moving Calculator',
+            href: '/moving-calculator',
+            description: 'Room-by-room inventory, cubic feet, weight, and truck size.',
+          },
+          {
+            label: 'Auto Transport Calculator',
+            href: '/auto-transport',
+            description: 'Open or enclosed car shipping estimate by ZIP code.',
+          },
+        ],
+      },
       {
         title: 'FMCSA lookup',
         links: [
@@ -210,7 +200,7 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
         ],
       },
     ],
-    cta: { label: 'Verify a DOT number →', href: '/verify-dot' },
-    note: 'Always re-confirm authority on official FMCSA / state sources before you book.',
+    cta: { label: 'Open moving calculator →', href: '/moving-calculator' },
+    note: 'Planning estimates only — not quotes or a lead form. Re-check authority on FMCSA before you book.',
   },
 ];

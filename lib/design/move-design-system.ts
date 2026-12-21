@@ -44,7 +44,7 @@ export const MOVE_HEADER_NAV = [
   { label: 'Find Movers', href: '/companies' },
   { label: 'By State', href: '/local-movers' },
   { label: 'Compare Movers', href: '/compare' },
-  { label: 'Verify DOT', href: '/verify-dot' },
+  { label: 'Moving Tools', href: '/verify-dot' },
 ] as const;
 
 export const MOVE_HEADER_CTA = {
