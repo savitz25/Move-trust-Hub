@@ -1,5 +1,6 @@
 import network from '@/data/home/move-network-metrics-v1.json';
 import type { MoveNetworkMetric,MoveNetworkMetricsV1,PublicationStatus } from '@/lib/metrics/move-network-metrics-v1';
+import { FDACS_LIST_ROUTES } from './florida-fdacs-routes';
 export const MOVE_EVIDENCE_FAMILY_LABELS = {
   MOVER_IDENTITY: 'Mover & transport identity',
   FEDERAL_AUTHORITY: 'Federal registration & authority',
@@ -32,11 +33,11 @@ const meta: Record<string, Pick<MoveHomepageMeasure, 'family' | 'entityClass' | 
   federal_directory_broker_profiles: { family: 'OPERATING_ROLE', entityClass: 'Broker-classified directory profile', destination: '/companies?services=Broker', acceptedArtifact: 'move-network-metrics-v1' },
   federal_directory_carrier_broker_profiles: { family: 'OPERATING_ROLE', entityClass: 'Carrier/broker directory profile', destination: '/companies?services=Carrier%20/%20Broker', acceptedArtifact: 'move-network-metrics-v1' },
   federal_directory_unknown_role_profiles: { family: 'OPERATING_ROLE', entityClass: 'Directory profile with unknown role', destination: '/companies', acceptedArtifact: 'move-network-metrics-v1' },
-  florida_fdacs_im_registrations: { family: 'STATE_AUTHORITY', entityClass: 'FDACS IM registration row', destination: '/florida', acceptedArtifact: 'Florida state-authority snapshot' },
-  florida_fdacs_im_active_registrations: { family: 'STATE_AUTHORITY', entityClass: 'Active FDACS IM registration row', destination: '/florida', acceptedArtifact: 'Florida state-authority snapshot' },
-  florida_fdacs_mb_active_registrations: { family: 'OPERATING_ROLE', entityClass: 'Active FDACS moving-broker registration', destination: '/florida', acceptedArtifact: 'Florida state-authority snapshot' },
+  florida_fdacs_im_registrations: { family: 'STATE_AUTHORITY', entityClass: 'FDACS IM registration row', destination: FDACS_LIST_ROUTES.florida_fdacs_im_registrations, acceptedArtifact: 'Florida state-authority snapshot' },
+  florida_fdacs_im_active_registrations: { family: 'STATE_AUTHORITY', entityClass: 'Active FDACS IM registration row', destination: FDACS_LIST_ROUTES.florida_fdacs_im_active_registrations, acceptedArtifact: 'Florida state-authority snapshot' },
+  florida_fdacs_mb_active_registrations: { family: 'OPERATING_ROLE', entityClass: 'Active FDACS moving-broker registration', destination: FDACS_LIST_ROUTES.florida_fdacs_mb_active_registrations, acceptedArtifact: 'Florida state-authority snapshot' },
   florida_hq_publishable_profiles: { family: 'BUSINESS_EVIDENCE', entityClass: 'Federal profile with Florida HQ', destination: '/companies?hqState=FL', acceptedArtifact: 'move-network-metrics-v1' },
-  florida_fdacs_verified_identity_links: { family: 'MOVER_IDENTITY', entityClass: 'Verified state-to-profile link', destination: '/florida', acceptedArtifact: 'Florida state-authority snapshot' },
+  florida_fdacs_verified_identity_links: { family: 'MOVER_IDENTITY', entityClass: 'Verified state-to-profile link', destination: FDACS_LIST_ROUTES.florida_fdacs_verified_identity_links, acceptedArtifact: 'Florida state-authority snapshot' },
   florida_public_contact_observations: { family: 'BUSINESS_EVIDENCE', entityClass: 'Public business-contact observation', destination: '/florida', acceptedArtifact: 'Florida contact-observation snapshot' },
   nj_pmw_authority_roster: { family: 'STATE_AUTHORITY', entityClass: 'NJ PM/PW/PC authority roster', destination: '/new-jersey', acceptedArtifact: 'nj-move-002-public-snapshot' },
   nj_operation_safe_move_novs_acquired: { family: 'REGULATORY', entityClass: 'Notice-of-violation row', destination: '/new-jersey/notices', acceptedArtifact: 'nj-move-002-public-snapshot' },
@@ -73,6 +74,10 @@ const DIRECTORY_LIST_DESTINATIONS: Record<string, string> = {
   federal_directory_broker_profiles: '/companies?services=Broker',
   federal_directory_carrier_broker_profiles: '/companies?services=Carrier%20/%20Broker',
   florida_hq_publishable_profiles: '/companies?hqState=FL',
+  florida_fdacs_im_registrations: FDACS_LIST_ROUTES.florida_fdacs_im_registrations,
+  florida_fdacs_im_active_registrations: FDACS_LIST_ROUTES.florida_fdacs_im_active_registrations,
+  florida_fdacs_mb_active_registrations: FDACS_LIST_ROUTES.florida_fdacs_mb_active_registrations,
+  florida_fdacs_verified_identity_links: FDACS_LIST_ROUTES.florida_fdacs_verified_identity_links,
   nj_hq_publishable_profiles: '/companies?hqState=NJ',
   ca_hq_publishable_profiles: '/companies?hqState=CA',
 };
