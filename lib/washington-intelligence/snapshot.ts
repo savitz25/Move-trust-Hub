@@ -13,7 +13,7 @@ export function assertWashingtonMoveSnapshot(
   if (value.fingerprint !== WA_MOVE_PUBLIC_FINGERPRINT) {
     throw new Error('WA-MOVE-001 snapshot fingerprint mismatch');
   }
-  if (value.directory.active_result_count !== 284) {
+  if (value.directory.active_result_count !== 276) {
     throw new Error('UTC Active Household Goods directory count drifted');
   }
   if (value.bulk.utc_hhg_bulk_roster !== 'SOURCE_NOT_ACQUIRED') {

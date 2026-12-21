@@ -53,7 +53,7 @@ export function newYorkBulletinListings(): StateRosterListingModel {
       profileHref: null,
     })),
     notes: [
-      `The homepage card shows ${homepageCount}. That figure counted every application block in these ${extract.issuesAcquired} bulletins whose text contains the words household goods, including blocks that read Property, except household goods. This table lists the ${extract.rows.length} applications whose details state household goods. All ${extract.sourcePdfSha256Matched} original PDF files match the stored census SHA-256 values.`,
+      `The homepage card shows ${homepageCount} household-goods application observations. A prior count of 108 included every application block in these ${extract.issuesAcquired} bulletins whose text contains the words household goods, including blocks that read Property, except household goods. This table lists the ${extract.rows.length} applications whose details state household goods. All ${extract.sourcePdfSha256Matched} original PDF files match the stored census SHA-256 values.`,
       `The snapshot window is ${extract.windowStart} through ${extract.windowEnd}. These files were re-read on ${extract.retrievedAt}.`,
       'The status column is the application type printed under Details of Application. The bulletin does not print a granted or denied decision.',
       'Case 43527 and case 43561 each appear in two bulletins. Both observations are listed. A repeated case number is the same case printed again.',

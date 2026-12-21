@@ -1,7 +1,7 @@
 export const NY_MOVE_INTEL_VERSION = 'move-ny-state-intel-v1' as const;
 export const NY_MOVE_PUBLIC_PATH = '/new-york' as const;
 export const NY_MOVE_PUBLIC_FINGERPRINT =
-  '9dce86a315eb652f36026620361b8ac0657c734ccafe576d533ed240f6338b83';
+  'badc3eb01751b1df66e43f50a9384324125aabbbafe044cc2fc8a4c2cf19015e';
 
 export const NEW_YORK_INTELLIGENCE_GATE = {
   path: NY_MOVE_PUBLIC_PATH,

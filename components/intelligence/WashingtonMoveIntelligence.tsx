@@ -111,17 +111,17 @@ export function WashingtonMoveIntelligence({ payload }: { payload: WashingtonMov
           <div className="rounded-2xl border border-border bg-card px-4 py-4">
             <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">As-of</dt>
             <dd className="mt-1 text-2xl font-semibold tabular-nums">{s.as_of}</dd>
-            <p className="mt-1 text-xs text-muted-foreground">Directory header retrieved {s.directory.retrieved_at.slice(0, 10)}</p>
+            <p className="mt-1 text-xs text-muted-foreground">Prior header retrieved {s.directory.retrieved_at.slice(0, 10)}. Active list recollected 2026-12-21.</p>
           </div>
         </dl>
         <Trace
           source="UTC companies lookup, industry=Household Goods Carriers (568), regulatory_status=Active"
           date={s.directory.retrieved_at}
-          grain="ACTIVE DIRECTORY RESULTS in the official page header (Displaying 1 - 50 of 284)"
-          coverage="OPEN_HTML_TABLE / OPEN_SEARCH_ONLY — first page only, no pagination crawl"
-          numerator="284 (header total)"
+          grain="ACTIVE DIRECTORY RESULTS in the 2026-12-21 recollection of the official Active filter (276). The prior header on 2026-09-04 was Displaying 1 - 50 of 284."
+          coverage="OPEN_HTML_TABLE. Every result page of the Active filter was read on 2026-12-21. The downloadable bulk roster was not acquired."
+          numerator="276 recollected Active results"
           denominator="that Active Household Goods filter — not all movers, not FMCSA"
-          calculation="Read the official Displaying N of M header. ATH-WA-001 baseline was 285; current header is 284."
+          calculation="The recollection lists 276 Active results. The 2026-09-04 header was 284. Eight results left the Active filter and are not invented. ATH-WA-001 baseline was 285."
           caveat="This is not a licensed-mover Trust Score and not a combined UTC+FMCSA count. Missing bulk roster is not zero movers."
         />
         <Trace
@@ -164,10 +164,11 @@ export function WashingtonMoveIntelligence({ payload }: { payload: WashingtonMov
             How many active results does the current UTC directory show?
           </h2>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Filter: Household Goods Carriers + Active. Official header on {s.as_of}:{' '}
-            <strong>{s.directory.header_text}</strong>. ATH-WA-001 baseline was 285. Use the current
-            284. This is an active-directory result count, not all historically permitted movers and
-            not interstate movers.
+            Filter: Household Goods Carriers + Active. The recollection lists{' '}
+            <strong>{utcCount}</strong> Active results. The prior official header on {s.as_of} was{' '}
+            <strong>{s.directory.header_text}</strong>. Eight results left the Active filter and are
+            not invented. ATH-WA-001 baseline was 285. This is an active-directory result count, not
+            all historically permitted movers and not interstate movers.
           </p>
         </section>
 

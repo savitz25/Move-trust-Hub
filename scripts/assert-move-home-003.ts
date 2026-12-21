@@ -23,7 +23,7 @@ assert.throws(() => buildMoveHomepageEvidenceInventory({ ...metrics, metrics: [{
 assert.throws(() => buildMoveHomepageEvidenceInventory({ ...metrics, metrics: [{ ...metrics.metrics[0], publicationStatus: 'REJECTED' }] }), /not publication eligible/);
 assert.equal(byMetric.tx_txdmv_household_goods_mover_universe.value, null);
 assert.match(byMetric.tx_txdmv_household_goods_mover_universe.description, /unknown, not zero/i);
-assert.equal(byKey.wa_utc_active_household_goods_directory_results.value, 284);
+assert.equal(byKey.wa_utc_active_household_goods_directory_results.value, 276);
 assert.equal(byKey.co_puc_active_household_goods_permit_listings.value, 203);
 assert.notEqual(byKey.co_puc_active_household_goods_permit_listings.value, metrics.federalDirectory.publishableProfiles);
 assert.match(byKey.wa_utc_active_household_goods_directory_results.description, /not a bulk roster/i);

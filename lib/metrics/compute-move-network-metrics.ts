@@ -551,7 +551,7 @@ export function computeMoveNetworkMetrics(input: MoveNetworkMetricsInput): MoveN
       description: 'No supported bulk roster was acquired. The open HTML directory remains a verification surface.',
       coverage: 'Washington', contributingSourceSystems: ['washington_utc'], sourceAsOf: input.waSourceAsOf.slice(0, 10), generatedAt,
       publicationStatus: 'PUBLIC_UNKNOWN',
-      trace: commonTrace('No numeric bulk-roster denominator is published.', 'The 284 active directory results are not relabeled as an acquired bulk roster.', ['washington_utc'], 'Washington', `Accepted Washington snapshot as of ${input.waSourceAsOf.slice(0, 10)}`, { whyUnknown: 'OPEN_HTML_TABLE / OPEN_SEARCH_ONLY; no pagination crawl.' }),
+      trace: commonTrace('No numeric bulk-roster denominator is published.', 'The 276 active directory results are not relabeled as an acquired bulk roster.', ['washington_utc'], 'Washington', `Accepted Washington snapshot as of ${input.waSourceAsOf.slice(0, 10)}`, { whyUnknown: 'OPEN_HTML_TABLE / OPEN_SEARCH_ONLY; no pagination crawl.' }),
     }),
     metric({
       key: 'co_puc_active_household_goods_permit_listings',

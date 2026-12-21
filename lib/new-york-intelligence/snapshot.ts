@@ -25,7 +25,7 @@ export function assertNewYorkMoveSnapshot(
   }
   if (value.current_hhg_roster.rows !== null) throw new Error('Current NY HHG rows must be null, not zero');
   if (value.bulletin_2026.issues !== 36) throw new Error('2026 bulletin issue count drifted');
-  if (value.bulletin_2026.hhgApplicationObservations !== 108) throw new Error('HHG bulletin observations drifted');
+  if (value.bulletin_2026.hhgApplicationObservations !== 27) throw new Error('HHG bulletin observations drifted');
   if (value.bulletin_2026.application_ne_authority !== true) throw new Error('Application must stay distinct from authority');
   if (value.bulletin_2026.application_ne_current_mover !== true) {
     throw new Error('Bulletin application must not become a current mover');

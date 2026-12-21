@@ -22,7 +22,7 @@ export function WashingtonDirectoryList({ model = washingtonDirectoryListing() }
       </p>
       <p className="mt-1 text-sm text-muted-foreground">Active UTC directory results on this page</p>
       <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-        The homepage card keeps {accepted}, the official directory header on {model.acceptedRetrievedOn} ({model.acceptedHeaderText}). This page lists the {listed} Active results collected on {model.retrievedOn}. That recollection ran from “{model.firstHeaderText}” through “{model.lastHeaderText}.” Results that are no longer in the Active filter are not invented here.
+        The prior official directory header on {model.acceptedRetrievedOn} was {accepted} ({model.acceptedHeaderText}). This page lists the {listed} Active results collected on {model.retrievedOn}. Eight results that left the Active filter are not invented here. That recollection ran from “{model.firstHeaderText}” through “{model.lastHeaderText}.”
       </p>
       <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
         {number.format(model.pairedUtcIds)} UTC IDs appear on two result rows. Those rows share a name, UBI, and UTC company path, and the directory lists a different USDOT on each row. This table has {listed} results and {number.format(model.distinctUtcIds)} UTC IDs. A repeated UTC ID stays a directory result.

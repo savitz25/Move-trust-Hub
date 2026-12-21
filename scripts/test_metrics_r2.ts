@@ -21,7 +21,7 @@ test("State and federal identity systems remain separate", () => {
   assert.equal(m.virginia.propertyAuthorityIdentities, 4914);
   assert.equal(m.virginia.propertyListingRows, 4916);
   assert.equal(m.newYork.bulletinIssues, 36);
-  assert.equal(m.newYork.hhgBulletinObservations, 108);
+  assert.equal(m.newYork.hhgBulletinObservations, 27);
   assert.equal(m.newYork.distinctCaseNumbers, 103);
   assert.equal(
     metric("federal_mc_identities_in_directory").grain,

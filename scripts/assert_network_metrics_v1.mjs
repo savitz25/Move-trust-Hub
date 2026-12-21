@@ -88,7 +88,7 @@ assert(v1.homepageStateCards.find((c) => c.href === "/idaho")?.roster.includes("
 assert(!/\d/.test(v1.homepageStateCards.find((c) => c.href === "/idaho")?.roster ?? "1"), "Idaho homepage roster has no count");
 assert(byKey.oh_puco_hhg_certificate_universe.value === null, "Ohio PUCO HHG roster is not a number");
 assert(byKey.oh_puco_hhg_certificate_universe.valueState === "NOT_ACQUIRED", "Ohio not acquired");
-assert(byKey.ny_dot_2026_hhg_bulletin_observations.value === 108, "NY 2026 HHG bulletin observations");
+assert(byKey.ny_dot_2026_hhg_bulletin_observations.value === 27, "NY 2026 HHG bulletin observations");
 assert(v1.network.publishedStateIntelligencePaths.includes("/colorado"), "Colorado state intelligence represented");
 assert(v1.network.publishedStateIntelligencePaths.includes("/virginia"), "Virginia state intelligence represented");
 assert(v1.network.publishedStateIntelligencePaths.includes("/texas"), "Texas state intelligence represented");
@@ -110,7 +110,7 @@ assert(pub.njLicenseCountPublished === null, "NJ snapshot still unknown roster")
 assert(v1.newJersey.statewideMoverUniverse === null, "NJ universe null");
 assert(v1.california.licensedMoverUniverse === null, "CA universe null");
 assert(byKey.tx_txdmv_household_goods_mover_universe.value === null, "Texas denominator unknown");
-assert(byKey.wa_utc_active_household_goods_directory_results.value === 284, "Washington active directory result count");
+assert(byKey.wa_utc_active_household_goods_directory_results.value === 276, "Washington active directory result count");
 assert(byKey.wa_utc_household_goods_bulk_roster.value === null, "Washington bulk roster not acquired");
 assert(byKey.co_puc_active_household_goods_permit_listings.value === 203, "Colorado active HHG listings");
 assert(byKey.co_puc_active_household_goods_permit_listings.value !== byKey.federal_publishable_directory_profiles.value, "CO permits != federal directory");

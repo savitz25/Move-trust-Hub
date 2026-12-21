@@ -15,7 +15,7 @@ test('NY-MOVE-001 snapshot grains stay separate', () => {
   assert.equal(NY_MOVE_PUBLIC_PATH, '/new-york');
   assert.equal(snap.current_hhg_roster.rows, null);
   assert.equal(snap.bulletin_2026.issues, 36);
-  assert.equal(snap.bulletin_2026.hhgApplicationObservations, 108);
+  assert.equal(snap.bulletin_2026.hhgApplicationObservations, 27);
   assert.equal(snap.bulletin_2026.distinctCaseNumbers, 103);
   assert.equal(snap.federal.exact_state_to_federal_crosswalks, 0);
   assert.equal(snap.expansion_ledger.NET_NEW_PUBLIC_MOVE_PROFILES, 0);

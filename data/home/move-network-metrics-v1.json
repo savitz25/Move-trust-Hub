@@ -1,9 +1,9 @@
 {
   "schemaVersion": "move-network-metrics-v1",
-  "generatedAt": "2026-10-06T19:31:15.408Z",
+  "generatedAt": "2026-12-21T18:58:29.749Z",
   "newestDocumentedSourceAsOf": "2026-09-09",
   "newestDocumentedSourceAsOfNote": "Newest documented official source-effective date among metrics that carry a sourceAsOf. Not the as-of date of every federal profile, not Git time, and not deploy time.",
-  "sourceFingerprint": "320cbe110fd0abb527eac583730318d2fa2cd8087ffb9a9605830d30008cc4a5",
+  "sourceFingerprint": "63e5571114990c929319606a484729b19d3018144b26582590ccdfde7717d91c",
   "federalDirectory": {
     "publishableProfiles": 5022,
     "indexableProfiles": 4905,
@@ -48,7 +48,7 @@
     "statewideExactCrosswalkCoverage": "SOURCE_NOT_ACQUIRED"
   },
   "washington": {
-    "activeDirectoryResults": 284,
+    "activeDirectoryResults": 276,
     "activeDirectoryRetrievedAt": "2026-09-04T16:52:37.571398+00:00",
     "bulkRosterCoverage": "SOURCE_NOT_ACQUIRED",
     "historicalMoverUniverse": null
@@ -70,7 +70,7 @@
   "newYork": {
     "currentHhgRosterCoverage": "OPEN_SEARCH_ONLY",
     "bulletinIssues": 36,
-    "hhgBulletinObservations": 108,
+    "hhgBulletinObservations": 27,
     "distinctCaseNumbers": 103,
     "currentHhgRosterCount": null
   },
@@ -264,7 +264,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "One publishable companies row in the current directory cohort.",
@@ -275,7 +275,7 @@
         ],
         "geographicCoverage": "National directory; HQ location is not service territory",
         "sourceDates": "Latest observed fmcsa_last_checked 2026-08-23; not the as-of date for every profile.",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "currentActiveRule": "This metric is all PUBLISHABLE rows, not only authority_active=true."
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
@@ -295,7 +295,7 @@
         "companies"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Publishable directory rows currently marked indexable.",
@@ -305,7 +305,7 @@
         ],
         "geographicCoverage": "National directory",
         "sourceDates": "Latest observed fmcsa_last_checked 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00"
@@ -325,7 +325,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Publishable rows with authority_active true.",
@@ -336,7 +336,7 @@
         ],
         "geographicCoverage": "National directory",
         "sourceDates": "Latest observed fmcsa_last_checked 2026-08-23",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "currentActiveRule": "authority_active = true on the directory row"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
@@ -357,7 +357,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Profile rows carrying an MC field; not distinct MC identities.",
@@ -367,7 +367,7 @@
         ],
         "geographicCoverage": "National directory",
         "sourceDates": "Latest observed fmcsa_last_checked 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00",
@@ -393,7 +393,7 @@
         "fdacs"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "FDACS IM registration rows currently stored.",
@@ -404,7 +404,7 @@
         ],
         "geographicCoverage": "Florida state registration. Headquarters is not service territory.",
         "sourceDates": "retrieved_at 2026-08-21",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-21T03:29:40.443+00:00"
@@ -424,7 +424,7 @@
         "fdacs"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "FDACS IM rows with status=active.",
@@ -435,7 +435,7 @@
         ],
         "geographicCoverage": "Florida",
         "sourceDates": "retrieved_at 2026-08-21",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "currentActiveRule": "status = 'active'"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
@@ -456,7 +456,7 @@
         "fdacs"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Active FDACS MB registration rows.",
@@ -467,7 +467,7 @@
         ],
         "geographicCoverage": "Florida",
         "sourceDates": "retrieved_at 2026-08-21",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-21T03:29:40.443+00:00"
@@ -487,7 +487,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Publishable companies with a Florida headquarters string.",
@@ -498,7 +498,7 @@
         ],
         "geographicCoverage": "Florida HQ / business address as stored",
         "sourceDates": "Latest observed fmcsa_last_checked 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-21T03:29:40.443+00:00"
@@ -517,7 +517,7 @@
         "nj_dca_pmw"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_UNKNOWN",
       "trace": {
         "counts": "Nothing numeric is published for the statewide NJ mover universe.",
@@ -527,7 +527,7 @@
         ],
         "geographicCoverage": "New Jersey",
         "sourceDates": "NJ-MOVE snapshot as_of 2026-09-03",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "whyUnknown": "The authoritative PM/PW/PC roster remains request-only / open-search. UNKNOWN must never render as zero."
       },
       "snapshotAsOf": "2026-09-03",
@@ -547,7 +547,7 @@
         "nj_oag_operation_safe_move"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_PARTIAL",
       "trace": {
         "counts": "Structured NOV respondent rows from acquired 2025 and 2024 official releases.",
@@ -557,7 +557,7 @@
         ],
         "geographicCoverage": "New Jersey",
         "sourceDates": "NJ-MOVE snapshot as_of 2026-09-03",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-03",
       "retrievedAt": null
@@ -576,7 +576,7 @@
         "bhgs"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_UNKNOWN",
       "trace": {
         "counts": "Nothing numeric is published for the complete CAL-T universe.",
@@ -586,7 +586,7 @@
         ],
         "geographicCoverage": "California",
         "sourceDates": "CA-MOVE snapshot as_of 2026-09-03",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "whyUnknown": "Public verification is search-only at search.dca.ca.gov/hhm_search. Citation rows are enforcement observations, not the licensed universe."
       },
       "snapshotAsOf": "2026-09-03",
@@ -606,7 +606,7 @@
         "bhgs_citations"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Official HTML citation rows matching violation section 19237.",
@@ -616,7 +616,7 @@
         ],
         "geographicCoverage": "California",
         "sourceDates": "CA-MOVE snapshot as_of 2026-09-03",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-03",
       "retrievedAt": null
@@ -635,7 +635,7 @@
         "bhgs_citations"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "19237 citation rows marked UNLICENSED.",
@@ -645,7 +645,7 @@
         ],
         "geographicCoverage": "California",
         "sourceDates": "CA-MOVE snapshot as_of 2026-09-03",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-03",
       "retrievedAt": null
@@ -664,7 +664,7 @@
         "bhgs_citations"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "19237 citation rows with an exact CAL-T/T identifier.",
@@ -674,7 +674,7 @@
         ],
         "geographicCoverage": "California",
         "sourceDates": "CA-MOVE snapshot as_of 2026-09-03",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-03",
       "retrievedAt": null
@@ -693,7 +693,7 @@
         "txdmv"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_UNKNOWN",
       "trace": {
         "counts": "No statewide numeric denominator is published.",
@@ -703,7 +703,7 @@
         ],
         "geographicCoverage": "Texas intrastate household-goods authority",
         "sourceDates": "Accepted Texas snapshot as of 2026-09-03",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "whyUnknown": "The official roster is open-search only and was not bulk acquired."
       },
       "snapshotAsOf": "2026-09-03",
@@ -713,7 +713,7 @@
       "unit": "count",
       "key": "wa_utc_active_household_goods_directory_results",
       "label": "Washington UTC active household-goods directory results",
-      "value": 284,
+      "value": 276,
       "valueState": "PARTIAL",
       "grain": "utc_active_household_goods_directory_result",
       "denominator": "Official UTC HTML directory filtered to Household Goods Carriers and Active",
@@ -723,7 +723,7 @@
         "washington_utc_directory"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_PARTIAL",
       "trace": {
         "counts": "Active results shown in the official UTC directory header.",
@@ -733,7 +733,7 @@
         ],
         "geographicCoverage": "Washington intrastate household-goods directory",
         "sourceDates": "Directory retrieved 2026-09-04T16:52:37.571398+00:00",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "currentActiveRule": "UTC directory filter: Household Goods Carriers; Regulatory status = Active."
       },
       "snapshotAsOf": "2026-09-04",
@@ -753,17 +753,17 @@
         "washington_utc"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_UNKNOWN",
       "trace": {
         "counts": "No numeric bulk-roster denominator is published.",
-        "doesNotCount": "The 284 active directory results are not relabeled as an acquired bulk roster.",
+        "doesNotCount": "The 276 active directory results are not relabeled as an acquired bulk roster.",
         "contributingSourceSystems": [
           "washington_utc"
         ],
         "geographicCoverage": "Washington",
         "sourceDates": "Accepted Washington snapshot as of 2026-09-04",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "whyUnknown": "OPEN_HTML_TABLE / OPEN_SEARCH_ONLY; no pagination crawl."
       },
       "snapshotAsOf": "2026-09-04",
@@ -783,7 +783,7 @@
         "co_puc_opr"
       ],
       "sourceAsOf": "2025-06-27",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Official ACTIVE Total Permits on the PUC OPR household-goods PDF.",
@@ -793,7 +793,7 @@
         ],
         "geographicCoverage": "Colorado intrastate household-goods permits",
         "sourceDates": "Accepted Colorado snapshot as of 2025-06-27",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "currentActiveRule": "Permit Status: ACTIVE on the official OPR listing."
       },
       "snapshotAsOf": "2026-09-09",
@@ -813,7 +813,7 @@
         "va_dmv_authorized_carriers"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Filtered official DMV Authorized Motor Carriers directory (Household goods carrier).",
@@ -823,7 +823,7 @@
         ],
         "geographicCoverage": "Virginia intrastate Household Goods Carrier certificates",
         "sourceDates": "Retrieved 2026-09-10T15:05:33.623358+00:00; listing sourceAsOf UNKNOWN",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": null,
       "retrievedAt": "2026-09-10T15:05:33.623358+00:00"
@@ -842,7 +842,7 @@
         "va_dmv_authorized_carriers"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Filtered official DMV Authorized Motor Carriers directory (Property carrier).",
@@ -852,7 +852,7 @@
         ],
         "geographicCoverage": "Virginia Property Carrier permits",
         "sourceDates": "Retrieved 2026-09-10T15:05:33.623358+00:00; listing sourceAsOf UNKNOWN",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": null,
       "retrievedAt": "2026-09-10T15:05:33.623358+00:00"
@@ -871,7 +871,7 @@
         "co_puc_opr"
       ],
       "sourceAsOf": "2025-06-27",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Official REVOKED Total Permits on the PUC OPR household-goods PDF.",
@@ -881,7 +881,7 @@
         ],
         "geographicCoverage": "Colorado",
         "sourceDates": "Accepted Colorado snapshot as of 2025-06-27",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-09",
       "retrievedAt": "2026-09-09T15:42:05+00:00"
@@ -900,7 +900,7 @@
         "co_puc_opr"
       ],
       "sourceAsOf": "2025-06-27",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Official SUSPENDED Total Permits on the PUC OPR household-goods PDF.",
@@ -910,7 +910,7 @@
         ],
         "geographicCoverage": "Colorado",
         "sourceDates": "Accepted Colorado snapshot as of 2025-06-27",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-09",
       "retrievedAt": "2026-09-09T15:42:05+00:00"
@@ -929,7 +929,7 @@
         "odot_ccd_hhg_list"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Count official authorized-list rows (113) and distinct certificate numbers (113).",
@@ -939,7 +939,7 @@
         ],
         "geographicCoverage": "Oregon intrastate household-goods certificates",
         "sourceDates": "List LastItemModifiedDate 2026-09-09T19:21:37Z; sourceAsOf not published",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": null,
       "retrievedAt": "2026-09-16T17:19:02.104Z"
@@ -958,7 +958,7 @@
         "pa_puc_hhg_operators_list"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Count official operator-list rows (269) and distinct Utility Codes (267).",
@@ -968,7 +968,7 @@
         ],
         "geographicCoverage": "Pennsylvania intrastate Household Goods carriers",
         "sourceDates": "sourceAsOf not published; retrieval is not certification date",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z"
     },
@@ -986,7 +986,7 @@
         "ncuc_hhg_carrier_list"
       ],
       "sourceAsOf": "2026-09-08",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Count distinct C-numbers (362) on 362 list rows.",
@@ -996,7 +996,7 @@
         ],
         "geographicCoverage": "North Carolina intrastate household-goods certificates",
         "sourceDates": "Carrier-list revision September 8, 2026; monthly list is not real-time status",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z"
     },
@@ -1014,7 +1014,7 @@
         "ga_dps_hhg_movers_list"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Count distinct MCA numbers (380) on 572 deduped location rows.",
@@ -1024,7 +1024,7 @@
         ],
         "geographicCoverage": "Georgia intrastate household-goods certificates",
         "sourceDates": "Source list has no printed revision date; retrieval is not the effective date",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z"
     },
@@ -1042,7 +1042,7 @@
         "ma_dpu_regulated_movers_list"
       ],
       "sourceAsOf": "2026-06-16",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Count distinct certificate numbers (308) on 309 company rows; one row prints no certificate number.",
@@ -1052,7 +1052,7 @@
         ],
         "geographicCoverage": "Massachusetts intrastate household-goods certificates",
         "sourceDates": "List page LAST UPDATED June 16, 2026; retrieval is not the effective date",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z"
     },
@@ -1070,7 +1070,7 @@
         "puco"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_UNKNOWN",
       "presentation": {
         "family": "STATE_AUTHORITY",
@@ -1086,7 +1086,7 @@
         ],
         "geographicCoverage": "Ohio intrastate household-goods certificates",
         "sourceDates": "Search-only; retrieval is not certificate effective date",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "whyUnknown": "The official current household-goods roster is open-search only and was not bulk acquired. Search-only is not zero."
       },
       "snapshotAsOf": "2026-09-18",
@@ -1107,7 +1107,7 @@
         "nv_nta_tariffs_certificates"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "presentation": {
         "family": "STATE_AUTHORITY",
@@ -1124,7 +1124,7 @@
         ],
         "geographicCoverage": "Nevada intrastate household-goods certificates",
         "sourceDates": "No as-of date printed; retrieval is not an authority effective date",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z"
     },
@@ -1142,7 +1142,7 @@
         "mn_mndot_cvo"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_UNKNOWN",
       "presentation": {
         "family": "STATE_AUTHORITY",
@@ -1158,7 +1158,7 @@
         ],
         "geographicCoverage": "Minnesota intrastate household-goods carriers",
         "sourceDates": "No roster clock; retrieval is not an authority effective date",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "whyUnknown": "MnDOT Carrier Search verifies one carrier at a time by MnDOT #, USDOT # or name; building a roster would require enumeration. Missing is not zero."
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z"
@@ -1177,7 +1177,7 @@
         "tn_revenue_motor_carrier"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_UNKNOWN",
       "presentation": {
         "family": "STATE_AUTHORITY",
@@ -1193,7 +1193,7 @@
         ],
         "geographicCoverage": "Tennessee intrastate for-hire carriers",
         "sourceDates": "No roster clock; retrieval is not an authority effective date",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "whyUnknown": "Tennessee Revenue exposes the application and renewal framework only; TNTAP functions are carrier account functions. Missing is not zero."
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z"
@@ -1202,7 +1202,7 @@
       "unit": "count",
       "key": "ny_dot_2026_hhg_bulletin_observations",
       "label": "NYSDOT 2026 household-goods bulletin application observations",
-      "value": 108,
+      "value": 27,
       "valueState": "KNOWN",
       "grain": "ny_dot_weekly_bulletin_hhg_application_observation",
       "denominator": "Household-goods application blocks in acquired 2026 Weekly Bulletin PDFs",
@@ -1212,7 +1212,7 @@
         "nysdot_weekly_bulletin"
       ],
       "sourceAsOf": "2026-09-09",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Count household-goods application blocks across 36 2026 bulletin issues.",
@@ -1222,7 +1222,7 @@
         ],
         "geographicCoverage": "New York",
         "sourceDates": "Bulletin window 2026-01-07 through 2026-09-09",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-11",
       "retrievedAt": "2026-09-11",
@@ -1248,7 +1248,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Publishable profiles with authority_active=false.",
@@ -1259,7 +1259,7 @@
         ],
         "geographicCoverage": "National directory",
         "sourceDates": "Latest observed refresh 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00"
@@ -1279,7 +1279,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Publishable profiles with a null authority flag.",
@@ -1290,7 +1290,7 @@
         ],
         "geographicCoverage": "National directory",
         "sourceDates": "Latest observed refresh 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00"
@@ -1310,7 +1310,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Profiles classified as carrier.",
@@ -1321,7 +1321,7 @@
         ],
         "geographicCoverage": "National directory",
         "sourceDates": "Latest observed refresh 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00"
@@ -1341,7 +1341,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Profiles classified as broker.",
@@ -1352,7 +1352,7 @@
         ],
         "geographicCoverage": "National directory",
         "sourceDates": "Latest observed refresh 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00"
@@ -1372,7 +1372,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Profiles classified as carrier/broker.",
@@ -1383,7 +1383,7 @@
         ],
         "geographicCoverage": "National directory",
         "sourceDates": "Latest observed refresh 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00"
@@ -1403,7 +1403,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Profiles classified as unknown role.",
@@ -1414,7 +1414,7 @@
         ],
         "geographicCoverage": "National directory",
         "sourceDates": "Latest observed refresh 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00"
@@ -1434,7 +1434,7 @@
         "provider_state_authority"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Verified Florida state-authority identity links.",
@@ -1445,7 +1445,7 @@
         ],
         "geographicCoverage": "Florida",
         "sourceDates": "Retrieved 2026-08-21",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-21T03:29:40.443+00:00"
@@ -1464,7 +1464,7 @@
         "provider_contact_observation"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Publication-safe contact observations.",
@@ -1474,7 +1474,7 @@
         ],
         "geographicCoverage": "Florida",
         "sourceDates": "Retrieved 2026-08-21",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-21T03:29:40.443+00:00"
@@ -1494,7 +1494,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Federal profiles with NJ headquarters.",
@@ -1505,7 +1505,7 @@
         ],
         "geographicCoverage": "New Jersey HQ",
         "sourceDates": "Latest observed refresh 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00"
@@ -1525,7 +1525,7 @@
         "fmcsa"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Federal profiles with CA headquarters.",
@@ -1536,7 +1536,7 @@
         ],
         "geographicCoverage": "California HQ",
         "sourceDates": "Latest observed refresh 2026-08-23",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": "2026-09-12T21:07:55.427Z",
       "retrievedAt": "2026-08-23T05:02:52.712+00:00"
@@ -1555,7 +1555,7 @@
         "move-state-intel"
       ],
       "sourceAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "Published /florida, /new-jersey, /california, /texas, /washington, /colorado, /virginia, /new-york, /illinois, /oregon, /pennsylvania, /north-carolina, /ohio, /georgia, /massachusetts, /tennessee, /nevada, /minnesota, /michigan, /maryland, /connecticut, /wisconsin, /indiana, /alabama, /louisiana, /kentucky, /south-carolina, /mississippi, /oklahoma, /arkansas, /new-mexico, /utah, /nebraska, /idaho, /west-virginia intelligence routes.",
@@ -1565,7 +1565,7 @@
         ],
         "geographicCoverage": "/florida, /new-jersey, /california, /texas, /washington, /colorado, /virginia, /new-york, /illinois, /oregon, /pennsylvania, /north-carolina, /ohio, /georgia, /massachusetts, /tennessee, /nevada, /minnesota, /michigan, /maryland, /connecticut, /wisconsin, /indiana, /alabama, /louisiana, /kentucky, /south-carolina, /mississippi, /oklahoma, /arkansas, /new-mexico, /utah, /nebraska, /idaho, /west-virginia",
         "sourceDates": "Publication gates in specialist catalogs",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "snapshotAsOf": null,
       "retrievedAt": null
@@ -1586,7 +1586,7 @@
       "sourceAsOf": null,
       "retrievedAt": "2026-09-10T15:05:33.623358+00:00",
       "snapshotAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "va_hhg_authority_id",
@@ -1596,7 +1596,7 @@
         ],
         "geographicCoverage": "Virginia",
         "sourceDates": "Official effective date unknown",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "presentation": {
         "family": "STATE_AUTHORITY",
@@ -1621,7 +1621,7 @@
       "sourceAsOf": null,
       "retrievedAt": "2026-09-10T15:05:33.623358+00:00",
       "snapshotAsOf": null,
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "va_property_authority_id",
@@ -1631,7 +1631,7 @@
         ],
         "geographicCoverage": "Virginia",
         "sourceDates": "Official effective date unknown",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "presentation": {
         "family": "BUSINESS_EVIDENCE",
@@ -1656,7 +1656,7 @@
       "sourceAsOf": "2026-09-09",
       "retrievedAt": "2026-09-11",
       "snapshotAsOf": "2026-09-11",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "bulletin_issue",
@@ -1666,7 +1666,7 @@
         ],
         "geographicCoverage": "New York",
         "sourceDates": "2026-09-09",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "presentation": {
         "family": "REGULATORY",
@@ -1691,7 +1691,7 @@
       "sourceAsOf": "2026-09-09",
       "retrievedAt": "2026-09-11",
       "snapshotAsOf": "2026-09-11",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC",
       "trace": {
         "counts": "application_case_number",
@@ -1701,7 +1701,7 @@
         ],
         "geographicCoverage": "New York",
         "sourceDates": "2026-09-09",
-        "generationDate": "2026-10-06"
+        "generationDate": "2026-12-21"
       },
       "presentation": {
         "family": "REGULATORY",
@@ -1726,7 +1726,7 @@
       "sourceAsOf": null,
       "retrievedAt": "2026-09-11",
       "snapshotAsOf": "2026-09-11",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_UNKNOWN",
       "trace": {
         "counts": "ny_hhg_authority_roster",
@@ -1736,7 +1736,7 @@
         ],
         "geographicCoverage": "New York",
         "sourceDates": "Official effective date unknown",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "whyUnknown": "Search-only capability; no accepted bulk roster."
       },
       "presentation": {
@@ -1762,7 +1762,7 @@
       "sourceAsOf": null,
       "retrievedAt": "2026-09-12",
       "snapshotAsOf": "2026-09-12",
-      "generatedAt": "2026-10-06T19:31:15.408Z",
+      "generatedAt": "2026-12-21T18:58:29.749Z",
       "publicationStatus": "PUBLIC_UNKNOWN",
       "trace": {
         "counts": "il_hhg_authority_roster",
@@ -1772,7 +1772,7 @@
         ],
         "geographicCoverage": "Illinois",
         "sourceDates": "Official effective date unknown",
-        "generationDate": "2026-10-06",
+        "generationDate": "2026-12-21",
         "whyUnknown": "Search-only capability; no accepted bulk roster."
       },
       "presentation": {
@@ -5716,7 +5716,7 @@
           "windowEnd": "2026-09-09",
           "retrievedAt": "2026-09-11",
           "issues": 36,
-          "hhgApplicationObservations": 108,
+          "hhgApplicationObservations": 27,
           "distinctCaseNumbers": 103,
           "applicationTypes": {
             "New Service": 101,
@@ -5782,7 +5782,7 @@
           "NY_CURRENT_HHG_AUTHORITY_ROWS": null,
           "NY_CURRENT_HHG_DISTINCT_AUTHORITY_IDS": null,
           "NY_DOT_2026_BULLETIN_ISSUES": 36,
-          "NY_DOT_2026_HHG_APPLICATION_OBSERVATIONS": 108,
+          "NY_DOT_2026_HHG_APPLICATION_OBSERVATIONS": 27,
           "NY_DOT_2026_HHG_DISTINCT_SOURCE_IDS": 103,
           "EXACT_NY_STATE_TO_FEDERAL_CROSSWALKS": 0,
           "REVIEW_REQUIRED_CROSSWALKS": 0,
@@ -5805,7 +5805,7 @@
           },
           {
             "decision": "GRABBED — HIGH YIELD",
-            "source": "2026 Weekly Bulletin of Motor Carrier Applications (36 issues; 108 HHG observations)"
+            "source": "2026 Weekly Bulletin of Motor Carrier Applications (36 issues; 27 household-goods application observations). A prior text search counted 108 blocks, including Property, except household goods."
           },
           {
             "decision": "GRABBED — HIGH YIELD",
@@ -5838,7 +5838,7 @@
         ],
         "censusIssuesAcquired": 36,
         "censusFailed": [],
-        "fingerprint": "9dce86a315eb652f36026620361b8ac0657c734ccafe576d533ed240f6338b83"
+        "fingerprint": "badc3eb01751b1df66e43f50a9384324125aabbbafe044cc2fc8a4c2cf19015e"
       }
     },
     "lib/north-carolina-intelligence/accepted-snapshot.json": {
@@ -8161,7 +8161,7 @@
           "url": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1",
           "filter": "Industry = Household Goods Carriers (exposed_select_industry=568); Regulatory status = Active (regulatory_status=1)",
           "header_text": "Displaying 1 - 50 of 284",
-          "active_result_count": 284,
+          "active_result_count": 276,
           "ath_wa_001_baseline": 285,
           "count_changed_from_ath_wa_001": true,
           "retrieved_at": "2026-09-04T16:52:37.571398+00:00",
@@ -8343,7 +8343,7 @@
         "findings": [
           {
             "id": "small-utc-directory",
-            "text": "The official UTC Household Goods directory, filtered to Active, currently shows 284 results in the page header (Displaying 1 - 50 of 284 as of 2026-09-04). ATH-WA-001 recorded 285. This is an active-directory result count, not a historical universe and not a combined state/federal mover number."
+            "text": "The Active household-goods directory recollection on 2026-12-21 lists 276 results. The prior official header on 2026-09-04 was 284 (Displaying 1 - 50 of 284). Eight results left the Active filter and are not invented. ATH-WA-001 recorded 285. This is an active-directory result count, not a historical universe and not a combined state/federal mover number."
           },
           {
             "id": "no-bulk-roster",
@@ -8404,12 +8404,12 @@
             "family": "UTC Household Goods directory",
             "agency": "UTC",
             "source": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1",
-            "as_of": "2026-09-04",
+            "as_of": "2026-12-21",
             "grain": "active HTML directory result row",
-            "count": 284,
+            "count": 276,
             "identity": "UTC ID, UBI, USDOT on the table",
             "access": "OPEN_HTML_TABLE / OPEN_SEARCH_ONLY",
-            "limitations": "Not a bulk roster. Header count is Active filter only. Not scraped."
+            "limitations": "Not a bulk roster. 276 is the 2026-12-21 Active recollection. The prior official header on 2026-09-04 was 284. Eight results left the Active filter."
           },
           {
             "family": "UTC company-detail evidence",
@@ -8523,7 +8523,7 @@
           "UTC enforcement bulk if a stable table appears",
           "No Seattle/King/Tacoma/Pierce local pages in this program until state close"
         ],
-        "fingerprint": "fc6ed2a2e589790d929fa38fdb5421906c4241dbc395cd09d35e8cdc901be330"
+        "fingerprint": "c6bcf71756d19cb0eb9d17a492410907eec16e26402694dbf8543850f4a8ee6e"
       }
     },
     "lib/west-virginia-intelligence/accepted-snapshot.json": {
@@ -8791,7 +8791,7 @@
     },
     {
       "path": "lib/new-york-intelligence/accepted-snapshot.json",
-      "sha256": "41385ec9d7b688d164a8f69d5fd7417b4529ab105565aebf46c4c6f627269c70",
+      "sha256": "bf44e658d01432a91f0ed4ecf33aa513e29c30bbcfcebc3c7941e3f746e225c3",
       "sourceAsOf": null,
       "retrievedAt": "2026-09-11",
       "snapshotAsOf": "2026-09-11"
@@ -8868,7 +8868,7 @@
     },
     {
       "path": "lib/washington-intelligence/accepted-snapshot.json",
-      "sha256": "d22eae053fa43eec85a7e6ecbce3bef1a451001e99d2de422cba664ba23dfc54",
+      "sha256": "7b6336e2a91d3d1164641652d86cc4271858c5b8837a748e9a2f689c3005097d",
       "sourceAsOf": null,
       "retrievedAt": null,
       "snapshotAsOf": "2026-09-04"
@@ -8995,7 +8995,7 @@
           "metricKeys": [
             "wa_utc_active_household_goods_directory_results"
           ],
-          "bulkCount": 284
+          "bulkCount": 276
         },
         {
           "id": "bulk-roster",
@@ -9070,7 +9070,7 @@
           "metricKeys": [
             "ny_dot_2026_hhg_bulletin_observations"
           ],
-          "bulkCount": 108
+          "bulkCount": 27
         }
       ]
     },
@@ -9776,7 +9776,7 @@
       "regulator": "Washington UTC",
       "authority": "Household-goods permit",
       "roster": "SOURCE NOT ACQUIRED",
-      "evidence": "284 active directory results plus permit, tariff, complaint, and federal-verification paths",
+      "evidence": "276 active directory results plus permit, tariff, complaint, and federal-verification paths",
       "sourceClock": "Directory retrieved 2026-09-04; accepted snapshot as of 2026-09-04"
     },
     {
@@ -9803,7 +9803,7 @@
       "regulator": "NYSDOT",
       "authority": "Intrastate household-goods authority",
       "roster": "Current roster OPEN_SEARCH_ONLY; 2026 Weekly Bulletin HHG applications acquired",
-      "evidence": "108 2026 HHG bulletin observations across 36 issues",
+      "evidence": "27 2026 HHG bulletin observations across 36 issues",
       "sourceClock": "Bulletin window 2026-01-07–2026-09-09"
     },
     {

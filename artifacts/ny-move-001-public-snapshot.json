@@ -50,7 +50,7 @@
     "windowEnd": "2026-09-09",
     "retrievedAt": "2026-09-11",
     "issues": 36,
-    "hhgApplicationObservations": 108,
+    "hhgApplicationObservations": 27,
     "distinctCaseNumbers": 103,
     "applicationTypes": {
       "New Service": 101,
@@ -116,7 +116,7 @@
     "NY_CURRENT_HHG_AUTHORITY_ROWS": null,
     "NY_CURRENT_HHG_DISTINCT_AUTHORITY_IDS": null,
     "NY_DOT_2026_BULLETIN_ISSUES": 36,
-    "NY_DOT_2026_HHG_APPLICATION_OBSERVATIONS": 108,
+    "NY_DOT_2026_HHG_APPLICATION_OBSERVATIONS": 27,
     "NY_DOT_2026_HHG_DISTINCT_SOURCE_IDS": 103,
     "EXACT_NY_STATE_TO_FEDERAL_CROSSWALKS": 0,
     "REVIEW_REQUIRED_CROSSWALKS": 0,
@@ -139,7 +139,7 @@
     },
     {
       "decision": "GRABBED \u2014 HIGH YIELD",
-      "source": "2026 Weekly Bulletin of Motor Carrier Applications (36 issues; 108 HHG observations)"
+      "source": "2026 Weekly Bulletin of Motor Carrier Applications (36 issues; 27 household-goods application observations). A prior text search counted 108 blocks, including Property, except household goods."
     },
     {
       "decision": "GRABBED \u2014 HIGH YIELD",
@@ -172,5 +172,5 @@
   ],
   "censusIssuesAcquired": 36,
   "censusFailed": [],
-  "fingerprint": "9dce86a315eb652f36026620361b8ac0657c734ccafe576d533ed240f6338b83"
+  "fingerprint": "badc3eb01751b1df66e43f50a9384324125aabbbafe044cc2fc8a4c2cf19015e"
 }

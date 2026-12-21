@@ -27,7 +27,7 @@ def fingerprint(body: dict) -> str:
 class NyMoveFingerprintTests(unittest.TestCase):
     def test_frozen_counts(self):
         self.assertEqual(SNAP["bulletin_2026"]["issues"], 36)
-        self.assertEqual(SNAP["bulletin_2026"]["hhgApplicationObservations"], 108)
+        self.assertEqual(SNAP["bulletin_2026"]["hhgApplicationObservations"], 27)
         self.assertEqual(SNAP["bulletin_2026"]["distinctCaseNumbers"], 103)
         self.assertEqual(SNAP["bulletin_2026"]["applicationTypes"]["New Service"], 101)
         self.assertEqual(SNAP["bulletin_2026"]["applicationTypes"]["Transfer"], 3)

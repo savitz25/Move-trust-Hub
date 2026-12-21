@@ -20,7 +20,7 @@ test('Washington directory recollection keeps the homepage count and lists the c
   const bulkMetric = (network as unknown as MoveNetworkMetricsV1).metrics.find((measure) => measure.key === 'wa_utc_household_goods_bulk_roster');
   assert.ok(active);
   assert.ok(bulkMetric);
-  assert.equal(active.value, 284);
+  assert.equal(active.value, 276);
   assert.equal(active.destination, '/washington/directory');
   assert.equal(inventory.some((measure) => measure.key === 'wa_utc_household_goods_bulk_roster'), false);
   assert.equal(HOMEPAGE_UNACQUIRED_ROSTER_KEYS.has('wa_utc_household_goods_bulk_roster'), true);

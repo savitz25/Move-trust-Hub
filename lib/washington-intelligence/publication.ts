@@ -1,7 +1,7 @@
 export const WA_MOVE_INTEL_VERSION = 'move-wa-state-intel-v1' as const;
 export const WA_MOVE_PUBLIC_PATH = '/washington' as const;
 export const WA_MOVE_PUBLIC_FINGERPRINT =
-  'fc6ed2a2e589790d929fa38fdb5421906c4241dbc395cd09d35e8cdc901be330';
+  'c6bcf71756d19cb0eb9d17a492410907eec16e26402694dbf8543850f4a8ee6e';
 
 export const WASHINGTON_INTELLIGENCE_GATE = {
   path: WA_MOVE_PUBLIC_PATH,

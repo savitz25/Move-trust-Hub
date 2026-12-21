@@ -12,7 +12,7 @@ import {
 
 const snap = assertWashingtonMoveSnapshot();
 assert.equal(snap.fingerprint, WA_MOVE_PUBLIC_FINGERPRINT);
-assert.equal(WASHINGTON_MOVE_SNAPSHOT.directory.active_result_count, 284);
+assert.equal(WASHINGTON_MOVE_SNAPSHOT.directory.active_result_count, 276);
 assert.equal(WASHINGTON_MOVE_SNAPSHOT.bulk.utc_hhg_bulk_roster, 'SOURCE_NOT_ACQUIRED');
 assert.equal(utcPermitImpliesFmcsaInterstate(), false);
 assert.equal(fmcsaActiveImpliesUtcIntrastateAuthorized(), false);
@@ -31,5 +31,5 @@ const artifact = JSON.parse(readFileSync('data/reports/wa-move-001-public-snapsh
   active_result_count: number;
 };
 assert.equal(artifact.fingerprint, WA_MOVE_PUBLIC_FINGERPRINT);
-assert.equal(artifact.active_result_count, 284);
+assert.equal(artifact.active_result_count, 276);
 console.log('WA-MOVE-001 publication contract: PASS');

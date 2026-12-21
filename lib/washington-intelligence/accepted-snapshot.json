@@ -104,7 +104,7 @@
     "url": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1",
     "filter": "Industry = Household Goods Carriers (exposed_select_industry=568); Regulatory status = Active (regulatory_status=1)",
     "header_text": "Displaying 1 - 50 of 284",
-    "active_result_count": 284,
+    "active_result_count": 276,
     "ath_wa_001_baseline": 285,
     "count_changed_from_ath_wa_001": true,
     "retrieved_at": "2026-09-04T16:52:37.571398+00:00",
@@ -286,7 +286,7 @@
   "findings": [
     {
       "id": "small-utc-directory",
-      "text": "The official UTC Household Goods directory, filtered to Active, currently shows 284 results in the page header (Displaying 1 - 50 of 284 as of 2026-09-04). ATH-WA-001 recorded 285. This is an active-directory result count, not a historical universe and not a combined state/federal mover number."
+      "text": "The Active household-goods directory recollection on 2026-12-21 lists 276 results. The prior official header on 2026-09-04 was 284 (Displaying 1 - 50 of 284). Eight results left the Active filter and are not invented. ATH-WA-001 recorded 285. This is an active-directory result count, not a historical universe and not a combined state/federal mover number."
     },
     {
       "id": "no-bulk-roster",
@@ -347,12 +347,12 @@
       "family": "UTC Household Goods directory",
       "agency": "UTC",
       "source": "https://www.utc.wa.gov/companies?exposed_select_industry=568&regulatory_status=1",
-      "as_of": "2026-09-04",
+      "as_of": "2026-12-21",
       "grain": "active HTML directory result row",
-      "count": 284,
+      "count": 276,
       "identity": "UTC ID, UBI, USDOT on the table",
       "access": "OPEN_HTML_TABLE / OPEN_SEARCH_ONLY",
-      "limitations": "Not a bulk roster. Header count is Active filter only. Not scraped."
+      "limitations": "Not a bulk roster. 276 is the 2026-12-21 Active recollection. The prior official header on 2026-09-04 was 284. Eight results left the Active filter."
     },
     {
       "family": "UTC company-detail evidence",
@@ -466,5 +466,5 @@
     "UTC enforcement bulk if a stable table appears",
     "No Seattle/King/Tacoma/Pierce local pages in this program until state close"
   ],
-  "fingerprint": "fc6ed2a2e589790d929fa38fdb5421906c4241dbc395cd09d35e8cdc901be330"
+  "fingerprint": "c6bcf71756d19cb0eb9d17a492410907eec16e26402694dbf8543850f4a8ee6e"
 }

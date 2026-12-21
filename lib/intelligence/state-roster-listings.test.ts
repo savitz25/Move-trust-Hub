@@ -24,7 +24,7 @@ test('homepage View now destinations open the acquired state lists', () => {
   assert.equal(byKey.pa_puc_hhg_operator_list_rows.destination, '/pennsylvania/operators');
   assert.equal(byKey.pa_puc_hhg_operator_list_rows.value, 269);
   assert.equal(byKey.ny_dot_2026_hhg_bulletin_observations.destination, '/new-york/bulletin');
-  assert.equal(byKey.ny_dot_2026_hhg_bulletin_observations.value, 108);
+  assert.equal(byKey.ny_dot_2026_hhg_bulletin_observations.value, 27);
   assert.equal(HOMEPAGE_UNACQUIRED_ROSTER_KEYS.has('ny_current_hhg_roster'), true);
   assert.equal(HOMEPAGE_UNACQUIRED_ROSTER_KEYS.has('ny_dot_2026_hhg_bulletin_observations'), false);
   assert.equal(byKey.ny_current_hhg_roster, undefined);
@@ -71,7 +71,7 @@ test('Colorado, Virginia, and Pennsylvania lists keep the acquired grain and cou
   assert.equal(pennsylvania.rows.some((row) => row.name.includes('&')), true);
 });
 
-test('New York bulletin list keeps the re-collected observations and explains the homepage 108', () => {
+test('New York bulletin list keeps the re-collected observations and explains the prior 108', () => {
   const model = newYorkBulletinListings();
   const cases = new Set(model.rows.map((row) => row.identifier));
 
@@ -92,7 +92,8 @@ test('New York bulletin list keeps the re-collected observations and explains th
   assert.equal(model.rows[0].name, 'Baya Con Baya Inc.');
   assert.equal(model.rows[0].status, 'New Service');
   assert.equal(model.rows.every((row) => row.profileHref === null && row.bulletinDate && row.name && row.identifier), true);
-  assert.match(model.notes.join(' '), /homepage card shows 108/);
+  assert.match(model.notes.join(' '), /homepage card shows 27/);
+  assert.match(model.notes.join(' '), /prior count of 108/);
   assert.match(model.notes.join(' '), /Property, except household goods/);
   assert.match(model.notes.join(' '), /SHA-256/);
   assert.doesNotMatch(JSON.stringify(model), /best mover|get a quote|hire a|trusted mover|recommended mover/i);

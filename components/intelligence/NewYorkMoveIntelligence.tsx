@@ -100,7 +100,7 @@ export function NewYorkMoveIntelligence({ payload }: { payload: NewYorkMoveIntel
             </dt>
             <dd className="mt-1 text-2xl font-semibold tabular-nums">{hhg}</dd>
             <p className="mt-1 text-xs text-muted-foreground">
-              Bulletin household-goods entries. Not current authorized movers.
+              Applications whose details state household goods. Not current authorized movers.
             </p>
           </div>
           <div className="rounded-2xl border border-border bg-card px-4 py-4">
@@ -108,7 +108,9 @@ export function NewYorkMoveIntelligence({ payload }: { payload: NewYorkMoveIntel
               Distinct bulletin case numbers
             </dt>
             <dd className="mt-1 text-2xl font-semibold tabular-nums">{cases}</dd>
-            <p className="mt-1 text-xs text-muted-foreground">One carrier may appear in more than one issue.</p>
+            <p className="mt-1 text-xs text-muted-foreground">
+              Distinct case numbers in the prior 108-block text search, not in the 27-row list.
+            </p>
           </div>
         </dl>
         <Trace
@@ -116,7 +118,7 @@ export function NewYorkMoveIntelligence({ payload }: { payload: NewYorkMoveIntel
           date="2026-01-07 through 2026-09-09"
           grain="one household-goods application block in a weekly PDF"
           coverage="ACQUIRED_CURRENT_SNAPSHOT for 36 issues; current roster OPEN_SEARCH_ONLY"
-          calculation={`${issues} issues; ${hhg} HHG observations; ${cases} distinct Case Numbers.`}
+          calculation={`${issues} issues in the snapshot window. The published count is ${hhg} household-goods application observations. A prior text search counted 108 blocks containing the words household goods, including Property, except household goods, across ${cases} distinct case numbers.`}
           caveat="Application is not authorization. Bulletin count is not a carrier count. Search-only is not zero."
         />
       </header>
@@ -154,11 +156,16 @@ export function NewYorkMoveIntelligence({ payload }: { payload: NewYorkMoveIntel
         <h2 className="text-xl font-semibold">2026 Weekly Bulletin activity</h2>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
           {fmtInt(s.bulletin_2026.hhgApplicationObservations)} household-goods application observations
-          in {fmtInt(s.bulletin_2026.issues)} issues. Types include New Service{' '}
-          {fmtInt(s.bulletin_2026.applicationTypes['New Service'])}, Transfer{' '}
-          {fmtInt(s.bulletin_2026.applicationTypes.Transfer)}, and smaller name-change / extension /
-          partial-transfer classes. No USDOT, NYDOT, or certificate numbers were printed on those
-          blocks. Name-only federal join is unsafe.
+          in {fmtInt(s.bulletin_2026.issues)} issues are the rows whose details state household goods.
+          The prior 108 counted every block containing those words, including Property, except
+          household goods: New Service {fmtInt(s.bulletin_2026.applicationTypes['New Service'])}, Transfer{' '}
+          {fmtInt(s.bulletin_2026.applicationTypes.Transfer)}, Extension{' '}
+          {fmtInt(s.bulletin_2026.applicationTypes.Extension)}, Partial Transfer of Authority{' '}
+          {fmtInt(s.bulletin_2026.applicationTypes['Partial Transfer of Authority'])}, Name Change{' '}
+          {fmtInt(s.bulletin_2026.applicationTypes['Name Change'])}, and{' '}
+          {fmtInt(s.bulletin_2026.applicationTypes.UNKNOWN)} unlabeled. Those 108 blocks are not the
+          homepage count. No USDOT, NYDOT, or certificate numbers were printed on the household-goods
+          rows in this list. Name-only federal join is unsafe.
         </p>
         <p className="mt-3 text-sm">
           <a className="underline" href={s.regulator.bulletin_url}>
@@ -189,7 +196,7 @@ export function NewYorkMoveIntelligence({ payload }: { payload: NewYorkMoveIntel
         <h2 className="text-xl font-semibold">What these numbers do not mean</h2>
         <ul className="mt-3 max-w-3xl list-disc space-y-1 pl-5 text-sm text-muted-foreground">
           <li>There is no combined New York movers total.</li>
-          <li>108 bulletin observations are not 108 currently authorized movers.</li>
+          <li>27 bulletin observations are not 27 currently authorized movers. The prior 108 included blocks that read Property, except household goods.</li>
           <li>Application is not authorization. Probationary is not permanent.</li>
           <li>NYDOT authority is not USDOT. Search-only is not zero.</li>
           <li>New York City is not a separate MoveTrustHub route. No Trust Score. No ranking.</li>
