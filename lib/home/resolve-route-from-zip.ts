@@ -49,21 +49,6 @@ export type HomeRouteResult = {
   countyMatchMethod?: CountyMatchMethod;
 };
 
-function companyMatchesPlace(company: Company, place: UsZipPlace): boolean {
-  const hq = (company.headquarters || '').toLowerCase();
-  if (!hq) return false;
-  const stateCode = place.stateCode.toLowerCase();
-  const stateName = place.stateName.toLowerCase();
-  const city = place.city.toLowerCase();
-
-  if (hq.includes(`, ${stateCode}`) || hq.endsWith(` ${stateCode}`)) return true;
-  if (hq.includes(stateName)) return true;
-  if (hq.includes(city) && (hq.includes(stateCode) || hq.includes(stateName))) {
-    return true;
-  }
-  return false;
-}
-
 export function toHomeRouteMover(
   company: Company,
   coverageTier?: MoverCoverageTier
@@ -134,33 +119,14 @@ export async function buildHomeRouteResult(
   }
 
   const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
+  const interstate = Boolean(to && to.stateCode !== from.stateCode);
   const ranked = rankMoversForPickup(all, from, local.county, {
     limit: 10,
     localSlugs,
+    interstate,
   });
 
-  // If the coverage list is short, pad in name order. Not a quality rank.
-  let topPool = ranked;
-  if (topPool.length < 10) {
-    const seen = new Set(topPool.map((c) => c.slug));
-    const pad = [...all]
-      .sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id))
-      .filter((c) => !seen.has(c.slug))
-      .slice(0, 10 - topPool.length)
-      .map((c) => ({
-        ...c,
-        coverageTier: (localSlugs?.has(c.slug)
-          ? 'local'
-          : companyMatchesPlace(c, from)
-            ? 'state'
-            : 'national') as import('@/lib/home/rank-movers-for-route').MoverCoverageTier,
-      }));
-    topPool = [...topPool, ...pad];
-  }
-
-  const topMovers = topPool.slice(0, 10).map((c) =>
-    toHomeRouteMover(c, c.coverageTier)
-  );
+  const topMovers = ranked.map((c) => toHomeRouteMover(c, c.coverageTier));
 
   return {
     from,

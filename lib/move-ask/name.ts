@@ -11,6 +11,7 @@ export function distinctiveTokens(value: string): string[] { return normalizeNam
 export function parseNameRequest(raw: string): NameRequest | null {
   if (/^who (?!is\b)/i.test(raw.trim())) return null;
   let text = raw.trim().replace(/[?!.]+$/, '').trim();
+  if (/^(?:i(?:\s+am|'m)|we(?:\s+are|'re))\s+moving\b/i.test(text)) return null;
   if (/\b(?:usdot|dot|mc)\s*(?:#|-|\d)|^(?:how|what|where|why|can|does|show|list|compare)\b|\b(?:vs|versus)\b|^moving from\b/i.test(text)) return null;
   if (/^[\d\s.,+-]+$/.test(text) || /^(?:FL|NJ|NY|CA|TX|WA|CO|VA|Florida|New Jersey|New York|California|Texas|Washington|Colorado|Virginia) (?:intrastate|interstate|licensed|registered|household[- ]goods|movers?\b)/i.test(text)) return null;
   let task: NameTask = 'research', explicit = false, condition: string | undefined;

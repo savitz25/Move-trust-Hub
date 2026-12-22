@@ -51,7 +51,9 @@ export function classifyMoverCoverage(
   const hqNorm = normalize(hq);
   const city = normalize(place.city);
 
-  if (county) {
+  // County and seat names repeat across states (Essex is NJ, MA, and VT).
+  // A local match has to be in the pickup state.
+  if (county && hqInState(hq, place)) {
     const countyBase = normalize(county.name.replace(/ county$/i, ''));
     const seat = county.seat ? normalize(county.seat) : '';
     if (countyBase && hqNorm.includes(countyBase)) return 'local';
@@ -73,6 +75,34 @@ export function classifyMoverCoverage(
 
 export type RankedCompany = Company & { coverageTier: MoverCoverageTier };
 
+/** Federal interstate authority signal stored on the company. Not a quality score. */
+export function hasInterstateAuthority(company: Company): boolean {
+  if (company.serviceScope === 'intrastate') return false;
+  if (company.serviceScope === 'interstate') return true;
+  return Boolean(company.usdotNumber?.trim() || company.mcNumber?.trim());
+}
+
+export function isNationalCarrier(company: Company): boolean {
+  return NATIONAL_COVERAGE.has(String(company.coverage || ''));
+}
+
+/**
+ * Pickup-state companies stay. Other states stay only when they publish
+ * national coverage. Interstate routes also require interstate authority,
+ * so a neighboring intrastate mover is not listed as if it served the pickup.
+ */
+export function servesPickupShortlist(
+  company: Company,
+  place: UsZipPlace,
+  interstate: boolean
+): boolean {
+  const inPickup = hqInState(company.headquarters || '', place);
+  const national = isNationalCarrier(company);
+  if (!inPickup && !national) return false;
+  if (!interstate) return true;
+  return hasInterstateAuthority(company);
+}
+
 /**
  * Order movers by coverage relevance: local, then statewide, then national.
  * Within a tier, order by name. Never by a proprietary score.
@@ -86,12 +116,17 @@ export function rankMoversForPickup(
     limit?: number;
     /** Company slugs known to serve this county (assignments). */
     localSlugs?: ReadonlySet<string>;
+    /** Origin state differs from destination state. */
+    interstate?: boolean;
   }
 ): RankedCompany[] {
   const limit = options?.limit ?? 10;
   const localSlugs = options?.localSlugs;
+  const interstate = options?.interstate === true;
 
-  const ranked: RankedCompany[] = companies.map((c) => ({
+  const ranked: RankedCompany[] = companies
+    .filter((c) => servesPickupShortlist(c, place, interstate))
+    .map((c) => ({
     ...c,
     coverageTier: classifyMoverCoverage(c, place, county, localSlugs),
   }));

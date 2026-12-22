@@ -33,6 +33,7 @@ import {
   storeCompanyReturnPath,
 } from '@/lib/directory/profile-back-link';
 import type { HomeRouteMover, HomeRouteResult } from '@/lib/home/resolve-route-from-zip';
+import { shortlistAreaState } from '@/lib/home/shortlist-empty';
 import {
   MOVE_PRESETS,
   type MovePresetId,
@@ -137,6 +138,9 @@ type WizardProps = {
   planReturnPath?: string;
   /** After hydrate, once, trigger email-me-report (dashboard Send report CTA). */
   autoSendReport?: boolean;
+  /** Search prefill. A state name, city, or ZIP. */
+  initialFrom?: string;
+  initialTo?: string;
 };
 
 export function MyMovePlanWizard({
@@ -145,14 +149,16 @@ export function MyMovePlanWizard({
   workspaceMode = false,
   planReturnPath = MY_MOVE_PLAN_RETURN_PATH,
   autoSendReport = false,
+  initialFrom = '',
+  initialTo = '',
 }: WizardProps) {
   const fromId = useId();
   const toId = useId();
   const saveMyMove = useSaveMyMove();
 
   const [step, setStep] = useState<MyMovePlanStep>('route');
-  const [fromText, setFromText] = useState('');
-  const [toText, setToText] = useState('');
+  const [fromText, setFromText] = useState(initialFrom ?? '');
+  const [toText, setToText] = useState(initialTo ?? '');
   const [fromPlace, setFromPlace] = useState<ConfirmedPlace | null>(null);
   const [toPlace, setToPlace] = useState<ConfirmedPlace | null>(null);
   const [routeLoading, setRouteLoading] = useState(false);
@@ -197,7 +203,20 @@ export function MyMovePlanWizard({
   // Resume session + scroll back after profile / calculator navigation
   useEffect(() => {
     const saved = loadMyMovePlan();
-    applySavedPlan(saved);
+    const params = new URLSearchParams(window.location.search);
+    const fromQ = (initialFrom || params.get('from') || '').trim();
+    const toQ = (initialTo || params.get('to') || '').trim();
+    if (fromQ || toQ) {
+      if (saved?.preset !== undefined) setPreset(saved.preset);
+      if (Array.isArray(saved?.inventory)) setInventory(saved.inventory);
+      setFromText(fromQ);
+      setToText(toQ);
+      setFromPlace(null);
+      setToPlace(null);
+      setStep('route');
+    } else {
+      applySavedPlan(saved);
+    }
     setHydrated(true);
 
     if (typeof window !== 'undefined' && window.location.hash === `#${MY_MOVE_PLAN_SECTION_ID}`) {
@@ -207,11 +226,13 @@ export function MyMovePlanWizard({
           ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     }
-  }, [applySavedPlan]);
+  }, [applySavedPlan, initialFrom, initialTo]);
 
   // Re-apply plan when returning from the full calculator (SPA or bfcache)
   useEffect(() => {
     const rehydrate = () => {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('from') || params.get('to')) return;
       const saved = loadMyMovePlan();
       if (!saved?.inventory?.length && !saved?.step) return;
       applySavedPlan(saved);
@@ -300,7 +321,22 @@ export function MyMovePlanWizard({
     return () => window.clearTimeout(timer);
   }, [fromPlace?.zip, toPlace?.zip]);
 
-  const movers = route?.topMovers?.length ? route.topMovers : fallbackMovers;
+  const movers = route?.topMovers?.length
+    ? route.topMovers
+    : shortlist.length
+      ? shortlist
+      : fallbackMovers;
+  const restoredPlan = Boolean(
+    fromPlace || toPlace || fromText.trim() || toText.trim() || shortlist.length
+  );
+  const areaState = shortlistAreaState({
+    moverCount: movers.length,
+    routeLoading,
+    restored: restoredPlan,
+  });
+  const interstatePlan = Boolean(
+    fromPlace && toPlace && fromPlace.stateCode !== toPlace.stateCode
+  );
   const readiness = computeMoveReadiness(planSnapshot);
   const activePhase = stepToPhase(step);
   const barPct = phaseProgress(step);
@@ -1075,11 +1111,18 @@ export function MyMovePlanWizard({
             </div>
 
             <p className="text-xs text-muted-foreground">
-              Up to 10 movers for your pickup area — local first, then statewide, then national,
-              in name order. Not a quality ranking.
+              {interstatePlan
+                ? 'Up to 10 movers for this interstate route — pickup-state carriers with interstate authority, then national interstate carriers, in name order. Not a quality ranking.'
+                : 'Up to 10 movers for your pickup area — local first, then statewide, then national, in name order. Not a quality ranking.'}
             </p>
 
-            {movers.length === 0 ? (
+            {areaState === 'loading' ? (
+              <p className="text-sm text-muted-foreground">Loading movers for this route…</p>
+            ) : areaState === 'restored' ? (
+              <p className="text-sm text-muted-foreground">
+                Your saved route is restored. Listed movers appear when the pickup area resolves.
+              </p>
+            ) : areaState === 'empty' ? (
               <p className="text-sm text-muted-foreground">
                 No area matches yet —{' '}
                 <Link href="/companies" className="font-medium text-primary hover:underline">

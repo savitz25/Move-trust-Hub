@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { MovingCalculatorLoader } from '@/components/moving-calculator/moving-calculator-loader';
 import { CalculatorPageFooter } from '@/components/moving-calculator/calculator-page-footer';
 import { CalculatorPageShell } from '@/components/calculators/calculator-page-shell';
@@ -17,7 +18,20 @@ const METHODOLOGY = [
   'Move Trust Hub is an independent directory — calculator results are estimates only, not binding quotes or paid lead offers.',
 ];
 
-export default function MovingCalculatorPage() {
+function safeRouteGuide(guide: string | undefined): string | null {
+  if (!guide) return null;
+  return /^\/resources\/routes\/[a-z0-9-]+$/.test(guide) ? guide : null;
+}
+
+export default async function MovingCalculatorPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ guide?: string; from?: string; to?: string }>;
+}) {
+  const params = await searchParams;
+  const guide = safeRouteGuide(typeof params.guide === 'string' ? params.guide : undefined);
+  const from = typeof params.from === 'string' ? params.from.trim().slice(0, 80) : '';
+  const to = typeof params.to === 'string' ? params.to.trim().slice(0, 80) : '';
   return (
     <CalculatorPageShell
       wide
@@ -30,6 +44,14 @@ export default function MovingCalculatorPage() {
         { label: 'Moving Calculator' },
       ]}
     >
+      {guide ? (
+        <p className="mb-4 text-sm text-[#1E293B]">
+          {from && to ? <>Planning {from} to {to}. </> : null}
+          <Link href={guide} className="font-medium text-primary underline underline-offset-2">
+            Open the matching route guide
+          </Link>
+        </p>
+      ) : null}
       <MovingCalculatorLoader />
       <CalculatorPageFooter />
     </CalculatorPageShell>
