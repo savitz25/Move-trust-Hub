@@ -507,7 +507,6 @@ export function buildCountySchemaGraph({
       '@id': `${url}#movers`,
       name: buildMoversItemListName(county, stateName),
       numberOfItems: movingCompanies.length,
-      itemListOrder: 'https://schema.org/ItemListUnordered',
       itemListElement: movingCompanies.map((company) => ({
         '@type': 'ListItem',
         name: company.name,
