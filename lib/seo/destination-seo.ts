@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import type { CityHubContent } from '@/lib/destinations/types';
+import { neutralizeRankingCopy } from '@/lib/destinations/neutralize-ranking-copy';
 import { SITE_URL, buildOpenGraph, buildTwitter } from '@/lib/seo/site-metadata';
 import { absoluteDocumentTitle, formatDocumentTitle } from '@/lib/seo/document-title';
 
@@ -17,16 +18,18 @@ export const HOMEPAGE_SEO_DESCRIPTION =
 
 export function buildCityHubMetadata(content: CityHubContent): Metadata {
   const canonical = `${SITE_URL}${content.seo.canonicalPath}`;
-  const documentTitle = formatDocumentTitle(content.seo.title);
+  const title = neutralizeRankingCopy(content.seo.title);
+  const description = neutralizeRankingCopy(content.seo.description);
+  const documentTitle = formatDocumentTitle(title);
 
   return {
-    title: absoluteDocumentTitle(content.seo.title),
-    description: content.seo.description,
+    title: absoluteDocumentTitle(title),
+    description,
     alternates: { canonical },
     openGraph: {
       ...buildOpenGraph({
         title: documentTitle,
-        description: content.seo.description,
+        description,
         url: canonical,
       }),
       images: [
@@ -34,13 +37,13 @@ export function buildCityHubMetadata(content: CityHubContent): Metadata {
           url: content.seo.ogImagePath,
           width: 1200,
           height: 630,
-          alt: content.seo.ogImageAlt,
+          alt: neutralizeRankingCopy(content.seo.ogImageAlt),
         },
       ],
     },
     twitter: buildTwitter({
       title: documentTitle,
-      description: content.seo.description,
+      description,
     }),
     robots: { index: true, follow: true },
     category: 'Moving Destination Guides',

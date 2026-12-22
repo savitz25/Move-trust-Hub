@@ -436,7 +436,7 @@ export function buildCountySchemaGraph({
   const contentModified = county ? resolveContentModified(county) : CONTENT_PUBLISHED;
 
   const movingCompanies = (movers ?? [])
-    .map((mover, index) =>
+    .map((mover) =>
       buildMoverSchemaNode(
         mover,
         url,
@@ -507,9 +507,10 @@ export function buildCountySchemaGraph({
       '@id': `${url}#movers`,
       name: buildMoversItemListName(county, stateName),
       numberOfItems: movingCompanies.length,
-      itemListElement: movingCompanies.map((company, index) => ({
+      itemListOrder: 'https://schema.org/ItemListUnordered',
+      itemListElement: movingCompanies.map((company) => ({
         '@type': 'ListItem',
-        position: index + 1,
+        name: company.name,
         item: { '@id': company['@id'] },
       })),
     });

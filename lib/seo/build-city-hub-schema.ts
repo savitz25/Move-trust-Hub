@@ -193,9 +193,9 @@ export function buildCityHubSchemaGraph(
       name: `Movers serving ${destinationLabel}`,
       description: 'Location groups, then name. Not a quality ranking.',
       numberOfItems: featuredMovers.length,
-      itemListElement: featuredMovers.map((entry, index) => ({
+      itemListOrder: 'https://schema.org/ItemListUnordered',
+      itemListElement: featuredMovers.map((entry) => ({
         '@type': 'ListItem',
-        position: index + 1,
         name: entry.mover.name,
         item: { '@id': `${canonical}#mover-${entry.mover.id}` },
       })),

@@ -1,5 +1,5 @@
 /**
- * Quick verification of local-first ranking + progressive list edge cases.
+ * Quick verification of name order + progressive list edge cases.
  * Run: npx tsx scripts/verify-progressive-county-movers.ts
  */
 import { getMoversForCounty } from '../lib/local-movers/index';
@@ -38,12 +38,12 @@ for (const { stateSlug, countySlug } of probes) {
   const deterministic =
     ranked.map((m) => m.id).join() === ranked2.map((m) => m.id).join();
 
-  // Local-first: any isLocalOnly should appear before all non-local-only
-  let localOrderOk = true;
-  let sawNonLocal = false;
-  for (const m of ranked) {
-    if (!m.isLocalOnly) sawNonLocal = true;
-    if (m.isLocalOnly && sawNonLocal) localOrderOk = false;
+  let nameOrderOk = true;
+  for (let i = 1; i < ranked.length; i += 1) {
+    const prev = ranked[i - 1]!;
+    const next = ranked[i]!;
+    const diff = prev.name.localeCompare(next.name, 'en', { sensitivity: 'base' });
+    if (diff > 0 || (diff === 0 && prev.id.localeCompare(next.id) > 0)) nameOrderOk = false;
   }
 
   // Progressive edge cases
@@ -82,7 +82,7 @@ for (const { stateSlug, countySlug } of probes) {
         seat: result.county.seat,
         idsMatchSorted: idsMatch,
         deterministic,
-        localOrderOk,
+        nameOrderOk,
         showButton: total > COUNTY_MOVER_PAGE_SIZE,
         firstRevealLabel:
           total > COUNTY_MOVER_PAGE_SIZE
@@ -95,11 +95,11 @@ for (const { stateSlug, countySlug } of probes) {
     )
   );
 
-  if (!deterministic || !localOrderOk) failed++;
+  if (!deterministic || !nameOrderOk) failed++;
 }
 
 if (failed > 0) {
   console.error(`\n${failed} check(s) failed`);
   process.exit(1);
 }
-console.log('\nAll progressive mover ranking checks passed.');
+console.log('\nAll progressive mover name-order checks passed.');

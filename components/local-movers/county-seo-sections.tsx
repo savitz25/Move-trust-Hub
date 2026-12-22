@@ -48,7 +48,7 @@ export function CountyCostSection({
       </p>
       <p className="text-xs text-muted-foreground mt-2 leading-relaxed">
         Independent directory research — obtain multiple written estimates. We do not sell leads or
-        accept paid placements for rankings.
+        accept paid placements.
       </p>
       <p className="text-sm text-muted-foreground mt-3">
         Leaving {stateName}? Use our{' '}

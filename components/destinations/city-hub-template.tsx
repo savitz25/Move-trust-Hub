@@ -32,14 +32,23 @@ import { journeyGeoFromMarket } from '@/lib/network/journey-context';
 
 import type { CityHubContent } from '@/lib/destinations/types';
 import type { Market } from '@/lib/destinations/types';
+import { neutralizeRankingContent } from '@/lib/destinations/neutralize-ranking-copy';
 import { isOutOfStateCarrier } from '@/lib/seo/unique-local-movers';
+import type { MarketMoverEntry } from '@/lib/destinations/get-movers-for-market';
 
 type Props = {
   market: Market;
   content: CityHubContent;
 };
 
-export async function CityHubTemplate({ market, content }: Props) {
+function byMoverName(a: MarketMoverEntry, b: MarketMoverEntry): number {
+  const nameDiff = a.mover.name.localeCompare(b.mover.name, 'en', { sensitivity: 'base' });
+  if (nameDiff !== 0) return nameDiff;
+  return a.mover.id.localeCompare(b.mover.id);
+}
+
+export async function CityHubTemplate({ market, content: sourceContent }: Props) {
+  const content = neutralizeRankingContent(sourceContent);
   const destinationLabel = `${market.displayName}, ${market.stateCode}`;
   const canonicalPath = content.seo?.canonicalPath || `/moving-to/${market.slug}`;
   const canonical = `${SITE_URL}${canonicalPath}`;
@@ -71,9 +80,9 @@ export async function CityHubTemplate({ market, content }: Props) {
   const removedOutOfState =
     featuredSlugs.length > 0 ||
     marketMovers.some((entry) => isOutOfStateCarrier(entry.mover, market.stateCode));
-  marketMovers = marketMovers.filter(
-    (entry) => !isOutOfStateCarrier(entry.mover, market.stateCode)
-  );
+  marketMovers = marketMovers
+    .filter((entry) => !isOutOfStateCarrier(entry.mover, market.stateCode))
+    .sort(byMoverName);
   const totalMovers = marketMovers.length;
   const localMovers = marketMovers.slice(0, useCaEnrichment ? 9 : 6);
 
@@ -263,11 +272,10 @@ export async function CityHubTemplate({ market, content }: Props) {
               role="list"
               aria-label={`Up to nine movers serving ${destinationLabel}`}
             >
-              {localMovers.map((entry, index) => (
+              {localMovers.map((entry) => (
                 <LocalMoverCard
                   key={entry.mover.id}
                   mover={entry.mover}
-                  rank={index + 1}
                   countyLabel={entry.countyLabel}
                   stateCode={entry.stateCode}
                   profileReturnPath={canonicalPath}
@@ -285,11 +293,10 @@ export async function CityHubTemplate({ market, content }: Props) {
                     className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6"
                     role="list"
                   >
-                    {localMovers.slice(0, 3).map((entry, index) => (
+                    {localMovers.slice(0, 3).map((entry) => (
                       <LocalMoverCard
                         key={entry.mover.id}
                         mover={entry.mover}
-                        rank={index + 1}
                         countyLabel={entry.countyLabel}
                         stateCode={entry.stateCode}
                         profileReturnPath={canonicalPath}

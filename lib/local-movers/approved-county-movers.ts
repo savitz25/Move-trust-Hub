@@ -392,16 +392,9 @@ function isLocalAssignmentSource(source: string | null | undefined): boolean {
 
 function sortMoversForCounty(movers: LocalMover[]): LocalMover[] {
   return [...movers].sort((a, b) => {
-    if (Boolean(a.isLocalOnly) !== Boolean(b.isLocalOnly)) {
-      return a.isLocalOnly ? -1 : 1;
-    }
-    if (Boolean(a.recentlyAdded) !== Boolean(b.recentlyAdded)) {
-      return a.recentlyAdded ? -1 : 1;
-    }
-    const aTime = a.lastUpdated ? Date.parse(a.lastUpdated) : 0;
-    const bTime = b.lastUpdated ? Date.parse(b.lastUpdated) : 0;
-    if (aTime !== bTime) return bTime - aTime;
-    return (b.rating || 0) - (a.rating || 0);
+    const nameDiff = a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
+    if (nameDiff !== 0) return nameDiff;
+    return a.id.localeCompare(b.id);
   });
 }
 

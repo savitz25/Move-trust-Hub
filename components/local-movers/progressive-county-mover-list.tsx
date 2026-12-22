@@ -31,8 +31,6 @@ type Props = {
   /** Section heading for segmented lists */
   heading?: string;
   headingHint?: string;
-  /** Starting rank offset when multiple segments appear on a page */
-  rankOffset?: number;
   /**
    * Development-tier pages: shorter lists, less national boilerplate expansion.
    * Prefer concise factual rows over long repeated descriptions.
@@ -54,7 +52,6 @@ export function ProgressiveCountyMoverList({
   className,
   heading,
   headingHint,
-  rankOffset = 0,
   developmentTier = false,
 }: Props) {
   const effectivePageSize = developmentTier ? Math.min(pageSize, 6) : pageSize;
@@ -97,7 +94,6 @@ export function ProgressiveCountyMoverList({
             >
               <LocalMoverCard
                 mover={mover}
-                rank={rankOffset + index + 1}
                 countyLabel={countyLabel}
                 stateCode={stateCode}
                 county={county}
@@ -214,7 +210,7 @@ export function SegmentedCountyMoverLists({
           listKey={`${listKey}-local`}
           developmentTier={developmentTier}
           heading={`Local movers near ${countyLabel} (${local.length})`}
-          headingHint={`HQ within ~${LOCALITY_POLICY.localMaxMiles} miles of ${countyLabel}, seat/name match, or true intrastate specialists. Distant same-state HQs are labeled Regional — never Local.`}
+          headingHint={`HQ within ~${LOCALITY_POLICY.localMaxMiles} miles of ${countyLabel}, seat/name match, or true intrastate specialists. Distant same-state HQs are labeled Regional — never Local. Names are alphabetical. This is not a quality rank.`}
         />
       ) : (
         <div className="rounded-xl border border-amber-200/80 bg-amber-50/40 px-4 py-3 text-sm text-amber-950 dark:border-amber-900/40 dark:bg-amber-950/20 dark:text-amber-100">
@@ -244,10 +240,9 @@ export function SegmentedCountyMoverLists({
           county={county}
           profileReturnPath={profileReturnPath}
           listKey={`${listKey}-regional`}
-          rankOffset={local.length}
           developmentTier={developmentTier}
           heading={`Same-state regional companies serving ${countyLabel} (${regional.length})`}
-          headingHint="Same-state companies that are not local to this county. Confirmed out-of-state carriers are not listed on this page."
+          headingHint="Same-state companies that are not local to this county, listed in name order. Confirmed out-of-state carriers are not listed on this page. This is not a quality rank."
         />
       ) : null}
     </div>

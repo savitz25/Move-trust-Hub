@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
-import { Company, SortOption } from '@/types';
+import { Company } from '@/types';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -31,6 +31,21 @@ const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'years', label: 'Years in Business' },
   { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
+
+function autoSortFromQuery(value: string | null): AutoSort {
+  if (
+    value === 'name' ||
+    value === 'rating' ||
+    value === 'reviews' ||
+    value === 'price-low' ||
+    value === 'price-high' ||
+    value === 'years' ||
+    value === 'complaints'
+  ) {
+    return value;
+  }
+  return 'name';
+}
 
 const COVERAGE_OPTIONS = ['Any', 'All 50 States', 'Continental US'] as const;
 

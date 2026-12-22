@@ -7,12 +7,10 @@ import type { Company } from '@/types';
 
 export function DestinationInterstateCard({
   company,
-  rank,
   areaLabel,
   profileReturnPath,
 }: {
   company: Company;
-  rank: number;
   areaLabel: string;
   profileReturnPath?: string;
 }) {
@@ -20,12 +18,6 @@ export function DestinationInterstateCard({
     <article className="rounded-2xl border bg-card p-5 sm:p-6 shadow-sm hover:border-primary/30 transition-colors">
       <div className="flex flex-wrap items-start justify-between gap-3 mb-3">
         <div className="flex items-start gap-3 min-w-0">
-          <div
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary"
-            aria-hidden="true"
-          >
-            {rank}
-          </div>
           <div className="min-w-0">
             <h3 className="text-lg font-semibold tracking-tight leading-tight">
               {company.name}
