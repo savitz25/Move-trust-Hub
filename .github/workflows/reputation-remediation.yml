@@ -1,0 +1,17 @@
+name: Reputation remediation guard
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  consumer-copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Directory and methodology stay free of a proprietary mover score
+        run: node --test lib/directory/reputation-remediation.test.mjs
