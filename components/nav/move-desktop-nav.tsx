@@ -25,7 +25,10 @@ export function MoveDesktopNav() {
             (item.id === 'by-state' && pathname.startsWith('/local-movers')) ||
             (item.id === 'find-movers' &&
               (pathname.startsWith('/companies') ||
-                pathname.startsWith('/auto-transport')));
+                pathname.startsWith('/auto-transport'))) ||
+            (item.id === 'moving-tools' &&
+              (pathname.startsWith('/tools/move-quote-check') ||
+                pathname.startsWith('/moving-calculator')));
           return <MoveMegaMenu key={item.id} item={item} active={active} />;
         })}
       </nav>
