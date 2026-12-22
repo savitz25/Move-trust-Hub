@@ -150,7 +150,8 @@ const hero = readFileSync(join(root, 'components/home/home-intel-hero.tsx'), 'ut
 assert(!sitemap.includes("'/ask'"), 'ask not in sitemap');
 assert(askPage.includes('index: false') || askPage.includes('noindex'), 'ask noindex');
 assert(hero.includes('Ask MoveTrustHub'), 'homepage Ask CTA');
-assert(hero.includes('Explore Moving Intelligence'), 'intel CTA retained');
+assert(hero.includes('Look up who is a carrier and who is a broker'), 'homepage research paragraph');
+assert(!hero.includes('Explore Moving Intelligence'), 'explore CTA removed');
 assert((hero.match(/<h1\b/g) ?? []).length === 1, 'single H1');
 
 if (errors.length) {

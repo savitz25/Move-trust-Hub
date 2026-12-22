@@ -126,6 +126,7 @@ export const HUBS: Record<HubId, HubConfig> = {
           { href: '/auto-transport', label: 'Auto Transport Calculator' },
           { href: '/verify-dot', label: 'Verify DOT' },
           { href: '/about/methodology', label: 'Research methodology' },
+          { href: '/evidence', label: 'Evidence inventory' },
           { href: '/resources', label: 'Guides' },
           { href: '/review', label: 'Leave a Review' },
           { href: '/for-movers', label: 'For Moving Companies' },

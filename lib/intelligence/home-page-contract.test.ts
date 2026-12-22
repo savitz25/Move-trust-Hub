@@ -20,6 +20,8 @@ test('homepage uses a single intelligence H1 and keeps planner as H2/H3', () => 
   assert.match(home, /HomeIntelHero/);
   assert.match(hero, /MOVE_HOME_H1/);
   assert.equal(MOVE_HOME_H1, 'Research the mover. Verify the authority. Understand the evidence.');
+  assert.match(hero, /Look up who is a carrier and who is a broker, then open the official USDOT or MC record\. You compare\. You decide\. We do not rank movers, and we do not sell your request\./);
+  assert.doesNotMatch(hero, /Explore Moving Intelligence/);
   assert.equal((hero.match(/<h1\b/g) ?? []).length, 1);
   assert.doesNotMatch(hero, /Where are you going\?/);
   assert.match(page, /robots: \{ index: true, follow: true \}/);
@@ -110,13 +112,43 @@ test('footer methodology label keeps the scoring-firewall href', () => {
   assert.doesNotMatch(hub, /How We Vet Movers/);
 });
 
-test('homepage section order puts sources and FAQ before network, without reviews after sources', () => {
+test('homepage section order puts the four doors after the hero, then the playbook and FAQ', () => {
   const home = read('components/home-page.tsx');
-  const sourcesAt = home.indexOf('HomeSourcesSection');
-  const faqAt = home.indexOf('FaqSection');
-  const networkAt = home.lastIndexOf('NetworkTrustBlock');
-  assert.ok(sourcesAt > 0 && faqAt > sourcesAt && networkAt > faqAt);
-  assert.ok(home.indexOf('HomeBelowFoldReviews') === -1);
+  const heroAt = home.indexOf('<HomeIntelHero');
+  const doorsAt = home.indexOf('<HomeFrontDoors');
+  const playbookAt = home.indexOf('<HomePlaybook');
+  const evidenceAt = home.indexOf('href="/evidence"');
+  const faqAt = home.indexOf('<FaqSection');
+  const networkAt = home.lastIndexOf('<NetworkTrustBlock');
+  assert.ok(heroAt > 0 && doorsAt > heroAt && playbookAt > doorsAt && evidenceAt > playbookAt && faqAt > evidenceAt && networkAt > faqAt);
+  assert.equal(home.indexOf('MoveEvidenceShowcase'), -1);
+  assert.equal(home.indexOf('MoveNationalIntelligence'), -1);
+  assert.equal(home.indexOf('HomeSourcesSection'), -1);
+  assert.equal(home.indexOf('HomeBelowFoldReviews'), -1);
+  const doors = read('components/home/home-front-doors.tsx');
+  assert.match(doors, /Research movers/);
+  assert.match(doors, /Read a published profile\. Order is not a ranking\./);
+  assert.match(doors, /href: '\/companies'/);
+  assert.match(doors, /Verify a USDOT/);
+  assert.match(doors, /Look up a number and open the official FMCSA record\./);
+  assert.match(doors, /href: '\/verify-dot'/);
+  assert.match(doors, /Quote Check/);
+  assert.match(doors, /Check an estimate for missing identity and document gaps\. Not a price score\./);
+  assert.match(doors, /href: '\/tools\/move-quote-check'/);
+  assert.match(doors, /Move Plan/);
+  assert.match(doors, /Build one inventory and a shortlist\. Movers get it only if you send it\./);
+  assert.match(doors, /href: '\/my-move'/);
+  const evidence = read('app/(move)/evidence/page.tsx');
+  assert.match(evidence, /MoveEvidenceShowcase/);
+  assert.match(evidence, /MoveNationalIntelligence/);
+  assert.match(evidence, /HomeSourcesSection/);
+  assert.match(evidence, /robots: \{ index: true, follow: true \}/);
+  assert.match(evidence, /\/evidence/);
+  const playbook = read('components/home/home-playbook.tsx');
+  for (const title of ['Understand your move', 'Research movers', 'Verify official records', 'Compare evidence', 'Plan and save']) {
+    assert.match(playbook, new RegExp(title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+  }
+  assert.equal((playbook.match(/title: '/g) ?? []).length, 5);
 });
 
 test('upper homepage features public state-authority rosters instead of recency', () => {
