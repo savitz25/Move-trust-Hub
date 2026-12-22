@@ -447,11 +447,13 @@ export type Database = {
           name: string | null;
           created_at: string;
           updated_at?: string | null;
+          import_attempt_id?: string | null;
         };
         Insert: {
           user_id: string;
           company_slugs: string[];
           name?: string | null;
+          import_attempt_id?: string | null;
         };
         Update: Partial<Database['public']['Tables']['saved_comparisons']['Row']>;
         Relationships: [];
@@ -486,6 +488,7 @@ export type Database = {
           total_items: number | null;
           created_at: string;
           updated_at: string;
+          import_attempt_id?: string | null;
         };
         Insert: {
           user_id: string;
@@ -495,6 +498,7 @@ export type Database = {
           move_preset?: string | null;
           total_volume?: number | null;
           total_items?: number | null;
+          import_attempt_id?: string | null;
         };
         Update: Partial<Database['public']['Tables']['saved_inventories']['Row']>;
         Relationships: [];
@@ -514,6 +518,31 @@ export type Database = {
           notes?: string | null;
         };
         Update: Partial<Database['public']['Tables']['saved_movers']['Row']>;
+        Relationships: [];
+      };
+      saved_move_plans: {
+        Row: {
+          id: string;
+          user_id: string;
+          label: string | null;
+          payload: Json;
+          readiness_score: number | null;
+          archived_at: string | null;
+          origin_label: string | null;
+          destination_label: string | null;
+          created_at: string;
+          updated_at: string;
+        };
+        Insert: {
+          user_id: string;
+          label?: string | null;
+          payload?: Json;
+          readiness_score?: number | null;
+          archived_at?: string | null;
+          origin_label?: string | null;
+          destination_label?: string | null;
+        };
+        Update: Partial<Database['public']['Tables']['saved_move_plans']['Row']>;
         Relationships: [];
       };
       magic_link_rate_limits: {

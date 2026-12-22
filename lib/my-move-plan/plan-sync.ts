@@ -5,17 +5,15 @@
  * account payload, is not inserted again.
  */
 
+import type { MyMovePlanState } from '@/lib/my-move-plan/types';
+
 export type SyncPlan = {
   id: string;
   name: string;
   createdAt: string;
   updatedAt: string;
   archived: boolean;
-  plan: {
-    fromPlace?: unknown;
-    inventory?: unknown[];
-    devicePlanId?: string;
-  };
+  plan: MyMovePlanState;
   readiness: number;
   cloudId?: string | null;
   syncNotice?: string | null;

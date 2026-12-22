@@ -3,6 +3,7 @@
  * Run: npx tsx scripts/verify-progressive-county-movers.ts
  */
 import { getMoversForCounty } from '../lib/local-movers/index';
+import { isTrueLocalMover } from '../lib/local-movers/locality-rules';
 import {
   COUNTY_MOVER_PAGE_SIZE,
   localRelevanceScore,
@@ -39,11 +40,17 @@ for (const { stateSlug, countySlug } of probes) {
     ranked.map((m) => m.id).join() === ranked2.map((m) => m.id).join();
 
   let nameOrderOk = true;
-  for (let i = 1; i < ranked.length; i += 1) {
+  let enteredOther = false;
+  for (let i = 0; i < ranked.length; i += 1) {
+    const mover = ranked[i]!;
+    const local = isTrueLocalMover(mover, result.county);
+    if (local && enteredOther) nameOrderOk = false;
+    if (!local) enteredOther = true;
+    if (i === 0) continue;
     const prev = ranked[i - 1]!;
-    const next = ranked[i]!;
-    const diff = prev.name.localeCompare(next.name, 'en', { sensitivity: 'base' });
-    if (diff > 0 || (diff === 0 && prev.id.localeCompare(next.id) > 0)) nameOrderOk = false;
+    if (isTrueLocalMover(prev, result.county) !== local) continue;
+    const diff = prev.name.localeCompare(mover.name, 'en', { sensitivity: 'base' });
+    if (diff > 0 || (diff === 0 && prev.id.localeCompare(mover.id) > 0)) nameOrderOk = false;
   }
 
   // Progressive edge cases

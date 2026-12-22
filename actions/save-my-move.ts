@@ -410,7 +410,13 @@ export async function mergeLocalDataAction(input: {
       .eq('user_id', user.id)
       .eq('import_attempt_id', input.attemptId)
       .limit(IMPORT_LOOKUP_LIMIT);
-    let inventoryRows = existing.data;
+    let inventoryRows: Array<{
+      id: string;
+      name: string;
+      inventory: unknown;
+      mode: string | null;
+      move_preset: string | null;
+    }> | null = existing.data;
     if (missingAttemptColumn(existing.error)) {
       attemptColumnReady = false;
       const legacy = await supabase
@@ -488,7 +494,11 @@ export async function mergeLocalDataAction(input: {
       .eq('user_id', user.id)
       .eq('import_attempt_id', input.attemptId)
       .limit(IMPORT_LOOKUP_LIMIT);
-    let comparisonRows = existing.data;
+    let comparisonRows: Array<{
+      id: string;
+      name: string | null;
+      company_slugs: string[];
+    }> | null = existing.data;
     if (missingAttemptColumn(existing.error)) {
       attemptColumnReady = false;
       const legacy = await supabase

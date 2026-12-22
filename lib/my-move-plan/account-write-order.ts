@@ -34,16 +34,16 @@ export async function archiveDevicePlanAfterAccount(input: {
   return "archived";
 }
 
-export async function renameDevicePlanAfterAccount(input: {
+export async function renameDevicePlanAfterAccount<Plan>(input: {
   cloudId: string | null | undefined;
   signedIn: boolean;
   name: string;
-  plan: unknown;
+  plan: Plan;
   archived: boolean;
   renameAccount: (payload: {
     cloudId: string | null;
     name: string;
-    plan: unknown;
+    plan: Plan;
     archived: boolean;
   }) => Promise<AccountWriteResult>;
   renameDevice: (cloudId: string | null) => void;

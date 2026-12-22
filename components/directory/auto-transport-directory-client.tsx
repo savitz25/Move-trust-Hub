@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
-import { Company } from '@/types';
+import { Company, SortOption } from '@/types';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -32,7 +32,7 @@ const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
 
-function autoSortFromQuery(value: string | null): AutoSort {
+function autoSortFromQuery(value: string | null): SortOption {
   if (
     value === 'name' ||
     value === 'rating' ||

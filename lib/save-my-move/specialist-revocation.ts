@@ -11,7 +11,7 @@ import {
   planVerifiedOwnershipUnlink,
   recordSessionGeneration,
   stripFederatedAppMetadata,
-} from "./session-generation.ts";
+} from "./session-generation";
 
 const PRODUCTION_MOVE_AUDIENCE = "https://www.movetrusthub.com";
 const REVOKE_PURPOSE = "move.session:revoke";
@@ -146,7 +146,7 @@ export async function executeSpecialistRevocation(
     return { ok: false, reason: "link_unreadable", savedResearchDeleted: false };
   }
   if (!link) return { ok: false, reason: "link_missing", savedResearchDeleted: false };
-  if (link.revokedAt) return { ok: false, reason: "link_revoked", savedResearchDeleted: false };
+  if (link.revokedAt) return resumeCommittedUnlink(link, command, ports);
 
   let planned: { revokedAt: string | null; revokedBeforeAt: string; sessionGeneration: number; deletesSavedResearch: false };
   try {
@@ -168,7 +168,33 @@ export async function executeSpecialistRevocation(
     return { ok: false, reason: "link_write_failed", savedResearchDeleted: false };
   }
 
-  const metadata = metadataAfterRevocation(link, planned.sessionGeneration, command.unlink);
+  return finishRevocationSideEffects(link, command, ports, planned.sessionGeneration);
+}
+
+/**
+ * A later authorized assertion may finish metadata, sign-out, and handoff
+ * invalidation after the link write has already committed. The link row stays
+ * revoked, its generation does not move again, and saved research is not deleted.
+ * A keep-link command cannot resume an unlink. Replay is refused earlier.
+ */
+async function resumeCommittedUnlink(
+  link: SpecialistLinkRecord,
+  command: RevocationCommand,
+  ports: RevocationPorts,
+): Promise<RevocationResult> {
+  if (!command.unlink) {
+    return { ok: false, reason: "link_revoked", savedResearchDeleted: false };
+  }
+  return finishRevocationSideEffects(link, command, ports, link.sessionGeneration);
+}
+
+async function finishRevocationSideEffects(
+  link: SpecialistLinkRecord,
+  command: RevocationCommand,
+  ports: RevocationPorts,
+  sessionGeneration: number,
+): Promise<RevocationResult> {
+  const metadata = metadataAfterRevocation(link, sessionGeneration, command.unlink);
   let first: RevocationFailure | null = null;
   try {
     await ports.writeMetadata(link.moveUserId, metadata);
@@ -190,14 +216,14 @@ export async function executeSpecialistRevocation(
       ok: false,
       reason: first,
       clearAuthCookies: true,
-      sessionGeneration: planned.sessionGeneration,
+      sessionGeneration,
       savedResearchDeleted: false,
     };
   }
   return {
     ok: true,
     clearAuthCookies: true,
-    sessionGeneration: planned.sessionGeneration,
+    sessionGeneration,
     savedResearchDeleted: false,
   };
 }

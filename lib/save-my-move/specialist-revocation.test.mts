@@ -61,14 +61,16 @@ function harness(link: SpecialistLinkRecord | null, options: {
   consume?: "new" | "replay" | "throw";
   read?: "throw";
   writeLink?: "throw";
-  writeMetadata?: "throw";
-  signOut?: "throw";
+  writeMetadata?: "throw" | "throw-once";
+  signOut?: "throw" | "throw-once";
   handoff?: "throw";
 } = {}) {
   const calls: string[] = [];
   const consumed = new Set<string>();
   let stored = link;
   let metadata: Record<string, unknown> | null = link?.appMetadata ?? null;
+  let metadataFailures = 0;
+  let signOutFailures = 0;
   const ports: RevocationPorts = {
     async consumeAssertion(input) {
       calls.push("consume");
@@ -86,20 +88,29 @@ function harness(link: SpecialistLinkRecord | null, options: {
       calls.push("writeLink");
       if (options.writeLink === "throw") throw new Error("write");
       if (!stored) throw new Error("missing");
+      if (stored.revokedAt) throw new Error("revoked link is not rewritten");
       stored = {
         ...stored,
         sessionGeneration: update.sessionGeneration,
         revokedAt: update.revokedAt,
+        appMetadata: metadata ?? stored.appMetadata,
       };
     },
     async writeMetadata(_moveUserId, next) {
       calls.push("writeMetadata");
-      if (options.writeMetadata === "throw") throw new Error("metadata");
+      if (options.writeMetadata === "throw" || (options.writeMetadata === "throw-once" && metadataFailures === 0)) {
+        metadataFailures += 1;
+        throw new Error("metadata");
+      }
       metadata = next;
+      if (stored) stored = { ...stored, appMetadata: next };
     },
     async globalSignOut() {
       calls.push("signOut");
-      if (options.signOut === "throw") throw new Error("signout");
+      if (options.signOut === "throw" || (options.signOut === "throw-once" && signOutFailures === 0)) {
+        signOutFailures += 1;
+        throw new Error("signout");
+      }
     },
     async invalidateHandoffs() {
       calls.push("handoffs");
@@ -184,9 +195,12 @@ test("replay, an already revoked link, and a failed link write do not continue",
   assert.deepEqual(replay.calls, ["consume"]);
 
   const revoked = harness({ ...verifiedLink(), revokedAt: NOW });
-  assert.equal((await executeSpecialistRevocation(command({ jti: "again" }), revoked.ports)).reason, "link_revoked");
+  const kept = await executeSpecialistRevocation(command({ jti: "again", unlink: false }), revoked.ports);
+  assert.equal(kept.ok, false);
+  if (!kept.ok) assert.equal(kept.reason, "link_revoked");
   assert.deepEqual(revoked.calls, ["consume", "read"]);
   assert.equal(revoked.stored()?.revokedAt, NOW);
+  assert.equal(revoked.metadata()?.mth_federated, true);
 
   const failed = harness(verifiedLink(), { writeLink: "throw" });
   assert.equal((await executeSpecialistRevocation(command({ jti: "write-fail" }), failed.ports)).reason, "link_write_failed");
@@ -217,6 +231,79 @@ test("a metadata failure still signs out and invalidates handoffs", async () => 
   assert.equal(signOut.ok, false);
   if (!signOut.ok) assert.equal(signOut.reason, "sign_out_failed");
   assert.equal(signedOut.calls.at(-1), "handoffs");
+});
+
+test("an interrupted verified unlink can be recovered without restoring federated access or deleting research", async () => {
+  const state = harness(verifiedLink(), { writeMetadata: "throw-once" });
+  const interrupted = await executeSpecialistRevocation(command({ jti: "partial" }), state.ports);
+  assert.equal(interrupted.ok, false);
+  if (!interrupted.ok) {
+    assert.equal(interrupted.reason, "metadata_write_failed");
+    assert.equal(interrupted.clearAuthCookies, true);
+    assert.equal(interrupted.savedResearchDeleted, false);
+  }
+  assert.equal(state.stored()?.revokedAt, NOW);
+  assert.equal(state.stored()?.sessionGeneration, 5);
+  assert.equal(state.metadata()?.mth_federated, true);
+  assert.equal(state.calls.filter((call) => call === "writeLink").length, 1);
+
+  const replay = await executeSpecialistRevocation(command({ jti: "partial" }), state.ports);
+  assert.deepEqual(replay, { ok: false, reason: "replayed", savedResearchDeleted: false });
+
+  const recovered = await executeSpecialistRevocation(command({ jti: "recover-1" }), state.ports);
+  assert.deepEqual(recovered, { ok: true, clearAuthCookies: true, sessionGeneration: 5, savedResearchDeleted: false });
+  assert.equal(state.stored()?.revokedAt, NOW);
+  assert.equal(state.stored()?.sessionGeneration, 5);
+  assert.equal(state.calls.filter((call) => call === "writeLink").length, 1);
+  assert.equal(state.metadata()?.mth_federated, undefined);
+  assert.equal(state.metadata()?.session_generation, undefined);
+  assert.equal(state.metadata()?.mth_provision_ask_sub, undefined);
+  assert.equal(state.metadata()?.provider, "email");
+  const revokedLink: ConsumerLinkState = {
+    method: "verified_ownership",
+    revoked: true,
+    sessionGeneration: 5,
+    revokedBeforeAt: 1_800,
+  };
+  assert.deepEqual(
+    customerResearchDecisionFromLink({ mth_federated: true, session_generation: 4 }, revokedLink),
+    { ok: false, reason: "LINK_REVOKED" },
+  );
+  assert.deepEqual(customerResearchDecisionFromLink(state.metadata(), revokedLink), { ok: true, reason: "ALLOW" });
+
+  const repeated = await executeSpecialistRevocation(command({ jti: "recover-2" }), state.ports);
+  assert.deepEqual(repeated, { ok: true, clearAuthCookies: true, sessionGeneration: 5, savedResearchDeleted: false });
+  assert.equal(state.calls.filter((call) => call === "writeLink").length, 1);
+  assert.equal(state.metadata()?.mth_federated, undefined);
+  assert.equal(state.stored()?.revokedAt, NOW);
+});
+
+test("an interrupted shell unlink recovery keeps the revoked shell denied", async () => {
+  const state = harness(shellLink(), { signOut: "throw-once" });
+  const interrupted = await executeSpecialistRevocation(command({ jti: "shell-partial" }), state.ports);
+  assert.equal(interrupted.ok, false);
+  if (!interrupted.ok) assert.equal(interrupted.reason, "sign_out_failed");
+  assert.equal(interrupted.savedResearchDeleted, false);
+  const recovered = await executeSpecialistRevocation(command({ jti: "shell-recover" }), state.ports);
+  assert.equal(recovered.ok, true);
+  assert.equal(recovered.savedResearchDeleted, false);
+  assert.equal(state.stored()?.revokedAt, NOW);
+  assert.equal(state.stored()?.sessionGeneration, 5);
+  assert.equal(state.calls.filter((call) => call === "writeLink").length, 1);
+  assert.equal(state.metadata()?.mth_federated, true);
+  assert.equal(state.metadata()?.session_generation, 5);
+  assert.equal(state.metadata()?.mth_provision_ask_sub, "ask-subject");
+  const revoked: ConsumerLinkState = {
+    method: "new_specialist_account",
+    revoked: true,
+    sessionGeneration: 5,
+    revokedBeforeAt: 1_800,
+  };
+  assert.deepEqual(customerResearchDecisionFromLink({ provider: "email" }, revoked), { ok: false, reason: "LINK_REVOKED" });
+  assert.deepEqual(
+    customerResearchDecisionFromLink({ mth_federated: true, session_generation: 5 }, revoked),
+    { ok: false, reason: "LINK_REVOKED" },
+  );
 });
 
 test("the same assertion jti cannot revoke twice", async () => {

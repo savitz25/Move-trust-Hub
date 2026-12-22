@@ -97,7 +97,7 @@ export function compareCountyMoversByName(a: LocalMover, b: LocalMover): number 
  */
 export function rankCountyMovers(
   movers: LocalMover[],
-  _county: LocalCounty
+  county: LocalCounty
 ): LocalMover[] {
   const local: LocalMover[] = [];
   const other: LocalMover[] = [];

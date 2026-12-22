@@ -799,8 +799,12 @@ export function MyMoveDashboard({
                           return Promise.resolve();
                         }
                         return updateMoverNotesAction(id, notes).then(
-                          () => toast.success('Notes saved'),
-                          () => toast.error('The account did not save these notes.')
+                          () => {
+                            toast.success('Notes saved');
+                          },
+                          () => {
+                            toast.error('The account did not save these notes.');
+                          },
                         );
                       }}
                       onRemove={async (id) => {
