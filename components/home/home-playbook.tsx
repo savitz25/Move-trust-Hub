@@ -24,6 +24,10 @@ const STEPS = [
     title: 'Compare evidence',
     body: 'Side-by-side licensing and services. You decide — no ranking board.',
     href: '/compare',
+    extra: [
+      { href: '/tools/move-quote-check', label: 'Check a quote' },
+      { href: '/tools/move-quote-check/compare', label: 'Compare two estimates' },
+    ],
   },
   {
     n: '05',
@@ -52,6 +56,21 @@ export function HomePlaybook() {
               <Link href={step.href} className="mt-3 inline-block text-sm font-medium text-primary hover:underline">
                 Continue
               </Link>
+              {'extra' in step ? (
+                <ul className="mt-2 space-y-1">
+                  {step.extra.map((link) => (
+                    <li key={link.href}>
+                      <Link
+                        prefetch={false}
+                        href={link.href}
+                        className="text-sm font-medium text-primary hover:underline"
+                      >
+                        {link.label} →
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
             </li>
           ))}
         </ol>

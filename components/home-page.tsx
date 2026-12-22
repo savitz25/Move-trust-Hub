@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
 import { HomeIntelEvents } from '@/components/home/home-intel-events';
 import { HomeCalculatorsBand } from '@/components/home/home-calculators-band';
+import { HomeQuoteCheckSpotlight } from '@/components/home/home-quote-check-spotlight';
+import { HomeWelcomeBackBar } from '@/components/home/home-welcome-back-bar';
 import { HomeIntelHero } from '@/components/home/home-intel-hero';
 import { HomePlanSection } from '@/components/home/home-plan-section';
 import { HomePlaybook } from '@/components/home/home-playbook';
@@ -30,10 +32,12 @@ export async function HomePage({
   return (
     <div className="flex flex-col">
       <HomeIntelEvents />
+      <HomeWelcomeBackBar />
       <HomeIntelHero
         profileCount={payload.metrics.find((m) => m.id === 'dir_publishable_profiles')?.value ?? null}
       />
       <HomeCalculatorsBand />
+      <HomeQuoteCheckSpotlight />
       <MoveEvidenceShowcase />
       <MoveNationalIntelligence payload={payload} />
 

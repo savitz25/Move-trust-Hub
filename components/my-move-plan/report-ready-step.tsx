@@ -26,6 +26,7 @@ import { formatItemDisplayName } from '@/lib/moving-calculator/display-names';
 import type { PlanInventoryItem } from '@/lib/my-move-plan/types';
 import { NetworkHandoff } from '@/components/network/network-handoff';
 import { BeforeYouReachOut } from '@/components/research/before-you-reach-out';
+import { BOOK_STEP_SENTENCE } from '@/lib/my-move-plan/book-copy';
 
 type TruckRec = {
   truck: string;
@@ -674,35 +675,10 @@ export function ReportReadyStep({
       {/* What happens next */}
       <section className="rounded-2xl border bg-card px-4 py-4 sm:px-5">
         <h3 className="text-sm font-semibold">What happens next</h3>
-        <ul className="mt-3 space-y-2.5 text-sm text-muted-foreground">
-          <li className="flex gap-2.5">
-            <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/10 text-[11px] font-bold text-primary">
-              1
-            </span>
-            <span>
-              Typical reply time is <strong className="text-foreground">1–2 business days</strong>{' '}
-              after you send your report.
-            </span>
-          </li>
-          <li className="flex gap-2.5">
-            <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/10 text-[11px] font-bold text-primary">
-              2
-            </span>
-            <span>
-              All shortlisted movers quote the <strong className="text-foreground">same inventory</strong>{' '}
-              — that&apos;s how you compare fairly.
-            </span>
-          </li>
-          <li className="flex gap-2.5">
-            <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/10 text-[11px] font-bold text-[#0A2540]">
-              <ShieldCheck className="h-3 w-3" aria-hidden />
-            </span>
-            <span>
-              Your information goes only to these movers —{' '}
-              <strong className="text-foreground">no lead resellers</strong>, no paid ranking.
-            </span>
-          </li>
-        </ul>
+        <p className="mt-3 flex gap-2.5 text-sm text-muted-foreground" data-book-sentence>
+          <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden />
+          <span>{BOOK_STEP_SENTENCE}</span>
+        </p>
       </section>
 
       <BeforeYouReachOut
