@@ -26,10 +26,10 @@ export type MinnesotaClusterContent = {
 };
 
 export const minnesotaClusterContent: MinnesotaClusterContent = {
-  h1: 'Moving to Minnesota: Twin Cities Suburbs, Lake Country & City Guides & Trusted Movers',
+  h1: 'Moving to Minnesota: Twin Cities Suburbs, Lake Country & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Minnesota (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Minnesota (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Minnesota inbound moving guides for Plymouth, Eden Prairie, Woodbury, Rochester, Maple Grove, Edina, Stillwater, Eagan, Duluth, and Wayzata. Land of 10,000 Lakes, top education, economic stability, outdoor lifestyle. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

@@ -25,10 +25,10 @@ export type WashingtonClusterContent = {
 };
 
 export const washingtonClusterContent: WashingtonClusterContent = {
-  h1: 'Moving to Washington: Seattle, Bellevue, Tacoma & City Guides & Trusted Movers',
+  h1: 'Moving to Washington: Seattle, Bellevue, Tacoma & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Washington (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Washington (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Washington inbound moving guides for Seattle, Bellevue, Redmond, Tacoma, Vancouver, Sammamish, Spokane Valley, Pasco, Shoreline, and Marysville. Evergreen State beauty, tech economy, diverse regions. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

@@ -25,10 +25,10 @@ export type NorthCarolinaClusterContent = {
 };
 
 export const northCarolinaClusterContent: NorthCarolinaClusterContent = {
-  h1: 'Moving to North Carolina: Charlotte, Research Triangle & Coastal City Guides & Trusted Movers',
+  h1: 'Moving to North Carolina: Charlotte, Research Triangle & Coastal City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to North Carolina (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to North Carolina (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore North Carolina inbound moving guides for Charlotte, Raleigh, Durham, Apex, Mooresville, Wilmington, Hickory, and more. Banking, tech, biotech jobs, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

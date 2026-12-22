@@ -565,7 +565,7 @@ export type HawaiiClusterContent = {
 };
 
 export const hawaiiClusterContent: HawaiiClusterContent = {
-  h1: 'Moving to Hawaii: Oʻahu, Maui, Big Island & Kauaʻi City Guides & Trusted Movers',
+  h1: 'Moving to Hawaii: Oʻahu, Maui, Big Island & Kauaʻi City Guides & Listed Movers',
   seo: {
     title:
       'Moving to Hawaii (2026) — Destination Guides, Costs & Free Quotes | Move Trust Hub',

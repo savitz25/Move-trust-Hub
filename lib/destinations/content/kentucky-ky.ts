@@ -27,10 +27,10 @@ export type KentuckyClusterContent = {
 };
 
 export const kentuckyClusterContent: KentuckyClusterContent = {
-  h1: 'Moving to Kentucky: Bluegrass, Bourbon & Affordable City Guides & Trusted Movers',
+  h1: 'Moving to Kentucky: Bluegrass, Bourbon & Affordable City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Kentucky (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Kentucky (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Kentucky inbound moving guides for Lexington, Louisville, Bowling Green, Covington, Georgetown, Paducah, and more. Low cost of living, horse country, bourbon culture, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

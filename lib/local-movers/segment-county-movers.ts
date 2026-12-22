@@ -1,4 +1,4 @@
-import { localRelevanceScore } from '@/lib/local-movers/rank-county-movers';
+import { compareCountyMoversByName } from '@/lib/local-movers/rank-county-movers';
 import {
   classifyMoverLocality,
   isTrueLocalMover,
@@ -50,15 +50,7 @@ export function segmentCountyMovers(
     else national.push(mover);
   }
 
-  const sortSeg = (list: LocalMover[]) =>
-    [...list].sort((a, b) => {
-      const localDiff =
-        localRelevanceScore(b, county) - localRelevanceScore(a, county);
-      if (localDiff !== 0) return localDiff;
-      const nameDiff = a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
-      if (nameDiff !== 0) return nameDiff;
-      return a.id.localeCompare(b.id);
-    });
+  const sortSeg = (list: LocalMover[]) => [...list].sort(compareCountyMoversByName);
 
   const localSorted = sortSeg(localInState);
   const nationalSorted = sortSeg(national);

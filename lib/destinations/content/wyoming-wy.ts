@@ -26,10 +26,10 @@ export type WyomingClusterContent = {
 };
 
 export const wyomingClusterContent: WyomingClusterContent = {
-  h1: 'Moving to Wyoming: Cheyenne, Jackson, Casper & City Guides & Trusted Movers',
+  h1: 'Moving to Wyoming: Cheyenne, Jackson, Casper & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Wyoming (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Wyoming (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Wyoming inbound moving guides for Cheyenne, Casper, Laramie, Sheridan, Cody, Gillette, Jackson, Lander, Alpine & Star Valley, and Buffalo. No state income tax, wide-open spaces, mountain and ranch lifestyle. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

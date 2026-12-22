@@ -421,8 +421,8 @@ export default async function HowWeScoreMoversPage() {
               <h2 className="text-2xl font-semibold tracking-tight">Data Sources & Freshness</h2>
               <p className="text-muted-foreground mt-2 leading-relaxed">
                 We pull licensing, safety ratings, and complaint data from the public FMCSA SAFER
-                system. Each company profile shows a dated sync note. Editorial ratings combine
-                third-party research — always verify before booking.
+                system. Each company profile shows a dated sync note. Profiles cite
+                third-party research where we have it — always verify before booking.
               </p>
             </div>
           </div>

@@ -178,7 +178,7 @@ export default function AboutPage() {
                 <div className="font-semibold text-xl">Mover &amp; Auto Transport Directories</div>
               </div>
               <p className="text-muted-foreground mb-4">
-                Filter and compare dozens of companies by reputation, price, services, complaints, and more. Includes both household movers and specialized car shipping providers.
+                Filter and compare companies by name, services, complaints, and attributed reviews. Includes both household movers and specialized car shipping providers.
               </p>
               <div className="flex gap-3 text-sm">
                 <Link href="/companies" className="text-primary hover:underline flex items-center gap-1">Movers Directory <ArrowRight className="h-3 w-3" /></Link>

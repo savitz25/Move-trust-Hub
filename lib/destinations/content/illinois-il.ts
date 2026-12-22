@@ -27,10 +27,10 @@ export type IllinoisClusterContent = {
 };
 
 export const illinoisClusterContent: IllinoisClusterContent = {
-  h1: 'Moving to Illinois: Chicagoland Suburbs, Corporate Transit, Fox Valley & Downstate City Guides & Trusted Movers',
+  h1: 'Moving to Illinois: Chicagoland Suburbs, Corporate Transit, Fox Valley & Downstate City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Illinois (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Illinois (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Illinois inbound moving guides for Chicago, Buffalo Grove, Naperville, Arlington Heights, Palatine, Schaumburg, Des Plaines, Skokie, Bolingbrook, Elgin, and Bloomington. Urban lakefront hub plus Chicagoland suburbs with excellent schools and transit. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

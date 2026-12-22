@@ -26,10 +26,10 @@ export type LouisianaClusterContent = {
 };
 
 export const louisianaClusterContent: LouisianaClusterContent = {
-  h1: 'Moving to Louisiana: New Orleans Suburbs, Northshore, Acadiana, Capital Region & Bossier City Guides & Trusted Movers',
+  h1: 'Moving to Louisiana: New Orleans Suburbs, Northshore, Acadiana, Capital Region & Bossier City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Louisiana (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Louisiana (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Louisiana inbound moving guides for Metairie, Kenner, Slidell, Lafayette, Lake Charles, Bossier City, Houma, Mandeville, Prairieville, and Baton Rouge. Gulf Coast affordability, Cajun culture, industrial growth. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

@@ -25,10 +25,10 @@ export type SouthCarolinaClusterContent = {
 };
 
 export const southCarolinaClusterContent: SouthCarolinaClusterContent = {
-  h1: 'Moving to South Carolina: Grand Strand, Upstate & Lowcountry City Guides & Trusted Movers',
+  h1: 'Moving to South Carolina: Grand Strand, Upstate & Lowcountry City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to South Carolina (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to South Carolina (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore South Carolina inbound moving guides for Myrtle Beach, Greenville, Spartanburg, Hilton Head, and the full Grand Strand. Coastal, Upstate, and Lowcountry corridors, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

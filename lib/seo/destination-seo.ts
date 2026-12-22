@@ -5,7 +5,7 @@ import { absoluteDocumentTitle, formatDocumentTitle } from '@/lib/seo/document-t
 
 /** Destinations index — high-intent inbound hub landing */
 export const DESTINATIONS_INDEX_TITLE =
-  'Popular Moving Destinations (2026) — City Guides, Costs & Trusted Movers';
+  'Popular Moving Destinations (2026) — City Guides, Costs & Listed Movers';
 export const DESTINATIONS_INDEX_DESCRIPTION =
   'Explore 480+ inbound moving guides for Myrtle Beach, South Florida, Texas, Arizona, and fast-growing relocation markets. Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory — no lead fees.';
 

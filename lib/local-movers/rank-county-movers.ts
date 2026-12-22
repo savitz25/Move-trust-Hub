@@ -1,3 +1,4 @@
+import { isTrueLocalMover } from '@/lib/local-movers/locality-rules';
 import type { LocalCounty, LocalMover } from '@/lib/local-movers/types';
 
 export const COUNTY_MOVER_PAGE_SIZE = 10;
@@ -81,26 +82,32 @@ export function moverQualityScore(mover: LocalMover): number {
   return score;
 }
 
+/** Name, then id. Not a quality or reputation rank. */
+export function compareCountyMoversByName(a: LocalMover, b: LocalMover): number {
+  const nameDiff = a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
+  if (nameDiff !== 0) return nameDiff;
+  return a.id.localeCompare(b.id);
+}
+
 /**
  * Deterministic county mover order:
- * 1. Local relevance (in-county HQ and local scope first)
- * 2. Name, then id
- * Quality and reputation are not sort keys.
+ * 1. Geographic group: true local, then everyone else
+ * 2. Name, then id inside each group
+ * Quality, rating, and reputation are not sort keys.
  */
 export function rankCountyMovers(
   movers: LocalMover[],
   county: LocalCounty
 ): LocalMover[] {
-  return [...movers].sort((a, b) => {
-    const localDiff =
-      localRelevanceScore(b, county) - localRelevanceScore(a, county);
-    if (localDiff !== 0) return localDiff;
-
-    const nameDiff = a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
-    if (nameDiff !== 0) return nameDiff;
-
-    return a.id.localeCompare(b.id);
-  });
+  const local: LocalMover[] = [];
+  const other: LocalMover[] = [];
+  for (const mover of movers) {
+    if (isTrueLocalMover(mover, county)) local.push(mover);
+    else other.push(mover);
+  }
+  local.sort(compareCountyMoversByName);
+  other.sort(compareCountyMoversByName);
+  return [...local, ...other];
 }
 
 export function nextRevealCount(visible: number, total: number, step = COUNTY_MOVER_PAGE_SIZE): number {

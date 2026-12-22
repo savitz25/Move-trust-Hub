@@ -44,7 +44,7 @@ export default function LocalMoversHubPage() {
   return (
     <>
       <LocalMoversSchema
-        title="Local Movers by State & County — Find Trusted Movers Near You 2026"
+        title="Local Movers by State & County — Find Listed Movers Near You 2026"
         description="Browse 3,100+ county-level local mover guides across all 50 states. FMCSA licensing, ratings, cost estimates, and moving tips."
         path="/local-movers"
         breadcrumbs={[

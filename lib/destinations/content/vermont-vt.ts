@@ -26,10 +26,10 @@ export type VermontClusterContent = {
 };
 
 export const vermontClusterContent: VermontClusterContent = {
-  h1: 'Moving to Vermont: Champlain Valley, Central VT, Northeast Kingdom & Southern Gateway City Guides & Trusted Movers',
+  h1: 'Moving to Vermont: Champlain Valley, Central VT, Northeast Kingdom & Southern Gateway City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Vermont (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Vermont (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Vermont inbound moving guides for South Burlington, Burlington, Essex, Colchester, Williston, Montpelier, Rutland, St. Johnsbury, Middlebury, and Brattleboro. Strong quality of life, excellent schools, Lake Champlain and Green Mountains beauty, safe communities. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

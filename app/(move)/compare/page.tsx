@@ -6,6 +6,7 @@ import {
   type ResearchNextLink,
 } from '@/components/research/research-next-steps';
 import { getAllCompanies } from '@/lib/data-server';
+import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
 import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
 
@@ -52,7 +53,8 @@ export default async function ComparePage() {
   const featured = companies
     .slice()
     .sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug))
-    .slice(0, 12);
+    .slice(0, 12)
+    .map(stripPublicReputationScore);
 
   return (
     <div className="container mx-auto px-4 py-8">

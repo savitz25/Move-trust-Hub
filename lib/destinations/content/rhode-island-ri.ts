@@ -26,10 +26,10 @@ export type RhodeIslandClusterContent = {
 };
 
 export const rhodeIslandClusterContent: RhodeIslandClusterContent = {
-  h1: 'Moving to Rhode Island: Providence, East Bay Coastal, Newport & Northern Suburb City Guides & Trusted Movers',
+  h1: 'Moving to Rhode Island: Providence, East Bay Coastal, Newport & Northern Suburb City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Rhode Island (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Rhode Island (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Rhode Island inbound moving guides for Warwick, Cranston, Barrington, East Greenwich, Providence, Cumberland, North Kingstown, Bristol, Newport, and Lincoln. Smallest state with easy statewide access, coastal lifestyle, excellent schools, Boston and NYC proximity. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

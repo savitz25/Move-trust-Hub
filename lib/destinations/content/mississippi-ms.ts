@@ -26,10 +26,10 @@ export type MississippiClusterContent = {
 };
 
 export const mississippiClusterContent: MississippiClusterContent = {
-  h1: 'Moving to Mississippi: Gulf Coast, Jackson Metro, Hub Cities & Border Growth Guides & Trusted Movers',
+  h1: 'Moving to Mississippi: Gulf Coast, Jackson Metro, Hub Cities & Border Growth Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Mississippi (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Mississippi (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Mississippi inbound moving guides for Gulfport, Madison, Hattiesburg, Ocean Springs, Olive Branch, Oxford, Flowood, Brandon, Ridgeland, and Jackson. Competitive cost of living, Gulf Coast expansion, affluent safe suburbs, infrastructure investment. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

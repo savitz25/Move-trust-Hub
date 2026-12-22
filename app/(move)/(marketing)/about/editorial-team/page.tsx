@@ -103,7 +103,7 @@ export default function EditorialTeamPage() {
               invent licenses, reviews, or rankings. Material claims are reviewed before publication.
             </li>
             <li>
-              Ranking position and verification badges are not sold. Part of the Ask Trust Hub
+              Listing placement and verification badges are not sold. Part of the Ask Trust Hub
               network under common ownership with separated research and listing order.
             </li>
           </ul>

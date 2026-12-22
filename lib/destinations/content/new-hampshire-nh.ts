@@ -27,10 +27,10 @@ export type NewHampshireClusterContent = {
 };
 
 export const newHampshireClusterContent: NewHampshireClusterContent = {
-  h1: 'Moving to New Hampshire: Southern Border, Manchester, Seacoast, Capital & Upper Valley City Guides & Trusted Movers',
+  h1: 'Moving to New Hampshire: Southern Border, Manchester, Seacoast, Capital & Upper Valley City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to New Hampshire (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to New Hampshire (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore New Hampshire inbound moving guides for Nashua, Bedford, Merrimack, Amherst, Manchester, Portsmouth, Dover, Concord, Hanover, and Lebanon. No state income tax, no sales tax, strong schools, Boston proximity, diverse southern border to coastal to mountain lifestyle. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

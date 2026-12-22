@@ -226,7 +226,7 @@ export function getMoversForCounty(
     : resolved.sort((a, b) => b.rating - a.rating || b.reviewCount - a.reviewCount)
   ).slice(0, displayLimit);
 
-  // True HQ state enrichment, then local/in-state segmentation + quality ranking.
+  // True HQ state enrichment, then local/in-state groups. Each group is name order.
   const enriched = enrichMoversLocations(sliced);
   const movers = segmentCountyMovers(enriched, county).ordered;
 

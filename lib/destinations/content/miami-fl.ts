@@ -24,7 +24,7 @@ export const miamiFlContent: CityHubContent = {
       '2026 interstate moving costs to Miami FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Miami remains one of America\'s most dynamic inbound relocation markets in 2026 — drawing finance professionals, tech workers, international households, and retirees to Brickell towers, Miami Beach condos, and Coral Gables estates. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Miami-Dade County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Miami remains one of America\'s most dynamic inbound relocation markets in 2026 — drawing finance professionals, tech workers, international households, and retirees to Brickell towers, Miami Beach condos, and Coral Gables estates. Our independent directory lets you compare FMCSA-licensed interstate movers and Miami-Dade County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from New York with a corporate transfer, moving from California for remote-work flexibility, or arriving from Latin America with a household shipment, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Miami moves involve unique urban logistics: causeway traffic, high-rise elevator protocols, port-adjacent scheduling, and hurricane-season contingency planning — all of which affect your final price if they are not disclosed upfront.',
@@ -148,7 +148,7 @@ export const miamiFlContent: CityHubContent = {
     },
     {
       title: 'Browse Miami-Dade County local movers',
-      description: '10+ vetted companies with high-rise, luxury, and urban move experience.',
+      description: 'Miami-Dade companies with high-rise, luxury, and urban move experience.',
       href: '/local-movers/florida/miami-dade',
     },
     {

@@ -27,10 +27,10 @@ export type OhioClusterContent = {
 };
 
 export const ohioClusterContent: OhioClusterContent = {
-  h1: 'Moving to Ohio: Lake Erie, Columbus, Cincinnati, Western Value & North Coast City Guides & Trusted Movers',
+  h1: 'Moving to Ohio: Lake Erie, Columbus, Cincinnati, Western Value & North Coast City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Ohio (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Ohio (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Ohio inbound moving guides for Mentor, Parma, Cleveland, Lorain, Columbus, Cincinnati, Hamilton, Springfield, Lima, and Sandusky. Silicon Heartland tech growth, affordability, manufacturing, healthcare, lakefront to river cities. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

@@ -25,10 +25,10 @@ export type FloridaClusterContent = {
 };
 
 export const floridaClusterContent: FloridaClusterContent = {
-  h1: 'Moving to Florida: South Florida, Gulf Coast & Central Florida City Guides & Trusted Movers',
+  h1: 'Moving to Florida: South Florida, Gulf Coast & Central Florida City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Florida (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Florida (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Florida inbound moving guides for Miami, Fort Lauderdale, Boca Raton, Jacksonville, Naples, Sarasota, St. Augustine, Ocala, Wildwood, and more. FMCSA-verified movers, free calculator, and transparent cost data. Independent directory.',
     keywords: [

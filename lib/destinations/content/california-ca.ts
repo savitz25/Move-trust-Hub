@@ -26,10 +26,10 @@ export type CaliforniaClusterContent = {
 };
 
 export const californiaClusterContent: CaliforniaClusterContent = {
-  h1: 'Moving to California: Sacramento, Central Valley & Affordable Inland City Guides & Trusted Movers',
+  h1: 'Moving to California: Sacramento, Central Valley & Affordable Inland City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to California (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to California (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore California inbound moving guides for Sacramento, Inland Empire, Bakersfield, Fresno, Stockton, Modesto, San Diego, Ventura/Oxnard, Palmdale/Lancaster, and Redding. Inland affordability vs coastal costs, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

@@ -3,10 +3,13 @@ import { AutoTransportCalculator } from '@/components/auto-transport/auto-transp
 import { AutoTransportSeoSections } from '@/components/auto-transport/auto-transport-seo-sections';
 import { AutoTransportDirectoryClient } from '@/components/directory/auto-transport-directory-client';
 import { getAllAutoTransportCompanies } from '@/lib/data-server';
+import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import type { Company } from '@/types';
 
 export default async function AutoTransportHubPage() {
-  const companies: Company[] = await getAllAutoTransportCompanies();
+  const companies: Company[] = (await getAllAutoTransportCompanies()).map(
+    stripPublicReputationScore
+  );
 
   return (
     <div className="flex flex-col">

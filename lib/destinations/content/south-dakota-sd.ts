@@ -25,10 +25,10 @@ export type SouthDakotaClusterContent = {
 };
 
 export const southDakotaClusterContent: SouthDakotaClusterContent = {
-  h1: 'Moving to South Dakota: Sioux Falls, Rapid City, Harrisburg & City Guides & Trusted Movers',
+  h1: 'Moving to South Dakota: Sioux Falls, Rapid City, Harrisburg & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to South Dakota (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to South Dakota (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore South Dakota inbound moving guides for Sioux Falls, Rapid City, Harrisburg, Brookings, Spearfish, Brandon, Tea, Watertown, Vermillion, and Box Elder. No state income tax, low taxes, outdoor-rich Upper Midwest living. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

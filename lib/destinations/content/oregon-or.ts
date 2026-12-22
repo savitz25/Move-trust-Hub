@@ -25,10 +25,10 @@ export type OregonClusterContent = {
 };
 
 export const oregonClusterContent: OregonClusterContent = {
-  h1: 'Moving to Oregon: Portland, Willamette Valley & Central Oregon City Guides & Trusted Movers',
+  h1: 'Moving to Oregon: Portland, Willamette Valley & Central Oregon City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Oregon (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Oregon (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Oregon inbound moving guides for Portland, Bend, Hillsboro, Beaverton, Eugene, Corvallis, and Salem. Tech growth, outdoor lifestyle, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

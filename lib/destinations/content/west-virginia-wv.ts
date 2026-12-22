@@ -26,10 +26,10 @@ export type WestVirginiaClusterContent = {
 };
 
 export const westVirginiaClusterContent: WestVirginiaClusterContent = {
-  h1: 'Moving to West Virginia: Eastern Panhandle, WVU Corridor, Kanawha Valley & Mountain City Guides & Trusted Movers',
+  h1: 'Moving to West Virginia: Eastern Panhandle, WVU Corridor, Kanawha Valley & Mountain City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to West Virginia (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to West Virginia (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore West Virginia inbound moving guides for Martinsburg, Charles Town & Ranson, Shepherdstown, Morgantown, Bridgeport, Charleston, Hurricane & Teays Valley, Lewisburg, and Elkins. Affordable living, low taxes, DC commuters, WVU/tech, outdoor recreation, Ascend WV. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

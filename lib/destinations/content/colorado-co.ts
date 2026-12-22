@@ -25,10 +25,10 @@ export type ColoradoClusterContent = {
 };
 
 export const coloradoClusterContent: ColoradoClusterContent = {
-  h1: 'Moving to Colorado: Denver, Front Range & Mountain City Guides & Trusted Movers',
+  h1: 'Moving to Colorado: Denver, Front Range & Mountain City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Colorado (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Colorado (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Colorado inbound moving guides for Denver, Colorado Springs, Boulder, Fort Collins, Castle Rock, Parker, and more. Front Range jobs, outdoor lifestyle, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

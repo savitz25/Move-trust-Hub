@@ -26,10 +26,10 @@ export type AlaskaClusterContent = {
 };
 
 export const alaskaClusterContent: AlaskaClusterContent = {
-  h1: 'Moving to Alaska: Anchorage, Mat-Su Valley, Fairbanks, Southeast Islands & Kenai Peninsula City Guides & Trusted Movers',
+  h1: 'Moving to Alaska: Anchorage, Mat-Su Valley, Fairbanks, Southeast Islands & Kenai Peninsula City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Alaska (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Alaska (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Alaska inbound moving guides for Anchorage, Wasilla, Palmer, Fairbanks, Juneau, Sitka, Soldotna, Kenai, Homer, and Ketchikan. Frontier outdoor lifestyle, energy/defense jobs, Road System vs island logistics. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

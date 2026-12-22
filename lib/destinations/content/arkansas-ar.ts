@@ -26,10 +26,10 @@ export type ArkansasClusterContent = {
 };
 
 export const arkansasClusterContent: ArkansasClusterContent = {
-  h1: 'Moving to Arkansas: Northwest Arkansas, Central AR, Fort Smith & Jonesboro City Guides & Trusted Movers',
+  h1: 'Moving to Arkansas: Northwest Arkansas, Central AR, Fort Smith & Jonesboro City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Arkansas (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Arkansas (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Arkansas inbound moving guides for Rogers, Bentonville, Centerton, Springdale, Fayetteville, Bella Vista, Conway, Little Rock, Fort Smith, and Jonesboro. NWA corporate boom, low cost of living, Ozark recreation. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

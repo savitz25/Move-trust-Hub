@@ -25,10 +25,10 @@ export type AlabamaClusterContent = {
 };
 
 export const alabamaClusterContent: AlabamaClusterContent = {
-  h1: 'Moving to Alabama: Rocket City, Coastal South & Birmingham Metro City Guides & Trusted Movers',
+  h1: 'Moving to Alabama: Rocket City, Coastal South & Birmingham Metro City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Alabama (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Alabama (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Alabama inbound moving guides for Huntsville, Madison, Athens, Foley, Daphne, Fairhope & Gulf Shores, Hoover, and Auburn & Opelika. Aerospace growth, coastal lifestyle, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

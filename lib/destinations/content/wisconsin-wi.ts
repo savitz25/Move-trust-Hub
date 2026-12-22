@@ -26,10 +26,10 @@ export type WisconsinClusterContent = {
 };
 
 export const wisconsinClusterContent: WisconsinClusterContent = {
-  h1: 'Moving to Wisconsin: Madison, Brookfield, Green Bay & City Guides & Trusted Movers',
+  h1: 'Moving to Wisconsin: Madison, Brookfield, Green Bay & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Wisconsin (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Wisconsin (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Wisconsin inbound moving guides for Madison, Verona, Brookfield, Appleton, Eau Claire, Oconomowoc, Sun Prairie, Green Bay, La Crosse, and Whitefish Bay. Badger State quality of life, strong education, diverse regions. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

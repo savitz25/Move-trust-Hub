@@ -26,10 +26,10 @@ export type MaineClusterContent = {
 };
 
 export const maineClusterContent: MaineClusterContent = {
-  h1: 'Moving to Maine: Coastal Cities, Pine Tree State Lifestyle & Trusted Movers',
+  h1: 'Moving to Maine: Coastal Cities, Pine Tree State Lifestyle & Listed Movers',
   seo: {
     title:
-      'Moving to Maine (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Maine (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Maine inbound moving guides for Portland, South Portland, Brunswick, Bangor, Falmouth, Biddeford, Camden, Kennebunk, Augusta, and Lewiston/Auburn. Pine Tree State natural beauty, coastal lifestyle, affordable Northern New England living. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

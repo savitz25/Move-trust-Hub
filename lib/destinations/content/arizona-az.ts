@@ -27,10 +27,10 @@ export type ArizonaClusterContent = {
 };
 
 export const arizonaClusterContent: ArizonaClusterContent = {
-  h1: 'Moving to Arizona: Phoenix Metro, Valley Suburbs & Tucson City Guides & Trusted Movers',
+  h1: 'Moving to Arizona: Phoenix Metro, Valley Suburbs & Tucson City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Arizona (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Arizona (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Arizona inbound moving guides for Phoenix, Scottsdale, Gilbert, Chandler, Tempe, Buckeye, Queen Creek, Goodyear, Surprise, Maricopa, Casa Grande, Tucson, and Marana. Sunbelt growth, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

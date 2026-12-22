@@ -8,6 +8,7 @@ import {
   getGoogleDisplayMeta,
 } from '@/lib/verification/company-display-enrichment';
 import { resolveConfirmedPublicScrapeForCompany } from '@/lib/verification/display-enrichment';
+import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import type { Company } from '@/types';
 
 export const dynamic = 'force-dynamic';
@@ -53,7 +54,7 @@ export async function GET(request: Request) {
           const confirmedScrape = resolveConfirmedPublicScrapeForCompany(finalized);
           // Strip huge county arrays from compare payload (profile has full row)
           const { coverageCounties: _c, ...rest } = finalized;
-          return {
+          return stripPublicReputationScore({
             ...rest,
             googleData: finalized.googleData ?? null,
             publicScrapeData: confirmedScrape,
@@ -67,7 +68,7 @@ export async function GET(request: Request) {
               mapsUrl: google.mapsUrl,
             },
             bbbConfirmed: bbb.confirmed,
-          } as Company & Record<string, unknown>;
+          }) as Company & Record<string, unknown>;
         }
         return null;
       } catch (e) {
