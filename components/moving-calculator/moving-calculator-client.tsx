@@ -129,6 +129,20 @@ export function MovingCalculatorClient() {
     [undo]
   );
 
+  // ZIP codes stay in memory. A homepage route may prefill them, and they are not saved.
+  useEffect(() => {
+    if (!storeReady) return;
+    const applyRouteZips = () => {
+      const state = useCalculatorStore.getState();
+      if (fromZip && !state.pickupZip) state.setPickupZip(fromZip);
+      if (toZip && !state.deliveryZip) state.setDeliveryZip(toZip);
+    };
+    applyRouteZips();
+    return useCalculatorStore.persist?.onFinishHydration?.(() => {
+      applyRouteZips();
+    });
+  }, [storeReady, fromZip, toZip]);
+
   // Wait for Zustand persist rehydration before applying URL / share loads
   useEffect(() => {
     const api = useCalculatorStore.persist;

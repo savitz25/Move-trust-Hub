@@ -10,6 +10,7 @@ import {
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { AnimatedNumber } from '@/components/moving-calculator/animated-number';
+import { CostRangeEstimate } from '@/components/moving-calculator/cost-range-estimate';
 import { ExportActions } from '@/components/moving-calculator/export-actions';
 import { ReturnToPlanPrimaryButton } from '@/components/moving-calculator/return-to-plan-actions';
 import { SaveInventoryButton } from '@/components/save-my-move/save-inventory-button';
@@ -87,6 +88,7 @@ export function MoveSummaryBody({
 
   return (
     <div className="space-y-4">
+      {inventory.length > 0 ? <CostRangeEstimate volumeCuFt={totalVolume} /> : null}
       <div className="rounded-xl bg-primary text-primary-foreground p-4 sm:p-5">
         <div className="flex items-start justify-between gap-3">
           <div>

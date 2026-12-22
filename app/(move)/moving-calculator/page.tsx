@@ -13,6 +13,7 @@ const METHODOLOGY = [
   'Truck size, crew size, and loading-time brackets are derived from total cubic footage tiers used by van-line planners.',
   'Example: a 2BR apartment often lands near 1,200–1,600 cu ft (~8,400–11,200 lbs at 7 lb/cu ft) before specialty items — export the inventory so every carrier prices the same documented volume.',
   'Pair this estimate with county cost ranges and interstate route guides for planning context, then verify licensing on FMCSA.',
+  'The optional cost range multiplies cubic feet by a distance band from the pickup and delivery ZIP codes, then shows that linehaul from 1.5 to 2.4 times. It is an independent research estimate, not a quote.',
   'Move Trust Hub is an independent directory — calculator results are estimates only, not binding quotes or paid lead offers.',
 ];
 

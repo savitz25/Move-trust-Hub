@@ -25,6 +25,9 @@ interface CalculatorState {
   movePreset: MovePresetId | null;
   onboardingDismissed: boolean;
   undoStack: UndoSnapshot[];
+  /** Session-only route inputs. They are not written to localStorage. */
+  pickupZip: string;
+  deliveryZip: string;
 
   setMode: (mode: InputMode) => void;
   setSelectedRoom: (room: string | null) => void;
@@ -40,7 +43,11 @@ interface CalculatorState {
   loadPreset: (presetId: MovePresetId) => void;
   loadFromShare: (items: Omit<InventoryItem, 'id'>[], mode?: InputMode, preset?: MovePresetId | null) => void;
   undo: () => void;
+  setPickupZip: (zip: string) => void;
+  setDeliveryZip: (zip: string) => void;
 }
+
+const sessionZip = (raw: string) => String(raw ?? '').replace(/\D/g, '').slice(0, 5);
 
 const generateId = () => `${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
 
@@ -58,6 +65,8 @@ export const useCalculatorStore = create<CalculatorState>()(
       movePreset: null,
       onboardingDismissed: false,
       undoStack: [],
+      pickupZip: '',
+      deliveryZip: '',
 
       setMode: (mode) => {
         get().markInteraction();
@@ -238,6 +247,9 @@ export const useCalculatorStore = create<CalculatorState>()(
           undoStack: undoStack.slice(0, -1),
         });
       },
+
+      setPickupZip: (zip) => set({ pickupZip: sessionZip(zip) }),
+      setDeliveryZip: (zip) => set({ deliveryZip: sessionZip(zip) }),
     }),
     {
       name: 'move-calculator-inventory',
@@ -266,6 +278,8 @@ export const useCalculatorStore = create<CalculatorState>()(
           inventory,
           mode: p.mode === 'quick' || p.mode === 'room' ? p.mode : current.mode,
           undoStack: [],
+          pickupZip: '',
+          deliveryZip: '',
         };
       },
     }
