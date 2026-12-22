@@ -26,10 +26,10 @@ export type KansasClusterContent = {
 };
 
 export const kansasClusterContent: KansasClusterContent = {
-  h1: 'Moving to Kansas: Affordable Midwest City Guides & Trusted Movers',
+  h1: 'Moving to Kansas: Affordable Midwest City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Kansas (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Kansas (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Kansas inbound moving guides for Overland Park, Olathe, Lawrence, Wichita, Manhattan, Leawood, and more. Johnson County suburbs, university towns, aviation hub, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

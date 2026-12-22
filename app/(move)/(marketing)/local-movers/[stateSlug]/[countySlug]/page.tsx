@@ -1080,20 +1080,21 @@ export default async function LocalMoversCountyPage({ params }: Props) {
         />
 
         <section className="mb-10 rounded-2xl border bg-card p-6">
-          <h2 className="text-lg font-semibold mb-2">How we rank local movers</h2>
+          <h2 className="text-lg font-semibold mb-2">How this list is organized</h2>
           <ul className="text-sm text-muted-foreground space-y-2 leading-relaxed">
             <li>
-              • Local priority first — true local/intrastate movers and companies
-              headquartered in this county or seat (we never invent local status)
+              • Local and in-county carriers are grouped separately from regional and
+              national carriers. The groups are geographic, not a quality rank.
             </li>
-            <li>• Then ratings, review volume, and licensing completeness</li>
-            <li>• FMCSA USDOT/MC and safety rating when available</li>
-            <li>• BBB standing where reported</li>
-            <li>• Stable name/id tie-breakers so order stays consistent</li>
+            <li>• Names inside each group are alphabetical.</li>
+            <li>
+              • USDOT, MC, safety rating, BBB standing, and attributed reviews stay on
+              the card when we have them.
+            </li>
           </ul>
           <p className="text-xs text-muted-foreground mt-3 leading-relaxed">
-            Pages with more than 10 movers show the top 10 first; use &ldquo;Show next 10&rdquo;
-            or &ldquo;Show all movers&rdquo; to expand without leaving this page.
+            Longer lists show 10 names at a time, in the same alphabetical order. Use
+            &ldquo;Show next 10&rdquo; or &ldquo;Show all movers&rdquo; to see the rest.
           </p>
           <p className="text-xs text-muted-foreground mt-4">
             Always verify current licensing on{' '}

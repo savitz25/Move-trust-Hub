@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { isAdminSession } from '@/lib/admin/auth';
 import { getCompanyBySlugAsync } from '@/lib/data-server';
 import {
   finalizeCompanyEnrichmentForDisplay,
@@ -19,13 +20,20 @@ const DEFAULT_SLUGS = [
 ];
 
 /**
- * Public diagnostic (no secrets): reports whether Google/BBB enrichment is
- * attached for sample slugs after display finalization.
+ * Admin diagnostic: whether Google/BBB enrichment is attached for sample slugs.
+ * Anonymous callers receive 401 and no company payload.
  *
  * GET /api/directory/enrichment-health
  * GET /api/directory/enrichment-health?slugs=a,b,c
  */
 export async function GET(request: Request) {
+  if (!(await isAdminSession())) {
+    return NextResponse.json(
+      { error: 'Unauthorized' },
+      { status: 401, headers: { 'Cache-Control': 'private, no-store' } }
+    );
+  }
+
   const { searchParams } = new URL(request.url);
   const raw = searchParams.get('slugs') || '';
   const slugs = (

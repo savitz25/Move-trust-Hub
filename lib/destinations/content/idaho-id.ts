@@ -25,10 +25,10 @@ export type IdahoClusterContent = {
 };
 
 export const idahoClusterContent: IdahoClusterContent = {
-  h1: 'Moving to Idaho: Treasure Valley, Panhandle & Statewide City Guides & Trusted Movers',
+  h1: 'Moving to Idaho: Treasure Valley, Panhandle & Statewide City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Idaho (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Idaho (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Idaho inbound moving guides for Boise, Meridian, Eagle, Nampa, Coeur d\'Alene, Sandpoint, Idaho Falls, and Twin Falls. No retirement income tax, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

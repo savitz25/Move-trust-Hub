@@ -16,4 +16,4 @@ jobs:
       - name: Directory and methodology stay free of a proprietary mover score
         run: node --test lib/directory/reputation-remediation.test.mjs
       - name: County groups stay alphabetical inside each geographic segment
-        run: npx --yes tsx --require ./scripts/stub-server-only.cjs --test lib/local-movers/segment-county-movers.test.ts
+        run: npx --yes tsx --require ./scripts/stub-server-only.cjs --test lib/local-movers/segment-county-movers.test.ts lib/directory/public-company-payload.test.ts

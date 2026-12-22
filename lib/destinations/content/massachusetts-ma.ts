@@ -26,10 +26,10 @@ export type MassachusettsClusterContent = {
 };
 
 export const massachusettsClusterContent: MassachusettsClusterContent = {
-  h1: 'Moving to Massachusetts: Greater Boston Innovation, Elite Suburbs & Central MA City Guides & Trusted Movers',
+  h1: 'Moving to Massachusetts: Greater Boston Innovation, Elite Suburbs & Central MA City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Massachusetts (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Massachusetts (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Massachusetts inbound moving guides for Newton, Waltham, Somerville, Brookline, Lexington, Cambridge, Worcester, Malden, Framingham, and Quincy. Elite public schools, tech/healthcare/education economy, world-class MBTA transit, urban-to-suburban lifestyle options. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

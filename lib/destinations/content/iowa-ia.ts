@@ -26,10 +26,10 @@ export type IowaClusterContent = {
 };
 
 export const iowaClusterContent: IowaClusterContent = {
-  h1: 'Moving to Iowa: Affordable Midwest City Guides & Trusted Movers',
+  h1: 'Moving to Iowa: Affordable Midwest City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Iowa (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Iowa (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Iowa inbound moving guides for Des Moines, Ankeny, West Des Moines, Iowa City, Ames, Cedar Rapids, Dubuque, and more. Affordable housing, strong schools, university towns, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

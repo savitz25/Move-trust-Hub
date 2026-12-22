@@ -26,10 +26,10 @@ export type HawaiiClusterContent = {
 };
 
 export const hawaiiClusterContent: HawaiiClusterContent = {
-  h1: 'Moving to Hawaii: Oʻahu, Maui, Big Island & Kauaʻi City Guides & Trusted Movers',
+  h1: 'Moving to Hawaii: Oʻahu, Maui, Big Island & Kauaʻi City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Hawaii (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Hawaii (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Hawaii inbound moving guides for Honolulu, Kapolei, Kailua, Pearl City, Waipahu, Kihei, Wailuku, Hilo, Kailua-Kona, and Lihue. Island lifestyle, mild climate, Oʻahu job markets, neighbor-island options. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

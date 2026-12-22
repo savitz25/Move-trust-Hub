@@ -26,10 +26,10 @@ export type GeorgiaClusterContent = {
 };
 
 export const georgiaClusterContent: GeorgiaClusterContent = {
-  h1: 'Moving to Georgia: North Fulton Elite Suburbs, Metro Atlanta, Coastal Growth & Heartland City Guides & Trusted Movers',
+  h1: 'Moving to Georgia: North Fulton Elite Suburbs, Metro Atlanta, Coastal Growth & Heartland City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Georgia (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Georgia (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Georgia inbound moving guides for Johns Creek, Alpharetta, Roswell, Atlanta, Decatur, Smyrna, Cumming, Savannah, Warner Robins, and Pooler. Tech expansions, elite suburban schools, booming coastal infrastructure, Metro Atlanta and Savannah growth. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

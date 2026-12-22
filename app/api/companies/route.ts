@@ -1,6 +1,10 @@
 import { NextResponse } from 'next/server';
 import { apiCacheControl } from '@/lib/cache/control';
 import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
+import {
+  comparePublicCompaniesByName,
+  stripPublicReputationScore,
+} from '@/lib/directory/public-company-payload';
 import { getPerformanceFlags } from '@/lib/edge-config/get-performance-flags';
 import { getAllCompanies } from '@/lib/data-server';
 
@@ -36,9 +40,10 @@ export async function GET(request: Request) {
 
   const [all, flags] = await Promise.all([getAllCompanies(), getPerformanceFlags()]);
 
-  const page = all.slice(offset, offset + limit);
-  const companies =
-    fields === 'directory' ? prepareCompaniesForDirectoryClient(page) : page;
+  const ordered = [...all].sort(comparePublicCompaniesByName);
+  const page = ordered.slice(offset, offset + limit);
+  const prepared = fields === 'directory' ? prepareCompaniesForDirectoryClient(page) : page;
+  const companies = prepared.map(stripPublicReputationScore);
 
   return NextResponse.json(
     {

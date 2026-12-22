@@ -25,10 +25,10 @@ export type UtahClusterContent = {
 };
 
 export const utahClusterContent: UtahClusterContent = {
-  h1: 'Moving to Utah: Salt Lake City, Lehi, St. George & City Guides & Trusted Movers',
+  h1: 'Moving to Utah: Salt Lake City, Lehi, St. George & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Utah (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Utah (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Utah inbound moving guides for Salt Lake City, Lehi, Saratoga Springs & Eagle Mountain, St. George, Provo & Orem, Park City, Ogden, Draper, Farmington, and American Fork. Strong economy, Wasatch Range, Silicon Slopes tech. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

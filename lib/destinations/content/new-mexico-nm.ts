@@ -26,10 +26,10 @@ export type NewMexicoClusterContent = {
 };
 
 export const newMexicoClusterContent: NewMexicoClusterContent = {
-  h1: 'Moving to New Mexico: Rio Grande Metro, Santa Fe Arts, Southern Border & Mountain Resort City Guides & Trusted Movers',
+  h1: 'Moving to New Mexico: Rio Grande Metro, Santa Fe Arts, Southern Border & Mountain Resort City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to New Mexico (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to New Mexico (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore New Mexico inbound moving guides for Rio Rancho, Albuquerque, Farmington, Santa Fe, Las Cruces, Los Alamos, Alamogordo, Corrales, Taos, and Ruidoso. High-desert living, arts heritage, competitive cost of living. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

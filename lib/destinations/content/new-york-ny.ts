@@ -26,10 +26,10 @@ export type NewYorkClusterContent = {
 };
 
 export const newYorkClusterContent: NewYorkClusterContent = {
-  h1: 'Moving to New York: Long Island, Westchester, Buffalo–Rochester & Upstate City Guides & Trusted Movers',
+  h1: 'Moving to New York: Long Island, Westchester, Buffalo–Rochester & Upstate City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to New York (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to New York (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore New York inbound moving guides for Massapequa Park, Greece, Hicksville, Cheektowaga, White Plains, Tonawanda, Glens Falls, New Rochelle, Elmira, and Lindenhurst. Long Island LIRR suburbs, Westchester corporate corridors, affordable Buffalo–Rochester Upstate, Adirondacks gateway. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

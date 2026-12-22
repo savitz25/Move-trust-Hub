@@ -26,10 +26,10 @@ export type VirginiaClusterContent = {
 };
 
 export const virginiaClusterContent: VirginiaClusterContent = {
-  h1: 'Moving to Virginia: NoVA, I-95 Central, Hampton Roads & Mountain City Guides & Trusted Movers',
+  h1: 'Moving to Virginia: NoVA, I-95 Central, Hampton Roads & Mountain City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Virginia (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Virginia (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Virginia inbound moving guides for Arlington & Alexandria, Leesburg & Fairfax, Winchester, Fredericksburg & Culpeper, Richmond, Suffolk & Chesapeake, Charlottesville, and Roanoke. NoVA tech/government, suburban overflow, coast, mountains, college towns. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

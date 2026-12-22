@@ -27,10 +27,10 @@ export type MarylandClusterContent = {
 };
 
 export const marylandClusterContent: MarylandClusterContent = {
-  h1: 'Moving to Maryland: D.C. Suburbs, Chesapeake Bay & City Guides & Trusted Movers',
+  h1: 'Moving to Maryland: D.C. Suburbs, Chesapeake Bay & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Maryland (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Maryland (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Maryland inbound moving guides for Bethesda, Columbia, Annapolis, Frederick, Baltimore, Rockville, and more. D.C. suburbs, elite schools, Chesapeake lifestyle, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

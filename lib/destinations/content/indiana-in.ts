@@ -26,10 +26,10 @@ export type IndianaClusterContent = {
 };
 
 export const indianaClusterContent: IndianaClusterContent = {
-  h1: 'Moving to Indiana: Hamilton County Elite Suburbs, Indianapolis Metro, Heartland Cities & College Town Guides & Trusted Movers',
+  h1: 'Moving to Indiana: Hamilton County Elite Suburbs, Indianapolis Metro, Heartland Cities & College Town Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Indiana (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Indiana (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Indiana inbound moving guides for Carmel, Fishers, Indianapolis, Noblesville, Greenwood, Columbus, Fort Wayne, Bloomington, Muncie, and Evansville. Exceptional affordability, Silicon Heartland tech growth, top-ranked suburbs, manufacturing & healthcare jobs. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

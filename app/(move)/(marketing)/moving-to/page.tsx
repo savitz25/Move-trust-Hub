@@ -31,12 +31,12 @@ export default function MovingToIndexPage() {
             Popular Destinations · 2026
           </div>
           <h1 className="text-4xl font-semibold tracking-tight mb-3">
-            Moving Destinations: City Guides, Costs &amp; Trusted Movers
+            Moving Destinations: City Guides, Costs &amp; Listed Movers
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mb-6">
             High-intent inbound guides for America&apos;s fastest-growing relocation markets.
             Each hub includes cost tables, route calculators, county-level mover directories,
-            and trusted mover research tools from FMCSA-licensed carriers.
+            and mover research tools from FMCSA-licensed carriers.
           </p>
           <PageHeroCta
             tertiaryLabel="Explore Destination Guides"

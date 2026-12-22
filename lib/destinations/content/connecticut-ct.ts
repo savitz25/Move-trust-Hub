@@ -26,10 +26,10 @@ export type ConnecticutClusterContent = {
 };
 
 export const connecticutClusterContent: ConnecticutClusterContent = {
-  h1: 'Moving to Connecticut: Gold Coast, Fairfield County & Shoreline City Guides & Trusted Movers',
+  h1: 'Moving to Connecticut: Gold Coast, Fairfield County & Shoreline City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Connecticut (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Connecticut (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Connecticut inbound moving guides for Greenwich, Stamford, Westport, Fairfield, West Hartford, Mystic, and more. Gold Coast luxury, NYC commuter rail, shoreline lifestyle, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

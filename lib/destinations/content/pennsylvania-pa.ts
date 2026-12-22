@@ -26,10 +26,10 @@ export type PennsylvaniaClusterContent = {
 };
 
 export const pennsylvaniaClusterContent: PennsylvaniaClusterContent = {
-  h1: 'Moving to Pennsylvania: Western PA, Lehigh Valley, Central PA & Northeast City Guides & Trusted Movers',
+  h1: 'Moving to Pennsylvania: Western PA, Lehigh Valley, Central PA & Northeast City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Pennsylvania (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Pennsylvania (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Pennsylvania inbound moving guides for Pittsburgh, Williamsport, Altoona, Erie, Bethlehem, Chambersburg, Lancaster, Johnstown, State College, and Scranton. Remarkable affordability vs neighboring states, tech/healthcare/manufacturing jobs, Eastern vs Western PA split. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

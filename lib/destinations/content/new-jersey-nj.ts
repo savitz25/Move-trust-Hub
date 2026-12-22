@@ -26,10 +26,10 @@ export type NewJerseyClusterContent = {
 };
 
 export const newJerseyClusterContent: NewJerseyClusterContent = {
-  h1: 'Moving to New Jersey: Hudson Waterfront, Gateway Cities, Upscale Suburbs & South Jersey Guides & Trusted Movers',
+  h1: 'Moving to New Jersey: Hudson Waterfront, Gateway Cities, Upscale Suburbs & South Jersey Guides & Listed Movers',
   seo: {
     title:
-      'Moving to New Jersey (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to New Jersey (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore New Jersey inbound moving guides for Jersey City, Hoboken, Clifton, Morristown, Montclair, Princeton, Bayonne, Vineland, Union City, and Passaic & Elizabeth. NYC proximity, PATH/NJ Transit access, diverse lifestyles from urban waterfront to upscale suburbs. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

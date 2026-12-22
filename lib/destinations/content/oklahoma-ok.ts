@@ -25,10 +25,10 @@ export type OklahomaClusterContent = {
 };
 
 export const oklahomaClusterContent: OklahomaClusterContent = {
-  h1: 'Moving to Oklahoma: OKC, Tulsa Metro & College Town City Guides & Trusted Movers',
+  h1: 'Moving to Oklahoma: OKC, Tulsa Metro & College Town City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Oklahoma (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Oklahoma (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Oklahoma inbound moving guides for Oklahoma City, Tulsa, Edmond, Norman, Broken Arrow, Jenks, and Stillwater. Affordable living, energy & aerospace jobs, FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

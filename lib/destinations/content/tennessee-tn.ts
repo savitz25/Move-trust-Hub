@@ -24,10 +24,10 @@ export type TennesseeClusterContent = {
 };
 
 export const tennesseeClusterContent: TennesseeClusterContent = {
-  h1: 'Moving to Tennessee: Nashville Metro, East Tennessee & Statewide City Guides & Trusted Movers',
+  h1: 'Moving to Tennessee: Nashville Metro, East Tennessee & Statewide City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Tennessee (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Tennessee (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Tennessee inbound moving guides for Nashville, Knoxville, Chattanooga, Clarksville, Murfreesboro, Franklin, Lebanon, and more. No state income tax, FMCSA-verified movers, free calculator, and transparent cost data. Independent directory.',
     keywords: [

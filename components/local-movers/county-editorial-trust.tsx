@@ -1,6 +1,5 @@
 import Link from 'next/link';
-import { BadgeCheck, Calendar, Shield, User } from 'lucide-react';
-import { getSeoYear } from '@/lib/local-movers/index';
+import { Calendar, Shield, User } from 'lucide-react';
 
 export const COUNTY_INDEX_POLICY_UPDATED = '2026-07-01';
 
@@ -87,10 +86,6 @@ export function CountyEditorialTrust({
         <span className="inline-flex items-center gap-1.5 rounded-full border bg-background px-3 py-1 text-xs font-medium">
           <Shield className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
           FMCSA-verified listings
-        </span>
-        <span className="inline-flex items-center gap-1.5 rounded-full border bg-background px-3 py-1 text-xs font-medium">
-          <BadgeCheck className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
-          Curated {getSeoYear()} rankings
         </span>
         <span className="inline-flex items-center gap-1.5 rounded-full border bg-background px-3 py-1 text-xs font-medium">
           <Calendar className="h-3.5 w-3.5 text-primary" aria-hidden="true" />

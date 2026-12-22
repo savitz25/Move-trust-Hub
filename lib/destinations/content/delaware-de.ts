@@ -26,10 +26,10 @@ export type DelawareClusterContent = {
 };
 
 export const delawareClusterContent: DelawareClusterContent = {
-  h1: 'Moving to Delaware: Tax-Friendly Mid-Atlantic City Guides & Trusted Movers',
+  h1: 'Moving to Delaware: Tax-Friendly Mid-Atlantic City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Delaware (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Delaware (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Delaware inbound moving guides for Wilmington, Newark, Rehoboth Beach, Lewes, Middletown, Dover, and more. No sales tax, low property taxes, corporate north, beach south. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

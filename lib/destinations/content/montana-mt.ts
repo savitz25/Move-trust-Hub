@@ -27,10 +27,10 @@ export type MontanaClusterContent = {
 };
 
 export const montanaClusterContent: MontanaClusterContent = {
-  h1: 'Moving to Montana: Bozeman, Missoula, Glacier Country & City Guides & Trusted Movers',
+  h1: 'Moving to Montana: Bozeman, Missoula, Glacier Country & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Montana (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Montana (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Montana inbound moving guides for Bozeman, Missoula, Billings, Kalispell, Helena, Whitefish, Belgrade, Great Falls, Livingston, and Hamilton. Treasure State natural beauty, mountain lifestyle, Glacier gateway, and diverse regions. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

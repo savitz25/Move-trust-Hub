@@ -25,10 +25,10 @@ export type TexasClusterContent = {
 };
 
 export const texasClusterContent: TexasClusterContent = {
-  h1: 'Moving to Texas: DFW, Austin, Houston & Statewide City Guides & Trusted Movers',
+  h1: 'Moving to Texas: DFW, Austin, Houston & Statewide City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Texas (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Texas (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Texas inbound moving guides for Dallas–Fort Worth, Austin, Houston, San Antonio, El Paso, Arlington, and more. No state income tax, FMCSA-verified movers, free calculator, and transparent cost data. Independent directory.',
     keywords: [

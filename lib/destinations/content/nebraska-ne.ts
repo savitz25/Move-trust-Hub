@@ -25,10 +25,10 @@ export type NebraskaClusterContent = {
 };
 
 export const nebraskaClusterContent: NebraskaClusterContent = {
-  h1: 'Moving to Nebraska: Omaha, Lincoln, Papillion & City Guides & Trusted Movers',
+  h1: 'Moving to Nebraska: Omaha, Lincoln, Papillion & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Nebraska (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Nebraska (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Nebraska inbound moving guides for Papillion, Omaha, Lincoln, Kearney, Gretna, La Vista, Elkhorn, Columbus, Hastings, and Fremont. Affordability, strong education, Midwestern stability. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

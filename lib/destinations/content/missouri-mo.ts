@@ -26,10 +26,10 @@ export type MissouriClusterContent = {
 };
 
 export const missouriClusterContent: MissouriClusterContent = {
-  h1: 'Moving to Missouri: Kansas City, St. Louis, Ozarks & City Guides & Trusted Movers',
+  h1: 'Moving to Missouri: Kansas City, St. Louis, Ozarks & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Missouri (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Missouri (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Missouri inbound moving guides for Columbia, Lee\'s Summit, O\'Fallon, Kansas City, Chesterfield, Springfield, St. Charles, Liberty, St. Louis, and Republic/Nixa. Low cost of living, Show-Me State values, KC and STL metros, Ozark beauty. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

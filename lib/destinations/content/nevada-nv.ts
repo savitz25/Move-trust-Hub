@@ -26,10 +26,10 @@ export type NevadaClusterContent = {
 };
 
 export const nevadaClusterContent: NevadaClusterContent = {
-  h1: 'Moving to Nevada: Henderson, Summerlin, Reno & City Guides & Trusted Movers',
+  h1: 'Moving to Nevada: Henderson, Summerlin, Reno & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to Nevada (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to Nevada (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore Nevada inbound moving guides for Henderson, Summerlin, Reno, Sparks, North Las Vegas, Carson City, Boulder City, Incline Village, Mesquite, and Elko. No state income tax, sunshine, diverse regions. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [

@@ -25,10 +25,10 @@ export type NorthDakotaClusterContent = {
 };
 
 export const northDakotaClusterContent: NorthDakotaClusterContent = {
-  h1: 'Moving to North Dakota: Fargo, Bismarck, Grand Forks & City Guides & Trusted Movers',
+  h1: 'Moving to North Dakota: Fargo, Bismarck, Grand Forks & City Guides & Listed Movers',
   seo: {
     title:
-      'Moving to North Dakota (2026) — Destination Guides, Costs & Trusted Movers | Move Trust Hub',
+      'Moving to North Dakota (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
       'Explore North Dakota inbound moving guides for Fargo, Bismarck, West Fargo, Grand Forks, Horace, Williston, Mandan, Dickinson, Wahpeton, and Minot. Low unemployment, open spaces, strong economy. FMCSA-verified movers, free calculator. Independent directory.',
     keywords: [
