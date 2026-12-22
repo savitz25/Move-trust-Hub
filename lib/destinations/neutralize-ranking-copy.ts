@@ -19,6 +19,18 @@ export function neutralizeRankingCopy(input: string): string {
   text = text.replace(/\bvetted local\b/gi, 'listed local');
   text = text.replace(/\bvetted movers\b/gi, 'listed movers');
   text = text.replace(/\bvetted\b/gi, 'listed');
+  text = text.replace(/compare reputation scores/gi, 'compare licensing records');
+  text = text.replace(
+    /compare reputation, reviews, and/gi,
+    'compare licensing, reviews, and'
+  );
+  text = text.replace(
+    /compare reputation and services/gi,
+    'compare licensing and services'
+  );
+  text = text.replace(/\bReputation methodology\b/g, 'Evidence methodology');
+  text = text.replace(/\breputation methodology\b/g, 'evidence methodology');
+  text = text.replace(/\bpublic rankings\b/gi, 'the public directory');
   return text;
 }
 
