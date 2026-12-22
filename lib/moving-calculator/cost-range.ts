@@ -13,9 +13,35 @@ export const COST_RANGE_DISCLAIMER =
 const DISPLAY_LOW_FACTOR = 1.5;
 const DISPLAY_HIGH_FACTOR = 2.4;
 
-const ISLAND_PREFIXES = new Set(['967', '968', '995', '996', '997', '998', '999']);
+/** Shown when both ZIP codes are five digits but one cannot be placed. */
+export const COST_RANGE_UNPLACED =
+  'One of these ZIP codes could not be placed. Check it, or try a nearby ZIP code.';
 
-const centroids = zip3Centroids as Record<string, [number, number]>;
+/**
+ * ZIP3 prefixes outside the contiguous states, grouped by region. A move that
+ * leaves or enters a region uses the island band; a move within one region
+ * (for example, inside Oahu or inside Alaska) uses the distance bands.
+ */
+const OFFSHORE_REGION_BY_PREFIX: Record<string, string> = {
+  '967': 'HI',
+  '968': 'HI',
+  '995': 'AK',
+  '996': 'AK',
+  '997': 'AK',
+  '998': 'AK',
+  '999': 'AK',
+  '006': 'PR',
+  '007': 'PR',
+  '009': 'PR',
+  '008': 'VI',
+  '969': 'PACIFIC',
+};
+
+function offshoreRegion(zip: string): string | null {
+  return OFFSHORE_REGION_BY_PREFIX[zip.slice(0, 3)] ?? null;
+}
+
+const centroids = zip3Centroids as unknown as Record<string, [number, number]>;
 
 export type CostBandId =
   | 'short'
@@ -118,7 +144,7 @@ function dollarsFor(volumeCuFt: number, ratePerCf: number, factor: number): numb
 
 /**
  * Approximate linehaul from cubic feet and ZIP3 haversine distance.
- * Returns null when a ZIP is missing, not five digits, or cannot be placed.
+ * Returns null when volume is zero, a ZIP is missing, not five digits, or cannot be placed.
  */
 export function estimateMoveCostRange(
   volumeCuFt: number,
@@ -126,13 +152,14 @@ export function estimateMoveCostRange(
   deliveryZip: string
 ): MoveCostEstimate | null {
   try {
-    if (!Number.isFinite(volumeCuFt) || volumeCuFt < 0) return null;
+    if (!Number.isFinite(volumeCuFt) || volumeCuFt <= 0) return null;
     const pickup = normalizeZipInput(pickupZip);
     const delivery = normalizeZipInput(deliveryZip);
     if (!/^\d{5}$/.test(pickup) || !/^\d{5}$/.test(delivery)) return null;
 
-    const island =
-      ISLAND_PREFIXES.has(pickup.slice(0, 3)) || ISLAND_PREFIXES.has(delivery.slice(0, 3));
+    const pickupRegion = offshoreRegion(pickup);
+    const deliveryRegion = offshoreRegion(delivery);
+    const island = Boolean(pickupRegion || deliveryRegion) && pickupRegion !== deliveryRegion;
 
     let miles: number | null = null;
     let band = ISLAND_BAND;
@@ -166,6 +193,13 @@ const currency = new Intl.NumberFormat('en-US', {
   currency: 'USD',
   maximumFractionDigits: 0,
 });
+
+/** True when both inputs are complete five-digit ZIP codes. */
+export function hasCompleteZipPair(pickupZip: string, deliveryZip: string): boolean {
+  return (
+    /^\d{5}$/.test(normalizeZipInput(pickupZip)) && /^\d{5}$/.test(normalizeZipInput(deliveryZip))
+  );
+}
 
 export function formatCostRange(lowDollars: number, highDollars: number): string {
   return `${currency.format(lowDollars)} – ${currency.format(highDollars)}`;

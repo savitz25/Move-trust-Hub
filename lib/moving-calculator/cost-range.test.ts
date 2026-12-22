@@ -3,6 +3,8 @@ import { test } from 'node:test';
 import {
   COST_RANGE_DISCLAIMER,
   COST_RANGE_PROMPT,
+  COST_RANGE_UNPLACED,
+  hasCompleteZipPair,
   costBandForMiles,
   estimateMoveCostRange,
   formatCostRange,
@@ -59,6 +61,33 @@ test('Hawaii and Alaska prefixes force the island band', () => {
     assert.equal(estimate?.highDollars, Math.round(10 * 15 * 2.4));
     assert.equal(estimate?.miles, null);
   }
+});
+
+test('Puerto Rico, the Virgin Islands, and Guam use the island band from the mainland', () => {
+  for (const zip of ['00901', '00731', '00802', '96910']) {
+    assert.equal(estimateMoveCostRange(10, '10001', zip)?.bandId, 'island', zip);
+  }
+  assert.equal(estimateMoveCostRange(10, '96813', '99501')?.bandId, 'island');
+  assert.equal(estimateMoveCostRange(10, '00901', '96910')?.bandId, 'island');
+});
+
+test('moves within one offshore region use the distance bands', () => {
+  const oahu = estimateMoveCostRange(100, '96813', '96815');
+  assert.equal(oahu?.bandId, 'short');
+  assert.equal(oahu?.lowDollars, Math.round(100 * 2.5 * 1.5));
+  assert.ok(oahu && oahu.miles !== null);
+  assert.equal(estimateMoveCostRange(100, '96813', '96720')?.bandId, 'short');
+  assert.equal(estimateMoveCostRange(100, '99501', '99701')?.bandId, 'short');
+  assert.equal(estimateMoveCostRange(100, '99501', '99801')?.bandId, 'regional');
+  assert.equal(estimateMoveCostRange(100, '00901', '00731')?.bandId, 'short');
+});
+
+test('zero volume shows no range and unplaced ZIP pairs are detectable', () => {
+  assert.equal(estimateMoveCostRange(0, '10001', '33101'), null);
+  assert.equal(hasCompleteZipPair('10001', '09001'), true);
+  assert.equal(estimateMoveCostRange(100, '10001', '09001'), null);
+  assert.equal(hasCompleteZipPair('1000', '33101'), false);
+  assert.match(COST_RANGE_UNPLACED, /could not be placed/);
 });
 
 test('missing, invalid, or unplaced ZIP codes show no range', () => {

@@ -88,7 +88,6 @@ export function MoveSummaryBody({
 
   return (
     <div className="space-y-4">
-      {inventory.length > 0 ? <CostRangeEstimate volumeCuFt={totalVolume} /> : null}
       <div className="rounded-xl bg-primary text-primary-foreground p-4 sm:p-5">
         <div className="flex items-start justify-between gap-3">
           <div>
@@ -130,6 +129,8 @@ export function MoveSummaryBody({
           </div>
         </div>
       </div>
+
+      {inventory.length > 0 ? <CostRangeEstimate volumeCuFt={totalVolume} /> : null}
 
       <div className="grid grid-cols-1 gap-2 text-sm">
         <div className="flex items-start gap-2.5 rounded-lg border bg-muted/20 px-3 py-2.5">
