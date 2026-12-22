@@ -12,6 +12,8 @@ export type MoveMegaNavItem = {
   columns: NavMegaColumn[];
   /** Panel width */
   panelWidth?: 'sm' | 'md' | 'lg';
+  /** Panel alignment relative to the trigger. Defaults to start. */
+  panelAlign?: 'start' | 'end';
   /** Optional footer CTA inside panel */
   cta?: { label: string; href: string };
   /** Optional short intro under columns */
@@ -162,8 +164,24 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
     id: 'moving-tools',
     label: 'Moving Tools',
     href: '/verify-dot',
-    panelWidth: 'md',
+    panelWidth: 'lg',
+    panelAlign: 'end',
     columns: [
+      {
+        title: 'Estimate tools',
+        links: [
+          {
+            label: 'Move Quote Check',
+            href: '/tools/move-quote-check',
+            description: 'Review a written estimate (deposits, valuation, packing, etc.)',
+          },
+          {
+            label: 'Compare Two Estimates',
+            href: '/tools/move-quote-check/compare',
+            description: 'Normalize assumptions between two quotes',
+          },
+        ],
+      },
       {
         title: 'Calculators',
         links: [
