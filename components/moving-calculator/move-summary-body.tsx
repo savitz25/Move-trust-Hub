@@ -158,6 +158,22 @@ export function MoveSummaryBody({
         </div>
       </div>
 
+      {totalVolume > 0 ? (
+        <div className="rounded-lg border border-primary/20 bg-primary/5 px-3 py-2.5 text-sm leading-relaxed">
+          <p className="font-medium">Have a quote?</p>
+          <p className="mt-1 text-muted-foreground">
+            <Link href="/tools/move-quote-check" className="font-semibold text-primary hover:underline">
+              Run Move Quote Check
+            </Link>
+            {' '}or{' '}
+            <Link href="/tools/move-quote-check/compare" className="font-semibold text-primary hover:underline">
+              compare two estimates
+            </Link>
+            . Planning research only — not a quote or a lead form.
+          </p>
+        </div>
+      ) : null}
+
       {totalVolume > 0 && (
         <div className="rounded-lg border border-dashed border-primary/30 bg-primary/5 p-3">
           <div className="flex items-start gap-2">

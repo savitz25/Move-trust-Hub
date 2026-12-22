@@ -510,6 +510,17 @@ export function ReportReadyStep({
               <span className="font-normal text-muted-foreground">({n}/3)</span>
             ) : null}
           </div>
+          <p className="text-sm font-normal text-muted-foreground">
+            When estimates arrive,{' '}
+            <Link href="/tools/move-quote-check" className="font-semibold text-primary hover:underline">
+              run Move Quote Check
+            </Link>
+            {' '}or{' '}
+            <Link href="/tools/move-quote-check/compare" className="font-semibold text-primary hover:underline">
+              compare two estimates
+            </Link>
+            . Research only — you decide.
+          </p>
         </div>
 
         {n === 0 ? (

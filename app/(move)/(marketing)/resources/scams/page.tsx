@@ -30,7 +30,7 @@ export default function Scams() {
       <p>
         If one quote is 30–50% cheaper than the others, it is almost certainly a scam or bait-and-switch. Legitimate movers have similar operating costs.
       </p>
-      <p><strong>What to do instead:</strong> Get three written estimates from companies you check in the <Link href="/companies">directory</Link>. Extremely low prices are a red flag, not a bargain.</p>
+      <p><strong>What to do instead:</strong> Get three written estimates from companies you check in the <Link href="/companies">directory</Link>, then <Link href="/tools/move-quote-check">review each one in Move Quote Check</Link> and <Link href="/tools/move-quote-check/compare">compare two estimates</Link>. The tools do not pick a winner. Extremely low prices are a red flag, not a bargain.</p>
 
       <h2>2. They Refuse an In-Home or Video Survey</h2>
       <p>
@@ -86,7 +86,7 @@ export default function Scams() {
       <h2>How to Protect Yourself</h2>
       <ul>
         <li>Use our <Link href="/moving-calculator">moving calculator</Link> first so you know your approximate volume.</li>
-        <li>Get at least three written estimates and check each company’s FMCSA authority yourself.</li>
+        <li>Get at least three written estimates and check each company’s FMCSA authority yourself, then use <Link href="/tools/move-quote-check">Move Quote Check</Link> and <Link href="/tools/move-quote-check/compare">Compare Two Estimates</Link>. Research only — no ranking.</li>
         <li>Verify USDOT and MC numbers on fmcsa.dot.gov.</li>
         <li>Never pay large deposits via untraceable methods.</li>
         <li>Read the contract carefully before signing.</li>

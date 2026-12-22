@@ -702,6 +702,17 @@ export function MyMoveDashboard({
                 </span>
               ) : null}
             </div>
+            <p className="text-sm text-muted-foreground">
+              Have a written estimate?{' '}
+              <Link href="/tools/move-quote-check" className="font-semibold text-primary hover:underline">
+                Run Move Quote Check
+              </Link>
+              {' '}or{' '}
+              <Link href="/tools/move-quote-check/compare" className="font-semibold text-primary hover:underline">
+                compare two estimates
+              </Link>
+              . Research only — no ranking and no lead form.
+            </p>
             {displayMovers.length === 0 ? (
               <MoveHqEmptyState
                 icon={Heart}
