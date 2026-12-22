@@ -160,7 +160,7 @@ export function parseJourney(raw: string): Journey | null {
     /^(?:i(?:'m| am)\s+)?moving (?:my|our|a|the)\b|^schedule a move/i.test(
       text,
     );
-  const named =
+  const namedCandidate =
     route &&
     !/^(?:auto transport|vehicle shipping|car shipping)\b/i.test(text) &&
     (text.match(
@@ -169,6 +169,13 @@ export function parseJourney(raw: string): Journey | null {
       text.match(
         /^(.+?\b(?:Moving(?: Services)?|Van Lines|Transport|LLC|Inc))\s+from\b/i,
       )?.[1]);
+  // "I'm moving from Florida" is the person, not a company called "I'm moving".
+  const named =
+    typeof namedCandidate === 'string' &&
+    !/^(?:i(?:\s+am|'m)|we(?:\s+are|'re))\b/i.test(namedCandidate.trim()) &&
+    !/^(?:moving|move|movers?)$/i.test(namedCandidate.trim())
+      ? namedCandidate
+      : undefined;
   const explicitStateLocal = /\b(?:local|intrastate)\s+(?:move|mover)\b/i.test(
     text,
   );

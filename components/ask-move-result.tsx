@@ -133,36 +133,7 @@ export function AskMoveResultView({ result }: { result: MoveAskResult }) {
         </nav>
       ) : null}
 
-      <details className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
-        <summary className="scroll-mt-24 min-h-11 cursor-pointer font-semibold text-[#0A2540]">Trace this query</summary>
-        <dl className="mt-4 grid gap-2 text-sm sm:grid-cols-2">
-          <div>
-            <dt className="text-xs uppercase">Contract</dt>
-            <dd>{result.contract}</dd>
-          </div>
-          <div>
-            <dt className="text-xs uppercase">Grain</dt>
-            <dd>{result.provenance.grain}</dd>
-          </div>
-          <div>
-            <dt className="text-xs uppercase">Geography meaning</dt>
-            <dd>{result.provenance.geographyMeaning}</dd>
-          </div>
-          <div>
-            <dt className="text-xs uppercase">Official as-of</dt>
-            <dd>{result.provenance.officialAsOf}</dd>
-          </div>
-          <div>
-            <dt className="text-xs uppercase">Elapsed</dt>
-            <dd>{result.elapsedMs} ms</dd>
-          </div>
-        </dl>
-        <ul className="mt-3 list-disc pl-5 text-xs text-[#475569]">
-          {result.limitations.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      </details>
+
     </div>
   );
 }

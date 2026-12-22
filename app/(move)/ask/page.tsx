@@ -1,7 +1,9 @@
+import { redirect } from 'next/navigation';
 import { AskMoveResultView } from '@/components/ask-move-result';
 import { SearchAnalytics } from '@/components/specialist-search/SearchAnalytics';
 import { SpecialistSearchShell } from '@/components/specialist-search/SpecialistSearchShell';
 import { executeMoveRequest } from '@/lib/move-ask/execute';
+import { pickCompanyProfileHref, routeConsumerIntent } from '@/lib/search/consumer-intent';
 import { searchResultCountBucket } from '@/lib/specialist-search/analytics';
 
 export const dynamic = 'force-dynamic';
@@ -14,6 +16,20 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
 export default async function AskPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string; role?: string; state?: string; authority?: string; company?: string }> }) {
   const params = await searchParams;
   const baseQuery = typeof params.q === 'string' ? params.q : '';
+  const intent = routeConsumerIntent(baseQuery);
+  if (intent?.kind === 'company') {
+    let profile: string | null = null;
+    try {
+      const looked = await executeMoveRequest({ q: intent.companyName });
+      profile = pickCompanyProfileHref(intent.companyName, looked.results);
+    } catch (error) {
+      const digest = typeof error === 'object' && error && 'digest' in error ? String((error as { digest?: unknown }).digest) : '';
+      if (digest.startsWith('NEXT_REDIRECT')) throw error;
+      profile = null;
+    }
+    redirect(profile ?? intent.verifyHref);
+  }
+  if (intent) redirect(intent.href);
   const result = params.q !== undefined ? await executeMoveRequest(params) : null;
 
   return (

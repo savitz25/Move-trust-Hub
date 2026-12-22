@@ -11,6 +11,7 @@ import {
   ResearchNextSteps,
   type ResearchNextLink,
 } from '@/components/research/research-next-steps';
+import { MyMovePlanWizard } from '@/components/my-move-plan/my-move-plan-wizard';
 
 const MY_MOVE_RESEARCH: ResearchNextLink[] = [
   {
@@ -67,12 +68,14 @@ export const metadata = {
 };
 
 type PageProps = {
-  searchParams: Promise<{ demo?: string }>;
+  searchParams: Promise<{ demo?: string; from?: string; to?: string }>;
 };
 
 export default async function MyMovePage({ searchParams }: PageProps) {
   const params = await searchParams;
   const demo = params.demo === '1';
+  const planFrom = typeof params.from === 'string' ? params.from.trim().slice(0, 80) : '';
+  const planTo = typeof params.to === 'string' ? params.to.trim().slice(0, 80) : '';
 
   const user = await getAuthenticatedUser();
   let initialData = null;
@@ -123,6 +126,11 @@ export default async function MyMovePage({ searchParams }: PageProps) {
               : 'Your independent command center — inventories, shortlists, and comparisons stay on this device. Every tool on Move Trust Hub still works without signing in.'}
         </p>
       </header>
+      {planFrom || planTo ? (
+        <section className="mb-8" aria-label="Move plan" data-move-from={planFrom} data-move-to={planTo}>
+          <MyMovePlanWizard initialFrom={planFrom} initialTo={planTo} planReturnPath="/my-move" />
+        </section>
+      ) : null}
       <Suspense fallback={null}>
         <AuthErrorToast />
       </Suspense>

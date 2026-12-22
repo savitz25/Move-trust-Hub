@@ -56,7 +56,12 @@ export function DotVerifier({ sourcePage = '/verify-dot' }: Props) {
     try {
       const params = new URLSearchParams(window.location.search);
       const prefill = params.get('q') || params.get('carrier') || '';
-      if (prefill) setQuery(prefill);
+      if (params.get('mode') === 'name' && prefill) {
+        setMode('name');
+        setCompanyName(prefill);
+      } else if (prefill) {
+        setQuery(prefill);
+      }
     } catch {
       /* ignore */
     }
