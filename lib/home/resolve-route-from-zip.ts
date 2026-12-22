@@ -69,6 +69,31 @@ export function toHomeRouteMover(
   };
 }
 
+/**
+ * Shortlist for a state-only pickup (no ZIP, city, or county). Movers are the
+ * same set the ZIP route uses, minus the county tier: pickup-state movers, then
+ * national carriers, in name order. Interstate routes keep interstate authority.
+ */
+export async function buildStateRouteResult(
+  from: UsZipPlace,
+  to: UsZipPlace | null
+): Promise<HomeRouteResult> {
+  const all = prepareCompaniesForDirectoryClient(await getUnifiedDirectoryCompanies());
+  const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
+  const interstate = Boolean(to && to.stateCode !== from.stateCode);
+  const ranked = rankMoversForPickup(all, from, null, { limit: 10, interstate });
+
+  return {
+    from,
+    to,
+    moversHref: `/local-movers/${from.stateSlug}`,
+    directoryHref: `/companies?search=${encodeURIComponent(from.stateName)}`,
+    calculatorHref: '/moving-calculator',
+    localAreaLabel: from.stateName,
+    topMovers: ranked.map((c) => toHomeRouteMover(c, c.coverageTier)),
+  };
+}
+
 export async function buildHomeRouteResult(
   from: UsZipPlace,
   to: UsZipPlace | null
