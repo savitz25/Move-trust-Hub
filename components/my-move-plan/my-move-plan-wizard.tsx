@@ -80,6 +80,7 @@ import { ReportReadyStep } from '@/components/my-move-plan/report-ready-step';
 import { ErrorBoundary } from '@/components/error-boundary';
 import { useCalculatorStore } from '@/store/calculator-store';
 import { cn } from '@/lib/utils';
+import { SHARED_BRIEF_SENTENCE } from '@/lib/my-move-plan/book-copy';
 
 type RouteResponse = HomeRouteResult & {
   drivingMiles?: number | null;
@@ -1069,8 +1070,8 @@ export function MyMovePlanWizard({
               </p>
               <p className="text-violet-950/80">
                 <strong className="font-semibold text-violet-900">Shared inventory next.</strong>{' '}
-                After you pick movers, you&apos;ll document one load profile. Every shortlisted
-                carrier gets that same brief — no lead resellers, no paid ranking.
+                After you pick movers, you&apos;ll document one load profile.{' '}
+                <span data-shared-brief-sentence>{SHARED_BRIEF_SENTENCE}</span>
               </p>
             </div>
 
