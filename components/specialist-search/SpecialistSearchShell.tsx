@@ -22,12 +22,14 @@ export function SpecialistSearchShell({ query = '', compact = false, filters = {
       <form action="/ask" method="get" role="search" aria-label="Research moving companies" className="mt-4" onSubmit={() => captureSearchSubmitted('ask_form')}>
         <label htmlFor={compact ? 'home-move-research' : 'move-research'} className="sr-only">Mover research question, company, USDOT or MC number</label>
         <div className="flex flex-col gap-2 sm:flex-row">
-          <input id={compact ? 'home-move-research' : 'move-research'} name="q" defaultValue={query} aria-describedby="move-query-limit" required
+          <input id={compact ? 'home-move-research' : 'move-research'} name="q" defaultValue={query} aria-describedby={compact ? undefined : 'move-query-limit'} required
             placeholder="Ask a question, enter a moving company, USDOT, MC number, city, state or authority question..."
             className="min-h-12 min-w-0 flex-1 rounded-xl border border-[#CBD5E1] px-4 text-base text-[#0A2540] outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A1F]" />
           <button type="submit" className="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#0A2540] px-6 font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A1F] focus-visible:ring-offset-2">Research</button>
         </div>
-        <p id="move-query-limit" className="mt-2 text-xs text-[#475569]">Maximum {MOVE_ASK_MAX_QUERY} characters. Longer requests are rejected without shortening the identifier.</p>
+        {compact ? null : (
+          <p id="move-query-limit" className="mt-2 text-xs text-[#475569]">Maximum {MOVE_ASK_MAX_QUERY} characters. Longer requests are rejected without shortening the identifier.</p>
+        )}
         <ul className="mt-3 flex flex-wrap gap-2" aria-label="Example mover research questions">
           {MOVE_SEARCH_EXAMPLES.map((example) => <li key={example}><Link href={`/ask?q=${encodeURIComponent(example)}`} className="inline-flex min-h-11 items-center rounded-full border border-[#E2E8F0] px-3 text-sm text-[#0A2540] hover:border-[#FF5A1F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A1F]">{example}</Link></li>)}
         </ul>

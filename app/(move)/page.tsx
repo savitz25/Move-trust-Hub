@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { HomePage } from '@/components/home-page';
 
-import { LocalMoversMapLoader } from '@/components/map/local-movers-map-loader';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildHomepageSchemaGraph } from '@/lib/seo/schemas';
 import {
@@ -16,7 +14,6 @@ import {
   SITE_URL,
 } from '@/lib/seo/site-metadata';
 import { absoluteDocumentTitle, formatDocumentTitle } from '@/lib/seo/document-title';
-import { getMoveHomeIntelligenceSnapshot } from '@/lib/intelligence/home-snapshot';
 
 export const dynamic = 'force-static';
 /** Revalidate static homepage chrome and navigation independently of the longer CDN max-age. */
@@ -44,15 +41,11 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function Page() {
-  const payload = await getMoveHomeIntelligenceSnapshot();
+export default function Page() {
   return (
     <>
       <JsonLd data={buildHomepageSchemaGraph()} />
-      <HomePage payload={payload} mapSection={<LocalMoversMapLoader />} />
-      <p className="mx-auto max-w-6xl px-4 pb-8 sm:px-6">
-        <Link prefetch={false} href="/states" className="underline underline-offset-4">All states →</Link>
-      </p>
+      <HomePage />
     </>
   );
 }
