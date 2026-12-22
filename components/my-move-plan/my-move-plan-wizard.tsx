@@ -82,6 +82,7 @@ import { ErrorBoundary } from '@/components/error-boundary';
 import { useCalculatorStore } from '@/store/calculator-store';
 import { cn } from '@/lib/utils';
 import { SHARED_BRIEF_SENTENCE } from '@/lib/my-move-plan/book-copy';
+import { resolvePrefillPlace } from '@/lib/my-move-plan/prefill-place';
 
 type RouteResponse = HomeRouteResult & {
   drivingMiles?: number | null;
@@ -175,6 +176,13 @@ export function MyMovePlanWizard({
   const [emailedTo, setEmailedTo] = useState<string | null>(null);
 
   const routeAbort = useRef<AbortController | null>(null);
+  const prefillAbort = useRef<AbortController | null>(null);
+  /** Latest field text, so a late prefill lookup never overwrites the visitor's edit. */
+  const prefillTextRef = useRef({ from: initialFrom ?? '', to: initialTo ?? '' });
+  useEffect(() => {
+    prefillTextRef.current = { from: fromText, to: toText };
+  }, [fromText, toText]);
+  useEffect(() => () => prefillAbort.current?.abort(), []);
   const outreachHandledRef = useRef(false);
   const emailReportHandledRef = useRef(false);
   const pendingEmailModalOpenedRef = useRef(false);
@@ -215,6 +223,30 @@ export function MyMovePlanWizard({
       setFromPlace(null);
       setToPlace(null);
       setStep('route');
+      prefillTextRef.current = { from: fromQ, to: toQ };
+      // Confirm an unambiguous prefill (state, "City, ST") so Continue works at once.
+      const abort = new AbortController();
+      prefillAbort.current?.abort();
+      prefillAbort.current = abort;
+      const confirmPrefill = async (text: string, which: 'from' | 'to') => {
+        try {
+          const place = await resolvePrefillPlace(text, fetch, abort.signal);
+          if (!place || abort.signal.aborted) return;
+          // Skip if the visitor already changed the field.
+          if (prefillTextRef.current[which] !== text) return;
+          if (which === 'from') {
+            setFromPlace(place);
+            setFromText(place.label);
+          } else {
+            setToPlace(place);
+            setToText(place.label);
+          }
+        } catch {
+          // Leave the text for the visitor to confirm from the dropdown.
+        }
+      };
+      if (fromQ) void confirmPrefill(fromQ, 'from');
+      if (toQ) void confirmPrefill(toQ, 'to');
     } else {
       applySavedPlan(saved);
     }
@@ -1042,7 +1074,7 @@ export function MyMovePlanWizard({
             <Button
               type="button"
               size="lg"
-              disabled={!fromPlace || routeLoading}
+              disabled={!fromPlace}
               onClick={goToShortlist}
               className="h-14 w-full gap-2 rounded-2xl bg-sky-600 text-base font-semibold shadow-md hover:bg-sky-700 sm:h-16 sm:text-lg"
             >
