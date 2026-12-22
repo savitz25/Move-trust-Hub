@@ -114,14 +114,14 @@ export function HomeWelcomeBackBar() {
       aria-label="Welcome back"
     >
       <div className="move-section-inner flex items-center gap-3 py-2 text-sm">
-        <p className="min-w-0 flex-1 truncate">
+        <p className="min-w-0 truncate">
           <span className="font-semibold">Welcome back.</span>{' '}
           <span data-welcome-back-route>{welcomeBackRouteText(summary)}</span>
           <span aria-hidden> · </span>
-          <span className="sr-only">, </span>
           <span data-welcome-back-steps className="tabular-nums">
             {summary.completedSteps} of {summary.totalSteps} steps
           </span>
+          <span aria-hidden> · </span>
         </p>
         <Link
           prefetch={false}
@@ -134,7 +134,7 @@ export function HomeWelcomeBackBar() {
         <button
           type="button"
           onClick={dismiss}
-          className="shrink-0 rounded p-1 text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          className="ml-auto shrink-0 rounded p-1 text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           aria-label="Hide welcome back bar"
         >
           <X className="h-4 w-4" aria-hidden />
