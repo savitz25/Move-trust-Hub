@@ -22,7 +22,7 @@ export function SpecialistSearchShell({ query = '', compact = false, filters = {
       <form action="/ask" method="get" role="search" aria-label="Research moving companies" className="mt-4" onSubmit={() => captureSearchSubmitted('ask_form')}>
         <label htmlFor={compact ? 'home-move-research' : 'move-research'} className="sr-only">Mover research question, company, USDOT or MC number</label>
         <div className="flex flex-col gap-2 sm:flex-row">
-          <input id={compact ? 'home-move-research' : 'move-research'} name="q" defaultValue={query} aria-describedby={compact ? undefined : 'move-query-limit'} maxLength={MOVE_ASK_MAX_QUERY} required
+          <input id={compact ? 'home-move-research' : 'move-research'} name="q" defaultValue={query} aria-describedby={compact ? undefined : 'move-query-limit'} required
             placeholder="Ask a question, enter a moving company, USDOT, MC number, city, state or authority question..."
             className="min-h-12 min-w-0 flex-1 rounded-xl border border-[#CBD5E1] px-4 text-base text-[#0A2540] outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A1F]" />
           <button type="submit" className="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#0A2540] px-6 font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A1F] focus-visible:ring-offset-2">Research</button>
