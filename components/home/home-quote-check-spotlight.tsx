@@ -3,6 +3,7 @@ import { AlertTriangle } from 'lucide-react';
 import {
   QUOTE_SPOTLIGHT_CAPTION,
   QUOTE_SPOTLIGHT_EXAMPLE_FLAG,
+  QUOTE_SPOTLIGHT_EXAMPLE_LABEL,
 } from '@/lib/home/quote-spotlight-copy';
 
 /**
@@ -54,8 +55,11 @@ export function HomeQuoteCheckSpotlight() {
         </div>
 
         <figure className="rounded-2xl border border-white/15 bg-white p-5 text-[#0A2540] shadow-lg">
-          <figcaption className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
-            Example flag
+          <figcaption
+            className="text-xs font-semibold text-muted-foreground"
+            data-quote-spotlight-label
+          >
+            {QUOTE_SPOTLIGHT_EXAMPLE_LABEL}
           </figcaption>
           <div className="mt-3 flex items-start gap-3">
             <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-amber-600" aria-hidden />

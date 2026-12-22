@@ -373,9 +373,6 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
                         <h3 className="text-lg font-semibold tracking-tight text-foreground">
                           {record.name}
                         </h3>
-                        <span className="inline-flex items-center rounded-full border border-primary/25 bg-primary/5 px-2.5 py-0.5 text-xs font-semibold tabular-nums text-[#0A2540]">
-                          Readiness {record.readiness}/100
-                        </span>
                       </div>
 
                       <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
@@ -708,9 +705,6 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
                       </div>
 
                       <div className="flex flex-wrap items-center gap-3 text-xs text-muted-foreground">
-                        <span className="inline-flex items-center gap-1 rounded-full border border-primary/25 bg-primary/5 px-2.5 py-0.5 font-semibold text-[#0A2540]">
-                          Readiness {record.readiness}/100
-                        </span>
                         <span>
                           Updated{' '}
                           {formatDistanceToNow(new Date(record.updatedAt), { addSuffix: true })}

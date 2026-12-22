@@ -903,18 +903,6 @@ export function MyMovePlanWizard({
                 <span className="hidden sm:inline"> · no lead forms · independent</span>
               </span>
             </div>
-            {step !== 'report' ? (
-              <div
-                className={cn(
-                  'inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold',
-                  phaseTheme.chip
-                )}
-                aria-live="polite"
-              >
-                Readiness {readiness}
-                <span className="font-normal opacity-70">/100</span>
-              </div>
-            ) : null}
           </div>
 
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
@@ -1249,9 +1237,8 @@ export function MyMovePlanWizard({
                 Document one shared load for all three movers
               </h2>
               <p className="mt-1 text-sm text-muted-foreground">
-                Tap a home size to pre-load typical items, then refine quantities. This inventory
-                becomes the quote brief every shortlisted mover receives — so estimates stay
-                comparable.
+                Tap a home size to pre-load typical items, then refine quantities. Send this same
+                inventory to every mover you contact yourself, so the estimates stay comparable.
               </p>
             </div>
 

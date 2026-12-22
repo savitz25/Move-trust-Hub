@@ -36,7 +36,8 @@ type TruckRec = {
 };
 
 type Props = {
-  readiness: number;
+  /** No longer displayed: the report step shows no score. */
+  readiness?: number;
   fromPlace: ConfirmedPlace | null;
   toPlace: ConfirmedPlace | null;
   drivingMiles: number | null;
@@ -69,7 +70,6 @@ type Props = {
 };
 
 export function ReportReadyStep({
-  readiness,
   fromPlace,
   toPlace,
   drivingMiles,
@@ -124,7 +124,6 @@ export function ReportReadyStep({
   const safeVolume = Number.isFinite(totalVolume) ? totalVolume : 0;
   const safeWeight = Number.isFinite(weight) ? weight : 0;
   const safeItems = Number.isFinite(totalItems) ? totalItems : 0;
-  const safeReadiness = Number.isFinite(readiness) ? readiness : 0;
   const truckLabel = truck?.truck || 'Truck size TBD';
   const truckSize = truck?.label || 'Size TBD';
   const truckMovers = truck?.movers || '';
@@ -318,32 +317,6 @@ export function ReportReadyStep({
           Everything you need for comparable estimates — same route, same inventory, three
           independent movers with documented inventory.
         </p>
-
-        {/* Achievement score */}
-        <div
-          className="relative mx-auto mt-6 inline-flex flex-col items-center rounded-2xl border border-primary/30 bg-white/90 px-6 py-4 shadow-sm"
-          aria-live="polite"
-        >
-          <span className="text-[11px] font-semibold uppercase tracking-wider text-[#E04410]">
-            Move readiness
-          </span>
-          <div className="mt-1 flex items-baseline gap-1">
-            <span className="text-4xl font-bold tabular-nums tracking-tight text-[#E04410] sm:text-5xl">
-              {safeReadiness}
-            </span>
-            <span className="text-lg font-medium text-muted-foreground">/100</span>
-          </div>
-          {safeReadiness >= 100 ? (
-            <span className="mt-1 inline-flex items-center gap-1 text-xs font-medium text-[#E04410]">
-              <CheckCircle2 className="h-3.5 w-3.5" aria-hidden />
-              Plan complete — ready to request quotes
-            </span>
-          ) : (
-            <span className="mt-1 text-xs text-muted-foreground">
-              Add shortlist movers or inventory to strengthen your report
-            </span>
-          )}
-        </div>
       </div>
 
       {/* Unified report document */}

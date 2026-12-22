@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { CalendarDays, Package, Sparkles } from 'lucide-react';
 
-import { ProgressRing } from '@/components/save-my-move/move-hq/progress-ring';
 import { ConfettiBurst } from '@/components/save-my-move/move-hq/confetti-burst';
 import type { MoveReadiness } from '@/lib/save-my-move/dashboard-utils';
 import { cn } from '@/lib/utils';
@@ -88,7 +87,6 @@ export function MoveHqHero({
         </div>
 
         <div className="flex flex-col items-center gap-4 lg:items-end shrink-0">
-          <ProgressRing value={readiness.score} label={`Move readiness score ${readiness.score}`} />
           <ol
             className="grid grid-cols-5 gap-1.5 w-full max-w-xs lg:max-w-sm"
             aria-label="Move journey progress"
