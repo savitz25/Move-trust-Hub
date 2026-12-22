@@ -18,6 +18,16 @@ const TOOLS = [
     body: 'Look up USDOT or MC and open the official FMCSA SAFER record.',
   },
   {
+    href: '/tools/move-quote-check',
+    title: 'Move Quote Check',
+    body: 'Paste or upload a written estimate and see what to ask before you sign or pay a deposit.',
+  },
+  {
+    href: '/tools/move-quote-check/compare',
+    title: 'Compare two estimates',
+    body: 'Put two written estimates side by side: volume, estimate type, deposit, and company identity.',
+  },
+  {
     href: '/compare',
     title: 'Compare movers',
     body: 'Side-by-side licensing, identity, and services — you decide.',
