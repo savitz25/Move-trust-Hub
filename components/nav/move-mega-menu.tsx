@@ -14,6 +14,8 @@ const PANEL_WIDTH_PX = {
   lg: 640,
 } as const;
 
+const THREE_COLUMN_PANEL_PX = 780;
+
 type Props = {
   item: MoveMegaNavItem;
   /** Active route highlight on trigger */
@@ -57,6 +59,7 @@ export function MoveMegaMenu({ item, active = false }: Props) {
 
   const isHot = active || open;
   const navColor = isHot ? NAV_ORANGE : NAV_INK;
+  const threeColumns = item.columns.length >= 3;
 
   const triggerClass = cn(
     'font-medium whitespace-nowrap rounded-sm transition-colors',
@@ -112,8 +115,10 @@ export function MoveMegaMenu({ item, active = false }: Props) {
       <MegaMenuPanel
         open={open}
         triggerRef={containerRef}
-        panelWidthPx={PANEL_WIDTH_PX[item.panelWidth ?? 'md']}
-        align="start"
+        panelWidthPx={
+          threeColumns ? THREE_COLUMN_PANEL_PX : PANEL_WIDTH_PX[item.panelWidth ?? 'md']
+        }
+        align={item.panelAlign ?? 'start'}
         panelId={panelId}
         ariaLabel={`${item.label} menu`}
         onMouseEnter={openMenu}
@@ -136,7 +141,11 @@ export function MoveMegaMenu({ item, active = false }: Props) {
             <div
               className={cn(
                 'grid gap-5',
-                item.columns.length > 1 ? 'sm:grid-cols-2' : 'grid-cols-1'
+                threeColumns
+                  ? 'sm:grid-cols-3'
+                  : item.columns.length > 1
+                    ? 'sm:grid-cols-2'
+                    : 'grid-cols-1'
               )}
             >
               {item.columns.map((column) => (
