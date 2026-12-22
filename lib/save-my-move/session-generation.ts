@@ -281,7 +281,7 @@ export function customerResearchDecision(appMetadata: unknown): ResearchDecision
 }
 
 /**
- * Mirror of the NOT APPLIED draft public.mth_session_is_active.
+ * Mirror of the NOT APPLIED draft mth_internal.mth_session_is_active.
  * A marker-free session is active without a link row. A provision stamp is
  * not marker-free. This function does not open a database connection and is
  * not a live PostgREST or RLS result.
