@@ -161,6 +161,22 @@ export function MoveNetworkHeader() {
               >
                 Auto Transport Calculator
               </Link>
+              <Link
+                prefetch={false}
+                href="/tools/move-quote-check"
+                className="th-drawer-link"
+                onClick={() => setOpen(false)}
+              >
+                Move Quote Check
+              </Link>
+              <Link
+                prefetch={false}
+                href="/tools/move-quote-check/compare"
+                className="th-drawer-link"
+                onClick={() => setOpen(false)}
+              >
+                Compare Two Estimates
+              </Link>
               {MOVE_MEGA_NAV.map((item) => (
                 <Link
                   key={item.href}

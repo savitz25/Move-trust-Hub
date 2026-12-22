@@ -271,6 +271,17 @@ export function MyMoveDashboard({
   const guestShortlist = (
     <section aria-labelledby="guest-movers-heading" className="space-y-4">
       <h2 id="guest-movers-heading" className="text-lg font-semibold">Saved movers on this device</h2>
+      <p className="text-sm text-muted-foreground">
+        Have a written estimate?{' '}
+        <Link href="/tools/move-quote-check" className="font-semibold text-primary hover:underline">
+          Run Move Quote Check
+        </Link>
+        {' '}or{' '}
+        <Link href="/tools/move-quote-check/compare" className="font-semibold text-primary hover:underline">
+          compare two estimates
+        </Link>
+        . Research only — no ranking and no lead form.
+      </p>
       {localMovers.length === 0 ? (
         <MoveHqEmptyState icon={Heart} title="No saved movers"
           description="Save a mover from its profile to keep it here without signing in."
