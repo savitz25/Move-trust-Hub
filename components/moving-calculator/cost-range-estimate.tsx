@@ -79,7 +79,9 @@ export function CostRangeEstimate({ volumeCuFt }: CostRangeEstimateProps) {
             <p className="text-xs text-muted-foreground mt-1" data-cost-distance>
               {estimate.miles === null
                 ? 'Route to or from Hawaii, Alaska, or a U.S. territory. Not road mileage.'
-                : `About ${milesFormat.format(estimate.miles)} miles straight-line between ZIP areas.`}
+                : estimate.miles < 1
+                  ? 'Pickup and delivery are in the same ZIP area.'
+                  : `About ${milesFormat.format(estimate.miles)} ${estimate.miles === 1 ? 'mile' : 'miles'} straight-line between ZIP areas.`}
             </p>
             <p className="text-xs text-muted-foreground">{estimate.summary}</p>
             <p className="text-xs text-muted-foreground">{COST_RANGE_NOT_BINDING}</p>
