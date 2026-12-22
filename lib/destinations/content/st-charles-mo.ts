@@ -118,7 +118,7 @@ export const stCharlesMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the St. Charles corridor',
       paragraphs: [
-        'St. Charles County is the primary jurisdiction for St. Charles (ZIP 63301), O\'Fallon, and surrounding St. Louis metro river communities. Our St. Charles County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Historic Main Street walk-up protocols, Katy Trail bluff shuttle staging, and New Town at St. Charles HOA-gated deliveries.',
+        'St. Charles County is the primary jurisdiction for St. Charles (ZIP 63301), O\'Fallon, and surrounding St. Louis metro river communities. Our St. Charles County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Historic Main Street walk-up protocols, Katy Trail bluff shuttle staging, and New Town at St. Charles HOA-gated deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, California, and Florida into St. Charles County. Pair a reputable interstate linehaul carrier with a St. Charles County local crew for final-mile shuttle service when your Historic Main Street walk-up, Katy Trail bluff home, or New Town cul-de-sac requires it. Households still weighing Missouri destinations should cross-link to our O\'Fallon guide for master-planned family comparison, our Chesterfield guide for west-county corporate corridor inventory, our St. Louis guide for Central West End urban value, our Columbia guide for Mizzou intellectual culture, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 63301.',
         'Illinois cross-river volume, Katy Trail lifestyle appeal, and Chesterfield corporate spillover shape neighborhood preferences across St. Charles. Young professionals and empty nesters often target Historic Main Street for walk-to-dining proximity and festival-season community energy. Families prioritizing planned-community amenities gravitate toward New Town at St. Charles while preserving St. Charles County school catchments. Illinois spillover buyers frequently choose Katy Trail corridor homes for trail recreation and bluff views at lower carrying costs than Metro East alternatives. Texas and California transferees gravitate toward Lindenwood University corridor inventory for I-70 commute convenience. Wherever you land in St. Charles, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const stCharlesMoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

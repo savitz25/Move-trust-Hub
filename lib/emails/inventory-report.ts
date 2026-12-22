@@ -274,9 +274,6 @@ function buildShortlistMoverCardsHtml(movers: ShortlistMoverCard[]): string {
           }`
         );
       }
-      if (m.reputationScore != null && m.reputationScore > 0) {
-        trustParts.push(`Reputation ${m.reputationScore}/100`);
-      }
       if (m.fmcsaSafetyRating) {
         trustParts.push(`FMCSA ${m.fmcsaSafetyRating}`);
       }
@@ -611,7 +608,6 @@ function buildShortlistMoverCardsText(movers: ShortlistMoverCard[]): string[] {
       lines.push(
         `   Hub rating: ${m.overallRating.toFixed(1)}★${m.reviewCount ? ` (${m.reviewCount})` : ''}`
       );
-    if (m.reputationScore) lines.push(`   Reputation score: ${m.reputationScore}/100`);
     if (m.fmcsaSafetyRating) lines.push(`   FMCSA safety: ${m.fmcsaSafetyRating}`);
     lines.push(`   Profile: ${m.profileUrl}`);
   });

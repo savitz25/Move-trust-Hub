@@ -118,7 +118,7 @@ export const richmondKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Richmond corridor',
       paragraphs: [
-        'Madison County is the primary jurisdiction for Richmond (ZIP 40475), Berea, and surrounding eastern Kentucky Bluegrass communities. Our Madison County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with EKU campus-area move-day coordination, Lake Reba cul-de-sac protocols, and Richmond downtown historic street shuttle staging.',
+        'Madison County is the primary jurisdiction for Richmond (ZIP 40475), Berea, and surrounding eastern Kentucky Bluegrass communities. Our Madison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with EKU campus-area move-day coordination, Lake Reba cul-de-sac protocols, and Richmond downtown historic street shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Madison County. Pair a reputable interstate linehaul carrier with a Madison County local crew for final-mile shuttle service when your EKU corridor address, Lake Reba cul-de-sac, or Richmond downtown historic street requires it. Households still weighing Kentucky destinations should cross-link to our Lexington guide for horse-country and UK research comparison, our Georgetown guide for Toyota manufacturing stability, our Paducah guide for UNESCO Creative City arts culture, our Louisville guide for metro cultural density, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40475.',
         'EKU employment, Lexington spillover demand, and Lake Reba lifestyle culture shape neighborhood preferences across Richmond. University faculty and staff often target the EKU campus corridor and Lake Reba spillover for employment proximity and recreation access. Ohio and Indiana spillover buyers frequently choose Richmond downtown colonials for walkable character at lower per-square-foot costs than Cincinnati suburbs. Families prioritizing lake-and-trail living gravitate toward Lake Reba while preserving Lexington commute feasibility. Wherever you land in Richmond, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const richmondKyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

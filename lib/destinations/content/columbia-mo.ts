@@ -118,7 +118,7 @@ export const columbiaMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Columbia corridor',
       paragraphs: [
-        'Boone County is the primary jurisdiction for Columbia (ZIP 65201) and surrounding central Missouri communities along the Mizzou and I-70 corridors. Our Boone County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with East Campus walk-up deliveries, Old Southwest shuttle staging, and Scott Boulevard corridor suburban accessorial protocols.',
+        'Boone County is the primary jurisdiction for Columbia (ZIP 65201) and surrounding central Missouri communities along the Mizzou and I-70 corridors. Our Boone County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with East Campus walk-up deliveries, Old Southwest shuttle staging, and Scott Boulevard corridor suburban accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Midwest lanes from Illinois, Kansas, Arkansas, and Texas into the Columbia central Missouri corridor. Pair a reputable interstate linehaul carrier with a Boone County local crew for final-mile shuttle service when your East Campus walk-up, Old Southwest narrow street, or Scott Boulevard cul-de-sac requires it. Households still weighing Missouri destinations should cross-link to our Lee\'s Summit guide for premier Kansas City suburb comparison, our Kansas City guide for riverfront-and-Northland cultural scale, our O\'Fallon guide for St. Louis master-planned family corridors, our Springfield guide for Ozark urban affordability, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 65201.',
         'Mizzou employment density, Veterans United and Boone Hospital hiring, and Illinois-Kansas affordable-housing spillover shape neighborhood preferences across Columbia. University professionals often target East Campus and Old Southwest for walk-to-campus proximity and Farmers Market downtown access. Families prioritizing suburban inventory gravitate toward the Scott Boulevard corridor and Stephens Lake Park neighborhoods while preserving Boone County school catchments. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Columbia, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const columbiaMoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

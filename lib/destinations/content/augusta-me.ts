@@ -118,7 +118,7 @@ export const augustaMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Augusta corridor',
       paragraphs: [
-        'Kennebec County is the primary jurisdiction for Augusta (ZIP 04330), Hallowell, Gardiner, and surrounding central Maine communities. Our Kennebec County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Capitol area walk-up deliveries, Western Avenue corridor driveway accessorial protocols, and I-95 corridor staging.',
+        'Kennebec County is the primary jurisdiction for Augusta (ZIP 04330), Hallowell, Gardiner, and surrounding central Maine communities. Our Kennebec County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Capitol area walk-up deliveries, Western Avenue corridor driveway accessorial protocols, and I-95 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Augusta capital corridor. Pair a reputable interstate linehaul carrier with a Kennebec County local crew for final-mile shuttle service when your walk-up, narrow driveway, or riverfront cul-de-sac requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Lewiston / Auburn guide for twin-city industrial value, our Bangor guide for central Maine affordable hub corridors, our Brunswick guide for Bowdoin college-town living, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our California statewide hub, our Texas statewide hub, our Florida statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04330.',
         'State government hiring, healthcare leadership demand, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Augusta. Government professionals often target Capitol area and Western Avenue corridors for employment proximity. Families frequently choose suburban colonials with school-district value along the Western Avenue spine. Outdoor recreation buyers gravitate toward Kennebec River trail-adjacent inventory. Remote workers from California, Texas, and Florida increasingly select Augusta for capital-value housing with genuine four-season recreation access. Wherever you land in Augusta, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -265,7 +265,7 @@ export const augustaMeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

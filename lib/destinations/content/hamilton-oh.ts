@@ -119,7 +119,7 @@ export const hamiltonOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hamilton corridor',
       paragraphs: [
-        'Butler County is the primary jurisdiction for Hamilton city (ZIP 45011), Fairfield, Middletown spillover, and the greater Cincinnati-corridor market. Our Butler County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hamilton historic-downtown shuttle deliveries, Lindenwald bungalow accessorial protocols, and Cincinnati-corridor closing coordination.',
+        'Butler County is the primary jurisdiction for Hamilton city (ZIP 45011), Fairfield, Middletown spillover, and the greater Cincinnati-corridor market. Our Butler County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hamilton historic-downtown shuttle deliveries, Lindenwald bungalow accessorial protocols, and Cincinnati-corridor closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Hamilton I-75 corridor. Pair a reputable interstate linehaul carrier with a Butler County local crew for final-mile shuttle service when your walk-up, narrow historic street, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Springfield guide for Clark County logistics affordability, our Lima guide for Allen County budget comparison, our Lorain guide for Lake Erie waterfront living, our Sandusky guide for maritime tourism corridors, our Pennsylvania statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45011.',
         'Cincinnati-corridor commuting, Spooky Nook Sports regional draw, and Ohio Silicon Heartland manufacturing spillover shape neighborhood preferences across Hamilton. Cincinnati-commuter households often target Lindenwald and Fairfield inventory for I-75 access. Downtown buyers gravitate toward riverfront walkable condos and mixed-use corridors near the Fitton Center. Families frequently choose established West Side blocks near top-rated school zones. Wherever you land in Hamilton, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const hamiltonOhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

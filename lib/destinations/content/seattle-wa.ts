@@ -125,7 +125,7 @@ export const seattleWaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Seattle metro',
       paragraphs: [
-        'King County is the primary jurisdiction for Seattle, Bellevue spillover, and the urban Puget Sound footprint. Snohomish County to the north serves Everett and Lynnwood commuters seeking lower housing costs with I-5 access to Seattle employers. Pierce County to the south covers Tacoma and the South Sound for families comparing both sides of the metro. Our King County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'King County is the primary jurisdiction for Seattle, Bellevue spillover, and the urban Puget Sound footprint. Snohomish County to the north serves Everett and Lynnwood commuters seeking lower housing costs with I-5 access to Seattle employers. Pierce County to the south covers Tacoma and the South Sound for families comparing both sides of the metro. Our King County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, and the Midwest into Washington on I-5 and I-90. Compare Seattle against Portland for Willamette Valley lifestyle or Bend for Central Oregon outdoor living — linked from /moving-to/oregon. Pair a reputable interstate linehaul carrier with a King County local crew when your hillside property, condo tower, or permit-restricted block requires final-mile shuttle service.',
       ],
     },
@@ -240,7 +240,7 @@ export const seattleWaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

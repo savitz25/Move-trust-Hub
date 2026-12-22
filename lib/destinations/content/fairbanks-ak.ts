@@ -124,7 +124,7 @@ export const fairbanksAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Fairbanks corridor',
       paragraphs: [
-        'Fairbanks North Star Borough is the primary jurisdiction for Fairbanks city (ZIP 99701), College, and North Pole. Our Fairbanks North Star Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Interior Alaska Highway coordination, Fort Wainwright PCS closing alignment, and winter driveway accessorial protocols from Washington and California origins.',
+        'Fairbanks North Star Borough is the primary jurisdiction for Fairbanks city (ZIP 99701), College, and North Pole. Our Fairbanks North Star Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Interior Alaska Highway coordination, Fort Wainwright PCS closing alignment, and winter driveway accessorial protocols from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Fairbanks Interior corridor. Pair a reputable interstate linehaul carrier with a Fairbanks North Star Borough local crew for final-mile shuttle service when your rural property, winter access window, or North Pole driveway constraints require it. Households still weighing Alaska corridors should cross-link to our Anchorage guide for urban hub comparison, our Wasilla guide for Mat-Su Valley family affordability, our Palmer guide for agricultural heritage, our Juneau guide for state-capital island logistics, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99701.',
         'Interior affordability, university culture, and Northern Lights lifestyle shape neighborhood preferences across Fairbanks. Families often target College and North Pole for school access and Fort Wainwright commute flexibility. UAF faculty and researchers gravitate toward College neighborhoods for campus proximity. Outdoor-oriented households frequently choose Chena River and Goldstream corridors for recreation access despite winter accessorial requirements. Wherever you land in Fairbanks, equal cubic-footage quotes and written Interior Alaska Highway transit disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const fairbanksAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

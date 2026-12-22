@@ -74,7 +74,8 @@ export function classifyMoverCoverage(
 export type RankedCompany = Company & { coverageTier: MoverCoverageTier };
 
 /**
- * Rank movers: local → statewide → national, reputation within each tier.
+ * Order movers by coverage relevance: local, then statewide, then national.
+ * Within a tier, order by name. Never by a proprietary score.
  * Returns up to `limit` unique companies.
  */
 export function rankMoversForPickup(
@@ -98,7 +99,7 @@ export function rankMoversForPickup(
   ranked.sort((a, b) => {
     const tierDiff = TIER_ORDER[a.coverageTier] - TIER_ORDER[b.coverageTier];
     if (tierDiff !== 0) return tierDiff;
-    return (b.reputationScore || 0) - (a.reputationScore || 0);
+    return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
   });
 
   const seen = new Set<string>();

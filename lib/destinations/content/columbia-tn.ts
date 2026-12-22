@@ -116,7 +116,7 @@ export const columbiaTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Columbia corridor',
       paragraphs: [
-        'Maury County is the primary jurisdiction for Columbia, Mount Pleasant, and southern Middle Tennessee communities along the Duck River. Williamson County to the north serves Spring Hill spillover and families comparing Franklin and Brentwood against Columbia\'s affordability — our Maury County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with historic-district shuttle protocols and rural property deliveries.',
+        'Maury County is the primary jurisdiction for Columbia, Mount Pleasant, and southern Middle Tennessee communities along the Duck River. Williamson County to the north serves Spring Hill spillover and families comparing Franklin and Brentwood against Columbia\'s affordability — our Maury County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with historic-district shuttle protocols and rural property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, Georgia, Ohio, and Kentucky into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Maury County local crew for final-mile shuttle service when your historic downtown street, gated subdivision, or rural driveway requires it.',
       ],
     },
@@ -230,7 +230,7 @@ export const columbiaTnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

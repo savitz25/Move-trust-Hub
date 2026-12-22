@@ -28,7 +28,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     'Tucson and Marana continue to attract California, Illinois, Washington, and Texas households drawn to southern Arizona\'s relaxed pace, Santa Catalina mountain backdrops, a cooler climate than Phoenix, lower cost of living, and the University of Arizona\'s university-town energy — with fast-growing Marana adding northwest-suburb options along the I-10 corridor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Pima County. Use our free calculator below (prefilled for ZIP 85701), then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Tucson and Marana remain one of the highest-intent inbound moving markets in southern Arizona for 2026. Whether you are relocating from Los Angeles, Chicago, Seattle, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Tucson, Marana, Oro Valley, Catalina Foothills, and surrounding Pima County communities. Interstate shipments into southern Arizona often involve summer heat loading restrictions, monsoon-season delivery contingency windows, foothills driveway access, and northwest-corridor new-build shuttle requirements — all of which affect your final price if they are not disclosed upfront. For statewide context and Phoenix metro comparisons, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -186,7 +186,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Illinois-to-Tucson move and avoided monsoon delays by building in a delivery spread.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Illinois-to-Tucson move and avoided monsoon delays by building in a delivery spread.',
       name: 'Robert H.',
       detail: 'Moved from Chicago to Catalina Foothills · August 2026',
     },
@@ -236,7 +236,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

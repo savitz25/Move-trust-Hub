@@ -116,7 +116,7 @@ export const irvingTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Irving metro',
       paragraphs: [
-        'Dallas County is the primary jurisdiction for Irving, Las Colinas, Valley Ranch, and the city\'s full urban and suburban footprint. Tarrant County to the west serves Arlington and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Dallas County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Las Colinas high-rise protocols and DFW Airport corridor scheduling.',
+        'Dallas County is the primary jurisdiction for Irving, Las Colinas, Valley Ranch, and the city\'s full urban and suburban footprint. Tarrant County to the west serves Arlington and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Dallas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Las Colinas high-rise protocols and DFW Airport corridor scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, New York, and Florida into north Texas with corporate relocation expertise. Pair a reputable interstate linehaul carrier with a Dallas County local crew for final-mile shuttle service when your Las Colinas building, canal-district street, or HOA-gated community requires it. Cross-link to our Arlington and Grand Prairie guides if you are still deciding between central DFW alternatives.',
       ],
     },
@@ -235,7 +235,7 @@ export const irvingTxContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

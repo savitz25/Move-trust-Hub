@@ -43,7 +43,7 @@ export const revalidate = 60;
 export const metadata: Metadata = buildMovePageMetadata({
   title: 'Compare Movers Side-by-Side',
   description:
-    'Select up to 4 interstate moving companies and compare reputation scores, ratings, pricing, licensing, services, and complaint ratios in one table.',
+    'Select up to 4 interstate moving companies and compare FMCSA authority, attributed reviews, pricing, licensing, services, and complaint records in one table. No proprietary score.',
   path: '/compare',
 });
 
@@ -51,7 +51,7 @@ export default async function ComparePage() {
   const companies = (await getAllCompanies()).filter(isPubliclyDisplayableCompany);
   const featured = companies
     .slice()
-    .sort((a, b) => (b.reputationScore ?? 0) - (a.reputationScore ?? 0))
+    .sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug))
     .slice(0, 12);
 
   return (
@@ -64,9 +64,9 @@ export default async function ComparePage() {
         </Link>
         . Compare{' '}
         <Link href="/resources/fmcsa" className="text-primary underline underline-offset-2">
-          FMCSA ratings
+          FMCSA authority
         </Link>
-        , reputation scores, and transparent review data side-by-side. Also explore{' '}
+        , attributed reviews, and licensing side-by-side. No proprietary score. Also explore{' '}
         <Link href="/local-movers" className="text-primary underline underline-offset-2">
           local movers by county
         </Link>
@@ -89,11 +89,11 @@ export default async function ComparePage() {
       {featured.length > 0 ? (
         <section className="mb-8 rounded-xl border bg-muted/20 p-5" aria-labelledby="compare-featured-heading">
           <h2 id="compare-featured-heading" className="text-lg font-semibold tracking-tight mb-2">
-            Popular movers to compare
+            Movers you can compare
           </h2>
           <p className="text-sm text-muted-foreground mb-3 max-w-2xl">
-            Open any profile, or use the interactive table below to compare up to four carriers on
-            licensing, reputation, and pricing signals.
+            Listed A to Z. Open any profile, or use the table below to compare up to four carriers
+            on licensing, attributed reviews, and pricing. This list is not a quality ranking.
           </p>
           <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3 text-sm">
             {featured.map((company) => (
@@ -105,9 +105,10 @@ export default async function ComparePage() {
                   {company.name}
                 </Link>
                 <span className="text-muted-foreground">
-                  {' '}
-                  · score {company.reputationScore}
-                  {company.usdotNumber ? ` · USDOT ${company.usdotNumber}` : ''}
+                  {company.usdotNumber ? ` · USDOT ${company.usdotNumber}` : ' · USDOT not on file'}
+                  {company.fmcsaLastChecked
+                    ? ` · authority checked ${company.fmcsaLastChecked.slice(0, 10)}`
+                    : ' · authority as-of date not on file'}
                 </span>
               </li>
             ))}

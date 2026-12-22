@@ -94,12 +94,12 @@ export default function FmcsaPage() {
       </ul>
 
       <p>
-        Our directory shows complaint ratios alongside shipment volume so you can quickly spot the true high-risk companies.
+        Our directory shows complaint counts alongside shipment volume. We do not turn those records into a TrustHub score.
       </p>
 
       <h2>How We Use This Data at Move Trust Hub</h2>
       <p>
-        We combine official FMCSA data with customer reviews, BBB ratings, and years in business to calculate our <strong>Reputation Score</strong>. This gives you a single number that reflects real risk, not just marketing claims.
+        We show official FMCSA authority, safety rating, and complaint records next to attributed reviews, BBB status when a public listing is confirmed, and years on file. We do not calculate a Reputation Score or a safer-choice rank.
       </p>
 
       <div className="not-prose bg-muted/50 border rounded-lg p-4 my-6 text-sm">
@@ -115,7 +115,7 @@ export default function FmcsaPage() {
         <li>Check that the safety rating is Satisfactory (or at worst Conditional with explanation)</li>
         <li>Review complaint ratio relative to shipment volume</li>
         <li>Look at the nature of recent complaints</li>
-        <li>Cross-reference with our Reputation Score on the directory</li>
+        <li>Read the same records on the company profile, including the as-of date when we have one</li>
       </ul>
 
       <GuideFooter relatedSlugs={['carrier-vs-broker', 'how-to-choose', 'scams', 'routes', 'move-size-weight', 'checklist']} />

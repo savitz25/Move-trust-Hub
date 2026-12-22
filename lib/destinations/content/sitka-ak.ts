@@ -118,7 +118,7 @@ export const sitkaAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Sitka corridor',
       paragraphs: [
-        'Sitka Borough is the primary jurisdiction for Sitka city (ZIP 99835) and surrounding Baranof Island communities. Our Sitka Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with barge final-mile coordination, Harbor Mountain long carries, and cross-state marine closing coordination from Washington and California origins.',
+        'Sitka Borough is the primary jurisdiction for Sitka city (ZIP 99835) and surrounding Baranof Island communities. Our Sitka Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with barge final-mile coordination, Harbor Mountain long carries, and cross-state marine closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate Pacific Northwest lanes into Southeast Alaska with barge partners for island final-mile delivery. Pair a reputable interstate linehaul carrier with a Sitka Borough local crew for final-mile shuttle service when your property, steep driveway, or narrow street requires it. Households still weighing Alaska corridors should cross-link to our Juneau guide for state-capital government employment, our Ketchikan guide for Inside Passage tourism and maritime jobs, our Anchorage guide for Road System urban hub access, our Soldotna and Homer guides for Kenai Peninsula recreation living, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99835.',
         'Maritime heritage living, #1 statewide safety metrics, and Tongass rainforest proximity shape neighborhood preferences across Sitka. Families often target Lincoln Street and established downtown neighborhoods for school access and walkable community character. Healthcare professionals gravitate toward Japonski Island and hospital-adjacent blocks for commute flexibility. Remote workers frequently choose Harbor Mountain inventory with trail and harbor culture a short drive away. Wherever you land in Sitka, equal cubic-footage quotes and written barge final-mile disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const sitkaAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

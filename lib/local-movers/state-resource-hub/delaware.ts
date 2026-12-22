@@ -151,7 +151,7 @@ export const delawareStateResourceHub: StateResourceHubPack = {
         "href": "/verify-dot"
       },
       {
-        "label": "Move Trust Hub — How we score movers",
+        "label": "Move Trust Hub — How we present evidence",
         "href": "/about/how-we-score-movers"
       }
     ],
@@ -330,7 +330,7 @@ export const delawareStateResourceHub: StateResourceHubPack = {
       "description": "Search licensed carriers nationwide — same tools used across Move Trust Hub."
     },
     {
-      "label": "How we score movers",
+      "label": "How we present evidence",
       "href": "/about/how-we-score-movers",
       "description": "Independent methodology — no lead fees, no paid placement for rankings."
     },
@@ -386,7 +386,7 @@ export const delawareStateResourceHub: StateResourceHubPack = {
         "href": "https://www.fmcsa.dot.gov/protect-your-move"
       },
       {
-        "label": "How we score movers",
+        "label": "How we present evidence",
         "href": "/about/how-we-score-movers"
       }
     ]

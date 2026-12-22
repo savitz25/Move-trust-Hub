@@ -116,7 +116,7 @@ export const murfreesboroTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Murfreesboro metro',
       paragraphs: [
-        'Rutherford County is the primary jurisdiction for Murfreesboro, Smyrna, La Vergne, and the full I-24 suburban growth corridor. Wilson County to the north covers Lebanon and Mount Juliet spillover for families comparing both sides of the Nashville suburban ring. Our Rutherford County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction subdivision access, MTSU-area deliveries, and historic downtown logistics.',
+        'Rutherford County is the primary jurisdiction for Murfreesboro, Smyrna, La Vergne, and the full I-24 suburban growth corridor. Wilson County to the north covers Lebanon and Mount Juliet spillover for families comparing both sides of the Nashville suburban ring. Our Rutherford County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction subdivision access, MTSU-area deliveries, and historic downtown logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, California, Georgia, and Ohio into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Rutherford County local crew for final-mile shuttle service when your subdivision street or downtown property requires it. Cross-link to our Nashville guide if you are weighing Murfreesboro suburbs against urban Music City neighborhoods.',
       ],
     },
@@ -235,7 +235,7 @@ export const murfreesboroTnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

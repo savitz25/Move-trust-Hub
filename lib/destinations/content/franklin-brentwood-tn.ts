@@ -116,7 +116,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Franklin / Brentwood metro',
       paragraphs: [
-        'Williamson County is the primary jurisdiction for Franklin, Brentwood, Fairview, Thompson\'s Station, and the Cool Springs commercial corridor. Davidson County to the north serves households commuting into Nashville or requiring staging coordination from a closer urban hub. Our Williamson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with gated-estate protocols, white-glove handling, and historic-property deliveries.',
+        'Williamson County is the primary jurisdiction for Franklin, Brentwood, Fairview, Thompson\'s Station, and the Cool Springs commercial corridor. Davidson County to the north serves households commuting into Nashville or requiring staging coordination from a closer urban hub. Our Williamson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with gated-estate protocols, white-glove handling, and historic-property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, California, New York, and Texas into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Williamson County local crew for final-mile shuttle service when your estate driveway, gated community, or Main Street historic property requires it.',
       ],
     },
@@ -230,7 +230,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

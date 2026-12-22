@@ -155,6 +155,7 @@ async function seed(db: SqlClient): Promise<void> {
       id text PRIMARY KEY,
       publication_state text,
       service_scope text,
+      name text,
       reputation_score numeric,
       google_data jsonb,
       public_scrape_data jsonb
@@ -163,10 +164,11 @@ async function seed(db: SqlClient): Promise<void> {
   for (const row of FIXTURE) {
     await db.query(
       `INSERT INTO public.companies (
-         id, publication_state, service_scope, reputation_score, google_data, public_scrape_data
-       ) VALUES ($1, $2, $3, $4, $5::jsonb, $6::jsonb)`,
+         id, name, publication_state, service_scope, reputation_score, google_data, public_scrape_data
+       ) VALUES ($1, $2, $3, $4, $5, $6::jsonb, $7::jsonb)`,
       [
         row.id,
+        row.name ?? row.id,
         row.publicationState,
         row.serviceScope,
         row.reputationScore,
@@ -234,7 +236,7 @@ describe('disposable postgres listing fixture', () => {
         }))
       ).ids;
       assert.equal(firstIds.some((id) => secondIds.includes(id)), false);
-      assert.deepEqual(firstIds, ['b', 'a']);
+      assert.deepEqual(firstIds, ['a', 'b']);
       assert.deepEqual(
         FIXTURE.filter((row) => firstIds.includes(row.id))
           .slice()
@@ -256,17 +258,17 @@ describe('disposable postgres listing fixture', () => {
           return left.id < right.id ? -1 : left.id > right.id ? 1 : 0;
         })
         .map((row) => row.id);
-      assert.notDeepEqual(nullsLast, ['b', 'a', 'm', 'z']);
+      assert.notDeepEqual(nullsLast, ['a', 'b', 'm', 'z']);
       assert.deepEqual(
         pageReputationListing(FIXTURE, 0, 10).ids,
-        ['b', 'a', 'm', 'z']
+        ['a', 'b', 'm', 'z']
       );
 
       const shuffled = [...FIXTURE].reverse();
       const hydrated = hydrateListingPage(pageReputationListing(FIXTURE, 0, 10).ids, shuffled);
       assert.deepEqual(
         hydrated.map((row) => row.id),
-        ['b', 'a', 'm', 'z']
+        ['a', 'b', 'm', 'z']
       );
       assert.equal(new Set(hydrated.map((row) => row.id)).size, hydrated.length);
 

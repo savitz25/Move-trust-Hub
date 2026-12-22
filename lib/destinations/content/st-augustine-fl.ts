@@ -115,7 +115,7 @@ export const stAugustineFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the St. Augustine corridor',
       paragraphs: [
-        'St. Johns County is the primary jurisdiction for St. Augustine, Ponte Vedra, Nocatee, and World Golf Village, with Flagler County to the south serving Palm Coast and Marineland spillover for families comparing both sides of the northeast Florida coast. Our St. Johns County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle protocols and beach-condo elevator rules.',
+        'St. Johns County is the primary jurisdiction for St. Augustine, Ponte Vedra, Nocatee, and World Golf Village, with Flagler County to the south serving Palm Coast and Marineland spillover for families comparing both sides of the northeast Florida coast. Our St. Johns County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle protocols and beach-condo elevator rules.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Georgia, and Midwest into northeast Florida. Pair a reputable interstate linehaul carrier with a St. Johns County local crew for final-mile shuttle service when your historic-district address or gated community requires it.',
       ],
     },
@@ -216,7 +216,7 @@ export const stAugustineFlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

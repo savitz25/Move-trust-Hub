@@ -118,7 +118,7 @@ export const mandevilleLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Mandeville corridor',
       paragraphs: [
-        'St. Tammany Parish is the primary jurisdiction for Mandeville city (ZIP 70448) and Slidell. Our St. Tammany Parish directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with lakefront shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'St. Tammany Parish is the primary jurisdiction for Mandeville city (ZIP 70448) and Slidell. Our St. Tammany Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with lakefront shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Mandeville Northshore corridor. Pair a reputable interstate linehaul carrier with a St. Tammany local crew for final-mile shuttle service when your lakefront property, gated community, or Causeway traffic window requires it. Households still weighing Louisiana corridors should cross-link to our Slidell guide for peaceful nature-community living, our Metairie guide for #1-ranked Jefferson Parish value, our Kenner guide for airport-accessible affordability, our Lafayette guide for Cajun Country cultural capital, our Baton Rouge guide for capital-region employment, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70448.',
         'Affluent waterfront living, top St. Tammany school reputation, and low-crime suburban prestige shape neighborhood preferences across Mandeville. Families often target Lakeshore and Beau Clair for school access and lake recreation. Healthcare and professional executives gravitate toward Old Mandeville and Causeway corridor inventory for commute flexibility. Outdoor enthusiasts frequently choose Tammany Trace-adjacent homes with bike-path connectivity. Wherever you land in Mandeville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const mandevilleLaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const bristolRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bristol corridor',
       paragraphs: [
-        'Bristol County is the primary jurisdiction for Bristol town (ZIP 02809), Barrington, and Warren. Our Bristol County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown harbor deliveries, Hope Street village accessorial protocols, and Mount Hope corridor staging.',
+        'Bristol County is the primary jurisdiction for Bristol town (ZIP 02809), Barrington, and Warren. Our Bristol County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown harbor deliveries, Hope Street village accessorial protocols, and Mount Hope corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Bristol Bristol County corridor. Pair a reputable interstate linehaul carrier with a Bristol County local crew for final-mile shuttle service when your harbor property, village street, or narrow waterfront block requires it. Households still weighing Rhode Island corridors should cross-link to our Barrington guide for East Bay prestige comparison, our Newport guide for Gilded Age resort living, our East Greenwich guide for upscale Main Street character, our Providence guide for cultural capital access, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02809.',
         'Roger Williams University hiring, downtown harbor revitalization, and New York-New Jersey coastal-suburban inbound demand shape neighborhood preferences across Bristol. University faculty often target campus-area neighborhoods for employment proximity. Harbor-focused buyers gravitate toward downtown waterfront inventory. Families frequently choose Hope Street and Mount Hope corridors for village character and bay access. Wherever you land in Bristol, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const bristolRiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

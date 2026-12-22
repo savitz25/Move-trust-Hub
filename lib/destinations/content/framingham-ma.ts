@@ -118,7 +118,7 @@ export const framinghamMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Framingham corridor',
       paragraphs: [
-        'Middlesex County is the primary jurisdiction for Framingham city (ZIP 01702), Natick, Ashland, and the greater MetroWest corridor. Our Middlesex County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown loft deliveries, triple-decker accessorial protocols, and commuter-rail corridor shuttle staging.',
+        'Middlesex County is the primary jurisdiction for Framingham city (ZIP 01702), Natick, Ashland, and the greater MetroWest corridor. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown loft deliveries, triple-decker accessorial protocols, and commuter-rail corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the I-90 MetroWest corridor. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your downtown loft, triple-decker, or suburban cul-de-sac requires it. Households still weighing MetroWest corridors should cross-link to our Worcester guide for Central Massachusetts affordability, our Waltham guide for Route 128 employment, our Newton guide for Garden City schools, our Lexington guide for historic-town academics, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 01702.',
         'Route 9 employment hiring, commuter-rail Boston access demand, and New York-New Jersey spillover volume shape neighborhood preferences across Framingham. Life-sciences professionals often target Route 9 corridor neighborhoods. Commuter-rail households frequently choose downtown and Saxonville for station proximity. New York and New Jersey spillover buyers gravitate toward Nobscot triple-decker inventory at accessible price points. Families prioritizing suburban parcels target northern Framingham inventory. Wherever you land in Framingham, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const framinghamMaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

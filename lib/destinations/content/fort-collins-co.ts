@@ -115,7 +115,7 @@ export const fortCollinsCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across northern Colorado',
       paragraphs: [
-        'Larimer County is the primary jurisdiction for Fort Collins city (ZIP 80521), Loveland, Timnath, Wellington spillover, and the full northern Front Range urban and suburban footprint. Our Larimer County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town historic-district deliveries, foothill long carries, and university-area scheduling.',
+        'Larimer County is the primary jurisdiction for Fort Collins city (ZIP 80521), Loveland, Timnath, Wellington spillover, and the full northern Front Range urban and suburban footprint. Our Larimer County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town historic-district deliveries, foothill long carries, and university-area scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-25 lanes from California, Texas, Florida, and New York into the Fort Collins corridor. Pair a reputable interstate linehaul carrier with a Larimer County local crew for final-mile shuttle service when your Old Town street, Horsetooth driveway, or HOA-gated subdivision requires it.',
         'Households still weighing northern Front Range options should cross-link to our Boulder guide for Flatirons tech premiums, our Longmont guide for Boulder-adjacent affordability, and our Denver guide for urban employment diversity 65 miles south on I-25. Colorado\'s statewide hub at /moving-to/colorado offers side-by-side comparison before you commit to ZIP 80521.',
       ],
@@ -235,7 +235,7 @@ export const fortCollinsCoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

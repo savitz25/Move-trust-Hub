@@ -91,6 +91,18 @@ test('search mode does not use reputation to break identity ties', () => {
   assert.equal(result[0]?.id, 'a-low');
 });
 
+test('default and legacy reputation sorts are name order, not score order', () => {
+  const high = company({ id: 'z', slug: 'z', name: 'Zebra Van Lines', reputationScore: 99 });
+  const low = company({ id: 'a', slug: 'a', name: 'Alpha Van Lines', reputationScore: 1 });
+  for (const sort of [undefined, 'reputation' as const, 'name' as const]) {
+    const result = filterCompanies([high, low], sort ? { sort } : {});
+    assert.deepEqual(
+      result.map((row) => row.id),
+      ['a', 'z']
+    );
+  }
+});
+
 test('complaint sort does not treat missing shipment volume as a perfect record', () => {
   const known = company({
     id: 'known',

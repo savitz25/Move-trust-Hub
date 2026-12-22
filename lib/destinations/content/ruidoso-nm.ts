@@ -118,7 +118,7 @@ export const ruidosoNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ruidoso corridor',
       paragraphs: [
-        'Lincoln County is the primary jurisdiction for Ruidoso city (ZIP 88345), Alto, and Capitan corridor addresses. Our Lincoln County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain-grade cabin deliveries, canyon long carries, and cross-state retirement closing coordination from Texas and Arizona origins.',
+        'Lincoln County is the primary jurisdiction for Ruidoso city (ZIP 88345), Alto, and Capitan corridor addresses. Our Lincoln County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain-grade cabin deliveries, canyon long carries, and cross-state retirement closing coordination from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Ruidoso Sierra Blanca corridor. Pair a reputable interstate linehaul carrier with a Lincoln County local crew for final-mile shuttle service when your property, canyon driveway, or winter-road window requires it. Households still weighing New Mexico corridors should cross-link to our Alamogordo guide for White Sands military-family desert living, our Taos guide for artistic mountain-town character, our Las Cruces guide for southern college-town affordability, our Rio Rancho guide for Intel corridor growth, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 88345.',
         'Cabin-style retirement living, Ski Apache recreation, and Lincoln National Forest access shape neighborhood preferences across Ruidoso. Retirees often target Alto Lakes and Upper Canyon for mountain views and recreation proximity. Second-home buyers gravitate toward midtown Ruidoso for walkable entertainment and easier final-mile logistics. Outdoor enthusiasts frequently choose Capitan and forest-edge parcels with trailhead access. Wherever you land in Lincoln County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const ruidosoNmContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

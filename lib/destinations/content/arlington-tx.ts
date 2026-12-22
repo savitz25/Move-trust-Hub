@@ -116,7 +116,7 @@ export const arlingtonTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Arlington metro',
       paragraphs: [
-        'Tarrant County is the primary jurisdiction for Arlington, the entertainment district, south and north Arlington, and central DFW\'s suburban footprint. Dallas County to the east serves Irving and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Tarrant County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with entertainment-district scheduling and suburban new-build deliveries.',
+        'Tarrant County is the primary jurisdiction for Arlington, the entertainment district, south and north Arlington, and central DFW\'s suburban footprint. Dallas County to the east serves Irving and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Tarrant County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with entertainment-district scheduling and suburban new-build deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, Louisiana, and Oklahoma into north Texas. Pair a reputable interstate linehaul carrier with a Tarrant County local crew for final-mile shuttle service when your new-build street, HOA-gated community, or entertainment-district property requires it. Cross-link to our Irving and Grand Prairie guides if you are still deciding between central Tarrant County alternatives.',
       ],
     },
@@ -235,7 +235,7 @@ export const arlingtonTxContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

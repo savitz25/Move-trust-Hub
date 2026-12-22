@@ -118,7 +118,7 @@ export const kennerLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Kenner corridor',
       paragraphs: [
-        'Jefferson Parish is the primary jurisdiction for Kenner city (ZIP 70062) and Metairie. Our Jefferson Parish directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with airport-corridor deliveries, elevated-home long carries, and cross-state closing coordination from Texas and Florida origins.',
+        'Jefferson Parish is the primary jurisdiction for Kenner city (ZIP 70062) and Metairie. Our Jefferson Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with airport-corridor deliveries, elevated-home long carries, and cross-state closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Kenner Greater New Orleans corridor. Pair a reputable interstate linehaul carrier with a Jefferson Parish local crew for final-mile shuttle service when your property, narrow street, or airport-week traffic requires it. Households still weighing Louisiana corridors should cross-link to our Metairie guide for #1-ranked statewide livability, our Slidell guide for peaceful Northshore nature, our Mandeville guide for affluent waterfront schools, our Lafayette guide for Cajun Country cultural capital, our Baton Rouge guide for capital-region employment, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70062.',
         'Airport access, affordable housing, and retirement-friendly character shape neighborhood preferences across Kenner. Downsizing households often target Chateau Estates and Laketown for established community feel and manageable maintenance. Hospitality and airport-adjacent workers gravitate toward Williams Boulevard corridor inventory for commute efficiency. Families seeking Jefferson Parish value without Metairie premiums frequently choose Kenner ranch homes with I-10 New Orleans access. Wherever you land in Kenner, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const kennerLaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

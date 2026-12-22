@@ -115,7 +115,7 @@ export const boulderCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across Boulder County',
       paragraphs: [
-        'Boulder County is the primary jurisdiction for Boulder city (ZIP 80302), Louisville, Lafayette, Superior, Nederland spillover, and the full Flatirons-foothills corridor. Our Boulder County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothill long carries, historic-district shuttle logistics, and downtown elevator deliveries.',
+        'Boulder County is the primary jurisdiction for Boulder city (ZIP 80302), Louisville, Lafayette, Superior, Nederland spillover, and the full Flatirons-foothills corridor. Our Boulder County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothill long carries, historic-district shuttle logistics, and downtown elevator deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate US-36 and I-25 approach lanes from California, New York, Texas, and Florida into the Boulder corridor. Pair a reputable interstate linehaul carrier with a Boulder County local crew for final-mile shuttle service when your Mapleton Hill street, foothill driveway, or Pearl Street condo requires it.',
         'Households still weighing northern Front Range options should cross-link to our Longmont guide for Boulder-adjacent affordability, our Fort Collins guide for college-town value, and our Denver guide for urban employment diversity 30 miles southeast on US-36. Colorado\'s statewide hub at /moving-to/colorado offers side-by-side comparison before you commit to ZIP 80302.',
       ],
@@ -230,7 +230,7 @@ export const boulderCoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

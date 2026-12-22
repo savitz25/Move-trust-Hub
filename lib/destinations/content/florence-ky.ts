@@ -118,7 +118,7 @@ export const florenceKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Florence corridor',
       paragraphs: [
-        'Boone County is the primary jurisdiction for Florence (ZIP 41042), Union, Burlington, and surrounding Northern Kentucky I-75 communities. Our Boone County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Mall Road corridor apartment protocols, Union spillover HOA move-day reservations, and Turfway cul-de-sac shuttle staging.',
+        'Boone County is the primary jurisdiction for Florence (ZIP 41042), Union, Burlington, and surrounding Northern Kentucky I-75 communities. Our Boone County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Mall Road corridor apartment protocols, Union spillover HOA move-day reservations, and Turfway cul-de-sac shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Boone County. Pair a reputable interstate linehaul carrier with a Boone County local crew for final-mile shuttle service when your Mall Road corridor apartment, Union spillover cul-de-sac, or Turfway subdivision requires it. Households still weighing Kentucky destinations should cross-link to our Covington guide for Ohio Riverfront historic charm comparison, our Louisville guide for metro cultural density, our Lexington guide for Bluegrass horse-country alternatives, our Cincinnati guide for Ohio-side suburb benchmarking, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 41042.',
         'CVG airport corridor hiring, I-75 logistics employment, and Cincinnati metro spillover shape neighborhood preferences across Florence. Distribution and airport-adjacent professionals often target Mall Road corridor and Union spillover inventory for employment proximity and new-build catchments. Ohio spillover buyers frequently choose Turfway and Union colonials for space at lower per-square-foot costs than Cincinnati suburbs. Families prioritizing HOA-gated new construction gravitate toward Union spillover while preserving Mall Road employment access. Wherever you land in Florence, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const florenceKyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

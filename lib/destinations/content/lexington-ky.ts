@@ -118,7 +118,7 @@ export const lexingtonKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lexington corridor',
       paragraphs: [
-        'Fayette County is the primary jurisdiction for Lexington (ZIP 40507), surrounding Bluegrass communities, and the Keeneland corridor. Our Fayette County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with horse-farm long-driveway protocols, Chevy Chase historic-district shuttle staging, and Hamburg HOA move-day reservations.',
+        'Fayette County is the primary jurisdiction for Lexington (ZIP 40507), surrounding Bluegrass communities, and the Keeneland corridor. Our Fayette County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with horse-farm long-driveway protocols, Chevy Chase historic-district shuttle staging, and Hamburg HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Ohio Valley and Upper South lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Fayette County. Pair a reputable interstate linehaul carrier with a Fayette County local crew for final-mile shuttle service when your Chevy Chase condo, Ashland historic home, Hamburg cul-de-sac, or Keeneland corridor estate requires it. Households still weighing Kentucky destinations should cross-link to our Georgetown guide for Toyota manufacturing stability and Scott County value, our Louisville guide for Highlands culture and UPS Worldport employment, our Richmond guide for EKU commuter pricing, our Bowling Green guide for WKU and Corvette plant growth, our Covington guide for Cincinnati riverfront alternatives, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40507.',
         'University employment, horse-farm lifestyle demand, and Ohio spillover volume shape neighborhood preferences across Lexington. UK and healthcare professionals often target Chevy Chase and Ashland for walkable amenities and historic character. Families prioritizing new-build inventory gravitate toward Hamburg while preserving Fayette County school access. Horse-country buyers frequently choose Keeneland corridor estates with deliberate long-driveway logistics planning. Illinois and California spillover households gravitate toward Ashland colonials for space at lower per-square-foot costs than coastal metros. Wherever you land in Lexington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const lexingtonKyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

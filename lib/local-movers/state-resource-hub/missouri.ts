@@ -492,7 +492,7 @@ export const missouriStateResourceHub: StateResourceHubPack = {
       "description": "Search licensed carriers nationwide — same tools used across Move Trust Hub."
     },
     {
-      "label": "How we score movers",
+      "label": "How we present evidence",
       "href": "/about/how-we-score-movers",
       "description": "Independent methodology — no lead fees, no paid placement for rankings."
     },
@@ -552,7 +552,7 @@ export const missouriStateResourceHub: StateResourceHubPack = {
         "href": "https://safer.fmcsa.dot.gov/"
       },
       {
-        "label": "How we score movers",
+        "label": "How we present evidence",
         "href": "/about/how-we-score-movers"
       }
     ]

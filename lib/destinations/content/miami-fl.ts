@@ -119,7 +119,7 @@ export const miamiFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Miami metro',
       paragraphs: [
-        'Miami-Dade County is the primary jurisdiction for Miami, Miami Beach, Coral Gables, Hialeah, and Kendall. Broward County to the north serves Fort Lauderdale, Hollywood, and Pompano Beach for families comparing both sides of the metro. Our Miami-Dade County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise and international move protocols.',
+        'Miami-Dade County is the primary jurisdiction for Miami, Miami Beach, Coral Gables, Hialeah, and Kendall. Broward County to the north serves Fort Lauderdale, Hollywood, and Pompano Beach for families comparing both sides of the metro. Our Miami-Dade County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise and international move protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Midwest, and West Coast into South Florida. Pair a reputable interstate linehaul carrier with a Miami-Dade local crew for final-mile shuttle service when your building requires it.',
       ],
     },

@@ -118,7 +118,7 @@ export const martinsburgWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Martinsburg corridor',
       paragraphs: [
-        'Berkeley County is the primary jurisdiction for Martinsburg (ZIP 25401), Inwood, Hedgesville, Gerrardstown, and the greater Eastern Panhandle I-81 corridor. Our Berkeley County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-81 corridor deliveries, new-subdivision protocols, and rural Panhandle shuttle staging.',
+        'Berkeley County is the primary jurisdiction for Martinsburg (ZIP 25401), Inwood, Hedgesville, Gerrardstown, and the greater Eastern Panhandle I-81 corridor. Our Berkeley County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-81 corridor deliveries, new-subdivision protocols, and rural Panhandle shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Maryland, Virginia, Pennsylvania, and New York into the I-81 Eastern Panhandle corridor. Pair a reputable interstate linehaul carrier with a Berkeley County local crew for final-mile shuttle service when your subdivision, downtown property, or rural acreage requires it. Households still weighing Panhandle corridors should cross-link to our Charles Town & Ranson guide for Jefferson County comparison, our Shepherdstown guide for historic-town alternatives, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25401.',
         'Martinsburg\'s Valley Health campus, expanding retail along US-11, and Berkeley County\'s position as the Eastern Panhandle\'s commercial hub shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. DC commuters frequently choose Inwood and I-81 frontage subdivisions for beltway access. Remote workers cluster in new-build communities with fiber-ready infrastructure. Wherever you land in Berkeley County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const martinsburgWvContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

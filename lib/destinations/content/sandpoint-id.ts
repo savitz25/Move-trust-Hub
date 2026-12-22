@@ -28,7 +28,7 @@ export const sandpointIdContent: CityHubContent = {
     'Sandpoint continues to attract outdoor enthusiasts, remote workers, and retirees seeking small-town Panhandle charm on Lake Pend Oreille with Schweitzer Mountain ski access, boating, and hiking at their doorstep. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bonner and Boundary counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Sandpoint and the surrounding Bonner County corridor rank among the most distinctive inbound lifestyle markets in northern Idaho for 2026. Whether you are relocating from California, Washington, Oregon, or Montana, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Sandpoint, Ponderay, Dover, Priest River, and lakefront communities across Bonner and Boundary counties. Interstate shipments into the northern Panhandle often involve mountain terrain shuttle trucks, seasonal ski-resort traffic, and winter pass delays on US-95 and I-90 — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -175,7 +175,7 @@ export const sandpointIdContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with dozens of open complaints. Our carrier handled the Schweitzer-area long carry without a single damage claim.',
+        'FMCSA complaint records helped us avoid a broker with dozens of open complaints. Our carrier handled the Schweitzer-area long carry without a single damage claim.',
       name: 'Michelle R.',
       detail: 'Moved from Washington to Ponderay · Spring 2026',
     },
@@ -220,7 +220,7 @@ export const sandpointIdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

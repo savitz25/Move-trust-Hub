@@ -58,8 +58,8 @@ export function localRelevanceScore(mover: LocalMover, county: LocalCounty): num
 }
 
 /**
- * Quality / reputation score from existing listing signals.
- * Deterministic — same inputs always yield the same score.
+ * Internal listing signal used by older callers. Public county order does not use it.
+ * Deterministic — same inputs always yield the same number. Not a consumer score.
  */
 export function moverQualityScore(mover: LocalMover): number {
   let score = 0;
@@ -82,10 +82,10 @@ export function moverQualityScore(mover: LocalMover): number {
 }
 
 /**
- * Deterministic county mover ranking:
- * 1. Local relevance (true local / in-county HQ first)
- * 2. Quality / reputation
- * 3. Name, then id (stable ties)
+ * Deterministic county mover order:
+ * 1. Local relevance (in-county HQ and local scope first)
+ * 2. Name, then id
+ * Quality and reputation are not sort keys.
  */
 export function rankCountyMovers(
   movers: LocalMover[],
@@ -95,9 +95,6 @@ export function rankCountyMovers(
     const localDiff =
       localRelevanceScore(b, county) - localRelevanceScore(a, county);
     if (localDiff !== 0) return localDiff;
-
-    const qualityDiff = moverQualityScore(b) - moverQualityScore(a);
-    if (qualityDiff !== 0) return qualityDiff;
 
     const nameDiff = a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
     if (nameDiff !== 0) return nameDiff;

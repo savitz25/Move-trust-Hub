@@ -118,7 +118,7 @@ export const colchesterVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Colchester corridor',
       paragraphs: [
-        'Chittenden County is the primary jurisdiction for Colchester town (ZIP 05446), South Burlington, Burlington, Essex, and Williston. Our Chittenden County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront shuttle deliveries, village accessorial protocols, and Malletts Bay staging.',
+        'Chittenden County is the primary jurisdiction for Colchester town (ZIP 05446), South Burlington, Burlington, Essex, and Williston. Our Chittenden County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront shuttle deliveries, village accessorial protocols, and Malletts Bay staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Champlain Valley corridor. Pair a reputable interstate linehaul carrier with a Chittenden County local crew for final-mile shuttle service when your lakefront property, village home, or narrow lakeshore street requires it. Households still weighing Vermont corridors should cross-link to our South Burlington guide for suburban school comparison, our Burlington guide for college-town living, our Essex guide for family-friendly village corridors, our Williston guide for upscale school districts, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05446.',
         'Lake Champlain recreation demand, remote-work lifestyle appeal, and Massachusetts-New York suburban spillover shape neighborhood preferences across Colchester. Outdoor lifestyle buyers often target Malletts Bay and West Lakeshore Drive for waterfront access. Families frequently choose Colchester Center and Fort Ethan Allen corridors for good-value inventory. Commuters gravitate toward I-89-adjacent properties for Burlington employment access. Wherever you land in Colchester, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const colchesterVtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

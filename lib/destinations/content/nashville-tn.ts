@@ -120,7 +120,7 @@ export const nashvilleTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Nashville metro',
       paragraphs: [
-        'Davidson County is the primary jurisdiction for Nashville, East Nashville, Green Hills, Bellevue, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the south serves Franklin, Brentwood, and Nolensville spillover for families prioritizing top-rated schools and gated estates. Rutherford County to the southeast covers Murfreesboro and the I-24 suburban growth corridor for households comparing Nashville proper against more affordable suburban inventory. Our Davidson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and historic-district deliveries.',
+        'Davidson County is the primary jurisdiction for Nashville, East Nashville, Green Hills, Bellevue, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the south serves Franklin, Brentwood, and Nolensville spillover for families prioritizing top-rated schools and gated estates. Rutherford County to the southeast covers Murfreesboro and the I-24 suburban growth corridor for households comparing Nashville proper against more affordable suburban inventory. Our Davidson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and historic-district deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, New York, and Florida into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Davidson County local crew for final-mile shuttle service when your East Nashville street, gated community, or downtown loft requires it. Cross-link to our Murfreesboro and Franklin guides if you are still deciding between urban Nashville and suburban alternatives.',
       ],
     },
@@ -275,7 +275,7 @@ export const nashvilleTnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

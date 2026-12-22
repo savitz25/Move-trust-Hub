@@ -118,7 +118,7 @@ export const edenPrairieMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Eden Prairie corporate corridor',
       paragraphs: [
-        'Hennepin County is the primary jurisdiction for Eden Prairie (ZIP 55344), Plymouth, Maple Grove, Wayzata, Edina, and surrounding Twin Cities west-metro communities. Our Hennepin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Purgatory Creek shuttle staging, Flying Cloud corridor deliveries, and Eden Prairie Center tower protocols.',
+        'Hennepin County is the primary jurisdiction for Eden Prairie (ZIP 55344), Plymouth, Maple Grove, Wayzata, Edina, and surrounding Twin Cities west-metro communities. Our Hennepin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Purgatory Creek shuttle staging, Flying Cloud corridor deliveries, and Eden Prairie Center tower protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Hennepin County. Pair a reputable interstate linehaul carrier with a Hennepin County local crew for final-mile shuttle service when your Purgatory Creek cul-de-sac, Flying Cloud corridor estate, or Eden Prairie Center high-rise requires it. Households still weighing Minnesota destinations should cross-link to our Plymouth guide for Medicine Lake balanced-suburb comparison, our Maple Grove guide for Arbor Lakes family-corridor comparison, our Wayzata guide for Lake Minnetonka luxury inventory, our Edina guide for Galleria inner-ring prestige, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55344.',
         'Corporate transfer volume, Fortune 500 campus adjacency, and Texas-California executive inbound shape neighborhood preferences across Eden Prairie. Twin Cities professionals often target Purgatory Creek and Eden Prairie Center for trail access and retail walkability. Aviation-adjacent executives gravitate toward Flying Cloud corridor townhomes. Illinois and New York spillover buyers frequently choose established Eden Prairie colonials for lower carrying costs than comparable suburban inventory in their origin metros. California and Texas transferees gravitate toward Eden Prairie Center condos for corporate-campus proximity. Wherever you land in Eden Prairie, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const edenPrairieMnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

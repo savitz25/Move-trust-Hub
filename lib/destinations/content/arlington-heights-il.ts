@@ -118,7 +118,7 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Arlington Heights corridor',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Arlington Heights city (ZIP 60004), Palatine, and Mount Prospect. Our Cook County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Metra corridor shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
+        'Cook County is the primary jurisdiction for Arlington Heights city (ZIP 60004), Palatine, and Mount Prospect. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Metra corridor shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Arlington Heights Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your downtown walk-up, narrow street, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Buffalo Grove guide for #1 Illinois ranking comparison, our Naperville guide for nationally ranked riverwalk living, our Palatine guide for balanced green-space suburbs, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60004.',
         'Walkable downtown vitality, Metra commuter access, and northwest Cook County employment shape neighborhood preferences across Arlington Heights. Professionals often target downtown Metra corridor inventory for train-to-Chicago commute efficiency. Families frequently choose north neighborhood blocks for school reputation and established suburban character. South subdivision buyers gravitate toward newer inventory with expressway proximity. Wherever you land in Arlington Heights, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -244,7 +244,7 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

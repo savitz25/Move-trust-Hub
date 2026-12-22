@@ -118,7 +118,7 @@ export const landerWyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lander corridor',
       paragraphs: [
-        'Fremont County is the primary jurisdiction for Lander (ZIP 82520), Riverton, and surrounding Wind River country communities. Our Fremont County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Sinks Canyon hillside shuttle deliveries, Main Street Lander narrow-street protocols, and City Park tree-canopy accessorial requirements.',
+        'Fremont County is the primary jurisdiction for Lander (ZIP 82520), Riverton, and surrounding Wind River country communities. Our Fremont County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Sinks Canyon hillside shuttle deliveries, Main Street Lander narrow-street protocols, and City Park tree-canopy accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Colorado, Utah, Montana, and Idaho into the Lander Fremont corridor. Pair a reputable interstate linehaul carrier with a Fremont County local crew for final-mile shuttle service when your Sinks Canyon hillside home, Main Street walk-up, or City Park cul-de-sac requires it. Households still weighing Wyoming destinations should cross-link to our Cody guide for Yellowstone gateway comparison, our Buffalo guide for Old West Bighorn value play, our Jackson guide for Jackson Hole alpine premium inventory, our Sheridan guide for refined Bighorn foothills culture, our Casper guide for practical central-basin affordability, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82520.',
         'Wind River outdoor culture, Fremont County school-boundary demand, and Colorado-Utah lifestyle spillover shape neighborhood preferences across Lander. Outdoor professionals often target Sinks Canyon adjacency and City Park for trail-access proximity and deliberate recreation alignment. Families prioritizing Main Street Lander walkability gravitate toward downtown corridors while preserving Fremont County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose City Park corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Fremont premiums versus rural Wyoming alternatives. Wherever you land in Lander, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const landerWyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

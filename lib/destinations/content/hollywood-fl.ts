@@ -115,7 +115,7 @@ export const hollywoodFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Hollywood corridor',
       paragraphs: [
-        'Broward County is the primary jurisdiction for Hollywood, Fort Lauderdale, and Pompano Beach. Miami-Dade County to the south serves Miami and Hallandale Beach spillover. Our Broward County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with Broadwalk and beach-condo protocols.',
+        'Broward County is the primary jurisdiction for Hollywood, Fort Lauderdale, and Pompano Beach. Miami-Dade County to the south serves Miami and Hallandale Beach spillover. Our Broward County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with Broadwalk and beach-condo protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. A Broward County local crew can handle final-mile shuttle service when your building or street restricts full-size trailer access.',
       ],
     },

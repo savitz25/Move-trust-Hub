@@ -118,7 +118,7 @@ export const lebanonNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lebanon corridor',
       paragraphs: [
-        'Grafton County is the primary jurisdiction for Lebanon city (ZIP 03766), Hanover, and surrounding Upper Valley communities. Our Grafton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown corridor deliveries, West Lebanon suburban shuttle accessorial protocols, and winter driveway staging.',
+        'Grafton County is the primary jurisdiction for Lebanon city (ZIP 03766), Hanover, and surrounding Upper Valley communities. Our Grafton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown corridor deliveries, West Lebanon suburban shuttle accessorial protocols, and winter driveway staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Lebanon and Upper Valley corridor. Pair a reputable interstate linehaul carrier with a Grafton County local crew for final-mile shuttle service when your condo, suburban home, or narrow lake-area driveway requires it. Households still weighing New Hampshire corridors should cross-link to our Hanover guide for Dartmouth Ivy League academic-town comparison, our Dover guide for Seacoast riverside living, our Amherst guide for Hillsborough County school-district prestige, our Merrimack guide for Nashua–Manchester corridor suburbs, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03766.',
         'DHMC employment, Upper Valley tech growth, and Massachusetts-New York healthcare spillover shape neighborhood preferences across Lebanon. Medical professionals often target downtown and West Lebanon for hospital proximity. Tech-sector workers frequently choose West Lebanon suburban inventory with Route 120 corridor access. Families gravitate toward Mascoma Lake and school-district inventory with scenic Upper Valley character. Remote workers from California and Connecticut appreciate tax-advantaged carrying costs with genuine four-season recreation access. Wherever you land in Lebanon, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const lebanonNhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

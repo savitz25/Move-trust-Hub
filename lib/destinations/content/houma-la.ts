@@ -118,7 +118,7 @@ export const houmaLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Houma corridor',
       paragraphs: [
-        'Terrebonne Parish is the primary jurisdiction for Houma (ZIP 70360), Bayou Cane, Gray, Bourg, and surrounding bayou communities. Our Terrebonne Parish directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with elevated-home shuttle deliveries, bayou-road accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'Terrebonne Parish is the primary jurisdiction for Houma (ZIP 70360), Bayou Cane, Gray, Bourg, and surrounding bayou communities. Our Terrebonne Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with elevated-home shuttle deliveries, bayou-road accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Houma US-90 corridor. Pair a reputable interstate linehaul carrier with a Terrebonne Parish local crew for final-mile shuttle service when your elevated bayou home, narrow parish road, or downtown Houma block requires it. Households still weighing Louisiana corridors should cross-link to our Lafayette guide for Cajun Country comparison, our Lake Charles guide for energy-boom employment, our Baton Rouge guide for capital-region jobs, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70360.',
         'Offshore energy employment, seafood-industry heritage, and bayou-country affordability shape neighborhood preferences across Houma. Families often target Bayou Cane and Gray for Terrebonne Parish school access and suburban curb convenience. Energy-sector professionals gravitate toward Houma and Gray for offshore-support corridor proximity. Households prioritizing authentic Louisiana character frequently choose Bourg and east-parish bayou communities. Wherever you land in Houma, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const houmaLaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

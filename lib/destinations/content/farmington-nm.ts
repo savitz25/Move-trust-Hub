@@ -118,7 +118,7 @@ export const farmingtonNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Farmington corridor',
       paragraphs: [
-        'San Juan County is the primary jurisdiction for Farmington city (ZIP 87401), Aztec, Bloomfield, and surrounding Four Corners communities. Our San Juan County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage long carries, US-550 corridor shuttle deliveries, and cross-state corporate closing coordination from Colorado and Texas origins.',
+        'San Juan County is the primary jurisdiction for Farmington city (ZIP 87401), Aztec, Bloomfield, and surrounding Four Corners communities. Our San Juan County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage long carries, US-550 corridor shuttle deliveries, and cross-state corporate closing coordination from Colorado and Texas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Farmington Four Corners corridor. Pair a reputable interstate linehaul carrier with a San Juan County local crew for final-mile shuttle service when your property, unpaved driveway, or winter-weather traffic window requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Rio Rancho guide for #1-ranked master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Las Cruces guide for southern college-town affordability, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87401.',
         'Outdoor recreation access, energy-sector employment, and Four Corners affordability shape neighborhood preferences across Farmington. Families often target Country Club and East Main corridors for school access and established community character. Energy-sector professionals gravitate toward employment-center-adjacent blocks for commute flexibility. Outdoor enthusiasts frequently choose west-side acreage and Navajo Lake-adjacent inventory with rafting, hiking, and wilderness access a short drive away. Wherever you land in Farmington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const farmingtonNmContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

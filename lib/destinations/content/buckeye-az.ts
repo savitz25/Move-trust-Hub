@@ -28,7 +28,7 @@ export const buckeyeAzContent: CityHubContent = {
     'Buckeye ranks among Arizona\'s fastest-growing inbound destinations in 2026 — drawing California, Illinois, Washington, and Texas households to master-planned communities, massive new housing inventory, and West Valley affordability minutes from Phoenix employment. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County\'s western corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Buckeye and the greater West Valley remain one of the highest-intent Sunbelt relocation markets for 2026. Whether you are exiting Southern California for a Verrado or Tartesso new build, transferring from Chicago into a Sun City Festival retirement community, or relocating from Seattle for remote-work flexibility with lower housing costs, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Buckeye, Verrado, Sundance, Tartesso, and surrounding Maricopa County West Valley communities, with corridor context for Goodyear, Surprise, and Avondale commuters. Interstate shipments into Buckeye\'s hyper-growth subdivisions often involve unfinished street grids, 53-foot trailer restrictions, summer heat loading windows, and HOA move-day scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -180,7 +180,7 @@ export const buckeyeAzContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Illinois-to-Buckeye move into Sun City Festival.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Illinois-to-Buckeye move into Sun City Festival.',
       name: 'Robert & Linda H.',
       detail: 'Moved from Chicago to Buckeye · Spring 2026',
     },
@@ -230,7 +230,7 @@ export const buckeyeAzContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

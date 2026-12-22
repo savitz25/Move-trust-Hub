@@ -118,7 +118,7 @@ export const frederickMdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Frederick corridor',
       paragraphs: [
-        'Frederick County is the primary jurisdiction for Frederick (ZIP 21701), Carroll Creek, Baker Park, Urbana, Braddock Heights, and the Catoctin Mountain corridor. Our Frederick County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Carroll Creek historic-district shuttle staging, Urbana HOA move-day reservations, and Braddock Heights hillside long carries.',
+        'Frederick County is the primary jurisdiction for Frederick (ZIP 21701), Carroll Creek, Baker Park, Urbana, Braddock Heights, and the Catoctin Mountain corridor. Our Frederick County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Carroll Creek historic-district shuttle staging, Urbana HOA move-day reservations, and Braddock Heights hillside long carries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover into Frederick County. Pair a reputable interstate linehaul carrier with a Frederick County local crew for final-mile shuttle service when your Carroll Creek loft, Baker Park historic home, Urbana cul-de-sac, or Braddock Heights ridge estate requires it. Households still weighing Maryland destinations should cross-link to our Annapolis guide for Naval Academy waterfront culture, our Baltimore guide for Fells Point urban value, our Easton guide for Eastern Shore arts pace, our Bethesda guide for NIH corridor employment, our Columbia guide for Howard County school benchmarks, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21701.',
         'Biotech employment, mountain-town lifestyle demand, and Virginia spillover volume shape neighborhood preferences across Frederick. Federal contractors and remote workers often target Carroll Creek and Baker Park for walkable amenities and historic character. Families prioritizing new-build inventory gravitate toward Urbana while preserving Frederick County school access. Ridge-top buyers frequently choose Braddock Heights with deliberate hillside logistics planning. Pennsylvania and California spillover households gravitate toward Baker Park colonials for space at lower per-square-foot costs than coastal metros. Wherever you land in Frederick, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const frederickMdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

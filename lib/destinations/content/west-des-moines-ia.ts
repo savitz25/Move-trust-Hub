@@ -118,7 +118,7 @@ export const westDesMoinesIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the West Des Moines corridor',
       paragraphs: [
-        'Polk County is the primary jurisdiction for West Des Moines (ZIP 50266), Des Moines, Ankeny, and surrounding metro communities. Our Polk County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Jordan Creek tower protocols, Valley West shuttle staging, and Ashawa gated-community accessorials.',
+        'Polk County is the primary jurisdiction for West Des Moines (ZIP 50266), Des Moines, Ankeny, and surrounding metro communities. Our Polk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Jordan Creek tower protocols, Valley West shuttle staging, and Ashawa gated-community accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Jordan Creek tower, Valley West cul-de-sac, or Ashawa estate requires it. Households still weighing Iowa destinations should cross-link to our Ankeny guide for nationally ranked school-suburb comparison, our Des Moines guide for capital-city riverwalk culture, our Waukee guide for Dallas County trail growth, our Iowa City guide for university-town alternatives, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50266.',
         'Corporate transfer volume, Jordan Creek employment density, and Illinois spillover buying shape neighborhood preferences across West Des Moines. Finance and insurance professionals often target Jordan Creek for walkable tower living near corporate campuses. Families prioritizing schools gravitate toward Valley West and Clive-border inventory. Texas and California transfer households frequently choose Ashawa and western Polk County estates for space at Midwest price points. Wherever you land in West Des Moines, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const westDesMoinesIaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

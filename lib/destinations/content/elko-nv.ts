@@ -118,7 +118,7 @@ export const elkoNvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Elko corridor',
       paragraphs: [
-        'Elko County is the primary jurisdiction for Elko (ZIP 89801) and surrounding northeastern Nevada communities. Our Elko County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with ranch-country long carries, mining-transfer closing-date coordination, and downtown Elko neighborhood delivery protocols.',
+        'Elko County is the primary jurisdiction for Elko (ZIP 89801) and surrounding northeastern Nevada communities. Our Elko County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with ranch-country long carries, mining-transfer closing-date coordination, and downtown Elko neighborhood delivery protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-80 lanes from California, Utah, and Texas into the Elko northeastern Nevada corridor. Pair a reputable interstate linehaul carrier with an Elko County local crew for final-mile shuttle service when your ranch-country acreage, mining-transfer home, or rural driveway requires it. Households still weighing Nevada destinations should cross-link to our Reno guide for Biggest Little City tech-hub comparison, our Carson City guide for Eagle Valley capital stability, our Mesquite guide for Clark County retirement corridors, our Henderson guide for Las Vegas metro family inventory, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89801.',
         'Gold-mining employment demand, Utah border-state spillover, and ranch-country lifestyle preferences shape neighborhood choices across Elko. Mining professionals often target downtown Elko and mining-transfer subdivisions for employment-aligned closing dates and I-80 corridor access. Ranch-country households gravitate toward acreage parcels with Jarbidge wilderness recreation proximity. California, Texas, Utah, New York, and Florida remote workers frequently choose Elko subdivisions for rural inventory at lower carrying costs than coastal metros — at genuine Northeastern Nevada affordability versus Reno or Las Vegas alternatives. Wherever you land in Elko, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const elkoNvContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

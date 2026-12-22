@@ -177,7 +177,7 @@ export default function BillOfLadingShipperRightsPage() {
                 MoveTrustHub.com
               </Link>{' '}
               remains an independent directory that helps you research and compare FMCSA-licensed
-              movers using verified data, reputation scores, and side-by-side tools—no paid
+              movers using public records and side-by-side tools—no proprietary score, no paid
               placements or affiliations.
             </p>
           </div>

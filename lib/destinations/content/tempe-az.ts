@@ -115,7 +115,7 @@ export const tempeAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Tempe corridor',
       paragraphs: [
-        'Tempe sits within Maricopa County, bordered by Phoenix to the west and north, Scottsdale to the northeast, Mesa to the east, and Chandler to the southeast. Our Maricopa County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the apartment and downtown logistics common in Tempe\'s urban core.',
+        'Tempe sits within Maricopa County, bordered by Phoenix to the west and north, Scottsdale to the northeast, Mesa to the east, and Chandler to the southeast. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the apartment and downtown logistics common in Tempe\'s urban core.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Tempe against Phoenix for major-metro downtown scale, Scottsdale for luxury golf-community deliveries, and Chandler or Gilbert for East Valley family suburban demand — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your downtown apartment, HOA-governed subdivision, or campus-adjacent complex requires final-mile coordination.',
       ],
     },
@@ -186,7 +186,7 @@ export const tempeAzContent: CityHubContent = {
     },
     {
       quote:
-        'We compared three FMCSA-verified carriers on identical inventory for our California-to-Tempe move. The one with the best reputation score included apartment elevator reservation coordination — saved us a $350 rescheduling fee.',
+        'We compared three FMCSA-verified carriers on identical inventory for our California-to-Tempe move. The one with the carrier whose FMCSA record we checked included apartment elevator reservation coordination — saved us a $350 rescheduling fee.',
       name: 'Priya N.',
       detail: 'Moved from San Jose to South Tempe · June 2026',
     },
@@ -236,7 +236,7 @@ export const tempeAzContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

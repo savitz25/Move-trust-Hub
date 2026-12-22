@@ -29,7 +29,7 @@ export const stocktonCaContent: CityHubContent = {
     'Stockton sits at the crossroads of California\'s inland waterways and logistics economy — a San Joaquin County hub where Port of Stockton freight corridors, Delta boating lifestyle, and Bay Area spillover affordability converge for households priced out of Oakland, San Francisco, and San Jose. Manteca, Tracy, and Lodi suburbs capture commuters who want Central Valley housing costs with reasonable drives to Silicon Valley and East Bay employers. Our independent directory lets you compare FMCSA-licensed interstate and intrastate movers serving San Joaquin County and the greater Delta corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Stockton and its Manteca–Tracy suburbs rank among the highest-volume Bay Area spillover destinations in California for 2026. Whether you are relocating intrastate from Oakland, Fremont, or San Jose to escape coastal housing premiums, or moving interstate from Texas, Arizona, Nevada, or the Pacific Northwest, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Stockton, Lodi, Manteca, Tracy, and surrounding San Joaquin County communities, with corridor context for Sacramento and Stanislaus counties on shared I-5 and Highway 99 lanes. Shipments into the Stockton metro often involve Altamont Pass congestion from Bay Area origins, port-adjacent logistics scheduling, Delta waterfront property access, and summer Central Valley heat — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const stocktonCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Stockton metro',
       paragraphs: [
-        'San Joaquin County is the primary jurisdiction for Stockton, Lodi, Manteca, Tracy, and Escalon. Sacramento County immediately north and Stanislaus County south share regional mover networks — many Stockton relocations compare quotes across county lines when choosing between Tracy, Manteca, and Modesto-area addresses. Our San Joaquin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'San Joaquin County is the primary jurisdiction for Stockton, Lodi, Manteca, Tracy, and Escalon. Sacramento County immediately north and Stanislaus County south share regional mover networks — many Stockton relocations compare quotes across county lines when choosing between Tracy, Manteca, and Modesto-area addresses. Our San Joaquin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from the Bay Area, Sacramento, Los Angeles, Texas, and Arizona into the Central Valley. Pair a reputable interstate linehaul carrier with a San Joaquin County local crew for final-mile shuttle service when your Manteca subdivision or Delta waterfront property requires it. Compare Stockton against Modesto for Highway 99 agribusiness corridor value, Fresno for southern Central Valley healthcare and Clovis schools, and Sacramento for state-capital tech and government employment — all linked from /moving-to/california.',
       ],
     },
@@ -189,7 +189,7 @@ export const stocktonCaContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Arizona-to-Stockton move and the Delta patio furniture was inventoried correctly.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Arizona-to-Stockton move and the Delta patio furniture was inventoried correctly.',
       name: 'Chris M.',
       detail: 'Moved from Phoenix to Stockton · Spring 2026',
     },
@@ -239,7 +239,7 @@ export const stocktonCaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

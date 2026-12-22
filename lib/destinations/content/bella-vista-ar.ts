@@ -28,7 +28,7 @@ export const bellaVistaArContent: CityHubContent = {
     'Bella Vista is Northwest Arkansas\'s master-planned recreation destination — seven championship golf courses, seven lakes, 50+ miles of hiking and biking trails, and a community designed for both active retirees and families who want Ozark beauty minutes from Bentonville corporate jobs. Texas, California, Tennessee, and Missouri households relocate here for lakefront living, low crime, and a lifestyle that blends outdoor recreation with I-49 access to the full NWA employment corridor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bella Vista, Bentonville, and surrounding Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Bella Vista remains one of the most distinctive inbound moving markets in Northwest Arkansas for 2026 — a purpose-built recreational community that attracts retirees, remote workers, and families seeking lake-and-trail living without sacrificing Benton County school access and corporate commute options. Whether you are relocating from Dallas, Houston, Nashville, Kansas City, or Southern California for lifestyle quality, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Bella Vista, the POA-managed golf-and-lake neighborhoods, Lake Windsor and Loch Lomond areas, and the Highway 71 and US-71B corridors connecting to Bentonville and Rogers. Interstate shipments into Bella Vista often involve POA gate access, lake-area narrow roads, golf-course community HOA rules, and summer peak-season demand on shared NWA carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const bellaVistaArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Bella Vista area',
       paragraphs: [
         'Bella Vista sits in Benton County alongside Bentonville, Rogers, Centerton, and Pea Ridge — all sharing carrier lanes on I-49, Highway 71, and the US-71B Bentonville connector. Washington County, south and east, covers Fayetteville and Springdale where some Bella Vista commuters work; confirm whether your carrier prices final delivery in Benton or Washington County when your employment address differs from your home closing.',
-        'Our Benton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Bella Vista lake-area or golf-community destination requires it. Compare Bella Vista against Bentonville for corporate corridor proximity, Rogers for Pinnacle Hills retail and healthcare jobs, and Centerton for affordable new-build entry — all linked from /moving-to/arkansas.',
+        'Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Bella Vista lake-area or golf-community destination requires it. Compare Bella Vista against Bentonville for corporate corridor proximity, Rogers for Pinnacle Hills retail and healthcare jobs, and Centerton for affordable new-build entry — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -188,7 +188,7 @@ export const bellaVistaArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Missouri-to-Bella Vista retiree downsizing and the golf-community long carry was quoted correctly upfront.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Missouri-to-Bella Vista retiree downsizing and the golf-community long carry was quoted correctly upfront.',
       name: 'Margaret K.',
       detail: 'Moved from Kansas City to Bella Vista · Spring 2026',
     },
@@ -238,7 +238,7 @@ export const bellaVistaArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

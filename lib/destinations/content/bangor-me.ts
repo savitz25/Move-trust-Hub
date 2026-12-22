@@ -118,7 +118,7 @@ export const bangorMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bangor corridor',
       paragraphs: [
-        'Penobscot County is the primary jurisdiction for Bangor city (ZIP 04401) and surrounding central Maine communities. Our Penobscot County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, suburban driveway accessorial protocols, and I-95 corridor staging.',
+        'Penobscot County is the primary jurisdiction for Bangor city (ZIP 04401) and surrounding central Maine communities. Our Penobscot County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, suburban driveway accessorial protocols, and I-95 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Bangor central Maine corridor. Pair a reputable interstate linehaul carrier with a Penobscot County local crew for final-mile shuttle service when your walk-up, narrow driveway, or suburban cul-de-sac requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Lewiston guide for Bates College affordable corridors, our Auburn guide for manufacturing growth corridors, our Brunswick guide for college-town living, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04401.',
         'Northern Light healthcare hiring, stable manufacturing demand, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Bangor. Healthcare professionals often target Bangor Gardens and West Side for hospital proximity. Families frequently choose suburban colonials with school-district value. Nature-forward buyers gravitate toward riverfront and trail-adjacent inventory. Wherever you land in Bangor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -260,7 +260,7 @@ export const bangorMeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

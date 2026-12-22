@@ -118,7 +118,7 @@ export const stamfordCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Stamford corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Stamford (ZIP 06901), Greenwich, Westport, Norwalk, and surrounding Gold Coast communities. Our Fairfield County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Harbor Point tower protocols, downtown high-rise COI filings, and Glenbrook shuttle staging.',
+        'Fairfield County is the primary jurisdiction for Stamford (ZIP 06901), Greenwich, Westport, Norwalk, and surrounding Gold Coast communities. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Harbor Point tower protocols, downtown high-rise COI filings, and Glenbrook shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Metro-North corridor lanes from New York, New Jersey, Florida, and California into Fairfield County. Pair a reputable interstate linehaul carrier with a Fairfield County local crew for final-mile shuttle service when your Harbor Point tower, South End loft, or Glenbrook cul-de-sac requires it. Households still weighing Gold Coast destinations should cross-link to our Greenwich guide for ultra-exclusive estate comparison, our Westport guide for coastal chic and Staples High School prestige, our Fairfield guide for university-town beaches, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06901.',
         'Corporate transfer volume, Metro-North commuter demand, and Manhattan spillover buying shape neighborhood preferences across Stamford. Finance professionals often target Harbor Point and downtown for walkable tower living. Manhattan spillover buyers frequently choose South End lofts and Glenbrook colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Springdale and Glenbrook inventory. Wherever you land in Stamford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const stamfordCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

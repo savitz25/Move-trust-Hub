@@ -31,8 +31,8 @@ const FEATURES = [
   },
   {
     icon: RefreshCw,
-    title: 'Sync reputation data',
-    body: 'Refresh Google, BBB, and FMCSA public data once every 30 days. Rankings are never for sale.',
+    title: 'Sync public evidence',
+    body: 'Refresh Google, BBB, and FMCSA public data once every 30 days. There is no rank to buy.',
   },
   {
     icon: MapPin,
@@ -52,7 +52,7 @@ export default function ForMoversPage() {
         <p className="mt-3 text-xl text-muted-foreground">{PORTAL_TAGLINE}</p>
         <p className="mt-4 text-sm text-muted-foreground leading-relaxed">
           Free forever. No lead fees. No paid placements. Verified owners can respond to reviews
-          and keep their listing accurate — without ever buying a higher rank.
+          and keep their listing accurate. Move Trust Hub does not sell rank or a proprietary score.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Button asChild size="lg">
@@ -137,7 +137,7 @@ export default function ForMoversPage() {
 
       <p className="mt-10 text-center text-xs text-muted-foreground max-w-xl mx-auto leading-relaxed">
         Move Trust Hub is an independent directory. Claiming a profile does not affiliate your
-        company with us, and does not affect consumer rankings. Always verify licensing on FMCSA.gov.
+        company with us, and does not change how listings are ordered. Always verify licensing on FMCSA.gov.
       </p>
     </div>
   );

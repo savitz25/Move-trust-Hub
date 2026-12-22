@@ -116,7 +116,7 @@ export const lebanonTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Lebanon metro area',
       paragraphs: [
-        'Wilson County is the primary jurisdiction for Lebanon, Watertown, and the I-40 corridor communities absorbing Nashville commuter growth. Davidson County to the west serves households comparing Lebanon against closer-in Nashville suburbs or requiring final-mile coordination from a Nashville staging point. Our Wilson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction deliveries and larger-lot rural access.',
+        'Wilson County is the primary jurisdiction for Lebanon, Watertown, and the I-40 corridor communities absorbing Nashville commuter growth. Davidson County to the west serves households comparing Lebanon against closer-in Nashville suburbs or requiring final-mile coordination from a Nashville staging point. Our Wilson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction deliveries and larger-lot rural access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, California, Georgia, and Ohio into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Wilson County local crew for final-mile shuttle service when your subdivision street, gated community, or rural driveway requires it.',
       ],
     },
@@ -230,7 +230,7 @@ export const lebanonTnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

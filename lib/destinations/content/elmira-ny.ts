@@ -118,7 +118,7 @@ export const elmiraNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Elmira corridor',
       paragraphs: [
-        'Chemung County is the primary jurisdiction for Elmira (ZIP 14901), Horseheads, West Elmira, and the greater Southern Tier I-86 corridor. Our Chemung County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with rural driveway shuttle protocols, hillside long carries, and Southern Tier winter-weather scheduling.',
+        'Chemung County is the primary jurisdiction for Elmira (ZIP 14901), Horseheads, West Elmira, and the greater Southern Tier I-86 corridor. Our Chemung County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with rural driveway shuttle protocols, hillside long carries, and Southern Tier winter-weather scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the I-86 Southern Tier corridor. Pair a reputable interstate linehaul carrier with a Chemung County local crew for final-mile shuttle service when your rural driveway, hillside property, or tight suburban cul-de-sac requires it. Households still weighing Upstate corridors should cross-link to our Glens Falls guide for Adirondacks gateway lifestyle comparison, our Tonawanda guide for Buffalo-metro waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14901.',
         'Elmira\'s Chemung River corridor, Corning employment spillover, and among New York\'s lowest home prices shape neighborhood demand across Chemung County. Downstate downsizers often target Westside and West Elmira school corridors. Pennsylvania spillover buyers cluster in Horseheads and border-adjacent subdivisions. Retirees frequently choose Chemung River corridor bungalows and ranch inventory for trail access at minimal cost. Wherever you land in Chemung County, equal cubic-footage quotes and written rural driveway and winter-weather accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const elmiraNyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

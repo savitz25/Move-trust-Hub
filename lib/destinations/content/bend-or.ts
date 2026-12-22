@@ -28,7 +28,7 @@ export const bendOrContent: CityHubContent = {
     'Bend — Oregon\'s outdoor capital — continues to attract California, Washington, Colorado, and Texas households drawn to Mt. Bachelor skiing, Deschutes River recreation, 300+ days of sunshine, craft beer culture, and a thriving remote-worker community willing to accept a higher cost of living for high-desert lifestyle. Our independent directory lets you compare FMCSA-licensed interstate movers serving Deschutes County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Bend and the greater Deschutes County corridor remain one of the highest-intent inbound moving markets in Central Oregon for 2026. Whether you are relocating from the Bay Area, Seattle, Denver, or Austin, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Bend, Sisters, Redmond, and surrounding Deschutes County communities. Interstate shipments into Central Oregon often involve Cascade Pass winter weather windows, foothill driveway access limits, new-build subdivision shuttle requirements, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const bendOrContent: CityHubContent = {
       heading: 'County-level mover coverage across Central Oregon',
       paragraphs: [
         'Deschutes County is the primary jurisdiction for Bend, Sisters, La Pine, and Sunriver. Redmond in adjacent Crook County serves as a more affordable commute alternative with its own growing employment base and airport access. Most interstate carriers quote Bend deliveries using Deschutes County ZIP codes — confirm whether your destination address triggers different accessorial profiles for rural acreage versus in-town subdivisions.',
-        'Our Deschutes County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate western lanes that serve Central Oregon via I-5, I-84, or US-97 corridors. Compare Bend against Portland for urban creative culture and Hillsboro–Beaverton for Silicon Forest tech employment linked from /moving-to/oregon.',
+        'Our Deschutes County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate western lanes that serve Central Oregon via I-5, I-84, or US-97 corridors. Compare Bend against Portland for urban creative culture and Hillsboro–Beaverton for Silicon Forest tech employment linked from /moving-to/oregon.',
       ],
     },
   ],
@@ -175,7 +175,7 @@ export const bendOrContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Denver-to-Bend move.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Denver-to-Bend move.',
       name: 'Alex P.',
       detail: 'Moved from Denver to Northwest Crossing · Spring 2026',
     },
@@ -225,7 +225,7 @@ export const bendOrContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

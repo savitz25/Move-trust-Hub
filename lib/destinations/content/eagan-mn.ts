@@ -118,7 +118,7 @@ export const eaganMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Eagan corridor',
       paragraphs: [
-        'Dakota County is the primary jurisdiction for Eagan (ZIP 55122) and surrounding south-metro communities along the MSP airport and I-35E corridors. Our Dakota County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lebanon Hills estate shuttle staging, Pilot Knob new-build deliveries, and Eagan Town Centre parking-restricted access.',
+        'Dakota County is the primary jurisdiction for Eagan (ZIP 55122) and surrounding south-metro communities along the MSP airport and I-35E corridors. Our Dakota County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lebanon Hills estate shuttle staging, Pilot Knob new-build deliveries, and Eagan Town Centre parking-restricted access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Dakota County. Pair a reputable interstate linehaul carrier with a Dakota County local crew for final-mile shuttle service when your Lebanon Hills cul-de-sac, Pilot Knob new-build, or Eagan Town Centre mixed-use property requires it. Households still weighing Minnesota destinations should cross-link to our Woodbury guide for east-metro master-planned comparison, our Edina guide for Galleria prestige, our Stillwater guide for St. Croix River bluff inventory, our Plymouth guide for Medicine Lake west-metro balance, our Eden Prairie guide for corporate-campus polish, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55122.',
         'Corporate transfer volume, Texas spillover demand, and MSP airport corridor employment density shape neighborhood preferences across Eagan. Blue Cross Blue Shield and Thomson Reuters professionals often target Lebanon Hills and Eagan Town Centre for commute proximity and trail access. Texas spillover buyers frequently choose Pilot Knob and Cedar Grove new-builds for space at lower per-square-foot costs than comparable Dallas executive suburbs. Illinois and Wisconsin households gravitate toward established Lebanon Hills colonials with nationally ranked school catchments. Wherever you land in Eagan, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const eaganMnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

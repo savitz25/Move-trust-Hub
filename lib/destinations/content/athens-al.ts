@@ -118,7 +118,7 @@ export const athensAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Athens area',
       paragraphs: [
-        'Limestone County is the primary jurisdiction for Athens and its spillover subdivisions — with mover directories distinct from Madison County\'s Huntsville and Madison coverage. Madison County immediately east handles Rocket City employment centers that Athens commuters reach daily via I-565. Morgan County to the south includes Decatur and additional North Alabama communities. Our Limestone County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-subdivision shuttle staging, historic downtown deliveries, and rural long carries.',
+        'Limestone County is the primary jurisdiction for Athens and its spillover subdivisions — with mover directories distinct from Madison County\'s Huntsville and Madison coverage. Madison County immediately east handles Rocket City employment centers that Athens commuters reach daily via I-565. Morgan County to the south includes Decatur and additional North Alabama communities. Our Limestone County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-subdivision shuttle staging, historic downtown deliveries, and rural long carries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Texas, Florida, and Georgia into North Alabama. Pair a reputable interstate linehaul carrier with a Limestone County local crew for final-mile shuttle service when your subdivision street, historic square property, or rural acreage driveway requires it. Compare Athens against Madison for premier suburban schools, Huntsville for urban employment proximity, and coastal Baldwin County markets if you are weighing Alabama corridors statewide — all linked from /moving-to/alabama.',
       ],
     },
@@ -239,7 +239,7 @@ export const athensAlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const cliftonNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Clifton corridor',
       paragraphs: [
-        'Passaic County is the primary jurisdiction for Clifton (ZIP 07011), Paterson, Wayne, Little Falls, and the greater Route 3 northern New Jersey corridor. Our Passaic County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle protocols, hillside staging requirements, and school-season closing coordination.',
+        'Passaic County is the primary jurisdiction for Clifton (ZIP 07011), Paterson, Wayne, Little Falls, and the greater Route 3 northern New Jersey corridor. Our Passaic County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle protocols, hillside staging requirements, and school-season closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the northern New Jersey corridor. Pair a reputable interstate linehaul carrier with a Passaic County local crew for final-mile shuttle service when your hillside property, narrow subdivision street, or multi-family building requires it. Households still weighing Passaic County corridors should cross-link to our Montclair guide for Essex County arts-suburb comparison, our Morristown guide for Morris County alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07011.',
         'Clifton\'s St. Joseph\'s Health campus adjacency, Route 3 retail and logistics corridor, and Passaic County\'s position between Bergen County premiums and Morris County pricing shape neighborhood demand across the city. Healthcare professionals often target established neighborhoods near major corridors. NJ Transit commuters frequently choose Delawanna and Lakeview for transit proximity. School-focused families cluster in Allwood, Richfield, and tree-lined cul-de-sac blocks. Wherever you land in Passaic County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const cliftonNjContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

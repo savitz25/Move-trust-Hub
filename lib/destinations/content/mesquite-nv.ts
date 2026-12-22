@@ -118,7 +118,7 @@ export const mesquiteNvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Mesquite corridor',
       paragraphs: [
-        'Clark County is the primary jurisdiction for Mesquite (ZIP 89027), Henderson, Summerlin, Boulder City, and surrounding Las Vegas metro communities. Our Clark County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with CasaBlanca resort-area shuttle deliveries, Wolf Creek golf-community protocols, and Conestoga master-planned subdivision accessorial requirements.',
+        'Clark County is the primary jurisdiction for Mesquite (ZIP 89027), Henderson, Summerlin, Boulder City, and surrounding Las Vegas metro communities. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with CasaBlanca resort-area shuttle deliveries, Wolf Creek golf-community protocols, and Conestoga master-planned subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-15 lanes from California, Arizona, Utah, and Texas into the Mesquite retirement corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your CasaBlanca resort home, Wolf Creek golf-community address, or Conestoga HOA-gated property requires it. Households still weighing Nevada destinations should cross-link to our Henderson guide for Green Valley family gold standard comparison, our Boulder City guide for Hoover Dam sanctuary character, our Summerlin guide for Red Rock Canyon luxury inventory, our Reno guide for Biggest Little City tech-hub alternatives, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89027.',
         'I-15 retirement-corridor demand, California and Utah border-state spillover, and championship golf-course lifestyle shape neighborhood preferences across Mesquite. Retirees often target CasaBlanca and Wolf Creek for golf-community prestige and deliberate desert-recreation access. Utah and Arizona border-state households gravitate toward Conestoga for master-planned inventory while preserving Clark County catchments. California, Texas, New York, and Florida remote workers frequently choose Mesquite corridor patio homes for sunshine inventory at lower carrying costs than coastal metros — though still at Clark County premiums versus rural Nevada alternatives. Wherever you land in Mesquite, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const mesquiteNvContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

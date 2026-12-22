@@ -118,7 +118,7 @@ export const elizabethtownKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Elizabethtown corridor',
       paragraphs: [
-        'Hardin County is the primary jurisdiction for Elizabethtown (ZIP 42701), Radcliff, Vine Grove, and surrounding I-65 western Kentucky communities. Our Hardin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Freeman Lake cul-de-sac protocols, downtown E-town historic street shuttle staging, and Radcliff spillover HOA move-day reservations.',
+        'Hardin County is the primary jurisdiction for Elizabethtown (ZIP 42701), Radcliff, Vine Grove, and surrounding I-65 western Kentucky communities. Our Hardin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Freeman Lake cul-de-sac protocols, downtown E-town historic street shuttle staging, and Radcliff spillover HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Hardin County. Pair a reputable interstate linehaul carrier with a Hardin County local crew for final-mile shuttle service when your downtown E-town historic street, Freeman Lake cul-de-sac, or Radcliff subdivision requires it. Households still weighing Kentucky destinations should cross-link to our Bowling Green guide for WKU and Corvette plant comparison, our Owensboro guide for riverfront BBQ Capital affordability, our Louisville guide for metro cultural density, our Lexington guide for Bluegrass horse-country alternatives, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 42701.',
         'EV battery corridor hiring, Fort Knox–Radcliff military spillover, and I-65 logistics employment shape neighborhood preferences across Elizabethtown. Manufacturing and battery-plant professionals often target Radcliff spillover and new Hardin County subdivisions for employment proximity and family inventory. Ohio and Indiana spillover buyers frequently choose Freeman Lake colonials for recreation access at lower per-square-foot costs than Cincinnati suburbs. Military families gravitate toward Radcliff while preserving Freeman Lake trail connectivity. Wherever you land in Elizabethtown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const elizabethtownKyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

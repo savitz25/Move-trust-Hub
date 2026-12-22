@@ -118,7 +118,7 @@ export const palatineIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Palatine corridor',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Palatine city (ZIP 60067), Arlington Heights, and Rolling Meadows. Our Cook County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban cul-de-sac shuttle deliveries, Deer Grove corridor accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
+        'Cook County is the primary jurisdiction for Palatine city (ZIP 60067), Arlington Heights, and Rolling Meadows. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban cul-de-sac shuttle deliveries, Deer Grove corridor accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Palatine Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your cul-de-sac, narrow driveway, or townhome stairwell requires it. Households still weighing Illinois corridors should cross-link to our Buffalo Grove guide for #1 Illinois ranking comparison, our Naperville guide for nationally ranked riverwalk living, our Arlington Heights guide for walkable Metra downtown, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60067.',
         'Green-space suburban living, park-district amenities, and reliable Chicago corridor access shape neighborhood preferences across Palatine. Families often target north neighborhood blocks for Deer Grove trail access and school reputation. Professionals gravitate toward downtown-adjacent townhomes for Metra and expressway commute efficiency. South subdivision buyers frequently choose newer inventory with park programming and cul-de-sac character. Wherever you land in Palatine, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -244,7 +244,7 @@ export const palatineIlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const olatheKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Olathe corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Olathe (ZIP 66062), Overland Park, Lenexa, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Cedar Creek HOA protocols, Lake Olathe area shuttle staging, and Arbor Creek new-build accessorials.',
+        'Johnson County is the primary jurisdiction for Olathe (ZIP 66062), Overland Park, Lenexa, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Cedar Creek HOA protocols, Lake Olathe area shuttle staging, and Arbor Creek new-build accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-35 Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Cedar Creek gated community, Lake Olathe cul-de-sac, or Mahaffie corridor street requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Blue Valley and Corporate Woods comparison, our Lenexa guide for City Center walkability, our Leawood guide for premium estate inventory, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66062.',
         'Olathe USD 233 school demand, master-planned community growth, and Missouri state-line spillover shape neighborhood preferences across Olathe. Families prioritizing new-build inventory and trail connectivity often target Cedar Creek and Arbor Creek. Lake Olathe-adjacent buyers gravitate toward recreation-forward streets with strong school catchments. Established-family households frequently choose the Mahaffie corridor for mature neighborhood character with Olathe USD 233 access. Wherever you land in Olathe, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const olatheKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

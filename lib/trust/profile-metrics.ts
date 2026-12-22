@@ -13,7 +13,7 @@ export const PROFILE_METRIC_TOOLTIPS = {
     'Editorial star rating from third-party review platforms (Google, BBB, industry surveys). Not collected or verified on Move Trust Hub.',
   editorialVolume: EDITORIAL_REVIEW_VOLUME_NOTE,
   reputationScore:
-    'Composite directory score from 0–100 weighing FMCSA complaint ratio, years in business, editorial ratings, and licensing status. Higher is better.',
+    'Not shown. Move Trust Hub does not publish a proprietary 0–100 score or a quality ranking.',
   avgPriceMove:
     'Estimated average for a 3-bedroom, cross-country interstate move (~1,000+ miles). Your cost depends on weight, distance, packing, and access.',
   avgPriceAuto:

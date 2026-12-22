@@ -118,7 +118,7 @@ export const mapleGroveMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Maple Grove northwest corridor',
       paragraphs: [
-        'Hennepin County is the primary jurisdiction for Maple Grove (ZIP 55369), Plymouth, Eden Prairie, Wayzata, Edina, and surrounding Twin Cities northwest-metro communities. Our Hennepin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Arbor Lakes retail-district staging, Central Park HOA deliveries, and Elm Creek shuttle logistics.',
+        'Hennepin County is the primary jurisdiction for Maple Grove (ZIP 55369), Plymouth, Eden Prairie, Wayzata, Edina, and surrounding Twin Cities northwest-metro communities. Our Hennepin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Arbor Lakes retail-district staging, Central Park HOA deliveries, and Elm Creek shuttle logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Hennepin County. Pair a reputable interstate linehaul carrier with a Hennepin County local crew for final-mile shuttle service when your Arbor Lakes townhome, Central Park gated subdivision, or Elm Creek cul-de-sac requires it. Households still weighing Minnesota destinations should cross-link to our Plymouth guide for Medicine Lake balanced-suburb comparison, our Eden Prairie guide for Purgatory Creek corporate-suburb comparison, our Wayzata guide for Lake Minnetonka luxury inventory, our Woodbury guide for Viking Lakes east-metro comparison, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55369.',
         'Family inbound volume, Arbor Lakes retail energy, and North Dakota cross-border spillover shape neighborhood preferences across Maple Grove. Growing families often target Central Park and Elm Creek for school catchments and recreation-forward subdivisions. Retail-walkable buyers gravitate toward Arbor Lakes townhomes while preserving northwest-metro commuter convenience. North Dakota and Wisconsin spillover households frequently choose established Maple Grove colonials for lower carrying costs than comparable inventory in their origin metros. Florida downsizers gravitate toward Elm Creek ranch stock for four-season outdoor recreation. Wherever you land in Maple Grove, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const mapleGroveMnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

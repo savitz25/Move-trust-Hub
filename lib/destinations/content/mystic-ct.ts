@@ -118,7 +118,7 @@ export const mysticCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Mystic corridor',
       paragraphs: [
-        'New London County is the primary jurisdiction for Mystic village (ZIP 06355), Stonington, Groton, and New London city — with Middlesex County spillover covering Old Saybrook, Essex, and Chester river towns that share the relaxed eastern Connecticut shoreline character. Our New London County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Stonington Borough shuttle deliveries, Mystic River flood-zone protocols, and Groton suburban long-carry staging.',
+        'New London County is the primary jurisdiction for Mystic village (ZIP 06355), Stonington, Groton, and New London city — with Middlesex County spillover covering Old Saybrook, Essex, and Chester river towns that share the relaxed eastern Connecticut shoreline character. Our New London County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Stonington Borough shuttle deliveries, Mystic River flood-zone protocols, and Groton suburban long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Rhode Island, and Florida into the eastern Connecticut shoreline corridor. Pair a reputable interstate linehaul carrier with a New London County local crew for final-mile shuttle service when your Stonington Borough village block, Mystic River condo, or Stonington Point cape requires it. Households still weighing New England coastal corridors should cross-link to our Milford guide for extended New Haven shoreline comparison, our Norwalk guide for affordable Gold Coast living, our Rhode Island statewide hub for Newport and Providence alternatives, our Massachusetts statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06355.',
         'Mystic Seaport tourism employment, Aquarium corridor hiring, Groton Navy community turnover, and Massachusetts retiree spillover shape neighborhood preferences across the Mystic market. Retirees and remote workers often target Stonington Point and Old Mystic for village pace. Navy families gravitate toward Groton spillover with employment proximity. Maritime-culture buyers frequently choose Stonington Borough and Mystic River waterfront corridors. Wherever you land near Mystic, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -253,7 +253,7 @@ export const mysticCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

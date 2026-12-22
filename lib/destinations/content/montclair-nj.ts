@@ -118,7 +118,7 @@ export const montclairNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Montclair corridor',
       paragraphs: [
-        'Essex County is the primary jurisdiction for Montclair (ZIP 07042), Newark, South Orange, Maplewood, and the greater Midtown Direct commuter corridor. Our Essex County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian street shuttle protocols, Upper Montclair hillside staging, and school-season closing coordination.',
+        'Essex County is the primary jurisdiction for Montclair (ZIP 07042), Newark, South Orange, Maplewood, and the greater Midtown Direct commuter corridor. Our Essex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian street shuttle protocols, Upper Montclair hillside staging, and school-season closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Essex County suburban corridor. Pair a reputable interstate linehaul carrier with an Essex County local crew for final-mile shuttle service when your Victorian street, hillside property, or mixed-use building requires it. Households still weighing Essex County corridors should cross-link to our Morristown guide for Morris County corporate-suburb comparison, our Jersey City guide for Hudson County PATH alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07042.',
         'Montclair\'s Montclair Art Museum campus, Wellmont Theater programming, and Essex County\'s position as a creative-economy and Midtown Direct commuter hub shape neighborhood demand across the town. Creative and media professionals often target South End and Watchung Plaza walkable districts. Midtown Direct commuters frequently choose Upper Montclair and station-adjacent blocks. School-focused families cluster in established Victorian neighborhoods across the South End and Mountainside. Wherever you land in Essex County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const montclairNjContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

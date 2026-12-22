@@ -116,7 +116,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Wendell / Zebulon corridor',
       paragraphs: [
-        'Wake County is the primary jurisdiction for Wendell, Zebulon, Wendell Falls, and eastern Wake County\'s full new-construction footprint. Johnston County to the south serves Clayton, Smithfield, and rural properties for households comparing eastern Wake spillover against more affordable Johnston inventory. Our Wake County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wendell Falls community protocols and new-build subdivision deliveries.',
+        'Wake County is the primary jurisdiction for Wendell, Zebulon, Wendell Falls, and eastern Wake County\'s full new-construction footprint. Johnston County to the south serves Clayton, Smithfield, and rural properties for households comparing eastern Wake spillover against more affordable Johnston inventory. Our Wake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wendell Falls community protocols and new-build subdivision deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Florida, and California into the Research Triangle. Pair a reputable interstate linehaul carrier with a Wake County local crew for final-mile shuttle service when your Wendell Falls street, narrow subdivision entrance, or Johnston County rural driveway requires it. Cross-link to our Raleigh & Durham and Apex guides if you are still deciding between eastern Wake and other Triangle alternatives.',
       ],
     },
@@ -230,7 +230,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

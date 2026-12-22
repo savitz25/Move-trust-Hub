@@ -118,7 +118,7 @@ export const helenaMtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Helena corridor',
       paragraphs: [
-        'Lewis and Clark County is the primary jurisdiction for Helena (ZIP 59601), Last Chance Gulch, Carroll College adjacency, East Helena, and surrounding central Montana communities along the state-capital corridor. Our Lewis and Clark County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Last Chance Gulch shuttle deliveries, Carroll College walk-up protocols, and East Helena corridor suburban accessorial requirements.',
+        'Lewis and Clark County is the primary jurisdiction for Helena (ZIP 59601), Last Chance Gulch, Carroll College adjacency, East Helena, and surrounding central Montana communities along the state-capital corridor. Our Lewis and Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Last Chance Gulch shuttle deliveries, Carroll College walk-up protocols, and East Helena corridor suburban accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, California, Colorado, and Texas into the Helena capital corridor. Pair a reputable interstate linehaul carrier with a Lewis and Clark County local crew for final-mile shuttle service when your Last Chance Gulch walk-up, Carroll College narrow street, or East Helena cul-de-sac requires it. Households still weighing Montana destinations should cross-link to our Great Falls guide for Missouri River budget comparison, our Bozeman guide for Gallatin tech-and-outdoor corridors, our Missoula guide for Clark Fork cultural capital, our Kalispell guide for Glacier gateway living, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59601.',
         'State-agency employment density, Carroll College hiring, and western affordable-housing spillover shape neighborhood preferences across Helena. Agency professionals often target Last Chance Gulch and Carroll College adjacency for walk-to-downtown proximity and campus culture. Families prioritizing suburban inventory gravitate toward East Helena while preserving Lewis and Clark County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose capital-region ranches for lower carrying costs than coastal metros. Wherever you land in Helena, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const helenaMtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

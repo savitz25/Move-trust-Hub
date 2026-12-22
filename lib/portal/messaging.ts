@@ -12,7 +12,7 @@ export const PORTAL_PROMISES = [
 
 export const PORTAL_CANNOT = [
   'Pay for higher rankings or placement',
-  'Edit your reputation score',
+  'Buy a rank or a proprietary score',
   'Remove legitimate customer reviews',
 ] as const;
 

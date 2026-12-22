@@ -70,7 +70,7 @@ const report = {
     'Editorial team panel + Person schema authorship on routes/city hubs/counties',
     'Route calculator embed mid-page on extended guides',
     'Strengthened FMCSA/USDOT verification messaging',
-    'How We Score + Verification panels on county, route, and city hub pages',
+    'Evidence and verification panels on county, route, and city hub pages',
   ],
   recommendedNext: [
     'Replace generic county research tips in high-traffic metros (FL, CA, TX, NY, SC)',

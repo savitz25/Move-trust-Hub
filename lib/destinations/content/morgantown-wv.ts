@@ -118,7 +118,7 @@ export const morgantownWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Morgantown corridor',
       paragraphs: [
-        'Monongalia County is the primary jurisdiction for Morgantown (ZIP 26505), Star City, Westover, Granville, and the greater I-79 northern West Virginia corridor. Our Monongalia County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with WVU academic-calendar deliveries, Cheat Lake shuttle staging, and hillside campus-adjacent protocols.',
+        'Monongalia County is the primary jurisdiction for Morgantown (ZIP 26505), Star City, Westover, Granville, and the greater I-79 northern West Virginia corridor. Our Monongalia County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with WVU academic-calendar deliveries, Cheat Lake shuttle staging, and hillside campus-adjacent protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Pennsylvania, Ohio, Maryland, and Virginia into the I-79 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Monongalia County local crew for final-mile shuttle service when your subdivision, campus-adjacent property, or hillside home requires it. Households still weighing Appalachian corridors should cross-link to our Bridgeport guide for Harrison County aerospace suburbs, our Charleston guide for state-capital employment, our Hurricane & Teays Valley guide for I-64 family growth, our Winchester guide for Shenandoah Valley comparison, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 26505.',
         'Morgantown\'s WVU Medicine campus, growing tech corridor along I-79, and federal research presence shape neighborhood demand across Monongalia County. Healthcare professionals often target established neighborhoods near the hospital campus. Faculty and graduate students cluster in campus-adjacent and Star City inventory. Remote workers frequently choose Cheat Lake and Granville subdivisions with fiber-ready infrastructure. Wherever you land in the county, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -260,7 +260,7 @@ export const morgantownWvContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

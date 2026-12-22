@@ -120,7 +120,7 @@ export const lihueHiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lihue corridor',
       paragraphs: [
-        'Kauai County is the primary jurisdiction for Lihue (ZIP 96766) and surrounding Kauaʻi communities. Our Kauai County directory lists vetted local movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kauaʻi harbor drayage, condo COI protocols, and mainland container coordination.',
+        'Kauai County is the primary jurisdiction for Lihue (ZIP 96766) and surrounding Kauaʻi communities. Our Kauai County directory lists local movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kauaʻi harbor drayage, condo COI protocols, and mainland container coordination.',
         'For mainland-to-Hawaii moves, browse our national directory of major long-distance carriers — many operate Pacific container lanes from California, Washington, and inland origins into Kauaʻi harbors. Pair a reputable container coordinator with a Kauai County local crew for final-mile shuttle service when your property requires it. Cross-link to our Hawaii statewide hub at /moving-to/hawaii and other island guides before committing to ZIP 96766.',
         'Quiet commercial capital · dramatic natural beauty shapes neighborhood preferences across Lihue. Document your inventory accurately, verify carriers on FMCSA.gov, and compare equal cubic-footage quotes before booking — especially during PCS season and summer peak windows when Pacific port capacity tightens across all Hawaiʻi corridors.',
       ],
@@ -241,7 +241,7 @@ export const lihueHiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

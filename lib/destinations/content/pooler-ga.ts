@@ -119,7 +119,7 @@ export const poolerGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Pooler corridor',
       paragraphs: [
-        'Chatham County is the primary jurisdiction for Pooler city (ZIP 31322), Godley Station, West Chatham spillover, and Garden City port-logistics communities. Our Chatham County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction shuttle deliveries, I-95 corridor accessorial protocols, and cross-state closing coordination from Florida and Carolinas origins.',
+        'Chatham County is the primary jurisdiction for Pooler city (ZIP 31322), Godley Station, West Chatham spillover, and Garden City port-logistics communities. Our Chatham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction shuttle deliveries, I-95 corridor accessorial protocols, and cross-state closing coordination from Florida and Carolinas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, South Carolina, New York, and Texas into the Pooler coastal boomtown corridor. Pair a reputable interstate linehaul carrier with a Chatham County local crew for final-mile shuttle service when your new-construction community, cul-de-sac, or active construction zone requires it. Households still weighing Georgia corridors should cross-link to our Savannah guide for historic coastal comparison, our Hilton Head guide for Lowcountry lifestyle comparison, our Jacksonville guide for Florida coastal employment comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 31322.',
         'Hyundai EV plant influence, I-95 corridor growth, and new-construction affordability shape neighborhood preferences across Pooler. EV-supplier and manufacturing professionals often target Rice Hope and Hyundai corridor developments for commute proximity. Families frequently choose Godley Station and Pooler Parkway subdivisions for school access and retail convenience. Value-focused buyers gravitate toward West Chatham for established inventory at lower costs than Savannah historic premiums. Wherever you land in Pooler, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const poolerGaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

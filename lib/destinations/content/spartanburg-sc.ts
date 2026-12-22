@@ -29,7 +29,7 @@ export const spartanburgScContent: CityHubContent = {
     'Spartanburg anchors South Carolina\'s I-85 automotive and logistics corridor — home to BMW\'s largest U.S. manufacturing footprint in Greer, dense Michelin and GE supplier employment, and a growing warehousing sector that draws manufacturing professionals and families from Charlotte, Atlanta, and the Northeast at housing costs well below big-metro premiums. Wofford College, Converse University, and USC Upstate add a strong higher-education base, while Greer, Boiling Springs, and Duncan deliver affordable suburban living minutes from industrial employers. Our independent directory lets you compare FMCSA-licensed interstate movers serving Spartanburg County and the greater Greenville–Spartanburg Upstate. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Spartanburg and its I-85 suburbs rank among the fastest-growing inbound moving destinations in South Carolina\'s Upstate for 2026. Whether you are relocating on a BMW or Michelin supplier transfer from New York or Ohio, accepting a logistics or manufacturing role along the Greer industrial corridor, or moving a young family from Florida into an affordable Boiling Springs subdivision, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why manufacturing families and corporate transferees use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why manufacturing families and corporate transferees use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Spartanburg, Greer, Boiling Springs, Duncan, Lyman, and surrounding Spartanburg County communities — with corridor context for Greenville County spillover and Cherokee County (Gaffney) links along the same I-85 manufacturing belt. Interstate shipments into the Upstate often involve corporate relocation season scheduling, new-build subdivision shuttle requirements, and fiscal-year hiring peaks that tighten carrier availability — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/south-carolina.',
   ],
   routeLinks: [
@@ -192,7 +192,7 @@ export const spartanburgScContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our New Jersey-to-Spartanburg move and our home-office equipment was inventoried correctly.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our New Jersey-to-Spartanburg move and our home-office equipment was inventoried correctly.',
       name: 'Kevin S.',
       detail: 'Moved from New Jersey to Boiling Springs · Spring 2026',
     },
@@ -237,7 +237,7 @@ export const spartanburgScContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

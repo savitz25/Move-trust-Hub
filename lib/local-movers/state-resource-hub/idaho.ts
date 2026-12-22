@@ -406,7 +406,7 @@ export const idahoStateResourceHub: StateResourceHubPack = {
       "description": "Search licensed carriers nationwide — same tools used across Move Trust Hub."
     },
     {
-      "label": "How we score movers",
+      "label": "How we present evidence",
       "href": "/about/how-we-score-movers",
       "description": "Independent methodology — no lead fees, no paid placement for rankings."
     },
@@ -466,7 +466,7 @@ export const idahoStateResourceHub: StateResourceHubPack = {
         "href": "https://www.fmcsa.dot.gov/protect-your-move"
       },
       {
-        "label": "How we score movers",
+        "label": "How we present evidence",
         "href": "/about/how-we-score-movers"
       }
     ]

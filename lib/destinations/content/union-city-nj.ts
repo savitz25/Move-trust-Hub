@@ -118,7 +118,7 @@ export const unionCityNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Union City corridor',
       paragraphs: [
-        'Hudson County is the primary jurisdiction for Union City (ZIP 07087), West New York, Weehawken, and the greater palisades commuter corridor. Our Hudson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NYC-metro deliveries, walk-up stair-carry protocols, and palisades shuttle staging requirements.',
+        'Hudson County is the primary jurisdiction for Union City (ZIP 07087), West New York, Weehawken, and the greater palisades commuter corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NYC-metro deliveries, walk-up stair-carry protocols, and palisades shuttle staging requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Hudson County corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your walk-up, steep palisades street, or multi-family access requires it. Households still weighing New Jersey corridors should cross-link to our Bayonne guide for peninsula affordability comparison, our Passaic & Elizabeth guide for transportation-hub alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07087.',
         'Union City\'s Bergenline Avenue commercial spine, palisades overlook parks, and Hudson County\'s position as a NYC-metro diversity anchor shape neighborhood demand across the city. Manhattan commuters often target Summit Avenue and upper-palisades properties for skyline views. Multi-generational families cluster along Bergenline\'s established commercial blocks. West New York spillover households choose Kennedy Boulevard corridors for transit access. Wherever you land in Union City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const unionCityNjContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

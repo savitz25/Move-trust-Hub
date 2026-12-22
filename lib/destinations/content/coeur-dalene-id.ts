@@ -28,7 +28,7 @@ export const coeurDaleneIdContent: CityHubContent = {
     "Coeur d'Alene continues to attract retirees, remote workers, and outdoor enthusiasts seeking lakeside resort living with mountain views, boating access, and no state income tax on retirement benefits. Our independent directory lets you compare FMCSA-licensed interstate movers serving Kootenai and Benewah counties across the Idaho Panhandle. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.",
   introParagraphs: [
     "Coeur d'Alene and the surrounding Kootenai County corridor remain one of the highest-intent inbound moving markets in the Pacific Northwest interior for 2026. Whether you are relocating from California, Washington, Oregon, or Montana, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.",
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     "This guide covers movers serving Coeur d'Alene, Post Falls, Hayden, Rathdrum, and lakefront communities across Kootenai and Benewah counties. Interstate shipments into northern Idaho often involve I-90 mountain-pass weather windows, lakefront peninsula shuttle trucks, and seasonal tourism demand swings — all of which affect your final price if they are not disclosed upfront.",
   ],
   routeLinks: [
@@ -175,7 +175,7 @@ export const coeurDaleneIdContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us pick a carrier with a Satisfactory FMCSA rating instead of a lowball phone estimate that would have ballooned on delivery day.',
+        'FMCSA complaint records helped us pick a carrier with a Satisfactory FMCSA rating instead of a lowball phone estimate that would have ballooned on delivery day.',
       name: 'Karen W.',
       detail: "Moved from Washington to Post Falls · Spring 2026",
     },
@@ -220,7 +220,7 @@ export const coeurDaleneIdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

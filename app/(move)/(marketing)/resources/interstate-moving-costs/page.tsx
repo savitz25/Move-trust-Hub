@@ -139,8 +139,8 @@ const costBreakdown = [
 ];
 
 const platformFeatures = [
-  'Free, no-obligation quotes from pre-screened, licensed interstate movers',
-  'Side-by-side comparisons of pricing, services, and reputation data',
+  'Free, no-obligation quotes you request from licensed interstate movers',
+  'Side-by-side comparisons of pricing, services, and FMCSA records. No proprietary score.',
   'Moving Calculator for accurate size/weight estimates',
   'Transparent FMCSA licensing and review information',
 ];
@@ -415,8 +415,8 @@ export default function InterstateMovingCostsPage() {
                 <Link href="/companies" className="text-primary underline underline-offset-2">
                   Move Trust Hub
                 </Link>{' '}
-                by reputation score and complaint ratio to ensure savings do not come at the expense
-                of service quality.
+                by services and read FMCSA complaint records next to shipment volume. There is no
+                TrustHub score.
               </p>
             </div>
           </section>

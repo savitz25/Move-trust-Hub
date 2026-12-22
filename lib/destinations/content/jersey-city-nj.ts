@@ -118,7 +118,7 @@ export const jerseyCityNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Jersey City corridor',
       paragraphs: [
-        'Hudson County is the primary jurisdiction for Jersey City (ZIP 07302), Hoboken, Union City, Bayonne, and the greater Gold Coast PATH corridor. Our Hudson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, waterfront shuttle staging, and narrow-street final-mile deliveries.',
+        'Hudson County is the primary jurisdiction for Jersey City (ZIP 07302), Hoboken, Union City, Bayonne, and the greater Gold Coast PATH corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, waterfront shuttle staging, and narrow-street final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Hudson River NYC-metro corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your high-rise building, historic brownstone, or tight downtown street requires it. Households still weighing Hudson County corridors should cross-link to our Hoboken guide for walkable nightlife alternatives, our Newark guide for Essex County comparison, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07302.',
         'Jersey City\'s Goldman Sachs and JP Morgan Chase campus adjacency, expanding Newport and Journal Square residential towers, and Hudson County\'s position as Manhattan\'s most transit-connected neighbor shape neighborhood demand across the county. Finance and tech professionals often target Newport and Exchange Place waterfront towers. PATH commuters frequently choose Journal Square and downtown for walkable transit access. Families seeking brownstone character cluster in the Heights and Paulus Hook. Wherever you land in Hudson County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const jerseyCityNjContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

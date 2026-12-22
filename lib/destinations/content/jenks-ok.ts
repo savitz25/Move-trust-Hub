@@ -28,7 +28,7 @@ export const jenksOkContent: CityHubContent = {
     'Jenks continues to attract Texas, California, Colorado, and Missouri households drawn to an upscale waterfront suburb along the Arkansas River, consistently top-ranked Jenks Public Schools, the Oklahoma Aquarium, and Jenks Riverwalk dining and summer concert programming minutes from Tulsa employers. Our independent directory lets you compare FMCSA-licensed interstate movers serving Tulsa, Creek, and Wagoner counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Jenks and the Arkansas River corridor rank among the most desirable inbound suburbs in northeast Oklahoma for 2026. Whether you are relocating from Dallas, Houston, Denver, Kansas City, or coastal California for Tulsa-metro employment, school quality, or riverfront lifestyle, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Jenks, the Riverwalk district, south Tulsa commute corridors, and surrounding Creek County communities. Interstate shipments into Jenks often involve HOA-governed waterfront neighborhoods, summer peak-season demand, Oklahoma heat loading windows, and premium white-glove expectations at higher price points — all of which affect your final invoice if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const jenksOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Jenks area',
       paragraphs: [
         'Jenks sits in Tulsa County along the Arkansas River, with immediate proximity to Creek County communities like Bixby that share commute patterns and carrier lanes. Tulsa County handles the majority of Jenks deliveries including Riverwalk, aquarium-adjacent neighborhoods, and established south-side streets. Creek County covers southern growth corridors where some Jenks commuters work or where dual-location households store overflow goods.',
-        'Our Tulsa County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the Tulsa metro. Compare Jenks against Broken Arrow for Rose District affordability and against Tulsa for urban loft and Deco District constraints, each linked from /moving-to/oklahoma.',
+        'Our Tulsa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the Tulsa metro. Compare Jenks against Broken Arrow for Rose District affordability and against Tulsa for urban loft and Deco District constraints, each linked from /moving-to/oklahoma.',
         'Premium Jenks households often have larger inventories — finished basements, patio kitchens, garage gym equipment, and boat or water-sport gear stored near the river. Document all of these in your calculator inventory. If your destination sits in a gated riverfront community, request written HOA move rules and share them with every carrier you compare so quotes reflect the same accessorial assumptions.',
       ],
     },
@@ -182,7 +182,7 @@ export const jenksOkContent: CityHubContent = {
     },
     {
       quote:
-        'Reputation scores helped us pick a carrier with a clean complaint history. Our California downsizing to Jenks delivered on schedule despite summer heat loading restrictions.',
+        'FMCSA complaint records helped us pick a carrier with a clean complaint history. Our California downsizing to Jenks delivered on schedule despite summer heat loading restrictions.',
       name: 'Michelle R.',
       detail: 'Moved from San Diego to Jenks · August 2026',
     },
@@ -232,7 +232,7 @@ export const jenksOkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

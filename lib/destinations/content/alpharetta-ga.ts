@@ -118,7 +118,7 @@ export const alpharettaGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Alpharetta corridor',
       paragraphs: [
-        'Fulton County is the primary jurisdiction for Alpharetta city (ZIP 30009), Johns Creek, Roswell, and Atlanta. Our Fulton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Avalon elevator deliveries, GA-400 corridor shuttle protocols, and cross-state tech-corporate closing coordination from California and Florida origins.',
+        'Fulton County is the primary jurisdiction for Alpharetta city (ZIP 30009), Johns Creek, Roswell, and Atlanta. Our Fulton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Avalon elevator deliveries, GA-400 corridor shuttle protocols, and cross-state tech-corporate closing coordination from California and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Florida, New York, and Texas into the Alpharetta North Fulton corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your Avalon property, mixed-use building, or cul-de-sac requires it. Households still weighing Georgia corridors should cross-link to our Johns Creek guide for #1-in-Georgia elite comparison, our Roswell guide for Canton Street river-community living, our Atlanta guide for BeltLine capital-city density, our Charlotte guide for Carolinas tech-corridor comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30009.',
         'Tech-corridor employment, Avalon lifestyle density, and North Fulton school reputation shape neighborhood preferences across Alpharetta. Families often target Windward and GA-400 corridor subdivisions for Fulton County Schools access and corporate campus proximity. Young professionals gravitate toward Avalon and Downtown Alpharetta for walkable restaurant and retail density. Corporate transferees frequently choose established blocks near Microsoft, ADP, and Technology Park employment corridors. Wherever you land in Alpharetta, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const alpharettaGaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

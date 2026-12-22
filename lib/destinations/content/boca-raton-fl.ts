@@ -24,7 +24,7 @@ export const bocaRatonFlContent: CityHubContent = {
       '2026 interstate moving costs to Boca Raton FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Boca Raton remains one of South Florida\'s most sought-after relocation destinations — combining Mizner Park walkability, top-rated schools, and a concentration of luxury high-rises and gated estates along the Palm Beach County coast. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Palm Beach County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Boca Raton remains one of South Florida\'s most sought-after relocation destinations — combining Mizner Park walkability, top-rated schools, and a concentration of luxury high-rises and gated estates along the Palm Beach County coast. Our independent directory lets you compare FMCSA-licensed interstate movers and Palm Beach County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a Northeast estate, relocating a corporate household from Chicago, or moving a condo full of art and antiques into a Mizner Boulevard tower, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where white-glove expectations, building certificates of insurance, and snowbird-season scheduling can make or break your delivery day.',
@@ -119,7 +119,7 @@ export const bocaRatonFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Boca Raton corridor',
       paragraphs: [
-        'Palm Beach County is the primary jurisdiction for Boca Raton, with Broward County to the south serving Deerfield Beach and Pompano Beach spillover for families comparing both sides of the county line. Our Palm Beach County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with luxury high-rise protocols.',
+        'Palm Beach County is the primary jurisdiction for Boca Raton, with Broward County to the south serving Deerfield Beach and Pompano Beach spillover for families comparing both sides of the county line. Our Palm Beach County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with luxury high-rise protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. Pair a reputable interstate linehaul carrier with a Palm Beach County local crew for final-mile shuttle service when your building requires it.',
       ],
     },
@@ -196,7 +196,7 @@ export const bocaRatonFlContent: CityHubContent = {
     },
     {
       quote:
-        'We compared four FMCSA-licensed carriers on the same cubic footage from our calculator. The reputation scores helped us avoid a broker with open complaints and save over $1,900 versus the lowest phone quote.',
+        'We compared four FMCSA-licensed carriers on the same cubic footage from our calculator. FMCSA complaint records helped us avoid a broker with open complaints and save over $1,900 versus the lowest phone quote.',
       name: 'Thomas W.',
       detail: 'Moved from Massachusetts to West Boca · March 2026',
     },
@@ -256,7 +256,7 @@ export const bocaRatonFlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

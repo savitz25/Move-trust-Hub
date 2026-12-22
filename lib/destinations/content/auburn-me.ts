@@ -118,7 +118,7 @@ export const auburnMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Auburn corridor',
       paragraphs: [
-        'Androscoggin County is the primary jurisdiction for Auburn (ZIP 04210), Lewiston, and surrounding inland Maine communities. Our Androscoggin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, suburban driveway accessorial protocols, and I-95 corridor staging.',
+        'Androscoggin County is the primary jurisdiction for Auburn (ZIP 04210), Lewiston, and surrounding inland Maine communities. Our Androscoggin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, suburban driveway accessorial protocols, and I-95 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Auburn-Lewiston corridor. Pair a reputable interstate linehaul carrier with an Androscoggin County local crew for final-mile shuttle service when your walk-up, narrow driveway, or suburban cul-de-sac requires it. Households still weighing Maine corridors should cross-link to our Lewiston guide for Bates College affordable comparison, our Portland guide for coastal-cultural corridors, our Bangor guide for central Maine value, our Brunswick guide for college-town living, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04210.',
         'Manufacturing employment growth, Lewiston twin-city hiring, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Auburn. Manufacturing professionals often target New Auburn and downtown corridors for employment proximity. Families frequently choose Lake Auburn and suburban colonials for recreation-and-school value. Outdoor recreation buyers gravitate toward trail-adjacent inventory. Wherever you land in Auburn, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -260,7 +260,7 @@ export const auburnMeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

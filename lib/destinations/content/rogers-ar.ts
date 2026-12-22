@@ -28,7 +28,7 @@ export const rogersArContent: CityHubContent = {
     'Rogers ranks #1 among Arkansas inbound destinations — combining Beaver Lake recreation, Walmart AMP concerts, a revitalized downtown shopping district, and among the highest household incomes in the state with balanced Northwest Arkansas family living. Excellent schools, high-paying corporate and healthcare jobs, Pinnacle Hills shopping, and Lake Atalanta trails give Rogers a distinct identity without Bentonville\'s premium price curve. Texas, California, Tennessee, and Missouri households relocate here for master-planned neighborhoods, low crime, and I-49 access to the full NWA employment corridor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Rogers and the greater Benton County corridor remain one of the highest-intent inbound moving markets in Northwest Arkansas for 2026. Whether you are relocating from Dallas, Houston, Nashville, Kansas City, or Southern California for family quality of life, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Rogers, Beaver Lake neighborhoods, Pinnacle Hills, downtown Rogers shopping districts, Lake Atalanta, and surrounding Benton County communities with spillover into Lowell and Cave Springs. Interstate shipments into Rogers often involve new-build subdivision access, Beaver Lake-area long driveways, Pinnacle Hills retail-corridor traffic windows, and summer peak-season demand on shared NWA carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const rogersArContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rogers metro',
       paragraphs: [
-        'Benton County is the primary jurisdiction for Rogers, Lowell, Cave Springs, and the Pinnacle Hills corridor, with Bentonville immediately south on I-49 sharing carrier lanes and local mover directories. Washington County, south and east, covers Fayetteville and Springdale — many Rogers commuters work across county lines and should confirm whether their carrier prices final delivery in Benton or Washington County. Our Benton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Benton County is the primary jurisdiction for Rogers, Lowell, Cave Springs, and the Pinnacle Hills corridor, with Bentonville immediately south on I-49 sharing carrier lanes and local mover directories. Washington County, south and east, covers Fayetteville and Springdale — many Rogers commuters work across county lines and should confirm whether their carrier prices final delivery in Benton or Washington County. Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Pinnacle Hills gated community or new-build subdivision requires it. Compare Rogers against Bentonville for corporate corridor proximity, Fayetteville for university culture, and Springdale for affordable NWA entry — all linked from /moving-to/arkansas.',
       ],
     },
@@ -182,7 +182,7 @@ export const rogersArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tennessee-to-Rogers move and the Lake Atalanta long driveway was quoted correctly upfront.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tennessee-to-Rogers move and the Lake Atalanta long driveway was quoted correctly upfront.',
       name: 'Daniel K.',
       detail: 'Moved from Nashville to Rogers · Spring 2026',
     },
@@ -232,7 +232,7 @@ export const rogersArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

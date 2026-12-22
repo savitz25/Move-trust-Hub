@@ -118,7 +118,7 @@ export const waukeeIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Waukee corridor',
       paragraphs: [
-        'Dallas County is the primary jurisdiction for Waukee (ZIP 50263) and western Des Moines metro communities bordering Polk County. Our Dallas County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kettlestone HOA protocols, Waukee Triangle mixed-use accessorials, and Centennial Park corridor shuttle staging.',
+        'Dallas County is the primary jurisdiction for Waukee (ZIP 50263) and western Des Moines metro communities bordering Polk County. Our Dallas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kettlestone HOA protocols, Waukee Triangle mixed-use accessorials, and Centennial Park corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Dallas County. Pair a reputable interstate linehaul carrier with a Dallas County local crew for final-mile shuttle service when your Kettlestone townhome, Centennial Park cul-de-sac, or Waukee Triangle building requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Ankeny guide for Polk County school-suburb growth, our Des Moines guide for capital-city riverwalk culture, our Iowa City guide for university-town alternatives, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50263.',
         'Trail-network lifestyle demand, Kettlestone development momentum, and Illinois buyer volume shape neighborhood preferences across Waukee. Active families often target Kettlestone and Centennial Park corridor inventory for trail access and school catchments. Young professionals frequently choose the Waukee Triangle for restaurant density with short commutes to West Des Moines corporate campuses. Minnesota and Wisconsin spillover buyers gravitate toward new-build inventory along the Raccoon River growth corridor. Wherever you land in Waukee, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const waukeeIaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

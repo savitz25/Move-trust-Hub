@@ -124,7 +124,7 @@ export const anchorageAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Anchorage corridor',
       paragraphs: [
-        'The Municipality of Anchorage is the primary jurisdiction for Anchorage city (ZIP 99501) and Eagle River. Our Anchorage Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Hillside shuttle deliveries, Alaska Highway cross-state coordination, and Joint Base PCS closing alignment from Washington and California origins.',
+        'The Municipality of Anchorage is the primary jurisdiction for Anchorage city (ZIP 99501) and Eagle River. Our Anchorage Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Hillside shuttle deliveries, Alaska Highway cross-state coordination, and Joint Base PCS closing alignment from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Anchorage Road System corridor. Pair a reputable interstate linehaul carrier with a Municipality local crew for final-mile shuttle service when your Hillside property, steep driveway, or winter access window requires it. Households still weighing Alaska corridors should cross-link to our Wasilla guide for Mat-Su Valley family affordability, our Palmer guide for agricultural charm, our Fairbanks guide for Interior university culture, our Juneau guide for state-capital government employment, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99501.',
         'Urban-suburban living, medical-hub employment, and defense-sector hiring shape neighborhood preferences across Anchorage. Families often target South Anchorage and Turnagain for school access and practical final-mile logistics. Healthcare professionals gravitate toward midtown and hospital-adjacent blocks for Providence and ANTHC proximity. Outdoor-oriented households frequently choose Hillside inventory with Chugach trail connectivity despite steeper accessorial requirements. Wherever you land in Anchorage, equal cubic-footage quotes and written Alaska Highway transit disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const anchorageAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

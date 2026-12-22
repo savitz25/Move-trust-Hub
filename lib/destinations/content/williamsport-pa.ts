@@ -119,7 +119,7 @@ export const williamsportPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Williamsport corridor',
       paragraphs: [
-        'Lycoming County is the primary jurisdiction for Williamsport city (ZIP 17701), South Williamsport, Loyalsock Township, Montoursville, and the greater I-80 and I-180 Susquehanna corridor. Our Lycoming County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside deliveries, downtown shuttle staging, and rural township protocols.',
+        'Lycoming County is the primary jurisdiction for Williamsport city (ZIP 17701), South Williamsport, Loyalsock Township, Montoursville, and the greater I-80 and I-180 Susquehanna corridor. Our Lycoming County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside deliveries, downtown shuttle staging, and rural township protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the north-central Pennsylvania corridor. Pair a reputable interstate linehaul carrier with a Lycoming County local crew for final-mile shuttle service when your subdivision, hillside property, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Lancaster guide, our Chambersburg guide for Cumberland Valley comparison, our Altoona guide for Allegheny Mountains affordability, our Erie guide for Great Lakes waterfront, our Bethlehem guide, our Pittsburgh guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 17701.',
         'UPMC Williamsport, Little League heritage, and the county\'s position as a north-central Pennsylvania commercial hub shape neighborhood demand across Lycoming County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Loyalsock Township and Montoursville subdivisions for school quality and commute convenience. Remote workers cluster in downtown Williamsport and walkable boroughs. Rural township buyers prioritize acreage and Susquehanna access. Wherever you land in Lycoming County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -261,7 +261,7 @@ export const williamsportPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

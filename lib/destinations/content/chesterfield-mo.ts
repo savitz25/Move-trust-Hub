@@ -118,7 +118,7 @@ export const chesterfieldMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Chesterfield corridor',
       paragraphs: [
-        'St. Louis County is the primary jurisdiction for Chesterfield (ZIP 63017), Clayton, Ladue, and surrounding west-county communities. Our St. Louis County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Chesterfield Valley tower protocols, Faust Park estate shuttle staging, and Clarkson Road HOA move-day reservations.',
+        'St. Louis County is the primary jurisdiction for Chesterfield (ZIP 63017), Clayton, Ladue, and surrounding west-county communities. Our St. Louis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Chesterfield Valley tower protocols, Faust Park estate shuttle staging, and Clarkson Road HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, California, and New York into St. Louis County. Pair a reputable interstate linehaul carrier with a St. Louis County local crew for final-mile shuttle service when your Chesterfield Valley high-rise, Faust Park cul-de-sac, or Clarkson Road estate requires it. Households still weighing Missouri destinations should cross-link to our O\'Fallon guide for master-planned family growth comparison, our St. Charles guide for historic Katy Trail river character, our St. Louis guide for Central West End urban value, our Kansas City guide for cultural giant and Northland comparison, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 63017.',
         'Corporate transfer volume, Chesterfield Valley headquarters density, and Illinois spillover shape neighborhood preferences across Chesterfield. Centene and Reinsurance Group professionals often target Chesterfield Valley and Monarch Chesterfield for walk-to-work proximity and west-county school access. Families prioritizing estate living gravitate toward Faust Park while preserving St. Louis County school catchments. Illinois and New York spillover buyers frequently choose Clarkson Road corridor colonials for executive inventory at lower carrying costs than comparable North Shore stock. Texas and California transferees gravitate toward Chesterfield Valley townhomes for corporate-campus adjacency. Wherever you land in Chesterfield, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const chesterfieldMoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

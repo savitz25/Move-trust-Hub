@@ -118,7 +118,7 @@ export const eauClaireWiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Eau Claire corridor',
       paragraphs: [
-        'Eau Claire County is the primary jurisdiction for Eau Claire (ZIP 54701) and surrounding Chippewa Valley communities. Our Eau Claire County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Phoenix Park riverfront shuttle deliveries, Water Street narrow-street protocols, and Chippewa River bluff long-carry requirements.',
+        'Eau Claire County is the primary jurisdiction for Eau Claire (ZIP 54701) and surrounding Chippewa Valley communities. Our Eau Claire County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Phoenix Park riverfront shuttle deliveries, Water Street narrow-street protocols, and Chippewa River bluff long-carry requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Eau Claire western Wisconsin corridor. Pair a reputable interstate linehaul carrier with an Eau Claire County local crew for final-mile shuttle service when your Water Street loft, Phoenix Park condo, or bluff-top driveway requires it. Households still weighing Wisconsin destinations should cross-link to our La Crosse guide for Mississippi River bluff comparison, our Appleton guide for Fox Valley manufacturing stability, our Green Bay guide for Titletown affordability, our Madison guide for Dane County university culture, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 54701.',
         'UW-Eau Claire academic demand, Minnesota spillover affordability, and creative-community inbound volume shape neighborhood preferences across Eau Claire. Young professionals and faculty households often target Water Street and Phoenix Park for walkable riverfront energy and indie nightlife culture. Families prioritizing established school catchments gravitate toward Putnam Heights and adjacent tree-canopy corridors. California, Texas, New York, and Florida remote workers frequently choose downtown and riverfront inventory for lower carrying costs than coastal metros — though still at western Wisconsin value-tier pricing versus Milwaukee premium suburbs. Wherever you land in Eau Claire, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const eauClaireWiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

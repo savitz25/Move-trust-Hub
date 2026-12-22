@@ -18,7 +18,7 @@ const PAGE_TIPS: Record<string, string> = {
   '/moving-calculator':
     'Pro tip: room-by-room inventory beats guessing. Movers price on cubic feet, not vibes.',
   '/companies':
-    'Compare at least three carriers. Reputation scores weigh complaints, years, and verified reviews.',
+    'Compare at least three carriers. Check FMCSA authority, complaints, years on file, and attributed reviews. There is no TrustHub score.',
   '/compare': 'Look past the lowest bid — check FMCSA complaint ratios and insurance options too.',
   '/verify-dot': 'If the DOT number doesn’t match the company name, walk away. Seriously.',
   '/review': 'Real moves, real feedback. Attributed reviews help the whole community.',

@@ -28,7 +28,7 @@ export const centertonArContent: CityHubContent = {
     'Centerton has become Northwest Arkansas\'s fastest-growing affordable entry point — a Benton County city where new construction subdivisions, family-friendly streets, and I-49 access to Bentonville corporate jobs attract Texas, California, Tennessee, and Missouri households priced out of closer-in NWA neighborhoods. Minutes from Walmart headquarters and Rogers employment corridors, Centerton delivers spillover value without sacrificing school quality or suburban safety. Our independent directory lets you compare FMCSA-licensed interstate movers serving Centerton, Decatur, and surrounding Benton County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Centerton ranks among the highest-growth inbound moving markets in Arkansas for 2026 — a direct result of Northwest Arkansas corporate expansion pushing buyers north and west into affordable new-build communities. Whether you are relocating from Dallas, Houston, Nashville, Kansas City, or Southern California for a Bentonville-area job, remote-work flexibility, or lower effective housing costs, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Centerton, Decatur, Highfill, and the expanding Highway 102 and Main Street corridors that connect the city to Bentonville, Rogers, and Cave Springs. Interstate shipments into Centerton almost always involve active construction zones, unfinished subdivision streets, HOA move-in paperwork, and summer peak-season demand on shared NWA carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const centertonArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Centerton area',
       paragraphs: [
         'Centerton sits in Benton County alongside Bentonville, Rogers, Bella Vista, Cave Springs, and Highfill — all sharing carrier lanes on I-49 and Highway 102. Washington County, south and east, covers Fayetteville and Springdale where many Centerton commuters work; confirm whether your carrier prices final delivery in Benton or Washington County when your employer address differs from your home closing.',
-        'Our Benton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Centerton new-build subdivision requires it. Compare Centerton against Bentonville for corporate corridor proximity, Rogers for Pinnacle Hills family amenities, and Bella Vista for recreational lake-and-golf lifestyle — all linked from /moving-to/arkansas.',
+        'Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Centerton new-build subdivision requires it. Compare Centerton against Bentonville for corporate corridor proximity, Rogers for Pinnacle Hills family amenities, and Bella Vista for recreational lake-and-golf lifestyle — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -188,7 +188,7 @@ export const centertonArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tennessee-to-Centerton move and the HOA move-in certificate was handled without last-minute scrambling.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tennessee-to-Centerton move and the HOA move-in certificate was handled without last-minute scrambling.',
       name: 'Kevin S.',
       detail: 'Moved from Nashville to Centerton · Spring 2026',
     },
@@ -238,7 +238,7 @@ export const centertonArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const noblesvilleInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Noblesville corridor',
       paragraphs: [
-        'Hamilton County is the primary jurisdiction for Noblesville city (ZIP 46060), Carmel, and Fishers. Our Hamilton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage shuttle deliveries, downtown narrow-street accessorial protocols, and cross-state corporate closing coordination from Illinois and Ohio origins.',
+        'Hamilton County is the primary jurisdiction for Noblesville city (ZIP 46060), Carmel, and Fishers. Our Hamilton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage shuttle deliveries, downtown narrow-street accessorial protocols, and cross-state corporate closing coordination from Illinois and Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Ohio, California, and Florida into the Noblesville Indianapolis-metro corridor. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your acreage property, narrow downtown street, or long driveway requires it. Households still weighing Indiana corridors should cross-link to our Carmel guide for #1-ranked master-planned comparison, our Fishers guide for tech-entrepreneurial suburban living, our Indianapolis guide for capital-city momentum, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46060.',
         'Historic county-seat charm, Ruoff Music Center culture, and suburban acreage inventory shape neighborhood preferences across Noblesville. Families often target Hazel Dell and northern corridor subdivisions for Noblesville Schools access and larger-lot living. Downtown buyers gravitate toward courthouse square blocks for walkable historic character. Professionals frequently choose White River corridor colonials near park access and I-69 employment routes. Wherever you land in Noblesville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const noblesvilleInContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

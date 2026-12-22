@@ -13,7 +13,7 @@ export function buildCompaniesDirectorySchemaGraph(
   const total = options.total ?? companies.length;
   const pageUrl = `${SITE_URL}/companies`;
   const top = [...companies]
-    .sort((a, b) => (b.reputationScore ?? 0) - (a.reputationScore ?? 0))
+    .sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug))
     .slice(0, limit);
 
   return {
@@ -33,8 +33,8 @@ export function buildCompaniesDirectorySchemaGraph(
       {
         '@type': 'ItemList',
         '@id': `${pageUrl}#itemlist`,
-        name: 'Top FMCSA-Licensed Interstate Movers',
-        itemListOrder: 'https://schema.org/ItemListOrderDescending',
+        name: 'FMCSA-licensed interstate movers',
+        itemListOrder: 'https://schema.org/ItemListOrderAscending',
         numberOfItems: top.length,
         itemListElement: top.map((company, index) => ({
           '@type': 'ListItem',

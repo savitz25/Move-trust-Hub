@@ -28,7 +28,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     'Hillsboro and Beaverton anchor Oregon\'s Silicon Forest — attracting California, Washington, Colorado, and Texas households with Intel and Nike corridor employment, top-rated Washington County schools, suburban family neighborhoods, and MAX light-rail access to Portland. Our independent directory lets you compare FMCSA-licensed interstate movers serving Washington and Clackamas counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Hillsboro, Beaverton, and the greater Washington County corridor remain one of the highest-intent inbound moving markets in the Portland metro for 2026. Whether you are relocating for a Silicon Forest tech transfer, a Nike campus role, or family suburban living with MAX commute access, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Hillsboro, Beaverton, Tigard, Aloha, and surrounding Washington County communities, with corridor context for Clackamas County spillover. Interstate shipments into the Silicon Forest often involve new-build subdivision shuttle trucks, HOA move-day scheduling, rainy-season loading windows, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Silicon Forest',
       paragraphs: [
         'Washington County is the primary jurisdiction for Hillsboro, Beaverton, Tigard, Aloha, and Lake Oswego spillover. Clackamas County to the southeast covers Happy Valley, Oregon City, and Milwaukie for families comparing south-metro suburban alternatives with I-205 and MAX commute access to Washington County employers. Multnomah County to the east serves Portland urban alternatives for households still deciding between city and suburban living.',
-        'Our Washington County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides — including teams experienced with Intel corridor transfers and Nike campus proximity deliveries. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Hillsboro–Beaverton against Portland for urban creative culture and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
+        'Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — including teams experienced with Intel corridor transfers and Nike campus proximity deliveries. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Hillsboro–Beaverton against Portland for urban creative culture and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
       ],
     },
   ],
@@ -175,7 +175,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Intel transfer from Austin.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Intel transfer from Austin.',
       name: 'Marcus T.',
       detail: 'Moved from Austin to Beaverton · June 2026',
     },
@@ -225,7 +225,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

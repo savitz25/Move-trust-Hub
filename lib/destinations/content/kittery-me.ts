@@ -118,7 +118,7 @@ export const kitteryMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Kittery corridor',
       paragraphs: [
-        'York County is the primary jurisdiction for Kittery (ZIP 03904) and surrounding Seacoast Maine communities. Our York County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kittery Point waterfront deliveries, Route 1 shuttle accessorial protocols, and coastal staging.',
+        'York County is the primary jurisdiction for Kittery (ZIP 03904) and surrounding Seacoast Maine communities. Our York County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kittery Point waterfront deliveries, Route 1 shuttle accessorial protocols, and coastal staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and Rhode Island into the Kittery Seacoast corridor. Pair a reputable interstate linehaul carrier with a York County local crew for final-mile shuttle service when your waterfront home, coastal property, or narrow access road requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Brunswick guide for Bowdoin college-town living, our South Portland guide for waterfront commercial corridors, our Bangor guide for central Maine value, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 03904.',
         'Naval shipyard hiring, outlet shopping corridor growth, and Massachusetts-New Hampshire Seacoast spillover shape neighborhood preferences across Kittery. Shipyard professionals often target Route 1 and Kittery Point for employment proximity. Coastal recreation buyers gravitate toward Gerrish Island and Fort Foster waterfront inventory. Commuters frequently choose border-town colonials for Portsmouth and Boston corridor access. Wherever you land in Kittery, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -260,7 +260,7 @@ export const kitteryMeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

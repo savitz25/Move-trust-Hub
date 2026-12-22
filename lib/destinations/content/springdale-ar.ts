@@ -28,7 +28,7 @@ export const springdaleArContent: CityHubContent = {
     'Springdale — home to Tyson Foods headquarters, Northwest Arkansas\'s industrial and logistics backbone, and Arvest Ballpark community energy — draws Texas, Oklahoma, Missouri, and California working families with strong manufacturing employment, diverse neighborhoods, and easy I-49 access to Bentonville, Rogers, and Fayetteville. Our independent directory lets you compare FMCSA-licensed interstate movers serving Springdale, Johnson, Elm Springs, and Washington County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Springdale ranks among the highest-intent affordable relocation destinations in Northwest Arkansas for 2026 — a working-family city with one of the strongest regional economies outside Bentonville\'s corporate premium corridor. Whether you are relocating from Dallas, Oklahoma City, Tulsa, Kansas City, or coastal metros for Tyson Foods supply-chain jobs, logistics careers, healthcare hiring, or NWA affordability, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Springdale, Johnson, Elm Springs, and surrounding Washington County communities along the I-49 corridor. Interstate shipments into Springdale frequently involve industrial-area delivery scheduling, new-build subdivision shuttle requirements on the city\'s expanding east and south sides, diverse multilingual neighborhood access needs, and summer peak-season demand across the broader NWA market — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const springdaleArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Springdale area',
       paragraphs: [
         'Springdale sits in Washington County alongside Fayetteville, Johnson, Elm Springs, and Greenland — the county\'s eastern NWA corridor. Many Springdale residents commute north to Bentonville and Rogers employers in Benton County or west to Fayetteville\'s university and healthcare campuses, making cross-county delivery planning common for households relocating within the metro.',
-        'Our Washington County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Oklahoma, Missouri, and California into Northwest Arkansas on I-49 and I-40. Compare Springdale against Bentonville for corporate NWA premium deliveries, Rogers for balanced family suburban living, and Fayetteville for university-town access constraints — each linked from /moving-to/arkansas. Confirm Johnson and Elm Springs addresses explicitly, and disclose construction-zone or industrial access constraints before booking.',
+        'Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Oklahoma, Missouri, and California into Northwest Arkansas on I-49 and I-40. Compare Springdale against Bentonville for corporate NWA premium deliveries, Rogers for balanced family suburban living, and Fayetteville for university-town access constraints — each linked from /moving-to/arkansas. Confirm Johnson and Elm Springs addresses explicitly, and disclose construction-zone or industrial access constraints before booking.',
       ],
     },
   ],
@@ -181,7 +181,7 @@ export const springdaleArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Oklahoma-to-Springdale move near the Tyson corridor.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Oklahoma-to-Springdale move near the Tyson corridor.',
       name: 'Derek H.',
       detail: 'Moved from Tulsa to Springdale · April 2026',
     },
@@ -231,7 +231,7 @@ export const springdaleArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

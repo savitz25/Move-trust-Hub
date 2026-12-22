@@ -1,9 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight, BadgeCheck } from 'lucide-react';
 import { StarRating } from '@/components/ui/star-rating';
-import { Badge } from '@/components/ui/badge';
 import { reviewHighlights } from '@/lib/trust/trust-data';
-import { MethodologyLink } from '@/components/trust/methodology-link';
 import { cn } from '@/lib/utils';
 
 type ReviewHighlightsProps = {
@@ -14,8 +12,8 @@ type ReviewHighlightsProps = {
 };
 
 export function ReviewHighlights({
-  title = 'Top-Rated Interstate Movers',
-  subtitle = 'Highlighted companies with attributable on-site Google reviews, reputation scores, and FMCSA data you can check yourself.',
+  title = 'Interstate movers with attributed reviews',
+  subtitle = 'Companies with attributable on-site reviews and FMCSA records you can check yourself. Not a ranking.',
   className,
   compact = false,
 }: ReviewHighlightsProps) {
@@ -33,22 +31,17 @@ export function ReviewHighlights({
       </div>
 
       <div className="grid md:grid-cols-3 gap-5 max-w-5xl mx-auto">
-        {reviewHighlights.map((company, index) => (
+        {reviewHighlights.map((company) => (
           <Link
             key={company.slug}
             href={`/companies/${company.slug}`}
             className="group rounded-xl border bg-card p-5 shadow-sm hover:border-primary/40 transition-all"
           >
-            <div className="flex items-start justify-between gap-2 mb-3">
-              <div>
-                <h3 className="font-semibold text-lg group-hover:text-primary transition-colors">
-                  {company.companyName}
-                </h3>
-                <p className="text-xs text-muted-foreground mt-0.5">{company.source}</p>
-              </div>
-              <Badge variant="secondary" className="shrink-0 text-[10px]">
-                #{index + 1}
-              </Badge>
+            <div className="mb-3">
+              <h3 className="font-semibold text-lg group-hover:text-primary transition-colors">
+                {company.companyName}
+              </h3>
+              <p className="text-xs text-muted-foreground mt-0.5">{company.source}</p>
             </div>
 
             <div className="flex items-center gap-2 mb-3">
@@ -62,13 +55,7 @@ export function ReviewHighlights({
               {company.highlight}
             </p>
 
-            <div className="flex items-center justify-between text-sm">
-              <span className="text-muted-foreground">
-                Reputation:{' '}
-                <MethodologyLink anchor="reputationScore" className="font-semibold text-primary">
-                  {company.reputationScore}/100
-                </MethodologyLink>
-              </span>
+            <div className="flex items-center justify-end text-sm">
               <span className="inline-flex items-center gap-1 text-primary font-medium group-hover:underline">
                 View profile <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </span>
@@ -79,10 +66,10 @@ export function ReviewHighlights({
 
       <div className="text-center mt-6">
         <Link
-          href="/companies?sort=reputation"
+          href="/companies"
           className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
         >
-          Browse all movers by reputation score <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          Browse the directory <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>
     </section>

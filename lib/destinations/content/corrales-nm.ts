@@ -118,7 +118,7 @@ export const corralesNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Corrales corridor',
       paragraphs: [
-        'Bernalillo County is the primary jurisdiction for Corrales village (ZIP 87048) and adjacent Albuquerque metro addresses. Our Bernalillo County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with equestrian property deliveries, Bosque long carries, narrow village lane shuttles, and cross-state closing coordination from Texas and Colorado origins.',
+        'Bernalillo County is the primary jurisdiction for Corrales village (ZIP 87048) and adjacent Albuquerque metro addresses. Our Bernalillo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with equestrian property deliveries, Bosque long carries, narrow village lane shuttles, and cross-state closing coordination from Texas and Colorado origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Corrales Rio Grande Metro corridor. Pair a reputable interstate linehaul carrier with a Bernalillo County local crew for final-mile shuttle service when your property, narrow lane, or Bosque driveway requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro employment diversity, our Rio Rancho guide for Intel corridor affordability, our Santa Fe guide for arts-capital prestige, our Los Alamos guide for national-laboratory quality of life, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87048.',
         'Equestrian lifestyle, Bosque recreation, and Albuquerque employment proximity shape neighborhood preferences across Corrales. Horse families often target irrigated acreage parcels for barn access and pasture inventory. Creative professionals gravitate toward village center adobes with walkable dining and gallery culture. Remote workers frequently choose Alameda corridor lots with Sandia views and airport flexibility. Wherever you land in Corrales, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const corralesNmContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

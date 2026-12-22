@@ -116,7 +116,7 @@ export const socasteeScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Socastee corridor',
       paragraphs: [
-        'Horry County is the sole jurisdiction for Socastee (ZIP 29588), with regional carrier networks shared across Myrtle Beach, Conway, and Carolina Forest. Our Horry County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with US-501 corridor logistics and inland Grand Strand delivery patterns.',
+        'Horry County is the sole jurisdiction for Socastee (ZIP 29588), with regional carrier networks shared across Myrtle Beach, Conway, and Carolina Forest. Our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with US-501 corridor logistics and inland Grand Strand delivery patterns.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Socastee\'s inland location means fewer final-mile complications than oceanfront high-rises, but pairing an interstate linehaul carrier with a Horry County local crew still helps when cul-de-sac access or HOA rules require shuttle service.',
         'If you are comparing Socastee movers with Conway or Carolina Forest options, note that all three fall within Horry County — the same local mover directory applies, but drive times and traffic patterns along US-501 versus Highway 501/22 vary by specific neighborhood.',
       ],
@@ -218,7 +218,7 @@ export const socasteeScContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

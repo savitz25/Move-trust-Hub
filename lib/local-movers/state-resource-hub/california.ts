@@ -517,7 +517,7 @@ export const californiaStateResourceHub: StateResourceHubPack = {
         'Search licensed carriers nationwide — same tools used across Move Trust Hub.',
     },
     {
-      label: 'How we score movers',
+      label: 'How we present evidence',
       href: '/about/how-we-score-movers',
       description:
         'Independent methodology — no lead fees, no paid placement for rankings.',
@@ -577,7 +577,7 @@ export const californiaStateResourceHub: StateResourceHubPack = {
       { label: 'BHGS / California DCA — Household Movers', href: 'https://bhgs.dca.ca.gov/' },
       { label: 'DCA official license search', href: 'https://search.dca.ca.gov/' },
       { label: 'FMCSA SAFER', href: 'https://safer.fmcsa.dot.gov/' },
-      { label: 'How we score movers', href: '/about/how-we-score-movers' },
+      { label: 'How we present evidence', href: '/about/how-we-score-movers' },
     ],
   },
   stickyNav: [

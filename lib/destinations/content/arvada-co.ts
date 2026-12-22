@@ -117,7 +117,7 @@ export const arvadaCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Arvada corridor',
       paragraphs: [
-        'Jefferson County is the primary jurisdiction for Arvada (ZIP 80002), Olde Town Square, west-Arvada foothills neighborhoods, and the Ralston Road G-Line corridor. Adams County covers eastern Arvada spillover east of Sheridan Boulevard. Our Jefferson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothills long carries, Olde Town shuttle coordination, and RTD-corridor delivery scheduling from California and Pacific Northwest origins.',
+        'Jefferson County is the primary jurisdiction for Arvada (ZIP 80002), Olde Town Square, west-Arvada foothills neighborhoods, and the Ralston Road G-Line corridor. Adams County covers eastern Arvada spillover east of Sheridan Boulevard. Our Jefferson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothills long carries, Olde Town shuttle coordination, and RTD-corridor delivery scheduling from California and Pacific Northwest origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Washington, and Illinois into the Denver west-metro corridor. Pair a reputable interstate linehaul carrier with a Jefferson or Adams County local crew for final-mile shuttle service when your foothills driveway, Olde Town historic block, or narrow side street requires it. Households still weighing Colorado corridors should cross-link to our Denver guide for urban density, our Boulder guide for Flatirons premium markets, our Golden guide for foothills gateway alternatives, and our Colorado statewide hub at /moving-to/colorado for side-by-side comparison before you commit to ZIP 80002.',
         'Urban-suburban relocation preferences shape delivery logistics across Arvada. Remote workers and creatives often target Olde Town for walkable culture and G-Line access. Outdoor-oriented households gravitate toward west-Arvada foothills inventory with trail proximity. Budget-conscious families explore Adams County spillover for flatter driveways and different school boundaries. Wherever you land in Arvada, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -237,7 +237,7 @@ export const arvadaCoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

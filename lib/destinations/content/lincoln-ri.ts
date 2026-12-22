@@ -118,7 +118,7 @@ export const lincolnRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lincoln corridor',
       paragraphs: [
-        'Providence County is the primary jurisdiction for Lincoln town (ZIP 02865), Cumberland, Providence, and Cranston. Our Providence County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lime Rock village deliveries, Saylesville mill-village accessorial protocols, and I-295 corridor staging.',
+        'Providence County is the primary jurisdiction for Lincoln town (ZIP 02865), Cumberland, Providence, and Cranston. Our Providence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lime Rock village deliveries, Saylesville mill-village accessorial protocols, and I-295 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Lincoln Providence County corridor. Pair a reputable interstate linehaul carrier with a Providence County local crew for final-mile shuttle service when your village property, mill-village home, or narrow suburban street requires it. Households still weighing Rhode Island corridors should cross-link to our Cumberland guide for MA-border commuter value, our Providence guide for cultural capital access, our Cranston guide for Providence-border bustle, our Warwick guide for airport-corridor practicality, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02865.',
         'Providence-adjacent value demand, Lincoln Woods park appeal, and New York-New Jersey quiet-suburb inbound demand shape neighborhood preferences across Lincoln. Families often target Manville and Lincoln Woods corridors for park proximity and school access. Heritage-focused buyers gravitate toward Lime Rock and Saylesville village inventory. Providence commuters frequently choose Lonsdale for corridor convenience. Wherever you land in Lincoln, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const lincolnRiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

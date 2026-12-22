@@ -118,7 +118,7 @@ export const johnstownPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Johnstown corridor',
       paragraphs: [
-        'Cambria County is the primary jurisdiction for Johnstown city (ZIP 15901), Westmont, Richland Township, Ebensburg, and the greater Conemaugh River and Route 219 corridor. Our Cambria County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, riverfront rowhome deliveries, and rural Cambria long-carry protocols.',
+        'Cambria County is the primary jurisdiction for Johnstown city (ZIP 15901), Westmont, Richland Township, Ebensburg, and the greater Conemaugh River and Route 219 corridor. Our Cambria County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, riverfront rowhome deliveries, and rural Cambria long-carry protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Pittsburgh, Ohio, New York, Florida, and Pennsylvania into the Western PA mountain corridor. Pair a reputable interstate linehaul carrier with a Cambria County local crew for final-mile shuttle service when your hillside property, downtown rowhome, or rural acreage requires it. Households still weighing Western Pennsylvania corridors should cross-link to our Pittsburgh guide, our Altoona guide for Allegheny Mountains comparison, our Erie guide for lakeshore alternatives, our Harrisburg guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 15901.',
         'Conemaugh Health System employment, Pittsburgh metro spillover demand, and remote-work affordability seekers shape neighborhood demand across Cambria County. Healthcare professionals often target established neighborhoods near the hospital campus. Pittsburgh spillover buyers frequently choose Westmont and Richland Township for school quality and suburban inventory. Remote workers cluster in downtown Johnstown and riverfront corridors. Rural township buyers prioritize acreage and Laurel Highlands outdoor access. Wherever you land in Cambria County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const johnstownPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

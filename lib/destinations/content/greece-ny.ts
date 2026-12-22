@@ -118,7 +118,7 @@ export const greeceNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Greece corridor',
       paragraphs: [
-        'Monroe County is the primary jurisdiction for Greece (ZIP 14626), Rochester, Brighton, and the greater western Finger Lakes employment corridor. Our Monroe County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and spacious-home final-mile deliveries.',
+        'Monroe County is the primary jurisdiction for Greece (ZIP 14626), Rochester, Brighton, and the greater western Finger Lakes employment corridor. Our Monroe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and spacious-home final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Rochester I-90 corridor. Pair a reputable interstate linehaul carrier with a Monroe County local crew for final-mile shuttle service when your cul-de-sac, extended driveway, or tight park development requires it. Households still weighing Upstate corridors should cross-link to our Cheektowaga guide for Buffalo-metro comparison, our Tonawanda guide for Niagara waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14626.',
         'Greece\'s Lake Ontario proximity, Greece Ridge commercial corridor, and Monroe County\'s position as Rochester\'s primary affordable suburban market shape neighborhood demand across the county. Healthcare professionals often target Greece Ridge and central Greece inventory. Space-seeking families from Florida and California cluster in North Greece and Barnard subdivisions. Remote workers frequently choose lakefront-adjacent properties with home-office capacity. Wherever you land in Monroe County, equal cubic-footage quotes and written shuttle and winter-weather disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const greeceNyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const lafayetteLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lafayette corridor',
       paragraphs: [
-        'Lafayette Parish is the primary jurisdiction for Lafayette city (ZIP 70501), Youngsville, Scott, and Broussard. Our Lafayette Parish directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with River Ranch mixed-use deliveries, university-adjacent scheduling, and cross-state closing coordination from Texas and Florida origins.',
+        'Lafayette Parish is the primary jurisdiction for Lafayette city (ZIP 70501), Youngsville, Scott, and Broussard. Our Lafayette Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with River Ranch mixed-use deliveries, university-adjacent scheduling, and cross-state closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-10 lanes from Texas, Florida, California, and Mississippi into the Lafayette Acadiana corridor. Pair a reputable interstate linehaul carrier with a Lafayette Parish local crew for final-mile shuttle service when your mixed-use property, narrow street, or university-area parking constraint requires it. Households still weighing Louisiana corridors should cross-link to our Baton Rouge guide for capital-region LSU employment, our Lake Charles guide for industrial energy-boom comparison, our Metairie guide for #1-ranked Greater New Orleans suburb value, our Mandeville guide for Northshore waterfront schools, our Houma guide for bayou-authentic affordability, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70501.',
         'Cajun cultural capital living, UL Lafayette education proximity, and healthcare-and-tech employment shape neighborhood preferences across Lafayette. Families often target Ambassador Caffery corridor subdivisions and Youngsville spillover for school access and newer inventory. Young professionals gravitate toward River Ranch and downtown for walkable dining and festival culture. Healthcare workers frequently choose parish inventory near hospital corridors with I-10 commute flexibility. Wherever you land in Lafayette, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const lafayetteLaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

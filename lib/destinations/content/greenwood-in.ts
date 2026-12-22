@@ -118,7 +118,7 @@ export const greenwoodInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Greenwood corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Greenwood city (ZIP 46142) and surrounding southside communities. Our Johnson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and Kentucky origins.',
+        'Johnson County is the primary jurisdiction for Greenwood city (ZIP 46142) and surrounding southside communities. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and Kentucky origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Kentucky, Ohio, and Florida into the Greenwood Indianapolis southside corridor. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Old Town property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Indianapolis guide for capital-city living, our Carmel guide for #1-ranked master-planned comparison, our Fishers guide for tech-entrepreneurial suburban living, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46142.',
         'Southside commercial employment, park-and-trail lifestyle, and short Indy commute shape neighborhood preferences across Greenwood. Families often target Smoky Row and central corridor subdivisions for school access and commercial proximity. Park-oriented buyers gravitate toward Craig Park corridor inventory with trail connectivity. Professionals frequently choose Old Town blocks for walkable main-street character with I-65 employment reach. Wherever you land in Greenwood, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const greenwoodInContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

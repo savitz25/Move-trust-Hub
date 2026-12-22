@@ -118,7 +118,7 @@ export const carmelInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Carmel corridor',
       paragraphs: [
-        'Hamilton County is the primary jurisdiction for Carmel city (ZIP 46032), Fishers, and Noblesville. Our Hamilton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Arts District shuttle deliveries, master-planned cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and California origins.',
+        'Hamilton County is the primary jurisdiction for Carmel city (ZIP 46032), Fishers, and Noblesville. Our Hamilton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Arts District shuttle deliveries, master-planned cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, California, Ohio, and Florida into the Carmel Indianapolis-metro corridor. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your Arts District property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Fishers guide for tech-entrepreneurial comparison, our Indianapolis guide for capital-city living, our Noblesville guide for historic county-seat character, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46032.',
         'Master-planned suburban living, elite school reputation, and Arts District culture shape neighborhood preferences across Carmel. Families often target Clay Township and Meridian corridor subdivisions for Carmel Clay Schools access and Monon Trail connectivity. Arts-and-culture buyers gravitate toward the Design District for walkable gallery and restaurant density. Corporate professionals frequently choose established blocks near US-31 and I-465 employment corridors. Wherever you land in Carmel, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const carmelInContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

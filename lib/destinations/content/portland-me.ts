@@ -118,7 +118,7 @@ export const portlandMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Portland corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Portland city (ZIP 04101), South Portland, Brunswick, Falmouth, Gorham, and Standish. Our Cumberland County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Port walk-up deliveries, Munjoy Hill shuttle accessorial protocols, and downtown COI staging.',
+        'Cumberland County is the primary jurisdiction for Portland city (ZIP 04101), South Portland, Brunswick, Falmouth, Gorham, and Standish. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Port walk-up deliveries, Munjoy Hill shuttle accessorial protocols, and downtown COI staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Portland coastal corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your walk-up, loft conversion, or narrow historic street requires it. Households still weighing Maine corridors should cross-link to our South Portland guide for Willard Beach family comparison, our Brunswick guide for Bowdoin college-town living, our Falmouth guide for elite suburban schools, our Biddeford guide for mill-district creative revival, our Kennebunk guide for coastal luxury, our Bangor guide for affordable central Maine value, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04101.',
         'Maine Medical Center hiring, culinary-economy growth, and Massachusetts-New York creative-economy spillover shape neighborhood preferences across Portland. Healthcare professionals often target the West End and Munjoy Hill for hospital proximity. Food-and-culture buyers gravitate toward Old Port walkable inventory. Creative professionals frequently choose East End and downtown loft corridors. Wherever you land in Portland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -265,7 +265,7 @@ export const portlandMeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

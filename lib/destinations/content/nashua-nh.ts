@@ -118,7 +118,7 @@ export const nashuaNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Nashua corridor',
       paragraphs: [
-        'Hillsborough County is the primary jurisdiction for Nashua city (ZIP 03060), Manchester, and Bedford. Our Hillsborough County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Nashua historic-downtown shuttle deliveries, suburban cul-de-sac accessorial protocols, and Massachusetts-border closing coordination.',
+        'Hillsborough County is the primary jurisdiction for Nashua city (ZIP 03060), Manchester, and Bedford. Our Hillsborough County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Nashua historic-downtown shuttle deliveries, suburban cul-de-sac accessorial protocols, and Massachusetts-border closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Nashua southern-border corridor. Pair a reputable interstate linehaul carrier with a Hillsborough County local crew for final-mile shuttle service when your walk-up, narrow historic street, or cul-de-sac requires it. Households still weighing New Hampshire corridors should cross-link to our Bedford guide for affluent-suburb comparison, our Manchester guide for urban Millyard living, our Portsmouth guide for Seacoast prestige, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03060.',
         'Massachusetts-border commuting, manufacturing and retail hiring, and tax-advantaged living shape neighborhood preferences across Nashua. Boston-commuter households often target South Nashua and North End inventory for Turnpike access. Downtown buyers gravitate toward Main Street walkable condos and mixed-use corridors. Families frequently choose established suburban blocks near top-rated school zones. Wherever you land in Nashua, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const nashuaNhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

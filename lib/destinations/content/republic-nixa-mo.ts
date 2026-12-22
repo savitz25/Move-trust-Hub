@@ -118,7 +118,7 @@ export const republicNixaMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Republic and Nixa corridor',
       paragraphs: [
-        'Christian County is the primary jurisdiction for Republic (ZIP 65738), Nixa, and surrounding southwest Missouri growth communities. Our Christian County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Ozark hillside shuttle staging, new-build HOA-gated deliveries, and Nixa bluff driveway protocols.',
+        'Christian County is the primary jurisdiction for Republic (ZIP 65738), Nixa, and surrounding southwest Missouri growth communities. Our Christian County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Ozark hillside shuttle staging, new-build HOA-gated deliveries, and Nixa bluff driveway protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and South-Central lanes from Arkansas, Texas, Kansas, Illinois, and California into Christian County. Pair a reputable interstate linehaul carrier with a Christian County local crew for final-mile shuttle service when your Ozark hillside home, Republic builder cul-de-sac, or Nixa bluff property requires it. Households still weighing Missouri destinations should cross-link to our Springfield guide for Ozark urban value comparison, our Columbia guide for Mizzou intellectual culture, our Kansas City guide for Northland corporate corridor inventory, our St. Louis guide for Central West End urban value, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 65738 or Nixa.',
         'Arkansas cross-border volume, new-build growth momentum, and Springfield employment spillover shape neighborhood preferences across Republic and Nixa. Young families and remote workers often target Republic new-builds for builder-community amenities and deliberate Springfield commute convenience. Established households gravitate toward Nixa hillside inventory for mature neighborhoods and Christian County school catchments. Arkansas spillover buyers frequently choose Ozark bluff properties for outdoor recreation and Table Rock Lake proximity at lower carrying costs than Bentonville alternatives. Texas transferees gravitate toward Republic subdivisions for new-construction inventory at Ozark price points. Wherever you land in Christian County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const republicNixaMoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

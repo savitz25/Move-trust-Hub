@@ -116,7 +116,7 @@ export const charlotteNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Charlotte metro',
       paragraphs: [
-        'Mecklenburg County is the primary jurisdiction for Charlotte, Uptown, South End, NoDa, Myers Park, SouthPark, Ballantyne, and the city\'s full urban and inner-suburban footprint. Union County to the southeast serves Waxhaw, Weddington, and Indian Trail spillover for families prioritizing top-rated schools and new-construction master-plans. Gaston County to the west covers Belmont and the Lake Wylie corridor for households comparing Charlotte proper against more affordable western suburban inventory. Our Mecklenburg County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Uptown high-rise protocols and historic-district deliveries.',
+        'Mecklenburg County is the primary jurisdiction for Charlotte, Uptown, South End, NoDa, Myers Park, SouthPark, Ballantyne, and the city\'s full urban and inner-suburban footprint. Union County to the southeast serves Waxhaw, Weddington, and Indian Trail spillover for families prioritizing top-rated schools and new-construction master-plans. Gaston County to the west covers Belmont and the Lake Wylie corridor for households comparing Charlotte proper against more affordable western suburban inventory. Our Mecklenburg County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Uptown high-rise protocols and historic-district deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Florida, and California into the Piedmont. Pair a reputable interstate linehaul carrier with a Mecklenburg County local crew for final-mile shuttle service when your South End street, gated community, or Uptown loft requires it. Cross-link to our Mooresville and Raleigh–Durham guides if you are still deciding between urban Charlotte, Lake Norman lakefront, and Research Triangle alternatives.',
       ],
     },
@@ -235,7 +235,7 @@ export const charlotteNcContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

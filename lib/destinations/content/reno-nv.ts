@@ -118,7 +118,7 @@ export const renoNvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Reno corridor',
       paragraphs: [
-        'Washoe County is the primary jurisdiction for Reno (ZIP 89501), Sparks, Incline Village, and surrounding Reno-Tahoe metro communities. Our Washoe County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Midtown narrow-street shuttle deliveries, Old Southwest cul-de-sac protocols, and Damonte Ranch builder-subdivision accessorial requirements.',
+        'Washoe County is the primary jurisdiction for Reno (ZIP 89501), Sparks, Incline Village, and surrounding Reno-Tahoe metro communities. Our Washoe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Midtown narrow-street shuttle deliveries, Old Southwest cul-de-sac protocols, and Damonte Ranch builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Western lanes from California, Arizona, Texas, and Utah into the Reno Washoe corridor. Pair a reputable interstate linehaul carrier with a Washoe County local crew for final-mile shuttle service when your Old Southwest cul-de-sac, Midtown walk-up, or Damonte Ranch HOA-gated home requires it. Households still weighing Nevada destinations should cross-link to our Sparks guide for East-Reno affordability and Sparks Marina comparison, our Incline Village guide for Lake Tahoe alpine luxury, our Carson City guide for Eagle Valley capital stability, our Henderson guide for Clark County family gold standard, our Summerlin guide for Red Rock Canyon luxury, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89501.',
         'Reno tech employment density, Washoe County school-boundary demand, and California affordable-housing spillover shape neighborhood preferences across Reno. Tech and logistics professionals often target Midtown and Old Southwest for walk-to-river proximity and deliberate Truckee Meadows commute alignment. Families prioritizing master-planned suburban growth gravitate toward Damonte Ranch while preserving Washoe County catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Reno corridor homes for emerging metro inventory at lower carrying costs than coastal metros — though still at Washoe premiums versus Sparks spillover. Wherever you land in Reno, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const renoNvContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -1075,8 +1075,8 @@ export function MyMovePlanWizard({
             </div>
 
             <p className="text-xs text-muted-foreground">
-              Top 10 for your pickup area — local first, then statewide, then national (by
-              reputation score).
+              Up to 10 movers for your pickup area — local first, then statewide, then national,
+              in name order. Not a quality ranking.
             </p>
 
             {movers.length === 0 ? (
@@ -1161,9 +1161,7 @@ export function MyMovePlanWizard({
                                   <EditorialReviewVolume count={m.reviewCount} />
                                 </span>
                               </div>
-                              <div className="mt-1 text-xs font-medium text-violet-800">
-                                Score {m.reputationScore}/100
-                              </div>
+
                             </button>
                           );
                         })}

@@ -28,7 +28,7 @@ export const edmondOkContent: CityHubContent = {
     'Edmond — consistently ranked among Oklahoma\'s safest communities with top-rated public schools, family-oriented neighborhoods, and a walkable downtown filled with public art and local dining — draws Texas, California, Colorado, and Missouri households seeking OKC metro employment without inner-city trade-offs. Our independent directory lets you compare FMCSA-licensed interstate movers serving Edmond, north Oklahoma City, and Oklahoma County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Edmond and the north OKC corridor rank among the highest-intent suburban relocation destinations in the South Central United States for 2026. Whether you are relocating from Dallas, Houston, Denver, Kansas City, or coastal metros for aerospace, energy, healthcare, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Edmond, Deer Creek, Oak Tree, Coffee Creek, and surrounding Oklahoma County communities north of the state capital. Interstate shipments into Edmond frequently involve HOA-governed subdivision access, new-build streets that restrict full-size trailers, summer peak-season demand on the I-35 corridor, and tornado-season contingency planning — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const edmondOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Edmond area',
       paragraphs: [
         'Edmond sits in Oklahoma County — the same jurisdiction as Oklahoma City — so our Oklahoma County local mover directory is your primary resource for last-mile and intrastate jobs. Many Edmond commuters work in OKC\'s aerospace corridor along I-40, healthcare campuses in the metro, or energy-sector offices downtown, making dual-location planning common for households storing goods between closings.',
-        'Our Oklahoma County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the OKC metro on I-35 and I-40. Compare Edmond against Oklahoma City for urban delivery constraints, Norman for University of Oklahoma proximity, and Tulsa for northeast Oklahoma cultural depth — each linked from /moving-to/oklahoma.',
+        'Our Oklahoma County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the OKC metro on I-35 and I-40. Compare Edmond against Oklahoma City for urban delivery constraints, Norman for University of Oklahoma proximity, and Tulsa for northeast Oklahoma cultural depth — each linked from /moving-to/oklahoma.',
         'Deer Creek, Piedmont, and Guthrie spillover addresses north and west of Edmond should be confirmed explicitly when requesting quotes — some carriers price to Edmond city center by default while rural or semi-rural deliveries involve additional final-mile time. If your destination is in a master-planned community, include HOA move-in office contact information and approved delivery hours in your quote request to avoid rescheduling fees.',
       ],
     },
@@ -183,7 +183,7 @@ export const edmondOkContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Edmond move and delivered before school started.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Edmond move and delivered before school started.',
       name: 'Michelle K.',
       detail: 'Moved from Sacramento to Coffee Creek · August 2026',
     },
@@ -233,7 +233,7 @@ export const edmondOkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

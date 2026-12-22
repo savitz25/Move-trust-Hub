@@ -14,12 +14,12 @@ Post-deploy smoke: `npm run smoke:network` (production HTTP checks across all fo
 
 **The most trusted, transparent directory for comparing interstate moving companies in the United States.**
 
-A production-ready, full-stack Next.js 15 website featuring 25+ major movers (Allied, United, North American, JK Moving, etc.), advanced filters, side-by-side comparison, verified reviews, FMCSA licensing data, reputation scoring, interactive coverage maps, educational resources, admin tools, and excellent SEO.
+A production-ready, full-stack Next.js 15 website featuring 25+ major movers (Allied, United, North American, JK Moving, etc.), advanced filters, side-by-side comparison, verified reviews, FMCSA licensing data, interactive coverage maps, educational resources, admin tools, and excellent SEO. Move Trust Hub does not publish a proprietary 0–100 score or quality ranking.
 
 ## Key Features
 
 - **Comprehensive Directory** — 25 seeded major interstate movers with rich structured data
-- **Advanced Filtering & Sorting** — Reputation, rating, price, complaint ratio, years, BBB, services, coverage
+- **Advanced Filtering & Sorting** — Name, attributed rating, price, complaint records, years, BBB, services, coverage. No proprietary reputation score.
 - **Powerful Search** — Name, headquarters, specialties, keywords
 - **Company Profiles** — Full details: overview, licensing (USDOT/MC), pricing, pros/cons via data, services, coverage map, recent reviews (multi-source)
 - **Side-by-Side Compare** — Select up to 4 companies. Deep-linkable. Persistent in localStorage via Zustand

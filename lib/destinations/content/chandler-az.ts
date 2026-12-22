@@ -28,7 +28,7 @@ export const chandlerAzContent: CityHubContent = {
     'Chandler — the heart of Arizona\'s Silicon Desert — continues to attract California, Illinois, Washington, and Texas engineers and tech professionals drawn to the Intel corridor, a diversified semiconductor and aerospace employment base, excellent East Valley amenities, and family-friendly neighborhoods minutes from Gilbert schools and Phoenix Sky Harbor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Chandler and the Silicon Desert corridor remain one of the highest-intent inbound moving markets in the East Valley for 2026. Whether you are relocating from San Jose, Austin, Seattle, or Chicago for an Intel transfer, semiconductor supplier role, or engineering position at a Chandler tech campus, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Chandler, the Intel Ocotillo campus corridor, Ocotillo master-planned communities, Sun Lakes, and surrounding Maricopa County neighborhoods. Interstate shipments into Chandler often involve summer heat scheduling, HOA move-day windows, tech-campus relocation timelines, and new-build subdivision shuttle requirements — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -116,7 +116,7 @@ export const chandlerAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Chandler corridor',
       paragraphs: [
-        'Chandler sits within Maricopa County in the East Valley, bordered by Tempe to the west, Mesa and Gilbert to the north, and Queen Creek to the southeast. The Intel Ocotillo campus and Price Road tech corridor form the economic spine of the Silicon Desert. Our Maricopa County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle corporate relocations and HOA logistics common in Chandler\'s master-planned communities.',
+        'Chandler sits within Maricopa County in the East Valley, bordered by Tempe to the west, Mesa and Gilbert to the north, and Queen Creek to the southeast. The Intel Ocotillo campus and Price Road tech corridor form the economic spine of the Silicon Desert. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle corporate relocations and HOA logistics common in Chandler\'s master-planned communities.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Chandler against Gilbert for top-ranked school districts minutes north, Queen Creek for fast-growing upscale suburban alternatives, Tempe for ASU corridor urban energy, and Phoenix for major-metro downtown scale — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your Ocotillo gated community, downtown historic property, or new-build subdivision requires final-mile shuttle service.',
       ],
     },
@@ -187,7 +187,7 @@ export const chandlerAzContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Bay Area-to-Chandler engineering transfer and arrived within the quoted window.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Bay Area-to-Chandler engineering transfer and arrived within the quoted window.',
       name: 'Rajesh P.',
       detail: 'Moved from San Jose to Fulton Ranch Chandler · Spring 2026',
     },
@@ -237,7 +237,7 @@ export const chandlerAzContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

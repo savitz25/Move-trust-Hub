@@ -119,7 +119,7 @@ export const chambersburgPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Chambersburg corridor',
       paragraphs: [
-        'Franklin County is the primary jurisdiction for Chambersburg city (ZIP 17201), Waynesboro, Greencastle, Greene Township, and the greater I-81 Cumberland Valley corridor. Our Franklin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-subdivision protocols, historic downtown shuttle staging, and agricultural-lane rural deliveries.',
+        'Franklin County is the primary jurisdiction for Chambersburg city (ZIP 17201), Waynesboro, Greencastle, Greene Township, and the greater I-81 Cumberland Valley corridor. Our Franklin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-subdivision protocols, historic downtown shuttle staging, and agricultural-lane rural deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the Franklin County corridor. Pair a reputable interstate linehaul carrier with a Franklin County local crew for final-mile shuttle service when your subdivision, downtown property, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Carlisle & Mechanicsburg guide for Cumberland County comparison, our Lancaster guide, our Williamsport guide for north-central affordability, our Altoona guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 17201.',
         'Summit Health, I-81 distribution employers, and the county\'s position as a Cumberland Valley agricultural-and-logistics hub shape neighborhood demand across Franklin County. Maryland and Virginia spillover buyers frequently choose Greene Township and Greencastle subdivisions for school quality. Logistics professionals target Waynesboro and I-81 frontage corridors. Healthcare workers cluster near the hospital campus. Rural township buyers prioritize acreage and agricultural access. Wherever you land in Franklin County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -261,7 +261,7 @@ export const chambersburgPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

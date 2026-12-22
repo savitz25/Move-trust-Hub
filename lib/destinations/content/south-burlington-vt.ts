@@ -118,7 +118,7 @@ export const southBurlingtonVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the South Burlington corridor',
       paragraphs: [
-        'Chittenden County is the primary jurisdiction for South Burlington city (ZIP 05403), Burlington, Essex, Colchester, and Williston. Our Chittenden County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront shuttle deliveries, condo COI accessorial protocols, and suburban subdivision staging.',
+        'Chittenden County is the primary jurisdiction for South Burlington city (ZIP 05403), Burlington, Essex, Colchester, and Williston. Our Chittenden County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront shuttle deliveries, condo COI accessorial protocols, and suburban subdivision staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Champlain Valley corridor. Pair a reputable interstate linehaul carrier with a Chittenden County local crew for final-mile shuttle service when your lakefront property, condo, or narrow suburban street requires it. Households still weighing Vermont corridors should cross-link to our Burlington guide for college-town comparison, our Essex guide for family-friendly village living, our Colchester guide for lakeside suburban value, our Williston guide for upscale school corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05403.',
         'Top-ranked school demand, UVM Medical Center hiring, and Massachusetts-New York suburban spillover shape neighborhood preferences across South Burlington. Families with school-age children often target Dorset Street and Spear Street corridors for district access. Healthcare professionals frequently choose Queen City Park and airport-adjacent inventory for commute convenience. Lake Champlain lifestyle buyers gravitate toward Queen City Park waterfront streets. Wherever you land in South Burlington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const southBurlingtonVtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

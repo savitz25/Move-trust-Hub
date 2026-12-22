@@ -3,7 +3,6 @@
  * Prefer honest scarcity over forced recommendations.
  */
 
-import { moverQualityScore } from '@/lib/local-movers/rank-county-movers';
 import { isTrueLocalMover } from '@/lib/local-movers/locality-rules';
 import type { LocalCounty, LocalMover } from '@/lib/local-movers/types';
 
@@ -64,7 +63,8 @@ export function isRecommendationEligible(mover: LocalMover): boolean {
 }
 
 /**
- * Best / top movers for copy: reputation composite + hard exclusions.
+ * Evidence exclusions only (out of service, unsatisfactory authority, severe BBB grade, thin review basis).
+ * Returned names are A–Z. This is not a quality rank.
  * When requireLocal is true, only true-local movers are considered.
  */
 export function selectRecommendedMovers(
@@ -83,9 +83,9 @@ export function selectRecommendedMovers(
 
   return [...pool]
     .sort((a, b) => {
-      const q = moverQualityScore(b) - moverQualityScore(a);
-      if (q !== 0) return q;
-      return a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
+      const nameDiff = a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
+      if (nameDiff !== 0) return nameDiff;
+      return a.id.localeCompare(b.id);
     })
     .slice(0, limit);
 }

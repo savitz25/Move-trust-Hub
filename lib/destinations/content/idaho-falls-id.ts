@@ -28,7 +28,7 @@ export const idahoFallsIdContent: CityHubContent = {
     'Idaho Falls continues to attract professionals, families, and outdoor enthusiasts drawn by Idaho National Laboratory employment, strong wage growth, affordable housing, and gateway access to Yellowstone and Grand Teton national parks. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bonneville, Jefferson, and Madison counties across eastern Idaho. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Idaho Falls and the surrounding eastern Idaho corridor rank among the fastest-growing inbound markets outside the Treasure Valley for 2026. Whether you are relocating from California, Washington, Utah, or Texas for an INL transfer, healthcare role, or outdoor lifestyle upgrade, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Idaho Falls, Ammon, Shelley, Rigby, Rexburg, and communities across Bonneville, Jefferson, and Madison counties. Interstate shipments into eastern Idaho often involve I-15 corridor scheduling, summer national-park tourism volume, and INL-area security coordination — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -175,7 +175,7 @@ export const idahoFallsIdContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us pick a carrier with a Satisfactory FMCSA rating. Delivery to our Ammon home was on schedule despite summer Yellowstone traffic.',
+        'FMCSA complaint records helped us pick a carrier with a Satisfactory FMCSA rating. Delivery to our Ammon home was on schedule despite summer Yellowstone traffic.',
       name: 'Christopher D.',
       detail: 'Moved from Utah to Idaho Falls · July 2026',
     },
@@ -220,7 +220,7 @@ export const idahoFallsIdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

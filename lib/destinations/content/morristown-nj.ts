@@ -118,7 +118,7 @@ export const morristownNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Morristown corridor',
       paragraphs: [
-        'Morris County is the primary jurisdiction for Morristown (ZIP 07960), Morris Township, Madison, Chatham, Parsippany, and the greater I-287 corporate corridor. Our Morris County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-downtown shuttle protocols, colonial estate long carries, and school-season closing coordination.',
+        'Morris County is the primary jurisdiction for Morristown (ZIP 07960), Morris Township, Madison, Chatham, Parsippany, and the greater I-287 corporate corridor. Our Morris County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-downtown shuttle protocols, colonial estate long carries, and school-season closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Morris County suburban corridor. Pair a reputable interstate linehaul carrier with a Morris County local crew for final-mile shuttle service when your historic downtown property, estate driveway, or tight colonial street requires it. Households still weighing Morris County corridors should cross-link to our Montclair guide for Essex County arts-suburb comparison, our Clifton guide for Passaic County value alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07960.',
         'Morristown\'s Morristown Medical Center campus, Mayo Performing Arts Center programming, and Morris County\'s position as a Fortune 500 and pharma employment hub shape neighborhood demand across the county. Healthcare and corporate professionals often target Morris Township estates and established neighborhoods near downtown. Midtown Direct commuters frequently choose walkable Morristown addresses near the train station. School-focused families cluster in Morris Township, Madison, and Chatham within the same top-rated district orbit. Wherever you land in Morris County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const morristownNjContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

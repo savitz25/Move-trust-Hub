@@ -118,7 +118,7 @@ export const columbusOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Columbus corridor',
       paragraphs: [
-        'Franklin County is the primary jurisdiction for Columbus city (ZIP 43215), Dublin, Powell, and New Albany spillover. Our Franklin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with German Village shuttle deliveries, new-build suburban accessorial protocols, and Intel corridor corporate closing coordination.',
+        'Franklin County is the primary jurisdiction for Columbus city (ZIP 43215), Dublin, Powell, and New Albany spillover. Our Franklin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with German Village shuttle deliveries, new-build suburban accessorial protocols, and Intel corridor corporate closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Florida, and the Northeast into the Columbus Silicon Heartland corridor. Pair a reputable interstate linehaul carrier with a Franklin County local crew for final-mile shuttle service when your historic walk-up, narrow street, or new-build cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Cincinnati guide for riverfront corporate comparison, our Cleveland guide for lakefront healthcare-hub living, our Mentor guide for ranked suburban value, our Pennsylvania statewide hub, our Indiana statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 43215.',
         'Silicon Heartland hiring, capital-region stability, and fast-growing suburban inventory shape neighborhood preferences across Columbus. Tech professionals often target New Albany and Dublin for Intel corridor proximity. Urban buyers gravitate toward Short North and German Village walkable character. Families frequently choose Powell and suburban blocks near top-rated school zones. Wherever you land in Columbus, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const columbusOhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

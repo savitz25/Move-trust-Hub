@@ -103,7 +103,7 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           overallRating: c.overallRating,
           reviewCount: c.reviewCount,
           ratingProvenance: c.ratingProvenance,
-          reputationScore: c.reputationScore,
+          reputationScore: 0,
           yearsInBusiness: c.yearsInBusiness,
           avgPricePerMove: c.avgPricePerMove,
           priceRange: c.priceRange,

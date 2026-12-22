@@ -118,7 +118,7 @@ export const merrimackNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Merrimack corridor',
       paragraphs: [
-        'Hillsborough County is the primary jurisdiction for Merrimack town (ZIP 03054), Nashua, Manchester, and Amherst-area communities. Our Hillsborough County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with cul-de-sac shuttle deliveries, suburban long carries, and winter driveway accessorial protocols.',
+        'Hillsborough County is the primary jurisdiction for Merrimack town (ZIP 03054), Nashua, Manchester, and Amherst-area communities. Our Hillsborough County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with cul-de-sac shuttle deliveries, suburban long carries, and winter driveway accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Merrimack and southern New Hampshire corridor. Pair a reputable interstate linehaul carrier with a Hillsborough County local crew for final-mile shuttle service when your cul-de-sac, colonial, or narrow suburban street requires it. Households still weighing New Hampshire corridors should cross-link to our Amherst guide for historic school-district village comparison, our Dover guide for Seacoast riverside living, our Hanover guide for Dartmouth academic-town living, our Lebanon guide for Upper Valley healthcare comparison, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03054.',
         'Strong school districts, no state income or sales tax, and Nashua–Manchester corridor employment shape neighborhood preferences across Merrimack. Families with school-age children often target Thorntons Ferry and Reeds Ferry for academics and suburban inventory. Tech and healthcare commuters frequently choose Everett Turnpike-adjacent neighborhoods for Nashua and Manchester access. Remote workers from California and Connecticut gravitate toward fringe inventory with tax-advantaged carrying costs and lot size. Wherever you land in Merrimack, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const merrimackNhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

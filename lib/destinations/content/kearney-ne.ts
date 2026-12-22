@@ -118,7 +118,7 @@ export const kearneyNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Kearney corridor',
       paragraphs: [
-        'Buffalo County is the primary jurisdiction for Kearney (ZIP 68847) and surrounding central Nebraska communities along the I-80 and UNK corridors. Our Buffalo County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown narrow-street shuttle deliveries, West Kearney cul-de-sac protocols, and I-80 corridor suburban accessorial requirements.',
+        'Buffalo County is the primary jurisdiction for Kearney (ZIP 68847) and surrounding central Nebraska communities along the I-80 and UNK corridors. Our Buffalo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown narrow-street shuttle deliveries, West Kearney cul-de-sac protocols, and I-80 corridor suburban accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Kearney Buffalo corridor. Pair a reputable interstate linehaul carrier with a Buffalo County local crew for final-mile shuttle service when your downtown walk-up, West Kearney cul-de-sac, or I-80 corridor ranch requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse comparison, our Lincoln guide for brainy capital UNL culture, our Papillion guide for top-ranked Sarpy County suburb inventory, our Hastings guide for college-town value comparison, our Columbus guide for industrial agribusiness corridors, our Fremont guide for Fremont Lakes recreation escape, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68847.',
         'UNK employment density, I-80 hub positioning, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Kearney. University professionals often target East Campus adjacency and downtown for walk-to-UNK proximity and Main Street retail culture. Families prioritizing suburban inventory gravitate toward West Kearney while preserving Buffalo County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose I-80 corridor ranches for newer-build inventory at lower carrying costs than coastal metros and Omaha-Lincoln premiums. Wherever you land in Kearney, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const kearneyNeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

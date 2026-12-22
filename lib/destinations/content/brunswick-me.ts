@@ -118,7 +118,7 @@ export const brunswickMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brunswick corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Brunswick (ZIP 04011), Portland, Falmouth, Gorham, and South Portland. Our Cumberland County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, Federal Street Victorian accessorial protocols, and college-town shuttle staging.',
+        'Cumberland County is the primary jurisdiction for Brunswick (ZIP 04011), Portland, Falmouth, Gorham, and South Portland. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, Federal Street Victorian accessorial protocols, and college-town shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Brunswick Midcoast corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your walk-up, Victorian conversion, or narrow historic street requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Falmouth guide for affluent coastal schools, our Gorham guide for suburban USM corridors, our Kittery guide for border coastal access, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04011.',
         'Bowdoin hiring, Amtrak Downeaster commuter growth, and Massachusetts-Rhode Island creative-economy spillover shape neighborhood preferences across Brunswick. University faculty often target Federal Street and downtown corridors for campus proximity. Families frequently choose Cooks Corner for school-district value. Downtown culture buyers gravitate toward Maine Street walkable inventory. Wherever you land in Brunswick, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -260,7 +260,7 @@ export const brunswickMeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

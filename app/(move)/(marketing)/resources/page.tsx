@@ -88,7 +88,7 @@ export default function ResourcesPage() {
           </Link>
         </h2>
         <p className="text-sm text-muted-foreground mb-4">
-          County-level guides across all 50 states with 3–5 vetted local movers, cost
+          County-level guides across all 50 states with listed local movers, cost
           estimates, and moving tips for your area.
         </p>
         <Link

@@ -116,7 +116,7 @@ export const surfsideBeachScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Surfside Beach corridor',
       paragraphs: [
-        'Horry County is the sole jurisdiction for Surfside Beach, and our Horry County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with beach-town shuttle delivery and pier-adjacent parking logistics.',
+        'Horry County is the sole jurisdiction for Surfside Beach, and our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with beach-town shuttle delivery and pier-adjacent parking logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your street cannot accommodate a 53-foot trailer.',
         'Compare Surfside Beach with sibling Grand Strand hubs — North Myrtle Beach for Main Street and Cherry Grove nightlife, Atlantic Beach for historic coastal heritage, and Garden City Beach for pier-village living spanning Horry and Georgetown counties — using our Myrtle Beach cluster guides before you finalize a destination neighborhood.',
       ],
@@ -233,7 +233,7 @@ export const surfsideBeachScContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

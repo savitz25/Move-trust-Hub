@@ -45,7 +45,7 @@ export const guides: GuideEntry[] = [
   {
     slug: 'how-to-choose',
     title: 'How to Choose an Interstate Mover in 2026',
-    excerpt: 'A step-by-step framework using reputation scores, licensing verification, and quote evaluation.',
+    excerpt: 'A step-by-step framework using FMCSA authority, complaint records, attributed reviews, and quote evaluation. No proprietary score.',
     category: 'Buying Guide',
     href: '/resources/how-to-choose',
     related: ['carrier-vs-broker', 'fmcsa', 'interstate-moving-insurance', 'scams', 'move-size-weight', 'routes'],

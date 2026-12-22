@@ -115,8 +115,9 @@ describe('listing field projection', () => {
 describe('listing reputation rank', () => {
   it('default listing SQL does not read google_data or public_scrape_data', () => {
     assert.equal(listingSqlOmitsHeavyJson(PLAIN_REPUTATION_LISTING_SQL), true);
-    assert.match(PLAIN_REPUTATION_LISTING_SQL, /COALESCE\(c\.reputation_score, 0\)/);
-    assert.match(PLAIN_REPUTATION_LISTING_SQL, /ORDER BY v\.reputation_key DESC, v\.id ASC/);
+    assert.match(PLAIN_REPUTATION_LISTING_SQL, /lower\(COALESCE\(c\.name, ''\)\)/);
+    assert.match(PLAIN_REPUTATION_LISTING_SQL, /ORDER BY v\.name_key ASC, v\.id ASC/);
+    assert.doesNotMatch(PLAIN_REPUTATION_LISTING_SQL, /reputation_score/);
     assert.match(PLAIN_REPUTATION_LISTING_SQL, /SELECT count\(\*\)::bigint AS total_count/);
     assert.match(PLAIN_REPUTATION_LISTING_SQL, /LEFT JOIN paged p ON true/);
     assert.match(PLAIN_REPUTATION_LISTING_SQL, /service_scope IS DISTINCT FROM 'intrastate'/);
@@ -220,20 +221,20 @@ describe('listing reputation rank', () => {
       row('other-scope', 8, { serviceScope: 'regional' }),
     ];
     const page = pageReputationListing(rows, 0, 10);
-    assert.deepEqual(page.ids, ['visible', 'null-state', 'other-scope']);
+    assert.deepEqual(page.ids, ['null-state', 'other-scope', 'visible']);
     assert.equal(page.total, 3);
   });
 
-  it('orders null reputation with zero and breaks ties by id', () => {
+  it('orders by name and ignores reputation score', () => {
     const rows = [
-      row('m', 0),
-      row('a', null),
-      row('z', 0),
-      row('b', 5),
+      row('m', 0, { name: 'Middle' }),
+      row('a', null, { name: 'Alpha' }),
+      row('z', 100, { name: 'Alpha' }),
+      row('b', 5, { name: 'Zebra' }),
     ];
     assert.deepEqual(
       rows.slice().sort(compareReputationListing).map((item) => item.id),
-      ['b', 'a', 'm', 'z']
+      ['a', 'z', 'm', 'b']
     );
   });
 

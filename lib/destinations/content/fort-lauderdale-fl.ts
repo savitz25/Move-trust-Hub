@@ -119,7 +119,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Fort Lauderdale metro',
       paragraphs: [
-        'Broward County is the primary jurisdiction for Fort Lauderdale, Hollywood, and Pompano Beach. Miami-Dade County to the south serves Miami spillover for families comparing both metros. Palm Beach County to the north covers Boca Raton and Delray Beach. Our Broward County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Broward County is the primary jurisdiction for Fort Lauderdale, Hollywood, and Pompano Beach. Miami-Dade County to the south serves Miami spillover for families comparing both metros. Palm Beach County to the north covers Boca Raton and Delray Beach. Our Broward County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. Pair a reputable interstate linehaul carrier with a Broward County local crew for final-mile shuttle service when your property requires it.',
       ],
     },
@@ -196,7 +196,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     },
     {
       quote:
-        'We compared three FMCSA-licensed carriers on identical calculator inventory. Reputation scores helped us skip a broker with complaint history and save $1,600 versus the lowest phone bid.',
+        'We compared three FMCSA-licensed carriers on identical calculator inventory. FMCSA complaint records helped us skip a broker with complaint history and save $1,600 versus the lowest phone bid.',
       name: 'Michael T.',
       detail: 'Moved from New York to Victoria Park · March 2026',
     },

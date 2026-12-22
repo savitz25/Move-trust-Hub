@@ -118,7 +118,7 @@ export const lakeCharlesLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lake Charles corridor',
       paragraphs: [
-        'Calcasieu Parish is the primary jurisdiction for Lake Charles (ZIP 70601), Westlake, Sulphur, Moss Bluff, and Prien Lake. Our Calcasieu Parish directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with petrochemical-corridor shuttle deliveries, elevated-home accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'Calcasieu Parish is the primary jurisdiction for Lake Charles (ZIP 70601), Westlake, Sulphur, Moss Bluff, and Prien Lake. Our Calcasieu Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with petrochemical-corridor shuttle deliveries, elevated-home accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Lake Charles I-10 corridor. Pair a reputable interstate linehaul carrier with a Calcasieu Parish local crew for final-mile shuttle service when your Prien Lake subdivision, industrial-community street, or narrow lakefront block requires it. Households still weighing Louisiana corridors should cross-link to our Lafayette guide for Cajun Country comparison, our Houma guide for bayou affordability, our Baton Rouge guide for capital-region employment, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70601.',
         'Industrial employment, energy-boom investment, and I-10 corridor affordability shape neighborhood preferences across Lake Charles. Families often target Moss Bluff and Prien Lake for Calcasieu Parish school access and lake recreation. Energy-sector professionals gravitate toward Westlake and Sulphur for refinery and chemical corridor proximity. Texas spillover households frequently choose South Lake Charles subdivisions with straightforward I-10 commute access. Wherever you land in Lake Charles, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const lakeCharlesLaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

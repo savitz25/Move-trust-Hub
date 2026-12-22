@@ -118,7 +118,7 @@ export const prairievilleLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Prairieville corridor',
       paragraphs: [
-        'Ascension Parish is the primary jurisdiction for Prairieville (ZIP 70769), Dutchtown, Galvez, Oak Grove, Duplessis, and Gonzales, with East Baton Rouge Parish immediately northwest covering Baton Rouge capital-city employment. Our Ascension Parish directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with new-construction shuttle deliveries, subdivision accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'Ascension Parish is the primary jurisdiction for Prairieville (ZIP 70769), Dutchtown, Galvez, Oak Grove, Duplessis, and Gonzales, with East Baton Rouge Parish immediately northwest covering Baton Rouge capital-city employment. Our Ascension Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with new-construction shuttle deliveries, subdivision accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Prairieville I-10 and I-12 corridor. Pair a reputable interstate linehaul carrier with an Ascension Parish local crew for final-mile shuttle service when your Dutchtown gated community, new-build cul-de-sac, or narrow subdivision street requires it. Households still weighing Louisiana corridors should cross-link to our Baton Rouge guide for capital-city comparison, our Houma guide for bayou affordability, our Lake Charles guide for energy-boom employment, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70769.',
         'Ascension Parish school reputation, new-construction growth, and Baton Rouge employment proximity shape neighborhood preferences across Prairieville. Families often target Dutchtown and Galvez for parish school access and master-planned amenities. Corporate professionals gravitate toward Oak Grove and Duplessis for I-10 Baton Rouge commute flexibility. Texas spillover households frequently choose Gonzales-adjacent inventory with commercial-corridor convenience. Wherever you land in Prairieville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const prairievilleLaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

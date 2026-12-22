@@ -194,7 +194,7 @@ const fmcsaSteps = [
   'Visit the FMCSA Company Snapshot at fmcsa.dot.gov (or protectyourmove.gov)',
   'Verify operating authority status shows "Authorized" for Household Goods',
   'Review complaint ratios, safety ratings, and fleet size',
-  'Cross-reference with Move Trust Hub reputation scores and attributable on-site reviews',
+  'Cross-reference the same USDOT on Move Trust Hub and read attributed reviews. There is no TrustHub score',
 ];
 
 const schoolScheduleTips = [
@@ -224,7 +224,7 @@ const faqs = [
   {
     question: 'How far in advance should I book an interstate mover in 2026?',
     answer:
-      'For peak summer season (May through September), book 4 to 6 weeks in advance to secure a licensed, highly rated carrier. For off-peak months (October through April), a window of 2 to 3 weeks is generally sufficient — though earlier is always safer.',
+      'For peak summer season (May through September), book 4 to 6 weeks in advance to secure a licensed carrier with capacity. For off-peak months (October through April), a window of 2 to 3 weeks is generally sufficient — though earlier usually means more availability.',
   },
   {
     question: 'Do moving prices increase on weekends?',
@@ -593,8 +593,8 @@ export default function BestTimeToMovePage() {
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Move Trust Hub is a completely independent directory — we do not accept paid
-              placements from moving carriers. Use our transparent tools to evaluate top-rated
-              interstate movers based on attributable reviews and industry-reported volumes, FMCSA complaint ratios, and reputation scores.
+              placements from moving carriers. Compare interstate movers using attributable reviews,
+              reported shipment volume, and FMCSA complaint records. We do not publish a score.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg" className="shadow-sm">

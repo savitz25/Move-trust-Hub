@@ -118,7 +118,7 @@ export const libertyMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Liberty corridor',
       paragraphs: [
-        'Clay County is the primary jurisdiction for Liberty (ZIP 64068), Kansas City Northland communities, and surrounding KC metro growth corridors. Our Clay County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic square walk-up protocols, Shoal Creek corridor shuttle staging, and Northland builder HOA-gated deliveries.',
+        'Clay County is the primary jurisdiction for Liberty (ZIP 64068), Kansas City Northland communities, and surrounding KC metro growth corridors. Our Clay County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic square walk-up protocols, Shoal Creek corridor shuttle staging, and Northland builder HOA-gated deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Kansas, Illinois, Texas, California, and Florida into Clay County. Pair a reputable interstate linehaul carrier with a Clay County local crew for final-mile shuttle service when your historic square walk-up, Shoal Creek cul-de-sac, or Northland builder home requires it. Households still weighing Missouri destinations should cross-link to our Kansas City guide for riverfront-and-Northland cultural comparison, our Lee\'s Summit guide for Longview Lake prestige inventory, our St. Charles guide for Katy Trail river-city character, our Columbia guide for Mizzou intellectual culture, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 64068.',
         'Kansas cross-state-line volume, historic square lifestyle appeal, and Kansas City corporate spillover shape neighborhood preferences across Liberty. Young professionals and empty nesters often target the historic square for walk-to-dining proximity and festival-season community energy. Families prioritizing school catchments gravitate toward Shoal Creek corridor neighborhoods while preserving Clay County boundaries. Kansas spillover buyers frequently choose Northland builder inventory for new-construction amenities at lower carrying costs than Johnson County alternatives. Texas and California transferees gravitate toward William Jewell College corridor homes for I-35 commute convenience. Wherever you land in Liberty, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const libertyMoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

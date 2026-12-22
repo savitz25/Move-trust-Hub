@@ -118,7 +118,7 @@ export const maldenMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Malden corridor',
       paragraphs: [
-        'Middlesex County is the primary jurisdiction for Malden city (ZIP 02148), Medford, Everett, and surrounding inner-ring Boston communities. Our Middlesex County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with triple-decker stairwell deliveries, Malden Center shuttle staging, and Orange Line corridor accessorial protocols.',
+        'Middlesex County is the primary jurisdiction for Malden city (ZIP 02148), Medford, Everett, and surrounding inner-ring Boston communities. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with triple-decker stairwell deliveries, Malden Center shuttle staging, and Orange Line corridor accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the I-93 Malden corridor. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your walk-up, triple-decker, or narrow street property requires it. Households still weighing inner-ring Boston corridors should cross-link to our Somerville guide for GLX urban comparison, our Cambridge guide for Kendall Square innovation, our Quincy guide for Red Line South Shore value, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02148.',
         'Orange Line commuter demand, diverse culinary corridor appeal, and New York-New Jersey spillover volume shape neighborhood preferences across Malden. Downtown Boston commuters often target Malden Center and Pleasant Street for T access and walkability. New York and New Jersey spillover buyers frequently choose Bellrock triple-decker inventory at accessible price points. Families gravitate toward Oak Grove single-family parcels with transit proximity. Wherever you land in Malden, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const maldenMaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

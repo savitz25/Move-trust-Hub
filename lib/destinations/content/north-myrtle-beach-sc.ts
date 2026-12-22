@@ -120,7 +120,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the North Myrtle Beach corridor',
       paragraphs: [
-        'Horry County is the primary jurisdiction for North Myrtle Beach, Cherry Grove, Ocean Drive, and the Barefoot Resort communities. Our Horry County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with oceanfront condo protocols and gated-community shuttle delivery.',
+        'Horry County is the primary jurisdiction for North Myrtle Beach, Cherry Grove, Ocean Drive, and the Barefoot Resort communities. Our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with oceanfront condo protocols and gated-community shuttle delivery.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your building or HOA requires it. If your closing is near the North Carolina border, also review movers serving Brunswick and New Hanover counties for spillover coverage into the Little River and Calabash corridor.',
         'Compare North Myrtle Beach with sibling Grand Strand hubs — Surfside Beach for quieter Family Beach living, Atlantic Beach for historic coastal heritage, and Garden City Beach for pier-village charm spanning Horry and Georgetown counties — using our Myrtle Beach cluster guides before you finalize a destination neighborhood.',
       ],
@@ -213,7 +213,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     },
     {
       quote:
-        'We compared four FMCSA-licensed carriers on the same cubic footage from our calculator. The reputation scores helped us avoid a broker with open complaints and save over $1,600 versus the lowest phone quote.',
+        'We compared four FMCSA-licensed carriers on the same cubic footage from our calculator. FMCSA complaint records helped us avoid a broker with open complaints and save over $1,600 versus the lowest phone quote.',
       name: 'Karen M.',
       detail: 'Moved from Pennsylvania to Main Street area · March 2026',
     },
@@ -273,7 +273,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

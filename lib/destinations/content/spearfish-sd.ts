@@ -118,7 +118,7 @@ export const spearfishSdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Spearfish corridor',
       paragraphs: [
-        'Lawrence County is the primary jurisdiction for Spearfish (ZIP 57783), Lead, and surrounding northern Black Hills communities. Our Lawrence County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Spearfish Canyon shuttle deliveries, hillside driveway protocols, and downtown Main Street narrow-street accessorial requirements.',
+        'Lawrence County is the primary jurisdiction for Spearfish (ZIP 57783), Lead, and surrounding northern Black Hills communities. Our Lawrence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Spearfish Canyon shuttle deliveries, hillside driveway protocols, and downtown Main Street narrow-street accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-90 lanes from Wyoming, Colorado, Nebraska, and Minnesota into the Spearfish Lawrence corridor. Pair a reputable interstate linehaul carrier with a Lawrence County local crew for final-mile shuttle service when your Spearfish Canyon address, hillside colonial, or downtown Main Street walk-up requires it. Households still weighing South Dakota destinations should cross-link to our Rapid City guide for Pennington County gateway and Mount Rushmore corridor comparison, our Box Elder guide for Ellsworth AFB military-corridor inventory, our statewide hub at /moving-to/south-dakota for side-by-side corridor comparison, and our Nebraska guide for Omaha-Lincoln spillover context before you commit to ZIP 57783.',
         'BHSU academic density, Spearfish Canyon outdoor culture, and Wyoming-Colorado affordable-housing spillover shape neighborhood preferences across Spearfish. Faculty and staff households often target campus-adjacent corridors and downtown Main Street for walkability and deliberate BHSU proximity. Outdoor-forward families gravitate toward Spearfish Canyon and northern Black Hills hillside inventory for trailhead access and canyon views. California, Texas, Colorado, New York, and Florida remote workers frequently choose downtown condos and established ranches for lower carrying costs than coastal and Front Range metros — though still at Lawrence County northern Black Hills premiums versus eastern South Dakota alternatives. Wherever you land in Spearfish, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const spearfishSdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -119,7 +119,7 @@ export const savannahGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Savannah corridor',
       paragraphs: [
-        'Chatham County is the primary jurisdiction for Savannah city (ZIP 31401), Pooler spillover, Garden City port logistics communities, and the islands corridor. Our Chatham County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Historic District shuttle deliveries, island-bridge accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
+        'Chatham County is the primary jurisdiction for Savannah city (ZIP 31401), Pooler spillover, Garden City port logistics communities, and the islands corridor. Our Chatham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Historic District shuttle deliveries, island-bridge accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and the Carolinas into the Savannah coastal corridor. Pair a reputable interstate linehaul carrier with a Chatham County local crew for final-mile shuttle service when your Historic District property, narrow street, or island community requires it. Households still weighing Georgia corridors should cross-link to our Pooler guide for Hyundai EV boomtown comparison, our Atlanta guide for capital-city employment, our Hilton Head guide for Lowcountry lifestyle comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 31401.',
         'Historic coastal character, port-economy growth, and tourism employment shape neighborhood preferences across Savannah. Culture-and-walkability buyers gravitate toward the Historic District and Ardsley Park for Forsyth Park access and restaurant density. Port-and-logistics professionals often target Garden City and west Chatham for employment proximity. Island lifestyle households frequently choose Skidaway and Wilmington corridors for marsh views and coastal recreation. Wherever you land in Savannah, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const savannahGaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

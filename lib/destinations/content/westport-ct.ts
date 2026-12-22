@@ -118,7 +118,7 @@ export const westportCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Westport corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Westport (ZIP 06880), Greenwich, Stamford, Fairfield, and surrounding Gold Coast communities. Our Fairfield County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Saugatuck Victorian deliveries, Compo Beach road shuttle staging, and Greens Farms driveway logistics.',
+        'Fairfield County is the primary jurisdiction for Westport (ZIP 06880), Greenwich, Stamford, Fairfield, and surrounding Gold Coast communities. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Saugatuck Victorian deliveries, Compo Beach road shuttle staging, and Greens Farms driveway logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Metro-North corridor lanes from New York, New Jersey, Florida, and California into Fairfield County. Pair a reputable interstate linehaul carrier with a Fairfield County local crew for final-mile shuttle service when your Saugatuck Victorian, Compo Beach road, or Greens Farms cul-de-sac requires it. Households still weighing Gold Coast destinations should cross-link to our Greenwich guide for ultra-exclusive estate comparison, our Stamford guide for corporate tower living, our Fairfield guide for university-town beaches, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06880.',
         'Staples school-district demand, Compo Beach lifestyle buying, and New York creative-class spillover shape neighborhood preferences across Westport. Families prioritizing academics often target Greens Farms and Coleytown inventory. New York spillover buyers frequently choose Saugatuck and downtown for walkable arts culture. Coastal lifestyle seekers gravitate toward Compo Beach and Longshore Club proximity. Wherever you land in Westport, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -248,7 +248,7 @@ export const westportCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

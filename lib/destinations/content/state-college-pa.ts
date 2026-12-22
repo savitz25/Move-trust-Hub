@@ -118,7 +118,7 @@ export const stateCollegePaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the State College corridor',
       paragraphs: [
-        'Centre County is the primary jurisdiction for State College borough (ZIP 16801), Bellefonte, Boalsburg, Ferguson Township, Patton Township, and the greater Penn State and Route 322 corridor. Our Centre County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university move-in week scheduling, new-subdivision protocols, and Bellefonte historic-district deliveries.',
+        'Centre County is the primary jurisdiction for State College borough (ZIP 16801), Bellefonte, Boalsburg, Ferguson Township, Patton Township, and the greater Penn State and Route 322 corridor. Our Centre County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university move-in week scheduling, new-subdivision protocols, and Bellefonte historic-district deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Philadelphia, Pittsburgh, New York, Maryland, and Pennsylvania into the I-99 and Route 322 Central PA corridor. Pair a reputable interstate linehaul carrier with a Centre County local crew for final-mile shuttle service when your subdivision, downtown walk-up, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Harrisburg Capital Region guide, our Lancaster guide, our Carlisle & Mechanicsburg guide, our Pittsburgh guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 16801.',
         'Penn State faculty hiring, Mount Nittany Medical Center recruitment, and State College Area School District demand shape neighborhood preferences across Centre County. University employees often target College Heights, Park Forest, and campus-adjacent neighborhoods. Healthcare professionals frequently choose inventory near the hospital corridor. Families with school-age children cluster in Ferguson and Patton township subdivisions. Bellefonte attracts buyers wanting historic architecture with State College amenities minutes away. Wherever you land in Centre County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const stateCollegePaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -116,7 +116,7 @@ export const apexFuquayVarinaNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Apex / Fuquay-Varina corridor',
       paragraphs: [
-        'Wake County is the primary jurisdiction for Apex, Fuquay-Varina, Holly Springs spillover, and southwest Wake County\'s full suburban footprint. Our Wake County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with master-planned subdivision protocols, HOA move-day coordination, and downtown Apex historic deliveries.',
+        'Wake County is the primary jurisdiction for Apex, Fuquay-Varina, Holly Springs spillover, and southwest Wake County\'s full suburban footprint. Our Wake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with master-planned subdivision protocols, HOA move-day coordination, and downtown Apex historic deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, California, and Florida into the Research Triangle. Pair a reputable interstate linehaul carrier with a Wake County local crew for final-mile shuttle service when your subdivision entrance, HOA-restricted street, or downtown Apex property requires it. Cross-link to our Raleigh & Durham and Wendell guides if you are still deciding between southwest Wake and other Triangle alternatives.',
       ],
     },
@@ -225,7 +225,7 @@ export const apexFuquayVarinaNcContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

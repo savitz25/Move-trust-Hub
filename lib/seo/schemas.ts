@@ -163,7 +163,7 @@ export function buildAboutPageSchemaGraph() {
         url: aboutUrl,
         name: 'About Move Trust Hub & Trust Center',
         description:
-          'Our mission, how we calculate reputation scores, data sources, tools we offer, and important disclaimers.',
+          'Our mission, how we present FMCSA records and attributed reviews, data sources, tools we offer, and important disclaimers. No proprietary score.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${SITE_URL}/#organization` },
         inLanguage: 'en-US',

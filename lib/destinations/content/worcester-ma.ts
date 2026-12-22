@@ -118,7 +118,7 @@ export const worcesterMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Worcester corridor',
       paragraphs: [
-        'Worcester County is the primary jurisdiction for Worcester city (ZIP 01608), Shrewsbury, Auburn, and the greater I-90 Central Massachusetts corridor. Our Worcester County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown loft deliveries, triple-decker accessorial protocols, and Pike corridor shuttle staging.',
+        'Worcester County is the primary jurisdiction for Worcester city (ZIP 01608), Shrewsbury, Auburn, and the greater I-90 Central Massachusetts corridor. Our Worcester County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown loft deliveries, triple-decker accessorial protocols, and Pike corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the I-90 Worcester corridor. Pair a reputable interstate linehaul carrier with a Worcester County local crew for final-mile shuttle service when your downtown loft, triple-decker, or suburban cul-de-sac requires it. Households still weighing Central Massachusetts corridors should cross-link to our Framingham guide for MetroWest comparison, our Cambridge guide for Kendall Square innovation, our Lexington guide for Route 128 academics, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 01608.',
         'UMass Chan hiring, college semester demand, and New York-New Jersey affordability spillover shape neighborhood preferences across Worcester County. Healthcare professionals often target neighborhoods near the medical campus. College faculty frequently choose West Side and Indian Lake for quieter residential inventory. New York and New Jersey spillover buyers gravitate toward Greendale and Tatnuck suburban parcels. Downtown revitalization attracts loft buyers and remote workers seeking Canal District walkability. Wherever you land in Worcester County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const worcesterMaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

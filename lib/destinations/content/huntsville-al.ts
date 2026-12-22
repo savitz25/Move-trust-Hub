@@ -29,7 +29,7 @@ export const huntsvilleAlContent: CityHubContent = {
     'Huntsville — the Rocket City — anchors North Alabama\'s defense, aerospace, and biotech boom with NASA Marshall Space Flight Center, Redstone Arsenal, Cummings Research Park, and a dense contractor ecosystem drawing high-earning engineers from California, Texas, Florida, and Georgia. Downtown revitalization, Bridge Street Town Centre, and the U.S. Space & Rocket Center give the metro cultural depth rare for a mid-size Southern market, while spillover demand pushes families into Madison\'s top-rated school suburbs and Athens\' affordable Limestone County subdivisions. Our independent directory lets you compare FMCSA-licensed interstate movers serving Madison County and the greater Huntsville corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Huntsville and its North Alabama suburbs rank among the fastest-growing inbound moving destinations in the Southeast for 2026. Whether you are relocating on a Redstone Arsenal or NASA contractor transfer from San Diego, Austin, Tampa, or Atlanta, accepting a defense or aerospace role at Cummings Research Park, or joining Huntsville\'s expanding biotech cluster, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why engineers and defense families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why engineers and defense families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Huntsville, Madison, Athens, and surrounding Madison, Limestone, and Morgan County communities, with corridor context for I-565 and I-65 lane deliveries shared across the Rocket City metro. Interstate shipments into Huntsville often involve Redstone Arsenal security coordination, new-build subdivision shuttle requirements in Research Park-adjacent neighborhoods, and summer peak-season demand on dedicated Tennessee Valley carrier routes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const huntsvilleAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Huntsville metro',
       paragraphs: [
-        'Madison County is the primary jurisdiction for Huntsville and Madison — the two largest cities in the Rocket City corridor. Limestone County, immediately west, covers Athens and affordable spillover subdivisions where many Huntsville commuters settle. Morgan County to the south includes Decatur and additional Research Park-adjacent communities. Our Madison County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides experienced with defense-area deliveries and Research Park corporate relocations.',
+        'Madison County is the primary jurisdiction for Huntsville and Madison — the two largest cities in the Rocket City corridor. Limestone County, immediately west, covers Athens and affordable spillover subdivisions where many Huntsville commuters settle. Morgan County to the south includes Decatur and additional Research Park-adjacent communities. Our Madison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides experienced with defense-area deliveries and Research Park corporate relocations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Florida, and Georgia into North Alabama. Pair a reputable interstate linehaul carrier with a Madison County local crew for final-mile shuttle service when your Research Park subdivision or Jones Valley hillside property requires it. Compare Huntsville against Madison for premier family suburbs, Athens for affordable historic charm, and coastal Baldwin County markets if you are weighing Alabama corridors statewide — all linked from /moving-to/alabama.',
       ],
     },
@@ -189,7 +189,7 @@ export const huntsvilleAlContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Huntsville move and our home-office equipment was inventoried correctly.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Huntsville move and our home-office equipment was inventoried correctly.',
       name: 'Kevin S.',
       detail: 'Moved from Austin to Jones Valley · Spring 2026',
     },
@@ -239,7 +239,7 @@ export const huntsvilleAlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

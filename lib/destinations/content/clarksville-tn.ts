@@ -116,7 +116,7 @@ export const clarksvilleTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Clarksville metro',
       paragraphs: [
-        'Montgomery County is the primary jurisdiction for Clarksville, Sango, St. Bethlehem, New Providence, and the city\'s full suburban footprint. Stewart County to the west covers rural addresses and Kentucky-border communities with spillover demand from Fort Campbell-adjacent relocations. Our Montgomery County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with PCS protocols, off-base housing deliveries, and new-construction subdivision access.',
+        'Montgomery County is the primary jurisdiction for Clarksville, Sango, St. Bethlehem, New Providence, and the city\'s full suburban footprint. Stewart County to the west covers rural addresses and Kentucky-border communities with spillover demand from Fort Campbell-adjacent relocations. Our Montgomery County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with PCS protocols, off-base housing deliveries, and new-construction subdivision access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Texas, California, Georgia, and Kentucky into north Middle Tennessee. Pair a reputable interstate linehaul carrier with a Montgomery County local crew for final-mile shuttle service when your subdivision street or off-base rental requires it. Cross-link to our Nashville guide if you are comparing Clarksville affordability against Music City employment options.',
       ],
     },
@@ -235,7 +235,7 @@ export const clarksvilleTnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -28,7 +28,7 @@ export const littleRockArContent: CityHubContent = {
     'Little Rock anchors central Arkansas as the state capital — a riverfront city where government agencies, banking headquarters, Baptist Health and UAMS healthcare campuses, and a revitalized downtown draw Texas, Tennessee, Missouri, and California households seeking professional employment, Arkansas River Trail recreation, and urban amenities without coastal price tags. Hillcrest bungalows, West Little Rock subdivisions, and North Little Rock river views each offer distinct relocation profiles on the I-30 and I-40 corridors. Our independent directory lets you compare FMCSA-licensed interstate movers serving Little Rock, Pulaski County, and the greater central Arkansas metro. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Little Rock remains one of the highest-intent inbound moving markets in central Arkansas for 2026 — a state-capital employment hub that competes with Northwest Arkansas for professional relocations while offering riverfront lifestyle, historic neighborhood character, and I-40 connectivity to Memphis, Dallas, and beyond. Whether you are relocating from Houston, Dallas, Nashville, Memphis, or Southern California for government transfers, healthcare hiring, banking careers, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Little Rock, North Little Rock, Sherwood, Maumelle, and surrounding Pulaski County communities along the Arkansas River corridor. Interstate shipments into Little Rock often involve downtown high-rise elevator reservations, riverfront parking constraints, Hillcrest narrow-street access, West Little Rock HOA move-in scheduling, and summer peak-season demand on I-30 and I-40 carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const littleRockArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Little Rock metro',
       paragraphs: [
         'Little Rock spans Pulaski County — the primary jurisdiction for Little Rock, North Little Rock, Sherwood, Maumelle, Jacksonville, and Wrightsville deliveries. Saline County immediately south covers Benton and Bryant bedroom communities where many Little Rock commuters live; Faulkner County north covers Conway along the I-40 corridor. Confirm whether your carrier prices final delivery in Pulaski, Saline, or Faulkner County when your closing address differs from your employment location.',
-        'Our Pulaski County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into central Arkansas on I-30 and I-40. Pair a reputable interstate linehaul carrier with a Pulaski County local crew for final-mile service when your downtown high-rise or Hillcrest historic home requires specialized access. Compare Little Rock against Conway for college-town affordability, Benton and Bryant for Saline County suburbs, and Northwest Arkansas cities for corporate NWA relocations — all linked from /moving-to/arkansas.',
+        'Our Pulaski County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into central Arkansas on I-30 and I-40. Pair a reputable interstate linehaul carrier with a Pulaski County local crew for final-mile service when your downtown high-rise or Hillcrest historic home requires specialized access. Compare Little Rock against Conway for college-town affordability, Benton and Bryant for Saline County suburbs, and Northwest Arkansas cities for corporate NWA relocations — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -188,7 +188,7 @@ export const littleRockArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tennessee-to-Little Rock healthcare transfer and the Hillcrest long carry up a narrow staircase was quoted correctly upfront.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tennessee-to-Little Rock healthcare transfer and the Hillcrest long carry up a narrow staircase was quoted correctly upfront.',
       name: 'Dr. Patricia N.',
       detail: 'Moved from Nashville to Hillcrest · Spring 2026',
     },
@@ -238,7 +238,7 @@ export const littleRockArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

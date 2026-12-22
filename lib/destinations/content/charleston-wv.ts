@@ -118,7 +118,7 @@ export const charlestonWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Charleston corridor',
       paragraphs: [
-        'Kanawha County is the primary jurisdiction for Charleston (ZIP 25301), South Hills, Kanawha City, Cross Lanes, Dunbar, and the greater I-64 central West Virginia corridor. Our Kanawha County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Capitol Complex session-season deliveries, historic East End shuttle protocols, and South Hills hillside staging.',
+        'Kanawha County is the primary jurisdiction for Charleston (ZIP 25301), South Hills, Kanawha City, Cross Lanes, Dunbar, and the greater I-64 central West Virginia corridor. Our Kanawha County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Capitol Complex session-season deliveries, historic East End shuttle protocols, and South Hills hillside staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Ohio, Kentucky, and North Carolina into the I-64 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Kanawha County local crew for final-mile shuttle service when your historic downtown property, hillside home, or condo building requires it. Households still weighing Appalachian urban corridors should cross-link to our Hurricane & Teays Valley guide for I-64 suburban family growth, our Morgantown guide for WVU research-market comparison, our Bridgeport guide for Harrison County schools, our Richmond guide for Virginia capital-city comparison, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25301.',
         'Charleston\'s CAMC and Thomas Health campuses, Capitol Complex employment, and East End arts corridor shape neighborhood demand across Kanawha County. State employees often target downtown and South Hills proximity to government offices. Healthcare professionals cluster near hospital campuses in Kanawha City and South Hills. Young professionals and creatives favor East End walkability and riverfront trail access. Wherever you land in the county, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -260,7 +260,7 @@ export const charlestonWvContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

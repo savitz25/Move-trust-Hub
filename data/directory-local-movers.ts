@@ -54,12 +54,13 @@ export const directoryLocalMovers: Record<string, LocalMover> = Object.fromEntri
     })
 );
 
+/** Directory ids in name order. Not a quality rank. */
 export const directoryMoverIdsByReputation: string[] = seedCompanies
   .filter(
     (company) =>
       company.isVerified && assessLicense(company.usdotNumber, company.mcNumber).isDisplayable
   )
-  .sort((a, b) => b.reputationScore - a.reputationScore)
+  .sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug))
   .map((company) =>
     EXISTING_DIRECTORY_CATALOG_IDS.has(company.slug)
       ? company.slug

@@ -115,7 +115,7 @@ export const wildwoodFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Wildwood corridor',
       paragraphs: [
-        'Sumter County is the primary jurisdiction for Wildwood, Oxford, and Coleman, with Lake County to the east serving Leesburg and Clermont spillover and Marion County to the north covering Ocala for families comparing horse-country alternatives. Our Sumter County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with active-adult community gate protocols and new-construction suburban deliveries.',
+        'Sumter County is the primary jurisdiction for Wildwood, Oxford, and Coleman, with Lake County to the east serving Leesburg and Clermont spillover and Marion County to the north covering Ocala for families comparing horse-country alternatives. Our Sumter County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with active-adult community gate protocols and new-construction suburban deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Midwest, and Ohio Valley into central Florida. Pair a reputable interstate linehaul carrier with a Sumter County local crew for final-mile shuttle service when your gated community or narrow subdivision street requires it.',
       ],
     },
@@ -221,7 +221,7 @@ export const wildwoodFlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

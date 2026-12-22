@@ -118,7 +118,7 @@ export const hicksvilleNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hicksville corridor',
       paragraphs: [
-        'Nassau County is the primary jurisdiction for Hicksville (ZIP 11801), Massapequa Park, and the greater central-and-South Shore LIRR corridor. Our Nassau County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with LIRR-adjacent parking protocols, parkway shuttle staging, and retail-corridor final-mile deliveries.',
+        'Nassau County is the primary jurisdiction for Hicksville (ZIP 11801), Massapequa Park, and the greater central-and-South Shore LIRR corridor. Our Nassau County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with LIRR-adjacent parking protocols, parkway shuttle staging, and retail-corridor final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Long Island NYC-metro corridor. Pair a reputable interstate linehaul carrier with a Nassau County local crew for final-mile shuttle service when your LIRR station block, parkway routing, or retail-corridor address requires it. Households still weighing Long Island corridors should cross-link to our Massapequa Park guide for quiet village alternatives, our Lindenhurst guide for maritime South Shore comparison, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 11801.',
         'Hicksville\'s LIRR junction connectivity, Broadway Mall retail economy, and Nassau County\'s position as central Long Island\'s primary transit hub shape neighborhood demand across the county. Commuters often target station-adjacent and parkway-access inventory. Retail-and-healthcare workers cluster near Route 106 commercial corridors. Remote workers from Florida and California frequently choose townhouses with home-office space and quick LIRR access. Wherever you land in Nassau County, equal cubic-footage quotes and written parking and shuttle disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const hicksvilleNyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

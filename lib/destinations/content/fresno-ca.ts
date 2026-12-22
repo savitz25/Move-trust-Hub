@@ -29,7 +29,7 @@ export const fresnoCaContent: CityHubContent = {
     'Fresno anchors California\'s San Joaquin Valley — an agriculture powerhouse drawing Bay Area, Los Angeles, and out-of-state households seeking affordable family living, growing healthcare and logistics employment, and Central Valley lifestyle without coastal housing premiums. Clovis, North Fresno, and Fig Garden suburbs expand daily as spillover buyers trade San Francisco and San Jose price tags for four-bedroom yards and short drives to Sierra foothills recreation. Our independent directory lets you compare FMCSA-licensed interstate and intrastate movers serving Fresno County and the greater Central Valley corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fresno and its Clovis suburbs rank among the fastest-growing affordable California inbound destinations for 2026. Whether you are relocating intrastate from Oakland, San Jose, or Los Angeles on a remote-work or family budget shift, or moving interstate from Texas, Arizona, Washington, or Nevada, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Fresno, Clovis, Sanger, Selma, and surrounding Fresno County communities, with corridor context for Madera, Kings, and Tulare counties on shared Highway 99 and I-5 lanes. Shipments into the Central Valley often involve summer heat loading windows above 100°F, agricultural-property long carries, new-build subdivision shuttle requirements, and peak-season demand on I-5 and Highway 99 — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const fresnoCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Fresno metro',
       paragraphs: [
-        'Fresno County is the primary jurisdiction for Fresno, Clovis, Sanger, Selma, and portions of the central San Joaquin Valley corridor. Madera County immediately north, Kings County south, and Tulare County southeast share regional mover networks — many Fresno relocations compare quotes across county lines when choosing between Clovis, Madera, and Visalia-area addresses. Our Fresno County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Fresno County is the primary jurisdiction for Fresno, Clovis, Sanger, Selma, and portions of the central San Joaquin Valley corridor. Madera County immediately north, Kings County south, and Tulare County southeast share regional mover networks — many Fresno relocations compare quotes across county lines when choosing between Clovis, Madera, and Visalia-area addresses. Our Fresno County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from the Bay Area, Los Angeles, Texas, Arizona, and Washington into the Central Valley. Pair a reputable interstate linehaul carrier with a Fresno County local crew for final-mile shuttle service when your Clovis subdivision or agricultural property requires it. Compare Fresno against Stockton for port-adjacent Bay Area spillover, Modesto for Stanislaus County value between the Bay Area and Yosemite, and Bakersfield for southern Central Valley energy-sector employment — all linked from /moving-to/california.',
       ],
     },
@@ -189,7 +189,7 @@ export const fresnoCaContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Fresno move and the agricultural shop equipment in our garage was inventoried correctly.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Fresno move and the agricultural shop equipment in our garage was inventoried correctly.',
       name: 'Robert K.',
       detail: 'Moved from Austin to North Fresno · Spring 2026',
     },
@@ -239,7 +239,7 @@ export const fresnoCaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

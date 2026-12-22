@@ -119,7 +119,7 @@ export const eriePaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Erie corridor',
       paragraphs: [
-        'Erie County is the primary jurisdiction for Erie city (ZIP 16501), Millcreek Township, Harborcreek, Lawrence Park, and the greater I-90 Great Lakes corridor. Our Erie County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with bayfront COI protocols, Presque Isle Parkway routing, and suburban shuttle staging.',
+        'Erie County is the primary jurisdiction for Erie city (ZIP 16501), Millcreek Township, Harborcreek, Lawrence Park, and the greater I-90 Great Lakes corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with bayfront COI protocols, Presque Isle Parkway routing, and suburban shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, Ohio, and Pennsylvania into the Erie County corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your bayfront building, downtown property, or tight suburban street requires it. Households still weighing Pennsylvania corridors should cross-link to our Pittsburgh guide for Western PA tech comparison, our Altoona guide for Allegheny Mountains affordability, our Williamsport guide for north-central value, our Lancaster guide, our Chambersburg guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 16501.',
         'UPMC Hamot, Erie\'s maritime downtown revitalization, and the county\'s position as Pennsylvania\'s only Great Lakes port city shape neighborhood demand across Erie County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Millcreek Township and Harborcreek subdivisions for school quality and lake access. Remote workers cluster in downtown bayfront conversions. Lake-adjacent buyers prioritize Presque Isle trail and beach proximity. Wherever you land in Erie County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -261,7 +261,7 @@ export const eriePaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

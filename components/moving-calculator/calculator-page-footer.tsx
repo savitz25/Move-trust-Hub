@@ -81,7 +81,7 @@ function CalculatorPageFooterInner() {
               href="/about/how-we-score-movers"
               className="text-primary font-medium hover:underline"
             >
-              Trust Center — how we score and vet movers
+              Trust Center — evidence and vetting, no TrustHub score
             </Link>
           </li>
         </ul>

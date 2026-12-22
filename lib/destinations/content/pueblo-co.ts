@@ -117,7 +117,7 @@ export const puebloCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Pueblo corridor',
       paragraphs: [
-        'Pueblo County is the primary jurisdiction for Pueblo city (ZIP 81003), Pueblo West, Belmont, the Historic Arkansas Riverwalk, and Union Avenue Historic Commercial District. Our Pueblo County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle coordination, retiree downsizing inventory surveys, and southern I-25 corridor delivery scheduling from Texas and Arizona origins.',
+        'Pueblo County is the primary jurisdiction for Pueblo city (ZIP 81003), Pueblo West, Belmont, the Historic Arkansas Riverwalk, and Union Avenue Historic Commercial District. Our Pueblo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle coordination, retiree downsizing inventory surveys, and southern I-25 corridor delivery scheduling from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate southern Colorado lanes from Texas, Arizona, Florida, and California into the I-25 corridor south of Colorado Springs. Pair a reputable interstate linehaul carrier with a Pueblo County local crew for final-mile shuttle service when your Union Avenue historic block or Riverwalk-adjacent street requires it. Households still weighing Colorado corridors should cross-link to our Colorado Springs guide for military and aerospace alternatives, our Denver guide for Front Range employment density, our statewide hub at /moving-to/colorado for cluster comparison, and our New Mexico guide for households also evaluating Albuquerque or Santa Fe affordability plays.',
         'Budget-conscious and retiree relocation preferences shape delivery logistics across Pueblo. Downsizing households often target Union Avenue and Belmont for walkable historic character. Retirees gravitate toward Pueblo West patio homes and golf-community inventory with simpler driveway access. Young families pursue four-bedroom value near the Riverwalk that Front Range metros stopped offering at comparable budgets. Wherever you land in Pueblo County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes — even when your linehaul estimate looks like a bargain.',
       ],
@@ -237,7 +237,7 @@ export const puebloCoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

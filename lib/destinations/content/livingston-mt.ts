@@ -118,7 +118,7 @@ export const livingstonMtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Livingston corridor',
       paragraphs: [
-        'Park County is the primary jurisdiction for Livingston (ZIP 59047), Paradise Valley gateway communities, Emigrant spillover, and surrounding Yellowstone River corridor neighborhoods. Our Park County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Livingston shuttle staging, Yellowstone River bluff long carries, and Paradise Valley ranch-property accessorial protocols.',
+        'Park County is the primary jurisdiction for Livingston (ZIP 59047), Paradise Valley gateway communities, Emigrant spillover, and surrounding Yellowstone River corridor neighborhoods. Our Park County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Livingston shuttle staging, Yellowstone River bluff long carries, and Paradise Valley ranch-property accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, Idaho, California, Texas, Colorado, New York, and Florida into the Livingston Yellowstone gateway corridor. Pair a reputable interstate linehaul carrier with a Park County local crew for final-mile shuttle service when your downtown Livingston narrow street, Paradise Valley ranch driveway, or Yellowstone River bluff property requires it. Households still weighing Montana destinations should cross-link to our Bozeman guide for Gallatin Valley tech-and-outdoor comparison, our Billings guide for eastern Montana economic scale, our Hamilton guide for Bitterroot sanctuary pace, our Missoula guide for Clark Fork creative capital culture, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59047.',
         'Film-industry heritage culture, Paradise Valley outdoor recreation, and Washington-California creative spillover shape neighborhood preferences across Livingston. Creative professionals often target downtown Livingston for gallery-district walkability and genuine small-town arts infrastructure. Paradise Valley gateway buyers prioritize Absaroka views, ranch acreage, and Yellowstone access without Big Sky resort premiums. New York and California transferees frequently choose river-bluff inventory for fly-fishing culture and remote-work authenticity. Wherever you land in Park County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const livingstonMtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

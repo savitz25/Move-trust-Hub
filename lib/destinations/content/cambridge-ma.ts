@@ -118,7 +118,7 @@ export const cambridgeMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cambridge corridor',
       paragraphs: [
-        'Middlesex County is the primary jurisdiction for Cambridge city (ZIP 02139), Somerville, Newton, Waltham, and Lexington. Our Middlesex County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI deliveries, Victorian walk-up accessorial protocols, and Kendall Square shuttle staging.',
+        'Middlesex County is the primary jurisdiction for Cambridge city (ZIP 02139), Somerville, Newton, Waltham, and Lexington. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI deliveries, Victorian walk-up accessorial protocols, and Kendall Square shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, California, and Florida into the Kendall Square Cambridge corridor. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your high-rise, walk-up, or narrow square property requires it. Households still weighing Greater Boston innovation corridors should cross-link to our Somerville guide for GLX urban comparison, our Brookline guide for prestigious urban-suburban schools, our Newton guide for Garden City villages, our Waltham guide for Route 128 employment, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02139.',
         'Kendall Square biotech hiring, Harvard and MIT faculty appointments, and California-New York tech spillover demand shape neighborhood preferences across Cambridge. Biotech professionals often target Kendall Square and East Cambridge for campus proximity. University faculty frequently choose Porter Square and North Cambridge for quieter residential inventory. New York and California spillover buyers gravitate toward Central Square and Inman Square walkable corridors. Wherever you land in Cambridge, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const cambridgeMaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

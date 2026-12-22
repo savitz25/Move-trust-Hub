@@ -28,7 +28,7 @@ export const fayettevilleArContent: CityHubContent = {
     'Fayetteville brings University of Arkansas energy, Dickson Street\'s live-music and restaurant scene, a progressive college-town culture, and a walkable historic square — all within one of Northwest Arkansas\'s fastest-growing metros. Texas, California, Tennessee, and Missouri households relocate here for research-university jobs, arts and outdoor lifestyle, and affordability that undercuts Nashville and Austin while staying minutes from Bentonville\'s corporate corridor on I-49. Our independent directory lets you compare FMCSA-licensed interstate movers serving Washington County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fayetteville ranks among the highest-intent inbound moving destinations in Washington County and the broader NWA corridor for 2026. Whether you are joining University of Arkansas faculty or staff, relocating from Dallas or Nashville for quality of life, or moving a family into a Johnson or east Fayetteville subdivision, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Fayetteville, the historic square, Dickson Street corridor, Johnson, and surrounding Washington County communities. Interstate shipments into Fayetteville often involve college-town lease turnover peaks in late summer, historic-district narrow access, and shared NWA carrier lanes with Bentonville and Rogers — factors that affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const fayettevilleArContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Fayetteville metro',
       paragraphs: [
-        'Washington County is the primary jurisdiction for Fayetteville, Johnson, Elm Springs, and portions of the southern NWA corridor. Benton County, immediately north, covers Bentonville and Rogers — many Fayetteville commuters and university hires compare delivery logistics across both counties when finalizing an address. Our Washington County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with university-area turnover and historic-district access.',
+        'Washington County is the primary jurisdiction for Fayetteville, Johnson, Elm Springs, and portions of the southern NWA corridor. Benton County, immediately north, covers Bentonville and Rogers — many Fayetteville commuters and university hires compare delivery logistics across both counties when finalizing an address. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with university-area turnover and historic-district access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your historic-square-area property or campus-adjacent rental requires it. Compare Fayetteville against Springdale for affordable NWA entry, Bentonville for corporate corridor jobs, and Rogers for family suburban balance — all linked from /moving-to/arkansas.',
       ],
     },
@@ -182,7 +182,7 @@ export const fayettevilleArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Fayetteville move and delivery landed inside the August window we needed.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Fayetteville move and delivery landed inside the August window we needed.',
       name: 'Marcus W.',
       detail: 'Moved from Dallas to Johnson · July 2026',
     },
@@ -232,7 +232,7 @@ export const fayettevilleArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

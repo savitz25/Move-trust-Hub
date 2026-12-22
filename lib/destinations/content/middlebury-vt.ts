@@ -118,7 +118,7 @@ export const middleburyVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Middlebury corridor',
       paragraphs: [
-        'Addison County is the primary jurisdiction for Middlebury town (ZIP 05753), Vergennes, Bristol, and surrounding western Vermont communities. Our Addison County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian walk-up deliveries, Town Green shuttle accessorial protocols, and village staging.',
+        'Addison County is the primary jurisdiction for Middlebury town (ZIP 05753), Vergennes, Bristol, and surrounding western Vermont communities. Our Addison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian walk-up deliveries, Town Green shuttle accessorial protocols, and village staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Middlebury Addison County corridor. Pair a reputable interstate linehaul carrier with an Addison County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow village street requires it. Households still weighing Vermont corridors should cross-link to our Burlington guide for Champlain Valley comparison, our Montpelier guide for capital-city living, our Rutland guide for affordable mountain access, our Brattleboro guide for southern gateway corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05753.',
         'Middlebury College hiring, nonprofit sector demand, and Massachusetts-New York arts spillover shape neighborhood preferences across Middlebury. University faculty often target college hill and Town Green corridors for campus proximity. Creative professionals frequently choose East Middlebury and village walkable inventory. Farmland-lifestyle buyers gravitate toward Route 7 corridor properties with agricultural views. Wherever you land in Middlebury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const middleburyVtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const willistonNdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Williston corridor',
       paragraphs: [
-        'Williams County is the primary jurisdiction for Williston (ZIP 58801) and surrounding Bakken energy communities. Our Williams County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Eastside walk-up shuttle deliveries, Westside cul-de-sac staging protocols, and energy-corridor rural accessorial requirements.',
+        'Williams County is the primary jurisdiction for Williston (ZIP 58801) and surrounding Bakken energy communities. Our Williams County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Eastside walk-up shuttle deliveries, Westside cul-de-sac staging protocols, and energy-corridor rural accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains western lanes from Montana, South Dakota, Texas, and Minnesota into the Williston Williams corridor. Pair a reputable interstate linehaul carrier with a Williams County local crew for final-mile shuttle service when your Westside cul-de-sac, Eastside walk-up, or rural Bakken-adjacent home requires it. Households still weighing North Dakota destinations should cross-link to our Dickinson guide for Badlands gateway and Theodore Roosevelt National Park comparison, our Minot guide for Magic City and Air Force Base corridor living, our Bismarck guide for polished capital core stability, our Mandan guide for historic western Missouri River character, our Fargo guide for Red River Valley tech-and-culture pioneer inventory, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58801.',
         'Bakken employment density, Williams County housing turnover, and Montana-Texas energy-transfer spillover shape neighborhood preferences across Williston. Energy professionals often target Eastside corridors for established inventory and deliberate downtown proximity. Families prioritizing newer-build subdivisions gravitate toward Westside cul-de-sacs while preserving Williams County school catchments. California, Texas, Montana, New York, and Florida transferees frequently choose Williston State College-adjacent inventory for academic community energy at lower carrying costs than coastal metros. Wherever you land in Williston, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const willistonNdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

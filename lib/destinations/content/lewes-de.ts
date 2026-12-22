@@ -118,7 +118,7 @@ export const lewesDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lewes corridor',
       paragraphs: [
-        'Sussex County is the primary jurisdiction for Lewes (ZIP 19958), Rehoboth Beach, and Milton. Our Sussex County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pine Creek gate protocols, Historic Lewes shuttle staging, and Cape Region waterfront deliveries.',
+        'Sussex County is the primary jurisdiction for Lewes (ZIP 19958), Rehoboth Beach, and Milton. Our Sussex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pine Creek gate protocols, Historic Lewes shuttle staging, and Cape Region waterfront deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Northeast and Mid-Atlantic lanes from Pennsylvania, New York, New Jersey, and Florida into Sussex County. Pair a reputable interstate linehaul carrier with a Sussex County local crew for final-mile shuttle service when your Historic Lewes cottage, Pine Creek estate, or Savannahs cul-de-sac requires it. Households still weighing Delaware destinations should cross-link to our Rehoboth Beach guide for boardwalk summer-capital comparison, our Milton guide for Dogfish Head craft-beer village pace, our Milford guide for Mispillion River arts-corridor value, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19958.',
         'Retirement migration volume, second-home demand, and Pennsylvania spillover buying shape neighborhood preferences across Lewes. Affluent retirees often target Historic Lewes and the Cape Region for walkable heritage lanes and marsh-front tranquility. Golf enthusiasts gravitate toward Pine Creek fairway inventory. Families prioritizing planned-community amenities choose Savannahs and western Lewes suburban stock. Wherever you land in Lewes, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const lewesDeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

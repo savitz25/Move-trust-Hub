@@ -116,7 +116,7 @@ export const hickoryNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Hickory metro',
       paragraphs: [
-        'Catawba County is the primary jurisdiction for Hickory, Conover, Newton, Claremont, and the county\'s lakefront and suburban footprint. Burke County to the west and Alexander County to the north cover hillside spillover addresses with mountain-terrain delivery requirements. Our Catawba County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothills shuttle logistics, lakefront staging, and rural driveway access.',
+        'Catawba County is the primary jurisdiction for Hickory, Conover, Newton, Claremont, and the county\'s lakefront and suburban footprint. Burke County to the west and Alexander County to the north cover hillside spillover addresses with mountain-terrain delivery requirements. Our Catawba County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothills shuttle logistics, lakefront staging, and rural driveway access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Florida, New York, Ohio, and Georgia into western North Carolina. Pair a reputable interstate linehaul carrier with a Catawba County local crew for final-mile shuttle service when your hillside property, lakefront street, or historic neighborhood requires it. Cross-link to our Charlotte and Mooresville guides if you are still deciding between foothills affordability and Charlotte metro employment options.',
       ],
     },
@@ -240,7 +240,7 @@ export const hickoryNcContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

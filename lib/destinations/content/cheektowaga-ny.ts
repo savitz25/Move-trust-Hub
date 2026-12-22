@@ -118,7 +118,7 @@ export const cheektowagaNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cheektowaga corridor',
       paragraphs: [
-        'Erie County is the primary jurisdiction for Cheektowaga (ZIP 14225), Tonawanda, Buffalo, and the greater Niagara Frontier employment corridor. Our Erie County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and Buffalo-metro final-mile deliveries.',
+        'Erie County is the primary jurisdiction for Cheektowaga (ZIP 14225), Tonawanda, Buffalo, and the greater Niagara Frontier employment corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and Buffalo-metro final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Buffalo I-90 corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your cul-de-sac, extended driveway, or tight post-war street grid requires it. Households still weighing Upstate corridors should cross-link to our Greece guide for Rochester-area comparison, our Tonawanda guide for Niagara waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14225.',
         'Cheektowaga\'s budget-friendly housing stock, Cheektowaga Town Park recreation, and Erie County\'s position as Buffalo\'s primary affordable suburban market shape neighborhood demand across the county. Healthcare professionals often target Walden corridor and airport-adjacent inventory. Budget-conscious families from Florida and New Jersey cluster in post-war ranch neighborhoods. First-time Upstate buyers frequently choose colonials near top-rated school corridors. Wherever you land in Erie County, equal cubic-footage quotes and written shuttle and winter-weather disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const cheektowagaNyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

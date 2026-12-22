@@ -1,9 +1,8 @@
 /**
- * Ranking contract for the default public company listing.
- * Matches directory_query_page's reputation branch:
- * COALESCE(reputation_score, 0) DESC, id ASC.
- * Null scores sort with zero, then the id tie-breaker keeps pages stable.
- * The count is computed before LIMIT so an offset past the last row stays exact.
+ * Order contract for the default public company listing.
+ * Name A–Z, then id. This is not a quality rank and does not read
+ * reputation_score. The count is computed before LIMIT so an offset
+ * past the last row stays exact.
  */
 import type { DirectoryFilterInput } from '@/lib/directory/filter-companies';
 
@@ -13,7 +12,9 @@ export const VISIBLE_PUBLICATION_STATES = ['PUBLISHABLE', 'INDEXABLE', 'VERIFIED
 
 export type ListingRankRow = {
   id: string;
-  reputationScore: number | null;
+  /** Kept for callers that still carry the stored column. Not a sort key. */
+  reputationScore?: number | null;
+  name?: string | null;
   publicationState?: string | null;
   serviceScope?: string | null;
 };
@@ -25,7 +26,7 @@ export type ListingRankRow = {
 export const PLAIN_REPUTATION_LISTING_SQL = `
 WITH visible AS (
   SELECT c.id,
-         COALESCE(c.reputation_score, 0) AS reputation_key
+         lower(COALESCE(c.name, '')) AS name_key
     FROM public.companies c
    WHERE (
            c.publication_state IS NULL
@@ -40,7 +41,7 @@ totals AS (
 paged AS (
   SELECT v.id::text AS company_id
     FROM visible v
-   ORDER BY v.reputation_key DESC, v.id ASC
+   ORDER BY v.name_key ASC, v.id ASC
   OFFSET $1
    LIMIT $2
 )
@@ -125,7 +126,12 @@ function plainFilterValueIsInactive(key: keyof DirectoryFilterInput, value: unkn
     case 'recordedHqCity':
       return textIsBlank(value);
     case 'sort':
-      return textIsBlank(value) || value === 'reputation';
+      return (
+        textIsBlank(value) ||
+        value === 'reputation' ||
+        value === 'name' ||
+        value === 'relevance'
+      );
     case 'minRating':
       return (
         value == null ||
@@ -186,17 +192,18 @@ export function isDefaultListingScope(serviceScope: string | null | undefined): 
   return serviceScope !== 'intrastate';
 }
 
-export function reputationSortKey(score: number | null | undefined): number {
-  if (score == null || Number.isNaN(Number(score))) return 0;
-  return Number(score);
+function listingNameKey(row: Pick<ListingRankRow, 'id' | 'name'>): string {
+  const name = row.name?.trim();
+  return (name && name.length > 0 ? name : row.id).toLowerCase();
 }
 
+/** Public default order: display name, then id. Reputation is ignored. */
 export function compareReputationListing(
-  a: Pick<ListingRankRow, 'id' | 'reputationScore'>,
-  b: Pick<ListingRankRow, 'id' | 'reputationScore'>
+  a: Pick<ListingRankRow, 'id' | 'name'>,
+  b: Pick<ListingRankRow, 'id' | 'name'>
 ): number {
-  const byScore = reputationSortKey(b.reputationScore) - reputationSortKey(a.reputationScore);
-  if (byScore !== 0) return byScore;
+  const byName = listingNameKey(a).localeCompare(listingNameKey(b));
+  if (byName !== 0) return byName;
   if (a.id < b.id) return -1;
   if (a.id > b.id) return 1;
   return 0;

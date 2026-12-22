@@ -119,7 +119,7 @@ export const phoenixvillePaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Phoenixville corridor',
       paragraphs: [
-        'Chester County is the primary jurisdiction for Phoenixville borough (ZIP 19460), Kimberton, Mont Clare, Charlestown Township, Schuylkill Township, and the greater Route 422 and Schuylkill River corridor. Our Chester County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Phoenixville historic rowhome shuttle staging, Schuylkill River hillside deliveries, and Chester County subdivision protocols.',
+        'Chester County is the primary jurisdiction for Phoenixville borough (ZIP 19460), Kimberton, Mont Clare, Charlestown Township, Schuylkill Township, and the greater Route 422 and Schuylkill River corridor. Our Chester County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Phoenixville historic rowhome shuttle staging, Schuylkill River hillside deliveries, and Chester County subdivision protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Philadelphia, New Jersey, New York, Maryland, and Pennsylvania into the Chester County corridor. Pair a reputable interstate linehaul carrier with a Chester County local crew for final-mile shuttle service when your borough rowhome, hillside property, or township subdivision requires it. Households still weighing Pennsylvania corridors should cross-link to our Hatfield & Spring City guide for Montgomery County comparison, our Montgomery Main Line guide, our Bucks & Delaware guide, our Lancaster guide, our Harrisburg Capital Region guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 19460.',
         'Phoenixville\'s brewery district revitalization, Colonial Theatre programming, and Chester County\'s Exton and West Chester employment gravity shape neighborhood demand across the corridor. Remote workers and young professionals frequently target Bridge Street and walkable borough inventory. Families often choose Charlestown and Schuylkill township subdivisions for school quality with brewery-town weekend access. Healthcare professionals cluster near Exton corridor medical campuses. Kimberton and rural Chester County buyers prioritize acreage with Phoenixville dining proximity. Wherever you land in the Phoenixville corridor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -276,7 +276,7 @@ export const phoenixvillePaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const topekaKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Topeka corridor',
       paragraphs: [
-        'Shawnee County is the primary jurisdiction for Topeka (ZIP 66603) and surrounding capital-region communities — distinct from Johnson County\'s city of Shawnee near Kansas City. Our Shawnee County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NOTO Arts District loading-zone protocols, Potwin historic-lane accessorials, and capital corridor government-campus deliveries.',
+        'Shawnee County is the primary jurisdiction for Topeka (ZIP 66603) and surrounding capital-region communities — distinct from Johnson County\'s city of Shawnee near Kansas City. Our Shawnee County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NOTO Arts District loading-zone protocols, Potwin historic-lane accessorials, and capital corridor government-campus deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Shawnee County. Pair a reputable interstate linehaul carrier with a Shawnee County local crew for final-mile shuttle service when your NOTO loft, Potwin bungalow, or College Hill Topeka cul-de-sac requires it. Households still weighing Kansas destinations should cross-link to our Lawrence guide for KU cultural capital comparison, our Manhattan guide for KSU campus-town living, our Wichita guide for aerospace hub alternatives, our Andover guide for Butler County school options, our Overland Park guide for Johnson County corporate corridors, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66603.',
         'State agency hiring cycles, Kansas City metro spillover, and NOTO Arts District urban demand shape neighborhood preferences across Topeka. Government professionals often target the capital corridor for campus proximity and predictable commutes. Young professionals and creatives frequently choose NOTO and Potwin for walkable arts programming. Missouri spillover families gravitate toward College Hill Topeka for school districts and established neighborhood character. Wherever you land in Topeka, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const topekaKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

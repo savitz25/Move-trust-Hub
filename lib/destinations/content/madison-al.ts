@@ -118,7 +118,7 @@ export const madisonAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Madison area',
       paragraphs: [
-        'Madison County is the primary jurisdiction for Madison and Huntsville — sharing mover directories, I-565 corridor access, and Research Park commute patterns. Limestone County to the west covers Athens spillover subdivisions for households priced out of Madison\'s premium neighborhoods but still commuting to Rocket City employers. Our Madison County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA-governed deliveries, cul-de-sac shuttle staging, and Town Madison corridor scheduling.',
+        'Madison County is the primary jurisdiction for Madison and Huntsville — sharing mover directories, I-565 corridor access, and Research Park commute patterns. Limestone County to the west covers Athens spillover subdivisions for households priced out of Madison\'s premium neighborhoods but still commuting to Rocket City employers. Our Madison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA-governed deliveries, cul-de-sac shuttle staging, and Town Madison corridor scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Texas, Florida, and Georgia into North Alabama. Pair a reputable interstate linehaul carrier with a Madison County local crew for final-mile shuttle service when your subdivision street, gated community, or Town Madison complex requires it. Compare Madison against Huntsville for urban employment proximity, Athens for affordable spillover, and coastal Baldwin County markets if you are weighing Alabama corridors statewide — all linked from /moving-to/alabama.',
       ],
     },
@@ -239,7 +239,7 @@ export const madisonAlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

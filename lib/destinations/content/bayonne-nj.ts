@@ -118,7 +118,7 @@ export const bayonneNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bayonne corridor',
       paragraphs: [
-        'Hudson County is the primary jurisdiction for Bayonne (ZIP 07002), Jersey City spillover, and the greater peninsula waterfront corridor. Our Hudson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NYC-metro deliveries, row-home shuttle protocols, and walk-up stair-carry requirements.',
+        'Hudson County is the primary jurisdiction for Bayonne (ZIP 07002), Jersey City spillover, and the greater peninsula waterfront corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NYC-metro deliveries, row-home shuttle protocols, and walk-up stair-carry requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Hudson County corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your row home, narrow peninsula street, or waterfront condo access requires it. Households still weighing New Jersey corridors should cross-link to our Union City guide for density-and-commute comparison, our Passaic & Elizabeth guide for transportation-hub alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07002.',
         'Bayonne\'s waterfront redevelopment, Hudson-Bergen Light Rail connectivity, and Hudson County\'s position as a NYC-metro affordability anchor shape neighborhood demand across the peninsula. NYC commuters often target row homes within walking distance of light-rail stations. Waterfront buyers cluster in Military Ocean Terminal redevelopment zones. Staten Island spillover households choose Bergen Point for bridge proximity. Wherever you land in Bayonne, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const bayonneNjContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -90,11 +90,6 @@ export function toMoveTrustProfile(company: Company): TrustProfileShell {
     ? company.serviceScope
     : 'unknown';
 
-  const score =
-    typeof company.reputationScore === 'number' && company.reputationScore > 0
-      ? company.reputationScore
-      : undefined;
-
   const address =
     company.physicalAddress?.trim() || company.headquarters?.trim() || undefined;
 
@@ -124,15 +119,7 @@ export function toMoveTrustProfile(company: Company): TrustProfileShell {
       isVerified: waveChrome ? true : Boolean(verification.directoryVerified || fmcsaOk),
       sources,
     },
-    reputation: score
-      ? {
-          score,
-          scoreLabel: 'Reputation Score',
-          scoreMax: 100,
-          summary:
-            'Editorial composite for research — not an FMCSA endorsement or booking guarantee.',
-        }
-      : undefined,
+    // No proprietary 0–100 score. Authority evidence stays on the sources above.
     contact: {
       phone: company.phone?.trim() || undefined,
       email: company.email?.trim() || undefined,

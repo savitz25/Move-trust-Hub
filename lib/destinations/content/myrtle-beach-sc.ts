@@ -27,7 +27,7 @@ export const myrtleBeachScContent: CityHubContent = {
     'The Grand Strand continues to attract retirees, remote workers, and families seeking coastal living with lower taxes and year-round sunshine. Our independent directory lets you compare FMCSA-licensed interstate movers serving Horry County, SC and neighboring Brunswick & New Hanover Counties, NC (Wilmington area). Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Myrtle Beach and the surrounding Grand Strand corridor remain one of the highest-intent inbound moving markets in the United States for 2026. Whether you are relocating from the Northeast, Midwest, or another Sunbelt state, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Myrtle Beach and the full Grand Strand — including our eight hyper-local city hubs for North Myrtle Beach, Surfside Beach, Atlantic Beach, Garden City Beach, Little River, Murrells Inlet, Socastee, and Carolina Forest — plus the greater Wilmington, NC area across the state line. Interstate shipments into coastal Carolina often involve condo elevators, gated-community shuttle trucks, and seasonal demand swings — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -212,7 +212,7 @@ export const myrtleBeachScContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us pick a carrier with a Satisfactory FMCSA rating instead of a broker with dozens of open complaints.',
+        'FMCSA complaint records helped us pick a carrier with a Satisfactory FMCSA rating instead of a broker with dozens of open complaints.',
       name: 'David L.',
       detail: 'Moved from New Jersey to Myrtle Beach · Spring 2026',
     },
@@ -272,7 +272,7 @@ export const myrtleBeachScContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

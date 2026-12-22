@@ -118,7 +118,7 @@ export const metairieLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Metairie corridor',
       paragraphs: [
-        'Jefferson Parish is the primary jurisdiction for Metairie city (ZIP 70002) and Kenner. Our Jefferson Parish directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with elevated-home long carries, I-10 corridor shuttle deliveries, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'Jefferson Parish is the primary jurisdiction for Metairie city (ZIP 70002) and Kenner. Our Jefferson Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with elevated-home long carries, I-10 corridor shuttle deliveries, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Metairie Greater New Orleans corridor. Pair a reputable interstate linehaul carrier with a Jefferson Parish local crew for final-mile shuttle service when your property, narrow street, or festival-week traffic window requires it. Households still weighing Louisiana corridors should cross-link to our Kenner guide for airport-accessible affordability, our Slidell guide for peaceful Northshore nature living, our Mandeville guide for affluent waterfront schools, our Lafayette guide for Cajun Country cultural capital, our Baton Rouge guide for capital-region LSU employment, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70002.',
         'Family-first suburban living, Jefferson Parish school reputation, and New Orleans cultural proximity shape neighborhood preferences across Metairie. Families often target Old Metairie and Veterans corridor subdivisions for school access and established community character. Healthcare and hospitality professionals gravitate toward Bucktown and lakefront-adjacent blocks for commute flexibility. Remote workers frequently choose Metairie ranch inventory with Fat City dining and festival culture a short drive away. Wherever you land in Metairie, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const metairieLaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -124,7 +124,7 @@ export const juneauAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Juneau corridor',
       paragraphs: [
-        'The City and Borough of Juneau is the primary jurisdiction for Juneau city (ZIP 99801), Douglas, Mendenhall Valley, and Auke Bay. Our Juneau Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with PNW port-to-barge coordination, hillside shuttle deliveries, and state-government transfer closing alignment from Washington and California origins.',
+        'The City and Borough of Juneau is the primary jurisdiction for Juneau city (ZIP 99801), Douglas, Mendenhall Valley, and Auke Bay. Our Juneau Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with PNW port-to-barge coordination, hillside shuttle deliveries, and state-government transfer closing alignment from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled marine-shipping lanes from Washington, California, Texas, and Colorado into the Juneau Southeast Alaska corridor via Seattle and Tacoma PNW ports. Pair a reputable interstate linehaul carrier with a Juneau Borough local crew for final-mile shuttle service when your hillside property, narrow road, or downtown staging window requires it. Households still weighing Alaska corridors should cross-link to our Anchorage guide for Road System urban hub comparison, our Fairbanks guide for Interior affordability, our Sitka guide for maritime heritage community living, our Ketchikan guide for Inside Passage tourism corridors, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99801.',
         'State-capital government employment, Tongass outdoor lifestyle, and Inside Passage community character shape neighborhood preferences across Juneau. Families often target Mendenhall Valley for school access and practical post-barge final-mile logistics. Government professionals gravitate toward downtown Juneau and Douglas for walkable capital-city employment proximity. Outdoor-oriented households frequently choose Auke Bay and north-end corridors for rainforest trail and waterfront access despite hillside accessorial requirements. Wherever you land in Juneau, equal cubic-footage quotes and written PNW port-to-barge-to-door transit disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const juneauAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

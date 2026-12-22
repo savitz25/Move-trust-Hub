@@ -175,8 +175,8 @@ export function profileResearchLinks(companySlug: string): ResearchNextLink[] {
     },
     {
       href: '/about/how-we-score-movers',
-      label: 'How reputation scores work',
-      description: 'Trust Center methodology — not a paid ranking.',
+      label: 'How we present evidence',
+      description: 'Trust Center methodology — no proprietary score and no paid ranking.',
       icon: 'guide',
     },
   ];

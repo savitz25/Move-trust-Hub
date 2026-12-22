@@ -118,7 +118,7 @@ export const pittsburghPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Pittsburgh corridor',
       paragraphs: [
-        'Allegheny County is coterminous with the City of Pittsburgh and serves ZIP 15222, Lawrenceville, Shadyside, Squirrel Hill, Mount Lebanon, Cranberry Township, and the full three-rivers metro footprint. Our Allegheny County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with bridge-crossing deliveries, hillside shuttle protocols, and robotics-corridor corporate relocations.',
+        'Allegheny County is coterminous with the City of Pittsburgh and serves ZIP 15222, Lawrenceville, Shadyside, Squirrel Hill, Mount Lebanon, Cranberry Township, and the full three-rivers metro footprint. Our Allegheny County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with bridge-crossing deliveries, hillside shuttle protocols, and robotics-corridor corporate relocations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, California, Ohio, and Maryland into the I-76 and I-79 Western Pennsylvania corridor. Pair a reputable interstate linehaul carrier with an Allegheny County local crew for final-mile shuttle service when your hillside property, downtown condo, or narrow Lawrenceville street requires it. Households still weighing Pennsylvania corridors should cross-link to our Philadelphia guide for dense urban rowhome comparison, our Harrisburg guide for state-government employment, our Erie guide for Lake Erie northwest markets, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 15222.',
         'Pittsburgh\'s UPMC campus network, Carnegie Mellon research corridor, and expanding Strip District and Lawrenceville development shape neighborhood demand across Allegheny County. Robotics and tech professionals often target Lawrenceville, Shadyside, and East Liberty warehouse conversions. Healthcare workers cluster near Oakland hospital campuses and South Side riverfront inventory. Families frequently choose Mount Lebanon, Upper St. Clair, and Cranberry Township for school quality and suburban space. Wherever you land in Allegheny County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const pittsburghPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

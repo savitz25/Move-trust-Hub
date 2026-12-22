@@ -3,14 +3,6 @@ import { fullMoversCatalog } from '@/lib/local-movers/catalog';
 import { getLocalState } from '@/lib/local-movers/states';
 import { isCuratedMover } from '@/lib/trust/curated-listing-policy';
 
-const CORE_NATIONAL_IDS = [
-  'amerisafe-van-lines',
-  'international-van-lines',
-  'american-van-lines',
-  'colonial-van-lines',
-  'moving-apt',
-] as const;
-
 const DEFAULT_METRO_PACK_SIZE = 10;
 
 /**
@@ -33,7 +25,6 @@ export function buildMetroMoverPack(
     ids.push(id);
   };
 
-  for (const id of CORE_NATIONAL_IDS) add(id);
   for (const id of directoryMoverIdsByReputation) {
     if (ids.length >= targetSize) break;
     add(id);
@@ -46,7 +37,7 @@ export function buildMetroMoverPack(
       if (id.endsWith(`-${stateCode}`)) return true;
       return false;
     })
-    .sort((a, b) => b[1].reviewCount - a[1].reviewCount);
+    .sort((a, b) => a[1].name.localeCompare(b[1].name) || a[0].localeCompare(b[0]));
 
   for (const [id] of stateCandidates) {
     if (ids.length >= targetSize) break;

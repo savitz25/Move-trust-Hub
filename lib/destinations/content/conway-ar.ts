@@ -28,7 +28,7 @@ export const conwayArContent: CityHubContent = {
     'Conway — Arkansas\'s City of Colleges and one of the fastest-growing communities outside Northwest Arkansas — draws Texas, Missouri, Tennessee, and California households with tech employment, top-rated schools, low crime, and a community-oriented lifestyle anchored by UCA, Hendrix College, and Central Baptist College. Our independent directory lets you compare FMCSA-licensed interstate movers serving Conway, Greenbrier, Mayflower, and Faulkner County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Conway ranks among the highest-intent central Arkansas relocation destinations for 2026 — a rare combination of college-town culture, suburban family safety, and professional job growth without Northwest Arkansas housing premiums. Whether you are relocating from Dallas, Houston, Memphis, Kansas City, or coastal metros for tech transfers, healthcare hiring, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Conway, Greenbrier, Mayflower, and surrounding Faulkner County communities along the I-40 corridor between Little Rock and Northwest Arkansas. Interstate shipments into Conway frequently involve college-town lease turnover peaks in late summer, new-build subdivision shuttle requirements, Ozark foothill driveway access on expanding west-side developments, and fewer dedicated Arkansas carrier lanes than Texas or Florida routes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const conwayArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Conway area',
       paragraphs: [
         'Conway sits in Faulkner County — the primary jurisdiction for Conway, Greenbrier, Mayflower, Vilonia, and Enola-area deliveries. Many Conway commuters work in Little Rock along I-40, Northwest Arkansas along US-65, or at regional healthcare and tech campuses within Faulkner County itself, making dual-location planning common for households storing goods between closings.',
-        'Our Faulkner County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Missouri, Tennessee, and California into central Arkansas on I-40 and I-30. Compare Conway against Little Rock for state-capital riverfront employment, Springdale for affordable Northwest Arkansas entry, and Rogers for #1-ranked NWA family living — each linked from /moving-to/arkansas. Confirm Greenbrier and Mayflower addresses explicitly when quoting, and disclose driveway grade or gate access on acreage properties.',
+        'Our Faulkner County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Missouri, Tennessee, and California into central Arkansas on I-40 and I-30. Compare Conway against Little Rock for state-capital riverfront employment, Springdale for affordable Northwest Arkansas entry, and Rogers for #1-ranked NWA family living — each linked from /moving-to/arkansas. Confirm Greenbrier and Mayflower addresses explicitly when quoting, and disclose driveway grade or gate access on acreage properties.',
       ],
     },
   ],
@@ -181,7 +181,7 @@ export const conwayArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Missouri-to-Conway move and delivered before the school year started.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Missouri-to-Conway move and delivered before the school year started.',
       name: 'Rachel T.',
       detail: 'Moved from Kansas City to Conway Commons · August 2026',
     },
@@ -231,7 +231,7 @@ export const conwayArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

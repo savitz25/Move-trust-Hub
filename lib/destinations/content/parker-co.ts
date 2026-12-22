@@ -117,7 +117,7 @@ export const parkerCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Parker corridor',
       paragraphs: [
-        'Douglas County is the primary jurisdiction for Parker (ZIP 80134), Mainstreet Parker, Stonegate, the Pinery, and surrounding south-metro communities including Castle Rock and Lone Tree spillover. Our Douglas County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA move-day coordination, acreage long carries, and equestrian-property inventory surveys from California and Texas origins.',
+        'Douglas County is the primary jurisdiction for Parker (ZIP 80134), Mainstreet Parker, Stonegate, the Pinery, and surrounding south-metro communities including Castle Rock and Lone Tree spillover. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA move-day coordination, acreage long carries, and equestrian-property inventory surveys from California and Texas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Illinois, and Florida into the I-25 south-metro corridor. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your Pinery acreage driveway, Stonegate cul-de-sac, or Mainstreet narrow block requires it. Households still weighing Colorado corridors should cross-link to our Castle Rock guide for master-planned comparison, our Centennial guide for DTC-proximate Arapahoe County alternatives, our Denver guide for urban options, and our Colorado statewide hub at /moving-to/colorado for side-by-side comparison before you commit to ZIP 80134.',
         'Upscale commuter preferences shape relocation logistics across Parker. Families often target Stonegate and the Pinery for Douglas County schools and suburban space. Professionals drawn to Mainstreet walkability accept longer commutes for community character. Equestrian households in the Pinery require barn, tack-room, and outbuilding disclosure that standard inventory surveys miss. Wherever you land in Parker, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -237,7 +237,7 @@ export const parkerCoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

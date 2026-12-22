@@ -24,7 +24,7 @@ export const delrayBeachFlContent: CityHubContent = {
       '2026 interstate moving costs to Delray Beach FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Delray Beach blends Atlantic Avenue\'s walkable dining and arts district with beachside living and the Pineapple Grove creative corridor — one of Palm Beach County\'s most distinctive inbound destinations for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Palm Beach County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Delray Beach blends Atlantic Avenue\'s walkable dining and arts district with beachside living and the Pineapple Grove creative corridor — one of Palm Beach County\'s most distinctive inbound destinations for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and Palm Beach County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Delray Beach draws a diverse inbound mix: Northeast retirees seeking a vibrant downtown, California remote workers priced out of coastal metros, and families relocating to Palm Beach County schools with a walkable lifestyle. The process is the same regardless of origin: build an accurate inventory, verify every carrier on FMCSA.gov, and compare quotes on equal cubic footage before committing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Delray\'s blend of historic downtown buildings, beach condos, and suburban neighborhoods means move logistics vary block by block — independent research helps you avoid brokers who underestimate accessorials.',
@@ -115,7 +115,7 @@ export const delrayBeachFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Delray Beach corridor',
       paragraphs: [
-        'Palm Beach County is the primary jurisdiction for Delray Beach, with Boca Raton to the south and Boynton Beach to the north sharing regional carrier networks. Our Palm Beach County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with Atlantic Avenue and beach-condo protocols.',
+        'Palm Beach County is the primary jurisdiction for Delray Beach, with Boca Raton to the south and Boynton Beach to the north sharing regional carrier networks. Our Palm Beach County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with Atlantic Avenue and beach-condo protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Midwest, and West Coast into South Florida. A Palm Beach County local crew can handle final-mile shuttle service when downtown or beach access restricts full-size trailer delivery.',
       ],
     },
@@ -171,7 +171,7 @@ export const delrayBeachFlContent: CityHubContent = {
     },
     {
       quote:
-        'We moved from California and needed a carrier with real cross-country experience. FMCSA verification and reputation scores helped us find one with a Satisfactory rating and no open complaints.',
+        'We moved from California and needed a carrier with real cross-country experience. FMCSA authority and complaint records helped us find one with a Satisfactory rating and no open complaints.',
       name: 'Andrew L.',
       detail: 'Moved from Los Angeles to Pineapple Grove · April 2026',
     },

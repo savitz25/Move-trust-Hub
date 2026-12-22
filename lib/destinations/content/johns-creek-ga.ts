@@ -118,7 +118,7 @@ export const johnsCreekGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Johns Creek corridor',
       paragraphs: [
-        'Fulton County is the primary jurisdiction for Johns Creek city (ZIP 30097), Alpharetta, Roswell, and Atlanta. Our Fulton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with estate shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
+        'Fulton County is the primary jurisdiction for Johns Creek city (ZIP 30097), Alpharetta, Roswell, and Atlanta. Our Fulton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with estate shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and the Carolinas into the Johns Creek North Fulton corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your estate property, gated community, or narrow street requires it. Households still weighing Georgia corridors should cross-link to our Alpharetta guide for Technology City comparison, our Roswell guide for Canton Street river-community living, our Atlanta guide for BeltLine capital-city density, our Decatur guide for MARTA-connected progressive neighborhoods, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30097.',
         'Elite suburban living, medical-facility employment, and top-rated school reputation shape neighborhood preferences across Johns Creek. Families often target Country Club of the South and St. Ives for Fulton County Schools access and Chattahoochee greenway connectivity. Medical professionals gravitate toward GA-141 corridor subdivisions for Northside Hospital and Emory Johns Creek Hospital proximity. Corporate professionals frequently choose established blocks near Alpharetta tech employment with Johns Creek school-zone benefits. Wherever you land in Johns Creek, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const johnsCreekGaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

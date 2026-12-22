@@ -118,7 +118,7 @@ export const middletownDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Middletown corridor',
       paragraphs: [
-        'New Castle County is the primary jurisdiction for Middletown (ZIP 19709), Wilmington, Newark, Hockessin, and surrounding northern Delaware communities. Our New Castle County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Canterbury builder deliveries, Odessa historic-property access, and Route 301 corridor staging.',
+        'New Castle County is the primary jurisdiction for Middletown (ZIP 19709), Wilmington, Newark, Hockessin, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Canterbury builder deliveries, Odessa historic-property access, and Route 301 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 and Route 301 corridor lanes from Pennsylvania, Maryland, New Jersey, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Canterbury cul-de-sac, Odessa lane, or active construction street requires it. Households still weighing Delaware growth corridors should cross-link to our Smyrna guide for Kent County Route 1 commuter comparison, our Newark guide for college-town walkability, our Wilmington guide for corporate urban living, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19709.',
         'Appoquinimink school demand, builder pipeline volume, and Philadelphia commuter spillover shape neighborhood preferences across Middletown. Families prioritizing new construction and community amenities often target Canterbury and Whitehall. Buyers seeking historic character gravitate toward Odessa-area renovations. Commuters wanting retail convenience choose Route 301 corridor townhomes. Wherever you land in Middletown, equal cubic-footage quotes, builder-coordination disclosure, and written HOA requirements remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const middletownDeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

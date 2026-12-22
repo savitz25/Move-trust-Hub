@@ -139,12 +139,12 @@ export async function buildHomeRouteResult(
     localSlugs,
   });
 
-  // If ranking is sparse, pad with reputation leaders (already classified).
+  // If the coverage list is short, pad in name order. Not a quality rank.
   let topPool = ranked;
   if (topPool.length < 10) {
     const seen = new Set(topPool.map((c) => c.slug));
     const pad = [...all]
-      .sort((a, b) => (b.reputationScore || 0) - (a.reputationScore || 0))
+      .sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id))
       .filter((c) => !seen.has(c.slug))
       .slice(0, 10 - topPool.length)
       .map((c) => ({

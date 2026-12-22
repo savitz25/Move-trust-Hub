@@ -23,8 +23,8 @@ import {
 } from '@/components/research/empty-coverage-panel';
 
 const SORT_OPTIONS: { value: SortOption; label: string }[] = [
-  { value: 'reputation', label: 'Reputation Score (High → Low)' },
-  { value: 'rating', label: 'Customer Rating' },
+  { value: 'name', label: 'Name (A → Z)' },
+  { value: 'rating', label: 'Attributed rating' },
   { value: 'reviews', label: 'Number of Reviews' },
   { value: 'price-low', label: 'Price: Low to High (per vehicle)' },
   { value: 'price-high', label: 'Price: High to Low (per vehicle)' },
@@ -44,7 +44,11 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
 
   const [filters, setFilters] = useState({
     search: searchParams.get('search') || '',
-    sort: (searchParams.get('sort') as SortOption) || 'reputation',
+    sort: ((): SortOption => {
+      const requested = searchParams.get('sort') as SortOption | null;
+      if (!requested || requested === 'reputation') return 'name';
+      return requested;
+    })(),
     minRating: Number(searchParams.get('minRating')) || 0,
     maxPrice: Number(searchParams.get('maxPrice')) || 3000,
     coverage: (searchParams.get('coverage') as any) || 'Any',
@@ -86,11 +90,12 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
       result = result.filter((c) => canShowVerifiedBadge(c));
     }
 
-    const sort = filters.sort || 'reputation';
+    const sort = !filters.sort || filters.sort === 'reputation' ? 'name' : filters.sort;
     result.sort((a, b) => {
       switch (sort) {
-        case 'reputation':
-          return b.reputationScore - a.reputationScore;
+        case 'name':
+        case 'relevance':
+          return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
         case 'rating':
           return b.overallRating - a.overallRating;
         case 'reviews':
@@ -107,7 +112,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
           return ratioA - ratioB;
         }
         default:
-          return b.reputationScore - a.reputationScore;
+          return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
       }
     });
 
@@ -118,7 +123,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
   React.useEffect(() => {
     const params = new URLSearchParams();
     if (filters.search) params.set('search', filters.search);
-    if (filters.sort !== 'reputation') params.set('sort', filters.sort);
+    if (filters.sort !== 'name' && filters.sort !== 'reputation') params.set('sort', filters.sort);
     if (filters.minRating) params.set('minRating', String(filters.minRating));
     if (filters.maxPrice < 3000) params.set('maxPrice', String(filters.maxPrice));
     if (filters.coverage !== 'Any') params.set('coverage', filters.coverage);
@@ -132,7 +137,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
   };
 
   const clearAllFilters = () => {
-    setFilters({ sort: 'reputation', minRating: 0, maxPrice: 3000, coverage: 'Any', onlyVerified: false, search: '' });
+    setFilters({ sort: 'name', minRating: 0, maxPrice: 3000, coverage: 'Any', onlyVerified: false, search: '' });
   };
 
   const getComplaintRatio = (company: Company) => {
@@ -301,11 +306,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                   ))}
                 </div>
 
-                <div className="mt-4 grid grid-cols-3 gap-3 text-sm">
-                  <div>
-                    <div className="text-xs text-muted-foreground">REPUTATION</div>
-                    <div className="font-semibold text-primary">{company.reputationScore}/100</div>
-                  </div>
+                <div className="mt-4 grid grid-cols-2 gap-3 text-sm">
                   <div>
                     <div className="text-xs text-muted-foreground">AVG PRICE</div>
                     <div className="font-semibold">${company.avgPricePerMove.toLocaleString()}</div>
@@ -366,7 +367,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
               <tr className="border-b bg-muted/30">
                 <th className="text-left p-3">Company</th>
                 <th className="text-left p-3">Rating</th>
-                <th className="text-left p-3">Rep. Score</th>
+
                 <th className="text-left p-3">Avg Price</th>
                 <th className="text-left p-3">Complaints/1k</th>
                 <th className="text-left p-3">Years</th>
@@ -402,7 +403,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                       <span className="text-muted-foreground">—</span>
                     )}
                   </td>
-                  <td className="p-3 font-semibold text-primary">{c.reputationScore}</td>
                   <td className="p-3">${c.avgPricePerMove.toLocaleString()}</td>
                   <td className="p-3">{(c.fmcsaComplaints / Math.max(c.fmcsaShipments, 1) * 1000).toFixed(1)}</td>
                   <td className="p-3">

@@ -28,7 +28,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     'Auburn and Opelika form one of Alabama\'s most dynamic dual-city corridors — Auburn University\'s SEC campus energy, Opelika\'s revitalized historic downtown, Kia and supplier manufacturing growth along the I-85 spine, and Lee County schools that consistently outperform peer university metros draw Georgia, Florida, Texas, Tennessee, and California households seeking college-town culture with manufacturing-job stability. Tiger Walk traditions, Toomer\'s Corner weekends, and Opelika\'s Rail District breweries give the corridor a lifestyle blend rare for a market this size. Our independent directory lets you compare FMCSA-licensed interstate movers serving Auburn, Opelika, and greater Lee County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Auburn, Opelika, and Lee County rank among the fastest-growing university-manufacturing inbound markets in East Alabama for 2026. Whether you are relocating from Georgia, Florida, Texas, Tennessee, or California for Auburn University faculty roles, Kia supplier engineering, Opelika healthcare employment, or a deliberately affordable community with strong schools and SEC sports culture, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Auburn, Opelika, Auburn University campus-adjacent neighborhoods, and surrounding Lee County communities including Notasulga and Smiths Station spillover along the I-85 corridor. Interstate shipments into the Auburn–Opelika market often involve August academic-calendar turnover peaks, summer humidity loading windows, new-build subdivision shuttle requirements, and I-85 routing from Atlanta and Montgomery origins — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Auburn–Opelika corridor',
       paragraphs: [
-        'Lee County is the primary jurisdiction for Auburn, Opelika, Notasulga, and Smiths Station — the full Auburn–Opelika dual-city market and its I-85 manufacturing spillover. Many commuters and university hires compare delivery logistics between Auburn\'s campus-adjacent neighborhoods and Opelika\'s historic downtown or Rail District redevelopment when finalizing an address. Our Lee County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with university-area turnover and historic-district access.',
+        'Lee County is the primary jurisdiction for Auburn, Opelika, Notasulga, and Smiths Station — the full Auburn–Opelika dual-city market and its I-85 manufacturing spillover. Many commuters and university hires compare delivery logistics between Auburn\'s campus-adjacent neighborhoods and Opelika\'s historic downtown or Rail District redevelopment when finalizing an address. Our Lee County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with university-area turnover and historic-district access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Georgia, Florida, Texas, Tennessee, and California into East Alabama on I-85 and connecting interstates. Pair a reputable interstate linehaul carrier with a Lee County local crew for final-mile shuttle service when your Opelika historic property or Auburn campus-adjacent rental requires it. Compare Auburn & Opelika against Hoover for Birmingham-metro affluence, Huntsville for Rocket City aerospace jobs, and Madison for premier North Alabama family suburbs — all linked from /moving-to/alabama.',
       ],
     },
@@ -182,7 +182,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Opelika move and delivery landed inside the Kia supplier start-date window we needed.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Opelika move and delivery landed inside the Kia supplier start-date window we needed.',
       name: 'Marcus W.',
       detail: 'Manufacturing relocation from Dallas to Opelika · June 2026',
     },
@@ -232,7 +232,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

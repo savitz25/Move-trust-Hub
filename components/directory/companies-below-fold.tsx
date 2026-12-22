@@ -9,7 +9,7 @@ export function CompaniesBelowFold() {
         className="py-16 mt-8 border-t"
         compact
         title="Featured Review Highlights"
-        subtitle="A quick look at highly rated interstate movers with verified review volume and reputation scores."
+        subtitle="Interstate movers with attributed reviews and FMCSA records you can check. Not a ranking."
       />
     </>
   );

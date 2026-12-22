@@ -118,7 +118,7 @@ export const vinelandNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Vineland corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Vineland (ZIP 08360), Millville, Bridgeton, and the greater South Jersey agricultural corridor. Our Cumberland County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Philadelphia corridor deliveries, rural shuttle protocols, and agricultural-property staging requirements.',
+        'Cumberland County is the primary jurisdiction for Vineland (ZIP 08360), Millville, Bridgeton, and the greater South Jersey agricultural corridor. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Philadelphia corridor deliveries, rural shuttle protocols, and agricultural-property staging requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Pennsylvania, New York, Florida, and California into the South Jersey corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your rural property, gravel driveway, or agricultural outbuilding access requires it. Households still weighing New Jersey corridors should cross-link to our Princeton guide for Central Jersey comparison, our Bayonne guide for NYC-metro alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 08360.',
         'Vineland\'s Inspira Medical Center campus, Landis Avenue commercial revitalization, and Cumberland County\'s position as South Jersey\'s affordable space anchor shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Philadelphia commuters frequently choose Vineland subdivisions with Route 55 access. Agricultural lifestyle buyers cluster in rural northern Cumberland acreage. Wherever you land in Cumberland County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const vinelandNjContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

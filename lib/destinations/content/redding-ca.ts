@@ -29,7 +29,7 @@ export const reddingCaContent: CityHubContent = {
     'Redding anchors Northern California\'s outdoor gateway — a Shasta County hub where Lake Shasta boating, Lassen Volcanic National Park day trips, and Sacramento River trail miles meet a growing healthcare economy and housing costs well below Bay Area and Sacramento premiums. Mercy Medical Center, Shasta Regional Medical Center, and Bethel Church\'s organizational footprint draw nurses, administrators, and remote workers who want mountain-and-water lifestyle without surrendering California employment. The Sundial Bridge, Turtle Bay Exploration Park, and a revitalized downtown signal a city investing in culture while staying true to its timber-and-recreation roots. Our independent directory lets you compare FMCSA-licensed interstate movers serving Shasta County and the greater I-5 northern corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Redding and Shasta County rank among the most compelling Northern California inbound destinations for 2026 — drawing Bay Area and Sacramento households seeking outdoor lifestyle at lower housing costs, Pacific Northwest families wanting more sunshine, Texas and Arizona remote workers priced out of coastal metros, and healthcare professionals targeting North State hospital hiring. Whether your origin is San Jose, Portland, Phoenix, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Redding, Anderson, Shasta Lake City, Palo Cedro, and surrounding Shasta County communities along the I-5 corridor between Sacramento and the Oregon border. Interstate shipments into Redding often involve longer transit from southern California origins, wildfire-season delivery contingency planning, hillside driveway access in foothill neighborhoods, and outdoor-recreation gear inventory that generic quotes underestimate — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const reddingCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Redding metro',
       paragraphs: [
-        'Shasta County is the primary jurisdiction for Redding, Anderson, Shasta Lake City, Palo Cedro, Cottonwood, and mountain-gateway communities toward Burney and Mount Shasta. Tehama County to the south and Siskiyou County to the north share I-5 corridor carrier lanes that many Redding-bound shipments traverse. Our Shasta County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Shasta County is the primary jurisdiction for Redding, Anderson, Shasta Lake City, Palo Cedro, Cottonwood, and mountain-gateway communities toward Burney and Mount Shasta. Tehama County to the south and Siskiyou County to the north share I-5 corridor carrier lanes that many Redding-bound shipments traverse. Our Shasta County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate I-5 lanes from the Bay Area, Sacramento, Pacific Northwest, and Texas into Northern California. Pair a reputable interstate linehaul carrier with a Shasta County local crew for final-mile shuttle service when your Palo Cedro foothill property, lake-community home, or downtown Redding delivery requires it. Compare Redding against Sacramento for capital-region tech and government jobs, San Diego for coastal biotech living, and Ventura/Oxnard for Southern California coastal balance — all linked from /moving-to/california.',
       ],
     },
@@ -183,7 +183,7 @@ export const reddingCaContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Portland-to-Redding move and delivery timing survived a wildfire-season delay exactly as the contingency clause described.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Portland-to-Redding move and delivery timing survived a wildfire-season delay exactly as the contingency clause described.',
       name: 'Gregory M.',
       detail: 'Moved from Portland to Redding · Fall 2025',
     },
@@ -233,7 +233,7 @@ export const reddingCaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

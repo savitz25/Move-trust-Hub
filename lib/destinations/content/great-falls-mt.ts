@@ -118,7 +118,7 @@ export const greatFallsMtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Great Falls corridor',
       paragraphs: [
-        'Cascade County is the primary jurisdiction for Great Falls (ZIP 59405) and surrounding central Montana communities along the Missouri River and I-15 corridors. Our Cascade County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with River Drive bluff long carries, Gibson Park shuttle staging, and Malmstrom corridor suburban accessorial protocols.',
+        'Cascade County is the primary jurisdiction for Great Falls (ZIP 59405) and surrounding central Montana communities along the Missouri River and I-15 corridors. Our Cascade County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with River Drive bluff long carries, Gibson Park shuttle staging, and Malmstrom corridor suburban accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, Idaho, California, Texas, Colorado, New York, and Florida into the Great Falls central Montana corridor. Pair a reputable interstate linehaul carrier with a Cascade County local crew for final-mile shuttle service when your River Drive bluff home, Gibson Park narrow street, or Malmstrom corridor cul-de-sac requires it. Households still weighing Montana destinations should cross-link to our Helena guide for state-capital stability comparison, our Billings guide for eastern Montana economic powerhouse scale, our Bozeman guide for Gallatin Valley tech-and-outdoor premiums, our Missoula guide for Clark Fork creative capital culture, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59405.',
         'Malmstrom AFB employment density, Benefis Health System and regional energy-sector hiring, and Washington-California affordable-housing spillover shape neighborhood preferences across Great Falls. Military families often target the Malmstrom corridor and Gibson Park for base-proximate access and established school catchments. River Drive households prioritize Missouri River recreation, bluff views, and trail networks connecting to Giant Springs State Park. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Great Falls, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const greatFallsMtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

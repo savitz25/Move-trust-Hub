@@ -118,7 +118,7 @@ export const jacksonWyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Jackson Hole corridor',
       paragraphs: [
-        'Teton County is the primary jurisdiction for Jackson (ZIP 83001), Teton Village, Wilson, and surrounding Jackson Hole valley communities. Our Teton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Teton Village shuttle deliveries, Town Square narrow-street protocols, and Wilson ranch accessorial requirements.',
+        'Teton County is the primary jurisdiction for Jackson (ZIP 83001), Teton Village, Wilson, and surrounding Jackson Hole valley communities. Our Teton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Teton Village shuttle deliveries, Town Square narrow-street protocols, and Wilson ranch accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Colorado, California, Utah, and Idaho into the Jackson Teton corridor. Pair a reputable interstate linehaul carrier with a Teton County local crew for final-mile shuttle service when your Teton Village condo, Town Square walk-up, or Wilson ranch requires it. Households still weighing Wyoming destinations should cross-link to our Alpine & Star Valley guide for Palisades Reservoir high-growth escape comparison, our Cody guide for Yellowstone gateway culture, our Lander guide for Wind River climber sanctuary inventory, our Sheridan guide for refined Bighorn foothills value, our Casper guide for practical central-basin affordability, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 83001.',
         'Jackson Hole resort employment, Teton County school-boundary demand, and California-Colorado lifestyle spillover shape neighborhood preferences across Jackson. Resort professionals often target Teton Village spillover and Town Square for ski-access proximity and deliberate hospitality employment alignment. Families prioritizing Wilson river-corridor character gravitate toward ranch inventory while preserving Teton County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose East Gros Ventre and Wilson corridor homes for scenic inventory at lower carrying costs than coastal metros — though still at Jackson Hole\'s premium tier versus every other Wyoming destination. Wherever you land in Jackson, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const jacksonWyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

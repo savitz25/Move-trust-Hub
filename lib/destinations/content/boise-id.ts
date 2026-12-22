@@ -27,7 +27,7 @@ export const boiseIdContent: CityHubContent = {
     'Boise continues to attract California, Washington, Oregon, and Texas households drawn to Idaho\'s state capital, growing tech and healthcare sectors, Boise River Greenbelt lifestyle, and foothills trail access minutes from downtown. Our independent directory lets you compare FMCSA-licensed interstate movers serving Ada, Canyon, and Gem counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Boise and the greater Treasure Valley remain one of the highest-intent inbound moving markets in the western United States for 2026. Whether you are relocating from the Bay Area, Seattle, Portland, or Austin, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Boise, Garden City, Eagle, Meridian, and surrounding Ada County communities, with corridor context for Canyon and Gem counties. Interstate shipments into the Treasure Valley often involve new-build subdivision access, foothills driveways with limited trailer turnaround, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/idaho.',
   ],
   routeLinks: [
@@ -179,7 +179,7 @@ export const boiseIdContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Boise move.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Boise move.',
       name: 'Daniel K.',
       detail: 'Moved from Sacramento to North End Boise · Spring 2026',
     },
@@ -229,7 +229,7 @@ export const boiseIdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [
