@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 export const metadata = buildResourceMetadata(
   '/my-move/reports',
   'My Move Reports — Saved Plans',
-  'View and manage all of your Move Trust Hub move plans: routes, inventories, shortlists, and readiness scores.'
+  'View and manage all of your Move Trust Hub move plans: routes, inventories, and shortlists.'
 );
 
 export const dynamic = 'force-dynamic';
