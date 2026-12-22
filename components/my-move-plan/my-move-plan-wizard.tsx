@@ -83,6 +83,7 @@ import { useCalculatorStore } from '@/store/calculator-store';
 import { cn } from '@/lib/utils';
 import { SHARED_BRIEF_SENTENCE } from '@/lib/my-move-plan/book-copy';
 import { resolvePrefillPlace } from '@/lib/my-move-plan/prefill-place';
+import { homeRouteQuery } from '@/lib/my-move-plan/route-query';
 
 type RouteResponse = HomeRouteResult & {
   drivingMiles?: number | null;
@@ -315,9 +316,10 @@ export function MyMovePlanWizard({
     onStepChange?.(step);
   }, [step, onStepChange]);
 
+  const routeQuery = homeRouteQuery(fromPlace, toPlace);
+
   useEffect(() => {
-    const fromZip = fromPlace?.zip;
-    if (!fromZip || fromZip.length !== 5) {
+    if (!routeQuery) {
       setRoute(null);
       return;
     }
@@ -328,11 +330,7 @@ export function MyMovePlanWizard({
       routeAbort.current = abort;
       setRouteLoading(true);
 
-      const params = new URLSearchParams({ from: fromZip });
-      const toZip = toPlace?.zip;
-      if (toZip && toZip.length === 5) params.set('to', toZip);
-
-      void fetch(`/api/home-route?${params}`, {
+      void fetch(`/api/home-route?${routeQuery}`, {
         signal: abort.signal,
         headers: { Accept: 'application/json' },
       })
@@ -352,7 +350,7 @@ export function MyMovePlanWizard({
     }, 280);
 
     return () => window.clearTimeout(timer);
-  }, [fromPlace?.zip, toPlace?.zip]);
+  }, [routeQuery]);
 
   const movers = route?.topMovers?.length
     ? route.topMovers
@@ -1185,6 +1183,8 @@ export function MyMovePlanWizard({
                             <button
                               key={m.slug}
                               type="button"
+                              data-shortlist-mover={m.slug}
+                              data-coverage-tier={m.coverageTier ?? 'national'}
                               onClick={() => toggleMover(m)}
                               className={cn(
                                 'rounded-2xl border p-3 text-left transition-all',
