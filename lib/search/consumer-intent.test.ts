@@ -111,7 +111,9 @@ test('cost questions open the calculator and a route guide when one exists', () 
     assert.match(noGuide.href, /to=New\+Jersey/);
   }
 
-  assert.equal(routeConsumerIntent('how much does moving cost')?.href, '/moving-calculator');
+  const bareCost = routeConsumerIntent('how much does moving cost');
+  assert.equal(bareCost?.kind, 'cost');
+  if (bareCost?.kind === 'cost') assert.equal(bareCost.href, '/moving-calculator');
 });
 
 test('a personal move is not stored as a company name', () => {

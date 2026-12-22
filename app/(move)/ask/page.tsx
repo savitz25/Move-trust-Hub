@@ -29,7 +29,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
     }
     redirect(profile ?? intent.verifyHref);
   }
-  if (intent && intent.kind !== 'company') redirect(intent.href);
+  if (intent) redirect(intent.href);
   const result = params.q !== undefined ? await executeMoveRequest(params) : null;
 
   return (
