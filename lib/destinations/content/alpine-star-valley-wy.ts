@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const alpineStarValleyWyContent: CityHubContent = {
   marketSlug: 'alpine-star-valley-wy',
-  h1: 'Moving to Alpine & Star Valley, WY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Alpine & Star Valley, WY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Alpine & Star Valley, WY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Alpine & Star Valley, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Alpine or Star Valley in Lincoln County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-growth Palisades Reservoir escape, Alpine, Afton, Star Valley, Idaho-border spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

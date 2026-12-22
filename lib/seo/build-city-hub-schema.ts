@@ -179,8 +179,8 @@ export function buildCityHubSchemaGraph(
         {
           '@type': 'HowToStep',
           position: 3,
-          name: 'Compare trusted movers',
-          text: 'Browse FMCSA-licensed movers in our independent directory and compare reputation, licensing, and reviews on equal inventory volume.',
+          name: 'Compare movers',
+          text: 'Browse FMCSA-licensed movers in our independent directory and compare licensing, complaints, and reviews. Not a quality ranking.',
         },
       ],
     },
@@ -190,7 +190,8 @@ export function buildCityHubSchemaGraph(
     graph.push({
       '@type': 'ItemList',
       '@id': `${canonical}#movers-list`,
-      name: `Top Movers Serving ${destinationLabel}`,
+      name: `Movers serving ${destinationLabel}`,
+      description: 'Location groups, then name. Not a quality ranking.',
       numberOfItems: featuredMovers.length,
       itemListElement: featuredMovers.map((entry, index) => ({
         '@type': 'ListItem',

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const winchesterVaContent: CityHubContent = {
   marketSlug: 'winchester-va',
-  h1: 'Moving to Winchester, VA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Winchester, VA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Winchester, VA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Winchester, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Winchester in the Shenandoah Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing %, NoVA spillover, I-81 corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -192,7 +192,7 @@ export const winchesterVaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

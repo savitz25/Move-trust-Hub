@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const omahaNeContent: CityHubContent = {
   marketSlug: 'omaha-ne',
-  h1: 'Moving to Omaha, NE: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Omaha, NE: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Omaha, NE (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Omaha, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Omaha in Douglas County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Economic powerhouse, Henry Doorly Zoo, College World Series, Old Market, Dundee, Aksarben. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

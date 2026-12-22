@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const buffaloWyContent: CityHubContent = {
   marketSlug: 'buffalo-wy',
-  h1: 'Moving to Buffalo, WY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Buffalo, WY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Buffalo, WY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Buffalo, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Buffalo in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Base of the Bighorns Old West heritage, Main Street Buffalo, Crazy Woman Canyon, TA Ranch corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

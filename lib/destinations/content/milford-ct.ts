@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const milfordCtContent: CityHubContent = {
   marketSlug: 'milford-ct',
-  h1: 'Moving to Milford, CT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Milford, CT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Milford, CT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Milford, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Milford in New Haven County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. 17 miles of coastline, historic town green, Walnut Beach, Charles Island. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -185,7 +185,7 @@ export const milfordCtContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

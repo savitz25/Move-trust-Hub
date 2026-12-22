@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const hobokenNjContent: CityHubContent = {
   marketSlug: 'hoboken-nj',
-  h1: 'Moving to Hoboken, NJ: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Hoboken, NJ: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Hoboken, NJ (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Hoboken, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Hoboken in Hudson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Walkable young-professional hub, waterfront nightlife, PATH and ferry access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -172,7 +172,7 @@ export const hobokenNjContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

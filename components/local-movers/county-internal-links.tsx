@@ -68,7 +68,7 @@ export function CountyInternalLinks({
 
   const guides = [
     { href: '/my-move', label: 'My Move research workspace' },
-    { href: '/about/how-we-score-movers', label: 'Trust Center — how we present evidence' },
+    { href: '/about/methodology', label: 'Trust Center — how we present evidence' },
     { href: '/review', label: 'Leave a Moderated Review' },
     { href: '/resources/fmcsa', label: 'FMCSA Licensing Guide' },
     { href: '/resources/scams', label: 'Avoid Moving Scams' },

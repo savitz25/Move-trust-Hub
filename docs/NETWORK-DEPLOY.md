@@ -76,7 +76,7 @@ Quick curls:
 
 ```bash
 curl -sI https://www.asktrusthub.com/methodology
-curl -sI https://www.movetrusthub.com/about/how-we-score-movers
+curl -sI https://www.movetrusthub.com/about/methodology
 curl -sI https://www.insurancetrusthub.com/methodology
 curl -sI https://www.lendertrusthub.com/methodology
 curl -sI https://www.asktrusthub.com/moving-to

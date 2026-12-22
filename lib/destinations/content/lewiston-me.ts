@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const lewistonMeContent: CityHubContent = {
   marketSlug: 'lewiston-me',
-  h1: 'Moving to Lewiston, ME: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Lewiston, ME: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Lewiston, ME (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Lewiston, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Lewiston in Androscoggin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse historic city, Bates College, affordable housing, Franco-American heritage. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const lewistonMeContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

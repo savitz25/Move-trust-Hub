@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const appletonWiContent: CityHubContent = {
   marketSlug: 'appleton-wi',
-  h1: 'Moving to Appleton, WI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Appleton, WI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Appleton, WI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Appleton, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Appleton in Outagamie County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fox Valley powerhouse, Lawrence University, downtown Appleton, College Avenue. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

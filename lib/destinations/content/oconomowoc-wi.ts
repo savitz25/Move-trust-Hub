@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const oconomowocWiContent: CityHubContent = {
   marketSlug: 'oconomowoc-wi',
-  h1: 'Moving to Oconomowoc, WI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Oconomowoc, WI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Oconomowoc, WI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Oconomowoc, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Oconomowoc in Waukesha County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Country haven, Lac La Belle, Fowler Lake, downtown Oconomowoc. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

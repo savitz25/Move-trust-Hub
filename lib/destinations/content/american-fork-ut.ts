@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const americanForkUtContent: CityHubContent = {
   marketSlug: 'american-fork-ut',
-  h1: 'Moving to American Fork, UT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to American Fork, UT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to American Fork, UT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to American Fork, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to American Fork in Utah County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Balanced walkable hybrid, American Fork Canyon, Alpine Highway corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

@@ -45,8 +45,8 @@ export async function getMoversForMarketAsync(
 }
 
 /**
- * California destination hubs: up to 9 cards prioritizing core-county locals,
- * nearby-county locals, then a few strong state-level carriers.
+ * California destination hubs: up to 9 cards. Core-county locals, then
+ * nearby-county locals, then named interstate carriers. Name order inside each group.
  */
 export async function getEnrichedMoversForCaHub(
   market: Market,

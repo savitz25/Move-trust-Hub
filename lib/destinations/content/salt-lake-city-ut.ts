@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const saltLakeCityUtContent: CityHubContent = {
   marketSlug: 'salt-lake-city-ut',
-  h1: 'Moving to Salt Lake City, UT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Salt Lake City, UT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Salt Lake City, UT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Salt Lake City, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Salt Lake City in Salt Lake County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban basecamp, Sugar House, The Avenues, Wasatch trails, downtown, 9th & 9th. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

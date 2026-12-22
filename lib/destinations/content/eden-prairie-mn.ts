@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const edenPrairieMnContent: CityHubContent = {
   marketSlug: 'eden-prairie-mn',
-  h1: 'Moving to Eden Prairie, MN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Eden Prairie, MN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Eden Prairie, MN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Eden Prairie, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Eden Prairie in Hennepin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Polished corporate suburb, Purgatory Creek trails, Flying Cloud Airport area, Eden Prairie Center retail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const edenPrairieMnContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

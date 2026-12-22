@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const decaturGaContent: CityHubContent = {
   marketSlug: 'decatur-ga',
-  h1: 'Moving to Decatur, GA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Decatur, GA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Decatur, GA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Decatur, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Decatur in DeKalb County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Progressive college-town feel, MARTA access, tight-knit community, walkable downtown. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const decaturGaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

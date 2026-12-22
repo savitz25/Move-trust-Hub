@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const westportCtContent: CityHubContent = {
   marketSlug: 'westport-ct',
-  h1: 'Moving to Westport, CT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Westport, CT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Westport, CT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Westport, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Westport in Fairfield County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Compo Beach coastal chic, Staples High School prestige, Saugatuck arts district, Metro-North access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -185,7 +185,7 @@ export const westportCtContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

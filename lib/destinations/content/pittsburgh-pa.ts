@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const pittsburghPaContent: CityHubContent = {
   marketSlug: 'pittsburgh-pa',
-  h1: 'Moving to Pittsburgh, PA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Pittsburgh, PA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Pittsburgh, PA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Pittsburgh, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Pittsburgh in Allegheny County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech, robotics, and healthcare boom, affordable housing, cultural revival. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const pittsburghPaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

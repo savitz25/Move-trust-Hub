@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const duluthMnContent: CityHubContent = {
   marketSlug: 'duluth-mn',
-  h1: 'Moving to Duluth, MN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Duluth, MN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Duluth, MN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Duluth, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Duluth in St. Louis County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Superior rugged outdoor sanctuary, Aerial Lift Bridge, Canal Park, Lincoln Park craft district. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const duluthMnContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

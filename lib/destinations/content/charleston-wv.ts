@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const charlestonWvContent: CityHubContent = {
   marketSlug: 'charleston-wv',
-  h1: 'Moving to Charleston, WV: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Charleston, WV: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Charleston, WV (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Charleston, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Charleston, West Virginia\'s state capital? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Government, healthcare, and finance employment with a growing arts and food scene along the Kanawha River. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const charlestonWvContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

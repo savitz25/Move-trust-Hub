@@ -40,7 +40,7 @@ const SURFACES = [
   'components/trust/how-we-score-panel.tsx',
   'components/trust/how-we-score-accordion.tsx',
   'app/(move)/(marketing)/about/page.tsx',
-  'app/(move)/(marketing)/about/how-we-score-movers/page.tsx',
+  'app/(move)/(marketing)/about/methodology/page.tsx',
   'app/(move)/(marketing)/resources/how-to-choose/page.tsx',
   'lib/nav/move-nav-config.ts',
 ];

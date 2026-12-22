@@ -154,9 +154,16 @@ async function main() {
 
   // Move
   results.push(
+    await checkStatus(
+      'Move old methodology URL 301',
+      'https://www.movetrusthub.com/about/how-we-score-movers',
+      301
+    )
+  );
+  results.push(
     await checkBody(
       'Move methodology (Standard mark)',
-      'https://www.movetrusthub.com/about/how-we-score-movers',
+      'https://www.movetrusthub.com/about/methodology',
       {
         mustInclude: [/Ask Trust Hub Standard|asktrusthub\.com\/methodology/i],
       }

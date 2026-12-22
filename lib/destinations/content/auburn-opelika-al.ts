@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const auburnOpelikaAlContent: CityHubContent = {
   marketSlug: 'auburn-opelika-al',
-  h1: 'Moving to Auburn & Opelika, AL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Auburn & Opelika, AL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Auburn & Opelika, AL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Auburn & Opelika, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Auburn, Opelika, or Lee County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Auburn University, manufacturing growth, strong schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -169,7 +169,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

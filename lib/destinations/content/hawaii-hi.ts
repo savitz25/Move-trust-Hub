@@ -110,6 +110,6 @@ export const hawaiiClusterContent: HawaiiClusterContent = {
     { title: 'California moving destinations hub', description: 'Compare CA origin markets and West Coast container routing to Hawaiʻi.', href: '/moving-to/california' },
     { title: 'Alaska moving destinations hub', description: 'Compare Pacific relocation corridors with frontier Alaska guides.', href: '/moving-to/alaska' },
     { title: 'Room-by-room packing checklist', description: 'Prepare your inventory before requesting fair quotes.', href: '/resources/packing-checklist' },
-    { title: 'Compare movers side-by-side', description: 'Select up to 4 carriers and compare reputation and services.', href: '/compare' },
+    { title: 'Compare movers side-by-side', description: 'Select up to 4 carriers and compare licensing, reviews, and services.', href: '/compare' },
   ],
 };

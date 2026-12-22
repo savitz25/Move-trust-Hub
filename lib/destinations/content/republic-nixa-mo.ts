@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const republicNixaMoContent: CityHubContent = {
   marketSlug: 'republic-nixa-mo',
-  h1: 'Moving to Republic & Nixa, MO: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Republic & Nixa, MO: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Republic & Nixa, MO (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Republic & Nixa, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Republic or Nixa in Christian County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive southwest Ozark sprawl, new-build subdivisions, Springfield proximity, Ozark hillsides. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const republicNixaMoContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

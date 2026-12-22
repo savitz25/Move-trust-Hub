@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const whitefishBayWiContent: CityHubContent = {
   marketSlug: 'whitefish-bay-wi',
-  h1: 'Moving to Whitefish Bay, WI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Whitefish Bay, WI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Whitefish Bay, WI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Whitefish Bay, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Whitefish Bay in Milwaukee County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite lakeside enclave, Lake Michigan North Shore, Klode Park, premium schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

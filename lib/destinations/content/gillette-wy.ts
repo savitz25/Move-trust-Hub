@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const gilletteWyContent: CityHubContent = {
   marketSlug: 'gillette-wy',
-  h1: 'Moving to Gillette, WY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Gillette, WY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Gillette, WY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Gillette, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Gillette in Campbell County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Powder River Basin industrial workhorse, Gillette Avenue downtown, Country Club Estates, Sleepy Hollow. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

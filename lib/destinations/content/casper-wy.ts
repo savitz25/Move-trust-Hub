@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const casperWyContent: CityHubContent = {
   marketSlug: 'casper-wy',
-  h1: 'Moving to Casper, WY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Casper, WY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Casper, WY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Casper, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Casper in Natrona County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Practical affordable hub, North Platte River, Eastridge, Paradise Valley, Mountain View. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

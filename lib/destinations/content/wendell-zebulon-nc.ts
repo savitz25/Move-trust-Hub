@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const wendellZebulonNcContent: CityHubContent = {
   marketSlug: 'wendell-zebulon-nc',
-  h1: 'Moving to Wendell & Zebulon, NC: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Wendell & Zebulon, NC: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Wendell & Zebulon, NC (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Wendell & Zebulon, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Wendell or Zebulon? Compare FMCSA-verified movers serving Wake and Johnston counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -172,7 +172,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

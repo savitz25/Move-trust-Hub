@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const puebloCoContent: CityHubContent = {
   marketSlug: 'pueblo-co',
-  h1: 'Moving to Pueblo, CO: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Pueblo, CO: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Pueblo, CO (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Pueblo, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Pueblo in Pueblo County? Compare FMCSA-verified movers serving the Historic Arkansas Riverwalk, Union Avenue district, and southern Colorado corridors, estimate interstate costs with our free calculator, and research carriers in our independent directory. Budget-friendly Front Range alternative. Independent directory. No affiliation with listed companies.',
     keywords: [
@@ -179,7 +179,7 @@ export const puebloCoContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

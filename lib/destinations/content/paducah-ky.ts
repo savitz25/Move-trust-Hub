@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const paducahKyContent: CityHubContent = {
   marketSlug: 'paducah-ky',
-  h1: 'Moving to Paducah, KY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Paducah, KY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Paducah, KY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Paducah, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Paducah in McCracken County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. UNESCO Creative City, Ohio & Tennessee river confluence, Lower Town Arts District. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const paducahKyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

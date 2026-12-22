@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const slidellLaContent: CityHubContent = {
   marketSlug: 'slidell-la',
-  h1: 'Moving to Slidell, LA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Slidell, LA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Slidell, LA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Slidell, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Slidell in St. Tammany Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Peaceful Northshore nature community, Lake Pontchartrain access, New Orleans commute option. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const slidellLaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

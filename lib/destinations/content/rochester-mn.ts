@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const rochesterMnContent: CityHubContent = {
   marketSlug: 'rochester-mn',
-  h1: 'Moving to Rochester, MN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Rochester, MN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Rochester, MN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Rochester, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Rochester in Olmsted County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Mayo Clinic, Destination Medical Center, downtown Rochester, Apache Mall corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const rochesterMnContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

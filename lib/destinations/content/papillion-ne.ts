@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const papillionNeContent: CityHubContent = {
   marketSlug: 'papillion-ne',
-  h1: 'Moving to Papillion, NE: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Papillion, NE: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Papillion, NE (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Papillion, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Papillion in Sarpy County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Top-ranked Omaha suburb, historic downtown, Walnut Creek, Tara Hills. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

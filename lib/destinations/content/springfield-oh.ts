@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const springfieldOhContent: CityHubContent = {
   marketSlug: 'springfield-oh',
-  h1: 'Moving to Springfield, OH: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Springfield, OH: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Springfield, OH (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Springfield, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Springfield in Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable logistics/manufacturing hub, historic South Fountain neighborhoods, I-70 corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -193,7 +193,7 @@ export const springfieldOhContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

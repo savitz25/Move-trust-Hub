@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const sitkaAkContent: CityHubContent = {
   marketSlug: 'sitka-ak',
-  h1: 'Moving to Sitka, AK: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Sitka, AK: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Sitka, AK (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Sitka, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Sitka in Southeast Alaska? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #1 safest city in Alaska, maritime heritage, oceanfront living. Barge and ferry logistics. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const sitkaAkContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

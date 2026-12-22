@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const parmaOhContent: CityHubContent = {
   marketSlug: 'parma-oh',
-  h1: 'Moving to Parma, OH: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Parma, OH: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Parma, OH (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Parma, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Parma in Cuyahoga County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Safe Cleveland suburb, community-centric, family-friendly. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const parmaOhContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

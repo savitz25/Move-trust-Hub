@@ -43,12 +43,12 @@ export const MOVE_RESEARCH_DESK: EditorialEntity = {
   id: 'move-research',
   name: 'Move Trust Hub Research',
   role: 'Moving research desk',
-  bio: 'Move Trust Hub Research produces and reviews moving-only content: FMCSA-oriented licensing context, county and corridor guides, and reputation methodology. Work is directed by the founder-operated research desk. AI tools may assist drafting or data organization; published claims are reviewed against public sources before release. We do not invent reviews or sell ranking position.',
+  bio: 'Move Trust Hub Research produces and reviews moving-only content: FMCSA-oriented licensing context, county and corridor guides, and how public evidence is presented. Work is directed by the founder-operated research desk. AI tools may assist drafting or data organization; published claims are reviewed against public sources before release. We do not invent reviews or sell ranking position.',
   expertise: [
     'FMCSA / SAFER public records',
     'Interstate household goods research',
     'County and corridor guides',
-    'Reputation methodology',
+    'Evidence presentation',
   ],
 };
 

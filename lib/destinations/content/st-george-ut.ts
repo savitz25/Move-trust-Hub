@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const stGeorgeUtContent: CityHubContent = {
   marketSlug: 'st-george-ut',
-  h1: 'Moving to St. George, UT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to St. George, UT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to St. George, UT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to St. George, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to St. George in Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Sun-drenched desert oasis, Snow Canyon, Zion gateway, retirement corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

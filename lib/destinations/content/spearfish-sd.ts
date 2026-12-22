@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const spearfishSdContent: CityHubContent = {
   marketSlug: 'spearfish-sd',
-  h1: 'Moving to Spearfish, SD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Spearfish, SD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Spearfish, SD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Spearfish, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Spearfish in Lawrence County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Alpine sanctuary, northern Black Hills, Spearfish Canyon, Black Hills State University. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const tucsonMaranaAzContent: CityHubContent = {
   marketSlug: 'tucson-marana-az',
-  h1: 'Moving to Tucson & Marana, AZ: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Tucson & Marana, AZ: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Tucson & Marana, AZ (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Tucson & Marana, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Tucson, Marana, or greater Pima County? Compare FMCSA-verified movers, estimate costs with our free calculator (ZIP 85701 prefill), and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -173,7 +173,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

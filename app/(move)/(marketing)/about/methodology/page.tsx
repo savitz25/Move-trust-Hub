@@ -61,7 +61,7 @@ export default async function HowWeScoreMoversPage() {
           name: 'Move Trust Hub methodology',
           url: `${SITE_URL}${METHODOLOGY_PAGE_PATH}`,
           description:
-            'Move Trust Hub methodology under The Ask Trust Hub Standard: reputation, review policy, FMCSA data use, independence, and corrections.',
+            'Move Trust Hub methodology under The Ask Trust Hub Standard: the evidence we show, review policy, FMCSA data use, independence, and corrections. No Trust Score.',
           isPartOf: { '@type': 'WebSite', name: 'Move Trust Hub', url: SITE_URL },
         }}
       />
@@ -332,10 +332,10 @@ export default async function HowWeScoreMoversPage() {
               <Scale className="h-5 w-5 text-primary" aria-hidden="true" />
             </div>
             <div>
-              <h2 className="text-2xl font-semibold tracking-tight">Independence & paid rankings</h2>
+              <h2 className="text-2xl font-semibold tracking-tight">Independence</h2>
               <p className="text-muted-foreground mt-2 leading-relaxed">
-                Move Trust Hub is an independent research directory. We do not sell leads to movers,
-                accept paid placements for higher rankings, or boost scores for advertising partners.
+                Move Trust Hub is an independent research directory. We do not sell leads to movers
+                or accept paid placements. There is no TrustHub score and no paid ranking.
                 Contact tools help you reach carriers you choose — we are not a quote marketplace.
               </p>
             </div>

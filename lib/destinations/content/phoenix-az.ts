@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const phoenixAzContent: CityHubContent = {
   marketSlug: 'phoenix-az',
-  h1: 'Moving to Phoenix, AZ: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Phoenix, AZ: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Phoenix, AZ (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Phoenix, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Phoenix or the greater Valley of the Sun? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Roosevelt Row, Arcadia, and Scottsdale district neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -193,7 +193,7 @@ export const phoenixAzContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
     {

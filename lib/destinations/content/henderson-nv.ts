@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const hendersonNvContent: CityHubContent = {
   marketSlug: 'henderson-nv',
-  h1: 'Moving to Henderson, NV: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Henderson, NV: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Henderson, NV (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Henderson, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Henderson in Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Gold standard safety & families, Green Valley master-planned, Anthem, Seven Hills, MacDonald Highlands. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

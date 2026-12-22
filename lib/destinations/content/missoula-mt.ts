@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const missoulaMtContent: CityHubContent = {
   marketSlug: 'missoula-mt',
-  h1: 'Moving to Missoula, MT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Missoula, MT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Missoula, MT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Missoula, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Missoula in Missoula County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural & creative capital, Clark Fork River trails, University of Montana campus energy, Rattlesnake and Hip Strip neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

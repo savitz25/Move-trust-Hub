@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const mysticCtContent: CityHubContent = {
   marketSlug: 'mystic-ct',
-  h1: 'Moving to Mystic, CT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Mystic, CT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Mystic, CT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Mystic, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Mystic in New London County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Mystic Seaport, Aquarium, Stonington/Groton shoreline, relaxed coastal living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -190,7 +190,7 @@ export const mysticCtContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

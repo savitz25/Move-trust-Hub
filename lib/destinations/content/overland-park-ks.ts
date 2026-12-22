@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const overlandParkKsContent: CityHubContent = {
   marketSlug: 'overland-park-ks',
-  h1: 'Moving to Overland Park, KS: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Overland Park, KS: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Overland Park, KS (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Overland Park, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Overland Park in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affluent Johnson County powerhouse, Blue Valley schools, Corporate Woods HQ corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const overlandParkKsContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

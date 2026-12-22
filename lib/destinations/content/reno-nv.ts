@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const renoNvContent: CityHubContent = {
   marketSlug: 'reno-nv',
-  h1: 'Moving to Reno, NV: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Reno, NV: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Reno, NV (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Reno, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Reno in Washoe County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Biggest Little City reinvention, Truckee River, tech hub, Midtown, Old Southwest, Damonte Ranch. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

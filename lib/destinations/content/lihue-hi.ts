@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const lihueHiContent: CityHubContent = {
   marketSlug: 'lihue-hi',
-  h1: 'Moving to Lihue, HI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Lihue, HI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Lihue, HI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Lihue, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Lihue in Kauai County? Compare FMCSA-verified movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Quiet commercial capital · dramatic natural beauty. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -184,7 +184,7 @@ export const lihueHiContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

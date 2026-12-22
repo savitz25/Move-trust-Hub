@@ -486,7 +486,7 @@ export default function InterstateMovingInsurancePage() {
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <Button asChild size="lg">
-                <Link href="/companies">Compare trusted movers</Link>
+                <Link href="/companies">Compare movers</Link>
               </Button>
               <Button asChild size="lg" variant="outline">
                 <Link href="/contact">Contact our team</Link>

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const columbusNeContent: CityHubContent = {
   marketSlug: 'columbus-ne',
-  h1: 'Moving to Columbus, NE: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Columbus, NE: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Columbus, NE (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Columbus, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Columbus in Platte County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Industrial workhorse, agribusiness corridor, Behlen Manufacturing, Pawnee Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

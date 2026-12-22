@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const bowlingGreenKyContent: CityHubContent = {
   marketSlug: 'bowling-green-ky',
-  h1: 'Moving to Bowling Green, KY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Bowling Green, KY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Bowling Green, KY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Bowling Green, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Bowling Green in Warren County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Booming industrial engine, WKU, Corvette plant. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const bowlingGreenKyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

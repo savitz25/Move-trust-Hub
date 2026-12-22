@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const brunswickMeContent: CityHubContent = {
   marketSlug: 'brunswick-me',
-  h1: 'Moving to Brunswick, ME: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Brunswick, ME: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Brunswick, ME (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Brunswick, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Brunswick in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Bowdoin college town, walkable downtown, Amtrak Downeaster access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const brunswickMeContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

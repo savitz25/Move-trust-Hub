@@ -13,7 +13,7 @@ export function RouteHeroCta({ from, to, destinationHubPath }: RouteHeroCtaProps
     <PageHeroCta
       primaryLabel="Use Free Moving Calculator"
       primaryHref="/moving-calculator"
-      secondaryLabel="Compare Trusted Movers"
+      secondaryLabel="Compare Movers"
       secondaryHref="/companies"
       tertiaryLabel={
         destinationHubPath ? `Explore ${to} Moving Guide` : 'Learn More About This Route'

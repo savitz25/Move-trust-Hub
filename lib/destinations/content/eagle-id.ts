@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const eagleIdContent: CityHubContent = {
   marketSlug: 'eagle-id',
-  h1: 'Moving to Eagle, ID: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Eagle, ID: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Eagle, ID (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Eagle, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Eagle or the Boise metro foothills? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -157,7 +157,7 @@ export const eagleIdContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],
@@ -170,7 +170,7 @@ export const eagleIdContent: CityHubContent = {
     },
     {
       quote:
-        'Reputation scoring helped us choose a carrier comfortable with high-value art and a gated community COI process. No damage, no last-minute fees.',
+        'Public FMCSA records helped us choose a carrier comfortable with high-value art and a gated community COI process. No damage, no last-minute fees.',
       name: 'James P.',
       detail: 'Moved from Denver to Eagle · May 2026',
     },

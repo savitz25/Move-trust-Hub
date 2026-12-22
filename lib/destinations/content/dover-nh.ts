@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const doverNhContent: CityHubContent = {
   marketSlug: 'dover-nh',
-  h1: 'Moving to Dover, NH: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Dover, NH: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Dover, NH (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Dover, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Dover in Strafford County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing riverside city, Amtrak Downeaster access, trendy downtown. No state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const doverNhContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

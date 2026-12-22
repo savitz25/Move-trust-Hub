@@ -79,7 +79,7 @@ export default async function ComparePage() {
           free moving calculator
         </Link>
         , or read the{' '}
-        <Link href="/about/how-we-score-movers" className="text-primary underline underline-offset-2">
+        <Link href="/about/methodology" className="text-primary underline underline-offset-2">
           Trust Center methodology
         </Link>
         .

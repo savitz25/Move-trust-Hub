@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const columbiaMoContent: CityHubContent = {
   marketSlug: 'columbia-mo',
-  h1: 'Moving to Columbia, MO: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Columbia, MO: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Columbia, MO (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Columbia, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Columbia in Boone County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-value consensus king, Mizzou intellectual culture, Farmers Market downtown energy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

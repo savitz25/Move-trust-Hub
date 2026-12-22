@@ -22,7 +22,7 @@ export const ASK_TRUST_HUB = {
 
 /** Vertical methodology deep-links (canonical per hub). */
 export const HUB_METHODOLOGY_URLS = {
-  move: 'https://www.movetrusthub.com/about/how-we-score-movers',
+  move: 'https://www.movetrusthub.com/about/methodology',
   insurance: 'https://www.insurancetrusthub.com/methodology',
   lender: 'https://www.lendertrusthub.com/methodology',
   contractor: 'https://www.contractortrusthub.com/methodology',

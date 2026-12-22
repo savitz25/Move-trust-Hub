@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const elkoNvContent: CityHubContent = {
   marketSlug: 'elko-nv',
-  h1: 'Moving to Elko, NV: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Elko, NV: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Elko, NV (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Elko, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Elko in Northeastern Nevada? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Mountainous rural workhorse, gold mining corridor, Jarbidge wilderness proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

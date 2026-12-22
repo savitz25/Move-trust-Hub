@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const laramieWyContent: CityHubContent = {
   marketSlug: 'laramie-wy',
-  h1: 'Moving to Laramie, WY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Laramie, WY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Laramie, WY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Laramie, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Laramie in Albany County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Brainy mountain valley, University of Wyoming, Downtown Laramie, West Laramie, Snowy Range, Grand Avenue. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

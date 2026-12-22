@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const saratogaSpringsEagleMountainUtContent: CityHubContent = {
   marketSlug: 'saratoga-springs-eagle-mountain-ut',
-  h1: 'Moving to Saratoga Springs & Eagle Mountain, UT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Saratoga Springs & Eagle Mountain, UT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Saratoga Springs & Eagle Mountain, UT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Saratoga Springs & Eagle Mountain, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Saratoga Springs or Eagle Mountain in Utah County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. New-construction giants, Utah Lake views, master-planned growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

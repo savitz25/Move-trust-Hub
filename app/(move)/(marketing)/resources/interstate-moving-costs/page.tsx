@@ -483,7 +483,7 @@ export default function InterstateMovingCostsPage() {
                 <Link href="/moving-calculator">Moving Calculator</Link>
               </Button>
               <Button asChild variant="outline">
-                <Link href="/companies">Compare Trusted Movers</Link>
+                <Link href="/companies">Compare Movers</Link>
               </Button>
             </div>
           </section>
@@ -531,7 +531,7 @@ export default function InterstateMovingCostsPage() {
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg" className="shadow-sm">
                 <Link href="/companies">
-                  Compare Trusted Movers
+                  Compare Movers
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const severnaParkMdContent: CityHubContent = {
   marketSlug: 'severna-park-md',
-  h1: 'Moving to Severna Park, MD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Severna Park, MD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Severna Park, MD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Severna Park, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Severna Park in Anne Arundel County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite waterfront peninsula, B&A Trail, Severn River, Round Bay, Ben Oaks. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const severnaParkMdContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

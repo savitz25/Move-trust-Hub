@@ -58,6 +58,16 @@ export async function middleware(request: NextRequest) {
       return NextResponse.redirect(httpsUrl, 308);
     }
 
+    // Old score URL. 301 here, not next.config (those permanent redirects are 308).
+    if (
+      pathname === '/about/how-we-score-movers' ||
+      pathname === '/about/how-we-score-movers/'
+    ) {
+      const dest = request.nextUrl.clone();
+      dest.pathname = '/about/methodology';
+      return NextResponse.redirect(dest, 301);
+    }
+
     // SEO critical: insurancetrusthub.com /sitemap.xml must NOT serve MoveTrustHub URLs.
     if (
       isInsuranceStandaloneHost(host) &&

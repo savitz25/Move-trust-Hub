@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const farmingtonNmContent: CityHubContent = {
   marketSlug: 'farmington-nm',
-  h1: 'Moving to Farmington, NM: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Farmington, NM: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Farmington, NM (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Farmington, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Farmington in San Juan County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Outdoor recreation, energy sector, affordable Northwest hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const farmingtonNmContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const baltimoreMdContent: CityHubContent = {
   marketSlug: 'baltimore-md',
-  h1: 'Moving to Baltimore, MD — Fells Point & Federal Hill: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Baltimore, MD — Fells Point & Federal Hill: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Baltimore, MD (2026) — Fells Point & Federal Hill Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Baltimore, MD (2026) — Fells Point & Federal Hill Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Baltimore in Baltimore City? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban value play, Fells Point cobblestones, Federal Hill harbor views, Canton rowhouses, Locust Point. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const baltimoreMdContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

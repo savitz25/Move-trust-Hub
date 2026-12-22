@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const cliftonNjContent: CityHubContent = {
   marketSlug: 'clifton-nj',
-  h1: 'Moving to Clifton, NJ: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Clifton, NJ: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Clifton, NJ (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Clifton, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Clifton in Passaic County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Suburban-urban mix, parks, strong schools, NYC and NJ Transit commuter access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -172,7 +172,7 @@ export const cliftonNjContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

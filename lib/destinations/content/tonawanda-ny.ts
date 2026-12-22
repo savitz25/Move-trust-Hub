@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const tonawandaNyContent: CityHubContent = {
   marketSlug: 'tonawanda-ny',
-  h1: 'Moving to Tonawanda, NY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Tonawanda, NY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Tonawanda, NY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Tonawanda, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Tonawanda in Erie County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Niagara River waterfront near Buffalo, affordable housing, parks and trail networks. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const tonawandaNyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

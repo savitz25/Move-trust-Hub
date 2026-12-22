@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const nashvilleTnContent: CityHubContent = {
   marketSlug: 'nashville-tn',
-  h1: 'Moving to Nashville, TN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Nashville, TN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Nashville, TN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Nashville, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Nashville? Compare FMCSA-verified movers serving Davidson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. East Nashville, The Gulch, and Green Hills neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const nashvilleTnContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
     {

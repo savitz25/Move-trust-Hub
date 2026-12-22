@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const chicagoIlContent: CityHubContent = {
   marketSlug: 'chicago-il',
-  h1: 'Moving to Chicago, IL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Chicago, IL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Chicago, IL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Chicago, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Chicago? Compare FMCSA-verified movers serving Cook County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Loop, Lincoln Park, Lakeview & South Side guides. Independent directory.',
     keywords: [
@@ -183,7 +183,7 @@ export const chicagoIlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

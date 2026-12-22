@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const lexingtonKyContent: CityHubContent = {
   marketSlug: 'lexington-ky',
-  h1: 'Moving to Lexington, KY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Lexington, KY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Lexington, KY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Lexington, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Lexington in Fayette County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Refined Bluegrass intellectual core, horse farms, University of Kentucky. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const lexingtonKyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

@@ -738,7 +738,7 @@ export default function BestTimeToMovePage() {
               <div className="flex flex-wrap gap-3">
                 <Button asChild size="lg" className="shadow-sm">
                   <Link href="/companies">
-                    Compare Trusted Movers
+                    Compare Movers
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>

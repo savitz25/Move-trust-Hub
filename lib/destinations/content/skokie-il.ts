@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const skokieIlContent: CityHubContent = {
   marketSlug: 'skokie-il',
-  h1: 'Moving to Skokie, IL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Skokie, IL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Skokie, IL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Skokie, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Skokie in Cook County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Culturally rich north-shore suburb, CTA Yellow Line access, Old Orchard shopping, diverse community. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const skokieIlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const elizabethtownKyContent: CityHubContent = {
   marketSlug: 'elizabethtown-ky',
-  h1: 'Moving to Elizabethtown, KY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Elizabethtown, KY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Elizabethtown, KY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Elizabethtown, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Elizabethtown in Hardin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Reshaped I-65 Hub City, EV battery corridor, Freeman Lake lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const elizabethtownKyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

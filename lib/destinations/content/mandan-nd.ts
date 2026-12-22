@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const mandanNdContent: CityHubContent = {
   marketSlug: 'mandan-nd',
-  h1: 'Moving to Mandan, ND: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Mandan, ND: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Mandan, ND (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Mandan, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Mandan in Morton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic western alternative across the Missouri from Bismarck, Fort Abraham Lincoln, downtown Mandan. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

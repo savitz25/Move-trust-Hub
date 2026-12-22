@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const bethesdaMdContent: CityHubContent = {
   marketSlug: 'bethesda-md',
-  h1: 'Moving to Bethesda, MD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Bethesda, MD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Bethesda, MD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Bethesda, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Bethesda in Montgomery County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-income NIH corridor powerhouse, Bethesda Row walkability, Metro Red Line access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const bethesdaMdContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

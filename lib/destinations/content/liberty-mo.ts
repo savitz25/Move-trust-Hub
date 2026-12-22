@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const libertyMoContent: CityHubContent = {
   marketSlug: 'liberty-mo',
-  h1: 'Moving to Liberty, MO: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Liberty, MO: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Liberty, MO (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Liberty, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Liberty in Clay County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. KC Northland hidden gem, historic square, William Jewell College, Shoal Creek Living History Museum. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const libertyMoContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

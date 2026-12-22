@@ -199,7 +199,7 @@ export const GUIDES_NAV: NavMegaColumn[] = [
       },
       {
         label: 'Mover Research Evidence',
-        href: '/about/how-we-score-movers',
+        href: '/about/methodology',
         description: 'Evidence sources & review policy',
       },
     ],

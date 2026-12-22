@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const lenexaKsContent: CityHubContent = {
   marketSlug: 'lenexa-ks',
-  h1: 'Moving to Lenexa, KS: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Lenexa, KS: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Lenexa, KS (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Lenexa, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Lenexa in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Modern suburban pioneer, Lenexa City Center, Sar-Ko-Par trails, Legler and Renner Heights. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const lenexaKsContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

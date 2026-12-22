@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const manchesterNhContent: CityHubContent = {
   marketSlug: 'manchester-nh',
-  h1: 'Moving to Manchester, NH: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Manchester, NH: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Manchester, NH (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Manchester, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Manchester in Hillsborough County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Largest NH city, Millyard revitalization, tech and healthcare hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const manchesterNhContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

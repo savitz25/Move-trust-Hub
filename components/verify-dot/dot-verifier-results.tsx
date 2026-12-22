@@ -322,7 +322,7 @@ export function DotVerifierResults({
             (optional workspace)
           </li>
           <li>
-            <Link href="/about/how-we-score-movers" className="text-primary font-medium underline-offset-2 hover:underline">
+            <Link href="/about/methodology" className="text-primary font-medium underline-offset-2 hover:underline">
               Trust Center methodology
             </Link>
           </li>

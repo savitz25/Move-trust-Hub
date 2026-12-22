@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const ofallonMoContent: CityHubContent = {
   marketSlug: 'ofallon-mo',
-  h1: 'Moving to O\'Fallon, MO: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to O\'Fallon, MO: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to O\'Fallon, MO (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to O\'Fallon, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to O\'Fallon in St. Charles County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. St. Louis family powerhouse, master-planned excellence, Fort Zumwalt schools, Winghaven community. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const inclineVillageNvContent: CityHubContent = {
   marketSlug: 'incline-village-nv',
-  h1: 'Moving to Incline Village, NV: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Incline Village, NV: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Incline Village, NV (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Incline Village, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Incline Village on Lake Tahoe\'s north shore? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-luxury alpine paradise, ski-in access, Crystal Bay, Tahoe Rim Trail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

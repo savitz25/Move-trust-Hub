@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const mapleGroveMnContent: CityHubContent = {
   marketSlug: 'maple-grove-mn',
-  h1: 'Moving to Maple Grove, MN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Maple Grove, MN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Maple Grove, MN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Maple Grove, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Maple Grove in Hennepin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Family & retail favorite, Arbor Lakes, Central Park, Elm Creek recreation. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

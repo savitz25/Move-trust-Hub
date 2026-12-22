@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const schaumburgIlContent: CityHubContent = {
   marketSlug: 'schaumburg-il',
-  h1: 'Moving to Schaumburg, IL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Schaumburg, IL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Schaumburg, IL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Schaumburg, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Schaumburg in Cook County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Corporate-retail powerhouse, Woodfield Mall corridor, healthcare employment, northwest Chicagoland commuter hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const schaumburgIlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

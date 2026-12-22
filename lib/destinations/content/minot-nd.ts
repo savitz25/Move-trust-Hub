@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const minotNdContent: CityHubContent = {
   marketSlug: 'minot-nd',
-  h1: 'Moving to Minot, ND: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Minot, ND: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Minot, ND (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Minot, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Minot in Ward County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Magic City, Minot Air Force Base, Roosevelt Park Zoo, North Hill, South Hill. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

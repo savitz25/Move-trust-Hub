@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const rockvilleMdContent: CityHubContent = {
   marketSlug: 'rockville-md',
-  h1: 'Moving to Rockville, MD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Rockville, MD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Rockville, MD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Rockville, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Rockville in Montgomery County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse tech/biotech hub, I-270 corridor employment, Rockville Town Square walkability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const rockvilleMdContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

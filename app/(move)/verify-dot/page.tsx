@@ -138,7 +138,7 @@ export default function VerifyDotPage() {
           </Link>
           {' · '}
           <Link
-            href="/about/how-we-score-movers"
+            href="/about/methodology"
             className="font-medium text-primary underline underline-offset-2"
           >
             Trust Center

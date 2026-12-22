@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const unionCityNjContent: CityHubContent = {
   marketSlug: 'union-city-nj',
-  h1: 'Moving to Union City, NJ: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Union City, NJ: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Union City, NJ (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Union City, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Union City in Hudson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse community, iconic Manhattan skyline views, fast NYC commutes. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const unionCityNjContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

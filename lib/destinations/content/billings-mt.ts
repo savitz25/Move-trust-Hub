@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const billingsMtContent: CityHubContent = {
   marketSlug: 'billings-mt',
-  h1: 'Moving to Billings, MT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Billings, MT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Billings, MT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Billings, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Billings in Yellowstone County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Montana\'s largest city, energy-sector economic powerhouse, West End and Rimrock neighborhoods, Yellowstone River corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

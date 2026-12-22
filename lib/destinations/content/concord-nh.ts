@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const concordNhContent: CityHubContent = {
   marketSlug: 'concord-nh',
-  h1: 'Moving to Concord, NH: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Concord, NH: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Concord, NH (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Concord, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Concord in Merrimack County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital, walkable downtown, government and healthcare jobs, no state income tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const concordNhContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

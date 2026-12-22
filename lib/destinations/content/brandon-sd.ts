@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const brandonSdContent: CityHubContent = {
   marketSlug: 'brandon-sd',
-  h1: 'Moving to Brandon, SD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Brandon, SD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Brandon, SD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Brandon, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Brandon in Minnehaha County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Premium school enclave, Brandon Valley Schools, cul-de-sac family inventory, Sioux Falls metro growth suburb. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

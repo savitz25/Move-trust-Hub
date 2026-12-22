@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const bloomingtonIlContent: CityHubContent = {
   marketSlug: 'bloomington-il',
-  h1: 'Moving to Bloomington, IL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Bloomington, IL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Bloomington, IL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Bloomington, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Bloomington in McLean County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Resilient central Illinois hub, State Farm headquarters, Illinois State University, I-55 corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const bloomingtonIlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

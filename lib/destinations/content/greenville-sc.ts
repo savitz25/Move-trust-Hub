@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const greenvilleScContent: CityHubContent = {
   marketSlug: 'greenville-sc',
-  h1: 'Moving to Greenville, SC: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Greenville, SC: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Greenville, SC (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Greenville, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Greenville or South Carolina\'s Upstate? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Downtown lofts, Paris Mountain, and Greer suburb neighborhood logistics covered. BMW, Michelin, vibrant downtown, Blue Ridge access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -201,7 +201,7 @@ export const greenvilleScContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
     {

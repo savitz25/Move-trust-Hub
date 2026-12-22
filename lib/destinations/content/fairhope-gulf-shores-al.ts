@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const fairhopeGulfShoresAlContent: CityHubContent = {
   marketSlug: 'fairhope-gulf-shores-al',
-  h1: 'Moving to Fairhope & Gulf Shores, AL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Fairhope & Gulf Shores, AL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Fairhope & Gulf Shores, AL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Fairhope & Gulf Shores, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Fairhope, Gulf Shores, or Orange Beach? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Artistic Fairhope luxury, Gulf Shores resort living, retirees and remote workers. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -163,7 +163,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

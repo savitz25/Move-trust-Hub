@@ -112,7 +112,7 @@ export const DEFAULT_TOOL_RESEARCH_LINKS: ResearchNextLink[] = [
   {
     href: '/compare',
     label: 'Compare movers side-by-side',
-    description: 'Reputation, licensing signals, and pricing context in one table.',
+    description: 'Licensing, complaints, reviews, and pricing context in one table.',
     icon: 'compare',
   },
   {
@@ -146,7 +146,7 @@ export function profileResearchLinks(companySlug: string): ResearchNextLink[] {
     {
       href: `/compare?add=${encodeURIComponent(companySlug)}`,
       label: 'Add this mover to Compare',
-      description: 'Side-by-side licensing and reputation signals.',
+      description: 'Side-by-side licensing, complaints, and attributed reviews.',
       icon: 'compare',
     },
     {
@@ -174,7 +174,7 @@ export function profileResearchLinks(companySlug: string): ResearchNextLink[] {
       icon: 'directory',
     },
     {
-      href: '/about/how-we-score-movers',
+      href: '/about/methodology',
       label: 'How we present evidence',
       description: 'Trust Center methodology — no proprietary score and no paid ranking.',
       icon: 'guide',

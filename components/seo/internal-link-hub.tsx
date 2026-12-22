@@ -26,7 +26,7 @@ const MOVE_LINKS: InternalLink[] = [
   {
     href: '/compare',
     label: 'Compare movers',
-    description: 'Side-by-side reputation and licensing signals.',
+    description: 'Side-by-side licensing, complaints, and attributed reviews.',
     icon: Scale,
   },
   {
@@ -54,7 +54,7 @@ const MOVE_LINKS: InternalLink[] = [
     icon: ShieldCheck,
   },
   {
-    href: '/about/how-we-score-movers',
+    href: '/about/methodology',
     label: 'Trust Center methodology',
     description: 'How we present FMCSA records and attributed reviews — no score, no paid placements.',
     icon: ShieldCheck,

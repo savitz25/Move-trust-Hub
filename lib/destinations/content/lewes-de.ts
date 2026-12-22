@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const lewesDeContent: CityHubContent = {
   marketSlug: 'lewes-de',
-  h1: 'Moving to Lewes, DE: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Lewes, DE: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Lewes, DE (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Lewes, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Lewes at Cape Henlopen? Compare FMCSA-verified movers, estimate Sussex County coastal costs with our free calculator, and research carriers in our independent directory. Historic Lewes, Cape Region, quiet luxury. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const lewesDeContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

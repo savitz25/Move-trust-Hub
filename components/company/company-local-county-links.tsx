@@ -111,7 +111,7 @@ export function CompanyLocalCountyLinks({
             Compare movers
           </Link>
           {' · '}
-          <Link href="/about/how-we-score-movers" className="underline underline-offset-2">
+          <Link href="/about/methodology" className="underline underline-offset-2">
             Trust Center
           </Link>
         </p>

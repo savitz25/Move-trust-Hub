@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const westHartfordCtContent: CityHubContent = {
   marketSlug: 'west-hartford-ct',
-  h1: 'Moving to West Hartford, CT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to West Hartford, CT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to West Hartford, CT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to West Hartford, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to West Hartford in Hartford County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Walkable Center, Blue Back Square, top-rated schools, and I-84 corridor access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -185,7 +185,7 @@ export const westHartfordCtContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

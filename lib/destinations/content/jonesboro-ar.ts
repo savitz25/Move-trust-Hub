@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const jonesboroArContent: CityHubContent = {
   marketSlug: 'jonesboro-ar',
-  h1: 'Moving to Jonesboro, AR: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Jonesboro, AR: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Jonesboro, AR (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Jonesboro, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Jonesboro or Craighead County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. NE Arkansas hub, Arkansas State University, agriculture and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -170,7 +170,7 @@ export const jonesboroArContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

@@ -116,7 +116,7 @@ function auditCounty(stateSlug: string, slug: string): Row {
   });
   checks.schemaHqStateCorrect = schemaOk;
 
-  const best = faq.find((f) => /best local movers/i.test(f.question));
+  const best = faq.find((f) => /movers are listed for/i.test(f.question));
   checks.noZeroStarTopRated =
     !best ||
     !(/top-rated/i.test(best.answer) && movers.every((m) => !m.reviewCount));

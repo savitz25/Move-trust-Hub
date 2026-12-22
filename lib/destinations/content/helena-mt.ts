@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const helenaMtContent: CityHubContent = {
   marketSlug: 'helena-mt',
-  h1: 'Moving to Helena, MT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Helena, MT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Helena, MT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Helena, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Helena in Lewis and Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic state capital, Last Chance Gulch, Carroll College, and East Helena corridor inventory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

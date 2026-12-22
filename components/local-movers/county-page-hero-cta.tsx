@@ -13,7 +13,7 @@ export function CountyPageHeroCta({ countyLabel, stateName, stateSlug }: Props) 
     <PageHeroCta
       primaryLabel="Use Free Moving Calculator"
       primaryHref="/moving-calculator"
-      secondaryLabel="Compare Trusted Movers"
+      secondaryLabel="Compare Movers"
       secondaryHref="/companies"
       tertiaryLabel={`Browse ${stateName} Local Movers`}
       tertiaryHref={`/local-movers/${stateSlug}`}

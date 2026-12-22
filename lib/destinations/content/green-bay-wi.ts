@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const greenBayWiContent: CityHubContent = {
   marketSlug: 'green-bay-wi',
-  h1: 'Moving to Green Bay, WI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Green Bay, WI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Green Bay, WI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Green Bay, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Green Bay in Brown County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable community classic, Packers pride, Titletown District, Lambeau Field area. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

@@ -28,7 +28,7 @@ const SHARED_TOOLS = (stateName) => [
   },
   {
     label: 'How we present evidence',
-    href: '/about/how-we-score-movers',
+    href: '/about/methodology',
     description: 'Independent methodology — no lead fees, no paid placement for rankings.',
   },
   {
@@ -495,7 +495,7 @@ const packs = {
           label: 'MDT — Motor Carrier Services',
           href: 'https://www.mdt.mt.gov/business/mcs/',
         },
-        { label: 'How we present evidence', href: '/about/how-we-score-movers' },
+        { label: 'How we present evidence', href: '/about/methodology' },
       ],
     },
     stickyNav: STICKY,
@@ -851,7 +851,7 @@ const packs = {
           href: 'https://www.dot.state.wy.us/home/trucking_commercial_vehicles.html',
         },
         { label: 'FMCSA SAFER', href: 'https://safer.fmcsa.dot.gov/' },
-        { label: 'How we present evidence', href: '/about/how-we-score-movers' },
+        { label: 'How we present evidence', href: '/about/methodology' },
       ],
     },
     stickyNav: STICKY,
@@ -1207,7 +1207,7 @@ const packs = {
           href: 'https://www.dot.nd.gov/forms/sfn10539.pdf',
         },
         { label: 'FMCSA SAFER', href: 'https://safer.fmcsa.dot.gov/' },
-        { label: 'How we present evidence', href: '/about/how-we-score-movers' },
+        { label: 'How we present evidence', href: '/about/methodology' },
       ],
     },
     stickyNav: STICKY,
@@ -1331,7 +1331,7 @@ const packs = {
         { label: 'Move Trust Hub — Verify a USDOT', href: '/verify-dot' },
         {
           label: 'Move Trust Hub — How we present evidence',
-          href: '/about/how-we-score-movers',
+          href: '/about/methodology',
         },
       ],
       disclaimer:
@@ -1549,7 +1549,7 @@ const packs = {
           label: 'FMCSA — Protect Your Move',
           href: 'https://www.fmcsa.dot.gov/protect-your-move',
         },
-        { label: 'How we present evidence', href: '/about/how-we-score-movers' },
+        { label: 'How we present evidence', href: '/about/methodology' },
       ],
     },
     stickyNav: STICKY,
@@ -1673,7 +1673,7 @@ const packs = {
         { label: 'Move Trust Hub — Verify a USDOT', href: '/verify-dot' },
         {
           label: 'Move Trust Hub — How we present evidence',
-          href: '/about/how-we-score-movers',
+          href: '/about/methodology',
         },
       ],
       disclaimer:
@@ -1891,7 +1891,7 @@ const packs = {
           label: 'FMCSA — Protect Your Move',
           href: 'https://www.fmcsa.dot.gov/protect-your-move',
         },
-        { label: 'How we present evidence', href: '/about/how-we-score-movers' },
+        { label: 'How we present evidence', href: '/about/methodology' },
       ],
     },
     stickyNav: STICKY,

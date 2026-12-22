@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const elkhornNeContent: CityHubContent = {
   marketSlug: 'elkhorn-ne',
-  h1: 'Moving to Elkhorn, NE: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Elkhorn, NE: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Elkhorn, NE (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Elkhorn, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Elkhorn in Douglas County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. West Omaha premium school enclave, Elkhorn Ridge, Fire Ridge, The Ridge at Elkhorn. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

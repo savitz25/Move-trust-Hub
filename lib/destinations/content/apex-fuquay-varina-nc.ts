@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const apexFuquayVarinaNcContent: CityHubContent = {
   marketSlug: 'apex-fuquay-varina-nc',
-  h1: 'Moving to Apex & Fuquay-Varina, NC: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Apex & Fuquay-Varina, NC: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Apex & Fuquay-Varina, NC (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Apex & Fuquay-Varina, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Apex or Fuquay-Varina? Compare FMCSA-verified movers serving Wake County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -167,7 +167,7 @@ export const apexFuquayVarinaNcContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

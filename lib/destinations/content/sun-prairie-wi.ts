@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const sunPrairieWiContent: CityHubContent = {
   marketSlug: 'sun-prairie-wi',
-  h1: 'Moving to Sun Prairie, WI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Sun Prairie, WI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Sun Prairie, WI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Sun Prairie, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Sun Prairie in Dane County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing commuter magnet northeast of Madison, builder growth, Madison metro schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

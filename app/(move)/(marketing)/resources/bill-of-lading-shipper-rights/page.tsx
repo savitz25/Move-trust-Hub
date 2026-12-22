@@ -72,7 +72,7 @@ const practicalTips = [
   'Request changes in writing if something is missing or unclear.',
   'Photograph or video the loading process for documentation.',
   'Keep a copy of the signed BOL and inventory.',
-  'Use MoveTrustHub.com’s mover comparison tools to select carriers with strong reputations for honoring contracts.',
+  'Use MoveTrustHub.com’s mover comparison tools to check each carrier’s FMCSA authority and the written contract before you sign.',
 ];
 
 const faqs = [

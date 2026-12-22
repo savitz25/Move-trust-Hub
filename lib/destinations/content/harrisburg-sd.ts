@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const harrisburgSdContent: CityHubContent = {
   marketSlug: 'harrisburg-sd',
-  h1: 'Moving to Harrisburg, SD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Harrisburg, SD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Harrisburg, SD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Harrisburg, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Harrisburg in Lincoln County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive master-planned growth, Liberty Elementary corridor, new subdivisions, Sioux Falls metro spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

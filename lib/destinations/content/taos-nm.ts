@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const taosNmContent: CityHubContent = {
   marketSlug: 'taos-nm',
-  h1: 'Moving to Taos, NM: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Taos, NM: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Taos, NM (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Taos, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Taos in Taos County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Artistic mountain town, historic adobe architecture, Taos Ski Valley, hiking and cultural heritage. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const taosNmContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

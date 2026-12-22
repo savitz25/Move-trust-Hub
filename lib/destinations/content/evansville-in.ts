@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const evansvilleInContent: CityHubContent = {
   marketSlug: 'evansville-in',
-  h1: 'Moving to Evansville, IN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Evansville, IN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Evansville, IN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Evansville, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Evansville in Vanderburgh County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tri-state Ohio River city, manufacturing and healthcare jobs, low cost of living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const evansvilleInContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

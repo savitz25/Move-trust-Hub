@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const fayettevilleArContent: CityHubContent = {
   marketSlug: 'fayetteville-ar',
-  h1: 'Moving to Fayetteville, AR: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Fayetteville, AR: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Fayetteville, AR (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Fayetteville, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Fayetteville or Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. U of A college town, Dickson Street, historic square. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -169,7 +169,7 @@ export const fayettevilleArContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

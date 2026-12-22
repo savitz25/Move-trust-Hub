@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const lafayetteLaContent: CityHubContent = {
   marketSlug: 'lafayette-la',
-  h1: 'Moving to Lafayette, LA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Lafayette, LA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Lafayette, LA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Lafayette, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Lafayette in Lafayette Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cajun Country cultural capital, UL Lafayette education hub, growing tech sector. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const lafayetteLaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

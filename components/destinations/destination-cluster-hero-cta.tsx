@@ -18,7 +18,7 @@ export function DestinationClusterHeroCta({ clusterSlug, clusterLabel }: Props) 
     <PageHeroCta
       primaryLabel={`Estimate Your Move to ${clusterLabel}`}
       primaryHref={calculatorHref}
-      secondaryLabel="Compare Trusted Movers"
+      secondaryLabel="Compare Movers"
       secondaryHref="/companies"
       tertiaryLabel="Browse Local Movers"
       tertiaryHref="/local-movers"

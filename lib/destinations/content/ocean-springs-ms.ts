@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const oceanSpringsMsContent: CityHubContent = {
   marketSlug: 'ocean-springs-ms',
-  h1: 'Moving to Ocean Springs, MS: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Ocean Springs, MS: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Ocean Springs, MS (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Ocean Springs, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Ocean Springs in Jackson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Artistic coastal community, walkable downtown, beaches and galleries. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -200,7 +200,7 @@ export const oceanSpringsMsContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

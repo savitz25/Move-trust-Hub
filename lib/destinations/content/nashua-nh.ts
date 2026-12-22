@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const nashuaNhContent: CityHubContent = {
   marketSlug: 'nashua-nh',
-  h1: 'Moving to Nashua, NH: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Nashua, NH: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Nashua, NH (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Nashua, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Nashua in Hillsborough County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked NH city, MA border, Boston commuter, historic downtown, manufacturing/retail hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const nashuaNhContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

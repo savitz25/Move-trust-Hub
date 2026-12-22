@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const redmondWaContent: CityHubContent = {
   marketSlug: 'redmond-wa',
-  h1: 'Moving to Redmond, WA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Redmond, WA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Redmond, WA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Redmond, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Redmond in King County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Innovation hub, Microsoft campus, Overlake, Bear Creek, Education Hill. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const stJohnsburyVtContent: CityHubContent = {
   marketSlug: 'st-johnsbury-vt',
-  h1: 'Moving to St. Johnsbury, VT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to St. Johnsbury, VT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to St. Johnsbury, VT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to St. Johnsbury, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to St. Johnsbury in Caledonia County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Northeast Kingdom gateway, scenic beauty. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const stJohnsburyVtContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

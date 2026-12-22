@@ -460,7 +460,7 @@ export const minnesotaStateResourceHub: StateResourceHubPack = {
     },
     {
       "label": "How we present evidence",
-      "href": "/about/how-we-score-movers",
+      "href": "/about/methodology",
       "description": "Independent methodology — no lead fees, no paid placement for rankings."
     },
     {
@@ -520,7 +520,7 @@ export const minnesotaStateResourceHub: StateResourceHubPack = {
       },
       {
         "label": "How we present evidence",
-        "href": "/about/how-we-score-movers"
+        "href": "/about/methodology"
       }
     ]
   },

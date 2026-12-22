@@ -34,7 +34,7 @@ export default function EditorialTeamPage() {
             Move Trust Hub is a <strong className="text-foreground font-semibold">moving research
             site</strong> in the Ask Trust Hub network. We do not present unverifiable personal
             bylines. Content is attributed to {MOVE_RESEARCH_DESK.name}, with a named founder as
-            the accountable operator. Full scoring and review policy lives in the{' '}
+            the accountable operator. How we present evidence, and our review policy, live in the{' '}
             <Link
               href={METHODOLOGY_PAGE_PATH}
               className="text-primary font-medium underline underline-offset-2"

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const kansasCityMoContent: CityHubContent = {
   marketSlug: 'kansas-city-mo',
-  h1: 'Moving to Kansas City, MO: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Kansas City, MO: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Kansas City, MO (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Kansas City, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Kansas City in Jackson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural giant with Crossroads Arts District, River Market, Northland growth, BBQ heritage, Union Station, and Power & Light. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const kansasCityMoContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const siouxFallsSdContent: CityHubContent = {
   marketSlug: 'sioux-falls-sd',
-  h1: 'Moving to Sioux Falls, SD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Sioux Falls, SD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Sioux Falls, SD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Sioux Falls, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Sioux Falls in Minnehaha County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Economic engine along the Big Sioux River, healthcare and finance employment, downtown revival, McKennan Park, All Saints. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

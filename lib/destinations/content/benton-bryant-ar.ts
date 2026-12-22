@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const bentonBryantArContent: CityHubContent = {
   marketSlug: 'benton-bryant-ar',
-  h1: 'Moving to Benton & Bryant, AR: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Benton & Bryant, AR: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Benton & Bryant, AR (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Benton & Bryant, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Benton or Bryant, Saline County\'s premier Little Rock bedroom communities? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -169,7 +169,7 @@ export const bentonBryantArContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

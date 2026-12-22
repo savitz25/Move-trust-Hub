@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const rioRanchoNmContent: CityHubContent = {
   marketSlug: 'rio-rancho-nm',
-  h1: 'Moving to Rio Rancho, NM: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Rio Rancho, NM: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Rio Rancho, NM (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Rio Rancho, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Rio Rancho in Sandoval County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked city in New Mexico, Intel expansion, affordable master-planned communities. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const rioRanchoNmContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

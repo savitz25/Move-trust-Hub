@@ -175,7 +175,7 @@ test('a county with zero listed movers does not claim those listings exist', () 
   const heroWithOpener = buildCountyHeroIntro(countyLabel, 0, true, 'Coastal access notes.');
   const heading = buildMoversSectionHeading(countyLabel, 0);
   const faqs = buildCountyFaqItems(baldwin.county, 'Alabama', []);
-  const best = faqs.find((item) => item.question.includes('best local movers'));
+  const best = faqs.find((item) => item.question.includes('movers are listed for'));
   const metadata = buildCountyPageMetadata(
     baldwin.county,
     'Alabama',
@@ -215,7 +215,7 @@ test('a county with zero listed movers does not claim those listings exist', () 
     reviewCount: 12,
   } as LocalMover;
   const listedFaqs = buildCountyFaqItems(baldwin.county, 'Alabama', [regional]);
-  const listedBest = listedFaqs.find((item) => item.question.includes('best local movers'));
+  const listedBest = listedFaqs.find((item) => item.question.includes('movers are listed for'));
   assert.match(listedBest?.answer ?? '', /Carriers and brokers below serve it regionally/);
 
   const withListings = buildCountyHeroIntro(countyLabel, 2, false);

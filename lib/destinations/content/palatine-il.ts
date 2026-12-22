@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const palatineIlContent: CityHubContent = {
   marketSlug: 'palatine-il',
-  h1: 'Moving to Palatine, IL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Palatine, IL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Palatine, IL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Palatine, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Palatine in Cook County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Balanced suburban living, green space, reliable Chicago access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const palatineIlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],
