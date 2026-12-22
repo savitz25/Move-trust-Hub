@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const eastGreenwichRiContent: CityHubContent = {
   marketSlug: 'east-greenwich-ri',
-  h1: 'Moving to East Greenwich, RI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to East Greenwich, RI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to East Greenwich, RI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to East Greenwich, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to East Greenwich in Kent County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale historic town, vibrant Main Street, strong schools, Greenwich Bay access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const eastGreenwichRiContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

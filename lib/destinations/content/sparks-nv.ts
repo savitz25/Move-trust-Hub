@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const sparksNvContent: CityHubContent = {
   marketSlug: 'sparks-nv',
-  h1: 'Moving to Sparks, NV: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Sparks, NV: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Sparks, NV (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Sparks, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Sparks in Washoe County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Accessible East-Reno alternative, Sparks Marina, Victorian Square, Spanish Springs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

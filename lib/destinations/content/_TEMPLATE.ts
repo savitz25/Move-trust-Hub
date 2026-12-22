@@ -13,10 +13,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const exampleMarketContent: CityHubContent = {
   marketSlug: '{slug}',
-  h1: 'Moving to {City}, {ST}: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to {City}, {ST}: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to {City}, {ST} ({Year}) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to {City}, {ST} ({Year}) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to {City}? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. No lead fees. No paid placements.',
     keywords: [

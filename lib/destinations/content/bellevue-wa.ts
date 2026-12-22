@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const bellevueWaContent: CityHubContent = {
   marketSlug: 'bellevue-wa',
-  h1: 'Moving to Bellevue, WA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Bellevue, WA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Bellevue, WA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Bellevue, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Bellevue in King County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech & luxury elite, Bellevue Square, Eastside, downtown Bellevue, West Bellevue. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

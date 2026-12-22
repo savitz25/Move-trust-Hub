@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const southBurlingtonVtContent: CityHubContent = {
   marketSlug: 'south-burlington-vt',
-  h1: 'Moving to South Burlington, VT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to South Burlington, VT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to South Burlington, VT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to South Burlington, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to South Burlington in Chittenden County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Top-ranked schools, Lake Champlain access, modern suburban convenience. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const southBurlingtonVtContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

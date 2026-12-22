@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const ogdenUtContent: CityHubContent = {
   marketSlug: 'ogden-ut',
-  h1: 'Moving to Ogden, UT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Ogden, UT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Ogden, UT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Ogden, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Ogden in Weber County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic budget-friendly alternative, Snowbasin, Powder Mountain, 25th Street, FrontRunner rail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

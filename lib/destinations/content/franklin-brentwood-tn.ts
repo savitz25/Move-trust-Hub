@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const franklinBrentwoodTnContent: CityHubContent = {
   marketSlug: 'franklin-brentwood-tn',
-  h1: 'Moving to Franklin / Brentwood, TN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Franklin / Brentwood, TN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Franklin / Brentwood, TN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Franklin / Brentwood, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Franklin or Brentwood? Compare FMCSA-verified movers serving Williamson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -172,7 +172,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

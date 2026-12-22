@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const poolerGaContent: CityHubContent = {
   marketSlug: 'pooler-ga',
-  h1: 'Moving to Pooler, GA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Pooler, GA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Pooler, GA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Pooler, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Pooler in Chatham County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Coastal boomtown, Hyundai EV plant influence, I-95 corridor growth, rapid expansion. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -183,7 +183,7 @@ export const poolerGaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

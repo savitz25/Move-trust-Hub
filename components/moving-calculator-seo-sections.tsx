@@ -88,7 +88,7 @@ export function MovingCalculatorSeoSections() {
         <p className="text-sm text-muted-foreground mt-6">
           Ready to research carriers?{' '}
           <Link href="/companies" className="text-primary font-medium underline underline-offset-2">
-            Compare trusted interstate movers
+            Compare interstate movers
           </Link>{' '}
           in our independent directory after you finish your estimate.
         </p>

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const fortWayneInContent: CityHubContent = {
   marketSlug: 'fort-wayne-in',
-  h1: 'Moving to Fort Wayne, IN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Fort Wayne, IN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Fort Wayne, IN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Fort Wayne, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Fort Wayne in Allen County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Second-largest Indiana city, riverfront redevelopment, sustained inbound growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const fortWayneInContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

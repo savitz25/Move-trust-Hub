@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const veronaWiContent: CityHubContent = {
   marketSlug: 'verona-wi',
-  h1: 'Moving to Verona, WI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Verona, WI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Verona, WI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Verona, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Verona in Dane County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Epic tech sandbox, Epic Systems campus, Verona Technology Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

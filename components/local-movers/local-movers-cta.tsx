@@ -35,7 +35,7 @@ export function LocalMoversCta({ countyName, stateSlug }: LocalMoversCtaProps) {
           className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border bg-background text-sm font-semibold hover:bg-accent transition-colors min-h-[44px]"
         >
           <Scale className="h-4 w-4" aria-hidden="true" />
-          Compare Trusted Movers
+          Compare Movers
         </Link>
         {stateSlug ? (
           <Link

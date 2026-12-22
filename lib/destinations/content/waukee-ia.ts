@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const waukeeIaContent: CityHubContent = {
   marketSlug: 'waukee-ia',
-  h1: 'Moving to Waukee, IA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Waukee, IA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Waukee, IA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Waukee, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Waukee in Dallas County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Safety-first suburb, Raccoon River trail network, Kettlestone growth, Dallas County value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const waukeeIaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const stamfordCtContent: CityHubContent = {
   marketSlug: 'stamford-ct',
-  h1: 'Moving to Stamford, CT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Stamford, CT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Stamford, CT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Stamford, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Stamford in Fairfield County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Harbor Point towers, corporate hub density, Metro-North Grand Central access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const stamfordCtContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

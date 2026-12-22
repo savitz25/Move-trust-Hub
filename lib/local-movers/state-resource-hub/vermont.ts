@@ -152,7 +152,7 @@ export const vermontStateResourceHub: StateResourceHubPack = {
       },
       {
         "label": "Move Trust Hub — How we present evidence",
-        "href": "/about/how-we-score-movers"
+        "href": "/about/methodology"
       }
     ],
     "disclaimer": "Regulatory frameworks can change. Always verify current commercial credentials and FMCSA authority for the company named on your estimate. This page is educational, not legal advice."
@@ -360,7 +360,7 @@ export const vermontStateResourceHub: StateResourceHubPack = {
     },
     {
       "label": "How we present evidence",
-      "href": "/about/how-we-score-movers",
+      "href": "/about/methodology",
       "description": "Independent methodology — no lead fees, no paid placement for rankings."
     },
     {
@@ -416,7 +416,7 @@ export const vermontStateResourceHub: StateResourceHubPack = {
       },
       {
         "label": "How we present evidence",
-        "href": "/about/how-we-score-movers"
+        "href": "/about/methodology"
       }
     ]
   },

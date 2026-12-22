@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const littleRiverScContent: CityHubContent = {
   marketSlug: 'little-river',
-  h1: 'Moving to Little River, SC: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Little River, SC: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Little River, SC (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Little River, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Little River? Compare FMCSA-verified movers serving northern Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -160,7 +160,7 @@ export const littleRiverScContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

@@ -96,7 +96,7 @@ export function CountyTipsSection({
       </ul>
       <p className="text-sm text-muted-foreground mt-4">
         New to vetting movers? Read our{' '}
-        <Link href="/about/how-we-score-movers" className="text-primary font-medium hover:underline">
+        <Link href="/about/methodology" className="text-primary font-medium hover:underline">
           Trust Center methodology
         </Link>{' '}
         and{' '}

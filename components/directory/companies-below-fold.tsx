@@ -8,8 +8,8 @@ export function CompaniesBelowFold() {
       <ReviewHighlights
         className="py-16 mt-8 border-t"
         compact
-        title="Featured Review Highlights"
-        subtitle="Interstate movers with attributed reviews and FMCSA records you can check. Not a ranking."
+        title="Movers with attributed reviews"
+        subtitle="Alphabetical sample of movers with an attributed on-site review. Not a score and not a ranking."
       />
     </>
   );

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const dallasFortWorthTxContent: CityHubContent = {
   marketSlug: 'dallas-fort-worth-tx',
-  h1: 'Moving to Dallas–Fort Worth, TX: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Dallas–Fort Worth, TX: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Dallas–Fort Worth, TX (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Dallas–Fort Worth, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Dallas–Fort Worth? Compare FMCSA-verified movers serving Dallas, Tarrant, and Collin counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

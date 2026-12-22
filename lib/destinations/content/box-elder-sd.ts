@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const boxElderSdContent: CityHubContent = {
   marketSlug: 'box-elder-sd',
-  h1: 'Moving to Box Elder, SD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Box Elder, SD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Box Elder, SD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Box Elder, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Box Elder in Pennington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Booming military corridor, Ellsworth Air Force Base, B-1 bomber community. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const teaSdContent: CityHubContent = {
   marketSlug: 'tea-sd',
-  h1: 'Moving to Tea, SD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Tea, SD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Tea, SD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Tea, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Tea in Lincoln County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Neighborly commuter safe-haven, Legacy Parkway corridor, between Sioux Falls and Harrisburg. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

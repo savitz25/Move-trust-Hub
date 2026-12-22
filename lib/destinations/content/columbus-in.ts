@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const columbusInContent: CityHubContent = {
   marketSlug: 'columbus-in',
-  h1: 'Moving to Columbus, IN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Columbus, IN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Columbus, IN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Columbus, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Columbus in Bartholomew County — not Columbus, Ohio? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Architectural gem, Cummins-powered economy, strong schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const columbusInContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

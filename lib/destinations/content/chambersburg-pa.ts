@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const chambersburgPaContent: CityHubContent = {
   marketSlug: 'chambersburg-pa',
-  h1: 'Moving to Chambersburg, PA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Chambersburg, PA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Chambersburg, PA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Chambersburg, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Chambersburg in Franklin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cumberland Valley, agricultural/logistics, strong schools, MD border proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -198,7 +198,7 @@ export const chambersburgPaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

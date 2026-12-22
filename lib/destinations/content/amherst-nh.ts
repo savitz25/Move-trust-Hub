@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const amherstNhContent: CityHubContent = {
   marketSlug: 'amherst-nh',
-  h1: 'Moving to Amherst, NH: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Amherst, NH: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Amherst, NH (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Amherst, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Amherst in Hillsborough County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic tree-lined New England town, excellent schools, Boston proximity, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const amherstNhContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

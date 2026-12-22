@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const cummingGaContent: CityHubContent = {
   marketSlug: 'cumming-ga',
-  h1: 'Moving to Cumming, GA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Cumming, GA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Cumming, GA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Cumming, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Cumming in Forsyth County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Lanier exurban growth, low taxes, fast-growing acreage, North Atlanta spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -183,7 +183,7 @@ export const cummingGaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

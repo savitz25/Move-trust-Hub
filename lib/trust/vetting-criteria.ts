@@ -9,7 +9,7 @@ export type VettingCriterion = {
 };
 
 /** Canonical public explainer (hash matches METHODOLOGY_ANCHORS.vetting). */
-export const HOW_WE_VET_HREF = '/about/how-we-score-movers#how-we-vet';
+export const HOW_WE_VET_HREF = '/about/methodology#how-we-vet';
 
 export const MOVER_VETTING_CRITERIA: readonly VettingCriterion[] = [
   {
@@ -34,7 +34,7 @@ export const MOVER_VETTING_CRITERIA: readonly VettingCriterion[] = [
     id: 'out-of-service',
     title: 'No active federal out-of-service order',
     detail:
-      'Carriers flagged out of service or with critical authority alerts are not presented as “FMCSA Verified.” Serious SAFER flags are highlighted when we detect them. Out-of-service carriers are also excluded from “best” / “top” recommendation copy when status is known.',
+      'Carriers flagged out of service or with critical authority alerts are not presented as “FMCSA Verified.” Serious SAFER flags are highlighted when we detect them. Out-of-service status stays visible in the public record. We do not rank movers.',
   },
   {
     id: 'locality',
@@ -46,7 +46,7 @@ export const MOVER_VETTING_CRITERIA: readonly VettingCriterion[] = [
     id: 'curated-not-scraped',
     title: 'Curated listings — not a raw scrape',
     detail:
-      'We do not dump every name from public web scrapes. Listings must pass license checks; many region placeholders and generated template IDs are filtered out of public rankings.',
+      'We do not dump every name from public web scrapes. Listings must pass license checks; many region placeholders and generated template IDs are filtered out of the public directory.',
   },
   {
     id: 'reviews',

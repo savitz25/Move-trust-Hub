@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const buffaloGroveIlContent: CityHubContent = {
   marketSlug: 'buffalo-grove-il',
-  h1: 'Moving to Buffalo Grove, IL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Buffalo Grove, IL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Buffalo Grove, IL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Buffalo Grove, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Buffalo Grove in Lake County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked IL city, A+ safety & schools, affluent family suburb. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const buffaloGroveIlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

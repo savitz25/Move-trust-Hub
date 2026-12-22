@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const northMyrtleBeachScContent: CityHubContent = {
   marketSlug: 'north-myrtle-beach',
-  h1: 'Moving to North Myrtle Beach, SC: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to North Myrtle Beach, SC: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to North Myrtle Beach, SC (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to North Myrtle Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to North Myrtle Beach? Compare FMCSA-verified movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Cherry Grove, Barefoot Resort, and Main Street neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -195,7 +195,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
     {

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const whitefishMtContent: CityHubContent = {
   marketSlug: 'whitefish-mt',
-  h1: 'Moving to Whitefish, MT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Whitefish, MT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Whitefish, MT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Whitefish, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Whitefish in Flathead County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Luxury ski enclave, Big Mountain, Whitefish Lake, downtown Whitefish, and Whitefish Mountain Resort access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

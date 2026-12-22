@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const passaicElizabethNjContent: CityHubContent = {
   marketSlug: 'passaic-elizabeth-nj',
-  h1: 'Moving to Passaic & Elizabeth, NJ: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Passaic & Elizabeth, NJ: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Passaic & Elizabeth, NJ (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Passaic & Elizabeth, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Passaic or Elizabeth in Passaic and Union counties? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic riverside cities, transportation hubs, cultural diversity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const passaicElizabethNjContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

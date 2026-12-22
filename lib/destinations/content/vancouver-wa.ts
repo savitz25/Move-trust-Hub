@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const vancouverWaContent: CityHubContent = {
   marketSlug: 'vancouver-wa',
-  h1: 'Moving to Vancouver, WA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Vancouver, WA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Vancouver, WA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Vancouver, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Vancouver in Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tax-straddling sanctuary, Columbia River, Fisher\'s Landing, downtown Vancouver WA. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

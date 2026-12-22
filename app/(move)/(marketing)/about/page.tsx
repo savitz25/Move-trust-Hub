@@ -56,7 +56,7 @@ export default function AboutPage() {
               About Move Trust Hub
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mb-8">
-              We make it easy to research and compare trusted interstate movers and auto transport companies using real data — no paid placements, no hidden agendas.
+              We make it easy to research and compare interstate movers and auto transport companies using real data — no paid placements, no hidden agendas.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/companies">
@@ -152,7 +152,7 @@ export default function AboutPage() {
 
           <p className="text-center text-sm text-muted-foreground mt-6 max-w-md mx-auto">
             Evidence is refreshed regularly. We never fabricate reviews or inflate ratings.{' '}
-            <Link href="/about/how-we-score-movers" className="text-primary hover:underline">
+            <Link href="/about/methodology" className="text-primary hover:underline">
               Full research evidence explainer
             </Link>
             {' · '}

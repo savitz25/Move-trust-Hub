@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const doverDeContent: CityHubContent = {
   marketSlug: 'dover-de',
-  h1: 'Moving to Dover, DE: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Dover, DE: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Dover, DE (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Dover, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Dover, Delaware\'s capital? Compare FMCSA-verified movers, estimate Kent County interstate costs with our free calculator, and research carriers in our independent directory. Capitol Green, Dover AFB, historic downtown. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const doverDeContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

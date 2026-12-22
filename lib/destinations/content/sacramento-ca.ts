@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const sacramentoCaContent: CityHubContent = {
   marketSlug: 'sacramento-ca',
-  h1: 'Moving to Sacramento, CA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Sacramento, CA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Sacramento, CA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Sacramento, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Sacramento or Greater Sacramento? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital, tech & government jobs, American River lifestyle, more affordable than coastal CA. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -183,7 +183,7 @@ export const sacramentoCaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

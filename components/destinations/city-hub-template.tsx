@@ -219,10 +219,10 @@ export async function CityHubTemplate({ market, content }: Props) {
                 id="movers-heading"
                 className="text-2xl md:text-3xl font-semibold tracking-tight mb-2"
               >
-                Top Movers Serving {destinationLabel}
+                Movers serving {destinationLabel}
               </h2>
               <p className="text-muted-foreground text-sm max-w-2xl">
-                {`Movers based in or licensed for ${countyLabels.join(', ') || destinationLabel}. Confirm current licensing before booking.`}
+                {`Movers based in or licensed for ${countyLabels.join(', ') || destinationLabel}. Location groups, then name. Not a quality ranking. Confirm current licensing before booking.`}
               </p>
             </div>
             <Link
@@ -475,7 +475,7 @@ export async function CityHubTemplate({ market, content }: Props) {
             Compare Movers Before You Commit
           </h2>
           <p className="text-primary-foreground/80 max-w-2xl mx-auto mb-8">
-            Select up to 4 FMCSA-licensed carriers and compare reputation, reviews, and
+            Select up to 4 FMCSA-licensed carriers and compare licensing, reviews, and
             services side-by-side before contacting movers for {destinationLabel}.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">

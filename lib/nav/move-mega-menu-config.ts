@@ -72,7 +72,7 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
           },
           {
             label: 'How we vet movers',
-            href: '/about/how-we-score-movers',
+            href: '/about/methodology',
             description: 'Scores, sources, and review policy',
           },
           {
@@ -119,7 +119,7 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
           },
           {
             label: 'How county guides work',
-            href: '/about/how-we-score-movers',
+            href: '/about/methodology',
             description: 'Independent research — not a marketplace',
           },
         ],
@@ -149,7 +149,7 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
           },
           {
             label: 'Reputation & services',
-            href: '/about/how-we-score-movers',
+            href: '/about/methodology',
             description: 'How ratings and services are presented',
           },
         ],
@@ -189,7 +189,7 @@ export const MOVE_MEGA_NAV: MoveMegaNavItem[] = [
           },
           {
             label: 'How we use FMCSA data',
-            href: '/about/how-we-score-movers',
+            href: '/about/methodology',
             description: 'Sources, limits, and re-check guidance',
           },
           {

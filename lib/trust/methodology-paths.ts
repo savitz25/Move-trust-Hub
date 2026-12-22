@@ -1,11 +1,11 @@
 /** Client-safe methodology paths — no server-only imports. */
 
 /**
- * Canonical Trust Center / methodology URL (Phase 3).
- * All “how we score / how we vet / reputation” links must point here.
- * Aliases (301): /about/trust-center, /about/trust, /resources/how-we-score-movers
+ * Canonical Trust Center / methodology URL.
+ * /about/how-we-score-movers 301s here (middleware).
+ * Other aliases: /about/trust-center, /about/trust, /resources/how-we-score-movers, /methodology.
  */
-export const METHODOLOGY_PAGE_PATH = '/about/how-we-score-movers';
+export const METHODOLOGY_PAGE_PATH = '/about/methodology';
 
 /** Display name for the consolidated Trust Center destination */
 export const TRUST_CENTER_TITLE = 'Move Trust Hub Trust Center';
@@ -30,7 +30,7 @@ export type MethodologyReturnContext = {
 
 /**
  * Canonical methodology URL with optional return context for back-navigation.
- * Query params sit before the hash: `/about/how-we-score-movers?from=...#section`
+ * Query params sit before the hash: `/about/methodology?from=...#section`
  */
 export function methodologyHref(
   anchor?: keyof typeof METHODOLOGY_ANCHORS,

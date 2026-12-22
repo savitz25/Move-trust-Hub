@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const florenceKyContent: CityHubContent = {
   marketSlug: 'florence-ky',
-  h1: 'Moving to Florence, KY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Florence, KY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Florence, KY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Florence, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Florence in Boone County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Northern Kentucky logistics hub, I-75 corridor, CVG airport access, Mall Road retail spine. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const florenceKyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

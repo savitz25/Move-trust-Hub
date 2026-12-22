@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const juneauAkContent: CityHubContent = {
   marketSlug: 'juneau-ak',
-  h1: 'Moving to Juneau, AK: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Juneau, AK: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Juneau, AK (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Juneau, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Juneau, Alaska\'s state capital? Compare FMCSA-verified movers, estimate barge and ferry final-mile costs with our free calculator, and research carriers in our independent directory. State capital, government jobs, Tongass National Forest. No road access — shipments route via PNW ports. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -188,7 +188,7 @@ export const juneauAkContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

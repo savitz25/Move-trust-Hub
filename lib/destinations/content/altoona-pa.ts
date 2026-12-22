@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const altoonaPaContent: CityHubContent = {
   marketSlug: 'altoona-pa',
-  h1: 'Moving to Altoona, PA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Altoona, PA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Altoona, PA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Altoona, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Altoona in Blair County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Mountain setting, extremely budget-friendly, Allegheny Mountains access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -198,7 +198,7 @@ export const altoonaPaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

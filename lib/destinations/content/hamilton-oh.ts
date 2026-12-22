@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const hamiltonOhContent: CityHubContent = {
   marketSlug: 'hamilton-oh',
-  h1: 'Moving to Hamilton, OH: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Hamilton, OH: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Hamilton, OH (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Hamilton, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Hamilton in Butler County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Creative Great Miami River city, Spooky Nook Sports, artistic downtown revival, Cincinnati-corridor affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -193,7 +193,7 @@ export const hamiltonOhContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const leesSummitMoContent: CityHubContent = {
   marketSlug: 'lees-summit-mo',
-  h1: 'Moving to Lee\'s Summit, MO: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Lee\'s Summit, MO: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Lee\'s Summit, MO (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Lee\'s Summit, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Lee\'s Summit in Jackson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Premier KC suburb, Longview Lake prestige, R-7 school districts, downtown Lee\'s Summit charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

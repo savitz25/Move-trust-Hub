@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const nampaCaldwellIdContent: CityHubContent = {
   marketSlug: 'nampa-caldwell-id',
-  h1: 'Moving to Nampa & Caldwell, ID: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Nampa & Caldwell, ID: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Nampa & Caldwell, ID (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Nampa & Caldwell, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Nampa, Caldwell, or the affordable Treasure Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -162,7 +162,7 @@ export const nampaCaldwellIdContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

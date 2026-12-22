@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const brookingsSdContent: CityHubContent = {
   marketSlug: 'brookings-sd',
-  h1: 'Moving to Brookings, SD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Brookings, SD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Brookings, SD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Brookings, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Brookings in Brookings County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Brainy SDSU college town, research culture, downtown Brookings, university district. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

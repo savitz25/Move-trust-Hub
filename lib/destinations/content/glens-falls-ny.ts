@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const glensFallsNyContent: CityHubContent = {
   marketSlug: 'glens-falls-ny',
-  h1: 'Moving to Glens Falls, NY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Glens Falls, NY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Glens Falls, NY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Glens Falls, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Glens Falls in Warren County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Adirondacks gateway, vibrant arts scene, outdoor recreation, quaint downtown. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const glensFallsNyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

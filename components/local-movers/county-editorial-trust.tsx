@@ -115,7 +115,7 @@ export function CountyEditorialTrust({
         </a>
         . Structured Review schema is reserved for moderated community reviews we host — not
         third-party Google/BBB body text. Full policy:{' '}
-        <Link href="/about/how-we-score-movers" className="text-primary font-medium hover:underline">
+        <Link href="/about/methodology" className="text-primary font-medium hover:underline">
           Trust Center methodology
         </Link>
         .

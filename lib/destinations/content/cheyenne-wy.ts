@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const cheyenneWyContent: CityHubContent = {
   marketSlug: 'cheyenne-wy',
-  h1: 'Moving to Cheyenne, WY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Cheyenne, WY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Cheyenne, WY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Cheyenne, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Cheyenne in Laramie County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Complete capital core, F.E. Warren AFB, Capitol Avenue, Saddleback Ridge, Sun Valley. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

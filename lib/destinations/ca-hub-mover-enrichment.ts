@@ -134,13 +134,14 @@ export function selectEnrichedCaHubMovers(params: {
   );
   const countyNonLocal = params.countyEntries.filter((e) => !isLocalMoverEntry(e));
 
-  // Prefer higher-rated locals when ordering within a bucket
-  const byRating = (a: MarketMoverEntry, b: MarketMoverEntry) =>
-    b.mover.rating - a.mover.rating || b.mover.reviewCount - a.mover.reviewCount;
+  // Name order inside each geographic bucket. Not a quality ranking.
+  const byName = (a: MarketMoverEntry, b: MarketMoverEntry) =>
+    a.mover.name.localeCompare(b.mover.name) || a.mover.id.localeCompare(b.mover.id);
 
-  primaryLocal.sort(byRating);
-  nearbyLocal.sort(byRating);
-  countyNonLocal.sort(byRating);
+  primaryLocal.sort(byName);
+  nearbyLocal.sort(byName);
+  countyNonLocal.sort(byName);
+  const stateCarriers = [...params.stateCarrierEntries].sort(byName);
 
   let localCount = 0;
   for (const entry of primaryLocal) {
@@ -153,7 +154,7 @@ export function selectEnrichedCaHubMovers(params: {
   }
 
   let stateCount = 0;
-  for (const entry of params.stateCarrierEntries) {
+  for (const entry of stateCarriers) {
     if (stateCount >= stateSlots || out.length >= limit) break;
     if (push(entry)) stateCount += 1;
   }
@@ -176,7 +177,7 @@ export function selectEnrichedCaHubMovers(params: {
     }
   }
   if (out.length < limit) {
-    for (const entry of params.stateCarrierEntries) {
+    for (const entry of stateCarriers) {
       if (out.length >= limit) break;
       push(entry);
     }

@@ -11,7 +11,7 @@ type GuideCtaClientProps = {
 export function GuideCtaClient({
   calculatorHref = '/moving-calculator',
   secondaryHref = '/companies',
-  secondaryLabel = 'Compare Trusted Movers',
+  secondaryLabel = 'Compare Movers',
 }: GuideCtaClientProps) {
   return (
     <PageHeroCta

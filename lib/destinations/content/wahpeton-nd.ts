@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const wahpetonNdContent: CityHubContent = {
   marketSlug: 'wahpeton-nd',
-  h1: 'Moving to Wahpeton, ND: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Wahpeton, ND: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Wahpeton, ND (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Wahpeton, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Wahpeton in Richland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable tech-ed capital, NDSCS, Red River Valley, Breckenridge MN twin city. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

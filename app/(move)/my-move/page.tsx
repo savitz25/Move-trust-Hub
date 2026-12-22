@@ -46,7 +46,7 @@ const MY_MOVE_RESEARCH: ResearchNextLink[] = [
   {
     href: '/compare',
     label: 'Open the Compare tool',
-    description: 'Side-by-side reputation and licensing signals.',
+    description: 'Side-by-side licensing, complaints, and attributed reviews.',
     icon: 'compare',
   },
   {

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const plymouthMnContent: CityHubContent = {
   marketSlug: 'plymouth-mn',
-  h1: 'Moving to Plymouth, MN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Plymouth, MN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Plymouth, MN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Plymouth, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Plymouth in Hennepin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Premium balanced suburban standard, Medicine Lake, Wayzata schools, Plymouth Creek trails, Parkers Lake recreation. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

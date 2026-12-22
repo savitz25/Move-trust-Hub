@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const roswellGaContent: CityHubContent = {
   marketSlug: 'roswell-ga',
-  h1: 'Moving to Roswell, GA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Roswell, GA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Roswell, GA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Roswell, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Roswell in Fulton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic river community, walkable Canton Street, Chattahoochee River access, North Fulton schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const roswellGaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

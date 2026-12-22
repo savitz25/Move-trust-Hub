@@ -94,7 +94,7 @@ export function assessCountyQualityTier(
 /** Editorial guidance for template density. */
 export const COUNTY_PAGE_METHODOLOGY_GUIDANCE = {
   preferCompactHowWeScore: true as const,
-  trustCenterPath: '/about/how-we-score-movers',
+  trustCenterPath: '/about/methodology',
   notes: [
     'Tier 1 Premium: unique intelligence packs, strong local/regional separation, full tool paths.',
     'Tier 2 Standard: solid research + listings; compact methodology + Trust Center link.',

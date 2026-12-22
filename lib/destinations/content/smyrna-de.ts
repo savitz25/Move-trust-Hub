@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const smyrnaDeContent: CityHubContent = {
   marketSlug: 'smyrna-de',
-  h1: 'Moving to Smyrna, DE: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Smyrna, DE: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Smyrna, DE (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Smyrna, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Smyrna in Kent County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing Route 1 commuter bargain, Clayton proximity, downtown charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const smyrnaDeContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

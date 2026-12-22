@@ -284,10 +284,10 @@ function buildCityFile(c) {
 
 export const ${c.export}: CityHubContent = {
   marketSlug: '${c.slug}',
-  h1: 'Moving to ${c.name}, HI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to ${c.name}, HI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to ${c.name}, HI (2026) — Costs, Best Movers & Free Quotes | Move Trust Hub',
+      'Moving to ${c.name}, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to ${c.name} in ${c.county} County? Compare FMCSA-verified movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and get matched with 2–3 licensed quotes within 24 hours. ${esc(c.tagline)}. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -466,7 +466,7 @@ export const ${c.export}: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],
@@ -649,7 +649,7 @@ export const hawaiiClusterContent: HawaiiClusterContent = {
     { title: 'California moving destinations hub', description: 'Compare CA origin markets and West Coast container routing to Hawaiʻi.', href: '/moving-to/california' },
     { title: 'Alaska moving destinations hub', description: 'Compare Pacific relocation corridors with frontier Alaska guides.', href: '/moving-to/alaska' },
     { title: 'Room-by-room packing checklist', description: 'Prepare your inventory before requesting fair quotes.', href: '/resources/packing-checklist' },
-    { title: 'Compare movers side-by-side', description: 'Select up to 4 carriers and compare reputation and services.', href: '/compare' },
+    { title: 'Compare movers side-by-side', description: 'Select up to 4 carriers and compare licensing, reviews, and services.', href: '/compare' },
   ],
 };
 `;

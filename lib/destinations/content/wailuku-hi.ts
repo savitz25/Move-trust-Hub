@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const wailukuHiContent: CityHubContent = {
   marketSlug: 'wailuku-hi',
-  h1: 'Moving to Wailuku, HI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Wailuku, HI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Wailuku, HI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Wailuku, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Wailuku in Maui County? Compare FMCSA-verified movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Historic creative charm · mountain base · county seat. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -184,7 +184,7 @@ export const wailukuHiContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

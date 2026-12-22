@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const conwayArContent: CityHubContent = {
   marketSlug: 'conway-ar',
-  h1: 'Moving to Conway, AR: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Conway, AR: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Conway, AR (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Conway, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Conway, the City of Colleges? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -168,7 +168,7 @@ export const conwayArContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

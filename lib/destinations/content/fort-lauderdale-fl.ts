@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const fortLauderdaleFlContent: CityHubContent = {
   marketSlug: 'fort-lauderdale',
-  h1: 'Moving to Fort Lauderdale, FL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Fort Lauderdale, FL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Fort Lauderdale, FL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Fort Lauderdale, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Fort Lauderdale? Compare FMCSA-verified movers serving Broward County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Las Olas, Victoria Park, and Intracoastal neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -178,7 +178,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
     {

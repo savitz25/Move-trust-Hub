@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const watertownSdContent: CityHubContent = {
   marketSlug: 'watertown-sd',
-  h1: 'Moving to Watertown, SD: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Watertown, SD: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Watertown, SD (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Watertown, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Watertown in Codington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lakeside recreational retreat, Lake Kampeska, Bramble Park Zoo, Glacial Lakes corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

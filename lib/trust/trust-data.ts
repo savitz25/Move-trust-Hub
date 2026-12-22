@@ -75,9 +75,10 @@ export const testimonials = homepageReviews.map((review) => ({
   toolsUsed: ['companies'] as const,
 }));
 
+/** Newest attributed reviews, then display name A–Z. Not a score and not a quality rank. */
 export const reviewHighlights = verifiedDirectoryCompanies
   .filter((c) => homepageReviews.some((r) => r.companySlug === c.slug))
-  .sort((a, b) => a.name.localeCompare(b.name))
+  .sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id))
   .slice(0, 3)
   .map((company) => {
     const sample = homepageReviews.find((r) => r.companySlug === company.slug);
@@ -86,7 +87,6 @@ export const reviewHighlights = verifiedDirectoryCompanies
       slug: company.slug,
       rating: company.overallRating,
       attributableOnSite: homepageReviews.filter((r) => r.companySlug === company.slug).length,
-      reputationScore: company.reputationScore,
       highlight: sample
         ? `"${sample.quote.slice(0, 120)}${sample.quote.length > 120 ? '…' : ''}" — ${sample.name}, Attributed ${sample.source}`
         : `FMCSA USDOT ${company.usdotNumber} · ${company.headquarters}`,

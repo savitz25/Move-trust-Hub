@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const arlingtonAlexandriaVaContent: CityHubContent = {
   marketSlug: 'arlington-alexandria-va',
-  h1: 'Moving to Arlington & Alexandria, VA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Arlington & Alexandria, VA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Arlington & Alexandria, VA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Arlington & Alexandria, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Arlington or Alexandria in Northern Virginia? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban D.C. suburbs, top schools, Metro transit, Amazon HQ2, federal contractors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -199,7 +199,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

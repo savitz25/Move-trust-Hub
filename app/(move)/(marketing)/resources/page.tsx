@@ -43,7 +43,7 @@ export default function ResourcesPage() {
         , find{' '}
         <Link href="/local-movers" className="text-primary underline underline-offset-2">local movers by county</Link>
         , or{' '}
-        <Link href="/companies" className="text-primary underline underline-offset-2">compare trusted movers</Link>.
+        <Link href="/companies" className="text-primary underline underline-offset-2">compare movers</Link>.
       </p>
 
       <PageHeroCta />

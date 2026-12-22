@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const warwickRiContent: CityHubContent = {
   marketSlug: 'warwick-ri',
-  h1: 'Moving to Warwick, RI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Warwick, RI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Warwick, RI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Warwick, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Warwick in Kent County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Practical coastal-suburban value, T.F. Green Airport access, MBTA commuter rail to Boston. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const warwickRiContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

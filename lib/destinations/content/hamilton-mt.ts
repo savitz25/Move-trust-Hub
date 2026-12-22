@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const hamiltonMtContent: CityHubContent = {
   marketSlug: 'hamilton-mt',
-  h1: 'Moving to Hamilton, MT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Hamilton, MT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Hamilton, MT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Hamilton, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Hamilton in Ravalli County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Peaceful Bitterroot sanctuary, farm-and-ranch pace, Bitterroot Valley, downtown Hamilton, Daly Mansion area. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

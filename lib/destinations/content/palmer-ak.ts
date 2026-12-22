@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const palmerAkContent: CityHubContent = {
   marketSlug: 'palmer-ak',
-  h1: 'Moving to Palmer, AK: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Palmer, AK: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Palmer, AK (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Palmer, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Palmer in Matanuska-Susitna Borough? Compare FMCSA-verified movers, estimate Alaska Highway interstate costs with our free calculator, and research carriers in our independent directory. Historic agricultural charm, mountain views, safety. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -188,7 +188,7 @@ export const palmerAkContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

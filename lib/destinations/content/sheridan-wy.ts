@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const sheridanWyContent: CityHubContent = {
   marketSlug: 'sheridan-wy',
-  h1: 'Moving to Sheridan, WY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Sheridan, WY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Sheridan, WY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Sheridan, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Sheridan in Sheridan County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Refined Western oasis, Bighorn Mountains, Downtown Sheridan, Coffeen Avenue, Big Horn Avenue, Kendrick Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const middletownDeContent: CityHubContent = {
   marketSlug: 'middletown-de',
-  h1: 'Moving to Middletown, DE: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Middletown, DE: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Middletown, DE (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Middletown, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Middletown in New Castle County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, Appoquinimink schools, Canterbury master-planned. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const middletownDeContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

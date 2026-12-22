@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const newtonMaContent: CityHubContent = {
   marketSlug: 'newton-ma',
-  h1: 'Moving to Newton, MA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Newton, MA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Newton, MA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Newton, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Newton in Middlesex County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite Garden City schools, Green Line villages, interconnected neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const newtonMaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

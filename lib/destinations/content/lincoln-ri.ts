@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const lincolnRiContent: CityHubContent = {
   marketSlug: 'lincoln-ri',
-  h1: 'Moving to Lincoln, RI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Lincoln, RI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Lincoln, RI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Lincoln, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Lincoln in Providence County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Peaceful historic town, abundant parks, strong value near Providence. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const lincolnRiContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

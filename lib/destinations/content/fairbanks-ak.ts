@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const fairbanksAkContent: CityHubContent = {
   marketSlug: 'fairbanks-ak',
-  h1: 'Moving to Fairbanks, AK: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Fairbanks, AK: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Fairbanks, AK (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Fairbanks, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Fairbanks in Fairbanks North Star Borough? Compare FMCSA-verified movers, estimate Alaska Highway interstate costs with our free calculator, and research carriers in our independent directory. Interior hub, university, Northern Lights, affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -188,7 +188,7 @@ export const fairbanksAkContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

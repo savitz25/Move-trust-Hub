@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const oxfordMsContent: CityHubContent = {
   marketSlug: 'oxford-ms',
-  h1: 'Moving to Oxford, MS: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Oxford, MS: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Oxford, MS (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Oxford, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Oxford in Lafayette County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Sophisticated Ole Miss college town, culinary scene, outdoor recreation. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -188,7 +188,7 @@ export const oxfordMsContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

@@ -106,7 +106,7 @@ test('Compare tool copy is evidence-oriented, not ratings-as-quality', () => {
 
 test('footer methodology label keeps the scoring-firewall href', () => {
   const hub = read('lib/hub/config.ts');
-  assert.match(hub, /href: '\/about\/how-we-score-movers', label: 'Research methodology'/);
+  assert.match(hub, /href: '\/about\/methodology', label: 'Research methodology'/);
   assert.doesNotMatch(hub, /How We Vet Movers/);
 });
 

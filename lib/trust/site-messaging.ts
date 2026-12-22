@@ -18,7 +18,7 @@ export const INSURANCE_HERO_TRUST_EYEBROW =
 
 export const CTA_BROWSE_VERIFIED_MOVERS = 'Browse Verified Movers';
 export const CTA_COMPARE_MOVERS = 'Compare Movers';
-export const CTA_COMPARE_TRUSTED_MOVERS = 'Compare Trusted Movers';
+export const CTA_COMPARE_TRUSTED_MOVERS = 'Compare Movers';
 
 export const DIRECTORY_INDEPENDENCE_TAGLINE =
   'Independent directory — not affiliated with listed movers. We do not sell leads or match you with carriers.';

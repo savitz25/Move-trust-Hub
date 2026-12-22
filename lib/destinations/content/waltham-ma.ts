@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const walthamMaContent: CityHubContent = {
   marketSlug: 'waltham-ma',
-  h1: 'Moving to Waltham, MA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Waltham, MA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Waltham, MA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Waltham, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Waltham in Middlesex County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Watch City tech hub, Moody Street dining, Route 128 life sciences. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const walthamMaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

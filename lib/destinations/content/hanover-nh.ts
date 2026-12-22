@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const hanoverNhContent: CityHubContent = {
   marketSlug: 'hanover-nh',
-  h1: 'Moving to Hanover, NH: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Hanover, NH: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Hanover, NH (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Hanover, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Hanover in Grafton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Dartmouth College Ivy League enclave, Upper Valley scenic living, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const hanoverNhContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

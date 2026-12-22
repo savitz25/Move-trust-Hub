@@ -22,7 +22,7 @@ export const revalidate = 300;
 
 const COMPANIES_TITLE = 'Compare FMCSA-Licensed Interstate Movers | Independent Directory';
 const COMPANIES_DESCRIPTION =
-  'Search FMCSA-licensed interstate movers with active operating authority. Sort by reputation, attributable reviews, price, complaints, or years in business. Independent directory — no lead fees.';
+  'Search FMCSA-licensed interstate movers with active operating authority. Optional sorts include attributable reviews, price, complaints, or years in business. Default order is name. Independent directory — no lead fees.';
 
 /** Faceted/param URLs keep a clean canonical (/companies) and stay noindex to prevent index bloat. */
 function directoryHasFacetParams(
@@ -113,7 +113,7 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
                   </Link>{' '}
                   context and attributed customer reviews. This is a curated directory —{' '}
                   <Link
-                    href="/about/how-we-score-movers#how-we-vet"
+                    href="/about/methodology#how-we-vet"
                     className="text-primary underline underline-offset-2"
                   >
                     see how we vet our movers
@@ -139,8 +139,8 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
         <ReviewHighlights
           className="py-16 mt-8 border-t"
           compact
-          title="Featured Review Highlights"
-          subtitle="Independent directory highlights with FMCSA context — external ratings link out; we do not republish full third-party review text."
+          title="Movers with attributed reviews"
+          subtitle="Alphabetical sample of movers with an attributed on-site review. Not a score and not a ranking."
         />
 
         <InternalLinkHub className="mt-12" />

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const woodburyMnContent: CityHubContent = {
   marketSlug: 'woodbury-mn',
-  h1: 'Moving to Woodbury, MN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Woodbury, MN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Woodbury, MN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Woodbury, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Woodbury in Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. East-metro master-planned powerhouse, Viking Lakes, Tamarack Village retail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const woodburyMnContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

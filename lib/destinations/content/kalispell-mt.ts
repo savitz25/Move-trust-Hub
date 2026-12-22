@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const kalispellMtContent: CityHubContent = {
   marketSlug: 'kalispell-mt',
-  h1: 'Moving to Kalispell, MT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Kalispell, MT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Kalispell, MT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Kalispell, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Kalispell in Flathead County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Glacial gateway, Flathead Valley, Glacier NP access, downtown Kalispell, and Evergreen corridor inventory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

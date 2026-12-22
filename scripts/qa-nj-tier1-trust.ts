@@ -140,7 +140,7 @@ for (const slug of COUNTIES) {
 
   // 4) Top-rated / FAQ
   const faq = buildCountyFaqItems(county, 'New Jersey', movers);
-  const bestFaq = faq.find((f) => /best local movers/i.test(f.question));
+  const bestFaq = faq.find((f) => /movers are listed for/i.test(f.question));
   const topRatedAbuse =
     bestFaq &&
     /top-rated/i.test(bestFaq.answer) &&

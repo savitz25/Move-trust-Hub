@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const bozemanMtContent: CityHubContent = {
   marketSlug: 'bozeman-mt',
-  h1: 'Moving to Bozeman, MT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Bozeman, MT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Bozeman, MT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Bozeman, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Bozeman in Gallatin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech & outdoor mecca, Bridger Bowl skiing, MSU campus energy, Downtown Bozeman walkability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

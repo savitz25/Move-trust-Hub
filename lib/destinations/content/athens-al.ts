@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const athensAlContent: CityHubContent = {
   marketSlug: 'athens-al',
-  h1: 'Moving to Athens, AL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Athens, AL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Athens, AL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Athens, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Athens, Alabama? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic charm, Huntsville spillover, affordable subdivisions. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -176,7 +176,7 @@ export const athensAlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

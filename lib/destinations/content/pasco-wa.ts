@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const pascoWaContent: CityHubContent = {
   marketSlug: 'pasco-wa',
-  h1: 'Moving to Pasco (Tri-Cities), WA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Pasco (Tri-Cities), WA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Pasco (Tri-Cities), WA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Pasco (Tri-Cities), WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Pasco in Franklin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tri-Cities sun-drenched growth engine, energy and agriculture corridors, Columbia Basin value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

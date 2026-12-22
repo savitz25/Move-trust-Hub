@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const rogersArContent: CityHubContent = {
   marketSlug: 'rogers-ar',
-  h1: 'Moving to Rogers, AR: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Rogers, AR: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Rogers, AR (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Rogers, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Rogers, Arkansas\'s #1 inbound city? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Beaver Lake, Walmart AMP, downtown shopping, high incomes. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -169,7 +169,7 @@ export const rogersArContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

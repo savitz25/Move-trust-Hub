@@ -265,35 +265,32 @@ const nextConfig: NextConfig = {
         destination: '/moving-to/south-carolina/hilton-head-sc',
         permanent: true,
       },
-      // Methodology — one canonical: /about/how-we-score-movers
-      {
-        source: '/about/methodology',
-        destination: '/about/how-we-score-movers',
-        permanent: true,
-      },
+      // Methodology canonical: /about/methodology.
+      // /about/how-we-score-movers is a 301 in middleware.ts.
+      // next.config permanent redirects are 308, so that old URL is not listed here.
       {
         source: '/methodology',
-        destination: '/about/how-we-score-movers',
+        destination: '/about/methodology',
         permanent: true,
       },
       {
         source: '/about/trust-center',
-        destination: '/about/how-we-score-movers',
+        destination: '/about/methodology',
         permanent: true,
       },
       {
         source: '/about/trust',
-        destination: '/about/how-we-score-movers',
+        destination: '/about/methodology',
         permanent: true,
       },
       {
         source: '/resources/how-we-score-movers',
-        destination: '/about/how-we-score-movers',
+        destination: '/about/methodology',
         permanent: true,
       },
       {
         source: '/resources/how-we-score-movers/:path*',
-        destination: '/about/how-we-score-movers',
+        destination: '/about/methodology',
         permanent: true,
       },
       ...getAllHubRedirects(),

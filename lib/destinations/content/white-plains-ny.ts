@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const whitePlainsNyContent: CityHubContent = {
   marketSlug: 'white-plains-ny',
-  h1: 'Moving to White Plains, NY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to White Plains, NY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to White Plains, NY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to White Plains, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to White Plains in Westchester County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale mini-metropolis, corporate center, Metro-North to NYC. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -172,7 +172,7 @@ export const whitePlainsNyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

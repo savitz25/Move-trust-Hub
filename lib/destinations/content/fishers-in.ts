@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const fishersInContent: CityHubContent = {
   marketSlug: 'fishers-in',
-  h1: 'Moving to Fishers, IN: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Fishers, IN: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Fishers, IN (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Fishers, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Fishers in Hamilton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #2 ranked U.S. city, tech and entrepreneurial hub, Geist Reservoir, family-friendly corridors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const fishersInContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

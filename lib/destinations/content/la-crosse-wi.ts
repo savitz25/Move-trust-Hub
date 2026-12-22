@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const laCrosseWiContent: CityHubContent = {
   marketSlug: 'la-crosse-wi',
-  h1: 'Moving to La Crosse, WI: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to La Crosse, WI: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to La Crosse, WI (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to La Crosse, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to La Crosse in La Crosse County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Mississippi jewel, UW-La Crosse, Grandad Bluff, bluff homes. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

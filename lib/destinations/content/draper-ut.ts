@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const draperUtContent: CityHubContent = {
   marketSlug: 'draper-ut',
-  h1: 'Moving to Draper, UT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Draper, UT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Draper, UT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Draper, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Draper in Salt Lake County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale foothill haven, Flight Park, SunCrest, Corner Canyon. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

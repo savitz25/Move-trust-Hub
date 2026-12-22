@@ -20,7 +20,7 @@ const HUB_BADGES: Record<HubId, { label: string; detail: string; href?: string }
     {
       label: 'How we vet movers',
       detail: 'USDOT, active authority, insurance, and out-of-service checks — curated, not scraped',
-      href: '/about/how-we-score-movers#how-we-vet',
+      href: '/about/methodology#how-we-vet',
     },
     {
       label: 'No proprietary score',

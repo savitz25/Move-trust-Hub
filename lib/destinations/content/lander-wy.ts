@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const landerWyContent: CityHubContent = {
   marketSlug: 'lander-wy',
-  h1: 'Moving to Lander, WY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Lander, WY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Lander, WY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Lander, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Lander in Fremont County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Wind River Mountains outdoor and climber sanctuary, Main Street Lander, Sinks Canyon, City Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

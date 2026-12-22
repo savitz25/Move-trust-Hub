@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const greatFallsMtContent: CityHubContent = {
   marketSlug: 'great-falls-mt',
-  h1: 'Moving to Great Falls, MT: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Great Falls, MT: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Great Falls, MT (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Great Falls, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Great Falls in Cascade County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Montana\'s best budget play, Missouri River corridor, Malmstrom AFB, Gibson Park, River Drive. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

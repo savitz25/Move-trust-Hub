@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const kearneyNeContent: CityHubContent = {
   marketSlug: 'kearney-ne',
-  h1: 'Moving to Kearney, NE: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Kearney, NE: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Kearney, NE (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Kearney, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Kearney in Buffalo County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Central hub king, University of Nebraska at Kearney, I-80 corridor, Kearney Archway. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

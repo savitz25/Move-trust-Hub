@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const louisvilleKyContent: CityHubContent = {
   marketSlug: 'louisville-ky',
-  h1: 'Moving to Louisville, KY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Louisville, KY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Louisville, KY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Louisville, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Louisville in Jefferson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural heavyweight, Highlands, Old Louisville, UPS Worldport. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -187,7 +187,7 @@ export const louisvilleKyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

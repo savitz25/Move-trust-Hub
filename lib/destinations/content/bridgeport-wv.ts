@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const bridgeportWvContent: CityHubContent = {
   marketSlug: 'bridgeport-wv',
-  h1: 'Moving to Bridgeport, WV: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Bridgeport, WV: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Bridgeport, WV (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Bridgeport, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Bridgeport in Harrison County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Safe suburban communities, top-rated schools, aerospace and healthcare employment near Clarksburg. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -197,7 +197,7 @@ export const bridgeportWvContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

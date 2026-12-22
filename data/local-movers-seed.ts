@@ -9337,7 +9337,7 @@ export const localMoversCatalog: Record<string, LocalMover> = {
     rating: 4.7,
     reviewCount: 485,
     shortDescription:
-      'Trusted Memphis franchise with strong reputation for residential and commercial moves across Shelby County.',
+      'Memphis franchise listing for residential and commercial moves across Shelby County.',
     services: ['Local Moving', 'Packing', 'Storage'],
     specialties: ['Residential', 'Commercial'],
     usdotNumber: '4336160',
@@ -18734,7 +18734,7 @@ export const localMoversCatalog: Record<string, LocalMover> = {
     rating: 4.6,
     reviewCount: 255,
     shortDescription:
-      'Full-service mover with strong reputation across Cook County for residential and commercial relocations.',
+      'Full-service mover listing for residential and commercial relocations across Cook County.',
     services: ['Local Moving', 'Packing', 'Storage'],
     specialties: ['Residential', 'Commercial'],
     fmcsaSafetyRating: 'Not Rated',

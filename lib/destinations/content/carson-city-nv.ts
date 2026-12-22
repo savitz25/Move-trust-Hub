@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const carsonCityNvContent: CityHubContent = {
   marketSlug: 'carson-city-nv',
-  h1: 'Moving to Carson City, NV: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Carson City, NV: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Carson City, NV (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Carson City, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Carson City in the capital corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic capital, Eagle Valley, state government, Kit Carson Trail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

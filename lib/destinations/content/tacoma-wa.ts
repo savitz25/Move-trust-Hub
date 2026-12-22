@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const tacomaWaContent: CityHubContent = {
   marketSlug: 'tacoma-wa',
-  h1: 'Moving to Tacoma, WA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Tacoma, WA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Tacoma, WA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Tacoma, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Tacoma in Pierce County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Gritty-chic maritime, Stadium District, Proctor, North End, Ruston Way. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const dickinsonNdContent: CityHubContent = {
   marketSlug: 'dickinson-nd',
-  h1: 'Moving to Dickinson, ND: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Dickinson, ND: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Dickinson, ND (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Dickinson, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Dickinson in Stark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Gateway to the Badlands, Theodore Roosevelt National Park proximity, energy sector hub, West Dickinson. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

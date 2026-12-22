@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const foleyAlContent: CityHubContent = {
   marketSlug: 'foley-al',
-  h1: 'Moving to Foley, AL: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Foley, AL: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Foley, AL (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Foley, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Foley or Baldwin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing coastal retail hub, Gulf beach proximity, Tanger Outlets corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -163,7 +163,7 @@ export const foleyAlContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

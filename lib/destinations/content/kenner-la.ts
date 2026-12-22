@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const kennerLaContent: CityHubContent = {
   marketSlug: 'kenner-la',
-  h1: 'Moving to Kenner, LA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Kenner, LA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Kenner, LA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Kenner, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Kenner in Jefferson Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Louis Armstrong airport access, affordable housing, retirement-friendly neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const kennerLaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

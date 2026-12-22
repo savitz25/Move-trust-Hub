@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const westFargoNdContent: CityHubContent = {
   marketSlug: 'west-fargo-nd',
-  h1: 'Moving to West Fargo, ND: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to West Fargo, ND: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to West Fargo, ND (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to West Fargo, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to West Fargo in Cass County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, safe neighborhoods, Deer Creek, Aurora, West Fargo Public Schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

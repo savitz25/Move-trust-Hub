@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const decorahIaContent: CityHubContent = {
   marketSlug: 'decorah-ia',
-  h1: 'Moving to Decorah, IA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Decorah, IA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Decorah, IA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Decorah, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Decorah in Winneshiek County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Driftless Region outdoor living, Luther College corridor, Trout Run Trail, craft beer culture. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -182,7 +182,7 @@ export const decorahIaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

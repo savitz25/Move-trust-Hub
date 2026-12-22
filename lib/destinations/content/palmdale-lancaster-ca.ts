@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const palmdaleLancasterCaContent: CityHubContent = {
   marketSlug: 'palmdale-lancaster-ca',
-  h1: 'Moving to Palmdale & Lancaster, CA: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Palmdale & Lancaster, CA: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Palmdale & Lancaster, CA (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Palmdale & Lancaster, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Palmdale or Lancaster in the Antelope Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-desert affordability, aerospace, master-planned AV communities. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -170,7 +170,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

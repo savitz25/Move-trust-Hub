@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const coloradoSpringsCoContent: CityHubContent = {
   marketSlug: 'colorado-springs-co',
-  h1: 'Moving to Colorado Springs, CO: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Colorado Springs, CO: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Colorado Springs, CO (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Colorado Springs, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Colorado Springs? Compare FMCSA-verified movers serving El Paso County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Pikes Peak, military corridors, Garden of the Gods. Independent directory. No affiliation with listed companies.',
     keywords: [
@@ -177,7 +177,7 @@ export const coloradoSpringsCoContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

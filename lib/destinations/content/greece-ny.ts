@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const greeceNyContent: CityHubContent = {
   marketSlug: 'greece-ny',
-  h1: 'Moving to Greece, NY: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Greece, NY: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Greece, NY (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Greece, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Greece in Monroe County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Rochester suburb, spacious homes, Lake Ontario proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
@@ -172,7 +172,7 @@ export const greeceNyContent: CityHubContent = {
     },
     {
       title: 'Compare movers side-by-side',
-      description: 'Select up to 4 carriers and compare reputation and services.',
+      description: 'Select up to 4 carriers and compare licensing, reviews, and services.',
       href: '/compare',
     },
   ],

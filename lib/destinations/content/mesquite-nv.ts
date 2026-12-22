@@ -2,10 +2,10 @@ import type { CityHubContent } from '@/lib/destinations/types';
 
 export const mesquiteNvContent: CityHubContent = {
   marketSlug: 'mesquite-nv',
-  h1: 'Moving to Mesquite, NV: Compare Trusted Movers & Estimate Your Move',
+  h1: 'Moving to Mesquite, NV: Compare Movers & Estimate Your Move',
   seo: {
     title:
-      'Moving to Mesquite, NV (2026) — Costs, Best Movers & Trusted Movers | Move Trust Hub',
+      'Moving to Mesquite, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
       'Planning a move to Mesquite in Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Sun-drenched retirement hub, championship golf, CasaBlanca, Wolf Creek, Conestoga. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [

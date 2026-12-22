@@ -78,7 +78,7 @@ function CalculatorPageFooterInner() {
           </li>
           <li>
             <Link
-              href="/about/how-we-score-movers"
+              href="/about/methodology"
               className="text-primary font-medium hover:underline"
             >
               Trust Center — evidence and vetting, no TrustHub score
