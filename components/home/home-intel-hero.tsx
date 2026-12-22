@@ -28,9 +28,7 @@ export function HomeIntelHero({ profileCount = null }: { profileCount?: number |
           {MOVE_HOME_H1}
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#1E293B] sm:text-lg">
-          Connect mover identity to USDOT and MC records, federal and state authority,
-          carrier or broker roles, regulatory evidence, and consumer moving rules where
-          official sources support them. No paid ranking or proprietary score. You decide.
+          Look up who is a carrier and who is a broker, then open the official USDOT or MC record. You compare. You decide. We do not rank movers, and we do not sell your request.
         </p>
 
         <div className="mt-7">
@@ -49,13 +47,6 @@ export function HomeIntelHero({ profileCount = null }: { profileCount?: number |
             className="inline-flex h-11 items-center justify-center rounded-xl border border-border bg-white px-5 text-sm font-semibold text-[#0A2540] hover:border-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
             Auto Transport Calculator
-          </a>
-          <a
-            href="#moving-intelligence"
-            className="move-cta inline-flex h-11 min-w-[12rem] items-center justify-center rounded-xl px-5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-            data-intel-event="move_intel_explore"
-          >
-            Explore Moving Intelligence
           </a>
           <a
             href="#plan-your-move"

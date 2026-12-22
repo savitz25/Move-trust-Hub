@@ -4,31 +4,31 @@ const STEPS = [
   {
     n: '01',
     title: 'Understand your move',
-    body: 'Interstate vs in-state, shipment size, and who will actually haul the load.',
+    body: 'Name the route, the load, and whether the job stays in one state or crosses a state line.',
     href: '/resources/how-to-choose',
   },
   {
     n: '02',
     title: 'Research movers',
-    body: 'Identity, carrier vs broker, and the named entity on the estimate.',
+    body: 'Read a published profile. Order is not a ranking.',
     href: '/companies',
   },
   {
     n: '03',
     title: 'Verify official records',
-    body: 'USDOT / MC lookup on Verify DOT, then the official FMCSA record.',
+    body: 'Look up a number and open the official FMCSA record.',
     href: '/verify-dot',
   },
   {
     n: '04',
     title: 'Compare evidence',
-    body: 'Side-by-side licensing and services. You decide — no ranking board.',
+    body: 'Set the official records next to each other. You compare. You decide.',
     href: '/compare',
   },
   {
     n: '05',
     title: 'Plan and save',
-    body: 'From → To, calculator inventory, and My Move workspace.',
+    body: 'Build one inventory and a shortlist. Movers get it only if you send it.',
     href: '/my-move',
   },
 ] as const;

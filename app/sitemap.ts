@@ -85,6 +85,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Lender + Insurance are standalone apexes — never list /lender or /insurance on Move sitemap.
   const coreStaticRoutes = [
     '',
+    '/evidence',
     '/companies',
     '/states',
     ...STATEWIDE_ROUTES,

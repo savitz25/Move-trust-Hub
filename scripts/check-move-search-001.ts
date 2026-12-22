@@ -31,7 +31,8 @@ assert.equal(MOVE_HOME_H1, 'Research the mover. Verify the authority. Understand
 
 const hero = read('components/home/home-intel-hero.tsx');
 assert.match(hero, /HomeMoverSearch/);
-assert.match(hero, /Explore Moving Intelligence/);
+assert.match(hero, /Look up who is a carrier and who is a broker/);
+assert.doesNotMatch(hero, /Explore Moving Intelligence/);
 assert.match(hero, /Plan your move/);
 assert.equal((hero.match(/<h1\b/g) ?? []).length, 1);
 
