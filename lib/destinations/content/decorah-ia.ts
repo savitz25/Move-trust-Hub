@@ -118,7 +118,7 @@ export const decorahIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Decorah corridor',
       paragraphs: [
-        'Winneshiek County is the primary jurisdiction for Decorah (ZIP 52101) and surrounding Driftless Region communities along the US-52 corridor. Our Winneshiek County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown Decorah street-access constraints, Trout Run Trail corridor long carries, and Luther College area shuttle staging.',
+        'Winneshiek County is the primary jurisdiction for Decorah (ZIP 52101) and surrounding Driftless Region communities along the US-52 corridor. Our Winneshiek County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown Decorah street-access constraints, Trout Run Trail corridor long carries, and Luther College area shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated US-52 corridor lanes from Minnesota, Wisconsin, Illinois, California, Texas, New York, and Florida into Winneshiek County. Pair a reputable interstate linehaul carrier with a Winneshiek County local crew for final-mile shuttle service when your Downtown Decorah bungalow, Trout Run Trail-adjacent home, or Luther College corridor driveway requires it. Households still weighing Iowa destinations should cross-link to our Dubuque guide for Mississippi bluff architecture comparison, our Pella guide for Dutch-heritage community living, our Iowa City guide for university-town culture, our Cedar Rapids guide for Five Seasons affordability, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52101.',
         'Outdoor-lifestyle demand, Luther College enrollment pipelines, and Minnesota commuter interest shape neighborhood preferences across Decorah. Faculty and young professionals often target Downtown Decorah and the Luther College corridor for walkable density. Minnesota and Wisconsin spillover buyers frequently choose Trout Run Trail-adjacent inventory for recreation access at lower per-square-foot costs. Families prioritizing schools and outdoor access gravitate toward Luther College corridor neighborhoods. Wherever you land in Decorah, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const decorahIaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const lenexaKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lenexa corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Lenexa (ZIP 66219), Overland Park, Olathe, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with City Center tower protocols, Sar-Ko-Par trail-area HOA reservations, and Renner Heights shuttle staging.',
+        'Johnson County is the primary jurisdiction for Lenexa (ZIP 66219), Overland Park, Olathe, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with City Center tower protocols, Sar-Ko-Par trail-area HOA reservations, and Renner Heights shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your City Center high-rise, Sar-Ko-Par cul-de-sac, or Legler established street requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Blue Valley and Corporate Woods comparison, our Olathe guide for Olathe USD 233 and Lake Olathe family inventory, our Leawood guide for premium estate living, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66219.',
         'City Center walkability demand, Sar-Ko-Par trail lifestyle, and Missouri state-line spillover shape neighborhood preferences across Lenexa. Young professionals and remote workers often target City Center for mixed-use tower living with trail access. Active families frequently choose Sar-Ko-Par trail-adjacent inventory for outdoor connectivity. Established households gravitate toward Legler and Renner Heights for mature neighborhood character with Johnson County school access. Wherever you land in Lenexa, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const lenexaKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

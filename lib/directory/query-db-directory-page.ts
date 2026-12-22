@@ -27,7 +27,6 @@ import { getSupabaseAnonKey, getSupabaseUrl, isSupabaseConfigured } from '@/lib/
 import {
   hydrateListingPage,
   isPlainReputationListing,
-  pageReputationListing,
   PLAIN_REPUTATION_LISTING_SQL,
   readPlainListingPage,
 } from '@/lib/directory/listing-rank';
@@ -403,7 +402,7 @@ async function queryViaPg(options: {
           isTextSearch ? 0 : offset,
           isTextSearch ? Math.max(limit, 250) : limit,
           isTextSearch ? search : null,
-          filters.sort || 'reputation',
+          !filters.sort || filters.sort === 'reputation' ? 'name' : filters.sort,
           filters.minRating && filters.minRating > 0 ? filters.minRating : null,
           filters.maxPrice && filters.maxPrice < 12000 ? filters.maxPrice : null,
           excludeLocal,
@@ -449,8 +448,8 @@ async function queryViaRpc(options: {
   if (viaPg) return viaPg;
 
   // Default browse does not need directory_query_page. That function selects
-  // every companies column, including google_data and public_scrape_data,
-  // before sorting by reputation. The narrow id scan preserves the page.
+  // every companies column, including google_data and public_scrape_data.
+  // The narrow id page is ordered by name.
   if (isPlainReputationListing(options)) {
     const narrow = await queryPlainReputationViaPostgrest(options);
     if (narrow) return narrow;
@@ -468,7 +467,7 @@ async function queryViaRpc(options: {
     p_offset: isTextSearch ? 0 : offset,
     p_limit: isTextSearch ? Math.max(limit, 250) : limit,
     p_search: isTextSearch ? search : null,
-    p_sort: filters.sort || 'reputation',
+    p_sort: !filters.sort || filters.sort === 'reputation' ? 'name' : filters.sort,
     p_min_rating: filters.minRating && filters.minRating > 0 ? filters.minRating : null,
     p_max_price:
       filters.maxPrice && filters.maxPrice < 12000 ? filters.maxPrice : null,
@@ -503,10 +502,8 @@ async function queryViaRpc(options: {
 }
 
 /**
- * Plain reputation browse without a direct Postgres connection.
- * PostgREST cannot ORDER BY COALESCE(reputation_score, 0), and NULLS LAST
- * puts a null score after zero. Scan id + score only, then use the SQL order.
- * An incomplete scan returns null so directory_query_page remains the fallback.
+ * Plain name browse without a direct Postgres connection.
+ * Pages by display name, then id. Does not read reputation_score.
  */
 async function queryPlainReputationViaPostgrest(options: {
   offset: number;
@@ -515,62 +512,32 @@ async function queryPlainReputationViaPostgrest(options: {
   const supabase = createAnonClient();
   if (!supabase) return null;
 
-  const pageSize = 1000;
-  const maxRows = 20_000;
-  const collected: { id: string; reputationScore: number | null }[] = [];
-  const seen = new Set<string>();
-  let from = 0;
-  let total: number | null = null;
+  const from = Math.max(options.offset, 0);
+  const to = from + Math.max(options.limit, 0) - 1;
+  const { data, error, count } = await supabase
+    .from('companies')
+    .select('id', { count: 'exact' })
+    .or('publication_state.is.null,publication_state.in.(PUBLISHABLE,INDEXABLE,VERIFIED)')
+    .or('service_scope.is.null,service_scope.neq.intrastate')
+    .order('name', { ascending: true })
+    .order('id', { ascending: true })
+    .range(from, to);
 
-  while (from < maxRows) {
-    const { data, error, count } = await supabase
-      .from('companies')
-      .select('id, reputation_score', { count: from === 0 ? 'exact' : undefined })
-      .or('publication_state.is.null,publication_state.in.(PUBLISHABLE,INDEXABLE,VERIFIED)')
-      .or('service_scope.is.null,service_scope.neq.intrastate')
-      .order('id', { ascending: true })
-      .range(from, from + pageSize - 1);
-
-    if (error) {
-      captureStatementTimeout(error, 'companies');
-      logger.warn('directory.db_engine.plain_postgrest_failed', {
-        message: error.message,
-        code: error.code,
-      });
-      return null;
-    }
-
-    if (from === 0 && typeof count === 'number') total = count;
-    const batch = (data ?? []) as { id?: string; reputation_score?: number | string | null }[];
-    for (const row of batch) {
-      if (!row.id || seen.has(row.id)) continue;
-      seen.add(row.id);
-      const numeric = row.reputation_score == null ? null : Number(row.reputation_score);
-      collected.push({
-        id: row.id,
-        reputationScore: numeric == null || Number.isNaN(numeric) ? null : numeric,
-      });
-    }
-
-    if (batch.length < pageSize) break;
-    from += pageSize;
+  if (error) {
+    captureStatementTimeout(error, 'companies');
+    logger.warn('directory.db_engine.plain_postgrest_failed', {
+      message: error.message,
+      code: error.code,
+    });
+    return null;
   }
 
-  if (total != null && collected.length < total) return null;
-  const ranked = pageReputationListing(
-    collected.map((row) => ({
-      id: row.id,
-      reputationScore: row.reputationScore,
-      publicationState: 'PUBLISHABLE',
-      serviceScope: 'interstate',
-    })),
-    options.offset,
-    options.limit,
-    () => true
-  );
+  const ids = ((data ?? []) as { id?: string }[])
+    .map((row) => row.id)
+    .filter((id): id is string => Boolean(id));
   return {
-    total: total ?? ranked.total,
-    ids: ranked.ids,
+    total: count ?? ids.length,
+    ids,
     path: 'postgrest',
   };
 }
@@ -632,8 +599,12 @@ async function queryViaPostgrest(options: {
       .or('authority_active.is.null,authority_active.eq.true');
   }
 
-  const sort = filters.sort || 'reputation';
+  const sort = !filters.sort || filters.sort === 'reputation' ? 'name' : filters.sort;
   switch (sort) {
+    case 'name':
+    case 'relevance':
+      query = query.order('name', { ascending: true }).order('id', { ascending: true });
+      break;
     case 'rating':
       query = query.order('overall_rating', { ascending: false }).order('id', { ascending: true });
       break;
@@ -653,9 +624,7 @@ async function queryViaPostgrest(options: {
       query = query.order('fmcsa_complaints', { ascending: true }).order('id', { ascending: true });
       break;
     default:
-      // Non-plain fallback keeps the pre-existing column order. The plain
-      // listing path sorts null scores with zero in queryPlainReputationViaPostgrest.
-      query = query.order('reputation_score', { ascending: false }).order('id', { ascending: true });
+      query = query.order('name', { ascending: true }).order('id', { ascending: true });
   }
 
   const isTextSearch = Boolean(filters.search?.trim()) && !usdot && !mc;
@@ -865,7 +834,7 @@ export async function queryDbDirectoryPage(options: {
     const candidateCap = Math.min(800, DIRECTORY_MAX_PAGE_LIMIT);
     const t0 = Date.now();
     // Do not push p_state into SQL here — county match needs coverage_counties /
-    // assignments after map. Fetch a bounded interstate+local pool by reputation.
+    // assignments after map. Fetch a bounded pool in name order, not by score.
     const rpc = await queryViaRpc({
       offset: 0,
       limit: candidateCap,

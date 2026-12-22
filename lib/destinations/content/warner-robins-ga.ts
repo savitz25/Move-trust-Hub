@@ -119,7 +119,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Warner Robins corridor',
       paragraphs: [
-        'Houston County is the primary jurisdiction for Warner Robins city (ZIP 31088), Robins AFB corridor communities, Bonaire, Kathleen, and Perry spillover. Our Houston County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with PCS-aligned deliveries, base-corridor accessorial protocols, and cross-state closing coordination from Florida and Texas origins.',
+        'Houston County is the primary jurisdiction for Warner Robins city (ZIP 31088), Robins AFB corridor communities, Bonaire, Kathleen, and Perry spillover. Our Houston County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with PCS-aligned deliveries, base-corridor accessorial protocols, and cross-state closing coordination from Florida and Texas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, Texas, California, and the Carolinas into the Warner Robins heartland corridor. Pair a reputable interstate linehaul carrier with a Houston County local crew for final-mile shuttle service when your base-adjacent property, cul-de-sac, or new-construction community requires it. Households still weighing Georgia corridors should cross-link to our Atlanta guide for capital-city employment comparison, our Savannah guide for coastal port economy comparison, our Pooler guide for I-95 boomtown growth, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 31088.',
         'Robins AFB stability, defense-aerospace employment, and heartland affordability shape neighborhood preferences across Warner Robins. Military families often target base-adjacent blocks along Russell Parkway for gate proximity and PCS-friendly inventory. Contractor professionals gravitate toward Watson Boulevard corridors for restaurant density and commute flexibility. Value-focused buyers frequently choose Bonaire and Kathleen new construction for modern inventory at lower per-square-foot costs than Metro Atlanta peers. Wherever you land in Warner Robins, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

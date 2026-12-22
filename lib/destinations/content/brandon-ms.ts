@@ -119,7 +119,7 @@ export const brandonMsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brandon corridor',
       paragraphs: [
-        'Rankin County is the primary jurisdiction for Brandon city (ZIP 39042), Flowood, Pearl, and surrounding Jackson Metro east-side communities. Our Rankin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakeside shuttle deliveries, family-subdivision accessorial protocols, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
+        'Rankin County is the primary jurisdiction for Brandon city (ZIP 39042), Flowood, Pearl, and surrounding Jackson Metro east-side communities. Our Rankin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakeside shuttle deliveries, family-subdivision accessorial protocols, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Louisiana, Alabama, Tennessee, Texas, and Florida into the Brandon Jackson Metro corridor. Pair a reputable interstate linehaul carrier with a Rankin County local crew for final-mile shuttle service when your lakeside property, gated community, or narrow cul-de-sac requires it. Households still weighing Mississippi corridors should cross-link to our Flowood guide for healthcare-commercial suburb comparison, our Madison guide for A+ school suburb prestige, our Ridgeland guide for upscale reservoir living, our Jackson guide for state-capital employment density, and our Mississippi statewide hub at /moving-to/mississippi for side-by-side comparison before you commit to ZIP 39042.',
         'Peaceful lakeside living, Rankin County school reputation, and strong infrastructure shape neighborhood preferences across Brandon. Families often target Castlewoods and Crossgates for school access and municipal recreation facilities. Outdoor enthusiasts gravitate toward Harbor Drive and Reservoir corridors for boating and weekend recreation. Corporate professionals frequently choose established subdivisions with Lakeland Drive and I-55 commute flexibility to Jackson employment. Wherever you land in Brandon, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const brandonMsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

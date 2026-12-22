@@ -118,7 +118,7 @@ export const burlingtonVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Burlington corridor',
       paragraphs: [
-        'Chittenden County is the primary jurisdiction for Burlington city (ZIP 05401), South Burlington, Essex, Colchester, and Williston. Our Chittenden County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with walk-up deliveries, loft accessorial protocols, and Church Street shuttle staging.',
+        'Chittenden County is the primary jurisdiction for Burlington city (ZIP 05401), South Burlington, Essex, Colchester, and Williston. Our Chittenden County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with walk-up deliveries, loft accessorial protocols, and Church Street shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Burlington capital corridor. Pair a reputable interstate linehaul carrier with a Chittenden County local crew for final-mile shuttle service when your walk-up, loft conversion, or narrow historic street requires it. Households still weighing Vermont corridors should cross-link to our South Burlington guide for suburban school comparison, our Essex guide for family-friendly village living, our Colchester guide for lakeside suburban value, our Williston guide for upscale school corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05401.',
         'UVM hiring, Champlain College enrollment, and Massachusetts-New York creative-economy spillover shape neighborhood preferences across Burlington. University faculty often target the Hill Section and Old North End for campus proximity. Creative professionals frequently choose the South End and downtown loft corridors. Food-and-culture buyers gravitate toward Church Street walkable inventory. Wherever you land in Burlington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const burlingtonVtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

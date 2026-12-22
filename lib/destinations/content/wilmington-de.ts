@@ -118,7 +118,7 @@ export const wilmingtonDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Wilmington corridor',
       paragraphs: [
-        'New Castle County is the primary jurisdiction for Wilmington (ZIP 19801), Newark, Hockessin, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Riverfront tower protocols, Trolley Square street-access constraints, and Highlands shuttle staging.',
+        'New Castle County is the primary jurisdiction for Wilmington (ZIP 19801), Newark, Hockessin, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Riverfront tower protocols, Trolley Square street-access constraints, and Highlands shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 corridor lanes from Pennsylvania, New Jersey, New York, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Riverfront tower, Trolley Square rowhome, or Highlands cul-de-sac requires it. Households still weighing northern Delaware destinations should cross-link to our Newark guide for University of Delaware college-town comparison, our Hockessin guide for affluent wooded-estate inventory, our Middletown guide for Appoquinimink school-district growth, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19801.',
         'Corporate transfer volume, Philadelphia commuter demand, and no-sales-tax buying shape neighborhood preferences across Wilmington. Finance professionals often target the Riverfront and Trolley Square for walkable tower and condo living. Philadelphia spillover buyers frequently choose Brandywine Village and Highlands colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Highlands and Brandywine Village inventory. Wherever you land in Wilmington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const wilmingtonDeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

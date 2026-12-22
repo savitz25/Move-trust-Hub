@@ -118,7 +118,7 @@ export const milfordDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Milford corridor',
       paragraphs: [
-        'Kent County is the primary jurisdiction for Milford (ZIP 19963), Dover, and Smyrna, with Sussex County spillover serving Slaughter Beach and coastal approach addresses. Our Kent County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Riverwalk elevator protocols, downtown Milford shuttle staging, and Slaughter Beach seasonal access.',
+        'Kent County is the primary jurisdiction for Milford (ZIP 19963), Dover, and Smyrna, with Sussex County spillover serving Slaughter Beach and coastal approach addresses. Our Kent County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Riverwalk elevator protocols, downtown Milford shuttle staging, and Slaughter Beach seasonal access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Pennsylvania, Maryland, New Jersey, and Florida into Kent County. Pair a reputable interstate linehaul carrier with a Kent or Sussex County local crew for final-mile shuttle service when your downtown Victorian, Riverwalk condo, or Slaughter Beach cottage requires it. Households still weighing Delaware destinations should cross-link to our Dover guide for state capital and military comparison, our Lewes guide for Cape Henlopen shoreline luxury, our Rehoboth Beach guide for boardwalk summer-capital energy, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19963.',
         'Creative-economy migration, riverfront redevelopment, and Sussex spillover buying shape neighborhood preferences across Milford. Remote workers and artists often target downtown Milford and Riverwalk for walkable gallery-district living. Families prioritizing schools gravitate toward western Milford and Route 1 suburban inventory. Coastal lifestyle buyers frequently choose Slaughter Beach spillover cottages for Delaware Bay access without Rehoboth premiums. Wherever you land in Milford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const milfordDeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -119,7 +119,7 @@ export const lancasterPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lancaster corridor',
       paragraphs: [
-        'Lancaster County is the primary jurisdiction for Lancaster city (ZIP 17602), Lititz, Ephrata, Manheim, Willow Street, Denver, and the greater Route 30 and US-222 corridor. Our Lancaster County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Amish Country rural deliveries, downtown Lancaster shuttle staging, and new-subdivision protocols in Manheim Township and Hempfield.',
+        'Lancaster County is the primary jurisdiction for Lancaster city (ZIP 17602), Lititz, Ephrata, Manheim, Willow Street, Denver, and the greater Route 30 and US-222 corridor. Our Lancaster County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Amish Country rural deliveries, downtown Lancaster shuttle staging, and new-subdivision protocols in Manheim Township and Hempfield.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the Lancaster County corridor. Pair a reputable interstate linehaul carrier with a Lancaster County local crew for final-mile shuttle service when your subdivision, downtown property, or Amish Country acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Harrisburg Capital Region guide, our Reading & York guide, our Phoenixville guide for Chester County comparison, our Hatfield & Spring City guide for Philadelphia-orbit affordability, our Montgomery Main Line guide, our Bucks & Delaware guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 17602.',
         'Lancaster General Health, Armstrong World Industries heritage, and the county\'s position as a Central Pennsylvania commercial hub shape neighborhood demand across Lancaster County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Manheim Township, Lititz, and Hempfield subdivisions for school quality. Remote workers cluster in downtown Lancaster and walkable boroughs. Amish Country and southern township buyers prioritize acreage and rural access. Wherever you land in Lancaster County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -276,7 +276,7 @@ export const lancasterPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

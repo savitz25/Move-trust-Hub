@@ -118,7 +118,7 @@ export const overlandParkKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Overland Park corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Overland Park (ZIP 66213), Olathe, Lenexa, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Corporate Woods tower protocols, Blue Valley HOA move-day reservations, and Deer Creek estate shuttle staging.',
+        'Johnson County is the primary jurisdiction for Overland Park (ZIP 66213), Olathe, Lenexa, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Corporate Woods tower protocols, Blue Valley HOA move-day reservations, and Deer Creek estate shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Corporate Woods high-rise, Blue Valley cul-de-sac, or Deer Creek estate requires it. Households still weighing Kansas destinations should cross-link to our Olathe guide for Olathe USD 233 and Lake Olathe family comparison, our Lenexa guide for City Center walkability, our Leawood guide for premium estate inventory, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66213.',
         'Corporate transfer volume, Blue Valley school demand, and Missouri state-line spillover shape neighborhood preferences across Overland Park. Finance and technology professionals often target Corporate Woods and Blue Valley corridor inventory for headquarters proximity and top school catchments. Illinois and California spillover buyers frequently choose Stanley and Deer Creek colonials for space at lower per-square-foot costs than coastal metros. Families prioritizing estate living gravitate toward Deer Creek while preserving Blue Valley school access. Wherever you land in Overland Park, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const overlandParkKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

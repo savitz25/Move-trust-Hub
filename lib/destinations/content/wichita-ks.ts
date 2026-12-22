@@ -118,7 +118,7 @@ export const wichitaKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Wichita corridor',
       paragraphs: [
-        'Sedgwick County is the primary jurisdiction for Wichita (ZIP 67202), Derby, Haysville, and surrounding south-central Kansas communities. Our Sedgwick County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town loft elevator protocols, Riverside historic-lane accessorials, and College Hill Wichita shuttle staging.',
+        'Sedgwick County is the primary jurisdiction for Wichita (ZIP 67202), Derby, Haysville, and surrounding south-central Kansas communities. Our Sedgwick County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town loft elevator protocols, Riverside historic-lane accessorials, and College Hill Wichita shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Great Plains and Sun Belt lanes from Missouri, Illinois, Texas, California, New York, and Florida into Sedgwick County. Pair a reputable interstate linehaul carrier with a Sedgwick County local crew for final-mile shuttle service when your Old Town loft, Riverside bungalow, or College Hill Wichita cul-de-sac requires it. Households still weighing Kansas destinations should cross-link to our Andover guide for Butler County school alternatives, our Topeka guide for capital-region stability, our Lawrence guide for KU cultural capital comparison, our Manhattan guide for KSU campus-town living, our Overland Park guide for Johnson County corporate corridors, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 67202.',
         'Aerospace hiring cycles, Texas spillover volume, and Old Town urban demand shape neighborhood preferences across Wichita. Aviation professionals often target Riverside and College Hill Wichita for established neighborhood character with short plant commutes. Young professionals frequently choose Old Town and Delano for walkable restaurant density. Texas downsizers gravitate toward Delano townhomes and western Sedgwick County new-build inventory. Wherever you land in Wichita, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const wichitaKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

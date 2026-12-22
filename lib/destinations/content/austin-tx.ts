@@ -120,7 +120,7 @@ export const austinTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Austin metro',
       paragraphs: [
-        'Travis County is the primary jurisdiction for Austin, the Domain, South Congress, East Austin, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the north serves Round Rock, Cedar Park, Georgetown, and Leander spillover for families prioritizing top-rated schools and suburban inventory north of the tech corridor. Hays County to the south covers San Marcos, Kyle, Buda, and Dripping Springs for households comparing Austin proper against Hill Country lifestyle and more affordable southern suburban options. Our Travis County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and Hill Country deliveries.',
+        'Travis County is the primary jurisdiction for Austin, the Domain, South Congress, East Austin, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the north serves Round Rock, Cedar Park, Georgetown, and Leander spillover for families prioritizing top-rated schools and suburban inventory north of the tech corridor. Hays County to the south covers San Marcos, Kyle, Buda, and Dripping Springs for households comparing Austin proper against Hill Country lifestyle and more affordable southern suburban options. Our Travis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and Hill Country deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, New York, Illinois, and Washington into Central Texas. Pair a reputable interstate linehaul carrier with a Travis or Williamson County local crew for final-mile shuttle service when your Hill Country driveway, gated community, or downtown loft requires it. Cross-link to our Dallas–Fort Worth and Houston guides if you are still deciding between Austin tech culture and other Texas metros.',
       ],
     },
@@ -275,7 +275,7 @@ export const austinTxContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

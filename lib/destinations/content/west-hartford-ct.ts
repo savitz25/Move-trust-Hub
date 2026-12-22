@@ -118,7 +118,7 @@ export const westHartfordCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the West Hartford corridor',
       paragraphs: [
-        'Hartford County is the primary jurisdiction for West Hartford (ZIP 06107), Glastonbury, Windsor, and surrounding Capital Region communities. Our Hartford County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Center shuttle deliveries, West End driveway staging, and Blue Back Square building protocols.',
+        'Hartford County is the primary jurisdiction for West Hartford (ZIP 06107), Glastonbury, Windsor, and surrounding Capital Region communities. Our Hartford County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Center shuttle deliveries, West End driveway staging, and Blue Back Square building protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Massachusetts, Florida, California, and Texas into the Hartford Valley corridor. Pair a reputable interstate linehaul carrier with a Hartford County local crew for final-mile shuttle service when your Center street, West End driveway, or Elmwood cul-de-sac requires it. Households still weighing Connecticut destinations should cross-link to our Glastonbury guide for eastern Hartford County comparison, our Stamford guide for Metro-North corporate corridors, our Fairfield guide for coastal college-town living, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06107.',
         'Insurance-corridor hiring, prestigious school demand, and New York-Massachusetts spillover volume shape neighborhood preferences across West Hartford. Hartford professionals often target West End and Center for walkable dinner culture. New York and Massachusetts spillover buyers frequently choose Bishops Corner and Elmwood for single-family value with strong academics. Families prioritizing top school districts gravitate toward West End inventory near established catchments. Wherever you land in West Hartford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -248,7 +248,7 @@ export const westHartfordCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

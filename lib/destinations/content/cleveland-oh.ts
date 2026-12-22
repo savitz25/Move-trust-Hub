@@ -118,7 +118,7 @@ export const clevelandOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cleveland corridor',
       paragraphs: [
-        'Cuyahoga County is the primary jurisdiction for Cleveland city (ZIP 44114), Parma, Lakewood, and surrounding Northeast Ohio communities. Our Cuyahoga County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Ohio City shuttle deliveries, historic walk-up accessorial protocols, and cross-border Michigan and Pennsylvania closing coordination.',
+        'Cuyahoga County is the primary jurisdiction for Cleveland city (ZIP 44114), Parma, Lakewood, and surrounding Northeast Ohio communities. Our Cuyahoga County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Ohio City shuttle deliveries, historic walk-up accessorial protocols, and cross-border Michigan and Pennsylvania closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Michigan, Pennsylvania, New York, and California into the Cleveland Lake Erie corridor. Pair a reputable interstate linehaul carrier with a Cuyahoga County local crew for final-mile shuttle service when your walk-up, narrow historic street, or lakefront property requires it. Households still weighing Ohio corridors should cross-link to our Parma guide for safe-suburb comparison, our Mentor guide for ranked lakefront value, our Columbus guide for Silicon Heartland growth, our Pennsylvania statewide hub, our Michigan statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 44114.',
         'Healthcare employment, historic-architecture revitalization, and Lake Erie waterfront access shape neighborhood preferences across Cleveland. Clinical professionals often target University Circle and eastern suburbs for hospital-campus proximity. Urban buyers gravitate toward Ohio City and Tremont walkable dining corridors. Families frequently choose Lakewood and Cleveland Heights for lakefront-adjacent suburban character. Wherever you land in Cleveland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const clevelandOhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

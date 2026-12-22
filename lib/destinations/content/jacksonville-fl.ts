@@ -116,7 +116,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Jacksonville metro',
       paragraphs: [
-        'Duval County is the primary jurisdiction for Jacksonville, Jacksonville Beach, Atlantic Beach, Neptune Beach, and the consolidated city\'s full suburban footprint. St. Johns County to the south serves St. Augustine, Ponte Vedra, and Nocatee spillover for families comparing both sides of the northeast Florida coast. Clay County to the southwest covers Orange Park, Fleming Island, and Middleburg suburbs popular with military and healthcare workers commuting into Jacksonville. Our Duval County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military housing protocols and beach-community deliveries.',
+        'Duval County is the primary jurisdiction for Jacksonville, Jacksonville Beach, Atlantic Beach, Neptune Beach, and the consolidated city\'s full suburban footprint. St. Johns County to the south serves St. Augustine, Ponte Vedra, and Nocatee spillover for families comparing both sides of the northeast Florida coast. Clay County to the southwest covers Orange Park, Fleming Island, and Middleburg suburbs popular with military and healthcare workers commuting into Jacksonville. Our Duval County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military housing protocols and beach-community deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Georgia, and Midwest into northeast Florida. Pair a reputable interstate linehaul carrier with a Duval County local crew for final-mile shuttle service when your Riverside historic street, gated community, or beach condo requires it.',
       ],
     },
@@ -230,7 +230,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

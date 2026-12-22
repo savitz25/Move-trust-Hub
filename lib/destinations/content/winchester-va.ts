@@ -118,7 +118,7 @@ export const winchesterVaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Winchester corridor',
       paragraphs: [
-        'Frederick County is the primary jurisdiction for Winchester (ZIP 22601), Stephens City, Middletown, and the greater Northern Shenandoah Valley corridor. Our Frederick County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-81 corridor deliveries, historic Old Town protocols, and rural valley shuttle staging.',
+        'Frederick County is the primary jurisdiction for Winchester (ZIP 22601), Stephens City, Middletown, and the greater Northern Shenandoah Valley corridor. Our Frederick County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-81 corridor deliveries, historic Old Town protocols, and rural valley shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Maryland, Pennsylvania, New York, and California into the I-81 Shenandoah Valley corridor. Pair a reputable interstate linehaul carrier with a Frederick County local crew for final-mile shuttle service when your subdivision, historic downtown property, or rural acreage requires it. Households still weighing Virginia corridors should cross-link to our Leesburg & Fairfax guide for Dulles-corridor comparison, our Fredericksburg & Culpeper guide for I-95 commuter alternatives, and our Virginia statewide hub at /moving-to/virginia for side-by-side comparison before you commit to ZIP 22601.',
         'Winchester\'s Valley Health campus, growing retail corridor along US-50, and Shenandoah University presence shape neighborhood demand across Frederick County. Healthcare professionals often target established Winchester neighborhoods near the hospital campus. Remote workers cluster in new-build subdivisions with fiber-ready infrastructure. NoVA commuters frequently choose Stephens City and southern Frederick County for I-81 access toward Dulles and the Capitol Beltway. Wherever you land in the valley, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -255,7 +255,7 @@ export const winchesterVaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

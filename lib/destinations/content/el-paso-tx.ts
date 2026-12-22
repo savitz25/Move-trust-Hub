@@ -116,7 +116,7 @@ export const elPasoTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the El Paso metro',
       paragraphs: [
-        'El Paso County is the primary jurisdiction for downtown El Paso, the West Side, East Side, Northeast, and the city\'s full urban and suburban footprint. Hudspeth County to the east serves far West Texas border communities and rural spillover for households in desert ranch properties outside the city core. Our El Paso County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Fort Bliss PCS protocols and desert hillside deliveries.',
+        'El Paso County is the primary jurisdiction for downtown El Paso, the West Side, East Side, Northeast, and the city\'s full urban and suburban footprint. Hudspeth County to the east serves far West Texas border communities and rural spillover for households in desert ranch properties outside the city core. Our El Paso County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Fort Bliss PCS protocols and desert hillside deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Arizona, New Mexico, and Colorado into West Texas on I-10. Pair a reputable interstate linehaul carrier with an El Paso County local crew for final-mile shuttle service when your hillside driveway, narrow desert street, or military housing complex requires it. Cross-link to our Texas statewide hub and Lubbock guide if you are still deciding between border affordability and other West Texas alternatives.',
       ],
     },
@@ -235,7 +235,7 @@ export const elPasoTxContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

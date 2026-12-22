@@ -118,7 +118,7 @@ export const rochesterMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rochester corridor',
       paragraphs: [
-        'Olmsted County is the primary jurisdiction for Rochester city (ZIP 55901) and surrounding southern Minnesota communities. Our Olmsted County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, DMC corridor routing, Apache Mall suburban accessorial protocols, and US-52 staging.',
+        'Olmsted County is the primary jurisdiction for Rochester city (ZIP 55901) and surrounding southern Minnesota communities. Our Olmsted County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, DMC corridor routing, Apache Mall suburban accessorial protocols, and US-52 staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into the Rochester med-tech corridor. Pair a reputable interstate linehaul carrier with an Olmsted County local crew for final-mile shuttle service when your downtown walk-up or DMC townhome requires it. Households still weighing Minnesota corridors should cross-link to our Plymouth, Eden Prairie, Woodbury, Maple Grove, Edina, Eagan, Stillwater, Wayzata, and Duluth guides, plus our Minnesota statewide hub at /moving-to/minnesota, before you commit to ZIP 55901.',
         'Mayo Clinic hiring cycles, Destination Medical Center development, and Wisconsin-Illinois affordable-housing spillover shape neighborhood preferences across Rochester. Healthcare professionals often target downtown and DMC-adjacent inventory for campus walkability. Families frequently choose Apache Mall corridor colonials for school-district value and retail convenience. Established households gravitate toward northwest ranch stock with mature neighborhood character. Wherever you land in Rochester, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -260,7 +260,7 @@ export const rochesterMnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

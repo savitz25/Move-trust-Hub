@@ -118,7 +118,7 @@ export const shorelineWaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Shoreline corridor',
       paragraphs: [
-        'King County is the primary jurisdiction for Shoreline (ZIP 98133), Seattle spillover, Edmonds, and surrounding North Puget Sound suburban communities. Our King County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Richmond Beach narrow-lane shuttle deliveries, Echo Lake hillside protocols, and TOD condo accessorial requirements.',
+        'King County is the primary jurisdiction for Shoreline (ZIP 98133), Seattle spillover, Edmonds, and surrounding North Puget Sound suburban communities. Our King County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Richmond Beach narrow-lane shuttle deliveries, Echo Lake hillside protocols, and TOD condo accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest lanes from California, Oregon, Idaho, and Texas into the Shoreline North King corridor. Pair a reputable interstate linehaul carrier with a King County local crew for final-mile shuttle service when your Richmond Beach bluff-top home, Echo Lake hillside property, or TOD condo requires it. Households still weighing Washington destinations should cross-link to our Seattle guide for resurgent urban core comparison, our Bellevue guide for Eastside tech-and-luxury inventory, our Redmond guide for Microsoft campus corridor culture, our Edmonds guide for waterfront village character, our Lynnwood guide for North Sound spillover value, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98133.',
         'Seattle employment density, Sound Transit corridor demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Shoreline. Corporate professionals often target Ridgecrest and Innis Arden for deliberate I-5 and light-rail commute alignment. Families prioritizing Richmond Beach walkability gravitate toward bluff-top corridors while preserving North King school catchments. California, Texas, New York, and Florida remote workers frequently choose Echo Lake and Aurora corridor townhomes for transit-oriented inventory at lower carrying costs than coastal metros — though still at Puget Sound growth-suburb premiums versus eastern Washington alternatives. Wherever you land in Shoreline, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const shorelineWaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

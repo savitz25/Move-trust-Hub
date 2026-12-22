@@ -118,7 +118,7 @@ export const stLouisMoContent: CityHubContent = {
     {
       heading: 'City-level mover coverage across the St. Louis urban corridor',
       paragraphs: [
-        'St. Louis City is the primary jurisdiction for Central West End (ZIP 63108), Soulard, Tower Grove, Dutchtown, and surrounding urban neighborhoods. Our St. Louis City directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and city cost guides — including teams experienced with Central West End tower protocols, South City brick walk-up deliveries, and Soulard alley shuttle staging.',
+        'St. Louis City is the primary jurisdiction for Central West End (ZIP 63108), Soulard, Tower Grove, Dutchtown, and surrounding urban neighborhoods. Our St. Louis City directory lists local and regional movers with FMCSA licensing, Google ratings, and city cost guides — including teams experienced with Central West End tower protocols, South City brick walk-up deliveries, and Soulard alley shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, California, and Florida into St. Louis City. Pair a reputable interstate linehaul carrier with a St. Louis City local crew for final-mile shuttle service when your Central West End high-rise, Soulard alley-access loft, or Tower Grove brick walk-up requires it. Households still weighing Missouri destinations should cross-link to our Chesterfield guide for west-county corporate corridor comparison, our O\'Fallon guide for master-planned family inventory, our St. Charles guide for Katy Trail river-city character, our Columbia guide for Mizzou intellectual culture, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to St. Louis city proper.',
         'Illinois cross-river volume, Barnes-Jewish employment density, and urban affordability shape neighborhood preferences across St. Louis. Medical professionals and Washington University affiliates often target Central West End for walk-to-work proximity and Forest Park access. Young professionals gravitate toward Soulard loft culture and festival-season community energy. Families prioritizing park adjacency choose Tower Grove while preserving South City brick-home character. Texas and California transferees gravitate toward Dutchtown rehab inventory for urban authenticity at dramatically lower carrying costs than coastal metros. Wherever you land in St. Louis, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const stLouisMoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

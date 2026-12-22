@@ -118,7 +118,7 @@ export const bloomingtonInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bloomington corridor',
       paragraphs: [
-        'Monroe County is the primary jurisdiction for Bloomington city (ZIP 47401), Ellettsville, and Stinesville. Our Monroe County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, campus-adjacent accessorial protocols, and academic-calendar closing coordination from Illinois and Ohio origins.',
+        'Monroe County is the primary jurisdiction for Bloomington city (ZIP 47401), Ellettsville, and Stinesville. Our Monroe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, campus-adjacent accessorial protocols, and academic-calendar closing coordination from Illinois and Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Ohio, Kentucky, and California into the Bloomington IU corridor. Pair a reputable interstate linehaul carrier with a Monroe County local crew for final-mile shuttle service when your hillside property, narrow historic street, or walk-up requires it. Households still weighing Indiana corridors should cross-link to our Columbus IN guide for Cummins corporate comparison, our Fort Wayne guide for second-city riverfront living, our Muncie guide for affordable Ball State comparison, our Ohio statewide hub at /moving-to/ohio — including our Columbus OH guide for capital-city comparison — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 47401.',
         'Indiana University hiring, arts-and-culture density, and Hoosier National Forest access shape neighborhood preferences across Bloomington. Faculty and researchers often target Elm Heights and Near West Side for walkable campus proximity. Outdoor enthusiasts gravitate toward southern Monroe County inventory with trail access. Young professionals frequently choose Kirkwood corridor condos with downtown walkability. Wherever you land in Monroe County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const bloomingtonInContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

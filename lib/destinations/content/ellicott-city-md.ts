@@ -118,7 +118,7 @@ export const ellicottCityMdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ellicott City corridor',
       paragraphs: [
-        'Howard County is the primary jurisdiction for Ellicott City (ZIP 21043), Columbia, and surrounding Baltimore-Washington corridor communities. Our Howard County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Ellicott City hillside long carries, Turf Valley gated-community protocols, and Dunloggin HOA move-day reservations.',
+        'Howard County is the primary jurisdiction for Ellicott City (ZIP 21043), Columbia, and surrounding Baltimore-Washington corridor communities. Our Howard County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Ellicott City hillside long carries, Turf Valley gated-community protocols, and Dunloggin HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, and Florida into Howard County. Pair a reputable interstate linehaul carrier with a Howard County local crew for final-mile shuttle service when your Old Ellicott City hillside home, Turf Valley estate, or Dunloggin cul-de-sac requires it. Households still weighing Maryland destinations should cross-link to our Columbia guide for master-planned village comparison, our Bethesda guide for NIH corridor premium, our Rockville guide for I-270 biotech employment, our Silver Spring guide for transit-core diversity, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21043.',
         'School-district demand, historic neighborhood appeal, and Virginia I-95 spillover shape neighborhood preferences across Ellicott City. Families prioritizing estate living often target Turf Valley while preserving Howard County school access. Historic-home enthusiasts gravitate toward Old Ellicott City for Main Street walkability and Patapsco valley trails. Virginia and Pennsylvania spillover households frequently choose Dunloggin colonials for school-corridor convenience at lower per-square-foot costs than comparable NoVA suburbs. California and Texas transferees gravitate toward Patapsco valley townhomes for valley scenery without coastal metro pricing. Wherever you land in Ellicott City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const ellicottCityMdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -125,7 +125,7 @@ export const chicagoIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Chicago metro',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Chicago, Evanston-adjacent North Shore spillover, and inner-ring suburbs served by CTA and Metra. Our Cook County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise, brownstone, and urban move protocols.',
+        'Cook County is the primary jurisdiction for Chicago, Evanston-adjacent North Shore spillover, and inner-ring suburbs served by CTA and Metra. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise, brownstone, and urban move protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Northeast, and the Upper Midwest into Chicago on I-80, I-90, and I-94. Compare Chicago against Naperville for nationally ranked suburban schools, Arlington Heights for Metra walkability, or Schaumburg for corporate-campus proximity — all linked from /moving-to/illinois. Pair a reputable interstate linehaul carrier with a Cook County local crew when your high-rise, walk-up, or permit-restricted block requires final-mile shuttle service.',
       ],
     },
@@ -246,7 +246,7 @@ export const chicagoIlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

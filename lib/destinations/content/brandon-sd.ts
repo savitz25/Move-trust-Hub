@@ -118,7 +118,7 @@ export const brandonSdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brandon corridor',
       paragraphs: [
-        'Minnehaha County is the primary jurisdiction for Brandon (ZIP 57005), Sioux Falls, and surrounding eastern South Dakota metro communities. Our Minnehaha County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Brandon cul-de-sac shuttle deliveries, builder-subdivision HOA protocols, and golf-corridor accessorial requirements.',
+        'Minnehaha County is the primary jurisdiction for Brandon (ZIP 57005), Sioux Falls, and surrounding eastern South Dakota metro communities. Our Minnehaha County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Brandon cul-de-sac shuttle deliveries, builder-subdivision HOA protocols, and golf-corridor accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-29 lanes from Minnesota, Iowa, Nebraska, and Colorado into the Brandon Minnehaha corridor. Pair a reputable interstate linehaul carrier with a Minnehaha County local crew for final-mile shuttle service when your cul-de-sac colonial, builder-subdivision ranch, or patio-home delivery requires it. Households still weighing South Dakota destinations should cross-link to our Sioux Falls guide for economic powerhouse and downtown comparison, our Tea guide for neighborly commuter safe-haven inventory, our Harrisburg guide for explosive Lincoln County master-planned growth, our Brookings guide for SDSU college-town culture, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57005.',
         'Brandon Valley school-boundary demand, Sioux Falls employment density, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Brandon. Corporate professionals often target established cul-de-sac corridors for school-outcome prestige and deliberate Sioux Falls commute alignment. Families prioritizing newer-build inventory gravitate toward Brandon\'s growth-perimeter subdivisions while preserving Brandon Valley catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose patio ranches and golf-corridor inventory for mature-lot character at lower carrying costs than coastal metros — though still at Minnehaha County metro premiums versus rural South Dakota alternatives. Wherever you land in Brandon, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const brandonSdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

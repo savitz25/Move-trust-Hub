@@ -118,7 +118,7 @@ export const taosNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Taos corridor',
       paragraphs: [
-        'Taos County is the primary jurisdiction for Taos city (ZIP 87571), Taos Ski Valley corridor addresses, and Arroyo Seco mountain parcels. Our Taos County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic adobe shuttle deliveries, mountain-grade long carries, and cross-state closing coordination from Texas and Colorado origins.',
+        'Taos County is the primary jurisdiction for Taos city (ZIP 87571), Taos Ski Valley corridor addresses, and Arroyo Seco mountain parcels. Our Taos County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic adobe shuttle deliveries, mountain-grade long carries, and cross-state closing coordination from Texas and Colorado origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Taos Northern New Mexico corridor. Pair a reputable interstate linehaul carrier with a Taos County local crew for final-mile shuttle service when your property, narrow historic street, or mountain driveway requires it. Households still weighing New Mexico corridors should cross-link to our Santa Fe guide for arts-capital prestige, our Los Alamos guide for national-laboratory quality of life, our Ruidoso guide for Sierra Blanca resort retirement, our Rio Rancho guide for Intel corridor affordability, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87571.',
         'Artistic mountain-town living, Taos Ski Valley recreation, and Rio Grande Gorge access shape neighborhood preferences across Taos. Creative professionals often target Plaza and Kit Carson corridors for gallery walkability and studio space. Outdoor enthusiasts gravitate toward ski-valley and Carson National Forest-adjacent blocks for hiking and winter sports access. Retirees frequently choose Ranchos de Taos and valley neighborhoods for adobe character with manageable maintenance. Wherever you land in Taos County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const taosNmContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

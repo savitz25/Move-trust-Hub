@@ -116,7 +116,7 @@ export const triCitiesTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Tri-Cities region',
       paragraphs: [
-        'Washington County is the primary jurisdiction for Johnson City, Jonesborough, and western Tri-Cities communities along the I-26 corridor. Sullivan County covers Kingsport, Bristol, and eastern Tri-Cities neighborhoods bordering Virginia, with Carter County links for Elizabethton and rural mountain addresses. Our Washington County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain shuttle protocols and healthcare-corridor deliveries.',
+        'Washington County is the primary jurisdiction for Johnson City, Jonesborough, and western Tri-Cities communities along the I-26 corridor. Sullivan County covers Kingsport, Bristol, and eastern Tri-Cities neighborhoods bordering Virginia, with Carter County links for Elizabethton and rural mountain addresses. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain shuttle protocols and healthcare-corridor deliveries.',
         'Sullivan County movers serve Kingsport, Bristol, and cross-border Virginia spillover for households comparing both sides of the state line. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Florida, the Carolinas, Virginia, and Ohio into northeast Tennessee. Pair a reputable interstate linehaul carrier with a Washington or Sullivan County local crew for final-mile shuttle service when your hillside driveway or historic downtown street requires it.',
       ],
     },
@@ -230,7 +230,7 @@ export const triCitiesTnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

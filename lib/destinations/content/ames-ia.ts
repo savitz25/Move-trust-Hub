@@ -118,7 +118,7 @@ export const amesIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ames corridor',
       paragraphs: [
-        'Story County is the primary jurisdiction for Ames (ZIP 50010), Nevada, and surrounding central Iowa communities along the Iowa State corridor. Our Story County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Campustown street-access constraints, Somerset shuttle staging, and North Ames driveway logistics.',
+        'Story County is the primary jurisdiction for Ames (ZIP 50010), Nevada, and surrounding central Iowa communities along the Iowa State corridor. Our Story County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Campustown street-access constraints, Somerset shuttle staging, and North Ames driveway logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-35 corridor lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Story County. Pair a reputable interstate linehaul carrier with a Story County local crew for final-mile shuttle service when your Campustown apartment, Somerset cul-de-sac, or North Ames narrow driveway requires it. Households still weighing Iowa destinations should cross-link to our Iowa City guide for UNESCO literary culture comparison, our Des Moines guide for capital-city corporate corridor inventory, our Cedar Rapids guide for Five Seasons manufacturing-hub affordability, our Decorah guide for Driftless Region outdoor living, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50010.',
         'University enrollment pipelines, Iowa State research hiring, and Illinois commuter demand shape neighborhood preferences across Ames. Faculty and young professionals often target Campustown and near-campus corridors for walkable density. Illinois and Minnesota spillover buyers frequently choose Somerset and North Ames colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Somerset inventory. Wherever you land in Ames, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const amesIaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const rehobothBeachDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rehoboth Beach corridor',
       paragraphs: [
-        'Sussex County is the primary jurisdiction for Rehoboth Beach (ZIP 19971), Lewes, and Milton. Our Sussex County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with boardwalk-district COI protocols, Rehoboth Avenue parking coordination, and North Shores shuttle staging.',
+        'Sussex County is the primary jurisdiction for Rehoboth Beach (ZIP 19971), Lewes, and Milton. Our Sussex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with boardwalk-district COI protocols, Rehoboth Avenue parking coordination, and North Shores shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Northeast and Mid-Atlantic lanes from Pennsylvania, New York, New Jersey, and Florida into Sussex County. Pair a reputable interstate linehaul carrier with a Sussex County local crew for final-mile shuttle service when your boardwalk condo, Rehoboth Avenue walk-up, or Breezewood cul-de-sac requires it. Households still weighing Delaware destinations should cross-link to our Lewes guide for Cape Henlopen quiet-luxury comparison, our Milton guide for Dogfish Head craft-beer village pace, our Milford guide for Mispillion River arts-corridor value, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19971.',
         'Second-home demand, retirement migration, and tax-free shopping appeal shape neighborhood preferences across Rehoboth Beach. Seasonal and year-round residents often target the boardwalk district and Rehoboth Avenue for walkable beach access. Estate buyers gravitate toward North Shores coastal inventory. Families prioritizing schools and suburban space choose Breezewood and western Rehoboth stock. Wherever you land in Rehoboth Beach, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes — especially during June–August peak season.',
       ],
@@ -245,7 +245,7 @@ export const rehobothBeachDeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

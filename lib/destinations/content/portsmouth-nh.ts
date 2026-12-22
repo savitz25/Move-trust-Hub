@@ -118,7 +118,7 @@ export const portsmouthNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Portsmouth corridor',
       paragraphs: [
-        'Rockingham County is the primary jurisdiction for Portsmouth city (ZIP 03801) and surrounding Seacoast communities. Our Rockingham County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Portsmouth historic-district shuttle deliveries, waterfront accessorial protocols, and summer tourism scheduling coordination.',
+        'Rockingham County is the primary jurisdiction for Portsmouth city (ZIP 03801) and surrounding Seacoast communities. Our Rockingham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Portsmouth historic-district shuttle deliveries, waterfront accessorial protocols, and summer tourism scheduling coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Portsmouth Seacoast corridor. Pair a reputable interstate linehaul carrier with a Rockingham County local crew for final-mile shuttle service when your historic walk-up, narrow downtown street, or waterfront property requires it. Households still weighing New Hampshire corridors should cross-link to our Nashua guide for border-commuter comparison, our Manchester guide for urban Millyard living, our Concord guide for capital-region stability, our Rhode Island statewide hub for coastal comparison, our Massachusetts statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03801.',
         'Seacoast lifestyle demand, biotech corridor hiring, and Massachusetts North Shore spillover shape neighborhood preferences across Portsmouth. Waterfront buyers often target South End and downtown-adjacent inventory. Families frequently choose West End Victorians for school proximity and neighborhood character. Hybrid commuters gravitate toward Pease Tradeport corridor subdivisions. Wherever you land in Portsmouth, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const portsmouthNhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

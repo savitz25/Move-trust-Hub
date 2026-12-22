@@ -118,7 +118,7 @@ export const glastonburyCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Glastonbury corridor',
       paragraphs: [
-        'Hartford County is the primary jurisdiction for Glastonbury town (ZIP 06033), West Hartford, Hartford, Manchester, and surrounding capital-region communities. Our Hartford County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage driveway deliveries, barn outbuilding inventory, and Glastonbury Hills ridge long-carry staging.',
+        'Hartford County is the primary jurisdiction for Glastonbury town (ZIP 06033), West Hartford, Hartford, Manchester, and surrounding capital-region communities. Our Hartford County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage driveway deliveries, barn outbuilding inventory, and Glastonbury Hills ridge long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, New Jersey, and Florida into the Hartford Valley corridor. Pair a reputable interstate linehaul carrier with a Hartford County local crew for final-mile long-carry service when your ridge-road property, Naubuc Valley barn parcel, or South Glastonbury acreage driveway requires it. Households still weighing Connecticut corridors should cross-link to our West Hartford guide for Blue Back Square walkability comparison, our Hartford guide for capital-city employment access, our Danbury guide for western Connecticut value, our Norwalk guide for affordable coastal Gold Coast living, our Massachusetts statewide hub, our New York statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06033.',
         'School district demand, Hartford employment corridor hiring, and Massachusetts family spillover volume shape neighborhood preferences across Glastonbury. School-focused families often target South Glastonbury for feeder patterns and lot size. Horse-country buyers gravitate toward Naubuc Valley inventory. Hartford professionals frequently choose Glastonbury Center and East Glastonbury for village proximity with suburban quiet. Wherever you land in Glastonbury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -248,7 +248,7 @@ export const glastonburyCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const bellevueWaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bellevue Eastside corridor',
       paragraphs: [
-        'King County is the primary jurisdiction for Bellevue (ZIP 98004), Redmond, Kirkland, and surrounding Puget Sound Eastside communities. Our King County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with West Bellevue hillside shuttle deliveries, downtown Bellevue tower protocols, and Eastside HOA-gated accessorial requirements.',
+        'King County is the primary jurisdiction for Bellevue (ZIP 98004), Redmond, Kirkland, and surrounding Puget Sound Eastside communities. Our King County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with West Bellevue hillside shuttle deliveries, downtown Bellevue tower protocols, and Eastside HOA-gated accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest lanes from California, Oregon, Idaho, and Texas into the Bellevue Eastside corridor. Pair a reputable interstate linehaul carrier with a King County local crew for final-mile shuttle service when your West Bellevue hillside estate, downtown Bellevue tower, or Eastside HOA-gated home requires it. Households still weighing Washington destinations should cross-link to our Seattle guide for urban Puget Sound comparison, our Redmond guide for Microsoft campus and Overlake inventory, our Tacoma guide for gritty-chic maritime affordability, our Vancouver guide for Columbia River tax-straddling sanctuary living, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98004.',
         'Microsoft and Amazon employment density, King County school-boundary demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Bellevue. Corporate professionals often target West Bellevue and downtown Bellevue for school-outcome prestige and deliberate Eastside campus commute alignment. Families prioritizing Bellevue Square walkability gravitate toward retail corridors while preserving King County catchments. California, Texas, New York, and Florida remote workers frequently choose Eastside corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Puget Sound metro-elite premiums versus Tacoma or Spokane Valley alternatives. Wherever you land in Bellevue, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const bellevueWaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const columbiaMdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Columbia corridor',
       paragraphs: [
-        'Howard County is the primary jurisdiction for Columbia (ZIP 21044), Ellicott City, and surrounding Baltimore-Washington corridor communities. Our Howard County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wilde Lake village protocols, Owen Brown HOA move-day reservations, and Kings Contrivance new-subdivision shuttle staging.',
+        'Howard County is the primary jurisdiction for Columbia (ZIP 21044), Ellicott City, and surrounding Baltimore-Washington corridor communities. Our Howard County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wilde Lake village protocols, Owen Brown HOA move-day reservations, and Kings Contrivance new-subdivision shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, and Florida into Howard County. Pair a reputable interstate linehaul carrier with a Howard County local crew for final-mile shuttle service when your Wilde Lake townhome, Owen Brown cul-de-sac, or Kings Contrivance gated community requires it. Households still weighing Maryland destinations should cross-link to our Ellicott City guide for historic Old Ellicott City and Patapsco valley comparison, our Bethesda guide for NIH corridor and Metro Red Line premium, our Rockville guide for I-270 biotech employment, our Silver Spring guide for transit-core diversity, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21044.',
         'School-district demand, master-planned lifestyle appeal, and Virginia I-95 spillover shape neighborhood preferences across Columbia. Families prioritizing walkable village culture often target Wilde Lake and Hickory Ridge for town-center proximity and established tree canopy. Buyers seeking newer inventory gravitate toward Kings Contrivance while preserving Howard County school access. Virginia and Pennsylvania spillover households frequently choose Owen Brown colonials for trail connectivity at lower per-square-foot costs than comparable NoVA suburbs. New York and California transferees gravitate toward Hickory Ridge and Wilde Lake for deliberate suburban design without coastal metro pricing. Wherever you land in Columbia, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const columbiaMdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

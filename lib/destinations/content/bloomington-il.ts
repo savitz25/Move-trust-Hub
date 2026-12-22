@@ -118,7 +118,7 @@ export const bloomingtonIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bloomington corridor',
       paragraphs: [
-        'McLean County is the primary jurisdiction for Bloomington city (ZIP 61701), Normal, and surrounding I-55 corridor communities. Our McLean County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bloomington east-side suburban deliveries, Normal Uptown walk-up protocols, and university-area elevator coordination.',
+        'McLean County is the primary jurisdiction for Bloomington city (ZIP 61701), Normal, and surrounding I-55 corridor communities. Our McLean County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bloomington east-side suburban deliveries, Normal Uptown walk-up protocols, and university-area elevator coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Bloomington-Normal central-corridor market. Pair a reputable interstate linehaul carrier with a McLean County local crew for final-mile shuttle service when your walk-up, cul-de-sac, or university building requires it. Households still weighing Illinois corridors should cross-link to our Elgin guide for affordable Fox River suburb comparison, our Schaumburg guide for corporate-retail Chicagoland living, our Des Plaines guide for O\'Hare-proximate transit access, our Skokie guide for CTA-connected north-shore character, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 61701.',
         'State Farm employment, ISU academic hiring, and central-Illinois affordability shape neighborhood preferences across Bloomington. Insurance-sector households often target east-side and west-side inventory near corporate campuses. University faculty gravitate toward Normal Uptown and ISU-adjacent corridors. Families frequently choose established suburban blocks near top-rated school zones. Wherever you land in Bloomington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -254,7 +254,7 @@ export const bloomingtonIlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

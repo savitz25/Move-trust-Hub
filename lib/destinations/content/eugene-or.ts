@@ -29,7 +29,7 @@ export const eugeneOrContent: CityHubContent = {
     'Eugene continues to attract California, Washington, Colorado, and Texas households drawn to the University of Oregon corridor, progressive eco-conscious culture, extensive bike infrastructure, Willamette Valley outdoor access, and housing costs well below Portland and Bend. Our independent directory lets you compare FMCSA-licensed interstate movers serving Eugene, Springfield, and Lane County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Eugene and the greater Lane County corridor remain one of the highest-intent Willamette Valley inbound markets in 2026. Whether you are relocating from the Bay Area, Seattle, Denver, or Austin for university employment, healthcare, tech spillover, or a lower-cost Pacific Northwest lifestyle, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Eugene, Springfield, Cottage Grove, and surrounding Lane County communities, with corridor context for the southern Willamette Valley. Interstate shipments into Eugene often involve rainy-season loading windows, bike-lane street parking constraints, university-area lease turnover peaks, and I-5 corridor scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -119,7 +119,7 @@ export const eugeneOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Eugene metro',
       paragraphs: [
         'Lane County is the primary jurisdiction for Eugene, Springfield, Cottage Grove, Florence on the coast, and the broader southern Willamette Valley. Interstate carriers serving Oregon frequently run I-5 lanes from California through Eugene toward Portland, making Eugene a well-served midpoint rather than a remote delivery.',
-        'Our Lane County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into the Willamette Valley. Compare Eugene against Corvallis for OSU research-corridor living or Salem for state-capital affordability, each linked from /moving-to/oregon.',
+        'Our Lane County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into the Willamette Valley. Compare Eugene against Corvallis for OSU research-corridor living or Salem for state-capital affordability, each linked from /moving-to/oregon.',
         'Springfield residents should confirm delivery addresses explicitly — some carriers default to Eugene city limits pricing while Springfield ZIP codes fall under the same county mover market. Florence and coastal Lane County deliveries may involve longer final-mile routing off I-5; disclose exact destination ZIP codes when requesting quotes.',
       ],
     },
@@ -178,7 +178,7 @@ export const eugeneOrContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Seattle-to-Eugene downsizing.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Seattle-to-Eugene downsizing.',
       name: 'Maya S.',
       detail: 'Moved from Seattle to Friendly Street · Spring 2026',
     },
@@ -228,7 +228,7 @@ export const eugeneOrContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

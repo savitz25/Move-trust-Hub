@@ -118,7 +118,7 @@ export const eastonPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Easton corridor',
       paragraphs: [
-        'Northampton County is the primary jurisdiction for Easton (ZIP 18042), Palmer Township, Forks Township, and the greater Delaware River Lehigh Valley corridor. Our Northampton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NJ-origin bridge-corridor deliveries, historic-district shuttle protocols, and suburban staging requirements.',
+        'Northampton County is the primary jurisdiction for Easton (ZIP 18042), Palmer Township, Forks Township, and the greater Delaware River Lehigh Valley corridor. Our Northampton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NJ-origin bridge-corridor deliveries, historic-district shuttle protocols, and suburban staging requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, New York, Maryland, and Pennsylvania into the Lehigh Valley corridor. Pair a reputable interstate linehaul carrier with a Northampton County local crew for final-mile shuttle service when your historic downtown property, riverfront home, or tight suburban street requires it. Households still weighing Lehigh Valley corridors should cross-link to our Bethlehem guide for arts-district comparison, our Allentown guide for employment-scale alternatives, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 18042.',
         'Easton\'s St. Luke\'s University Health Network campus, expanding retail along Route 22, and Northampton County\'s position as the Valley\'s Delaware River gateway shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. New Jersey commuters frequently choose Palmer Township and bridge-adjacent subdivisions for tri-state access. Remote workers and culinary professionals cluster in Centre Square walkable districts and nearby riverfront inventory. Wherever you land in Northampton County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const eastonPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

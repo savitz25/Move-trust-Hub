@@ -118,7 +118,7 @@ export const atlantaGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Atlanta corridor',
       paragraphs: [
-        'Fulton County is the primary jurisdiction for Atlanta city (ZIP 30303), Johns Creek, Alpharetta, and Roswell. Our Fulton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Midtown high-rise elevator deliveries, BeltLine shuttle protocols, and cross-state corporate closing coordination from New York and California origins.',
+        'Fulton County is the primary jurisdiction for Atlanta city (ZIP 30303), Johns Creek, Alpharetta, and Roswell. Our Fulton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Midtown high-rise elevator deliveries, BeltLine shuttle protocols, and cross-state corporate closing coordination from New York and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, California, Florida, and Texas into the Atlanta Metro corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your high-rise, BeltLine property, or Buckhead estate requires it. Households still weighing Georgia corridors should cross-link to our Johns Creek guide for #1-in-Georgia elite comparison, our Alpharetta guide for Technology City living, our Roswell guide for Canton Street river-community character, our Decatur guide for MARTA-connected progressive neighborhoods, our Charlotte guide for Carolinas capital-city comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30303.',
         'BeltLine cultural density, Fortune 500 employment, and airline-hub connectivity shape neighborhood preferences across Atlanta. Young professionals often target Old Fourth Ward and Inman Park for BeltLine walkability and restaurant density. Corporate transferees gravitate toward Midtown and Buckhead for headquarters proximity and premium inventory. Entertainment-industry professionals frequently choose Westside creative corridors for film-and-production employment access. Wherever you land in Atlanta, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const atlantaGaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -28,7 +28,7 @@ export const brokenArrowOkContent: CityHubContent = {
     'Broken Arrow continues to attract Texas, California, Colorado, and Missouri households drawn to one of Oklahoma\'s safest suburban cities, the revitalized Rose District, strong manufacturing and aerospace hiring across the Tulsa metro, and family affordability that undercuts Dallas and Denver on both housing and moving costs. Our independent directory lets you compare FMCSA-licensed interstate movers serving Tulsa, Wagoner, and Creek counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Broken Arrow and the eastern Tulsa metro remain one of the highest-intent inbound moving markets in northeast Oklahoma for 2026. Whether you are relocating from Dallas–Fort Worth, Houston, Denver, Kansas City, or Southern California, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Broken Arrow, the Rose District, south Tulsa commute corridors, and surrounding Wagoner and Creek county communities. Interstate shipments into Broken Arrow often involve new-build subdivision access, summer heat loading windows, tornado-season contingency planning, and I-44 corridor scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const brokenArrowOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Broken Arrow area',
       paragraphs: [
         'Broken Arrow sits primarily in Tulsa County, with portions extending into Wagoner County to the east. Tulsa County covers the densest suburban development and most Rose District deliveries. Wagoner County handles eastern growth corridors and rural-residential properties where gravel driveways and longer final-mile routing are common. Creek County, south and west, includes Bixby and other commute suburbs that share carrier lanes with Broken Arrow on I-44 and the Creek Turnpike.',
-        'Our Tulsa County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the Tulsa metro. Compare Broken Arrow against Tulsa for urban loft and Deco District constraints, and against Jenks for upscale waterfront HOA logistics, each linked from /moving-to/oklahoma.',
+        'Our Tulsa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the Tulsa metro. Compare Broken Arrow against Tulsa for urban loft and Deco District constraints, and against Jenks for upscale waterfront HOA logistics, each linked from /moving-to/oklahoma.',
         'Texas-origin households should confirm whether carriers run direct Tulsa metro lanes or consolidate through Oklahoma City warehouses — the difference can add transit days and storage fees. Share your exact Broken Arrow ZIP (74012 and surrounding codes) rather than quoting to Tulsa generically; last-mile drive time and subdivision access rules vary significantly across the metro.',
       ],
     },
@@ -182,7 +182,7 @@ export const brokenArrowOkContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Houston-to-Broken Arrow move.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Houston-to-Broken Arrow move.',
       name: 'Angela P.',
       detail: 'Moved from Houston to South Broken Arrow · Spring 2026',
     },
@@ -232,7 +232,7 @@ export const brokenArrowOkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

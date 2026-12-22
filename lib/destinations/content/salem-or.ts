@@ -29,7 +29,7 @@ export const salemOrContent: CityHubContent = {
     'Salem continues to attract California, Washington, Colorado, and Texas households drawn to Oregon\'s state capital, stable government and healthcare employment, central Willamette Valley location between Portland and Eugene, and among the most affordable major-city housing in the Pacific Northwest. Our independent directory lets you compare FMCSA-licensed interstate movers serving Salem, Keizer, West Salem, and Marion and Polk counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Salem and the Marion–Polk county corridor rank among the most value-driven inbound markets in Oregon for 2026. Whether you are relocating from California, Washington, Colorado, or Texas for a state-agency role, healthcare employment, manufacturing, or affordable family living within an hour of Portland, Eugene, and the coast, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Salem, Keizer, West Salem across the Willamette River in Polk County, Silverton, Woodburn, and surrounding Marion and Polk communities. Interstate shipments into Salem often involve I-5 corridor scheduling, state-campus and Capitol Mall proximity logistics, rainy-season loading windows, and new-build subdivision shuttle requirements — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -119,7 +119,7 @@ export const salemOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Salem metro',
       paragraphs: [
         'Marion County is the primary jurisdiction for Salem, Keizer, Silverton, Woodburn, and Stayton along the central Willamette Valley. Polk County covers West Salem, Monmouth, Independence, and Dallas west of the Willamette River — many Salem metro households live in Polk County while working Marion County employers, so confirm which county your destination falls under when selecting local movers.',
-        'Our Marion County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. West Salem and broader Polk County addresses may be served by overlapping carrier territories — verify explicit Polk coverage if your delivery is west of the Willamette. For interstate moves, browse our national directory of 25+ major long-distance carriers operating I-5 lanes from California, Washington, Colorado, and Texas.',
+        'Our Marion County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. West Salem and broader Polk County addresses may be served by overlapping carrier territories — verify explicit Polk coverage if your delivery is west of the Willamette. For interstate moves, browse our national directory of 25+ major long-distance carriers operating I-5 lanes from California, Washington, Colorado, and Texas.',
         'Compare Salem against Eugene for university-town culture or Corvallis for OSU research-corridor living, each linked from /moving-to/oregon. Salem\'s affordability and central location make it a frequent choice for households who commute occasionally to Portland or Eugene rather than paying either city\'s housing premium.',
       ],
     },
@@ -183,7 +183,7 @@ export const salemOrContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. Our Seattle-to-West Salem downsizing delivered on schedule despite rainy-season loading.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. Our Seattle-to-West Salem downsizing delivered on schedule despite rainy-season loading.',
       name: 'Linda K.',
       detail: 'Moved from Tacoma to West Salem · April 2026',
     },
@@ -233,7 +233,7 @@ export const salemOrContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

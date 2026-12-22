@@ -118,7 +118,7 @@ export const homerAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Homer corridor',
       paragraphs: [
-        'Kenai Peninsula Borough is the primary jurisdiction for Homer city (ZIP 99603), Soldotna, and Kenai. Our Kenai Peninsula Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Sterling Highway End-of-the-Road deliveries, bluff and hillside long carries, and cross-state corporate closing coordination from Washington and California origins.',
+        'Kenai Peninsula Borough is the primary jurisdiction for Homer city (ZIP 99603), Soldotna, and Kenai. Our Kenai Peninsula Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Sterling Highway End-of-the-Road deliveries, bluff and hillside long carries, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into Homer via the Alaska Highway and Sterling Highway terminus. Pair a reputable interstate linehaul carrier with a Kenai Peninsula Borough local crew for final-mile shuttle service when your property, steep bluff driveway, or Spit-area traffic window requires it. Households still weighing Alaska corridors should cross-link to our Soldotna guide for central-peninsula healthcare and Kenai River recreation, our Kenai guide for coastal petrochemical and fishing economy, our Anchorage guide for urban hub employment, our Sitka guide for Southeast island safety, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99603.',
         'Artsy End-of-the-Road living, halibut fishing capital culture, and Kachemak Bay scenic appeal shape neighborhood preferences across Homer. Creative professionals and retirees often target East End bluff and West Hill neighborhoods for bay views and trail access. Tourism and fishing workers gravitate toward Spit-adjacent and downtown inventory for harbor commute flexibility. Remote workers frequently choose hillside properties with gallery and festival culture a short drive away. Wherever you land in Homer, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const homerAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

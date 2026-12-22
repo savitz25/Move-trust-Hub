@@ -118,7 +118,7 @@ export const bethlehemPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bethlehem corridor',
       paragraphs: [
-        'Northampton County is the primary jurisdiction for Bethlehem (ZIP 18015), Bethlehem Township, Fountain Hill, and the greater Lehigh Valley I-78 corridor. Our Northampton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-78 corridor deliveries, historic-district shuttle protocols, and hillside staging requirements.',
+        'Northampton County is the primary jurisdiction for Bethlehem (ZIP 18015), Bethlehem Township, Fountain Hill, and the greater Lehigh Valley I-78 corridor. Our Northampton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-78 corridor deliveries, historic-district shuttle protocols, and hillside staging requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, and Pennsylvania into the Lehigh Valley corridor. Pair a reputable interstate linehaul carrier with a Northampton County local crew for final-mile shuttle service when your historic property, hillside home, or tight downtown street requires it. Households still weighing Lehigh Valley corridors should cross-link to our Allentown guide for Lehigh County comparison, our Easton guide for Delaware River alternatives, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 18015.',
         'Bethlehem\'s Lehigh Valley Health Network campus, expanding retail along Route 378, and Northampton County\'s position as the Valley\'s cultural north bank shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. NY/NJ commuters frequently choose Bethlehem Township and I-78 frontage subdivisions for tri-state access. Lehigh University affiliates cluster in South Side and College Hill walkable districts. Wherever you land in Northampton County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const bethlehemPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

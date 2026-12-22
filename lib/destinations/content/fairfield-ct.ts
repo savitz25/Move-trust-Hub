@@ -118,7 +118,7 @@ export const fairfieldCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Fairfield corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Fairfield (ZIP 06824), Westport, Stamford, Norwalk, and surrounding Gold Coast communities. Our Fairfield County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Southport village shuttle deliveries, beach-road summer staging, and Greenfield Hill driveway logistics.',
+        'Fairfield County is the primary jurisdiction for Fairfield (ZIP 06824), Westport, Stamford, Norwalk, and surrounding Gold Coast communities. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Southport village shuttle deliveries, beach-road summer staging, and Greenfield Hill driveway logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Metro-North corridor lanes from New York, New Jersey, Florida, and California into Fairfield County. Pair a reputable interstate linehaul carrier with a Fairfield County local crew for final-mile shuttle service when your Southport village street, Jennings Beach road, or Stratfield cul-de-sac requires it. Households still weighing Gold Coast destinations should cross-link to our Westport guide for Staples district comparison, our Stamford guide for corporate tower living, our Greenwich guide for ultra-exclusive estates, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06824.',
         'Beach-town lifestyle demand, Metro-North commuter volume, and Fairfield University employment shape neighborhood preferences across town. Commuters often target downtown and train-station corridors for walkable convenience. Families prioritizing schools gravitate toward Stratfield and Greenfield Hill inventory. Southport village buyers accept premium pricing for harbor character and Pequot Library culture. Faculty and staff frequently choose university-adjacent streets. Wherever you land in Fairfield, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -248,7 +248,7 @@ export const fairfieldCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

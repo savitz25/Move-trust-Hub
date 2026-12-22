@@ -118,7 +118,7 @@ export const georgetownKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Georgetown corridor',
       paragraphs: [
-        'Scott County is the primary jurisdiction for Georgetown (ZIP 40324), Sadieville, Stamping Ground, and surrounding Bluegrass communities north of Lexington. Our Scott County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Toyota corridor HOA protocols, Scott County new-build accessorials, and downtown Georgetown historic-district scheduling.',
+        'Scott County is the primary jurisdiction for Georgetown (ZIP 40324), Sadieville, Stamping Ground, and surrounding Bluegrass communities north of Lexington. Our Scott County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Toyota corridor HOA protocols, Scott County new-build accessorials, and downtown Georgetown historic-district scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Ohio Valley and Midwest lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Scott County. Pair a reputable interstate linehaul carrier with a Scott County local crew for final-mile shuttle service when your Toyota corridor townhome, downtown Georgetown historic home, or Scott County cul-de-sac requires it. Households still weighing Kentucky destinations should cross-link to our Lexington guide for UK intellectual culture and horse-farm inventory, our Louisville guide for Jefferson County cultural depth, our Richmond guide for EKU commuter pricing, our Bowling Green guide for WKU and Corvette plant growth, our Covington guide for Cincinnati riverfront alternatives, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40324.',
         'Toyota manufacturing employment, Scott County school demand, and Lexington spillover volume shape neighborhood preferences across Georgetown. Manufacturing and supply-chain professionals often target the Toyota plant corridor for commute alignment and new-build inventory. Families prioritizing small-town character gravitate toward downtown Georgetown while preserving Scott County school access. Illinois and Ohio spillover buyers frequently choose Scott County subdivisions for large-lot value at lower per-square-foot costs than origin-state suburbs. Wherever you land in Georgetown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const georgetownKyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

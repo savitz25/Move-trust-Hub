@@ -118,7 +118,7 @@ export const buffaloWyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Buffalo corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Buffalo (ZIP 82834) and surrounding base-of-the-Bighorns communities. Our Johnson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crazy Woman Canyon shuttle deliveries, Main Street Buffalo narrow-street protocols, and TA Ranch corridor ranch accessorial requirements.',
+        'Johnson County is the primary jurisdiction for Buffalo (ZIP 82834) and surrounding base-of-the-Bighorns communities. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crazy Woman Canyon shuttle deliveries, Main Street Buffalo narrow-street protocols, and TA Ranch corridor ranch accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West and Great Plains lanes from Montana, Colorado, Utah, and Texas into the Buffalo Johnson corridor. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Crazy Woman Canyon home, Main Street walk-up, or TA Ranch corridor ranch requires it. Households still weighing Wyoming destinations should cross-link to our Sheridan guide for refined Bighorn foothills comparison, our Cody guide for Yellowstone gateway culture, our Lander guide for Wind River climber sanctuary inventory, our Gillette guide for Powder River Basin industrial workhorse stability, our Jackson guide for Jackson Hole alpine premium, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82834.',
         'Bighorn Mountain recreation culture, Johnson County school-boundary demand, and Montana-Colorado affordable-housing spillover shape neighborhood preferences across Buffalo. Ranch families often target TA Ranch corridor and Crazy Woman Canyon adjacency for acreage inventory and deliberate Bighorn access alignment. Families prioritizing Main Street Buffalo walkability gravitate toward downtown corridors while preserving Johnson County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Main Street corridor homes for small-town inventory at lower carrying costs than coastal metros — though still at Johnson premiums versus rural Wyoming alternatives. Wherever you land in Buffalo, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const buffaloWyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

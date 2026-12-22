@@ -29,7 +29,7 @@ export const modestoCaContent: CityHubContent = {
     'Modesto anchors Stanislaus County at the geographic sweet spot between Bay Area spillover affordability and Yosemite gateway recreation — an agribusiness center where almond orchards, dairy operations, and Gallo wine heritage meet growing suburban demand in Ceres, Riverbank, and Turlock. Households from San Jose, Oakland, and Los Angeles trade coastal housing premiums for Highway 99 corridor value, CSU Stanislaus employment, and weekend drives to Sierra foothills and Yosemite National Park. Our independent directory lets you compare FMCSA-licensed interstate and intrastate movers serving Stanislaus County and the central San Joaquin Valley. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Modesto and its Turlock–Ceres suburbs rank among the most balanced Central Valley inbound destinations for 2026 — affordable enough to attract Bay Area spillover buyers yet positioned on Highway 99 between Sacramento, Stockton, and Fresno logistics corridors. Whether you are relocating intrastate from San Jose or Los Angeles on a family budget shift, or moving interstate from Texas, Arizona, Nevada, or the Pacific Northwest, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Modesto, Turlock, Ceres, Riverbank, and surrounding Stanislaus County communities, with corridor context for San Joaquin and Merced counties on shared Highway 99 lanes. Shipments into the Modesto metro often involve agribusiness-property long carries, Altamont Pass congestion from Bay Area origins, summer Central Valley heat loading windows, and Yosemite-adjacent seasonal access considerations — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const modestoCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Modesto metro',
       paragraphs: [
-        'Stanislaus County is the primary jurisdiction for Modesto, Turlock, Ceres, Riverbank, and Oakdale. San Joaquin County immediately north and Merced County south share regional mover networks — many Modesto relocations compare quotes across county lines when choosing between Riverbank, Manteca, and Merced-area addresses. Our Stanislaus County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Stanislaus County is the primary jurisdiction for Modesto, Turlock, Ceres, Riverbank, and Oakdale. San Joaquin County immediately north and Merced County south share regional mover networks — many Modesto relocations compare quotes across county lines when choosing between Riverbank, Manteca, and Merced-area addresses. Our Stanislaus County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from the Bay Area, Los Angeles, Sacramento, Texas, and Arizona into the Central Valley. Pair a reputable interstate linehaul carrier with a Stanislaus County local crew for final-mile shuttle service when your Ceres subdivision or agribusiness property requires it. Compare Modesto against Stockton for Delta and port-adjacent Bay Area spillover, Fresno for southern Central Valley healthcare and Clovis schools, and Sacramento for state-capital employment — all linked from /moving-to/california.',
       ],
     },
@@ -189,7 +189,7 @@ export const modestoCaContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Modesto move and the early-morning heat scheduling was confirmed in writing for our August delivery.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Texas-to-Modesto move and the early-morning heat scheduling was confirmed in writing for our August delivery.',
       name: 'Brian T.',
       detail: 'Moved from Dallas to Modesto · August 2026',
     },
@@ -239,7 +239,7 @@ export const modestoCaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

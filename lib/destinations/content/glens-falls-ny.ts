@@ -118,7 +118,7 @@ export const glensFallsNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Glens Falls corridor',
       paragraphs: [
-        'Warren County is the primary jurisdiction for Glens Falls (ZIP 12801), Queensbury, South Glens Falls, Lake George corridor communities, and the greater Adirondacks gateway Hudson River corridor. Our Warren County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle protocols, historic downtown deliveries, and Adirondacks gateway mountain-road staging.',
+        'Warren County is the primary jurisdiction for Glens Falls (ZIP 12801), Queensbury, South Glens Falls, Lake George corridor communities, and the greater Adirondacks gateway Hudson River corridor. Our Warren County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle protocols, historic downtown deliveries, and Adirondacks gateway mountain-road staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the I-87 Hudson River and Adirondacks gateway corridor. Pair a reputable interstate linehaul carrier with a Warren County local crew for final-mile shuttle service when your hillside property, historic downtown address, or rural driveway requires it. Households still weighing Upstate corridors should cross-link to our Elmira guide for Southern Tier affordability comparison, our Tonawanda guide for Buffalo-metro waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 12801.',
         'Glens Falls\' Charles R. Wood Theater, Hyde Collection, and Lake George outdoor recreation economy shape neighborhood demand across Warren County. Arts-oriented remote workers often target downtown Warren Street and walkable historic blocks. Outdoor enthusiasts cluster in Queensbury and Lake George corridor communities with Gore Mountain and trail access. Retirees frequently choose South Glens Falls and Glens Falls bungalow inventory for Hudson River proximity at manageable price points. Wherever you land in Warren County, equal cubic-footage quotes and written hillside and mountain-road accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const glensFallsNyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

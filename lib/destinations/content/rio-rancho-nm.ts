@@ -118,7 +118,7 @@ export const rioRanchoNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rio Rancho corridor',
       paragraphs: [
-        'Sandoval County is the primary jurisdiction for Rio Rancho city (ZIP 87144) and surrounding master-planned communities. Our Sandoval County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothill long carries, I-25 corridor shuttle deliveries, and cross-state corporate closing coordination from Texas and Arizona origins.',
+        'Sandoval County is the primary jurisdiction for Rio Rancho city (ZIP 87144) and surrounding master-planned communities. Our Sandoval County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothill long carries, I-25 corridor shuttle deliveries, and cross-state corporate closing coordination from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Rio Rancho Albuquerque corridor. Pair a reputable interstate linehaul carrier with a Sandoval County local crew for final-mile shuttle service when your property, graded driveway, or monsoon-season traffic window requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Santa Fe guide for world-renowned arts capital prestige, our Las Cruces guide for southern college-town affordability, our Farmington guide for Four Corners outdoor recreation, our Corrales guide for Rio Grande Bosque equestrian lifestyle, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87144.',
         'Master-planned community living, Sandoval County school reputation, and Intel corridor employment shape neighborhood preferences across Rio Rancho. Families often target Cabezon and Mariposa subdivisions for school access and established community character. Semiconductor and tech professionals gravitate toward Loma Colorado and Southern Boulevard blocks for Intel campus commute flexibility. Remote workers frequently choose Enchanted Hills inventory with Sandia foothill views and Albuquerque dining culture a short drive away. Wherever you land in Rio Rancho, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const rioRanchoNmContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

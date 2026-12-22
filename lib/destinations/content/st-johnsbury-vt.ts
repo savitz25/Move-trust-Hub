@@ -118,7 +118,7 @@ export const stJohnsburyVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the St. Johnsbury corridor',
       paragraphs: [
-        'Caledonia County is the primary jurisdiction for St. Johnsbury town (ZIP 05819), Lyndonville, Danville, and surrounding Northeast Kingdom communities. Our Caledonia County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, Main Street accessorial protocols, and Kingdom gateway staging.',
+        'Caledonia County is the primary jurisdiction for St. Johnsbury town (ZIP 05819), Lyndonville, Danville, and surrounding Northeast Kingdom communities. Our Caledonia County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, Main Street accessorial protocols, and Kingdom gateway staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the St. Johnsbury Kingdom corridor. Pair a reputable interstate linehaul carrier with a Caledonia County local crew for final-mile shuttle service when your hillside property, historic downtown home, or narrow Kingdom road requires it. Households still weighing Vermont corridors should cross-link to our Rutland guide for central mountain comparison, our Montpelier guide for capital-city living, our Burlington guide for Champlain Valley corridors, our Brattleboro guide for southern gateway access, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05819.',
         'Affordable Kingdom housing demand, education employment, and Massachusetts-New York scenic-lifestyle spillover shape neighborhood preferences across St. Johnsbury. Education-focused families often target the Academy area and Main Street corridors. Outdoor lifestyle buyers frequently choose Passumpsic River and hillside inventory. Value-conscious professionals gravitate toward established downtown and corridor properties. Wherever you land in St. Johnsbury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const stJohnsburyVtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

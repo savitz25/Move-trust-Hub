@@ -29,7 +29,7 @@ export const fortSmithArContent: CityHubContent = {
     'Fort Smith anchors western Arkansas as a border-city logistics and manufacturing hub — with historic downtown revival along Garrison Avenue, Chaffee Crossing redevelopment, and I-40 access to Tulsa, Dallas, and Little Rock — at housing costs well below Northwest Arkansas premiums. Texas, Oklahoma, Missouri, and Tennessee households relocate here for industrial employment, healthcare expansion, and a walkable riverfront core without Oklahoma City or Dallas metro price curves. Our independent directory lets you compare FMCSA-licensed interstate movers serving Sebastian County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fort Smith and the greater Sebastian County corridor remain one of the highest-intent inbound moving markets in western Arkansas for 2026. Whether you are relocating from Dallas, Oklahoma City, Tulsa, Kansas City, Memphis, or Nashville for logistics transfers, manufacturing hiring, healthcare expansion, or border-state affordability, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Fort Smith, Van Buren, Greenwood, Barling, Chaffee Crossing, and surrounding Sebastian County communities along the Arkansas River and I-40 western corridor. Interstate shipments into Fort Smith often involve historic downtown narrow-street access, Chaffee Crossing new-build shuttle requirements, Arkansas River bridge traffic windows, and summer peak-season demand on shared South Central carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -119,7 +119,7 @@ export const fortSmithArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Fort Smith metro',
       paragraphs: [
         'Sebastian County is the primary jurisdiction for Fort Smith, Barling, Greenwood, Hackett, and the Chaffee Crossing corridor, with Crawford County immediately north covering Van Buren and Alma along the I-40 western approach. Many Fort Smith commuters work across the Oklahoma line in the Tulsa metro spillover or along the I-49 corridor toward Northwest Arkansas, making dual-location planning common for households storing goods between closings on opposite sides of the Arkansas River.',
-        'Our Sebastian County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Oklahoma, Missouri, and Tennessee into western Arkansas on I-40 and US-71. Pair a reputable interstate linehaul carrier with a Sebastian County local crew for final-mile shuttle service when your Chaffee Crossing gated community or historic downtown block requires it. Compare Fort Smith against Conway for central Arkansas college-town growth, Rogers for Northwest Arkansas corporate corridors, and Jonesboro for northeast Arkansas university and healthcare employment — all linked from /moving-to/arkansas.',
+        'Our Sebastian County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Oklahoma, Missouri, and Tennessee into western Arkansas on I-40 and US-71. Pair a reputable interstate linehaul carrier with a Sebastian County local crew for final-mile shuttle service when your Chaffee Crossing gated community or historic downtown block requires it. Compare Fort Smith against Conway for central Arkansas college-town growth, Rogers for Northwest Arkansas corporate corridors, and Jonesboro for northeast Arkansas university and healthcare employment — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -183,7 +183,7 @@ export const fortSmithArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tulsa-to-Fort Smith move and the historic downtown long carry was handled smoothly on Garrison Avenue.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tulsa-to-Fort Smith move and the historic downtown long carry was handled smoothly on Garrison Avenue.',
       name: 'David R.',
       detail: 'Moved from Oklahoma to Downtown Fort Smith · Spring 2026',
     },
@@ -233,7 +233,7 @@ export const fortSmithArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

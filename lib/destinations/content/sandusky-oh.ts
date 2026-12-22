@@ -119,7 +119,7 @@ export const sanduskyOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Sandusky corridor',
       paragraphs: [
-        'Erie County is the primary jurisdiction for Sandusky city (ZIP 44870), Huron, Milan, Castalia, and the greater Lake Erie tourism corridor. Our Erie County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Sandusky waterfront shuttle deliveries, Perkins Township suburban accessorial protocols, and Cedar Point corridor seasonal scheduling.',
+        'Erie County is the primary jurisdiction for Sandusky city (ZIP 44870), Huron, Milan, Castalia, and the greater Lake Erie tourism corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Sandusky waterfront shuttle deliveries, Perkins Township suburban accessorial protocols, and Cedar Point corridor seasonal scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Sandusky US-6 corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your waterfront property, marina-district building, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Lorain guide for Lorain County lake-port comparison, our Hamilton guide for Butler County creative-river living, our Springfield guide for Clark County affordability, our Lima guide for Allen County budget positioning, our Pennsylvania Erie guide for cross-state Great Lakes comparison, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 44870.',
         'Cedar Point regional draw, Sandusky Bay maritime recreation, and Ohio Silicon Heartland tourism employment shape neighborhood preferences across Erie County. Hospitality and tourism professionals often target downtown and Perkins Township inventory for bay and park proximity. Families gravitate toward Perkins Township subdivisions with school access and Cedar Point corridor convenience. Bayfront buyers prioritize Huron and downtown waterfront corridors. Wherever you land in Sandusky, equal cubic-footage quotes and written seasonal accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -255,7 +255,7 @@ export const sanduskyOhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

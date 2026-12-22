@@ -118,7 +118,7 @@ export const alamogordoNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Alamogordo corridor',
       paragraphs: [
-        'Otero County is the primary jurisdiction for Alamogordo city (ZIP 88310) and Holloman corridor addresses. Our Otero County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military PCS deliveries, summer heat scheduling, and cross-state closing coordination from Texas and Arizona origins.',
+        'Otero County is the primary jurisdiction for Alamogordo city (ZIP 88310) and Holloman corridor addresses. Our Otero County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military PCS deliveries, summer heat scheduling, and cross-state closing coordination from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Alamogordo Southern New Mexico corridor. Pair a reputable interstate linehaul carrier with an Otero County local crew for final-mile shuttle service when your property, desert driveway, or heat-window constraint requires it. Households still weighing New Mexico corridors should cross-link to our Las Cruces guide for southern college-town affordability, our Rio Rancho guide for Intel corridor growth, our Albuquerque guide for major-metro employment diversity, our Ruidoso guide for mountain-resort retirement living, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 88310.',
         'Military-family living, White Sands desert recreation, and Sacramento Mountain access shape neighborhood preferences across Alamogordo. Active-duty households often target Holloman corridor subdivisions for base proximity and school access. Desert-lifestyle seekers gravitate toward La Luz and basin-edge parcels for acreage and mountain views. Retirees frequently choose downtown Alamogordo inventory with museum-district culture and Cloudcroft weekend escapes. Wherever you land in Otero County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const alamogordoNmContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

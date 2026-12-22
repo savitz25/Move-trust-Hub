@@ -5,7 +5,7 @@ import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 
 const TITLE = 'How to Choose a Reliable Interstate Moving Company in 2026';
 const DESCRIPTION =
-  'Learn how to pick a trustworthy long-distance mover. Use reputation scores, FMCSA data, written estimates, and our moving calculator to avoid scams and overpaying.';
+  'Learn how to research a long-distance mover. Use FMCSA records, attributed reviews, written estimates, and our moving calculator. Move Trust Hub does not score or rank movers.';
 
 export const metadata = buildResourceMetadata('/resources/how-to-choose', TITLE, DESCRIPTION);
 
@@ -14,7 +14,7 @@ export default function HowToChoose() {
     <>
     <ArticleSchema
       title="How to Choose a Reliable Interstate Moving Company in 2026"
-      description="Step-by-step guide using FMCSA data, reputation scores, and written estimates to find trustworthy long-distance movers."
+      description="Step-by-step guide using FMCSA records, attributed reviews, and written estimates. No proprietary score."
       path="/resources/how-to-choose"
     />
     <div className="container mx-auto px-4 py-10 max-w-3xl prose prose-neutral">
@@ -29,7 +29,7 @@ export default function HowToChoose() {
       <div className="not-prose bg-muted/50 border rounded-lg p-4 my-6">
         <p className="font-medium mb-2">Quick Win:</p>
         <p className="text-sm">
-          Use our <Link href="/moving-calculator" className="text-primary underline">Smart Move Estimator</Link> first to understand your volume and weight, then compare pre-vetted companies in our <Link href="/companies" className="text-primary underline">mover directory</Link>.
+          Use our <Link href="/moving-calculator" className="text-primary underline">Smart Move Estimator</Link> first to understand your volume and weight, then compare companies in our <Link href="/companies" className="text-primary underline">mover directory</Link>. Listings are not pre-ranked.
         </p>
       </div>
 
@@ -131,9 +131,9 @@ export default function HowToChoose() {
       </p>
       <ul>
         <li><Link href="/moving-calculator">Our moving calculator</Link> helps you estimate volume and weight accurately</li>
-        <li>Our <Link href="/companies">directory</Link> lets you filter by reputation score, price range, and services</li>
-        <li><Link href="/local-movers">Local mover guides by county</Link> help you find vetted companies for in-state and short-distance moves</li>
-        <li>Shortlist 2–3 pre-screened companies from our directory and request written estimates directly</li>
+        <li>Our <Link href="/companies">directory</Link> lets you filter by evidence such as services, BBB letter when confirmed, and price range. It does not rank by a TrustHub score</li>
+        <li><Link href="/local-movers">Local mover guides by county</Link> list companies with public records for in-state and short-distance research</li>
+        <li>Shortlist 2–3 companies from the directory and request written estimates directly</li>
       </ul>
 
       <h2>Final Checklist Before Booking</h2>

@@ -118,7 +118,7 @@ export const evansvilleInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Evansville corridor',
       paragraphs: [
-        'Vanderburgh County is the primary jurisdiction for Evansville city (ZIP 47708) and surrounding tri-state communities. Our Vanderburgh County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with riverfront shuttle deliveries, Newburgh suburban accessorial protocols, and cross-border closing coordination from Kentucky and Illinois origins.',
+        'Vanderburgh County is the primary jurisdiction for Evansville city (ZIP 47708) and surrounding tri-state communities. Our Vanderburgh County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with riverfront shuttle deliveries, Newburgh suburban accessorial protocols, and cross-border closing coordination from Kentucky and Illinois origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Kentucky, Illinois, Tennessee, and California into the Evansville tri-state corridor. Pair a reputable interstate linehaul carrier with a Vanderburgh County local crew for final-mile shuttle service when your riverfront property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Muncie guide for affordable East Central comparison, our Bloomington and Columbus IN guides for mid-tier markets, our Ohio statewide hub at /moving-to/ohio — especially our Cincinnati guide for Southwest Ohio river-city comparison — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 47708.',
         'Manufacturing hiring, healthcare network expansion, and Newburgh suburban growth shape neighborhood preferences across Evansville. Healthcare professionals often target Newburgh and north-side corridors for suburban school access. Riverfront buyers gravitate toward downtown and Ohio River inventory with walkable amenities. Value-focused households frequently choose West Side bungalows with renovation upside at the affordable tier. Wherever you land in Vanderburgh County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const evansvilleInContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

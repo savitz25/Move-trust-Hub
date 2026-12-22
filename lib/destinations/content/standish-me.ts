@@ -118,7 +118,7 @@ export const standishMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Standish corridor',
       paragraphs: [
-        'Cumberland County is the primary jurisdiction for Standish (ZIP 04084), Portland, Gorham, South Portland, and Falmouth. Our Cumberland County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakeside driveway deliveries, cul-de-sac shuttle accessorial protocols, and new-construction staging.',
+        'Cumberland County is the primary jurisdiction for Standish (ZIP 04084), Portland, Gorham, South Portland, and Falmouth. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakeside driveway deliveries, cul-de-sac shuttle accessorial protocols, and new-construction staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Greater Portland corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your lakeside property, cul-de-sac, or narrow access road requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Gorham guide for USM suburban corridors, our South Portland guide for waterfront commercial living, our Falmouth guide for affluent coastal schools, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04084.',
         'Sebago Lake recreation demand, Portland commuter growth, and Massachusetts-New Hampshire suburban spillover shape neighborhood preferences across Standish. Families often target Sebago Lake corridor and Richville for school-district value. Commuters frequently choose Route 25 corridors for Portland proximity. Recreation buyers gravitate toward lakeside waterfront inventory. Wherever you land in Standish, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -260,7 +260,7 @@ export const standishMeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

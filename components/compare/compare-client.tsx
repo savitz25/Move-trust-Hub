@@ -215,14 +215,6 @@ export function CompareClient({ allCompanies }: Props) {
 
   const fields: { label: string; get: (c: Company) => React.ReactNode }[] = [
     {
-      label: 'Reputation Score',
-      get: (c) => {
-        const v = Number(c.reputationScore);
-        if (!Number.isFinite(v) || v <= 0) return '—';
-        return <span className="font-semibold text-xl">{v}</span>;
-      },
-    },
-    {
       label: 'Customer Rating',
       get: (c) => {
         if (c.ratingProvenance?.withheldReason) {

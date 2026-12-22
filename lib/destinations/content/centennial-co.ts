@@ -117,7 +117,7 @@ export const centennialCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Centennial corridor',
       paragraphs: [
-        'Arapahoe County is the primary jurisdiction for Centennial (ZIP 80112), Willow Creek, Southglenn, and the Denver Tech Center employment corridor. Our Arapahoe County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA move-day coordination, finished-basement inventory surveys, and corporate closing-date alignment from California and Northeast origins.',
+        'Arapahoe County is the primary jurisdiction for Centennial (ZIP 80112), Willow Creek, Southglenn, and the Denver Tech Center employment corridor. Our Arapahoe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA move-day coordination, finished-basement inventory surveys, and corporate closing-date alignment from California and Northeast origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Illinois, and New York into the I-25 south-metro corridor. Pair a reputable interstate linehaul carrier with an Arapahoe County local crew for final-mile shuttle service when your Willow Creek cul-de-sac, Southglenn townhome cluster, or narrow side street requires it. Households still weighing Colorado corridors should cross-link to our Denver guide for urban alternatives, our Parker guide for Douglas County Mainstreet charm, our Castle Rock guide for newer master-planned inventory, and our Colorado statewide hub at /moving-to/colorado for side-by-side comparison before you commit to ZIP 80112.',
         'Professional-family relocation preferences shape delivery logistics across Centennial. Dual-income households often target Willow Creek and Southglenn for school access and established neighborhood character. DTC commuters gravitate toward inventory that minimizes I-25 drive time during peak tech-sector hiring windows. Remote workers frequently choose ranch homes with finished basements and dedicated office space over closer-in urban density. Wherever you land in Centennial, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -237,7 +237,7 @@ export const centennialCoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

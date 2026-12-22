@@ -28,7 +28,7 @@ export const tulsaOkContent: CityHubContent = {
     'Tulsa continues to attract Texas, California, Colorado, and Missouri households drawn to its Art Deco skyline, Gathering Place riverfront park, Cain\'s Ballroom music heritage, tree-lined green landscape, and growing reputation as a remote-work haven with affordable housing and a revitalized downtown. Our independent directory lets you compare FMCSA-licensed interstate movers serving Tulsa, Wagoner, and Creek counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Tulsa and the greater Tulsa metro rank among the most compelling affordable inbound destinations in the South Central corridor for 2026. Whether you are relocating from Dallas, Los Angeles, Denver, or St. Louis, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Tulsa, the Deco District, Brookside, Cherry Street, and surrounding Tulsa County communities, with corridor context for Broken Arrow and Jenks in Wagoner and Creek counties. Interstate shipments into Tulsa often involve historic-building access constraints, Arkansas River corridor logistics, tornado-season contingency planning, and I-44 scheduling between Oklahoma City and northwest Arkansas — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -192,7 +192,7 @@ export const tulsaOkContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Tulsa move and arrived within the quoted window.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Tulsa move and arrived within the quoted window.',
       name: 'Kevin R.',
       detail: 'Moved from San Diego to Brookside Tulsa · Spring 2026',
     },
@@ -242,7 +242,7 @@ export const tulsaOkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

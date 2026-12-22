@@ -118,7 +118,7 @@ export const desMoinesIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Des Moines corridor',
       paragraphs: [
-        'Polk County is the primary jurisdiction for Des Moines (ZIP 50309), West Des Moines, Ankeny, and surrounding metro communities. Our Polk County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown tower protocols, East Village street-access constraints, and Sherman Hill historic-district carries.',
+        'Polk County is the primary jurisdiction for Des Moines (ZIP 50309), West Des Moines, Ankeny, and surrounding metro communities. Our Polk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown tower protocols, East Village street-access constraints, and Sherman Hill historic-district carries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Downtown tower, East Village loft, or Sherman Hill Victorian requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Ankeny guide for nationally ranked school-suburb growth, our Waukee guide for Dallas County trail inventory, our Iowa City guide for university-town culture, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50309.',
         'Insurance-sector transfer volume, capital-city commuter demand, and Illinois spillover buying shape neighborhood preferences across Des Moines. Finance professionals often target Downtown and the Riverwalk for walkable tower living. Young professionals frequently choose the East Village for loft density and Farmers Market walkability. Families prioritizing neighborhood character gravitate toward Sherman Hill and Beaverdale inventory. Wherever you land in Des Moines, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const desMoinesIaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

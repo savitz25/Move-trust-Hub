@@ -118,7 +118,7 @@ export const amherstNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Amherst corridor',
       paragraphs: [
-        'Hillsborough County is the primary jurisdiction for Amherst town (ZIP 03031), Merrimack, Nashua, and Manchester-area communities. Our Hillsborough County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with village-center long carries, rural fringe shuttle accessorial protocols, and winter driveway staging.',
+        'Hillsborough County is the primary jurisdiction for Amherst town (ZIP 03031), Merrimack, Nashua, and Manchester-area communities. Our Hillsborough County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with village-center long carries, rural fringe shuttle accessorial protocols, and winter driveway staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Amherst and southern New Hampshire corridor. Pair a reputable interstate linehaul carrier with a Hillsborough County local crew for final-mile shuttle service when your colonial, cape, or narrow village street requires it. Households still weighing New Hampshire corridors should cross-link to our Merrimack guide for Nashua–Manchester corridor suburb comparison, our Dover guide for Seacoast riverside living, our Hanover guide for Dartmouth academic-town living, our Lebanon guide for Upper Valley healthcare comparison, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03031.',
         'Excellent school districts, no state income or sales tax, and Route 101 Boston corridor access shape neighborhood preferences across Amherst. Families with school-age children often target village center and Baboosic Lake corridors for academics and community character. Remote workers from California and Connecticut gravitate toward Mont Vernon fringe inventory with tax-advantaged carrying costs. Nashua and Manchester commuters frequently choose village-center colonials for Route 101 access with genuine town identity. Wherever you land in Amherst, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const amherstNhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

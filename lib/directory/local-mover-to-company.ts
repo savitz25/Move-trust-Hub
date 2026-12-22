@@ -43,7 +43,7 @@ export function localMoverToCompany(mover: LocalMover): Company {
     bbbAccredited: false,
     overallRating: mover.rating,
     reviewCount: mover.reviewCount,
-    reputationScore: Math.round(mover.rating * 20),
+    reputationScore: 0,
     yearsInBusiness: 0,
     avgPricePerMove: 0,
     priceRange: '$$',

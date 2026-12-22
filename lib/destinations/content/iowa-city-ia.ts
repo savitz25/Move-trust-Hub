@@ -118,7 +118,7 @@ export const iowaCityIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Iowa City corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Iowa City (ZIP 52240), Coralville, North Liberty, and surrounding university-corridor communities. Our Johnson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Northside historic-district carries, Goosetown narrow-street accessorials, and University of Iowa calendar scheduling.',
+        'Johnson County is the primary jurisdiction for Iowa City (ZIP 52240), Coralville, North Liberty, and surrounding university-corridor communities. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Northside historic-district carries, Goosetown narrow-street accessorials, and University of Iowa calendar scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Northside Victorian, Goosetown duplex, or Hickory Hill cul-de-sac requires it. Households still weighing Iowa destinations should cross-link to our Des Moines guide for capital-city insurance-sector comparison, our Ankeny guide for Polk County school-suburb growth, our West Des Moines guide for Jordan Creek corporate corridors, our Waukee guide for Dallas County trail inventory, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52240.',
         'University hiring volume, literary-community culture, and Illinois academic spillover shape neighborhood preferences across Iowa City. Faculty and staff often target Northside for walkable Victorian living near campus. Young professionals frequently choose Goosetown and downtown-adjacent corridors for duplex density and pedestrian-mall access. Families prioritizing schools gravitate toward Hickory Hill and Devonian corridor inventory. Wherever you land in Iowa City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const iowaCityIaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

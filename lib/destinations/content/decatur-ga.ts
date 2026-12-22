@@ -118,7 +118,7 @@ export const decaturGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Decatur corridor',
       paragraphs: [
-        'DeKalb County is the primary jurisdiction for Decatur city (ZIP 30030) and surrounding progressive Metro Atlanta neighborhoods. Our DeKalb County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Decatur shuttle deliveries, MARTA-adjacent walk-up protocols, and cross-state corporate closing coordination from New York and Florida origins.',
+        'DeKalb County is the primary jurisdiction for Decatur city (ZIP 30030) and surrounding progressive Metro Atlanta neighborhoods. Our DeKalb County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Decatur shuttle deliveries, MARTA-adjacent walk-up protocols, and cross-state corporate closing coordination from New York and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Florida, California, and the Carolinas into the Decatur DeKalb County corridor. Pair a reputable interstate linehaul carrier with a DeKalb County local crew for final-mile shuttle service when your downtown property, Oakhurst bungalow, or narrow street requires it. Households still weighing Georgia corridors should cross-link to our Atlanta guide for BeltLine capital-city comparison, our Johns Creek guide for #1-in-Georgia elite suburbs, our Alpharetta guide for Technology City living, our Roswell guide for Canton Street river-community character, our South Carolina hub for Carolinas comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30030.',
         'Progressive walkable character, MARTA connectivity, and tight-knit community reputation shape neighborhood preferences across Decatur. Families often target Winnona Park and College Heights for City Schools of Decatur access and established neighborhood character. Young professionals gravitate toward downtown Decatur and MARTA-adjacent corridors for restaurant walkability and car-optional commuting. Oakhurst buyers frequently choose bungalow inventory with community garden culture and downtown proximity. Wherever you land in Decatur, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const decaturGaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

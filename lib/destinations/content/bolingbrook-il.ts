@@ -118,7 +118,7 @@ export const bolingbrookIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bolingbrook corridor',
       paragraphs: [
-        'Will County is the primary jurisdiction for Bolingbrook city (ZIP 60440), Joliet, and Romeoville. Our Will County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with master-planned community shuttle deliveries, builder closing coordination, and cross-border relocation protocols from Indiana and Wisconsin origins.',
+        'Will County is the primary jurisdiction for Bolingbrook city (ZIP 60440), Joliet, and Romeoville. Our Will County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with master-planned community shuttle deliveries, builder closing coordination, and cross-border relocation protocols from Indiana and Wisconsin origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Bolingbrook Fox Valley Southwest corridor. Pair a reputable interstate linehaul carrier with a Will County local crew for final-mile shuttle service when your master-planned cul-de-sac, narrow driveway, or new-construction community requires it. Households still weighing Illinois corridors should cross-link to our Naperville guide for nationally ranked riverwalk comparison, our Buffalo Grove guide for #1 Illinois ranking, our Palatine guide for balanced green-space suburbs, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60440.',
         'Logistics-and-retail employment, master-planned community design, and I-55/I-355 expressway access shape neighborhood preferences across Bolingbrook. Families often target east and west subdivisions for newer construction and park programming. Professionals gravitate toward Promenade retail adjacency and I-55 corridor commute efficiency. Established-home buyers frequently choose Old Bolingbrook blocks with mature landscaping and logistics-sector proximity. Wherever you land in Bolingbrook, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -244,7 +244,7 @@ export const bolingbrookIlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

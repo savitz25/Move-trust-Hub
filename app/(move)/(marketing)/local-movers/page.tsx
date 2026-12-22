@@ -67,8 +67,9 @@ export default function LocalMoversHubPage() {
             Local Movers Near You
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl">
-            Compare top-rated local moving companies by county. Each guide includes
-            ratings, services, FMCSA licensing details, and links to full mover profiles.
+            Research local moving companies by county. Each guide lists companies with
+            public records, services, and FMCSA licensing details, plus links to full profiles.
+            The list is not a quality ranking.
             Use our{' '}
             <Link href="/moving-calculator" className="text-primary font-medium hover:underline">
               moving calculator
@@ -111,7 +112,7 @@ export default function LocalMoversHubPage() {
           </h2>
           <p className="text-sm text-muted-foreground mb-6">
             All 50 states covered — {totalCounties.toLocaleString()} county guides with
-            5–10 vetted local movers each (major metros up to 10).
+            listed local movers on each guide (major metros up to 10). Not a quality ranking.
           </p>
           <StateSelector states={statesForSelector} />
         </section>

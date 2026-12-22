@@ -118,7 +118,7 @@ export const newarkDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Newark corridor',
       paragraphs: [
-        'New Castle County is the primary jurisdiction for Newark (ZIP 19711), Wilmington, Hockessin, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Main Street apartment deliveries, Christiana townhome COI filings, and North Newark shuttle staging.',
+        'New Castle County is the primary jurisdiction for Newark (ZIP 19711), Wilmington, Hockessin, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Main Street apartment deliveries, Christiana townhome COI filings, and North Newark shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 corridor lanes from Pennsylvania, Maryland, New Jersey, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Main Street walk-up, Christiana gated community, or Pike Creek cul-de-sac requires it. Households still weighing northern Delaware destinations should cross-link to our Wilmington guide for banking-corridor urban comparison, our Hockessin guide for affluent estate inventory, our Middletown guide for master-planned family growth, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19711.',
         'University hiring cycles, Christiana retail employment, and Philadelphia commuter spillover shape neighborhood preferences across Newark. Faculty and young professionals often target Main Street and campus-adjacent apartments for walkability. Tenure-track families frequently choose North Newark colonials for school catchments and neighborhood stability. Buyers prioritizing newer construction and mall convenience gravitate toward Christiana and Pike Creek spillover inventory. Wherever you land in Newark, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const newarkDeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

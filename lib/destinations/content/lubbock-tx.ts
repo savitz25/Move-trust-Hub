@@ -116,7 +116,7 @@ export const lubbockTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Lubbock metro',
       paragraphs: [
-        'Lubbock County is the primary jurisdiction for downtown Lubbock, Tech Terrace, South Lubbock, Wolfforth, Shallowater, and the Hub City\'s full urban and suburban footprint. Hockley County to the west covers Levelland and prairie communities for households comparing Lubbock proper against more rural West Texas inventory. Our Lubbock County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university move-in protocols and prairie property deliveries.',
+        'Lubbock County is the primary jurisdiction for downtown Lubbock, Tech Terrace, South Lubbock, Wolfforth, Shallowater, and the Hub City\'s full urban and suburban footprint. Hockley County to the west covers Levelland and prairie communities for households comparing Lubbock proper against more rural West Texas inventory. Our Lubbock County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university move-in protocols and prairie property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Oklahoma, New Mexico, and Texas into West Texas. Pair a reputable interstate linehaul carrier with a Lubbock County local crew for final-mile shuttle service when your Tech Terrace street, new-build cul-de-sac, or Hockley County ranch requires it. Cross-link to our Midland–Odessa and El Paso guides if you are still deciding between West Texas energy corridors and Lubbock\'s university anchor.',
       ],
     },
@@ -240,7 +240,7 @@ export const lubbockTxContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -97,9 +97,7 @@ export function MoverCard({
                     </span>
                   </span>
                 )}
-                {summary && summary.reputationScore > 0 && (
-                  <span className="tabular-nums font-medium">{summary.reputationScore} rep</span>
-                )}
+
               </div>
               {summary && summary.overallRating > 0 && (
                 <div className="mt-1.5">

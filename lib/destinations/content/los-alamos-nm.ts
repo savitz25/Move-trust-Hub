@@ -118,7 +118,7 @@ export const losAlamosNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Los Alamos corridor',
       paragraphs: [
-        'Los Alamos County is the primary jurisdiction for Los Alamos city (ZIP 87544) and White Rock. Our Los Alamos County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mesa driveway grades, canyon long carries, and cross-state corporate closing coordination from Texas and Colorado origins.',
+        'Los Alamos County is the primary jurisdiction for Los Alamos city (ZIP 87544) and White Rock. Our Los Alamos County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mesa driveway grades, canyon long carries, and cross-state corporate closing coordination from Texas and Colorado origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Los Alamos Northern New Mexico corridor. Pair a reputable interstate linehaul carrier with a Los Alamos County local crew for final-mile shuttle service when your property, canyon driveway, or winter-road window requires it. Households still weighing New Mexico corridors should cross-link to our Santa Fe guide for arts-capital prestige, our Taos guide for artistic mountain-town character, our Rio Rancho guide for Intel corridor affordability, our Albuquerque guide for major-metro employment diversity, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87544.',
         'High-income mesa living, LANL employment stability, and Jemez Mountain recreation shape neighborhood preferences across Los Alamos. Research families often target downtown Los Alamos subdivisions for school access and laboratory-corridor commute flexibility. Outdoor enthusiasts gravitate toward White Rock and canyon-adjacent blocks for Rio Grande gorge access. Remote workers frequently choose Pajarito Plateau inventory with Bandelier trailheads and Santa Fe cultural outings a short drive away. Wherever you land in Los Alamos County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const losAlamosNmContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

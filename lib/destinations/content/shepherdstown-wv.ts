@@ -118,7 +118,7 @@ export const shepherdstownWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Shepherdstown corridor',
       paragraphs: [
-        'Jefferson County is the primary jurisdiction for Shepherdstown (ZIP 25443), with Charles Town, Ranson, and Harpers Ferry forming the broader Eastern Panhandle corridor. Our Jefferson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown deliveries, university-area housing, and Shenandoah Valley shuttle staging.',
+        'Jefferson County is the primary jurisdiction for Shepherdstown (ZIP 25443), with Charles Town, Ranson, and Harpers Ferry forming the broader Eastern Panhandle corridor. Our Jefferson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown deliveries, university-area housing, and Shenandoah Valley shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Maryland, Virginia, Pennsylvania, and New York into the Eastern Panhandle corridor. Pair a reputable interstate linehaul carrier with a Jefferson County local crew for final-mile shuttle service when your historic downtown property, university-adjacent home, or rural acreage requires it. Households still weighing Panhandle corridors should cross-link to our Martinsburg guide for Berkeley County suburban comparison, our Charles Town & Ranson guide for new-construction alternatives, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25443.',
         'Shepherd University\'s academic calendar, Shepherdstown\'s festival-and-arts economy, and the town\'s Potomac River recreation corridor shape neighborhood demand across Jefferson County. Faculty and staff often target walkable downtown and campus-adjacent properties. Remote workers cluster in historic homes with fiber-ready infrastructure. Lifestyle buyers gravitate toward river-adjacent and vineyard-estate properties with downtown walkability. Wherever you land near Shepherdstown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const shepherdstownWvContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

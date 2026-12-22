@@ -124,7 +124,7 @@ export const wasillaAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Wasilla corridor',
       paragraphs: [
-        'Matanuska-Susitna Borough is the primary jurisdiction for Wasilla city (ZIP 99654) and Palmer. Our Mat-Su Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with acreage shuttle deliveries, gravel-driveway accessorial protocols, and cross-state corporate closing coordination from Washington and California origins.',
+        'Matanuska-Susitna Borough is the primary jurisdiction for Wasilla city (ZIP 99654) and Palmer. Our Mat-Su Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with acreage shuttle deliveries, gravel-driveway accessorial protocols, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Mat-Su Valley Road System corridor. Pair a reputable interstate linehaul carrier with a Mat-Su Borough local crew for final-mile shuttle service when your acreage property, gravel driveway, or new-build access road requires it. Households still weighing Alaska corridors should cross-link to our Anchorage guide for urban hub comparison, our Palmer guide for agricultural heritage, our Fairbanks guide for Interior university culture, our Juneau guide for state-capital employment, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99654.',
         'Family-focused living, acreage affordability, and Anchorage employment reach shape neighborhood preferences across Wasilla. Families often target Meadow Lakes and Parks Highway subdivisions for land access and school community culture. Remote workers gravitate toward acreage parcels with shop space and mountain views. Anchorage commuters frequently choose Wasilla over Anchorage proper for housing value while keeping medical and defense employment within daily reach. Wherever you land in Wasilla, equal cubic-footage quotes and written gravel-driveway access disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const wasillaAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

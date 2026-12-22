@@ -118,7 +118,7 @@ export const columbusInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Columbus IN corridor',
       paragraphs: [
-        'Bartholomew County is the primary jurisdiction for Columbus IN city (ZIP 47201), Hope, and Edinburgh. Our Bartholomew County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with architectural-district shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Illinois and Ohio origins.',
+        'Bartholomew County is the primary jurisdiction for Columbus IN city (ZIP 47201), Hope, and Edinburgh. Our Bartholomew County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with architectural-district shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Illinois and Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Ohio, Kentucky, and California into the Columbus IN corridor. Pair a reputable interstate linehaul carrier with a Bartholomew County local crew for final-mile shuttle service when your downtown property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Fort Wayne guide for second-city riverfront comparison, our Bloomington guide for university-town living, our Muncie and Evansville guides for affordable-tier markets, our Ohio statewide hub at /moving-to/ohio — especially our Columbus OH guide if you are comparing the two similarly named cities — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 47201.',
         'Cummins headquarters hiring, advanced manufacturing stability, and nationally recognized schools shape neighborhood preferences across Columbus IN. Families often target Taylorsville and established suburban blocks for school reputation. Architecture enthusiasts gravitate toward downtown walkable inventory near civic landmarks. Corporate transferees frequently choose subdivisions with practical Cummins campus commutes. Wherever you land in Bartholomew County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const columbusInContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

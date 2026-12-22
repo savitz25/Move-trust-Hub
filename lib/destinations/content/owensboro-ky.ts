@@ -118,7 +118,7 @@ export const owensboroKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Owensboro corridor',
       paragraphs: [
-        'Daviess County is the primary jurisdiction for Owensboro (ZIP 42301) and surrounding western Kentucky Ohio River communities. Our Daviess County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Smothers Park riverfront condo protocols, downtown Owensboro historic street shuttle staging, and Wesleyan Heights cul-de-sac long carries.',
+        'Daviess County is the primary jurisdiction for Owensboro (ZIP 42301) and surrounding western Kentucky Ohio River communities. Our Daviess County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Smothers Park riverfront condo protocols, downtown Owensboro historic street shuttle staging, and Wesleyan Heights cul-de-sac long carries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Daviess County. Pair a reputable interstate linehaul carrier with a Daviess County local crew for final-mile shuttle service when your Smothers Park riverfront condo, downtown Owensboro historic street, or Wesleyan Heights cul-de-sac requires it. Households still weighing Kentucky destinations should cross-link to our Elizabethtown guide for I-65 EV battery corridor comparison, our Bowling Green guide for WKU and Corvette plant alternatives, our Paducah guide for UNESCO Creative City arts culture, our Evansville guide for tri-state Ohio River benchmarking, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 42301.',
         'Healthcare hiring, Ohio River lifestyle demand, and Indiana tri-state spillover shape neighborhood preferences across Owensboro. Clinical and manufacturing professionals often target Wesleyan Heights and established Daviess County subdivisions for employment proximity and family inventory. Indiana and Illinois spillover buyers frequently choose Smothers Park riverfront and downtown Owensboro bungalows for walkable character at lower per-square-foot costs than Evansville suburbs. Families prioritizing suburban tree canopy gravitate toward Wesleyan Heights while preserving Smothers Park trail connectivity. Wherever you land in Owensboro, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const owensboroKyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

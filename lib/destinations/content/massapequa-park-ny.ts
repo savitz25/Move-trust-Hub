@@ -118,7 +118,7 @@ export const massapequaParkNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Massapequa Park corridor',
       paragraphs: [
-        'Nassau County is the primary jurisdiction for Massapequa Park (ZIP 11762), Hicksville, and the greater South Shore LIRR corridor. Our Nassau County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with parkway shuttle staging, LIRR-corridor parking protocols, and South Shore final-mile deliveries.',
+        'Nassau County is the primary jurisdiction for Massapequa Park (ZIP 11762), Hicksville, and the greater South Shore LIRR corridor. Our Nassau County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with parkway shuttle staging, LIRR-corridor parking protocols, and South Shore final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Long Island NYC-metro corridor. Pair a reputable interstate linehaul carrier with a Nassau County local crew for final-mile shuttle service when your village street, parkway routing, or tight residential block requires it. Households still weighing Long Island corridors should cross-link to our Hicksville guide for transit-hub alternatives, our Lindenhurst guide for maritime village comparison, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 11762.',
         'Massapequa Park\'s school district reputation, LIRR Penn Station express access, and Nassau County\'s position as a premier South Shore residential market shape neighborhood demand across the county. Finance and healthcare professionals often target village-center and North Massapequa inventory. School-focused families cluster near Massapequa Preserve and top-rated elementary corridors. Remote workers from Florida and California frequently choose expanded ranches with home-office space. Wherever you land in Nassau County, equal cubic-footage quotes and written shuttle and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const massapequaParkNyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

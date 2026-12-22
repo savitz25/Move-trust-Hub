@@ -119,7 +119,7 @@ export const ridgelandMsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ridgeland corridor',
       paragraphs: [
-        'Madison County is the primary jurisdiction for Ridgeland city (ZIP 39157), Madison, Canton, and surrounding Jackson Metro north-side communities. Our Madison County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with gated-community shuttle deliveries, luxury townhome accessorial protocols, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
+        'Madison County is the primary jurisdiction for Ridgeland city (ZIP 39157), Madison, Canton, and surrounding Jackson Metro north-side communities. Our Madison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with gated-community shuttle deliveries, luxury townhome accessorial protocols, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Louisiana, Alabama, Tennessee, Texas, and Florida into the Ridgeland Jackson Metro corridor. Pair a reputable interstate linehaul carrier with a Madison County local crew for final-mile shuttle service when your gated estate, luxury townhome, or narrow Reservoir road requires it. Households still weighing Mississippi corridors should cross-link to our Madison guide for A+ school bedroom-community comparison, our Flowood guide for healthcare-commercial suburb context, our Brandon guide for lakeside family community value, our Jackson guide for state-capital employment density, and our Mississippi statewide hub at /moving-to/mississippi for side-by-side comparison before you commit to ZIP 39157.',
         'Upscale reservoir living, premier shopping access, and Madison County prestige shape neighborhood preferences across Ridgeland. Corporate professionals often target Highland Colony Parkway and Trace Station for Jackson commute flexibility and retail density. Families gravitate toward Colony Park and Reservoir estates for Madison County school access and gated-community security. Outdoor enthusiasts frequently choose Natchez Trace-adjacent inventory for parkway recreation with upscale suburban amenities. Wherever you land in Ridgeland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const ridgelandMsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

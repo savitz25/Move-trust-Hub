@@ -119,7 +119,7 @@ export const cummingGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cumming corridor',
       paragraphs: [
-        'Forsyth County is the primary jurisdiction for Cumming city (ZIP 30040), south Forsyth spillover, and Lake Lanier shoreline communities. Our Forsyth County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront driveway shuttle deliveries, new-construction cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Florida and California origins.',
+        'Forsyth County is the primary jurisdiction for Cumming city (ZIP 30040), south Forsyth spillover, and Lake Lanier shoreline communities. Our Forsyth County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront driveway shuttle deliveries, new-construction cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Florida and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, California, New York, and Texas into the Cumming Metro Atlanta corridor. Pair a reputable interstate linehaul carrier with a Forsyth County local crew for final-mile shuttle service when your lakefront property, steep driveway, or new-construction cul-de-sac requires it. Households still weighing Georgia corridors should cross-link to our Alpharetta guide for Technology City comparison, our Johns Creek guide for North Fulton elite schools, our Smyrna guide for Braves-corridor convenience, our Atlanta guide for capital-city BeltLine living, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30040.',
         'Lake Lanier lifestyle, low-tax appeal, and exurban acreage inventory shape neighborhood preferences across Cumming. Families often target south Forsyth subdivisions for school access and GA-400 employment reach. Outdoor enthusiasts gravitate toward Lake Lanier shoreline neighborhoods for boating and recreation. Value-focused buyers frequently choose Bethelview and McFarland Parkway new construction for modern inventory at lower per-square-foot costs than North Fulton peers. Wherever you land in Cumming, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const cummingGaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

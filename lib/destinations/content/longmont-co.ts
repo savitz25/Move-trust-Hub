@@ -117,7 +117,7 @@ export const longmontCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Longmont corridor',
       paragraphs: [
-        'Boulder County is the primary jurisdiction for Longmont (ZIP 80501), historic downtown, St Vrain Greenway neighborhoods, and western Longmont inventory with Boulder commute access. Weld County covers eastern Longmont spillover and I-25-adjacent subdivisions. Our Boulder County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown shuttle coordination, Weld County HOA move-day protocols, and remote-worker closing-date alignment from California origins.',
+        'Boulder County is the primary jurisdiction for Longmont (ZIP 80501), historic downtown, St Vrain Greenway neighborhoods, and western Longmont inventory with Boulder commute access. Weld County covers eastern Longmont spillover and I-25-adjacent subdivisions. Our Boulder County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown shuttle coordination, Weld County HOA move-day protocols, and remote-worker closing-date alignment from California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Washington, and Illinois into the northern Front Range. Pair a reputable interstate linehaul carrier with a Boulder or Weld County local crew for final-mile shuttle service when your historic downtown block, Greenway corridor property, or Weld County cul-de-sac requires it. Households still weighing Colorado corridors should cross-link to our Boulder guide for Flatirons premium comparison, our Fort Collins guide for CSU college-town alternatives, our Broomfield guide for Denver-adjacent options, and our Colorado statewide hub at /moving-to/colorado for side-by-side comparison before you commit to ZIP 80501.',
         'Fiber-forward and brewery-district relocation preferences shape delivery logistics across Longmont. Remote workers often target NextLight-served neighborhoods with dedicated office space requirements that inflate cubic footage surveys. Young professionals gravitate toward historic downtown and brewery-corridor walkability. Families explore St Vrain Greenway inventory for schools and trail access. Budget-conscious households cross into Weld County for newer subdivisions with different HOA rules. Wherever you land in Longmont, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -237,7 +237,7 @@ export const longmontCoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

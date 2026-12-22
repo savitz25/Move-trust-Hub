@@ -29,7 +29,7 @@ export const jonesboroArContent: CityHubContent = {
     'Jonesboro anchors northeast Arkansas as a regional hub — with Arkansas State University, NEA Baptist and St. Bernards healthcare expansion, agriculture-adjacent employment, and spillover affordability from Memphis and Missouri corridors — without Nashville or Dallas metro price curves. Texas, Tennessee, Missouri, and Oklahoma households relocate here for university-town culture, medical careers, and family-friendly suburban growth in Brookland, Valley View, and west Jonesboro. Our independent directory lets you compare FMCSA-licensed interstate movers serving Craighead County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Jonesboro and the greater Craighead County corridor remain one of the highest-intent inbound moving markets in northeast Arkansas for 2026. Whether you are relocating from Memphis, Dallas, Nashville, Kansas City, Tulsa, or Little Rock for healthcare hiring, Arkansas State University transfers, agriculture and food-processing employment, or remote-work affordability, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Jonesboro, Brookland, Valley View, Bono, Lake City, and surrounding Craighead County communities along the I-555 and US-63 northeast Arkansas corridor. Interstate shipments into Jonesboro often involve ASU student lease turnover peaks, new-build subdivision shuttle requirements, fewer direct carrier lanes than Dallas or Memphis routes, and summer peak-season demand on regional consolidation hubs — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -119,7 +119,7 @@ export const jonesboroArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Jonesboro metro',
       paragraphs: [
         'Craighead County is the primary jurisdiction for Jonesboro, Brookland, Bono, Valley View, Lake City, and Bay deliveries, with Greene County immediately northeast covering Paragould — a secondary employment center that shares carrier lanes and local mover directories with Jonesboro. Many Jonesboro commuters work in healthcare, education, or agriculture across county lines and should confirm whether their carrier prices final delivery in Craighead or Greene County. Cross-county crews from Memphis and Little Rock providers frequently serve northeast Arkansas markets where dedicated local inventory is thinner than Northwest Arkansas.',
-        'Our Craighead County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and Oklahoma into northeast Arkansas via I-55, US-63, and I-40 connectors. Pair a reputable interstate linehaul carrier with a Craighead County local crew for final-mile shuttle service when your Brookland gated community or ASU-area apartment complex requires it. Compare Jonesboro against Conway for central Arkansas college-town growth, Fort Smith for western border logistics employment, and Rogers for Northwest Arkansas corporate corridors — all linked from /moving-to/arkansas.',
+        'Our Craighead County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and Oklahoma into northeast Arkansas via I-55, US-63, and I-40 connectors. Pair a reputable interstate linehaul carrier with a Craighead County local crew for final-mile shuttle service when your Brookland gated community or ASU-area apartment complex requires it. Compare Jonesboro against Conway for central Arkansas college-town growth, Fort Smith for western border logistics employment, and Rogers for Northwest Arkansas corporate corridors — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -183,7 +183,7 @@ export const jonesboroArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Memphis-to-Jonesboro move and delivered before my NEA Baptist start date.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Memphis-to-Jonesboro move and delivered before my NEA Baptist start date.',
       name: 'Christina L.',
       detail: 'Moved from Tennessee to Jonesboro · August 2026',
     },
@@ -233,7 +233,7 @@ export const jonesboroArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const danburyCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Danbury corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Danbury city (ZIP 06810), Stamford, Norwalk, Greenwich, and western Connecticut communities including Bethel and New Fairfield. Our Fairfield County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Candlewood Lake waterfront deliveries, hillside driveway long carries, and downtown Danbury loft protocols.',
+        'Fairfield County is the primary jurisdiction for Danbury city (ZIP 06810), Stamford, Norwalk, Greenwich, and western Connecticut communities including Bethel and New Fairfield. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Candlewood Lake waterfront deliveries, hillside driveway long carries, and downtown Danbury loft protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the western Fairfield County I-84 corridor. Pair a reputable interstate linehaul carrier with a Fairfield County local crew for final-mile long-carry service when your Candlewood Lake waterfront property, Fairfield Hills driveway, or downtown loft requires it. Households still weighing Connecticut corridors should cross-link to our Stamford guide for Harbor Point corporate comparison, our Norwalk guide for affordable coastal Gold Coast living, our Glastonbury guide for Hartford Valley family suburbs, our West Hartford guide for Blue Back Square walkability, our New York statewide hub, our New Jersey statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06810.',
         'Candlewood Lake recreation demand, I-84 corridor employment, and New York border hybrid-commuter volume shape neighborhood preferences across Danbury. Lake-focused buyers often target Candlewood Lake waterfront inventory. Hybrid commuters gravitate toward King Street corridors with Brewster Metro-North access. Value seekers frequently choose downtown Danbury lofts and Bethel spillover villages. Wherever you land in Danbury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -248,7 +248,7 @@ export const danburyCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const cumberlandRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cumberland corridor',
       paragraphs: [
-        'Providence County is the primary jurisdiction for Cumberland town (ZIP 02864), Lincoln, Providence, and Cranston. Our Providence County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Valley Falls village deliveries, Cumberland Hill hillside accessorial protocols, and I-295 corridor staging.',
+        'Providence County is the primary jurisdiction for Cumberland town (ZIP 02864), Lincoln, Providence, and Cranston. Our Providence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Valley Falls village deliveries, Cumberland Hill hillside accessorial protocols, and I-295 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Cumberland Providence County corridor. Pair a reputable interstate linehaul carrier with a Providence County local crew for final-mile shuttle service when your village property, hillside driveway, or narrow border-suburb street requires it. Households still weighing Rhode Island corridors should cross-link to our Lincoln guide for peaceful historic value, our Providence guide for cultural capital access, our Cranston guide for Providence-border bustle, our Warwick guide for airport-corridor practicality, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02864.',
         'Massachusetts-border commuter demand, Blackstone Valley revitalization, and New York-New Jersey value inbound demand shape neighborhood preferences across Cumberland. Worcester and Attleboro commuters often target Ashton and Cumberland Hill for Route 146 access. Families frequently choose Diamond Hill corridors for park proximity. Heritage-focused buyers gravitate toward Valley Falls village inventory. Wherever you land in Cumberland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const cumberlandRiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

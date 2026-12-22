@@ -115,7 +115,7 @@ export const scottsdaleAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Scottsdale corridor',
       paragraphs: [
-        'Scottsdale sits entirely within Maricopa County, sharing mover directories and interstate lane access with Phoenix, Tempe, Mesa, and the broader Valley of the Sun. Our Maricopa County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides — many specialize in gated-community and white-glove deliveries that generic carriers mishandle.',
+        'Scottsdale sits entirely within Maricopa County, sharing mover directories and interstate lane access with Phoenix, Tempe, Mesa, and the broader Valley of the Sun. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many specialize in gated-community and white-glove deliveries that generic carriers mishandle.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Scottsdale against Phoenix for urban downtown logistics, Tempe for ASU campus-area moves, and Gilbert or Chandler for East Valley family suburban demand — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew experienced in Scottsdale HOA protocols when your gated community, custom estate, or Old Town high-rise requires final-mile coordination.',
       ],
     },
@@ -186,7 +186,7 @@ export const scottsdaleAzContent: CityHubContent = {
     },
     {
       quote:
-        'Moving art and high-value furnishings to Old Town Scottsdale meant we needed a carrier with proper valuation options. The reputation scores on Move Trust Hub helped us find one with white-glove experience and a Satisfactory FMCSA rating.',
+        'Moving art and high-value furnishings to Old Town Scottsdale meant we needed a carrier with proper valuation options. The FMCSA records on Move Trust Hub helped us find one with white-glove experience and a Satisfactory FMCSA rating.',
       name: 'Catherine W.',
       detail: 'Moved from Chicago to Old Town Scottsdale · November 2025',
     },
@@ -236,7 +236,7 @@ export const scottsdaleAzContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

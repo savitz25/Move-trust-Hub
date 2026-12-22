@@ -28,7 +28,7 @@ export const hooverAlContent: CityHubContent = {
     'Hoover anchors the Birmingham metro\'s most sought-after suburban corridor — a master-planned community with Riverchase Galleria retail and dining, nationally ranked safety, among Alabama\'s highest household incomes, and top-rated Hoover City Schools that draw Georgia, Florida, Texas, Tennessee, and California families seeking upscale living without downtown Birmingham constraints. Ross Bridge, Greystone, and Bluff Park neighborhoods combine HOA-managed amenities with hilly Jefferson and Shelby county lots where delivery logistics differ from flat inland subdivisions. Our independent directory lets you compare FMCSA-licensed interstate movers serving Hoover and the greater Birmingham metro. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Hoover and its Birmingham-metro suburbs rank among the most stable affluent inbound moving destinations in Central Alabama for 2026. Whether you are relocating on a UAB Health, Regions Bank, or Shipt corporate transfer from Atlanta, Dallas, Nashville, Tampa, or Southern California, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Hoover, Riverchase, Greystone, Ross Bridge, Bluff Park, and surrounding Jefferson and Shelby County communities, with corridor context for Vestavia Hills and Homewood deliveries on shared I-65 and I-459 lanes. Interstate shipments into Hoover often involve hillside driveway access, HOA move-in certificate requirements, summer humidity loading windows, and peak-season demand on I-20/I-59 cross-country lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const hooverAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hoover metro',
       paragraphs: [
-        'Jefferson County is the primary jurisdiction for Hoover, Vestavia Hills, Homewood, and portions of the core Birmingham metro. Shelby County, immediately south, covers Greystone, Chelsea spillover, and portions of the Ross Bridge corridor — many Hoover commuters and corporate transferees compare quotes across both counties when choosing a final address. Our Jefferson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Jefferson County is the primary jurisdiction for Hoover, Vestavia Hills, Homewood, and portions of the core Birmingham metro. Shelby County, immediately south, covers Greystone, Chelsea spillover, and portions of the Ross Bridge corridor — many Hoover commuters and corporate transferees compare quotes across both counties when choosing a final address. Our Jefferson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Georgia, Florida, Texas, Tennessee, and California into the Birmingham metro on I-20, I-59, and I-65. Pair a reputable interstate linehaul carrier with a Jefferson or Shelby County local crew for final-mile shuttle service when your Greystone hillside property or Ross Bridge gated community requires it. Compare Hoover against Huntsville for aerospace corridor jobs, Madison for Rocket City family suburbs, and Auburn & Opelika for university-manufacturing lifestyle — all linked from /moving-to/alabama.',
       ],
     },
@@ -182,7 +182,7 @@ export const hooverAlContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Hoover move and the Ross Bridge golf-community gate coordination went exactly as the written estimate described.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Hoover move and the Ross Bridge golf-community gate coordination went exactly as the written estimate described.',
       name: 'Kevin M.',
       detail: 'Moved from San Diego to Ross Bridge · May 2026',
     },
@@ -232,7 +232,7 @@ export const hooverAlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

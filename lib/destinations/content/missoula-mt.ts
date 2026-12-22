@@ -118,7 +118,7 @@ export const missoulaMtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Missoula corridor',
       paragraphs: [
-        'Missoula County is the primary jurisdiction for Missoula (ZIP 59801), Rattlesnake, South Hills, University District, Hip Strip adjacency, and surrounding Clark Fork corridor communities. Our Missoula County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Rattlesnake canyon shuttle deliveries, University District walk-up protocols, and South Hills hillside accessorial requirements.',
+        'Missoula County is the primary jurisdiction for Missoula (ZIP 59801), Rattlesnake, South Hills, University District, Hip Strip adjacency, and surrounding Clark Fork corridor communities. Our Missoula County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Rattlesnake canyon shuttle deliveries, University District walk-up protocols, and South Hills hillside accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, Idaho, California, and Colorado into the Missoula Clark Fork corridor. Pair a reputable interstate linehaul carrier with a Missoula County local crew for final-mile shuttle service when your Rattlesnake canyon home, University District walk-up, or South Hills cul-de-sac requires it. Households still weighing Montana destinations should cross-link to our Bozeman guide for Gallatin tech-and-outdoor comparison, our Billings guide for eastern Montana economic powerhouse inventory, our Hamilton guide for Bitterroot ranch-country sanctuary, our Kalispell guide for Glacier gateway living, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59801.',
         'UM employment density, healthcare hiring, and Pacific Northwest affordable-housing spillover shape neighborhood preferences across Missoula. University professionals often target University District and Hip Strip adjacency for walk-to-campus proximity and downtown festival culture. Families prioritizing trail access gravitate toward Rattlesnake while preserving Missoula County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose South Hills corridor ranches for suburban inventory at lower carrying costs than coastal metros. Wherever you land in Missoula, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const missoulaMtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

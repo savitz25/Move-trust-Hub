@@ -118,7 +118,7 @@ export const leawoodKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Leawood corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Leawood (ZIP 66206), Overland Park, Olathe, Lenexa, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hallbrook estate protocols, Town Center Plaza tower deliveries, and Mission Farms HOA coordination.',
+        'Johnson County is the primary jurisdiction for Leawood (ZIP 66206), Overland Park, Olathe, Lenexa, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hallbrook estate protocols, Town Center Plaza tower deliveries, and Mission Farms HOA coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Hallbrook estate, Town Center Plaza high-rise, or State Line corridor property requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Corporate Woods and Blue Valley comparison, our Olathe guide for Olathe USD 233 family inventory, our Lenexa guide for City Center walkability, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66206.',
         'Executive transfer volume, estate closing demand, and State Line corridor prestige shape neighborhood preferences across Leawood. Finance and legal professionals often target Hallbrook and the State Line corridor for estate living with Prairie Village adjacency. Young executives frequently choose Mission Farms and Town Center Plaza for walkable town-center energy. Established families gravitate toward Leawood Gardens for mature neighborhood character with premium school access. Wherever you land in Leawood, equal cubic-footage quotes, specialty-item disclosure, and written accessorial line items remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const leawoodKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

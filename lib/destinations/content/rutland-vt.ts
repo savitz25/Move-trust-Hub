@@ -118,7 +118,7 @@ export const rutlandVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Rutland corridor',
       paragraphs: [
-        'Rutland County is the primary jurisdiction for Rutland city (ZIP 05701), Killington, Mendon, and surrounding central Vermont communities. Our Rutland County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown shuttle deliveries, mountain-corridor accessorial protocols, and foothill staging.',
+        'Rutland County is the primary jurisdiction for Rutland city (ZIP 05701), Killington, Mendon, and surrounding central Vermont communities. Our Rutland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown shuttle deliveries, mountain-corridor accessorial protocols, and foothill staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Rutland central Vermont corridor. Pair a reputable interstate linehaul carrier with a Rutland County local crew for final-mile shuttle service when your mountain-corridor property, downtown walk-up, or narrow foothill road requires it. Households still weighing Vermont corridors should cross-link to our Montpelier guide for capital-city comparison, our Middlebury guide for college-town charm, our St. Johnsbury guide for Northeast Kingdom gateway living, our Brattleboro guide for southern gateway corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05701.',
         'Affordable housing demand, healthcare hiring, and Massachusetts-New York mountain-lifestyle spillover shape neighborhood preferences across Rutland. Recreation-focused buyers often target Killington corridor and Mendon foothill inventory. Healthcare professionals frequently choose downtown Rutland and North Main Street corridors. Value-conscious families gravitate toward established residential streets with good school access. Wherever you land in Rutland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const rutlandVtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

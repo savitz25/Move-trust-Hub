@@ -116,7 +116,7 @@ export const mooresvilleNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage on Lake Norman',
       paragraphs: [
-        'Iredell County is the primary jurisdiction for Mooresville, Lake Norman\'s eastern and central shores, and the region\'s highest-volume lakefront delivery corridor. Mecklenburg County spillover to the south covers Davidson and the Lake Norman southern shore for households comparing Charlotte metro lakefront against Iredell County inventory. Our Iredell County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with peninsula shuttle protocols and waterfront driveway constraints.',
+        'Iredell County is the primary jurisdiction for Mooresville, Lake Norman\'s eastern and central shores, and the region\'s highest-volume lakefront delivery corridor. Mecklenburg County spillover to the south covers Davidson and the Lake Norman southern shore for households comparing Charlotte metro lakefront against Iredell County inventory. Our Iredell County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with peninsula shuttle protocols and waterfront driveway constraints.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Florida, and Ohio into the Piedmont. Pair a reputable interstate linehaul carrier with an Iredell County local crew for final-mile shuttle service when your peninsula road, gated lake community, or narrow waterfront driveway requires it. Cross-link to our Charlotte and Raleigh–Durham guides if you are still deciding between Uptown Charlotte, Lake Norman lakefront, and Research Triangle employment.',
       ],
     },
@@ -230,7 +230,7 @@ export const mooresvilleNcContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

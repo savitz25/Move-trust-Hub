@@ -118,7 +118,7 @@ export const newtonMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Newton corridor',
       paragraphs: [
-        'Middlesex County is the primary jurisdiction for Newton city (ZIP 02458), Cambridge, Somerville, Waltham, Lexington, Framingham, and Malden. Our Middlesex County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, village street deliveries, and Green Line corridor accessorial protocols.',
+        'Middlesex County is the primary jurisdiction for Newton city (ZIP 02458), Cambridge, Somerville, Waltham, Lexington, Framingham, and Malden. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, village street deliveries, and Green Line corridor accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the Greater Boston corridor. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your hillside property, village colonial, or estate driveway requires it. Households still weighing Greater Boston suburbs should cross-link to our Cambridge guide for innovation-hub comparison, our Brookline guide for urban-suburban prestige, our Lexington guide for historic-town academics, our Waltham guide for Route 128 tech employment, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02458.',
         'Route 128 biotech hiring, Longwood Medical spillover, and New York-New Jersey school-district demand shape neighborhood preferences across Newton\'s villages. Healthcare and life-sciences professionals often target Auburndale and West Newton for T access. New York and New Jersey spillover buyers frequently choose Newton Centre and Newtonville for walkable village cores. Families prioritizing top school districts gravitate toward Waban and Chestnut Hill inventory. Wherever you land in Newton\'s interconnected villages, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const newtonMaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

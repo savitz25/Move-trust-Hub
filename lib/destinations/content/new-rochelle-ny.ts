@@ -118,7 +118,7 @@ export const newRochelleNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the New Rochelle corridor',
       paragraphs: [
-        'Westchester County is the primary jurisdiction for New Rochelle (ZIP 10801), White Plains, Yonkers, Rye, and the greater Metro-North Hudson corridor. Our Westchester County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, coastal revitalization deliveries, and historic-district shuttle staging.',
+        'Westchester County is the primary jurisdiction for New Rochelle (ZIP 10801), White Plains, Yonkers, Rye, and the greater Metro-North Hudson corridor. Our Westchester County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, coastal revitalization deliveries, and historic-district shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the I-95 Westchester corridor. Pair a reputable interstate linehaul carrier with a Westchester County local crew for final-mile shuttle service when your high-rise building, historic colonial block, or tight downtown street requires it. Households still weighing Downstate corridors should cross-link to our White Plains guide for corporate mini-metropolis comparison, our Lindenhurst guide for Long Island maritime village alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 10801.',
         'New Rochelle\'s Echo Bay waterfront redevelopment, New Roc City mixed-use growth, and Metro-North express station shape neighborhood demand across Westchester County. NYC spillover professionals often target downtown high-rises and New Roc City towers. Diverse-culture households cluster near downtown restaurant corridors and walkable station-adjacent blocks. Families seeking colonial character choose Wykagyl and Beechmont school corridors. Wherever you land in Westchester County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const newRochelleNyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

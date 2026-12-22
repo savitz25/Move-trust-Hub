@@ -52,10 +52,10 @@ export function ReputationSyncPanel({
     <Card className="p-5 space-y-4">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h2 className="font-semibold text-lg">Sync reputation data</h2>
+          <h2 className="font-semibold text-lg">Sync public evidence</h2>
           <p className="text-sm text-muted-foreground mt-1">
             Refresh Google, BBB, and FMCSA public data for your listing. Limited to once every{' '}
-            {REPUTATION_SYNC_COOLDOWN_DAYS} days. This never changes how we score rankings — and you
+            {REPUTATION_SYNC_COOLDOWN_DAYS} days. This does not create a score or a rank, and you
             cannot buy placement.
           </p>
         </div>

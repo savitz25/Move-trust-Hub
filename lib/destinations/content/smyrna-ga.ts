@@ -119,7 +119,7 @@ export const smyrnaGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Smyrna corridor',
       paragraphs: [
-        'Cobb County is the primary jurisdiction for Smyrna city (ZIP 30080), Vinings, Marietta, and Kennesaw. Our Cobb County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Market Village shuttle deliveries, Truist Park corridor accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
+        'Cobb County is the primary jurisdiction for Smyrna city (ZIP 30080), Vinings, Marietta, and Kennesaw. Our Cobb County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Market Village shuttle deliveries, Truist Park corridor accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and Texas into the Smyrna Metro Atlanta corridor. Pair a reputable interstate linehaul carrier with a Cobb County local crew for final-mile shuttle service when your Market Village property, narrow street, or cul-de-sac requires it. Households still weighing Georgia corridors should cross-link to our Atlanta guide for capital-city BeltLine comparison, our Decatur guide for MARTA-connected walkability, our Cumming guide for Lake Lanier exurban growth, our Johns Creek guide for North Fulton elite schools, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30080.',
         'Jonquil City retail growth, Braves-corridor entertainment, and Cobb County school reputation shape neighborhood preferences across Smyrna. Families often target established blocks near South Cobb Drive and Vinings spillover for school access and Cumberland employment reach. Walkability buyers gravitate toward the Market Village and Atlanta Road for restaurant and boutique density. Entertainment-focused professionals frequently choose inventory near Truist Park and The Battery for game-day lifestyle without a downtown commute. Wherever you land in Smyrna, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const smyrnaGaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

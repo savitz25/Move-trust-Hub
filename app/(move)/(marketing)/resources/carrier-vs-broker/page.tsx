@@ -171,7 +171,7 @@ const verificationSteps = [
     step: '03',
     title: 'Request a detailed written estimate',
     description:
-      'Prefer in-home or virtual surveys for accuracy. Compare binding or not-to-exceed options across 2–3 top-rated companies.',
+      'Prefer in-home or virtual surveys for accuracy. Compare binding or not-to-exceed options across 2–3 licensed companies. There is no TrustHub score.',
   },
   {
     step: '04',
@@ -222,7 +222,7 @@ const faqs = [
   {
     question: 'Does Move Trust Hub recommend only carriers?',
     answer:
-      'We list transparent, verified options of all types and provide clear data — FMCSA licensing, complaint ratios, reputation scores, and reviews — so you can choose based on your priorities.',
+      'We list carriers and brokers with the records we have — FMCSA licensing, complaint counts, and attributed reviews — so you can choose. We do not rank them.',
   },
 ];
 
@@ -316,8 +316,8 @@ export default function CarrierVsBrokerPage() {
               <Link href="/" className="text-primary underline underline-offset-2">
                 Move Trust Hub
               </Link>
-              , our independent directory helps you research and compare trusted options using
-              verified FMCSA data, attributable on-site reviews, and reputation scores — with no paid placements.
+              , our independent directory helps you research carriers and brokers using
+              FMCSA records and attributable reviews — with no score and no paid placements.
             </p>
           </div>
         </section>
@@ -528,11 +528,11 @@ export default function CarrierVsBrokerPage() {
                   <Link href="/compare" className="text-primary underline underline-offset-2">
                     side-by-side comparison tool
                   </Link>{' '}
-                  to review FMCSA licensing, complaint ratios, attributable reviews, and reputation
-                  scores for any company — regardless of type.
+                  to review FMCSA licensing, complaint records, and attributable reviews for any
+                  company — regardless of type. There is no TrustHub score.
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  Compare top-rated carriers and brokers side-by-side in our directory before signing
+                  Compare carriers and brokers side-by-side in our directory before signing
                   anything — then request written estimates directly from your shortlisted movers.
                 </p>
               </div>

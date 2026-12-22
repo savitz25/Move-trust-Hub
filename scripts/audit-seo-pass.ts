@@ -124,7 +124,7 @@ const report = {
     'Data-driven route suggestions on city hubs and county pages',
     'Synthetic extended content for 6 high-intent corridor routes',
     'Tiered city hub sitemap priorities by market.priority',
-    'Unified Reputation Score methodology (E-E-A-T)',
+    'Evidence-first methodology, no proprietary score (E-E-A-T)',
     'Stable schema dateModified on city hubs and route guides',
     'About page metadata + AboutPage/BreadcrumbList schema',
   ],

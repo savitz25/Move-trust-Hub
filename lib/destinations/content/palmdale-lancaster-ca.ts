@@ -29,7 +29,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     'Palmdale and Lancaster anchor the Antelope Valley — Los Angeles County\'s high-desert frontier where aerospace heritage, master-planned suburban growth, and some of Southern California\'s most attainable housing coexist under wide Mojave skies. Lockheed Martin\'s Skunk Works, Edwards Air Force Base spillover employment, and daily Metrolink access to LA Union Station draw engineers, military families, and first-time California buyers who want LA County wages and identity without coastal rent. Communities like Rosedale, Quartz Hill, and West Lancaster expand weekly with HOA-managed amenities built for desert living. Our independent directory lets you compare FMCSA-licensed interstate movers serving the Antelope Valley and greater LA County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Palmdale and Lancaster rank among the fastest-growing affordable-LA-County inbound destinations for 2026. Whether you are relocating from Los Angeles for housing relief, from the Bay Area for aerospace employment, from Texas on a defense contractor transfer, or from the Inland Empire for high-desert square footage, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Palmdale, Lancaster, Quartz Hill, Lake Los Angeles, and surrounding Antelope Valley communities along Highway 14 and the 138 corridor toward the Mojave. Interstate shipments into the AV often involve summer heat loading windows, dust-season driveway conditions, master-planned subdivision shuttle requirements, and LA County accessorial pricing on carriers more accustomed to coastal deliveries — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Antelope Valley',
       paragraphs: [
-        'Palmdale and Lancaster sit within Los Angeles County — the nation\'s most populous county — but the Antelope Valley functions as its own moving market with desert logistics distinct from coastal LA deliveries. Our Los Angeles County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides that serve Palmdale, Lancaster, and the greater AV corridor. Many carriers dispatch from San Fernando Valley or Santa Clarita hubs for final-mile Antelope Valley service.',
+        'Palmdale and Lancaster sit within Los Angeles County — the nation\'s most populous county — but the Antelope Valley functions as its own moving market with desert logistics distinct from coastal LA deliveries. Our Los Angeles County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides that serve Palmdale, Lancaster, and the greater AV corridor. Many carriers dispatch from San Fernando Valley or Santa Clarita hubs for final-mile Antelope Valley service.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Nevada, and intrastate California into Los Angeles County including the Antelope Valley via I-5, I-15, and Highway 14. Pair a reputable interstate linehaul carrier with an LA County local crew for final-mile shuttle service when your Rosedale subdivision, Quartz Hill property, or West Lancaster new-build requires it. Compare Palmdale/Lancaster against San Diego for coastal biotech living, Ventura/Oxnard for agricultural-coastal balance, and the Inland Empire for warehouse-corridor affordability — all linked from /moving-to/california.',
       ],
     },
@@ -183,7 +183,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Houston-to-Lancaster move and my aerospace tooling in the garage was inventoried correctly.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Houston-to-Lancaster move and my aerospace tooling in the garage was inventoried correctly.',
       name: 'Michael D.',
       detail: 'Defense contractor relocation from Houston to Lancaster · Spring 2026',
     },
@@ -233,7 +233,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

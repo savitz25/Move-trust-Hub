@@ -118,7 +118,7 @@ export const milfordCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Milford corridor',
       paragraphs: [
-        'New Haven County is the primary jurisdiction for Milford city (ZIP 06460), New Haven, West Haven, and surrounding greater New Haven metro communities. Our New Haven County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Walnut Beach flood-zone deliveries, Woodmont peninsula shuttle protocols, and Devon waterfront long-carry staging.',
+        'New Haven County is the primary jurisdiction for Milford city (ZIP 06460), New Haven, West Haven, and surrounding greater New Haven metro communities. Our New Haven County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Walnut Beach flood-zone deliveries, Woodmont peninsula shuttle protocols, and Devon waterfront long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the New Haven shoreline corridor. Pair a reputable interstate linehaul carrier with a New Haven County local crew for final-mile shuttle service when your Walnut Beach cape, Woodmont peninsula block, or Devon waterfront property requires it. Households still weighing Connecticut corridors should cross-link to our Norwalk guide for affordable Gold Coast comparison, our Fairfield guide for university-town beach culture, our New Haven guide for Yale corridor urban access, our Westport guide for Compo Beach prestige, our New York statewide hub, our New Jersey statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06460.',
         'Extended shoreline access, Walnut Beach summer-community culture, and Long Island spillover volume shape neighborhood preferences across Milford. Beach-focused buyers often target Walnut Beach and Gulf Beach for boardwalk proximity. Village-oriented households gravitate toward Woodmont peninsula character. New Haven professionals frequently choose Devon and town-green corridors for commute balance. Wherever you land in Milford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -248,7 +248,7 @@ export const milfordCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

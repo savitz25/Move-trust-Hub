@@ -116,7 +116,7 @@ export const sanAntonioTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the San Antonio metro',
       paragraphs: [
-        'Bexar County is the primary jurisdiction for San Antonio, the River Walk, Alamo Heights, Stone Oak, and the consolidated city\'s full urban and suburban footprint. Comal County to the northeast serves New Braunfels and Canyon Lake spillover for families prioritizing Hill Country access and growing suburban inventory along I-35. Guadalupe County to the east covers Schertz, Cibolo, and Seguin for households comparing affordable suburban alternatives east of the metro core. Our Bexar County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military PCS deliveries and historic-district protocols.',
+        'Bexar County is the primary jurisdiction for San Antonio, the River Walk, Alamo Heights, Stone Oak, and the consolidated city\'s full urban and suburban footprint. Comal County to the northeast serves New Braunfels and Canyon Lake spillover for families prioritizing Hill Country access and growing suburban inventory along I-35. Guadalupe County to the east covers Schertz, Cibolo, and Seguin for households comparing affordable suburban alternatives east of the metro core. Our Bexar County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military PCS deliveries and historic-district protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, Florida, and Colorado into South Texas. Pair a reputable interstate linehaul carrier with a Bexar County local crew for final-mile shuttle service when your River Walk property, base housing area, or Stone Oak gated community requires it. Cross-link to our Austin and Houston guides if you are still deciding between San Antonio affordability and other Texas metros.',
       ],
     },
@@ -235,7 +235,7 @@ export const sanAntonioTxContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

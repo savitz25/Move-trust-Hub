@@ -56,8 +56,7 @@ export function DestinationInterstateCard({
 
       <div className="flex flex-wrap gap-2 mb-4">
         <Badge variant="secondary" className="text-[10px] font-medium">
-          Reputation {typeof company.reputationScore === 'number' ? company.reputationScore : '—'}
-          /100
+          {company.usdotNumber ? `USDOT ${company.usdotNumber}` : 'USDOT not on file'}
         </Badge>
         <Badge variant="outline" className="text-[10px] font-medium">
           FMCSA Licensed

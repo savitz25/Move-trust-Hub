@@ -28,7 +28,7 @@ export const foleyAlContent: CityHubContent = {
     'Foley anchors Baldwin County\'s fastest-growing inland corridor — a retail and services hub minutes from Gulf Shores and Orange Beach with Tanger Outlets, OWA entertainment district, and explosive percentage growth drawing Texas, Florida, Georgia, and Midwest households seeking Gulf Coast lifestyle without direct beachfront insurance premiums. Master-planned subdivisions along Highway 59 and the Foley Beach Express expand daily as remote workers and retirees trade urban congestion for Southern hospitality and 20-minute beach access. Our independent directory lets you compare FMCSA-licensed interstate movers serving Foley, Elberta, and the greater Baldwin County corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Foley ranks among Alabama\'s highest-percentage inbound growth destinations for 2026 — whether you are relocating from Houston, Atlanta, Nashville, Chicago, or a Florida Panhandle metro chasing Baldwin County\'s retail corridor and Gulf beach proximity, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Foley, Elberta, Magnolia Springs spillover, and surrounding Baldwin County communities, with corridor context for Gulf Shores and Orange Beach deliveries on shared Highway 59 and Foley Beach Express lanes. Interstate shipments into Foley often involve new-build subdivision shuttle requirements, summer peak-season demand overlapping hurricane contingency windows, and OWA-district traffic that affects delivery scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const foleyAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Foley corridor',
       paragraphs: [
-        'Baldwin County is the primary jurisdiction for Foley, Elberta, Gulf Shores, Orange Beach, Daphne, and Fairhope — one of Alabama\'s largest and fastest-growing counties by net migration. Our Baldwin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Foley\'s inland position often simplifies trailer access compared to beachfront condos, but master-planned communities still require HOA move-in certificates, gate codes, and occasional shuttle staging.',
+        'Baldwin County is the primary jurisdiction for Foley, Elberta, Gulf Shores, Orange Beach, Daphne, and Fairhope — one of Alabama\'s largest and fastest-growing counties by net migration. Our Baldwin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Foley\'s inland position often simplifies trailer access compared to beachfront condos, but master-planned communities still require HOA move-in certificates, gate codes, and occasional shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, Georgia, and the Midwest into coastal Alabama. Pair a reputable interstate linehaul carrier with a Baldwin County local crew for final-mile shuttle service when your Foley subdivision or Elberta property requires it. Compare Foley against Daphne for eastern Mobile Bay tranquility, and Fairhope & Gulf Shores for artistic luxury and resort living — all linked from /moving-to/alabama.',
       ],
     },
@@ -176,7 +176,7 @@ export const foleyAlContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Atlanta-to-Foley move and hurricane-season contingency language was already in the contract.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Atlanta-to-Foley move and hurricane-season contingency language was already in the contract.',
       name: 'Patricia W.',
       detail: 'Moved from Atlanta to Foley · August 2025',
     },
@@ -226,7 +226,7 @@ export const foleyAlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

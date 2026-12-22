@@ -49,7 +49,7 @@ export function CountyInternalLinks({
     {
       href: '/compare',
       label: 'Compare Movers',
-      description: 'Side-by-side licensing and reputation signals',
+      description: 'Side-by-side licensing, complaints, and attributed reviews',
       icon: Scale,
     },
     {
@@ -68,7 +68,7 @@ export function CountyInternalLinks({
 
   const guides = [
     { href: '/my-move', label: 'My Move research workspace' },
-    { href: '/about/how-we-score-movers', label: 'Trust Center — How We Score' },
+    { href: '/about/how-we-score-movers', label: 'Trust Center — how we present evidence' },
     { href: '/review', label: 'Leave a Moderated Review' },
     { href: '/resources/fmcsa', label: 'FMCSA Licensing Guide' },
     { href: '/resources/scams', label: 'Avoid Moving Scams' },

@@ -118,7 +118,7 @@ export const shawneeKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Shawnee corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Shawnee (ZIP 66216), Overland Park, Olathe, Lenexa, Leawood, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown Shawnee narrow-street protocols, Monticello shuttle staging, and western Shawnee trail-area HOA coordination.',
+        'Johnson County is the primary jurisdiction for Shawnee (ZIP 66216), Overland Park, Olathe, Lenexa, Leawood, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown Shawnee narrow-street protocols, Monticello shuttle staging, and western Shawnee trail-area HOA coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Downtown Shawnee historic home, Monticello cul-de-sac, or western trail-area property requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Blue Valley and Corporate Woods comparison, our Olathe guide for Olathe USD 233 and Lake Olathe family inventory, our Lenexa guide for City Center walkability, our Leawood guide for premium estate living, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66216.',
         'West-side value demand, Shawnee Mission school access, and historic downtown revival shape neighborhood preferences across Shawnee. Families prioritizing accessible single-family inventory often target Monticello and western Shawnee trails for space at lower per-square-foot costs than east Johnson County peers. Young professionals and empty-nesters frequently choose Downtown Shawnee for walkable restaurant density near Shawnee Town 1929. Missouri spillover buyers gravitate toward west-side ranch and colonial stock with strong school catchments. Wherever you land in Shawnee, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const shawneeKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

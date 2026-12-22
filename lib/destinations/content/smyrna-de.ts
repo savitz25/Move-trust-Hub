@@ -118,7 +118,7 @@ export const smyrnaDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Smyrna corridor',
       paragraphs: [
-        'Kent County is the primary jurisdiction for Smyrna (ZIP 19977), Dover, and surrounding central Delaware communities. Our Kent County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Smyrna narrow-street deliveries, Clayton subdivision HOA coordination, and Route 1 corridor staging.',
+        'Kent County is the primary jurisdiction for Smyrna (ZIP 19977), Dover, and surrounding central Delaware communities. Our Kent County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Smyrna narrow-street deliveries, Clayton subdivision HOA coordination, and Route 1 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 and Route 1 corridor lanes from Pennsylvania, Maryland, New Jersey, Florida, California, and Texas into Kent County. Pair a reputable interstate linehaul carrier with a Kent County local crew for final-mile shuttle service when your downtown Smyrna property, Clayton cul-de-sac, or Route 1 townhome requires it. Households still weighing Delaware growth corridors should cross-link to our Middletown guide for Appoquinimink school-district comparison, our Wilmington guide for corporate urban living, our Dover guide for state-capital employment, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19977.',
         'Route 1 commuter demand, remote-work affordability, and Clayton subdivision growth shape neighborhood preferences across Smyrna. Budget-conscious families often target Clayton proximity for newer construction value. Buyers seeking walkable small-town character gravitate toward downtown Smyrna renovations. Commuters wanting retail convenience choose Route 1 corridor townhomes. Wherever you land in Smyrna, equal cubic-footage quotes, beach-season routing disclosure, and written accessorial line items remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const smyrnaDeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

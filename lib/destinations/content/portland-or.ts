@@ -28,7 +28,7 @@ export const portlandOrContent: CityHubContent = {
     'Portland continues to attract California, Washington, Colorado, and Texas households drawn to its quirky creative culture, food-centric neighborhoods, walkable urban districts, MAX light-rail transit, and legendary coffee scene. Our independent directory lets you compare FMCSA-licensed interstate movers serving Multnomah, Washington, and Clackamas counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Portland and the greater tri-county metro remain one of the highest-intent inbound moving markets in the Pacific Northwest for 2026. Whether you are relocating from the Bay Area, Seattle, Denver, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Portland, inner-eastside neighborhoods, the Pearl District, Sellwood-Moreland, and surrounding Multnomah County communities, with corridor context for Washington and Clackamas counties. Interstate shipments into Portland often involve narrow street access, rainy-season loading windows, condo elevator reservations, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -175,7 +175,7 @@ export const portlandOrContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Seattle-to-Portland move.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Seattle-to-Portland move.',
       name: 'Kevin M.',
       detail: 'Moved from Seattle to Hawthorne · Spring 2026',
     },
@@ -225,7 +225,7 @@ export const portlandOrContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

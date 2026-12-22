@@ -121,7 +121,7 @@ export const queenCreekAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Queen Creek corridor',
       paragraphs: [
-        'Queen Creek sits within Maricopa County at the southeastern edge of the East Valley, bordered by Gilbert to the north, Chandler to the west, and expanding development corridors toward San Tan Valley and Pinal County. Our Maricopa County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the shuttle-truck and HOA logistics common in Queen Creek\'s master-planned communities.',
+        'Queen Creek sits within Maricopa County at the southeastern edge of the East Valley, bordered by Gilbert to the north, Chandler to the west, and expanding development corridors toward San Tan Valley and Pinal County. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the shuttle-truck and HOA logistics common in Queen Creek\'s master-planned communities.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Queen Creek against Gilbert for heritage-district charm and top-ranked schools, Chandler for Silicon Desert tech-employment proximity, and Buckeye or Maricopa for West Valley and Pinal County affordability alternatives — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your new-build subdivision, gated community, or construction-adjacent street requires final-mile shuttle service.',
       ],
     },
@@ -192,7 +192,7 @@ export const queenCreekAzContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Minnesota-to-Queen Creek move and coordinated an early-morning unload before the August heat.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Minnesota-to-Queen Creek move and coordinated an early-morning unload before the August heat.',
       name: 'Christine M.',
       detail: 'Moved from Minneapolis suburbs to Sossaman Estates · July 2026',
     },
@@ -242,7 +242,7 @@ export const queenCreekAzContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

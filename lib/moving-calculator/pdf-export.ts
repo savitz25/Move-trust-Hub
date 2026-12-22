@@ -186,9 +186,6 @@ export function buildInventoryPdfDocument(data: PdfExportData): jsPDF {
           `Hub ${m.overallRating.toFixed(1)}★${m.reviewCount ? ` (${m.reviewCount})` : ''}`
         );
       }
-      if (m.reputationScore != null && m.reputationScore > 0) {
-        trust.push(`Reputation ${m.reputationScore}/100`);
-      }
       if (m.fmcsaSafetyRating) trust.push(`FMCSA ${m.fmcsaSafetyRating}`);
       if (trust.length) detailLines.push(trust.join(' · '));
       if (m.profileUrl) detailLines.push(`Profile: ${m.profileUrl}`);

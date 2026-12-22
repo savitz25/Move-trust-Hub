@@ -118,7 +118,7 @@ export const princetonNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Princeton corridor',
       paragraphs: [
-        'Mercer County is the primary jurisdiction for Princeton (ZIP 08540), Princeton Junction, Lawrence Township, West Windsor, and the greater Route 1 corridor. Our Mercer County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Northeast corridor deliveries, historic-borough shuttle protocols, and academic relocation timing.',
+        'Mercer County is the primary jurisdiction for Princeton (ZIP 08540), Princeton Junction, Lawrence Township, West Windsor, and the greater Route 1 corridor. Our Mercer County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Northeast corridor deliveries, historic-borough shuttle protocols, and academic relocation timing.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Central Jersey corridor. Pair a reputable interstate linehaul carrier with a Mercer County local crew for final-mile shuttle service when your historic property, tree-lined street, or tight borough access requires it. Households still weighing New Jersey corridors should cross-link to our Union City guide for Hudson County comparison, our Vineland guide for South Jersey affordability, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 08540.',
         'Princeton\'s university campus, expanding Route 1 corporate footprint, and Mercer County\'s position as Central Jersey\'s academic prestige anchor shape neighborhood demand across the county. Healthcare and research professionals often target established neighborhoods near Princeton Medical Center. Corporate commuters frequently choose West Windsor and Plainsboro subdivisions for Route 1 access. University affiliates cluster in borough walkable districts and Lawrence Township. Wherever you land in Mercer County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const princetonNjContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

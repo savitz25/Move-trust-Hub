@@ -118,7 +118,7 @@ export const kansasCityMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Kansas City corridor',
       paragraphs: [
-        'Jackson County is the primary jurisdiction for Kansas City (ZIP 64108), Lee\'s Summit, Independence, and surrounding Missouri-side metro communities. Our Jackson County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crossroads Arts District tower protocols, River Market shuttle staging, and Northland HOA move-day reservations in Parkville and Gladstone.',
+        'Jackson County is the primary jurisdiction for Kansas City (ZIP 64108), Lee\'s Summit, Independence, and surrounding Missouri-side metro communities. Our Jackson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crossroads Arts District tower protocols, River Market shuttle staging, and Northland HOA move-day reservations in Parkville and Gladstone.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, California, and New York into Jackson County. Pair a reputable interstate linehaul carrier with a Jackson County local crew for final-mile shuttle service when your Crossroads high-rise, River Market walk-up, or Northland cul-de-sac requires it. Households still weighing Missouri destinations should cross-link to our Lee\'s Summit guide for Longview Lake prestige and top-school comparison, our Liberty guide for Northland square charm, our Chesterfield guide for St. Louis west-county executive inventory, our Springfield guide for Ozark urban value, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 64108.',
         'Corporate transfer volume, Crossroads creative inbound, and Kansas state-line spillover shape neighborhood preferences across Kansas City. Cerner and Hallmark professionals often target the Crossroads Arts District and Power & Light for walk-to-work proximity and downtown culture. Families prioritizing Northland new-build inventory gravitate toward Parkville and Gladstone while preserving Jackson County school catchments. Illinois and New York spillover buyers frequently choose River Market townhomes for walkable food-and-farm culture at lower carrying costs than coastal metros. Texas and California transferees gravitate toward Crossroads lofts for gallery district amenities. Wherever you land in Kansas City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const kansasCityMoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

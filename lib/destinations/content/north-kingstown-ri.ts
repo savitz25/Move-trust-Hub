@@ -118,7 +118,7 @@ export const northKingstownRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the North Kingstown corridor',
       paragraphs: [
-        'Washington County is the primary jurisdiction for North Kingstown town (ZIP 02852), South Kingstown, and Narragansett. Our Washington County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wickford Village harbor deliveries, Saunderstown waterfront accessorial protocols, and Quonset corridor staging.',
+        'Washington County is the primary jurisdiction for North Kingstown town (ZIP 02852), South Kingstown, and Narragansett. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wickford Village harbor deliveries, Saunderstown waterfront accessorial protocols, and Quonset corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the North Kingstown Washington County corridor. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your harbor village property, waterfront estate, or narrow coastal street requires it. Households still weighing Rhode Island corridors should cross-link to our East Greenwich guide for upscale Main Street living, our Warwick guide for airport-corridor practicality, our Bristol guide for historic patriotic waterfront, our Newport guide for Gilded Age resort prestige, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02852.',
         'Excellent school demand, Wickford Village revitalization, and New York-New Jersey coastal-suburban inbound demand shape neighborhood preferences across North Kingstown. School-focused families often target Saunderstown and Davisville for district access. Harbor-focused buyers gravitate toward Wickford Village waterfront inventory. Quonset corridor professionals frequently choose innovation-corridor neighborhoods for employment proximity. Wherever you land in North Kingstown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const northKingstownRiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

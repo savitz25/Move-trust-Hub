@@ -119,7 +119,7 @@ export const springfieldOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Springfield corridor',
       paragraphs: [
-        'Clark County is the primary jurisdiction for Springfield city (ZIP 45503), Enon, South Vienna spillover, and the greater I-70 Central Ohio market. Our Clark County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Springfield historic-district shuttle deliveries, Northridge suburban accessorial protocols, and I-70 corridor closing coordination.',
+        'Clark County is the primary jurisdiction for Springfield city (ZIP 45503), Enon, South Vienna spillover, and the greater I-70 Central Ohio market. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Springfield historic-district shuttle deliveries, Northridge suburban accessorial protocols, and I-70 corridor closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Springfield I-70 corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your walk-up, narrow historic street, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Hamilton guide for Butler County creative-river comparison, our Lima guide for Allen County budget positioning, our Lorain guide for Lake Erie waterfront living, our Sandusky guide for maritime tourism corridors, our Pennsylvania statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45503.',
         'I-70 logistics employment, Wittenberg University community energy, and Ohio Silicon Heartland manufacturing spillover shape neighborhood preferences across Springfield. Columbus-and-Dayton commuter households often target Northridge and Mad River inventory for I-70 access. Historic-district buyers gravitate toward South Fountain Victorians and walkable downtown corridors. Families frequently choose established suburban blocks near top-rated school zones. Wherever you land in Springfield, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const springfieldOhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

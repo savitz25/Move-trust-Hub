@@ -29,7 +29,7 @@ export const bentonBryantArContent: CityHubContent = {
     'Benton and Bryant — Saline County\'s premier Little Rock bedroom communities — draw Texas, Tennessee, Missouri, and California households with top-rated schools, larger suburban lots, low crime, and a straightforward I-30 commute to Arkansas\'s state capital employers in government, healthcare, and professional services. Our independent directory lets you compare FMCSA-licensed interstate movers serving Benton, Bryant, Alexander, and Saline County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Benton and Bryant rank among the highest-intent suburban relocation destinations in central Arkansas for 2026 — the default landing zone for Little Rock metro households who prioritize school quality, acreage, and family safety without capital-city housing premiums. Whether you are relocating from Dallas, Houston, Memphis, Nashville, or coastal metros for state-government transfers, healthcare hiring, aerospace supply-chain jobs, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Benton, Bryant, Alexander, Haskell, and surrounding Saline County communities along the I-30 corridor south of Little Rock. Interstate shipments into Benton and Bryant frequently involve HOA-governed subdivision access on both cities\' expanding edges, larger-lot rural deliveries with long driveways, I-30 commute-corridor peak-season demand, and fewer dedicated Arkansas carrier lanes than Texas routes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const bentonBryantArContent: CityHubContent = {
       heading: 'County-level mover coverage across Benton, Bryant, and Saline County',
       paragraphs: [
         'Benton and Bryant both sit in Saline County — the primary jurisdiction for deliveries across the county\'s I-30 corridor from Alexander and Haskell through Benton city center to Bryant\'s southern growth areas. Many residents commute north to Little Rock in Pulaski County for state-government, healthcare, and professional services employment, making dual-location planning common for households storing goods between closings.',
-        'Our Saline County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into central Arkansas on I-30 and I-40. Compare Benton and Bryant against Conway for City of Colleges tech growth, Springdale for affordable Northwest Arkansas entry, and Little Rock for urban capital-city delivery constraints — each linked from /moving-to/arkansas. Specify Benton versus Bryant on every quote, and disclose long-driveway or rural acreage access before booking.',
+        'Our Saline County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into central Arkansas on I-30 and I-40. Compare Benton and Bryant against Conway for City of Colleges tech growth, Springdale for affordable Northwest Arkansas entry, and Little Rock for urban capital-city delivery constraints — each linked from /moving-to/arkansas. Specify Benton versus Bryant on every quote, and disclose long-driveway or rural acreage access before booking.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const bentonBryantArContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tennessee-to-Benton move on a larger lot with a long driveway.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Tennessee-to-Benton move on a larger lot with a long driveway.',
       name: 'Michelle K.',
       detail: 'Moved from Nashville to Benton · May 2026',
     },
@@ -232,7 +232,7 @@ export const bentonBryantArContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

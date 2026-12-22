@@ -28,7 +28,7 @@ export const gilbertAzContent: CityHubContent = {
     'Gilbert — repeatedly ranked among America\'s Best Places to Live — draws California, Illinois, Washington, and Texas families with top-tier public schools, excellent safety ratings, the walkable Heritage District, and a polished East Valley suburban lifestyle minutes from Chandler tech employers and Phoenix Sky Harbor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Gilbert ranks among the most searched East Valley relocation destinations in 2026, outpacing many peer suburbs nationwide for net inbound household growth among school-focused families and professionals. Whether you are moving for a Chandler or Intel corridor job transfer, remote work, or a deliberate step into one of Arizona\'s highest-rated school districts, the research fundamentals are identical: document your inventory, verify USDOT and MC numbers on FMCSA.gov, and compare quotes on equal cubic footage.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That transparency helps you evaluate reputation scores and FMCSA safety data without pressure from any single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That transparency helps you evaluate public records and FMCSA safety data without pressure from any single carrier.',
     'This guide covers movers serving Gilbert\'s Heritage District, Agritopia, Power Ranch, Val Vista Lakes, and surrounding Maricopa County communities. Interstate deliveries into Gilbert\'s master-planned subdivisions frequently involve HOA move-in certificates, summer heat scheduling, shuttle trucks on newer cul-de-sacs, and peak-season demand — factors that change your final invoice if they are not disclosed before booking. See /moving-to/arizona for statewide context and links to Chandler, Queen Creek, Tempe, and Phoenix guides.',
   ],
   routeLinks: [
@@ -116,7 +116,7 @@ export const gilbertAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Gilbert corridor',
       paragraphs: [
-        'Gilbert sits entirely within Maricopa County in the East Valley, bordered by Mesa to the north, Chandler to the south, and Queen Creek to the southeast. Our Maricopa County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the HOA logistics and subdivision shuttle requirements common in Gilbert\'s master-planned communities.',
+        'Gilbert sits entirely within Maricopa County in the East Valley, bordered by Mesa to the north, Chandler to the south, and Queen Creek to the southeast. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the HOA logistics and subdivision shuttle requirements common in Gilbert\'s master-planned communities.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona on I-10 and Loop 202. Compare Gilbert against Chandler for Silicon Desert tech-employment proximity, Queen Creek for fast-growing upscale suburban alternatives, Tempe for ASU corridor urban energy, and Phoenix for major-metro downtown scale — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your gated community, Heritage District townhome, or new-build subdivision requires final-mile shuttle service.',
       ],
     },
@@ -187,7 +187,7 @@ export const gilbertAzContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Illinois-to-Gilbert move and scheduled an early-morning unload to beat the July heat.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Illinois-to-Gilbert move and scheduled an early-morning unload to beat the July heat.',
       name: 'Thomas W.',
       detail: 'Moved from Chicago suburbs to Val Vista Lakes Gilbert · July 2026',
     },
@@ -237,7 +237,7 @@ export const gilbertAzContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

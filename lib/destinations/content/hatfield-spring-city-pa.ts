@@ -119,7 +119,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hatfield–Spring City corridor',
       paragraphs: [
-        'Montgomery County (Hatfield Township, Lansdale corridor, Upper Providence) and Chester County (Spring City, Perkiomen Valley townships) together form the primary jurisdiction footprint for this Philadelphia-orbit corridor. Our Montgomery County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hatfield Township new-subdivision protocols, Spring City borough shuttle staging, and Route 309 corridor deliveries.',
+        'Montgomery County (Hatfield Township, Lansdale corridor, Upper Providence) and Chester County (Spring City, Perkiomen Valley townships) together form the primary jurisdiction footprint for this Philadelphia-orbit corridor. Our Montgomery County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hatfield Township new-subdivision protocols, Spring City borough shuttle staging, and Route 309 corridor deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Philadelphia, New Jersey, New York, Maryland, and Pennsylvania into the Route 309 and Northeast Extension corridors. Pair a reputable interstate linehaul carrier with a Montgomery or Chester County local crew for final-mile shuttle service when your subdivision, borough property, or hillside home requires it. Households still weighing Pennsylvania corridors should cross-link to our Phoenixville guide for Chester County brewery-town comparison, our Montgomery Main Line guide, our Bucks & Delaware guide, our Lancaster guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 19440.',
         'Lansdale and Collegeville corridor employment, Hatfield Township new-construction volume, and Spring City\'s Schuylkill River revitalization shape neighborhood demand across the corridor. Families frequently target Hatfield Township and North Penn school corridor subdivisions for affordability and newer inventory. Young professionals cluster in townhome communities with Route 309 Center City access. Spring City buyers prioritize borough walkability and river trail recreation. Perkiomen Valley households value trail networks and township quiet. Wherever you land in the Hatfield–Spring City corridor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -281,7 +281,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

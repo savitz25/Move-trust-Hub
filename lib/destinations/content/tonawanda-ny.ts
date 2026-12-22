@@ -118,7 +118,7 @@ export const tonawandaNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Tonawanda corridor',
       paragraphs: [
-        'Erie County is the primary jurisdiction for Tonawanda (ZIP 14150), North Tonawanda, Kenmore, Cheektowaga, Buffalo, and the greater Niagara River Buffalo-metro corridor. Our Erie County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle protocols, winter-weather scheduling, and Buffalo healthcare-corridor corporate relocations.',
+        'Erie County is the primary jurisdiction for Tonawanda (ZIP 14150), North Tonawanda, Kenmore, Cheektowaga, Buffalo, and the greater Niagara River Buffalo-metro corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle protocols, winter-weather scheduling, and Buffalo healthcare-corridor corporate relocations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the I-90 Western New York corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your cul-de-sac, canal-side street, or waterfront block requires it. Households still weighing Upstate corridors should cross-link to our Cheektowaga guide for budget-friendly Buffalo suburb comparison, our Greece guide for Rochester-area Lake Ontario alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14150.',
         'Tonawanda\'s Niagara River greenway, Ellicott Creek trail networks, and Buffalo employment spillover shape neighborhood demand across Erie County. Downstate spillover buyers often target Ken-Ton and Brighton school corridors. Waterfront-oriented households cluster near Niagara River blocks and North Tonawanda canal villages. Healthcare professionals frequently choose Sheridan Park and Kenmore for Buffalo hospital commute access. Wherever you land in Erie County, equal cubic-footage quotes and written shuttle and winter-weather accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const tonawandaNyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

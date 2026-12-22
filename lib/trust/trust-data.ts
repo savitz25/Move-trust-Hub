@@ -53,8 +53,8 @@ export function buildTrustBadges(stats: DirectoryTrustStats): TrustBadgeItem[] {
     },
     {
       id: 'methodology',
-      label: 'Transparent Scoring',
-      description: 'Reputation scores and review attribution explained in full',
+      label: 'No proprietary score',
+      description: 'FMCSA records and attributed reviews are shown. There is no TrustHub score and no paid ranking.',
       href: methodologyHref('reputationScore'),
     },
   ];
@@ -77,7 +77,7 @@ export const testimonials = homepageReviews.map((review) => ({
 
 export const reviewHighlights = verifiedDirectoryCompanies
   .filter((c) => homepageReviews.some((r) => r.companySlug === c.slug))
-  .sort((a, b) => b.reputationScore - a.reputationScore)
+  .sort((a, b) => a.name.localeCompare(b.name))
   .slice(0, 3)
   .map((company) => {
     const sample = homepageReviews.find((r) => r.companySlug === company.slug);

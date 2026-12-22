@@ -118,7 +118,7 @@ export const omahaNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Omaha corridor',
       paragraphs: [
-        'Douglas County is the primary jurisdiction for Omaha (ZIP 68102), Elkhorn, and surrounding metro communities along the Missouri River and I-80 corridors. Our Douglas County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown tower COI deliveries, Old Market shuttle staging, and Aksarben corridor suburban accessorial protocols.',
+        'Douglas County is the primary jurisdiction for Omaha (ZIP 68102), Elkhorn, and surrounding metro communities along the Missouri River and I-80 corridors. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown tower COI deliveries, Old Market shuttle staging, and Aksarben corridor suburban accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Omaha Douglas corridor. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your downtown tower, Old Market walk-up, or Dundee narrow street requires it. Households still weighing Nebraska destinations should cross-link to our Papillion guide for top-ranked Sarpy County suburb comparison, our Elkhorn guide for West Omaha premium school enclave inventory, our Gretna guide for explosive growth gateway corridors, our La Vista guide for City Centre civic innovation, our Lincoln guide for brainy capital UNL culture, our Kearney guide for central I-80 hub stability, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68102.',
         'Fortune 500 employment density, Henry Doorly Zoo cultural appeal, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Omaha. Corporate professionals often target downtown towers and Aksarben for walk-to-employment proximity and corridor retail culture. Families prioritizing historic character gravitate toward Dundee and Benson while preserving Douglas County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Aksarben corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Omaha, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const omahaNeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

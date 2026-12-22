@@ -29,7 +29,7 @@ export const corvallisOrContent: CityHubContent = {
     'Corvallis continues to attract California, Washington, Colorado, and Texas households drawn to Oregon State University research culture, one of the nation\'s most educated metro populations, exceptional bikeability, low crime, and agribusiness and forestry employment across the central Willamette Valley. Our independent directory lets you compare FMCSA-licensed interstate movers serving Corvallis, Philomath, and Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Corvallis and Benton County rank among the most stable university-town inbound markets in Oregon for 2026. Whether you are relocating from California, Washington, Colorado, or Texas for OSU faculty roles, HP and semiconductor supply-chain employment, agribusiness research, or a safe bikeable community with strong schools, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Corvallis, Philomath, Adair Village, and surrounding Benton County communities. Interstate shipments into Corvallis often involve rainy-season loading windows, OSU-area lease turnover peaks, narrow historic-home staircases, and I-5 corridor routing through the central Willamette Valley — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -119,7 +119,7 @@ export const corvallisOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Corvallis area',
       paragraphs: [
         'Benton County is the primary jurisdiction for Corvallis, Philomath, Adair Village, and unincorporated valley and foothill communities. Interstate carriers serving Oregon frequently route through the central Willamette Valley on I-5, with Corvallis accessible via OR-99W from Eugene or I-5 exits north of Albany.',
-        'Our Benton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into the Willamette Valley. Compare Corvallis against Eugene for a larger university corridor or Salem for state-capital affordability, each linked from /moving-to/oregon.',
+        'Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into the Willamette Valley. Compare Corvallis against Eugene for a larger university corridor or Salem for state-capital affordability, each linked from /moving-to/oregon.',
         'Philomath and rural western Benton County addresses should be confirmed explicitly when requesting quotes — some carriers price to Corvallis city center by default while foothill deliveries involve additional final-mile time. If your destination is near OSU, include building name and move-in office requirements in your quote request to avoid rescheduling fees.',
       ],
     },
@@ -178,7 +178,7 @@ export const corvallisOrContent: CityHubContent = {
     },
     {
       quote:
-        'Reputation scores helped us pick a carrier with a clean complaint history. Our Seattle downsizing to Philomath delivered on schedule despite rainy-season loading.',
+        'FMCSA complaint records helped us pick a carrier with a clean complaint history. Our Seattle downsizing to Philomath delivered on schedule despite rainy-season loading.',
       name: 'Kevin L.',
       detail: 'Moved from Seattle to Philomath · March 2026',
     },
@@ -228,7 +228,7 @@ export const corvallisOrContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

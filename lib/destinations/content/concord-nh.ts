@@ -118,7 +118,7 @@ export const concordNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Concord corridor',
       paragraphs: [
-        'Merrimack County is the primary jurisdiction for Concord city (ZIP 03301) and surrounding capital-region communities. Our Merrimack County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Concord downtown walk-up deliveries, West End Victorian shuttle accessorial protocols, and capital-region closing coordination.',
+        'Merrimack County is the primary jurisdiction for Concord city (ZIP 03301) and surrounding capital-region communities. Our Merrimack County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Concord downtown walk-up deliveries, West End Victorian shuttle accessorial protocols, and capital-region closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Concord capital corridor. Pair a reputable interstate linehaul carrier with a Merrimack County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow downtown street requires it. Households still weighing New Hampshire corridors should cross-link to our Manchester guide for urban Millyard comparison, our Nashua guide for border-commuter value, our Portsmouth guide for Seacoast prestige, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03301.',
         'State-government hiring, Concord Hospital healthcare demand, and Massachusetts capital-region spillover shape neighborhood preferences across Concord. Government employees often target downtown and West End inventory for State House proximity. Healthcare workers frequently choose Heights and East Concord neighborhoods near Concord Hospital. Families gravitate toward established suburban blocks with Merrimack County school access. Wherever you land in Concord, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const concordNhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

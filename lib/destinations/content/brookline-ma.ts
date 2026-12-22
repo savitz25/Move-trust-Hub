@@ -118,7 +118,7 @@ export const brooklineMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brookline corridor',
       paragraphs: [
-        'Norfolk County is the primary jurisdiction for Brookline town (ZIP 02446), Quincy, Dedham, and surrounding South Shore and inner-ring Boston communities. Our Norfolk County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with brownstone stairwell deliveries, high-rise COI protocols, and Chestnut Hill estate shuttle staging.',
+        'Norfolk County is the primary jurisdiction for Brookline town (ZIP 02446), Quincy, Dedham, and surrounding South Shore and inner-ring Boston communities. Our Norfolk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with brownstone stairwell deliveries, high-rise COI protocols, and Chestnut Hill estate shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the Greater Boston corridor. Pair a reputable interstate linehaul carrier with a Norfolk County local crew for final-mile shuttle service when your brownstone, high-rise, or estate property requires it. Households still weighing Greater Boston suburbs should cross-link to our Cambridge guide for Kendall Square comparison, our Newton guide for Garden City schools, our Quincy guide for Red Line South Shore value, our Somerville guide for progressive urban living, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02446.',
         'Longwood Medical hiring, prestigious school demand, and New York-New Jersey spillover volume shape neighborhood preferences across Brookline. Healthcare professionals often target Washington Square and JFK Crossing for medical-campus proximity. New York and New Jersey spillover buyers frequently choose Coolidge Corner and Brookline Village for walkable T access. Families prioritizing top school districts gravitate toward Chestnut Hill and Washington Square inventory. Wherever you land in Brookline, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const brooklineMaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

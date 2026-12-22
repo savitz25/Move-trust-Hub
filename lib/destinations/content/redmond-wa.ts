@@ -118,7 +118,7 @@ export const redmondWaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Redmond innovation corridor',
       paragraphs: [
-        'King County is the primary jurisdiction for Redmond (ZIP 98052), Bellevue, Kirkland, and surrounding Puget Sound Eastside communities. Our King County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Education Hill cul-de-sac shuttle deliveries, Overlake campus-adjacent protocols, and Bear Creek HOA-gated accessorial requirements.',
+        'King County is the primary jurisdiction for Redmond (ZIP 98052), Bellevue, Kirkland, and surrounding Puget Sound Eastside communities. Our King County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Education Hill cul-de-sac shuttle deliveries, Overlake campus-adjacent protocols, and Bear Creek HOA-gated accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest lanes from California, Oregon, Idaho, and Texas into the Redmond Eastside corridor. Pair a reputable interstate linehaul carrier with a King County local crew for final-mile shuttle service when your Education Hill cul-de-sac, Overlake townhome, or Bear Creek HOA-gated home requires it. Households still weighing Washington destinations should cross-link to our Bellevue guide for tech-and-luxury Eastside comparison, our Seattle guide for urban Puget Sound flagship inventory, our Tacoma guide for gritty-chic maritime affordability, our Vancouver guide for Columbia River tax-straddling sanctuary living, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98052.',
         'Microsoft campus employment density, Lake Washington School District demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Redmond. Corporate professionals often target Overlake and Education Hill for school-outcome prestige and deliberate campus commute alignment. Families prioritizing Bear Creek trail culture gravitate toward recreation-adjacent corridors while preserving King County catchments. California, Texas, New York, and Florida remote workers frequently choose campus-adjacent ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Puget Sound metro-elite premiums versus Tacoma or Spokane Valley alternatives. Wherever you land in Redmond, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const redmondWaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

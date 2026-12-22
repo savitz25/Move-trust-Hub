@@ -118,7 +118,7 @@ export const soldotnaAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Soldotna corridor',
       paragraphs: [
-        'Kenai Peninsula Borough is the primary jurisdiction for Soldotna city (ZIP 99669), Kenai, and Homer. Our Kenai Peninsula Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Sterling Highway corridor deliveries, acreage long carries, and cross-state corporate closing coordination from Washington and California origins.',
+        'Kenai Peninsula Borough is the primary jurisdiction for Soldotna city (ZIP 99669), Kenai, and Homer. Our Kenai Peninsula Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Sterling Highway corridor deliveries, acreage long carries, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Kenai Peninsula via the Alaska Highway and Sterling Highway. Pair a reputable interstate linehaul carrier with a Kenai Peninsula Borough local crew for final-mile shuttle service when your property, narrow road, or fishing-season traffic window requires it. Households still weighing Alaska corridors should cross-link to our Kenai guide for coastal petrochemical and fishing economy, our Homer guide for artsy Spit community living at the End of the Road, our Anchorage guide for urban hub employment, our Sitka guide for Southeast island safety, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99669.',
         'Kenai River recreation, Central Peninsula Hospital employment, and Sterling Highway Road System access shape neighborhood preferences across Soldotna. Families often target Kenai River corridor subdivisions for fishing access and established community character. Healthcare professionals gravitate toward hospital-adjacent blocks for commute flexibility. Remote workers frequently choose Sterling Highway inventory with trail and retail culture nearby. Wherever you land in Soldotna, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const soldotnaAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

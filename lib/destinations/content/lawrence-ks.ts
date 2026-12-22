@@ -118,7 +118,7 @@ export const lawrenceKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lawrence corridor',
       paragraphs: [
-        'Douglas County is the primary jurisdiction for Lawrence (ZIP 66044) and surrounding university-town communities. Our Douglas County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old West Lawrence historic-lane protocols, Oread hillside shuttle staging, and Brook Creek new-build accessorials.',
+        'Douglas County is the primary jurisdiction for Lawrence (ZIP 66044) and surrounding university-town communities. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old West Lawrence historic-lane protocols, Oread hillside shuttle staging, and Brook Creek new-build accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Douglas County. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your Old West Lawrence duplex, Oread hilltop home, or Brook Creek cul-de-sac requires it. Households still weighing Kansas destinations should cross-link to our Manhattan guide for KSU and Flint Hills comparison, our Overland Park guide for Johnson County corporate-corridor comparison, our Wichita guide for aerospace hub living, our Topeka guide for capital-region stability, our Andover guide for Butler County school alternatives, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66044.',
         'University hiring cycles, Kansas City metro spillover, and Illinois buyer volume shape neighborhood preferences across Lawrence. Faculty and research households often target Old West Lawrence and Pinckney for Mass Street walkability. Families prioritizing newer inventory frequently choose Brook Creek for school districts and larger lots. Missouri spillover buyers gravitate toward Oread and Pinckney for K-10 corridor convenience. Wherever you land in Lawrence, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const lawrenceKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

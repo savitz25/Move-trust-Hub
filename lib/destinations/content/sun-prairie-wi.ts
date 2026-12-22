@@ -118,7 +118,7 @@ export const sunPrairieWiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Sun Prairie corridor',
       paragraphs: [
-        'Dane County is the primary jurisdiction for Sun Prairie (ZIP 53590), Madison, Verona, and surrounding northeast Madison metro communities. Our Dane County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Prairie Lakes HOA protocols, Westside cul-de-sac shuttle deliveries, and Sun Prairie builder-subdivision accessorial requirements.',
+        'Dane County is the primary jurisdiction for Sun Prairie (ZIP 53590), Madison, Verona, and surrounding northeast Madison metro communities. Our Dane County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Prairie Lakes HOA protocols, Westside cul-de-sac shuttle deliveries, and Sun Prairie builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-94 and US-151 lanes from Illinois, Minnesota, Michigan, and Iowa into the Sun Prairie Dane County corridor. Pair a reputable interstate linehaul carrier with a Dane County local crew for final-mile shuttle service when your Prairie Lakes new-build, Westside cul-de-sac, or northeast Madison subdivision requires it. Households still weighing Wisconsin destinations should cross-link to our Madison guide for isthmus lake culture comparison, our Verona guide for Epic Systems campus employment, our Oconomowoc guide for Milwaukee Lake Country inventory, our Green Bay guide for Titletown affordability, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53590.',
         'Madison employment density, Dane County school-boundary demand, and Illinois affordable-housing spillover shape neighborhood preferences across Sun Prairie. Corporate professionals and Epic Systems commuters often target Prairie Lakes and northeast Madison corridors for builder inventory and deliberate Madison commute alignment. Families prioritizing established school catchments gravitate toward Westside cul-de-sac corridors. California, Texas, New York, and Florida remote workers frequently choose Sun Prairie new-build inventory for lower carrying costs than coastal metros — though still at Madison metro tier pricing versus western Wisconsin alternatives. Wherever you land in Sun Prairie, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const sunPrairieWiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

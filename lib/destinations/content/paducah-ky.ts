@@ -118,7 +118,7 @@ export const paducahKyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Paducah corridor',
       paragraphs: [
-        'McCracken County is the primary jurisdiction for Paducah (ZIP 42001) and surrounding western Kentucky river-confluence communities. Our McCracken County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lower Town historic district shuttle protocols, downtown riverfront condo COI filings, and Nobel Park corridor HOA move-day reservations.',
+        'McCracken County is the primary jurisdiction for Paducah (ZIP 42001) and surrounding western Kentucky river-confluence communities. Our McCracken County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lower Town historic district shuttle protocols, downtown riverfront condo COI filings, and Nobel Park corridor HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into McCracken County. Pair a reputable interstate linehaul carrier with a McCracken County local crew for final-mile shuttle service when your Lower Town historic street, downtown riverfront condo, or Nobel Park cul-de-sac requires it. Households still weighing Kentucky destinations should cross-link to our Richmond guide for EKU commuter bargain comparison, our Owensboro guide for BBQ Capital riverfront affordability, our Bowling Green guide for WKU and Corvette plant alternatives, our Nashville guide for Tennessee corridor benchmarking, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 42001.',
         'UNESCO Creative City arts culture, river-confluence lifestyle demand, and Illinois-Tennessee tri-state spillover shape neighborhood preferences across Paducah. Creative professionals and gallery-district households often target Lower Town and downtown riverfront for walkable arts-community character. Tennessee and Illinois spillover buyers frequently choose Nobel Park corridor colonials for family inventory at lower per-square-foot costs than Nashville suburbs. Retirees and remote workers gravitate toward downtown riverfront and Lower Town renovated stock while preserving gallery-district connectivity. Wherever you land in Paducah, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const paducahKyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

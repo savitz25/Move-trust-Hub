@@ -118,7 +118,7 @@ export const stillwaterMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Stillwater corridor',
       paragraphs: [
-        'Washington County is the primary jurisdiction for Stillwater (ZIP 55082), Woodbury, and surrounding east-metro and St. Croix River communities. Our Washington County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Stillwater narrow-street shuttle staging, South Hill bluff long carries, and Brown\'s Creek trail-corridor deliveries.',
+        'Washington County is the primary jurisdiction for Stillwater (ZIP 55082), Woodbury, and surrounding east-metro and St. Croix River communities. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Stillwater narrow-street shuttle staging, South Hill bluff long carries, and Brown\'s Creek trail-corridor deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Washington County. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your downtown Stillwater walk-up, South Hill bluff estate, or Brown\'s Creek cul-de-sac requires it. Households still weighing Minnesota destinations should cross-link to our Woodbury guide for east-metro master-planned comparison, our Eagan guide for MSP airport south-metro convenience, our Edina guide for Galleria prestige, our Plymouth guide for Medicine Lake west-metro balance, our Rochester guide for Mayo Clinic med-tech corridor, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55082.',
         'Wisconsin cross-river spillover, lifestyle relocation demand, and St. Croix River recreation culture shape neighborhood preferences across Stillwater. Wisconsin households often target downtown Stillwater and Oak Park Heights for cross-river convenience and walkable density. Illinois and Iowa spillover buyers frequently choose South Hill bluff colonials for recreation access and historic character. Florida and New York retirees gravitate toward Brown\'s Creek trail corridors and river-view inventory. Wherever you land in Stillwater, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const stillwaterMnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

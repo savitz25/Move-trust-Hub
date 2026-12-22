@@ -28,7 +28,7 @@ export const twinFallsIdContent: CityHubContent = {
     'Twin Falls continues to attract families and professionals drawn by affordable Snake River Canyon living, Shoshone Falls access, food-production and manufacturing job growth, and outdoor recreation across southern Idaho\'s Magic Valley. Our independent directory lets you compare FMCSA-licensed interstate movers serving Twin Falls, Jerome, and Cassia counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Twin Falls and the surrounding Magic Valley corridor rank among the most value-driven inbound markets in Idaho for 2026. Whether you are relocating from California, Washington, Oregon, or Utah for a food-production role, remote work, or affordable family living, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Twin Falls, Jerome, Burley, and agricultural-residential communities across Twin Falls, Jerome, and Cassia counties. Interstate shipments into southern Idaho often involve I-84 corridor scheduling, canyon-edge accessorials near the Snake River, and summer agricultural logistics — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -175,7 +175,7 @@ export const twinFallsIdContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a lowball broker. Our carrier delivered to Jerome on schedule with zero damage to our appliances.',
+        'FMCSA complaint records helped us avoid a lowball broker. Our carrier delivered to Jerome on schedule with zero damage to our appliances.',
       name: 'Nathan C.',
       detail: 'Moved from Utah to Jerome · April 2026',
     },
@@ -220,7 +220,7 @@ export const twinFallsIdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const andoverKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Andover corridor',
       paragraphs: [
-        'Butler County is the primary jurisdiction for Andover (ZIP 67002), Augusta, Rose Hill, and surrounding Wichita metro spillover communities. Our Butler County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Andover Central corridor HOA protocols, Meadows cul-de-sac shuttle staging, and Augusta spillover rural driveway accessorials.',
+        'Butler County is the primary jurisdiction for Andover (ZIP 67002), Augusta, Rose Hill, and surrounding Wichita metro spillover communities. Our Butler County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Andover Central corridor HOA protocols, Meadows cul-de-sac shuttle staging, and Augusta spillover rural driveway accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Great Plains and Sun Belt lanes from Missouri, Illinois, Texas, California, New York, and Florida into Butler County. Pair a reputable interstate linehaul carrier with a Butler County local crew for final-mile shuttle service when your Meadows cul-de-sac, St. Andrews townhome, or Augusta spillover property requires it. Households still weighing Kansas destinations should cross-link to our Wichita guide for Air Capital urban comparison, our Topeka guide for capital-region stability, our Lawrence guide for KU cultural capital, our Manhattan guide for KSU campus-town living, our Overland Park guide for Johnson County corporate corridors, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 67002.',
         'School-district demand, Wichita employment spillover, and Texas buyer volume shape neighborhood preferences across Andover. Families prioritizing Andover USD 385 outcomes often target the Andover Central corridor and Meadows for master-planned amenities. Golf-community buyers frequently choose St. Andrews for recreation access with short Wichita commutes. Texas spillover households gravitate toward new-build inventory along K-96. Wherever you land in Andover, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const andoverKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

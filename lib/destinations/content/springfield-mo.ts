@@ -118,7 +118,7 @@ export const springfieldMoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Springfield corridor',
       paragraphs: [
-        'Greene County is the primary jurisdiction for Springfield (ZIP 65807), Republic, Nixa, and surrounding southwest Missouri communities. Our Greene County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bass Pro corridor delivery protocols, Phelps Grove historic street shuttle staging, and Rountree walk-up long carries.',
+        'Greene County is the primary jurisdiction for Springfield (ZIP 65807), Republic, Nixa, and surrounding southwest Missouri communities. Our Greene County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bass Pro corridor delivery protocols, Phelps Grove historic street shuttle staging, and Rountree walk-up long carries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Ozark and Midwest lanes from Arkansas, Kansas, Texas, and Illinois into Greene County. Pair a reputable interstate linehaul carrier with a Greene County local crew for final-mile shuttle service when your Phelps Grove historic street, Rountree walk-up, or Bass Pro corridor adjacency requires it. Households still weighing Missouri destinations should cross-link to our Republic/Nixa guide for explosive southwest suburban growth comparison, our Columbia guide for Mizzou intellectual culture and central Missouri value, our Kansas City guide for cultural giant and Northland comparison, our Chesterfield guide for St. Louis west-county executive inventory, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 65807.',
         'Bass Pro headquarters volume, Missouri State University academic inbound, and Arkansas spillover shape neighborhood preferences across Springfield. Retail and corporate professionals often target the Bass Pro corridor and Wonders of Wildlife adjacency for walk-to-work proximity. Families prioritizing historic neighborhood character gravitate toward Phelps Grove and Rountree while preserving Greene County school catchments. Arkansas and Kansas spillover buyers frequently choose MSU corridor townhomes for university adjacency at lower carrying costs than Northwest Arkansas growth markets. Texas transferees gravitate toward Rountree craftsman homes for walkable Ozark urban living. Wherever you land in Springfield, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const springfieldMoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

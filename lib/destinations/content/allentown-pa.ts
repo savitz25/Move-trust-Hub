@@ -118,7 +118,7 @@ export const allentownPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Allentown corridor',
       paragraphs: [
-        'Lehigh County is the primary jurisdiction for Allentown (ZIP 18101), South Whitehall, Upper Macungie, Whitehall, and the greater Lehigh Valley Route 22 corridor. Our Lehigh County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-78 and Route 22 corridor deliveries, Center City COI protocols, and suburban shuttle staging.',
+        'Lehigh County is the primary jurisdiction for Allentown (ZIP 18101), South Whitehall, Upper Macungie, Whitehall, and the greater Lehigh Valley Route 22 corridor. Our Lehigh County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-78 and Route 22 corridor deliveries, Center City COI protocols, and suburban shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, and Pennsylvania into the Lehigh Valley corridor. Pair a reputable interstate linehaul carrier with a Lehigh County local crew for final-mile shuttle service when your mixed-use building, new-build subdivision, or tight suburban street requires it. Households still weighing Lehigh Valley corridors should cross-link to our Bethlehem guide for Northampton County comparison, our Easton guide for Delaware River alternatives, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 18101.',
         'Allentown\'s Lehigh Valley Health Network campuses, expanding warehouse economy in Upper Macungie, and Center City revitalization shape neighborhood demand across the county. Healthcare professionals often target Cedar Crest corridor neighborhoods. Logistics-sector employees frequently choose Upper Macungie and airport-adjacent subdivisions. Downtown revitalization draws young professionals to Hamilton Street mixed-use inventory. Wherever you land in Lehigh County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -235,7 +235,7 @@ export const allentownPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

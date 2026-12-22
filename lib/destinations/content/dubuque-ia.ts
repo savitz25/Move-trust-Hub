@@ -118,7 +118,7 @@ export const dubuqueIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Dubuque corridor',
       paragraphs: [
-        'Dubuque County is the primary jurisdiction for Dubuque (ZIP 52001) and surrounding Mississippi bluff communities along the tri-state border. Our Dubuque County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Cable Car district street-access constraints, Washington Street loading-zone protocols, and Eagle Point bluff-street shuttle staging.',
+        'Dubuque County is the primary jurisdiction for Dubuque (ZIP 52001) and surrounding Mississippi bluff communities along the tri-state border. Our Dubuque County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Cable Car district street-access constraints, Washington Street loading-zone protocols, and Eagle Point bluff-street shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated US-20 corridor lanes from Illinois, Wisconsin, Minnesota, California, Texas, New York, and Florida into Dubuque County. Pair a reputable interstate linehaul carrier with a Dubuque County local crew for final-mile shuttle service when your Cable Car district Victorian, Washington Street condo, or Eagle Point hillside lot requires it. Households still weighing Iowa destinations should cross-link to our Cedar Rapids guide for Five Seasons manufacturing-hub comparison, our Decorah guide for Driftless Region outdoor living, our Iowa City guide for university-town culture, our Des Moines guide for capital-city corporate corridor inventory, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52001.',
         'Tri-state commuter demand, river-corridor transfer volume, and historic-architecture buying shape neighborhood preferences across Dubuque. Young professionals and creatives often target Washington Street and the Cable Car district for walkable density. Illinois and Wisconsin spillover buyers frequently choose Eagle Point colonials for bluff views at lower per-square-foot costs than comparable river towns. Families prioritizing schools and views gravitate toward Eagle Point inventory. Wherever you land in Dubuque, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const dubuqueIaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -42,7 +42,6 @@ import { parseCarrierNumber } from '@/lib/verify-dot/schema';
 import {
   shouldShowAvgPrice,
   shouldShowComplaintRatio,
-  shouldShowReputationScore,
 } from '@/lib/data-quality/metrics';
 import { getAutoTransportEvidence } from '@/lib/directory/auto-transport-evidence';
 import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
@@ -152,9 +151,9 @@ function coverageFilterFromUrl(searchParams: URLSearchParams): DirectoryCoverage
   });
 }
 const SORT_OPTIONS: { value: SortOption; label: string }[] = [
+  { value: 'name', label: 'Name (A → Z)' },
   { value: 'relevance', label: 'Identity match' },
-  { value: 'reputation', label: 'Reputation Score (High → Low)' },
-  { value: 'rating', label: 'Customer Rating' },
+  { value: 'rating', label: 'Attributed rating' },
   { value: 'reviews', label: 'Number of Reviews' },
   { value: 'price-low', label: 'Price: Low to High' },
   { value: 'price-high', label: 'Price: High to Low' },
@@ -199,7 +198,13 @@ export function DirectoryClient({
   const [isSearchPending, setIsSearchPending] = useState(false);
 
   const [filters, setFilters] = useState<Partial<DirectoryFilters>>({
-    sort: (searchParams.get('sort') as SortOption) || (initialSearch.trim() ? 'relevance' : 'reputation'),
+    sort: ((): SortOption => {
+      const requested = searchParams.get('sort') as SortOption | null;
+      if (!requested || requested === 'reputation') {
+        return initialSearch.trim() ? 'relevance' : 'name';
+      }
+      return requested;
+    })(),
     minRating: Number(searchParams.get('minRating')) || 0,
     maxPrice: Number(searchParams.get('maxPrice')) || 12000,
     coverage: (searchParams.get('coverage') as DirectoryFilters['coverage']) || 'Any',
@@ -331,7 +336,9 @@ export function DirectoryClient({
     const timer = window.setTimeout(() => {
       const params = new URLSearchParams();
       if (debouncedSearch) params.set('search', debouncedSearch);
-      if (filters.sort && filters.sort !== 'reputation') params.set('sort', filters.sort);
+      if (filters.sort && filters.sort !== 'name' && filters.sort !== 'reputation') {
+        params.set('sort', filters.sort);
+      }
       if (filters.minRating) params.set('minRating', String(filters.minRating));
       if (filters.maxPrice && filters.maxPrice < 12000) params.set('maxPrice', String(filters.maxPrice));
       if (filters.onlyFullService) params.set('full', 'true');
@@ -406,7 +413,7 @@ export function DirectoryClient({
     setSearchInput('');
     setDebouncedSearch('');
     setFilters({
-      sort: 'reputation',
+      sort: 'name',
       minRating: 0,
       maxPrice: 12000,
       coverage: 'Any',
@@ -746,7 +753,6 @@ export function DirectoryClient({
               <thead>
                 <tr>
                   <th className="text-left pl-5">Company</th>
-                  <th>Rep. Score</th>
                   <th>Rating</th>
                   <th>Industry volume</th>
                   <th>Avg Price</th>
@@ -768,11 +774,6 @@ export function DirectoryClient({
                         1000
                       ).toFixed(1)
                     : null;
-                  const showReputation = shouldShowReputationScore({
-                    reputationScore: Number(c.reputationScore) || 0,
-                    reviewCount: Number(c.reviewCount) || 0,
-                    overallRating: Number(c.overallRating) || 0,
-                  });
                   const showRating = displayedRatingValue(c) != null && (Number(c.reviewCount) || 0) > 0;
                   const selected = compareStore.isSelected(c.slug);
                   return (
@@ -805,9 +806,6 @@ export function DirectoryClient({
                             </Badge>
                           ) : null}
                         </div>
-                      </td>
-                      <td className="font-semibold text-center">
-                        {showReputation ? c.reputationScore : '—'}
                       </td>
                       <td>
                         {c.ratingProvenance?.withheldReason ? (

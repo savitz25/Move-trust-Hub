@@ -21,8 +21,8 @@ export default async function AutoTransportHubPage() {
             Compare Auto Transport Companies
           </h2>
           <p className="mt-2 max-w-2xl text-muted-foreground leading-relaxed">
-            Browse and filter top-rated car shipping carriers and brokers. Compare reputation,
-            pricing, open and enclosed services, FMCSA data, and customer reviews.
+            Browse car shipping carriers and brokers in name order. Compare FMCSA authority,
+            pricing, open and enclosed services, and attributed reviews. No proprietary score.
           </p>
         </div>
 

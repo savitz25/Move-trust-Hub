@@ -118,7 +118,7 @@ export const lindenhurstNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lindenhurst corridor',
       paragraphs: [
-        'Suffolk County is the primary jurisdiction for Lindenhurst (ZIP 11757), Babylon, West Islip, Copiague, and the greater South Shore LIRR Babylon Branch corridor. Our Suffolk County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with canal-side shuttle protocols, parkway bridge routing, and South Shore final-mile deliveries.',
+        'Suffolk County is the primary jurisdiction for Lindenhurst (ZIP 11757), Babylon, West Islip, Copiague, and the greater South Shore LIRR Babylon Branch corridor. Our Suffolk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with canal-side shuttle protocols, parkway bridge routing, and South Shore final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and Pennsylvania into the Long Island South Shore corridor. Pair a reputable interstate linehaul carrier with a Suffolk County local crew for final-mile shuttle service when your canal-side street, parkway-restricted approach, or tight suburban block requires it. Households still weighing Downstate corridors should cross-link to our Hicksville guide for Long Island transit-hub comparison, our Massapequa Park guide for Nassau village alternatives, our New Rochelle guide for Westchester coastal comparison, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 11757.',
         'Lindenhurst\'s Great South Bay waterfront, downtown brewery revival, and LIRR Babylon Branch station shape neighborhood demand across Suffolk County. NYC spillover professionals often target Venetian Shores canal communities and LIRR-adjacent blocks. Waterfront-lifestyle households cluster near Great South Bay and West Gilgo corridor access. Families seeking cape-and-ranch inventory choose North Lindenhurst and surrounding South Shore suburbs. Wherever you land in Suffolk County, equal cubic-footage quotes and written canal-side and parkway-routing accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const lindenhurstNyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

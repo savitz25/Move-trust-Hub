@@ -83,7 +83,7 @@ export default async function HowWeScoreMoversPage() {
           <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
             {DIRECTORY_INDEPENDENCE_TAGLINE} Part of the Ask Trust Hub network — common ownership,
             separated research and listing order, no paid placements. This is the canonical
-            methodology for reputation scores, review policy, FMCSA data use, and how we vet
+            methodology for research evidence, review policy, FMCSA data use, and how we vet
             listings under The Ask Trust Hub Standard.
           </p>
           <div className="mt-4">

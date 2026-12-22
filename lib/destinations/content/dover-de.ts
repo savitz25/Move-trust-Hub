@@ -118,7 +118,7 @@ export const doverDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Dover corridor',
       paragraphs: [
-        'Kent County is the primary jurisdiction for Dover (ZIP 19901), Milford, and Smyrna. Our Kent County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Dover AFB gate protocols, Capitol Green parking coordination, and North Dover shuttle staging.',
+        'Kent County is the primary jurisdiction for Dover (ZIP 19901), Milford, and Smyrna. Our Kent County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Dover AFB gate protocols, Capitol Green parking coordination, and North Dover shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Pennsylvania, Maryland, New Jersey, and Florida into Kent County. Pair a reputable interstate linehaul carrier with a Kent County local crew for final-mile shuttle service when your North Dover cul-de-sac, downtown historic row, or base housing unit requires it. Households still weighing Delaware destinations should cross-link to our Milford guide for Mispillion River arts-corridor comparison, our Smyrna guide for Route 1 commuter value, our Lewes guide for Cape Henlopen shoreline lifestyle, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19901.',
         'Government employment stability, military rotation volume, and Pennsylvania spillover buying shape neighborhood preferences across Dover. State agency professionals often target Capitol Green and downtown for walkable capital-city living. PCS families frequently choose base housing corridor inventory or North Dover subdivisions for school access. Buyers prioritizing suburban space gravitate toward North Dover and western Kent County stock. Wherever you land in Dover, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const doverDeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

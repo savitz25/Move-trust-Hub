@@ -118,7 +118,7 @@ export const kenaiAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Kenai corridor',
       paragraphs: [
-        'Kenai Peninsula Borough is the primary jurisdiction for Kenai city (ZIP 99611), Soldotna, and Homer. Our Kenai Peninsula Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with coastal bluff long carries, Nikiski corridor deliveries, and cross-state corporate closing coordination from Washington and California origins.',
+        'Kenai Peninsula Borough is the primary jurisdiction for Kenai city (ZIP 99611), Soldotna, and Homer. Our Kenai Peninsula Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with coastal bluff long carries, Nikiski corridor deliveries, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Kenai Peninsula via the Alaska Highway and Sterling Highway. Pair a reputable interstate linehaul carrier with a Kenai Peninsula Borough local crew for final-mile shuttle service when your property, coastal bluff driveway, or harbor-district traffic window requires it. Households still weighing Alaska corridors should cross-link to our Soldotna guide for central-peninsula healthcare and Kenai River recreation, our Homer guide for artsy Spit community living, our Anchorage guide for urban hub employment, our Ketchikan guide for Inside Passage island living, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99611.',
         'Coastal and river living, petrochemical and fishing economy employment, and Sterling Highway Road System access shape neighborhood preferences across Kenai. Families often target Kenai River corridor subdivisions for fishing access and school convenience. Energy-sector professionals gravitate toward Nikiski corridor housing for refinery commute flexibility. Retirees and remote workers frequently choose Cook Inlet bluff inventory with harbor culture a short drive away. Wherever you land in Kenai, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const kenaiAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -124,7 +124,7 @@ export const palmerAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Palmer corridor',
       paragraphs: [
-        'Matanuska-Susitna Borough is the primary jurisdiction for Palmer city (ZIP 99645) and Wasilla. Our Mat-Su Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with farmstead shuttle deliveries, historic-home accessorial protocols, and cross-state corporate closing coordination from Washington and California origins.',
+        'Matanuska-Susitna Borough is the primary jurisdiction for Palmer city (ZIP 99645) and Wasilla. Our Mat-Su Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with farmstead shuttle deliveries, historic-home accessorial protocols, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Palmer Mat-Su Valley corridor. Pair a reputable interstate linehaul carrier with a Mat-Su Borough local crew for final-mile shuttle service when your farmstead property, gravel driveway, or downtown narrow-street access requires it. Households still weighing Alaska corridors should cross-link to our Wasilla guide for fastest-growing family comparison, our Anchorage guide for urban hub depth, our Fairbanks guide for Interior affordability, our Juneau guide for state-capital employment, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99645.',
         'Historic agricultural living, mountain-view inventory, and Mat-Su Valley safety reputation shape neighborhood preferences across Palmer. Families often target downtown Palmer and Glenn Highway subdivisions for school community culture and walkable heritage character. Farmstead buyers gravitate toward Farm Loop and Butte acreage with mountain views despite rural accessorial requirements. Anchorage commuters frequently choose Palmer over Anchorage proper for safety and small-town character while keeping medical and defense employment within daily reach. Wherever you land in Palmer, equal cubic-footage quotes and written rural-driveway access disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const palmerAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

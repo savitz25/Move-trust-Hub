@@ -118,7 +118,7 @@ export const manchesterNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Manchester corridor',
       paragraphs: [
-        'Hillsborough County is the primary jurisdiction for Manchester city (ZIP 03101), Nashua, and Bedford. Our Hillsborough County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Millyard loft COI deliveries, downtown walk-up shuttle accessorial protocols, and suburban staging coordination.',
+        'Hillsborough County is the primary jurisdiction for Manchester city (ZIP 03101), Nashua, and Bedford. Our Hillsborough County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Millyard loft COI deliveries, downtown walk-up shuttle accessorial protocols, and suburban staging coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Manchester urban corridor. Pair a reputable interstate linehaul carrier with a Hillsborough County local crew for final-mile shuttle service when your loft conversion, walk-up, or narrow downtown street requires it. Households still weighing New Hampshire corridors should cross-link to our Nashua guide for border-commuter comparison, our Bedford guide for affluent-suburb schools, our Concord guide for capital-region stability, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03101.',
         'Millyard tech hiring, healthcare leadership demand, and Massachusetts urban spillover shape neighborhood preferences across Manchester. Creative professionals often target Millyard loft corridors for employment proximity. Healthcare workers frequently choose North End and downtown inventory near hospital campuses. Families gravitate toward established suburban blocks within city limits. Wherever you land in Manchester, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const manchesterNhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

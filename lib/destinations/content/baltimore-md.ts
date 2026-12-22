@@ -118,7 +118,7 @@ export const baltimoreMdContent: CityHubContent = {
     {
       heading: 'City-level mover coverage across the Baltimore corridor',
       paragraphs: [
-        'Baltimore City is the primary jurisdiction for Baltimore (ZIP 21231), Fells Point, Federal Hill, Canton, Locust Point, and surrounding harbor neighborhoods. Our Baltimore City directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and city cost guides — including teams experienced with Fells Point cobblestone shuttle staging, Federal Hill narrow-street long carries, and Locust Point elevator COI protocols.',
+        'Baltimore City is the primary jurisdiction for Baltimore (ZIP 21231), Fells Point, Federal Hill, Canton, Locust Point, and surrounding harbor neighborhoods. Our Baltimore City directory lists local and regional movers with FMCSA licensing, Google ratings, and city cost guides — including teams experienced with Fells Point cobblestone shuttle staging, Federal Hill narrow-street long carries, and Locust Point elevator COI protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover into Baltimore City. Pair a reputable interstate linehaul carrier with a Baltimore City local crew for final-mile shuttle service when your Fells Point rowhouse, Federal Hill colonial, Canton family home, or Locust Point loft conversion requires it. Households still weighing Maryland destinations should cross-link to our Annapolis guide for Naval Academy waterfront culture, our Frederick guide for Catoctin mountain-town culture, our Easton guide for Eastern Shore arts pace, our Severna Park guide for Severn River peninsula prestige, our Bethesda guide for NIH corridor employment, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21231.',
         'Johns Hopkins employment, harbor-city lifestyle demand, and D.C. spillover volume shape neighborhood preferences across Baltimore. Healthcare and academic professionals often target Federal Hill and Locust Point for harbor views and employment proximity. Young professionals gravitate toward Fells Point for cobblestone walkability and waterfront culture. Families prioritizing rowhouse space gravitate toward Canton while preserving Baltimore City neighborhood identity. New York and California spillover households gravitate toward Federal Hill colonials for space at lower per-square-foot costs than coastal metros. Wherever you land in Baltimore, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const baltimoreMdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const manhattanKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Manhattan corridor',
       paragraphs: [
-        'Riley County is the primary jurisdiction for Manhattan (ZIP 66502) and surrounding campus-town and Flint Hills communities. Our Riley County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Aggieville staging protocols, Manhattan West HOA move-day rules, and Flint Hills rural driveway accessorials.',
+        'Riley County is the primary jurisdiction for Manhattan (ZIP 66502) and surrounding campus-town and Flint Hills communities. Our Riley County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Aggieville staging protocols, Manhattan West HOA move-day rules, and Flint Hills rural driveway accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Great Plains lanes from Missouri, Illinois, Texas, California, New York, and Florida into Riley County. Pair a reputable interstate linehaul carrier with a Riley County local crew for final-mile shuttle service when your College Hill cul-de-sac, Manhattan West townhome, or Flint Hills property requires it. Households still weighing Kansas destinations should cross-link to our Lawrence guide for KU and Mass Street comparison, our Topeka guide for capital-region government employment, our Wichita guide for aerospace hub living, our Andover guide for Butler County school alternatives, our Overland Park guide for Johnson County corporate corridors, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66502.',
         'KSU hiring cycles, Fort Riley spillover, and Texas buyer volume shape neighborhood preferences across Manhattan. Research and faculty households often target College Hill and Aggieville for campus proximity. Families prioritizing new-build inventory frequently choose Manhattan West for HOA-managed subdivisions and USD 383 catchments. Flint Hills lifestyle buyers gravitate toward spillover acreage south and east of city limits. Wherever you land in Manhattan, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const manhattanKsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

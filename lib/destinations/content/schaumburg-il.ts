@@ -118,7 +118,7 @@ export const schaumburgIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Schaumburg corridor',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Schaumburg city (ZIP 60193), Hoffman Estates, and northwest suburban communities along the I-90 corridor. Our Cook County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Schaumburg condo elevator deliveries, Woodfield corridor shuttle protocols, and Golf Road suburban accessorial coordination.',
+        'Cook County is the primary jurisdiction for Schaumburg city (ZIP 60193), Hoffman Estates, and northwest suburban communities along the I-90 corridor. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Schaumburg condo elevator deliveries, Woodfield corridor shuttle protocols, and Golf Road suburban accessorial coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Schaumburg northwest-corridor market. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your condo, townhome, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Elgin guide for affordable Kane County comparison, our Des Plaines guide for O\'Hare-proximate transit living, our Skokie guide for CTA-accessible north-shore character, our Bloomington guide for central-Illinois hub comparison, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60193.',
         'Corporate headquarters employment, healthcare campus hiring, and Woodfield corridor retail depth shape neighborhood preferences across Schaumburg. Expressway commuters often target Golf Road and Roselle Road inventory for I-90 access. Woodfield corridor buyers gravitate toward townhomes and condos near corporate campuses. Families frequently choose established subdivision blocks near top-rated school zones. Wherever you land in Schaumburg, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -254,7 +254,7 @@ export const schaumburgIlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

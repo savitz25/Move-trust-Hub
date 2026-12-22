@@ -97,7 +97,11 @@ export interface Company {
   // Reputation
   overallRating: number; // 0-5
   reviewCount: number;
-  reputationScore: number; // 0-100 composite (weighted)
+  /**
+   * Stored editorial composite. Consumer surfaces must not display or sort by it.
+   * Public payloads set this to 0.
+   */
+  reputationScore: number;
   /** Selected display rating. Does not change directory sort or eligibility. */
   ratingProvenance?: import('@/lib/verification/rating-provenance').RatingProvenance;
   /**
@@ -165,6 +169,8 @@ export interface Review {
 
 export type SortOption = 
   | 'relevance'
+  | 'name'
+  /** Legacy URL value. Public order treats this as name A–Z. */
   | 'reputation'
   | 'rating'
   | 'reviews'

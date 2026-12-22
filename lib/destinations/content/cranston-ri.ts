@@ -118,7 +118,7 @@ export const cranstonRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cranston corridor',
       paragraphs: [
-        'Providence County is the primary jurisdiction for Cranston city (ZIP 02910), Providence, Cumberland, and Lincoln. Our Providence County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pawtuxet Village shuttle deliveries, multi-family stairwell accessorial protocols, and Garden City corridor staging.',
+        'Providence County is the primary jurisdiction for Cranston city (ZIP 02910), Providence, Cumberland, and Lincoln. Our Providence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pawtuxet Village shuttle deliveries, multi-family stairwell accessorial protocols, and Garden City corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Cranston Providence County corridor. Pair a reputable interstate linehaul carrier with a Providence County local crew for final-mile shuttle service when your village property, multi-family unit, or narrow suburban street requires it. Households still weighing Rhode Island corridors should cross-link to our Providence guide for cultural capital comparison, our Warwick guide for airport-corridor practicality, our Lincoln guide for peaceful historic value, our Barrington guide for East Bay prestige, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02910.',
         'Providence employment spillover, Pawtuxet Village revitalization, and New York-New Jersey inbound demand shape neighborhood preferences across Cranston. Healthcare and education professionals often target Edgewood and Auburn for Providence proximity. Families frequently choose Oaklawn for suburban school access. Walkability-focused buyers gravitate toward Pawtuxet Village waterfront inventory. Wherever you land in Cranston, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const cranstonRiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -29,7 +29,7 @@ export const sanDiegoCaContent: CityHubContent = {
     'San Diego anchors Southern California\'s most balanced coastal metro — world-class biotech and defense hiring, Navy and Marine Corps installations, surf-and-trail lifestyle from La Jolla to Coronado, and a mild marine climate that stays comfortable while inland valleys bake. North County suburbs like Carlsbad, Oceanside, and Escondido absorb families seeking beach-town access, strong schools, and relative value versus coastal LA without surrendering California wages. Our independent directory lets you compare FMCSA-licensed interstate movers serving San Diego County and the greater I-5 corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'San Diego and North County remain among the highest-intent inbound California destinations for 2026 — drawing Texas, Arizona, Pacific Northwest, Midwest, and intrastate Bay Area households who want coastal quality of life with a more manageable housing ladder than Los Angeles or San Francisco. Whether you are relocating on a corporate transfer to Sorrento Valley biotech, a defense contractor role near General Atomics, or a military PCS to Naval Base San Diego or Camp Pendleton, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown San Diego, La Jolla, Point Loma, East County, and North County communities including Carlsbad, Oceanside, and Escondido — with corridor context for shared I-5 and I-15 delivery lanes. Interstate shipments into San Diego often involve coastal high-rise elevator reservations, HOA-governed master-planned communities, summer peak-season demand on western corridor routes, and the coastal-versus-inland climate split that affects garage contents and patio inventory. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const sanDiegoCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the San Diego metro',
       paragraphs: [
-        'San Diego County is the primary jurisdiction for the city of San Diego, Chula Vista, Carlsbad, Oceanside, Escondido, Vista, San Marcos, and Encinitas — the full coastal-to-inland spectrum from Coronado to Ramona. Many inbound households compare quotes across North County and central San Diego before choosing a final address, and carrier pricing should reflect your exact ZIP rather than a generic metro label. Our San Diego County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'San Diego County is the primary jurisdiction for the city of San Diego, Chula Vista, Carlsbad, Oceanside, Escondido, Vista, San Marcos, and Encinitas — the full coastal-to-inland spectrum from Coronado to Ramona. Many inbound households compare quotes across North County and central San Diego before choosing a final address, and carrier pricing should reflect your exact ZIP rather than a generic metro label. Our San Diego County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Washington, and intrastate California into San Diego County. Pair a reputable interstate linehaul carrier with a San Diego County local crew for final-mile shuttle service when your Carlsbad subdivision, La Jolla hillside property, or downtown high-rise requires it. Compare San Diego against Ventura/Oxnard for coastal Ventura County living, Palmdale/Lancaster for high-desert LA County affordability, and Redding for Northern California outdoor gateway lifestyle — all linked from /moving-to/california.',
       ],
     },
@@ -183,7 +183,7 @@ export const sanDiegoCaContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Seattle-to-Oceanside move and our paddleboards and garage gym equipment were inventoried correctly.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Seattle-to-Oceanside move and our paddleboards and garage gym equipment were inventoried correctly.',
       name: 'Daniel K.',
       detail: 'Moved from Seattle to Oceanside · Spring 2026',
     },
@@ -233,7 +233,7 @@ export const sanDiegoCaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

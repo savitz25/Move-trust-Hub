@@ -27,7 +27,7 @@ export const phoenixAzContent: CityHubContent = {
     'Phoenix — the fifth-largest city in the United States and anchor of the Valley of the Sun — continues to attract California, Illinois, Washington, and Texas households drawn to downtown and midtown revitalization, a diversified tech-aerospace-healthcare economy, and urban amenities at price points well below coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Phoenix and the greater Valley of the Sun remain one of the highest-intent inbound moving markets in the Sunbelt for 2026. Whether you are relocating from Los Angeles, Chicago, Seattle, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Phoenix, Roosevelt Row, Arcadia, Biltmore, and surrounding Maricopa County communities, with corridor context for Scottsdale, Tempe, and East Valley suburbs. Interstate shipments into the Valley often involve summer heat scheduling, HOA move-day windows, new-build subdivision shuttle requirements, and monsoon-season delivery contingency — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -216,7 +216,7 @@ export const phoenixAzContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Phoenix move and scheduled an early-morning unload to beat the summer heat.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our California-to-Phoenix move and scheduled an early-morning unload to beat the summer heat.',
       name: 'David R.',
       detail: 'Moved from San Diego to Downtown Phoenix · July 2026',
     },
@@ -281,7 +281,7 @@ export const phoenixAzContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

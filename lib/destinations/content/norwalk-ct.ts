@@ -118,7 +118,7 @@ export const norwalkCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Norwalk corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Norwalk city (ZIP 06854), Stamford, Greenwich, Westport, Fairfield, and Danbury. Our Fairfield County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with SoNo historic-building deliveries, Rowayton peninsula shuttle protocols, and harbor-area COI staging.',
+        'Fairfield County is the primary jurisdiction for Norwalk city (ZIP 06854), Stamford, Greenwich, Westport, Fairfield, and Danbury. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with SoNo historic-building deliveries, Rowayton peninsula shuttle protocols, and harbor-area COI staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Fairfield County Gold Coast corridor. Pair a reputable interstate linehaul carrier with a Fairfield County local crew for final-mile shuttle service when your SoNo walk-up, Rowayton peninsula block, or harbor condo requires it. Households still weighing Connecticut corridors should cross-link to our Fairfield guide for university-town beach comparison, our Greenwich guide for ultra-exclusive estate logistics, our Stamford guide for Harbor Point corporate density, our Westport guide for Compo Beach prestige, our Danbury guide for western Connecticut value, our New York statewide hub, our New Jersey statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06854.',
         'Maritime Aquarium employment, SoNo arts-district appeal, and New York-New Jersey Metro-North spillover volume shape neighborhood preferences across Norwalk. Young professionals often target SoNo and Washington Street for walkable harbor energy. Families prioritizing schools gravitate toward Cranbury and East Norwalk inventory. Rowayton buyers want peninsula village character with beach association access. Wherever you land in Norwalk, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -253,7 +253,7 @@ export const norwalkCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

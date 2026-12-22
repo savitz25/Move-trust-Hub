@@ -118,7 +118,7 @@ export const lewisburgWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lewisburg corridor',
       paragraphs: [
-        'Greenbrier County is the primary jurisdiction for Lewisburg (ZIP 24901), White Sulphur Springs, Ronceverte, Alderson, and the greater I-64 Southeast West Virginia corridor. Our Greenbrier County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown shuttle protocols, resort-corridor estate deliveries, and rural valley long-carry staging.',
+        'Greenbrier County is the primary jurisdiction for Lewisburg (ZIP 24901), White Sulphur Springs, Ronceverte, Alderson, and the greater I-64 Southeast West Virginia corridor. Our Greenbrier County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown shuttle protocols, resort-corridor estate deliveries, and rural valley long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Maryland, Pennsylvania, North Carolina, and New York into the I-64 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Greenbrier County local crew for final-mile shuttle service when your downtown property, resort-area estate, or rural acreage requires it. Households still weighing mountain lifestyle corridors should cross-link to our Elkins guide for Monongahela National Forest depth, our Morgantown guide for WVU research-market comparison, our Charleston guide for state-capital employment, our Winchester guide for Shenandoah Valley pricing context, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 24901.',
         'Lewisburg\'s Greenbrier Valley Medical Center, resort-corridor hospitality employment, and arts-economy small businesses shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Remote workers cluster in downtown walkable inventory and fiber-ready suburban pockets. Retirees frequently choose Washington Street proximity or White Sulphur Springs resort-area communities. Second-home buyers align closings with tourism-season calendars. Wherever you land in Greenbrier County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -295,7 +295,7 @@ export const lewisburgWvContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

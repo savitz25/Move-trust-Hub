@@ -116,7 +116,7 @@ export const littleRiverScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Little River corridor',
       paragraphs: [
-        'Horry County is the primary jurisdiction for Little River, with northern Strand communities sharing regional carrier networks with North Myrtle Beach and Calabash, NC spillover. Our Horry County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Intracoastal access and NC-border delivery logistics.',
+        'Horry County is the primary jurisdiction for Little River, with northern Strand communities sharing regional carrier networks with North Myrtle Beach and Calabash, NC spillover. Our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Intracoastal access and NC-border delivery logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your waterfront or gated community requires it.',
         'If your closing spans the SC–NC border, confirm which ZIP code and county your destination falls under — Little River (29566) is firmly in Horry County, but nearby Brunswick County, NC communities use different local mover networks and may affect carrier routing for final delivery.',
       ],
@@ -173,7 +173,7 @@ export const littleRiverScContent: CityHubContent = {
     },
     {
       quote:
-        'We compared four FMCSA-licensed carriers on the same cubic footage from our calculator. The reputation scores helped us avoid a broker with open complaints and save over $1,400 versus the lowest phone quote.',
+        'We compared four FMCSA-licensed carriers on the same cubic footage from our calculator. FMCSA complaint records helped us avoid a broker with open complaints and save over $1,400 versus the lowest phone quote.',
       name: 'Susan K.',
       detail: 'Moved from New Jersey to Little River · March 2026',
     },
@@ -218,7 +218,7 @@ export const littleRiverScContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

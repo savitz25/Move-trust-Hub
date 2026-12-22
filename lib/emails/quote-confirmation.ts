@@ -147,7 +147,7 @@ export function buildQuoteConfirmationEmail(
                             ${greeting}
                           </h1>
                           <p style="margin:0;font-size:16px;line-height:1.6;color:#64748b;max-width:440px;">
-                            Thanks for choosing Move Trust Hub. Your request is in — we're already working on matching you with top-rated, licensed interstate movers.
+                            Thanks for choosing Move Trust Hub. Your request is in. Compare licensed interstate movers on FMCSA records and attributed reviews. There is no TrustHub score and no paid ranking.
                           </p>
                         </td>
                       </tr>
@@ -239,7 +239,7 @@ export function buildQuoteConfirmationEmail(
                               </td>
                               <td style="vertical-align:top;padding-left:10px;">
                                 <p style="margin:0 0 2px;font-size:15px;line-height:1.4;color:#0f172a;font-weight:700;">Research movers in our directory</p>
-                                <p style="margin:0;font-size:14px;line-height:1.5;color:#64748b;">Compare FMCSA licensing, reviews, and reputation scores before contacting carriers directly.</p>
+                                <p style="margin:0;font-size:14px;line-height:1.5;color:#64748b;">Compare FMCSA licensing, reviews, and public complaint records before contacting carriers directly.</p>
                               </td>
                             </tr>
                           </table>

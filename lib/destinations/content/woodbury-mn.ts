@@ -118,7 +118,7 @@ export const woodburyMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Woodbury corridor',
       paragraphs: [
-        'Washington County is the primary jurisdiction for Woodbury (ZIP 55125), Stillwater, and surrounding east-metro and St. Croix River communities. Our Washington County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Viking Lakes HOA protocols, Woodbury Lakes estate shuttle staging, and Tamarack Village parking-restricted deliveries.',
+        'Washington County is the primary jurisdiction for Woodbury (ZIP 55125), Stillwater, and surrounding east-metro and St. Croix River communities. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Viking Lakes HOA protocols, Woodbury Lakes estate shuttle staging, and Tamarack Village parking-restricted deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Washington County. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your Viking Lakes high-rise, Woodbury Lakes cul-de-sac, or Bailey Road new-build requires it. Households still weighing Minnesota destinations should cross-link to our Edina guide for Galleria prestige comparison, our Eagan guide for MSP airport south-metro convenience, our Stillwater guide for St. Croix River bluff inventory, our Plymouth guide for Medicine Lake west-metro balance, our Eden Prairie guide for corporate-campus polish, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55125.',
         'Builder closing volume, Wisconsin cross-border spillover, and east-metro school demand shape neighborhood preferences across Woodbury. Corporate transferees and young families often target Viking Lakes and Tamarack Village for walk-to-retail proximity and trail connectivity. Wisconsin spillover buyers frequently choose Woodbury Lakes and Bailey Road colonials for space at lower per-square-foot costs than comparable inner-ring suburbs. Illinois and Iowa households gravitate toward master-planned inventory with deliberate HOA amenities. Wherever you land in Woodbury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const woodburyMnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

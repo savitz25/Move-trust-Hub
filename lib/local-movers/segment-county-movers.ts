@@ -1,7 +1,4 @@
-import {
-  localRelevanceScore,
-  moverQualityScore,
-} from '@/lib/local-movers/rank-county-movers';
+import { localRelevanceScore } from '@/lib/local-movers/rank-county-movers';
 import {
   classifyMoverLocality,
   isTrueLocalMover,
@@ -19,7 +16,7 @@ export type SegmentedCountyMovers = {
   localInState: LocalMover[];
   /** Regional same-state + national / long-distance — never labeled Local. */
   national: LocalMover[];
-  /** Full list: local first, then regional/national — each segment quality-ranked. */
+  /** Full list: local first, then regional/national — each segment in name order. */
   ordered: LocalMover[];
 };
 
@@ -58,9 +55,9 @@ export function segmentCountyMovers(
       const localDiff =
         localRelevanceScore(b, county) - localRelevanceScore(a, county);
       if (localDiff !== 0) return localDiff;
-      const q = moverQualityScore(b) - moverQualityScore(a);
-      if (q !== 0) return q;
-      return a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
+      const nameDiff = a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
+      if (nameDiff !== 0) return nameDiff;
+      return a.id.localeCompare(b.id);
     });
 
   const localSorted = sortSeg(localInState);
@@ -79,8 +76,8 @@ export function isTopRatedEligible(mover: LocalMover): boolean {
 }
 
 /**
- * “Best” / top movers for FAQ and copy — reputation composite + hard exclusions.
- * Prefer true locals when available; never force distant carriers into “best local”.
+ * Local-HQ names for copy. Not a quality rank.
+ * Prefer true locals when available; never label distant same-state HQs as local.
  */
 export function topRatedMoversForCopy(
   movers: LocalMover[],
@@ -97,7 +94,7 @@ export function topRatedMoversForCopy(
   return [];
 }
 
-/** Safer non-local recommendations (never under “best local” phrasing). */
+/** Non-local listings for copy. Not a quality rank and never labeled best local. */
 export function topRatedRegionalForCopy(
   movers: LocalMover[],
   county: LocalCounty,

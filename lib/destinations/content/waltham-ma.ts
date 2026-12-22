@@ -118,7 +118,7 @@ export const walthamMaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Waltham corridor',
       paragraphs: [
-        'Middlesex County is the primary jurisdiction for Waltham city (ZIP 02451), Cambridge, Newton, Lexington, Framingham, and Malden. Our Middlesex County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown loft deliveries, triple-decker accessorial protocols, and Route 128 corridor shuttle staging.',
+        'Middlesex County is the primary jurisdiction for Waltham city (ZIP 02451), Cambridge, Newton, Lexington, Framingham, and Malden. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown loft deliveries, triple-decker accessorial protocols, and Route 128 corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the Route 128 belt. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your downtown loft, triple-decker, or suburban cul-de-sac requires it. Households still weighing Greater Boston employment corridors should cross-link to our Cambridge guide for Kendall Square comparison, our Newton guide for Garden City schools, our Framingham guide for MetroWest commuter-rail access, our Lexington guide for historic-town academics, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02451.',
         'Route 128 biotech hiring, university employment, and New York-New Jersey spillover demand shape neighborhood preferences across Waltham. Life-sciences professionals often target South Waltham and Cedarwood for campus proximity. Moody Street loft buyers prioritize walkable downtown amenities. New York and New Jersey spillover households frequently choose established triple-decker inventory with commuter-rail access. Wherever you land in Waltham, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const walthamMaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

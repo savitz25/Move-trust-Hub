@@ -119,7 +119,7 @@ export const limaOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lima corridor',
       paragraphs: [
-        'Allen County is the primary jurisdiction for Lima city (ZIP 45801), Delphos, Spencerville spillover, and the greater I-75 Northwest Ohio market. Our Allen County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lima downtown shuttle deliveries, Shawnee suburban accessorial protocols, and rural Allen County long-driveway coordination.',
+        'Allen County is the primary jurisdiction for Lima city (ZIP 45801), Delphos, Spencerville spillover, and the greater I-75 Northwest Ohio market. Our Allen County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lima downtown shuttle deliveries, Shawnee suburban accessorial protocols, and rural Allen County long-driveway coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Lima I-75 corridor. Pair a reputable interstate linehaul carrier with an Allen County local crew for final-mile shuttle service when your walk-up, rural property, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Hamilton guide for Butler County creative-river comparison, our Springfield guide for Clark County historic affordability, our Lorain guide for Lake Erie waterfront living, our Sandusky guide for maritime tourism corridors, our Pennsylvania statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45801.',
         'Manufacturing anchor employment, Rhodes State College workforce pipelines, and Ohio Silicon Heartland spillover shape neighborhood preferences across Lima. Manufacturing professionals often target Shawnee and Elmwood inventory for plant-campus proximity. Budget-conscious families gravitate toward ranch and colonial inventory at Allen County\'s lowest price points. Rural buyers prioritize acreage with Lima amenity access. Wherever you land in Lima, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const limaOhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

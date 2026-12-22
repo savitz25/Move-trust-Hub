@@ -118,7 +118,7 @@ export const inclineVillageNvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Incline Village corridor',
       paragraphs: [
-        'Washoe County is the primary jurisdiction for Incline Village (ZIP 89451), Reno, Sparks, and surrounding Reno-Tahoe metro communities. Our Washoe County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crystal Bay lakefront shuttle deliveries, ski-in-access steep-driveway protocols, and Tahoe Rim corridor mountain-home accessorial requirements.',
+        'Washoe County is the primary jurisdiction for Incline Village (ZIP 89451), Reno, Sparks, and surrounding Reno-Tahoe metro communities. Our Washoe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crystal Bay lakefront shuttle deliveries, ski-in-access steep-driveway protocols, and Tahoe Rim corridor mountain-home accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Sierra Nevada lanes from California, Arizona, and Utah into the Incline Village north-shore corridor. Pair a reputable interstate linehaul carrier with a Washoe County local crew for final-mile shuttle service when your Crystal Bay lakefront home, ski-in-access chalet, or Tahoe Rim mountain property requires it. Households still weighing Nevada destinations should cross-link to our Reno guide for Biggest Little City tech-hub comparison, our Sparks guide for East-Reno accessibility, our Carson City guide for Eagle Valley capital stability, our Henderson guide for Clark County family gold standard, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89451.',
         'Lake Tahoe north-shore lifestyle demand, California tax-spillover volume, and ski-resort employment shape neighborhood preferences across Incline Village. Affluent downsizers often target Crystal Bay for lakefront prestige and deliberate Tahoe Rim Trail recreation access. Ski-resort professionals gravitate toward ski-in-access neighborhoods while preserving north-shore catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Tahoe Rim corridor homes for mountain inventory at lower carrying costs than coastal metros — though still at Washoe-Tahoe ultra-premium tiers versus Reno alternatives. Wherever you land in Incline Village, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -240,7 +240,7 @@ export const inclineVillageNvContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

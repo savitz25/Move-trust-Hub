@@ -118,7 +118,7 @@ export const bedfordNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bedford corridor',
       paragraphs: [
-        'Hillsborough County is the primary jurisdiction for Bedford town (ZIP 03110), Nashua, and Manchester. Our Hillsborough County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bedford cul-de-sac shuttle deliveries, estate driveway accessorial protocols, and school-district closing coordination.',
+        'Hillsborough County is the primary jurisdiction for Bedford town (ZIP 03110), Nashua, and Manchester. Our Hillsborough County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bedford cul-de-sac shuttle deliveries, estate driveway accessorial protocols, and school-district closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Bedford affluent-suburban corridor. Pair a reputable interstate linehaul carrier with a Hillsborough County local crew for final-mile shuttle service when your cul-de-sac, estate driveway, or winding suburban road requires it. Households still weighing New Hampshire corridors should cross-link to our Nashua guide for border-commuter comparison, our Manchester guide for urban Millyard living, our Portsmouth guide for Seacoast prestige, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03110.',
         'School-district reputation, Route 128 executive spillover, and Massachusetts affluent-suburban migration shape neighborhood preferences across Bedford. Families with school-age children often target Bedford Village and South Bedford for district proximity. Executive commuters frequently choose Route 101 corridor inventory for Everett Turnpike access. Remote workers gravitate toward estate properties with home-office space. Wherever you land in Bedford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const bedfordNhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

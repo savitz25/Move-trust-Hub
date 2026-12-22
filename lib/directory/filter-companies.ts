@@ -49,12 +49,14 @@ function compareBySort(
   b: Company,
   sort: DirectoryFilters['sort'] | undefined
 ): number {
-  const mode = sort || 'reputation';
+  const mode = !sort || sort === 'reputation' ? 'name' : sort;
   switch (mode) {
     case 'relevance':
-      return String(a.id).localeCompare(String(b.id));
+      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
+    case 'name':
+      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
     case 'reputation':
-      return b.reputationScore - a.reputationScore;
+      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
     case 'rating':
       return b.overallRating - a.overallRating;
     case 'reviews':
@@ -80,7 +82,7 @@ function compareBySort(
         }
       );
     default:
-      return b.reputationScore - a.reputationScore;
+      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
   }
 }
 

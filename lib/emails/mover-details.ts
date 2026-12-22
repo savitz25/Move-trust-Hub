@@ -84,7 +84,6 @@ export function buildMoverDetailsEmailHtml(data: MoverDetailsEmailData): string 
               <p style="margin:0 0 8px;font-size:15px;line-height:1.6;color:#334155;">${intro} <strong style="color:#0f172a;">${escapeHtml(data.companyName)}</strong>.</p>
               <p style="margin:0 0 20px;font-size:14px;line-height:1.6;color:#64748b;">Saved to your My Move shortlist. Review the profile, compare carriers, and verify FMCSA licensing before you book.</p>
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-                ${detailRow('Reputation score', `${data.reputationScore}`)}
                 ${detailRow('Overall rating', `${data.overallRating.toFixed(1)} / 5 (${data.reviewCount.toLocaleString()} reviews)`)}
                 ${detailRow('Headquarters', `${escapeHtml(formatCompanyHeadquarters(data.headquarters))}${founded}`)}
                 ${detailRow('USDOT', data.usdotNumber ? escapeHtml(data.usdotNumber) : '—')}
@@ -123,7 +122,6 @@ export function buildMoverDetailsEmailText(data: MoverDetailsEmailData): string 
     '',
     `Here are the details you asked for about ${data.companyName}.`,
     '',
-    `Reputation score: ${data.reputationScore}`,
     `Overall rating: ${data.overallRating.toFixed(1)} / 5 (${data.reviewCount} reviews)`,
     `Headquarters: ${formatCompanyHeadquarters(data.headquarters)}${data.foundedLabel ? ` • ${data.foundedLabel}` : ''}`,
     `USDOT: ${data.usdotNumber || '—'}`,

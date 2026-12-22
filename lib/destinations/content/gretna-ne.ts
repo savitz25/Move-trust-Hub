@@ -118,7 +118,7 @@ export const gretnaNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Gretna corridor',
       paragraphs: [
-        'Sarpy County is the primary jurisdiction for Gretna (ZIP 68028), Arbor Hills, Papillion, La Vista, and surrounding Omaha–Lincoln corridor communities. Our Sarpy County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Arbor Hills HOA-gated shuttle deliveries, Schramm Park bluff long carries, and builder-subdivision move-day protocols.',
+        'Sarpy County is the primary jurisdiction for Gretna (ZIP 68028), Arbor Hills, Papillion, La Vista, and surrounding Omaha–Lincoln corridor communities. Our Sarpy County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Arbor Hills HOA-gated shuttle deliveries, Schramm Park bluff long carries, and builder-subdivision move-day protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Gretna Sarpy corridor. Pair a reputable interstate linehaul carrier with a Sarpy County local crew for final-mile shuttle service when your Arbor Hills cul-de-sac, Schramm Park bluff home, or master-planned gated community requires it. Households still weighing Nebraska destinations should cross-link to our Papillion guide for top-ranked Sarpy County suburb comparison, our La Vista guide for City Centre civic innovation, our Elkhorn guide for West Omaha elite schools, our Omaha guide for economic powerhouse employment, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68028.',
         'Omaha corporate employment, Arbor Hills builder growth, and Sarpy County school reputation shape neighborhood preferences across Gretna. Fortune 500 professionals often target Arbor Hills for master-planned inventory and newer-build school catchments. Outdoor-oriented families gravitate toward Schramm Park corridors while preserving Sarpy County recreation access. Iowa, Kansas, Colorado, and Texas remote workers frequently choose Gretna corridor ranches for Omaha employment reach at lower carrying costs than coastal metros. California and New York downsizers increasingly anchor in established Gretna blocks for walkable downtown charm. Wherever you land in Gretna, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const gretnaNeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

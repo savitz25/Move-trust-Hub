@@ -118,7 +118,7 @@ export const lincolnNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lincoln corridor',
       paragraphs: [
-        'Lancaster County is the primary jurisdiction for Lincoln (ZIP 68508) and surrounding capital-city communities along the UNL and I-80 corridors. Our Lancaster County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Haymarket walk-up deliveries, Near South shuttle staging, and Irvingdale corridor suburban accessorial protocols.',
+        'Lancaster County is the primary jurisdiction for Lincoln (ZIP 68508) and surrounding capital-city communities along the UNL and I-80 corridors. Our Lancaster County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Haymarket walk-up deliveries, Near South shuttle staging, and Irvingdale corridor suburban accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Lincoln Lancaster corridor. Pair a reputable interstate linehaul carrier with a Lancaster County local crew for final-mile shuttle service when your Haymarket walk-up, Near South narrow street, or Irvingdale cul-de-sac requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse comparison, our Papillion guide for top-ranked Sarpy County suburb inventory, our Gretna guide for explosive growth gateway corridors, our Kearney guide for central I-80 hub stability, our Hastings guide for college-town value comparison, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68508.',
         'UNL employment density, state-government stability, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Lincoln. University professionals often target Near South and Haymarket for walk-to-campus proximity and downtown retail culture. Families prioritizing suburban inventory gravitate toward Irvingdale and Bethany while preserving Lancaster County school catchments. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Lincoln, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const lincolnNeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

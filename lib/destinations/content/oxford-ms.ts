@@ -119,7 +119,7 @@ export const oxfordMsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Oxford corridor',
       paragraphs: [
-        'Lafayette County is the primary jurisdiction for Oxford city (ZIP 38655) and surrounding North Mississippi communities. Our Lafayette County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle deliveries, faculty-estate accessorial protocols, and cross-state university closing coordination from Louisiana and Tennessee origins.',
+        'Lafayette County is the primary jurisdiction for Oxford city (ZIP 38655) and surrounding North Mississippi communities. Our Lafayette County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle deliveries, faculty-estate accessorial protocols, and cross-state university closing coordination from Louisiana and Tennessee origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Louisiana, Tennessee, Alabama, Texas, and Florida into the Oxford North Mississippi corridor. Pair a reputable interstate linehaul carrier with a Lafayette County local crew for final-mile shuttle service when your historic property, narrow street, or campus-adjacent address requires it. Households still weighing Mississippi corridors should cross-link to our Jackson guide for state-capital employment comparison, our Madison guide for A+ school suburb living, our Hattiesburg guide for Hub City university economy context, our Gulfport guide for Gulf Coast coastal comparison, and our Mississippi statewide hub at /moving-to/mississippi for side-by-side comparison before you commit to ZIP 38655.',
         'Sophisticated college-town living, Ole Miss employment, and culinary-scene reputation shape neighborhood preferences across Oxford. Faculty households often target College Hill and Old Taylor Road for campus proximity and Lafayette County school access. Remote workers gravitate toward Square-adjacent walkable inventory for restaurant and retail density. Outdoor enthusiasts frequently choose subdivisions near Sardis Lake and Holly Springs National Forest with weekend recreation flexibility. Wherever you land in Oxford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const oxfordMsContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

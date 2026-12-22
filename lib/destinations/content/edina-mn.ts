@@ -118,7 +118,7 @@ export const edinaMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Edina corridor',
       paragraphs: [
-        'Hennepin County is the primary jurisdiction for Edina (ZIP 55424), Plymouth, Eden Prairie, Maple Grove, Wayzata, and surrounding west-metro and south-metro communities. Our Hennepin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with 50th & France tower protocols, Centennial Lakes HOA move-day coordination, and Country Club estate shuttle staging.',
+        'Hennepin County is the primary jurisdiction for Edina (ZIP 55424), Plymouth, Eden Prairie, Maple Grove, Wayzata, and surrounding west-metro and south-metro communities. Our Hennepin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with 50th & France tower protocols, Centennial Lakes HOA move-day coordination, and Country Club estate shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Hennepin County. Pair a reputable interstate linehaul carrier with a Hennepin County local crew for final-mile shuttle service when your 50th & France high-rise, Morningside cul-de-sac, or Country Club estate requires it. Households still weighing Minnesota destinations should cross-link to our Wayzata guide for Lake Minnetonka luxury comparison, our Plymouth guide for Medicine Lake balanced standard, our Eden Prairie guide for corporate-campus polish, our Woodbury guide for east-metro master-planned growth, our Eagan guide for MSP airport south-metro convenience, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55424.',
         'School prestige demand, coastal and Chicagoland spillover, and finance-and-healthcare employment density shape neighborhood preferences across Edina. Young professionals and empty-nesters often target 50th & France and Centennial Lakes for walk-to-retail proximity and trail connectivity. New York and California spillover buyers frequently choose Morningside colonials for historic character at lower carrying costs than comparable coastal inventory. Families prioritizing estate living gravitate toward Country Club while preserving Edina Public Schools catchments. Wherever you land in Edina, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const edinaMnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

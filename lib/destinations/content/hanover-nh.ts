@@ -118,7 +118,7 @@ export const hanoverNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hanover corridor',
       paragraphs: [
-        'Grafton County is the primary jurisdiction for Hanover town (ZIP 03755), Lebanon, and surrounding Upper Valley communities. Our Grafton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with College Hill walk-up deliveries, rural Upper Valley shuttle accessorial protocols, and winter driveway staging.',
+        'Grafton County is the primary jurisdiction for Hanover town (ZIP 03755), Lebanon, and surrounding Upper Valley communities. Our Grafton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with College Hill walk-up deliveries, rural Upper Valley shuttle accessorial protocols, and winter driveway staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Hanover and Upper Valley corridor. Pair a reputable interstate linehaul carrier with a Grafton County local crew for final-mile shuttle service when your walk-up, village home, or narrow rural driveway requires it. Households still weighing New Hampshire corridors should cross-link to our Lebanon guide for Dartmouth-Hitchcock Medical Center and tech-corridor comparison, our Dover guide for Seacoast riverside living, our Amherst guide for Hillsborough County school-district prestige, our Merrimack guide for Nashua–Manchester corridor suburbs, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03755.',
         'Dartmouth College hiring, Upper Valley healthcare demand, and Massachusetts-New York academic spillover shape neighborhood preferences across Hanover. Faculty and staff often target College Hill and downtown for campus proximity. Families frequently choose Etna and Lyme corridors for village character and school access. Remote workers from California and Connecticut gravitate toward scenic Upper Valley inventory with tax-advantaged carrying costs. Wherever you land in Hanover, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const hanoverNhContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

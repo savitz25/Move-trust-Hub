@@ -118,7 +118,7 @@ export const scrantonPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Scranton corridor',
       paragraphs: [
-        'Lackawanna County is the primary jurisdiction for Scranton city (ZIP 18503), Dunmore, Clarks Summit, South Abington Township, and the greater I-81 Northeast PA corridor. Our Lackawanna County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, downtown loft deliveries, and historic rowhome accessorial protocols.',
+        'Lackawanna County is the primary jurisdiction for Scranton city (ZIP 18503), Dunmore, Clarks Summit, South Abington Township, and the greater I-81 Northeast PA corridor. Our Lackawanna County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, downtown loft deliveries, and historic rowhome accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Pennsylvania, Maryland, and Florida into the I-81 Scranton corridor. Pair a reputable interstate linehaul carrier with a Lackawanna County local crew for final-mile shuttle service when your hillside property, downtown loft, or suburban cul-de-sac requires it. Households still weighing Northeast Pennsylvania corridors should cross-link to our Bethlehem guide for Lehigh Valley comparison, our Philadelphia guide, our Elmira guide for Southern Tier alternatives, our New Jersey statewide hub, our New York statewide hub, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 18503.',
         'Geisinger Commonwealth hiring, University of Scranton employment, and New York-New Jersey spillover demand shape neighborhood preferences across Lackawanna County. Healthcare professionals often target neighborhoods near the medical campus. New York and New Jersey spillover buyers frequently choose Clarks Summit and South Abington for school quality and suburban inventory. Downtown revitalization attracts loft buyers and remote workers seeking walkable Electric City amenities. Northern township buyers prioritize acreage and Pocono outdoor access. Wherever you land in Lackawanna County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const scrantonPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

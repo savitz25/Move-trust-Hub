@@ -118,7 +118,7 @@ export const desPlainesIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Des Plaines corridor',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Des Plaines city (ZIP 60016), Park Ridge, and northwest suburban communities along the O\'Hare corridor. Our Cook County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Des Plaines condo elevator deliveries, Big Bend suburban accessorial protocols, and Milwaukee Avenue shuttle coordination.',
+        'Cook County is the primary jurisdiction for Des Plaines city (ZIP 60016), Park Ridge, and northwest suburban communities along the O\'Hare corridor. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Des Plaines condo elevator deliveries, Big Bend suburban accessorial protocols, and Milwaukee Avenue shuttle coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Des Plaines O\'Hare-corridor market. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your condo, walk-up, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Elgin guide for affordable Kane County comparison, our Schaumburg guide for corporate-retail suburb living, our Skokie guide for CTA-accessible north-shore character, our Bloomington guide for central-Illinois hub comparison, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60016.',
         'O\'Hare-corridor employment, Metra and CTA transit access, and diverse community character shape neighborhood preferences across Des Plaines. Transit commuters often target downtown and Milwaukee Avenue inventory for station proximity. Big Bend families gravitate toward established colonial blocks near Maine West corridor schools. River Road buyers choose trail-adjacent properties with expressway convenience. Wherever you land in Des Plaines, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -254,7 +254,7 @@ export const desPlainesIlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

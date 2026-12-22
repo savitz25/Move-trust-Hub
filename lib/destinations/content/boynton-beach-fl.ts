@@ -24,10 +24,10 @@ export const boyntonBeachFlContent: CityHubContent = {
       '2026 interstate moving costs to Boynton Beach FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Boynton Beach delivers Palm Beach County coastal living at a more accessible price point than Boca Raton — with Oceanfront Park, a growing family-suburb corridor, and strong 55+ community options between Delray Beach and West Palm Beach. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Palm Beach County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Boynton Beach delivers Palm Beach County coastal living at a more accessible price point than Boca Raton — with Oceanfront Park, a growing family-suburb corridor, and strong 55+ community options between Delray Beach and West Palm Beach. Our independent directory lets you compare FMCSA-licensed interstate movers and Palm Beach County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Boynton Beach continues to attract families, remote workers, and retirees who want Atlantic beach access and Palm Beach County amenities without the premium price tags found farther south. Whether you are moving from Michigan with a suburban household or downsizing from a Northeast colonial into a beachside condo, start with an accurate inventory, FMCSA carrier verification, and side-by-side quotes on equal cubic footage.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That transparency helps you compare reputation scores and county-level movers without pressure from a single broker or van line salesperson.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That transparency helps you compare public records and county-level movers without pressure from a single broker or van line salesperson.',
     'This guide covers movers serving Boynton Beach, Ocean Ridge, Hypoluxo, and the corridor between Delray Beach and Lake Worth Beach. Interstate deliveries into oceanfront condos and 55+ communities along Federal Highway and A1A frequently involve elevator reservations, HOA move certificates, and seasonal scheduling constraints that should be disclosed before you book.',
   ],
   routeLinks: [
@@ -115,7 +115,7 @@ export const boyntonBeachFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in Boynton Beach',
       paragraphs: [
-        'Palm Beach County is the primary jurisdiction for Boynton Beach, with neighboring Delray Beach to the south and Lake Worth Beach to the north sharing many of the same regional carriers. Our Palm Beach County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Palm Beach County is the primary jurisdiction for Boynton Beach, with neighboring Delray Beach to the south and Lake Worth Beach to the north sharing many of the same regional carriers. Our Palm Beach County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. Pair a reputable interstate linehaul carrier with a Palm Beach County local crew for final-mile service when your building or community requires it.',
       ],
     },
@@ -177,7 +177,7 @@ export const boyntonBeachFlContent: CityHubContent = {
     },
     {
       quote:
-        'Reputation scores and FMCSA data helped us pick a carrier with a clean safety record. No surprise stair fees at our Oceanfront Park area building because we disclosed everything upfront.',
+        'FMCSA records helped us pick a carrier with a clean safety record. No surprise stair fees at our Oceanfront Park area building because we disclosed everything upfront.',
       name: 'Kevin & Rachel B.',
       detail: 'Relocated from New York to Boynton Beach · November 2025',
     },

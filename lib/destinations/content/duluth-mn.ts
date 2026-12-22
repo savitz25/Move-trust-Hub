@@ -118,7 +118,7 @@ export const duluthMnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Duluth corridor',
       paragraphs: [
-        'St. Louis County is the primary jurisdiction for Duluth city (ZIP 55802) and surrounding north-country communities along the North Shore. Our St. Louis County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, Canal Park waterfront accessorial protocols, Congdon Park estate driveway coordination, and I-35 northbound staging.',
+        'St. Louis County is the primary jurisdiction for Duluth city (ZIP 55802) and surrounding north-country communities along the North Shore. Our St. Louis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, Canal Park waterfront accessorial protocols, Congdon Park estate driveway coordination, and I-35 northbound staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into the Duluth Lake Superior corridor. Pair a reputable interstate linehaul carrier with a St. Louis County local crew for final-mile shuttle service when your hillside Victorian or Canal Park walk-up requires it. Households still weighing Minnesota corridors should cross-link to our Plymouth, Eden Prairie, Woodbury, Maple Grove, Edina, Eagan, Stillwater, Wayzata, and Rochester guides, plus our Minnesota statewide hub at /moving-to/minnesota, before you commit to ZIP 55802.',
         'Lake Superior outdoor lifestyle, craft-district neighborhood energy, and Wisconsin-Illinois lake-country spillover shape preferences across Duluth. Outdoor enthusiasts often target Canal Park and Lakewalk-adjacent inventory for harbor walkability. Creative professionals frequently choose Lincoln Park for brewery corridor character and affordable bungalow stock. Families prioritizing hillside prestige gravitate toward Congdon Park estates with Superior views. West Duluth and Lakeside buyers value working-waterfront history with genuine neighborhood loyalty. Wherever you land in Duluth, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes on steep north-country streets.',
       ],
@@ -260,7 +260,7 @@ export const duluthMnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

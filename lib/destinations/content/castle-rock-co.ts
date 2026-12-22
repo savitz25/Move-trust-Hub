@@ -115,7 +115,7 @@ export const castleRockCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Castle Rock corridor',
       paragraphs: [
-        'Douglas County is the primary jurisdiction for Castle Rock (ZIP 80104), Parker, Lone Tree, Larkspur, and the full south-metro suburban footprint between Denver and Colorado Springs. Our Douglas County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA move-day coordination, master-planned community shuttle logistics, and new-construction delivery protocols.',
+        'Douglas County is the primary jurisdiction for Castle Rock (ZIP 80104), Parker, Lone Tree, Larkspur, and the full south-metro suburban footprint between Denver and Colorado Springs. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA move-day coordination, master-planned community shuttle logistics, and new-construction delivery protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-25 lanes from California, Texas, Florida, and New York into the Castle Rock corridor. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your Meadows cul-de-sac, Crystal Valley interior street, or downtown Castle Rock townhome requires it.',
         'Households still weighing south-metro options should cross-link to our Parker guide for upscale Douglas County alternatives, our Denver guide for urban employment access 30 miles north, and our Colorado Springs guide for aerospace and military corridors 40 miles south. Colorado\'s statewide hub at /moving-to/colorado offers side-by-side comparison before you commit to ZIP 80104.',
       ],
@@ -235,7 +235,7 @@ export const castleRockCoContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

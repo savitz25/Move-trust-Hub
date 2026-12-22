@@ -118,7 +118,7 @@ export const ketchikanAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Ketchikan corridor',
       paragraphs: [
-        'Ketchikan Gateway Borough is the primary jurisdiction for Ketchikan city (ZIP 99901) and surrounding Revillagigedo Island communities. Our Ketchikan Gateway Borough directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with barge final-mile coordination, hillside long carries, and cross-state marine closing coordination from Washington and California origins.',
+        'Ketchikan Gateway Borough is the primary jurisdiction for Ketchikan city (ZIP 99901) and surrounding Revillagigedo Island communities. Our Ketchikan Gateway Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with barge final-mile coordination, hillside long carries, and cross-state marine closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate Pacific Northwest lanes into Southeast Alaska with barge partners for Inside Passage final-mile delivery. Pair a reputable interstate linehaul carrier with a Ketchikan Gateway Borough local crew for final-mile shuttle service when your property, steep driveway, or cruise-season harbor traffic window requires it. Households still weighing Alaska corridors should cross-link to our Sitka guide for #1 safest maritime heritage living, our Juneau guide for state-capital government employment, our Anchorage guide for Road System urban hub access, our Homer guide for Kenai Peninsula End-of-the-Road recreation, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99901.',
         'Rainforest coastal lifestyle, Inside Passage harbor culture, and tourism-maritime employment shape neighborhood preferences across Ketchikan. Families often target established South Tongass Highway neighborhoods for school access and community character. Tourism and maritime professionals gravitate toward downtown and harbor-adjacent blocks for commute flexibility. Remote workers frequently choose hillside inventory with trail and Tongass Narrows culture a short drive away. Wherever you land in Ketchikan, equal cubic-footage quotes and written barge final-mile disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const ketchikanAkContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

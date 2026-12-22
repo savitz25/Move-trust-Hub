@@ -118,7 +118,7 @@ export const fortWayneInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Fort Wayne corridor',
       paragraphs: [
-        'Allen County is the primary jurisdiction for Fort Wayne city (ZIP 46802), New Haven, and Huntertown. Our Allen County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with riverfront shuttle deliveries, Aboite suburban accessorial protocols, and cross-border closing coordination from Michigan and Ohio origins.',
+        'Allen County is the primary jurisdiction for Fort Wayne city (ZIP 46802), New Haven, and Huntertown. Our Allen County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with riverfront shuttle deliveries, Aboite suburban accessorial protocols, and cross-border closing coordination from Michigan and Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Michigan, Ohio, Illinois, and California into the Fort Wayne Northeast Indiana corridor. Pair a reputable interstate linehaul carrier with an Allen County local crew for final-mile shuttle service when your riverfront property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Columbus IN guide for Cummins corporate comparison, our Bloomington guide for university-town living, our Muncie and Evansville guides for affordable-tier markets, our Ohio statewide hub at /moving-to/ohio — including our Toledo-adjacent Cleveland and Mentor guides for lakefront comparison — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46802.',
         'Riverfront redevelopment, healthcare network expansion, and Aboite suburban growth shape neighborhood preferences across Fort Wayne. Families often target Aboite and Jefferson Pointe corridors for school reputation and retail access. Downtown buyers gravitate toward The Landing and riverfront inventory with walkable amenities. Professionals frequently choose established suburban blocks near I-69 corridor employment. Wherever you land in Allen County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const fortWayneInContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

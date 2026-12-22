@@ -28,7 +28,7 @@ export const daphneAlContent: CityHubContent = {
     'Daphne defines eastern Mobile Bay living — the "Jubilee City" where rare tidal phenomena draw crowds to shoreline neighborhoods prized for safety, top-rated Baldwin County schools, and a quality-of-life profile that attracts Florida, Texas, Georgia, and Northeast households seeking bay-front tranquility without Pensacola or New Orleans urban intensity. Tree-lined streets, bluff-top views over Mobile Bay, and a commuter-friendly position between Mobile employers and Gulf beaches make Daphne a premier Baldwin County address. Our independent directory lets you compare FMCSA-licensed interstate movers serving Daphne, Spanish Fort spillover, and the greater eastern shore corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Daphne and the eastern Mobile Bay shore rank among Alabama\'s most desirable inbound moving destinations for 2026. Whether you are relocating from Jacksonville, Atlanta, Houston, Chicago, or a Mid-Atlantic metro chasing Jubilee City bay living and Baldwin County\'s safety reputation, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Daphne, Montrose, Fairhope-adjacent bay communities, and Spanish Fort spillover on the eastern shore, with corridor context for Mobile Bay Causeway deliveries and shared I-10 access lanes. Interstate shipments into Daphne often involve bluff-top long carries, HOA-governed bay neighborhoods, summer peak-season demand overlapping hurricane contingency windows, and Causeway traffic that affects delivery scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const daphneAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Daphne eastern shore',
       paragraphs: [
-        'Baldwin County is the primary jurisdiction for Daphne, Spanish Fort, Fairhope, Foley, and Gulf Shores — Alabama\'s coastal growth powerhouse. Our Baldwin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Daphne\'s established neighborhoods and premium subdivisions often involve HOA move-in certificates, COI requirements, and bluff-top access challenges that differ from Foley\'s inland retail corridor or Gulf Shores\' beachfront condo logistics.',
+        'Baldwin County is the primary jurisdiction for Daphne, Spanish Fort, Fairhope, Foley, and Gulf Shores — Alabama\'s coastal growth powerhouse. Our Baldwin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Daphne\'s established neighborhoods and premium subdivisions often involve HOA move-in certificates, COI requirements, and bluff-top access challenges that differ from Foley\'s inland retail corridor or Gulf Shores\' beachfront condo logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, Georgia, Texas, and the Northeast into coastal Alabama. Pair a reputable interstate linehaul carrier with a Baldwin County local crew for final-mile shuttle service when your Daphne bluff property or gated bay neighborhood requires it. Compare Daphne against Foley for inland retail-growth value, and Fairhope & Gulf Shores for artistic downtown culture and resort beach living — all linked from /moving-to/alabama.',
       ],
     },
@@ -176,7 +176,7 @@ export const daphneAlContent: CityHubContent = {
     },
     {
       quote:
-        'The reputation scores helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Atlanta-to-Daphne move and hurricane-season contingency language was already in the contract before August closing.',
+        'FMCSA complaint records helped us avoid a broker with complaint spikes. We booked a carrier with a Satisfactory FMCSA rating for our Atlanta-to-Daphne move and hurricane-season contingency language was already in the contract before August closing.',
       name: 'Daniel M.',
       detail: 'Moved from Atlanta to Daphne · August 2025',
     },
@@ -226,7 +226,7 @@ export const daphneAlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

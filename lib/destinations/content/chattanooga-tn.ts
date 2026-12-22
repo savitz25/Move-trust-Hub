@@ -116,7 +116,7 @@ export const chattanoogaTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Chattanooga metro',
       paragraphs: [
-        'Hamilton County is the primary jurisdiction for Chattanooga, East Brainerd, Hixson, Ooltewah, and Lookout Mountain communities on both sides of the Tennessee–Georgia line. Bradley County to the northeast serves Cleveland and Charleston spillover for families comparing the greater Chattanooga employment basin. Our Hamilton County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain-grade shuttle protocols and riverfront downtown deliveries.',
+        'Hamilton County is the primary jurisdiction for Chattanooga, East Brainerd, Hixson, Ooltewah, and Lookout Mountain communities on both sides of the Tennessee–Georgia line. Bradley County to the northeast serves Cleveland and Charleston spillover for families comparing the greater Chattanooga employment basin. Our Hamilton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain-grade shuttle protocols and riverfront downtown deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Atlanta, Chicago, Detroit, and the Northeast into Southeast Tennessee. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your Lookout Mountain driveway, gated Ooltewah subdivision, or North Shore condo requires it.',
       ],
     },
@@ -230,7 +230,7 @@ export const chattanoogaTnContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

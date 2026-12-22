@@ -116,7 +116,7 @@ export const atlanticBeachScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Atlantic Beach corridor',
       paragraphs: [
-        'Horry County is the primary jurisdiction for Atlantic Beach, and our Horry County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with compact beach-town shuttle delivery and oceanfront parking logistics.',
+        'Horry County is the primary jurisdiction for Atlantic Beach, and our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with compact beach-town shuttle delivery and oceanfront parking logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Mid-Atlantic, and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your street cannot accommodate a full-size trailer.',
         'Compare Atlantic Beach with sibling Grand Strand hubs — North Myrtle Beach for Main Street and Cherry Grove, Surfside Beach for Family Beach pier-town living, and Garden City Beach for pier-village charm spanning Horry and Georgetown counties — using our Myrtle Beach cluster guides before you finalize a destination neighborhood.',
       ],
@@ -188,7 +188,7 @@ export const atlanticBeachScContent: CityHubContent = {
     },
     {
       quote:
-        'We compared four FMCSA-licensed carriers on the same cubic footage. The reputation scores helped us pick a carrier with a clean complaint history for our heirloom furniture move.',
+        'We compared four FMCSA-licensed carriers on the same cubic footage. FMCSA complaint records helped us pick a carrier with a clean complaint history for our heirloom furniture move.',
       name: 'Patricia H.',
       detail: 'Moved from Pennsylvania to Atlantic Beach · February 2026',
     },
@@ -233,7 +233,7 @@ export const atlanticBeachScContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

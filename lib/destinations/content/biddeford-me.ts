@@ -118,7 +118,7 @@ export const biddefordMeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Biddeford corridor',
       paragraphs: [
-        'York County is the primary jurisdiction for Biddeford (ZIP 04005) and surrounding Saco-Biddeford metro communities. Our York County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pepperell Mill Campus loft deliveries, downtown walk-up accessorial protocols, and Saco River corridor staging.',
+        'York County is the primary jurisdiction for Biddeford (ZIP 04005) and surrounding Saco-Biddeford metro communities. Our York County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pepperell Mill Campus loft deliveries, downtown walk-up accessorial protocols, and Saco River corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Biddeford mill-district corridor. Pair a reputable interstate linehaul carrier with a York County local crew for final-mile shuttle service when your mill loft, downtown walk-up, or narrow Saco River block requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our South Portland guide for waterfront commercial corridors, our Brunswick guide for Bowdoin college-town living, our Falmouth guide for affluent-suburban comparison, our Kennebunk guide for historic coastal luxury, our Bangor guide for central Maine value, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our Texas statewide hub, our Florida statewide hub, our California statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04005.',
         'University of New England hiring, Pepperell Mill Campus creative economy growth, and Massachusetts-New York mill-district spillover shape neighborhood preferences across Biddeford. Healthcare and education professionals often target Hillcrest and downtown for UNE proximity. Creative-economy buyers gravitate toward Pepperell Mill Campus loft inventory. Families frequently choose suburban colonials with Saco River trail access. Remote workers from California and Texas target mill conversions for character and beach proximity. Wherever you land in Biddeford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -260,7 +260,7 @@ export const biddefordMeContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

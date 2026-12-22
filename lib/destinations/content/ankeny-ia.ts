@@ -118,7 +118,7 @@ export const ankenyIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ankeny corridor',
       paragraphs: [
-        'Polk County is the primary jurisdiction for Ankeny (ZIP 50023), Des Moines, West Des Moines, and surrounding metro communities. Our Polk County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Prairie Trail HOA protocols, North Ankeny new-build accessorials, and Uptown mixed-use elevator scheduling.',
+        'Polk County is the primary jurisdiction for Ankeny (ZIP 50023), Des Moines, West Des Moines, and surrounding metro communities. Our Polk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Prairie Trail HOA protocols, North Ankeny new-build accessorials, and Uptown mixed-use elevator scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Prairie Trail townhome, North Ankeny cul-de-sac, or Uptown building requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Des Moines guide for capital-city riverwalk living, our Waukee guide for Dallas County trail inventory, our Iowa City guide for university-town culture, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50023.',
         'School-district demand, Des Moines employment spillover, and Chicagoland buyer volume shape neighborhood preferences across Ankeny. Families prioritizing nationally ranked schools often target North Ankeny and Prairie Trail for walkable town-center amenities. Young professionals frequently choose Uptown Ankeny for restaurant density with short commutes to West Des Moines corporate campuses. Illinois and Minnesota spillover buyers gravitate toward new-build inventory along the I-35 corridor. Wherever you land in Ankeny, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const ankenyIaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

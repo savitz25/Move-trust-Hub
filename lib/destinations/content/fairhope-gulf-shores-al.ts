@@ -28,7 +28,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     'Fairhope and Gulf Shores represent Baldwin County\'s dual coastal identity — Fairhope\'s bluff-top artistic downtown, boutique galleries, and luxury bay living paired with Gulf Shores and Orange Beach resort economy, sugar-white sand, and vacation-home demand that draws retirees, remote workers, and families from Texas, Florida, California, and the Midwest seeking Gulf Coast lifestyle without Florida\'s coastal insurance extremes on every zip code. Our independent directory lets you compare FMCSA-licensed interstate movers serving Fairhope\'s Municipal Pier district, Gulf Shores beach condos, Orange Beach canal neighborhoods, and the resort corridor along Highway 59. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fairhope, Gulf Shores, and Orange Beach rank among the Southeast\'s most sought-after coastal inbound destinations for 2026. Whether you are relocating a retiree household from Chicago, a remote-work family from Austin, a vacation-home buyer from Atlanta, or a full-time resident leaving a Florida Panhandle metro, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get transparent reputation scores, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Fairhope, Gulf Shores, Orange Beach, and connecting Baldwin County corridors, with delivery context for bluff-top Fairhope streets, beachfront condo elevator reservations, and resort-zone summer traffic on Highway 59 and the Beach Express. Interstate shipments into this triangle often involve shuttle trucks, long carries from limited beach parking, peak-season demand overlapping hurricane contingency windows, and HOA or condo association move-in rules — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across Fairhope, Gulf Shores & Orange Beach',
       paragraphs: [
-        'Baldwin County is the primary jurisdiction for Fairhope, Gulf Shores, Orange Beach, Daphne, and Foley — Alabama\'s coastal migration powerhouse. Our Baldwin County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Fairhope\'s established bluff neighborhoods involve different logistics than Gulf Shores\' beach towers and Orange Beach\'s canal-lot communities — compare quotes for your exact address, not just the city name.',
+        'Baldwin County is the primary jurisdiction for Fairhope, Gulf Shores, Orange Beach, Daphne, and Foley — Alabama\'s coastal migration powerhouse. Our Baldwin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Fairhope\'s established bluff neighborhoods involve different logistics than Gulf Shores\' beach towers and Orange Beach\'s canal-lot communities — compare quotes for your exact address, not just the city name.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, the Midwest, and California into coastal Alabama. Pair a reputable interstate linehaul carrier with a Baldwin County local crew for final-mile shuttle service when your Gulf Shores condo or Fairhope bluff property requires it. Compare Fairhope & Gulf Shores against Daphne for eastern Mobile Bay tranquility and Foley for inland retail-growth value — all linked from /moving-to/alabama.',
       ],
     },
@@ -176,7 +176,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     },
     {
       quote:
-        'Our Gulf Shores beach condo required elevator reservations and a shuttle from Highway 59. The reputation scores helped us pick a carrier with coastal Alabama experience — everything matched the written estimate.',
+        'Our Gulf Shores beach condo required elevator reservations and a shuttle from Highway 59. FMCSA complaint records helped us pick a carrier with coastal Alabama experience — everything matched the written estimate.',
       name: 'Kevin & Amy L.',
       detail: 'Moved from Austin to Gulf Shores · June 2026',
     },
@@ -226,7 +226,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

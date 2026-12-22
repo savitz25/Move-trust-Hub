@@ -118,7 +118,7 @@ export const warwickRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Warwick corridor',
       paragraphs: [
-        'Kent County is the primary jurisdiction for Warwick city (ZIP 02886), East Greenwich, and West Warwick. Our Kent County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with coastal cape deliveries, split-level stairwell accessorial protocols, and airport-corridor shuttle staging.',
+        'Kent County is the primary jurisdiction for Warwick city (ZIP 02886), East Greenwich, and West Warwick. Our Kent County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with coastal cape deliveries, split-level stairwell accessorial protocols, and airport-corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Warwick Kent County corridor. Pair a reputable interstate linehaul carrier with a Kent County local crew for final-mile shuttle service when your coastal property, split-level, or narrow suburban street requires it. Households still weighing Rhode Island corridors should cross-link to our Cranston guide for Providence-border comparison, our East Greenwich guide for upscale Main Street living, our Providence guide for urban cultural capital, our Lincoln guide for peaceful historic value, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02886.',
         'T.F. Green Airport hiring, MBTA commuter rail expansion, and New York-New Jersey spillover demand shape neighborhood preferences across Warwick. Airport corridor professionals often target Post Road and Apponaug for employment proximity. Boston commuters frequently choose Conimicut and Cowesett for rail access. Coastal buyers gravitate toward Oakland Beach waterfront inventory. Wherever you land in Warwick, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const warwickRiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

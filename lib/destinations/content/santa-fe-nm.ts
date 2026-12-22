@@ -118,7 +118,7 @@ export const santaFeNmContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Santa Fe corridor',
       paragraphs: [
-        'Santa Fe County is the primary jurisdiction for Santa Fe city (ZIP 87501), Eldorado, Tesuque, and surrounding cultural and foothill communities. Our Santa Fe County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle deliveries, adobe long carries, foothill driveway staging, and cross-state corporate closing coordination from California and Texas origins.',
+        'Santa Fe County is the primary jurisdiction for Santa Fe city (ZIP 87501), Eldorado, Tesuque, and surrounding cultural and foothill communities. Our Santa Fe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle deliveries, adobe long carries, foothill driveway staging, and cross-state corporate closing coordination from California and Texas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Santa Fe cultural corridor. Pair a reputable interstate linehaul carrier with a Santa Fe County local crew for final-mile shuttle service when your historic-district property, narrow adobe street, or foothill driveway requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Rio Rancho guide for #1-ranked master-planned affordability, our Las Cruces guide for southern college-town affordability, our Los Alamos guide for national-laboratory mesa-community quality, our Farmington guide for Four Corners outdoor recreation, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87501.',
         'Arts-capital prestige, historic adobe character, and national-laboratory spillover shape neighborhood preferences across Santa Fe. Creative professionals and retirees often target Canyon Road and Eastside historic districts for gallery walkability and architectural heritage. Los Alamos corridor households gravitate toward Eldorado and Tesuque for foothill views and mesa-community commute flexibility. State government and healthcare professionals frequently choose South Capitol inventory with established school access and Plaza proximity. Wherever you land in Santa Fe, equal cubic-footage quotes and written shuttle-truck and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -239,7 +239,7 @@ export const santaFeNmContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -119,7 +119,7 @@ export const altoonaPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Altoona corridor',
       paragraphs: [
-        'Blair County is the primary jurisdiction for Altoona city (ZIP 16601), Hollidaysburg, Duncansville, Tyrone, and the greater I-99 Allegheny Mountains corridor. Our Blair County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside deliveries, mountain-grade shuttle staging, and rural township protocols.',
+        'Blair County is the primary jurisdiction for Altoona city (ZIP 16601), Hollidaysburg, Duncansville, Tyrone, and the greater I-99 Allegheny Mountains corridor. Our Blair County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside deliveries, mountain-grade shuttle staging, and rural township protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the Blair County corridor. Pair a reputable interstate linehaul carrier with a Blair County local crew for final-mile shuttle service when your hillside property, historic borough street, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Pittsburgh guide for Western PA comparison, our Williamsport guide for north-central affordability, our Erie guide for Great Lakes waterfront, our Lancaster guide, our Chambersburg guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 16601.',
         'UPMC Altoona, Penn State Altoona, and the county\'s position as an Allegheny Mountains logistics and healthcare hub shape neighborhood demand across Blair County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Logan Township and Duncansville subdivisions for space and value. Outdoor-recreation households cluster in Hollidaysburg and Tyrone. Rural foothill buyers prioritize acreage and mountain access. Wherever you land in Blair County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -261,7 +261,7 @@ export const altoonaPaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

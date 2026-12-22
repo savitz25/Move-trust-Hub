@@ -118,7 +118,7 @@ export const greenwichCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Greenwich Gold Coast corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Greenwich (ZIP 06830), Stamford, Westport, Darien, and surrounding Gold Coast communities. Our Fairfield County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with estate driveway shuttles, Belle Haven waterfront access, and backcountry long-carry staging.',
+        'Fairfield County is the primary jurisdiction for Greenwich (ZIP 06830), Stamford, Westport, Darien, and surrounding Gold Coast communities. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with estate driveway shuttles, Belle Haven waterfront access, and backcountry long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Gold Coast lanes from New York, New Jersey, Florida, and California into Fairfield County. Pair a reputable interstate linehaul carrier with a Fairfield County local crew experienced in estate final-mile logistics when your backcountry gate, Belle Haven compound, or Old Greenwich village street requires specialty shuttle service. Households still weighing Gold Coast destinations should cross-link to our Stamford guide for corporate tower comparison, our Westport guide for coastal chic inventory, our Fairfield guide for university-town value, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06830.',
         'Hedge-fund corridor wealth, private-school enrollment cycles, and Manhattan spillover buying shape neighborhood preferences across Greenwich. Finance professionals often target backcountry for privacy and acreage. Manhattan spillover buyers frequently choose Old Greenwich and Riverside for village walkability with Metro-North access. Waterfront seekers gravitate toward Belle Haven association inventory at the town\'s price apex. Wherever you land in Greenwich, equal cubic-footage quotes, specialty packing disclosure, and written accessorial line items remain the best defense against delivery-day disputes on Connecticut\'s most expensive moving market.',
       ],
@@ -248,7 +248,7 @@ export const greenwichCtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

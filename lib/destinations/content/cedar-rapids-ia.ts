@@ -118,7 +118,7 @@ export const cedarRapidsIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Cedar Rapids corridor',
       paragraphs: [
-        'Linn County is the primary jurisdiction for Cedar Rapids (ZIP 52401), Marion, and surrounding eastern Iowa communities along the Cedar River corridor. Our Linn County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Czech Village street-access constraints, New Bohemia loft deliveries, and Marion spillover shuttle staging.',
+        'Linn County is the primary jurisdiction for Cedar Rapids (ZIP 52401), Marion, and surrounding eastern Iowa communities along the Cedar River corridor. Our Linn County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Czech Village street-access constraints, New Bohemia loft deliveries, and Marion spillover shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-380 corridor lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Linn County. Pair a reputable interstate linehaul carrier with a Linn County local crew for final-mile shuttle service when your Czech Village bungalow, New Bohemia loft, or Marion cul-de-sac requires it. Households still weighing Iowa destinations should cross-link to our Dubuque guide for Mississippi bluff architecture comparison, our Iowa City guide for university-town culture, our Des Moines guide for capital-city corporate corridor inventory, our Ames guide for Iowa State innovation corridor living, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52401.',
         'Manufacturing transfer volume, Illinois commuter demand, and Five Seasons affordability branding shape neighborhood preferences across Cedar Rapids. Young professionals and creatives often target New Bohemia and Czech Village for walkable density. Illinois and Wisconsin spillover buyers frequently choose Marion spillover colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Marion inventory. Wherever you land in Cedar Rapids, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const cedarRapidsIaContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

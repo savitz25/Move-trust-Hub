@@ -56,7 +56,7 @@ const MOVE_LINKS: InternalLink[] = [
   {
     href: '/about/how-we-score-movers',
     label: 'Trust Center methodology',
-    description: 'How reputation scores and vetting work — no paid placements.',
+    description: 'How we present FMCSA records and attributed reviews — no score, no paid placements.',
     icon: ShieldCheck,
   },
 ];

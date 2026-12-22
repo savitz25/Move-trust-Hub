@@ -118,7 +118,7 @@ export const brattleboroVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Brattleboro corridor',
       paragraphs: [
-        'Windham County is the primary jurisdiction for Brattleboro town (ZIP 05301), Wilmington, Newfane, and surrounding southern Vermont communities. Our Windham County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with walk-up deliveries, Main Street shuttle accessorial protocols, and Connecticut River corridor staging.',
+        'Windham County is the primary jurisdiction for Brattleboro town (ZIP 05301), Wilmington, Newfane, and surrounding southern Vermont communities. Our Windham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with walk-up deliveries, Main Street shuttle accessorial protocols, and Connecticut River corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Brattleboro southern gateway corridor. Pair a reputable interstate linehaul carrier with a Windham County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow historic street requires it. Households still weighing Vermont corridors should cross-link to our Middlebury guide for college-town charm, our Montpelier guide for capital-city living, our Rutland guide for affordable mountain access, our Burlington guide for Champlain Valley corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05301.',
         'Progressive arts culture, creative-economy demand, and Massachusetts-Rhode Island spillover shape neighborhood preferences across Brattleboro. Creative professionals often target Main Street and West Brattleboro for walkable arts corridors. Remote-work buyers frequently choose Oak Grove and Fort Dummer inventory for quieter residential character. Connecticut River lifestyle buyers gravitate toward river-proximate properties. Wherever you land in Brattleboro, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const brattleboroVtContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

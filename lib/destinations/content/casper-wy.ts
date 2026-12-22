@@ -118,7 +118,7 @@ export const casperWyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Casper corridor',
       paragraphs: [
-        'Natrona County is the primary jurisdiction for Casper (ZIP 82601) and surrounding central-basin Wyoming communities. Our Natrona County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Eastridge cul-de-sac shuttle deliveries, Paradise Valley tree-canopy protocols, and Mountain View corridor accessorial requirements.',
+        'Natrona County is the primary jurisdiction for Casper (ZIP 82601) and surrounding central-basin Wyoming communities. Our Natrona County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Eastridge cul-de-sac shuttle deliveries, Paradise Valley tree-canopy protocols, and Mountain View corridor accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-25 lanes from Colorado, Montana, Utah, and Texas into the Casper Natrona corridor. Pair a reputable interstate linehaul carrier with a Natrona County local crew for final-mile shuttle service when your Eastridge cul-de-sac, Paradise Valley ranch, or Mountain View corridor home requires it. Households still weighing Wyoming destinations should cross-link to our Cheyenne guide for capital-region Front Range adjacency, our Laramie guide for UW mountain-valley comparison, our Gillette guide for Powder River Basin industrial workhorse inventory, our Sheridan guide for refined Bighorn foothills lifestyle, our Cody guide for Yellowstone gateway culture, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82601.',
         'Energy-sector employment density, Natrona County school-boundary demand, and Colorado-Montana affordable-housing spillover shape neighborhood preferences across Casper. Energy professionals often target Eastridge and Mountain View for established inventory and deliberate I-25 commute alignment. Families prioritizing North Platte recreation gravitate toward Paradise Valley corridors while preserving Natrona County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Eastridge corridor ranches for practical inventory at lower carrying costs than coastal metros — though still at Natrona premiums versus rural Wyoming alternatives. Wherever you land in Casper, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const casperWyContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

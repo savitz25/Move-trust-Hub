@@ -118,7 +118,7 @@ export const teaSdContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Tea corridor',
       paragraphs: [
-        'Lincoln County is the primary jurisdiction for Tea (ZIP 57064), Harrisburg, and surrounding Sioux Falls metro southern growth communities. Our Lincoln County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Legacy Parkway builder-subdivision deliveries, cul-de-sac shuttle protocols, and HOA move-day accessorial requirements.',
+        'Lincoln County is the primary jurisdiction for Tea (ZIP 57064), Harrisburg, and surrounding Sioux Falls metro southern growth communities. Our Lincoln County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Legacy Parkway builder-subdivision deliveries, cul-de-sac shuttle protocols, and HOA move-day accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-29 lanes from Minnesota, Iowa, Nebraska, and Colorado into the Tea Lincoln corridor. Pair a reputable interstate linehaul carrier with a Lincoln County local crew for final-mile shuttle service when your Legacy Parkway subdivision, cul-de-sac colonial, or patio-home delivery requires it. Households still weighing South Dakota destinations should cross-link to our Sioux Falls guide for economic powerhouse comparison, our Harrisburg guide for explosive master-planned growth inventory, our Brandon guide for Brandon Valley premium school enclave comparison, our Brookings guide for SDSU college-town culture, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57064.',
         'Legacy Parkway corridor development, Sioux Falls employment density, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Tea. Corporate commuters often target Legacy Parkway subdivisions for deliberate Sioux Falls-Harrisburg arterial access and newer-build inventory. Families prioritizing established community character gravitate toward mature Tea neighborhoods while preserving Lincoln County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose patio ranches and builder colonials for growth-suburb value at lower carrying costs than coastal metros — though still at Lincoln County metro premiums versus rural South Dakota alternatives. Wherever you land in Tea, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -245,7 +245,7 @@ export const teaSdContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

@@ -118,7 +118,7 @@ export const newportRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Newport corridor',
       paragraphs: [
-        'Newport County is the primary jurisdiction for Newport city (ZIP 02840), Middletown, Portsmouth, and Jamestown. Our Newport County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bellevue Avenue estate deliveries, Thames Street waterfront accessorial protocols, and Ocean Drive coastal staging.',
+        'Newport County is the primary jurisdiction for Newport city (ZIP 02840), Middletown, Portsmouth, and Jamestown. Our Newport County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bellevue Avenue estate deliveries, Thames Street waterfront accessorial protocols, and Ocean Drive coastal staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Newport luxury-resort corridor. Pair a reputable interstate linehaul carrier with a Newport County local crew for final-mile shuttle service when your estate driveway, waterfront property, or narrow peninsula street requires it. Households still weighing Rhode Island corridors should cross-link to our Barrington guide for East Bay prestige comparison, our Bristol guide for historic patriotic waterfront, our North Kingstown guide for Wickford Village coastal charm, our Providence guide for cultural capital access, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02840.',
         'Luxury-resort demand, yachting-culture prestige, and New York-New Jersey Hamptons-alternative inbound demand shape neighborhood preferences across Newport. Estate buyers often target Bellevue Avenue and Ocean Drive for mansion-corridor prestige. Waterfront-focused households gravitate toward Thames Street marina inventory. Hospitality professionals frequently choose downtown corridors for employment proximity. Wherever you land in Newport, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -250,7 +250,7 @@ export const newportRiContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

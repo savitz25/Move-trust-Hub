@@ -118,7 +118,7 @@ export const skokieIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Skokie corridor',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Skokie city (ZIP 60076), Evanston border communities, and north-shore suburban neighborhoods along the Edens Expressway. Our Cook County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Skokie condo and co-op elevator deliveries, Devon Avenue shuttle protocols, and Old Orchard corridor accessorial coordination.',
+        'Cook County is the primary jurisdiction for Skokie city (ZIP 60076), Evanston border communities, and north-shore suburban neighborhoods along the Edens Expressway. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Skokie condo and co-op elevator deliveries, Devon Avenue shuttle protocols, and Old Orchard corridor accessorial coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Skokie north-shore market. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your condo, walk-up, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Elgin guide for affordable Kane County comparison, our Schaumburg guide for corporate-retail suburb living, our Des Plaines guide for O\'Hare-proximate transit access, our Bloomington guide for central-Illinois hub comparison, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60076.',
         'CTA Yellow Line commuting, Old Orchard Center retail depth, and culturally diverse community character shape neighborhood preferences across Skokie. Transit commuters often target Dempster corridor and Yellow Line-adjacent inventory for station walkability. Old Orchard area buyers gravitate toward established subdivisions with regional amenity access. Devon Avenue corridor households value international dining and diverse community depth. Wherever you land in Skokie, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -254,7 +254,7 @@ export const skokieIlContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [

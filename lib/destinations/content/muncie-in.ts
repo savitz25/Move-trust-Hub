@@ -118,7 +118,7 @@ export const muncieInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Muncie corridor',
       paragraphs: [
-        'Delaware County is the primary jurisdiction for Muncie city (ZIP 47302), Yorktown, and Selma. Our Delaware County directory lists vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown shuttle deliveries, Yorktown suburban accessorial protocols, and cross-border closing coordination from Ohio origins.',
+        'Delaware County is the primary jurisdiction for Muncie city (ZIP 47302), Yorktown, and Selma. Our Delaware County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown shuttle deliveries, Yorktown suburban accessorial protocols, and cross-border closing coordination from Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Ohio, Illinois, Kentucky, and California into the Muncie East Central Indiana corridor. Pair a reputable interstate linehaul carrier with a Delaware County local crew for final-mile shuttle service when your downtown property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Bloomington guide for IU comparison, our Evansville guide for affordable tri-state comparison, our Columbus IN and Fort Wayne guides for mid-tier markets, our Ohio statewide hub at /moving-to/ohio — including our Dayton-adjacent Cincinnati guide — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 47302.',
         'Ball State hiring, healthcare network expansion, and Yorktown suburban growth shape neighborhood preferences across Muncie. Faculty and staff often target campus-adjacent and West Side neighborhoods for affordability. Healthcare professionals gravitate toward Yorktown and northwest corridors for suburban school access. Value-focused buyers frequently choose established downtown-adjacent bungalows with renovation upside. Wherever you land in Delaware County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -234,7 +234,7 @@ export const muncieInContent: CityHubContent = {
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',
       answer:
-        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and reputation scores so you can make an informed decision on your own.',
+        'No. Move Trust Hub is an independent informational directory. We are not affiliated with, endorsed by, or a partner of the companies listed. We help you research FMCSA data, attributable reviews, and public complaint records so you can make an informed decision on your own.',
     },
   ],
   featuredInterstateSlugs: [
