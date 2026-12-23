@@ -10,6 +10,7 @@ import {
 import type { ParsedMoveAsk } from './interpret';
 import { planMoveRequest, MoveRequestError, type MoveRequestInput } from './plan';
 import { identifierVariants, normalizeStoredIdentifier } from './identifier';
+import { officialMcDigits, searchedMcAcceptsCompany, usdotsForOfficialMc } from '@/lib/fmcsa/mc-identity';
 import { buildSaferLookupUrl } from '../verify-dot/fmcsa';
 import { extractStateCodeFromHeadquarters } from '../directory/coverage-filter';
 import {
@@ -322,17 +323,37 @@ async function lookupName(parsed: ParsedMoveAsk, started: number): Promise<MoveA
 
 async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise<MoveAskResult> {
   const ids = parsed.query.identifiers ?? [{ ...parsed.query.identifier!, normalization: [] }];
-  let query = db().from('companies').select(`${COMPANY_COLS}, fmcsa_raw${parsed.query.evidenceFamily === 'complaint' ? ', fmcsa_complaints, complaints_last_12m' : ''}`, { count: 'exact' }).or(VISIBLE_OR);
+  const select = `${COMPANY_COLS}, fmcsa_raw${parsed.query.evidenceFamily === 'complaint' ? ', fmcsa_complaints, complaints_last_12m' : ''}`;
+  let query = db().from('companies').select(select, { count: 'exact' }).or(VISIBLE_OR);
   for (const id of ids) query = query.in(id.type === 'usdot' ? 'usdot_number' : 'mc_number', identifierVariants(id));
   const { data, count } = await query.order('name', { ascending: true }).order('id', { ascending: true }).range((parsed.query.page - 1) * MOVE_ASK_PAGE_SIZE, parsed.query.page * MOVE_ASK_PAGE_SIZE);
-  const rows = [...new Map(((data ?? []) as CompanyRow[]).map((row) => [row.id, row])).values()];
+  let rows = [...new Map(((data ?? []) as CompanyRow[]).map((row) => [row.id, row])).values()];
+  const mcId = ids.find((id) => id.type === 'mc');
+  if (mcId) {
+    const dots = usdotsForOfficialMc(mcId.value);
+    if (dots.length) {
+      const extra = await db().from('companies').select(select).or(VISIBLE_OR).in('usdot_number', dots);
+      for (const row of (extra.data ?? []) as CompanyRow[]) {
+        if (row?.id && !rows.some((existing) => existing.id === row.id)) rows.push(row);
+      }
+    }
+    const usdotId = ids.find((id) => id.type === 'usdot');
+    rows = rows.filter((row) => {
+      if (usdotId && normalizeStoredIdentifier(row.usdot_number, 'usdot') !== usdotId.value) return false;
+      return searchedMcAcceptsCompany(row.usdot_number, row.mc_number, mcId.value);
+    });
+    rows.sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
+  }
   const results = rows.slice(0, MOVE_ASK_PAGE_SIZE).map((row) => {
     const integrity=associationIntegrity({id:row.id,usdot:row.usdot_number,mc:row.mc_number,checkedAt:row.fmcsa_last_checked,fingerprint:row.data_hash});
     const disputed=ids.find(id=>id.type==='mc'&&!associationAllowsMc(integrity));
     if(disputed) return cardFromCompany(row, `Stored-field candidate only: the requested MC ${disputed.value} occurs in this record, but its association with this company is under review. This does not confirm the requested MC or USDOT/MC pair. Research the corroborated USDOT separately.`, {submittedIdentifierUrl:buildSaferLookupUrl({type:'MC',value:disputed.value,display:`MC ${disputed.value}`}),fmcsaStatus:null,operatingAuthority:null,complaintsNote:null});
+    const official = officialMcDigits(row.usdot_number);
     const fields = ids.map((id) => {
       const field = id.type === 'usdot' ? 'usdot_number' as const : 'mc_number' as const;
-      const returned = normalizeStoredIdentifier(row[field], id.type);
+      const returned = id.type === 'mc' && official?.includes(id.value)
+        ? id.value
+        : normalizeStoredIdentifier(row[field], id.type);
       if (returned !== id.value) throw new Error('Exact identity invariant failed');
       return { field, requested: id.value, returned };
     });
@@ -341,6 +362,7 @@ async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise
     const why = `Exact identifier match: the published directory identity records ${labels}. ${ids.length > 1 ? 'Both identifiers are recorded on this same identity. ' : ''}Identifier equality does not establish service territory, authority eligibility or a recommendation.`;
     const complaint = row.fmcsa_complaints ?? row.complaints_last_12m;
     return cardFromCompany(row, why, {
+      ...(official?.length ? { mc: official.join(', ') } : {}),
       matchEvidence: { method: 'exact_identifier', fields, normalization: ids.flatMap((v) => v.normalization) },
       officialVerificationUrl: buildSaferLookupUrl({ type: id.type === 'usdot' ? 'DOT' : 'MC', value: id.value, display: labels }),
       complaintsNote: parsed.query.evidenceFamily === 'complaint' ? complaint == null ? 'No stored complaint observation is available. Missing is not no complaints or a clean record.' : `Stored complaint observations: ${complaint}. These are not findings of wrongdoing.` : null,
