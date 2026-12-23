@@ -25,6 +25,8 @@ import { Card } from '@/components/ui/card';
 import { useSaveMyMove } from '@/components/save-my-move/save-my-move-provider';
 import { createBrowserSupabaseClient } from '@/lib/supabase/client';
 import {
+  ACTIVE_PLAN_ID_KEY,
+  PLAN_LIBRARY_KEY,
   archiveLocalPlan,
   deleteLocalPlan,
   listLocalPlans,
@@ -36,7 +38,7 @@ import {
   upsertLocalWithCloudId,
   type MovePlanRecord,
 } from '@/lib/my-move-plan/plan-library';
-import { saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { MY_MOVE_PLAN_EVENT, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { planWorkspaceHref } from '@/lib/my-move-plan/return-path';
 import {
   archiveCloudMovePlanAction,
@@ -78,6 +80,25 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
     refresh();
     setHydrated(true);
   }, [refresh]);
+
+  // Re-read the library when the wizard saves. Read-only: do not snapshot or write,
+  // or the plan-changed event would fire again.
+  useEffect(() => {
+    const readLibrary = () => {
+      const next = listLocalPlans({ includeArchived: showArchived });
+      setPlans((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
+    };
+    const onStorage = (event: StorageEvent) => {
+      if (event.key !== null && event.key !== PLAN_LIBRARY_KEY && event.key !== ACTIVE_PLAN_ID_KEY) return;
+      readLibrary();
+    };
+    window.addEventListener(MY_MOVE_PLAN_EVENT, readLibrary);
+    window.addEventListener('storage', onStorage);
+    return () => {
+      window.removeEventListener(MY_MOVE_PLAN_EVENT, readLibrary);
+      window.removeEventListener('storage', onStorage);
+    };
+  }, [showArchived]);
 
   // Pull cloud plans when signed in — soft-fail keeps local/guest plans (empty = success)
   useEffect(() => {
