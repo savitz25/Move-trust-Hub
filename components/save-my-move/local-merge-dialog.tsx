@@ -13,6 +13,7 @@ import {
   clearDurableImportAttempt,
   deviceImportFingerprint,
   durableImportAttemptId,
+  mergeDialogDisposition,
   recoverConflictedImportAttempt,
 } from '@/lib/save-my-move/guest-import-plan';
 import {
@@ -47,23 +48,27 @@ export function LocalMergeDialog({ open, onOpenChange }: LocalMergeDialogProps) 
       const fingerprint = fingerprintFor(payload);
       const attemptId = durableImportAttemptId(localStorage, fingerprint, () => crypto.randomUUID());
       if (!attemptId) throw new Error('missing attempt');
-      await mergeLocalDataAction({
+      const result = await mergeLocalDataAction({
         inventory: payload.inventory,
         compareSlugs: payload.compareSlugs,
         attemptId,
       });
+      const disposition = mergeDialogDisposition({ dismissed: false, failed: false, result });
+      if (disposition.toast === 'conflict') {
+        toast.error(recoverConflictedImportAttempt(localStorage, fingerprint).message);
+        return;
+      }
+      if (disposition.toast !== 'saved') {
+        toast.error('Could not save local data');
+        return;
+      }
       clearDurableImportAttempt(localStorage, fingerprint);
       trackSaveMyMoveMerge({ merged_inventory: hasInventory, merged_compare: hasCompare });
       clearLocalMergeStorage();
       toast.success('Saved to your account');
       onOpenChange(false);
-    } catch (error) {
-      const message = error instanceof Error ? error.message : '';
-      if (message.includes('import_attempt_conflict')) {
-        toast.error(recoverConflictedImportAttempt(localStorage, fingerprintFor(payload)).message);
-      } else {
-        toast.error('Could not save local data');
-      }
+    } catch {
+      toast.error('Could not save local data');
     } finally {
       setMerging(false);
     }

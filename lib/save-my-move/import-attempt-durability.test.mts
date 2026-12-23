@@ -54,9 +54,14 @@ test("the import dialog stores the attempt in localStorage and the action writes
   const dialog = readFileSync(join(root, "components", "save-my-move", "local-merge-dialog.tsx"), "utf8");
   const action = readFileSync(join(root, "actions", "save-my-move.ts"), "utf8");
   assert.match(dialog, /durableImportAttemptId\(localStorage/);
-  assert.match(dialog, /import_attempt_conflict/);
+  assert.match(dialog, /mergeDialogDisposition/);
+  assert.match(dialog, /reason === "import_attempt_conflict"|toast === 'conflict'/);
+  assert.doesNotMatch(dialog, /error\.message/);
+  assert.doesNotMatch(dialog, /message\.includes\(/);
   assert.doesNotMatch(dialog, /sessionStorage\.getItem\(ATTEMPT_KEY\)/);
   assert.match(action, /import_attempt_id/);
-  const merge = action.slice(action.indexOf("mergeLocalDataAction"));
+  const merge = action.slice(action.indexOf("export async function mergeLocalDataAction"));
   assert.match(merge, /23505/);
+  assert.match(merge, /import_attempt_id', null/);
+  assert.doesNotMatch(merge, /import_attempt_conflict:/);
 });

@@ -185,6 +185,68 @@ export function commitSyntheticImport(
   return { rows: [...rows, input], outcome: "inserted" };
 }
 
+/**
+ * A row belongs to this owner and this attempt.
+ * A historical row has a null attempt id and the generated attempt name.
+ * Another non-null attempt id is a different import, even when the display name matches.
+ */
+export function ownsImportCandidate(
+  row: { userId: string; name: string; attemptId?: string | null },
+  scope: { userId: string; attemptId: string; attemptName: string; columnPresent: boolean },
+): boolean {
+  if (row.userId !== scope.userId) return false;
+  if (!scope.columnPresent) return row.name === scope.attemptName;
+  const storedAttempt = row.attemptId ?? null;
+  return storedAttempt === scope.attemptId || (storedAttempt === null && row.name === scope.attemptName);
+}
+
+/** Attempt-id matches first, then historical null-id rows, without duplicating an id. */
+export function combineImportCandidates<T extends { id: string }>(byAttemptId: readonly T[], historicalNullName: readonly T[]): T[] {
+  const seen = new Set<string>();
+  const combined: T[] = [];
+  for (const row of [...byAttemptId, ...historicalNullName]) {
+    if (seen.has(row.id)) continue;
+    seen.add(row.id);
+    combined.push(row);
+  }
+  return combined;
+}
+
+/**
+ * After SQLSTATE 23505, reuse only a row the planner accepts.
+ * An unexplained violation is not an insert and not an overwrite.
+ */
+export function recoverRacedImport(decision: ImportPlan):
+  | { outcome: "reuse"; rowId: string }
+  | { outcome: "conflict" }
+  | { outcome: "unexplained" } {
+  if (decision.action === "reuse") return { outcome: "reuse", rowId: decision.rowId };
+  if (decision.action === "insert") return { outcome: "unexplained" };
+  return { outcome: "conflict" };
+}
+
+export type MergeDialogDisposition = {
+  clearAttempt: boolean;
+  clearDeviceResearch: boolean;
+  toast: "saved" | "conflict" | "unavailable" | "none";
+};
+
+/** Expected import results only. Thrown server-action text is not an input. */
+export function mergeDialogDisposition(input: {
+  dismissed: boolean;
+  failed: boolean;
+  result?: { ok: true } | { ok: false; reason: "import_attempt_conflict" } | null;
+}): MergeDialogDisposition {
+  if (input.dismissed) return { clearAttempt: false, clearDeviceResearch: false, toast: "none" };
+  if (!input.failed && input.result && !input.result.ok && input.result.reason === "import_attempt_conflict") {
+    return { clearAttempt: true, clearDeviceResearch: false, toast: "conflict" };
+  }
+  if (input.failed || !input.result || !input.result.ok) {
+    return { clearAttempt: false, clearDeviceResearch: false, toast: "unavailable" };
+  }
+  return { clearAttempt: true, clearDeviceResearch: true, toast: "saved" };
+}
+
 function planImport<T extends { id: string; name: string; attemptId?: string | null }>(
   rows: T[],
   attemptId: string,
@@ -193,10 +255,14 @@ function planImport<T extends { id: string; name: string; attemptId?: string | n
   sameBody: (row: T) => boolean,
 ): ImportPlan {
   if (!isImportAttemptId(attemptId)) return { action: "rejected" };
-  const matches = rows.filter((row) => row.attemptId === attemptId || row.name === attemptName);
+  const matches = rows.filter((row) => {
+    const storedAttempt = row.attemptId ?? null;
+    return storedAttempt === attemptId || (storedAttempt === null && row.name === attemptName);
+  });
   if (matches.some((row) => !sameBody(row))) return { action: "conflict" };
+  if (matches.length > 1) return { action: "conflict" };
   if (rows.length >= limit) return { action: "incomplete" };
-  if (matches.length > 0) return { action: "reuse", rowId: matches[0].id };
+  if (matches.length === 1) return { action: "reuse", rowId: matches[0].id };
   return { action: "insert", name: attemptName };
 }
 

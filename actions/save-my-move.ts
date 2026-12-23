@@ -17,6 +17,7 @@ import { logMyMoveActivity } from '@/lib/save-my-move/activity-log';
 import { inventoryToJson, type SavedInventoryPayload } from '@/lib/save-my-move/types';
 import type { MoveAccountCounts } from '@/lib/save-my-move/account-activity';
 import {
+  combineImportCandidates,
   comparisonAttemptName,
   IMPORT_LOOKUP_LIMIT,
   inventoryAttemptName,
@@ -24,7 +25,20 @@ import {
   missingImportAttemptColumn,
   planComparisonImport,
   planInventoryImport,
+  recoverRacedImport,
 } from '@/lib/save-my-move/guest-import-plan';
+
+export type MergeLocalDataResult =
+  | {
+      ok: true;
+      inventoryId?: string;
+      comparisonId?: string;
+      reusedInventory?: boolean;
+      reusedComparison?: boolean;
+    }
+  | { ok: false; reason: 'import_attempt_conflict' };
+
+const IMPORT_CONFLICT: MergeLocalDataResult = { ok: false, reason: 'import_attempt_conflict' };
 
 async function refuseStaleSpecialistSession(user: { id: string; app_metadata?: unknown }): Promise<void> {
   const decision = await enforceCustomerResearch(user);
@@ -386,7 +400,7 @@ export async function mergeLocalDataAction(input: {
   inventory?: SavedInventoryPayload | null;
   compareSlugs?: string[];
   attemptId?: string | null;
-}) {
+}): Promise<MergeLocalDataResult> {
   if (!input.attemptId || !isImportAttemptId(input.attemptId)) {
     throw new Error('A valid import attempt is required before any device research is copied.');
   }
@@ -404,45 +418,16 @@ export async function mergeLocalDataAction(input: {
       movePreset: input.inventory.movePreset ?? null,
     };
     const name = inventoryAttemptName(input.attemptId);
-    const existing = await supabase
-      .from('saved_inventories')
-      .select('id,name,inventory,mode,move_preset,import_attempt_id')
-      .eq('user_id', user.id)
-      .eq('import_attempt_id', input.attemptId)
-      .limit(IMPORT_LOOKUP_LIMIT);
-    let inventoryRows: Array<{
-      id: string;
-      name: string;
-      inventory: unknown;
-      mode: string | null;
-      move_preset: string | null;
-    }> | null = existing.data;
-    if (missingAttemptColumn(existing.error)) {
-      attemptColumnReady = false;
-      const legacy = await supabase
-        .from('saved_inventories')
-        .select('id,name,inventory,mode,move_preset')
-        .eq('user_id', user.id)
-        .eq('name', name)
-        .limit(IMPORT_LOOKUP_LIMIT);
-      if (legacy.error) throw new Error(legacy.error.message);
-      inventoryRows = legacy.data;
-    } else if (existing.error) {
-      throw new Error(existing.error.message);
-    }
+    const inventoryRows = await loadInventoryImportRows(supabase, user.id, input.attemptId, name, (ready) => {
+      attemptColumnReady = ready;
+    });
     const decision = planInventoryImport(
-      (inventoryRows ?? []).map((row) => ({
-        id: row.id,
-        name: row.name,
-        inventory: row.inventory,
-        mode: row.mode,
-        movePreset: row.move_preset,
-      })),
+      inventoryRows.map(toInventoryImportRow),
       payload,
       input.attemptId,
     );
     if (decision.action === 'rejected' || decision.action === 'conflict' || decision.action === 'incomplete') {
-      throw new Error('import_attempt_conflict: This device inventory was not copied. The attempt did not resolve to one reusable row.');
+      return IMPORT_CONFLICT;
     }
     if (decision.action === 'reuse') {
       results.inventoryId = decision.rowId;
@@ -471,16 +456,14 @@ export async function mergeLocalDataAction(input: {
         } else if (!isUniqueViolation(error)) {
           throw error;
         } else {
-        const raced = await supabase
-          .from('saved_inventories')
-          .select('id,import_attempt_id')
-          .eq('user_id', user.id)
-          .eq('import_attempt_id', input.attemptId)
-          .limit(1)
-          .maybeSingle();
-        if (raced.error || !raced.data) throw error;
-        results.inventoryId = raced.data.id;
-        results.reusedInventory = true;
+          const raced = await loadInventoryImportRows(supabase, user.id, input.attemptId, name, (ready) => {
+            attemptColumnReady = ready;
+          });
+          const recovered = recoverRacedImport(planInventoryImport(raced.map(toInventoryImportRow), payload, input.attemptId));
+          if (recovered.outcome === 'unexplained') throw error;
+          if (recovered.outcome === 'conflict') return IMPORT_CONFLICT;
+          results.inventoryId = recovered.rowId;
+          results.reusedInventory = true;
         }
       }
     }
@@ -488,41 +471,16 @@ export async function mergeLocalDataAction(input: {
 
   if (input.compareSlugs && input.compareSlugs.length > 0) {
     const name = comparisonAttemptName(input.attemptId);
-    const existing = await supabase
-      .from('saved_comparisons')
-      .select('id,name,company_slugs,import_attempt_id')
-      .eq('user_id', user.id)
-      .eq('import_attempt_id', input.attemptId)
-      .limit(IMPORT_LOOKUP_LIMIT);
-    let comparisonRows: Array<{
-      id: string;
-      name: string | null;
-      company_slugs: string[];
-    }> | null = existing.data;
-    if (missingAttemptColumn(existing.error)) {
-      attemptColumnReady = false;
-      const legacy = await supabase
-        .from('saved_comparisons')
-        .select('id,name,company_slugs')
-        .eq('user_id', user.id)
-        .eq('name', name)
-        .limit(IMPORT_LOOKUP_LIMIT);
-      if (legacy.error) throw new Error(legacy.error.message);
-      comparisonRows = legacy.data;
-    } else if (existing.error) {
-      throw new Error(existing.error.message);
-    }
+    const comparisonRows = await loadComparisonImportRows(supabase, user.id, input.attemptId, name, (ready) => {
+      attemptColumnReady = ready;
+    });
     const decision = planComparisonImport(
-      (comparisonRows ?? []).map((row) => ({
-        id: row.id,
-        name: row.name ?? '',
-        companySlugs: row.company_slugs ?? [],
-      })),
+      comparisonRows.map(toComparisonImportRow),
       input.compareSlugs,
       input.attemptId,
     );
     if (decision.action === 'rejected' || decision.action === 'conflict' || decision.action === 'incomplete') {
-      throw new Error('import_attempt_conflict: This device comparison was not copied. The attempt did not resolve to one reusable row.');
+      return IMPORT_CONFLICT;
     }
     if (decision.action === 'reuse') {
       results.comparisonId = decision.rowId;
@@ -547,22 +505,134 @@ export async function mergeLocalDataAction(input: {
         } else if (!isUniqueViolation(error)) {
           throw error;
         } else {
-        const raced = await supabase
-          .from('saved_comparisons')
-          .select('id,import_attempt_id')
-          .eq('user_id', user.id)
-          .eq('import_attempt_id', input.attemptId)
-          .limit(1)
-          .maybeSingle();
-        if (raced.error || !raced.data) throw error;
-        results.comparisonId = raced.data.id;
-        results.reusedComparison = true;
+          const raced = await loadComparisonImportRows(supabase, user.id, input.attemptId, name, (ready) => {
+            attemptColumnReady = ready;
+          });
+          const recovered = recoverRacedImport(planComparisonImport(raced.map(toComparisonImportRow), input.compareSlugs, input.attemptId));
+          if (recovered.outcome === 'unexplained') throw error;
+          if (recovered.outcome === 'conflict') return IMPORT_CONFLICT;
+          results.comparisonId = recovered.rowId;
+          results.reusedComparison = true;
         }
       }
     }
   }
 
-  return results;
+  return { ok: true, ...results };
+}
+
+type InventoryImportLookupRow = {
+  id: string;
+  name: string;
+  inventory: unknown;
+  mode: string | null;
+  move_preset: string | null;
+  import_attempt_id?: string | null;
+};
+
+type ComparisonImportLookupRow = {
+  id: string;
+  name: string | null;
+  company_slugs: string[];
+  import_attempt_id?: string | null;
+};
+
+function toInventoryImportRow(row: InventoryImportLookupRow) {
+  return {
+    id: row.id,
+    name: row.name,
+    inventory: row.inventory,
+    mode: row.mode,
+    movePreset: row.move_preset,
+    attemptId: row.import_attempt_id ?? null,
+  };
+}
+
+function toComparisonImportRow(row: ComparisonImportLookupRow) {
+  return {
+    id: row.id,
+    name: row.name ?? '',
+    companySlugs: row.company_slugs ?? [],
+    attemptId: row.import_attempt_id ?? null,
+  };
+}
+
+/**
+ * Owner-scoped rows for this attempt, including historical rows whose
+ * import_attempt_id is null and whose name is the generated attempt name.
+ * A missing column uses the name lookup only. Rows are not updated.
+ */
+async function loadInventoryImportRows(
+  supabase: Awaited<ReturnType<typeof createClient>>,
+  userId: string,
+  attemptId: string,
+  name: string,
+  setColumnReady: (ready: boolean) => void,
+): Promise<InventoryImportLookupRow[]> {
+  const byAttempt = await supabase
+    .from('saved_inventories')
+    .select('id,name,inventory,mode,move_preset,import_attempt_id')
+    .eq('user_id', userId)
+    .eq('import_attempt_id', attemptId)
+    .limit(IMPORT_LOOKUP_LIMIT);
+  if (missingImportAttemptColumn(byAttempt.error)) {
+    setColumnReady(false);
+    const legacy = await supabase
+      .from('saved_inventories')
+      .select('id,name,inventory,mode,move_preset')
+      .eq('user_id', userId)
+      .eq('name', name)
+      .limit(IMPORT_LOOKUP_LIMIT);
+    if (legacy.error) throw new Error(legacy.error.message);
+    return legacy.data ?? [];
+  }
+  if (byAttempt.error) throw new Error(byAttempt.error.message);
+  const historical = await supabase
+    .from('saved_inventories')
+    .select('id,name,inventory,mode,move_preset,import_attempt_id')
+    .eq('user_id', userId)
+    .is('import_attempt_id', null)
+    .eq('name', name)
+    .limit(IMPORT_LOOKUP_LIMIT);
+  if (historical.error) throw new Error(historical.error.message);
+  return combineImportCandidates(byAttempt.data ?? [], historical.data ?? []);
+}
+
+/** Same owner scope and historical-null rule as the inventory lookup. */
+async function loadComparisonImportRows(
+  supabase: Awaited<ReturnType<typeof createClient>>,
+  userId: string,
+  attemptId: string,
+  name: string,
+  setColumnReady: (ready: boolean) => void,
+): Promise<ComparisonImportLookupRow[]> {
+  const byAttempt = await supabase
+    .from('saved_comparisons')
+    .select('id,name,company_slugs,import_attempt_id')
+    .eq('user_id', userId)
+    .eq('import_attempt_id', attemptId)
+    .limit(IMPORT_LOOKUP_LIMIT);
+  if (missingImportAttemptColumn(byAttempt.error)) {
+    setColumnReady(false);
+    const legacy = await supabase
+      .from('saved_comparisons')
+      .select('id,name,company_slugs')
+      .eq('user_id', userId)
+      .eq('name', name)
+      .limit(IMPORT_LOOKUP_LIMIT);
+    if (legacy.error) throw new Error(legacy.error.message);
+    return legacy.data ?? [];
+  }
+  if (byAttempt.error) throw new Error(byAttempt.error.message);
+  const historical = await supabase
+    .from('saved_comparisons')
+    .select('id,name,company_slugs,import_attempt_id')
+    .eq('user_id', userId)
+    .is('import_attempt_id', null)
+    .eq('name', name)
+    .limit(IMPORT_LOOKUP_LIMIT);
+  if (historical.error) throw new Error(historical.error.message);
+  return combineImportCandidates(byAttempt.data ?? [], historical.data ?? []);
 }
 
 function isUniqueViolation(error: unknown): boolean {
