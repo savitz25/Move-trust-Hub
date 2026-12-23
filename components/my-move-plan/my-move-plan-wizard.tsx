@@ -1010,8 +1010,7 @@ export function MyMovePlanWizard({
                 Where are you moving?
               </h2>
               <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-                Start with your pickup city or ZIP. Destination is optional — we&apos;ll match
-                trusted movers near origin and estimate distance for your report.
+                Start with your pickup city or ZIP. Destination is optional. Move Trust Hub does not match or email movers.
               </p>
             </div>
 

@@ -35,7 +35,7 @@ export const JOURNEY_STEPS: {
   {
     id: 'compare',
     label: 'Compare side-by-side',
-    coachTip: 'Line up 3–5 carriers on reputation, pricing, and services before you call.',
+    coachTip: 'Compare licensing and services side by side. You decide.',
     href: '/compare',
   },
   {

@@ -19,8 +19,7 @@ export function HomePlanSection() {
             Plan your move with the research in hand
           </h2>
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            Same Move Plan as before — From and To, then inventory, shortlist, and save.
-            The planner is a high-value next step after research, not a ranking engine.
+            Start with From and To, then one inventory and a shortlist. Sending it is a step you choose.
           </p>
         </div>
         <HeroRouteForm headingAs="h3" />

@@ -25,7 +25,7 @@ const HUB_BADGES: Record<HubId, { label: string; detail: string; href?: string }
     {
       label: 'No proprietary score',
       detail: 'FMCSA records and attributed reviews are shown. There is no TrustHub score and no paid ranking.',
-      href: methodologyHref('reputationScore'),
+      href: methodologyHref('vetting'),
     },
     { label: 'Verify Yourself', detail: 'Confirm licensing on FMCSA.gov before booking', href: '/verify-dot' },
   ],

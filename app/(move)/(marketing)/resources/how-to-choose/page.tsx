@@ -81,7 +81,7 @@ export default function HowToChoose() {
         <li>Overall customer feedback trends</li>
       </ul>
       <p>
-        <strong>Tip:</strong> Weigh the evidence together rather than relying on any single number — a real safety and reputation picture comes from FMCSA authority status, complaint history, and review volume in combination.
+        <strong>Tip:</strong> Weigh the records together rather than relying on any single number. Authority status, complaint history, and review volume are separate facts.
       </p>
 
       <h2>4. Always Get Written Estimates (Never Accept Phone Quotes)</h2>
