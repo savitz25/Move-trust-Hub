@@ -466,6 +466,7 @@ export function MyMovePlanWizard({
     moverCount: movers.length,
     routeLoading,
     restored: restoredPlan,
+    routeResolved: Boolean(route),
   });
   const interstatePlan = Boolean(
     fromPlace && toPlace && fromPlace.stateCode !== toPlace.stateCode

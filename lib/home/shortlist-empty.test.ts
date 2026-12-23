@@ -8,6 +8,10 @@ test('a restored plan never uses the empty-area message', () => {
     'restored'
   );
   assert.equal(
+    shortlistAreaState({ moverCount: 0, routeLoading: false, restored: true, routeResolved: true }),
+    'empty'
+  );
+  assert.equal(
     shortlistAreaState({ moverCount: 0, routeLoading: true, restored: true }),
     'loading'
   );
