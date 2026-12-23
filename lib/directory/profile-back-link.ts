@@ -17,6 +17,11 @@ export function sanitizeCompanyReturnPath(from: string | null | undefined): stri
       return decoded;
     }
 
+    // /my-move workspace and saved plan pages restore from sessionStorage.
+    if (pathOnly === '/my-move' || pathOnly.startsWith('/my-move/')) {
+      return decoded;
+    }
+
     if (
       pathOnly === '/local-movers' ||
       pathOnly.startsWith('/local-movers/') ||
