@@ -505,6 +505,11 @@ export function MyMovePlanWizard({
     saveMyMovePlan(planSnapshot);
   }, [planSnapshot]);
 
+  const persistPlanAndReturnPath = useCallback(() => {
+    persistPlan();
+    storeCompanyReturnPath(returnPath);
+  }, [persistPlan, returnPath]);
+
   const openFullCalculator = useCallback(() => {
     saveMyMovePlan(planSnapshot);
     const loadFromShare = useCalculatorStore.getState().loadFromShare;
@@ -512,23 +517,7 @@ export function MyMovePlanWizard({
     window.location.href = CALCULATOR_FROM_PLAN_HREF;
   }, [planSnapshot]);
 
-  const profileHref = useCallback((slug: string) => {
-    // Persist plan + return path before leave so Back restores shortlist/inventory/step
-    // without polluting crawlable /companies/{slug}?from= URLs.
-    saveMyMovePlan({
-      step,
-      fromPlace,
-      toPlace,
-      drivingMiles,
-      shortlist,
-      preset,
-      inventory,
-      quoteChecks,
-      updatedAt: new Date().toISOString(),
-    });
-    storeCompanyReturnPath(returnPath);
-    return buildCompanyProfileHref(slug);
-  }, [step, fromPlace, toPlace, drivingMiles, shortlist, preset, inventory, quoteChecks, returnPath]);
+  const profileHref = useCallback((slug: string) => buildCompanyProfileHref(slug), []);
 
   const openEstimateMailto = useCallback(
     (mover: HomeRouteMover, planOverride?: MyMovePlanState | null) => {
@@ -1490,6 +1479,7 @@ export function MyMovePlanWizard({
               reportEmailed={reportEmailed}
               emailedTo={emailedTo}
               profileHref={profileHref}
+              profileReturnPath={returnPath}
               onEmailMeReport={handleEmailMeReport}
               onEmailMover={handleEmailOutreach}
               onCopyTemplate={(m) => void copyOutreach(m)}
@@ -1498,7 +1488,7 @@ export function MyMovePlanWizard({
               onEditInventory={() => setStep('inventory')}
               onEditShortlist={() => setStep('shortlist')}
               onRemoveMover={removeMover}
-              onPersistPlan={persistPlan}
+              onPersistPlan={persistPlanAndReturnPath}
               onOpenFullCalculator={openFullCalculator}
               onResetEmailConfirmation={() => {
                 setReportEmailed(false);
@@ -1532,7 +1522,7 @@ export function MyMovePlanWizard({
               <Link
                 key={m.slug}
                 href={profileHref(m.slug)}
-                onClick={() => persistPlan()}
+                onClick={() => persistPlanAndReturnPath()}
                 className="group rounded-2xl border bg-card p-4 shadow-sm transition-all hover:border-primary/40 hover:shadow-md"
               >
                 <div className="mb-1 font-semibold group-hover:text-primary">{m.name}</div>
