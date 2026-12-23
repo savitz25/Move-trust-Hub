@@ -1,3 +1,5 @@
+import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
+
 /**
  * Automatic plan upload rules. The signed-in user id still comes only from
  * the server session. Callers pass the account they believe is signed in.
@@ -8,6 +10,11 @@ export function cloudListMatchesTab(
   listedForAccountId: string | null | undefined,
 ): boolean {
   return Boolean(listedForAccountId) && listedForAccountId === tabAccountId;
+}
+
+/** Read the signed-in account when the cloud list arrives, not when the request started. */
+export function welcomeCloudListApplies(listedForAccountId: string | null | undefined): boolean {
+  return cloudListMatchesTab(activeAccountPartition(), listedForAccountId);
 }
 
 export function cloudWriteDecision(

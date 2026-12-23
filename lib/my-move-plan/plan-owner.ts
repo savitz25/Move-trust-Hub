@@ -6,6 +6,7 @@
 import { activeAccountPartition, isOpaqueAccountId } from '@/lib/save-my-move/device-partition';
 
 export const IDENTITY_PENDING_KEY = 'mth-move-identity-pending';
+export const IDENTITY_CHECKED_KEY = 'mth-move-identity-checked';
 export const TOUCHED_PLAN_IDS_KEY = 'mth-move-plans-touched';
 export const ACCOUNT_EPOCH_KEY = 'mth-move-account-epoch';
 
@@ -24,6 +25,33 @@ export function isIdentityPending(): boolean {
   } catch {
     return false;
   }
+}
+
+export function hasFinishedIdentityCheck(): boolean {
+  if (typeof sessionStorage === 'undefined') return false;
+  try {
+    return sessionStorage.getItem(IDENTITY_CHECKED_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+export function markIdentityCheckFinished(): void {
+  if (typeof sessionStorage === 'undefined') return;
+  try {
+    sessionStorage.setItem(IDENTITY_CHECKED_KEY, '1');
+  } catch {
+    // The next save stays unlabelled until a later check can record itself.
+  }
+}
+
+/**
+ * A fresh tab has not finished the sign-in check. Mark it pending before any
+ * child can save. A tab that already finished is left alone.
+ */
+export function armIdentityCheckIfUnchecked(): void {
+  if (hasFinishedIdentityCheck()) return;
+  markIdentityCheckPending();
 }
 
 /** The sign-in check has not finished. Rows saved now stay unlabelled until it does. */

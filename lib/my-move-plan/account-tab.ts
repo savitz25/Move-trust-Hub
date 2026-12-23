@@ -1,5 +1,5 @@
 import { labelTouchedPlans, releaseAccountPlanFromTab } from '@/lib/my-move-plan/plan-library';
-import { bumpAccountEpoch, markIdentityCheckPending, takeTouchedPlanIds } from '@/lib/my-move-plan/plan-owner';
+import { bumpAccountEpoch, markIdentityCheckFinished, markIdentityCheckPending, takeTouchedPlanIds } from '@/lib/my-move-plan/plan-owner';
 import { notifyMoveViewerChanged } from '@/lib/my-move-plan/storage';
 import { ACCOUNT_PLAN_RELEASE_COOKIE } from '@/lib/save-my-move/account-plan-release-cookie';
 import { activeAccountPartition, isOpaqueAccountId, rememberAccountPartition } from '@/lib/save-my-move/device-partition';
@@ -19,6 +19,7 @@ export function handleMoveAuthIdentity(nextAccountId: string | null): void {
     bumpAccountEpoch();
     notifyMoveViewerChanged();
   }
+  markIdentityCheckFinished();
 }
 
 /** Another tab removed the Supabase auth token. */

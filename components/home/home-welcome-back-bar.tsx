@@ -10,7 +10,7 @@ import {
   welcomeBackRouteText,
   type WelcomeBackSummary,
 } from '@/lib/home/welcome-back';
-import { cloudListMatchesTab } from '@/lib/my-move-plan/account-upload';
+import { welcomeCloudListApplies } from '@/lib/my-move-plan/account-upload';
 import { MOVE_VIEWER_EVENT } from '@/lib/my-move-plan/storage';
 import { MY_MOVE_PLAN_STORAGE_KEY, type MyMovePlanState } from '@/lib/my-move-plan/types';
 import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
@@ -85,10 +85,9 @@ export function HomeWelcomeBackBar() {
 
       // Signed-in visitors on a new device: read their own saved plans.
       if (!AUTH_COOKIE.test(document.cookie)) return;
-      const tabAccountId = activeAccountPartition();
       listCloudMovePlansAction()
         .then(({ plans, accountId }) => {
-          if (cancelled || !cloudListMatchesTab(tabAccountId, accountId)) return;
+          if (cancelled || !welcomeCloudListApplies(accountId)) return;
           const plan = pickWelcomeBackPlan({
             sessionPlan: null,
             activePlanId: null,

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { GitCompare, Heart, LogOut, Package, Settings } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -30,6 +30,8 @@ import {
 } from '@/actions/account';
 import { createBrowserSupabaseClient } from '@/lib/supabase/client';
 import { handleMoveAuthIdentity } from '@/lib/my-move-plan/account-tab';
+import { MOVE_VIEWER_EVENT } from '@/lib/my-move-plan/storage';
+import { DASHBOARD_DEMO_USER_ID, dashboardDataChoice } from '@/lib/save-my-move/dashboard-viewer';
 import type { InventoryItem } from '@/store/calculator-store';
 import { parseInventoryJson } from '@/lib/save-my-move/types';
 import { generateInventoryPdf } from '@/lib/moving-calculator/pdf-export';
@@ -103,18 +105,38 @@ export function MyMoveDashboard({
   // Hydrate after mount so SSR and the first client render agree. Refresh when
   // returning to this workspace or when another tab changes device persistence.
   const [localMovers, setLocalMovers] = useState<LocalSavedMover[]>([]);
+  const previousUserId = useRef<string | null | undefined>(undefined);
   useEffect(() => {
     const refresh = () => setLocalMovers(listLocalSavedMovers());
     refresh();
     window.addEventListener('storage', refresh);
     window.addEventListener('pageshow', refresh);
     window.addEventListener('focus', refresh);
+    window.addEventListener(MOVE_VIEWER_EVENT, refresh);
     return () => {
       window.removeEventListener('storage', refresh);
       window.removeEventListener('pageshow', refresh);
       window.removeEventListener('focus', refresh);
+      window.removeEventListener(MOVE_VIEWER_EVENT, refresh);
     };
-  }, [localMoversTick]);
+  }, [localMoversTick, user?.id]);
+
+  useEffect(() => {
+    const next = user?.id ?? null;
+    const choice = dashboardDataChoice({
+      dataUserId: data?.user.id ?? null,
+      userId: next,
+      demo,
+      retryToken,
+      initialDataUserId: initialData?.user.id ?? null,
+      previousUserId: previousUserId.current,
+    });
+    if (choice.clearSelection) {
+      setSelectedMovers([]);
+      setCloudWarning(null);
+    }
+    previousUserId.current = next;
+  }, [user?.id, data, demo, retryToken, initialData]);
 
   const handleSignOut = async () => {
     // Always leave a clean page — never leave the user on a crashed client tree.
@@ -148,13 +170,24 @@ export function MyMoveDashboard({
 
   useEffect(() => {
     if (demo && user) {
-      setData(buildMyMoveDemoData(user.email ?? 'you@example.com'));
-      setCloudWarning(null);
+      if (data?.user.id !== DASHBOARD_DEMO_USER_ID) {
+        setData(buildMyMoveDemoData(user.email ?? 'you@example.com'));
+        setCloudWarning(null);
+      }
       return;
     }
     if (!user) return;
-    // SSR already gave us a shell — skip client fetch unless Retry was requested
-    if (retryToken === 0 && initialData != null) return;
+    // Skip only when the payload held now belongs to this user. SSR data for A
+    // must not block a load after B, or after B returns to A.
+    const choice = dashboardDataChoice({
+      dataUserId: data?.user.id ?? null,
+      userId: user.id,
+      demo,
+      retryToken,
+      initialDataUserId: initialData?.user.id ?? null,
+      previousUserId: previousUserId.current,
+    });
+    if (choice.skipFetch) return;
 
     let cancelled = false;
 
@@ -202,16 +235,26 @@ export function MyMoveDashboard({
     return () => {
       cancelled = true;
     };
-  }, [user, demo, retryToken, initialData]);
+  }, [user, demo, retryToken, data, initialData]);
 
-  // Signed-in shell: always have payload so HQ renders (empty = success)
+  const viewerChoice = dashboardDataChoice({
+    dataUserId: data?.user.id ?? null,
+    userId: user?.id ?? null,
+    demo,
+    retryToken,
+    initialDataUserId: initialData?.user.id ?? null,
+    previousUserId: previousUserId.current,
+  });
+  // Signed-in shell: show the held payload only when it belongs to this user.
+  // Demo data uses demo-user and is exempt. Never wipe the held payload on sign-out.
   const viewData =
-    data ??
-    (user
-      ? emptyHqPayload(user)
-      : null);
+    viewerChoice.showUserId && data
+      ? data
+      : user
+        ? emptyHqPayload(user)
+        : null;
 
-  const accountListKnown = Boolean(user) && !demo && data != null && !cloudWarning && !data?.cloudSyncWarning && !dataLoading;
+  const accountListKnown = Boolean(user) && !demo && viewerChoice.showUserId === user?.id && !cloudWarning && !data?.cloudSyncWarning && !dataLoading;
   const displayMovers = useMemo(() => {
     const cloud = (viewData?.movers ?? []).map((m) => ({
       ...m,
@@ -399,6 +442,7 @@ export function MyMoveDashboard({
 
   // --- Signed in: ALWAYS account chrome (even while cloud loads / soft-fails) ---
   const isDemoMode = demo;
+  const copyAllowed = isDemoMode || viewerChoice.showUserId === user.id;
   const shell = viewData!;
   const greetingName = greetingNameFromEmail(user.email ?? shell.user.email);
   const volumeTotal = totalInventoryVolume(shell.inventories);
@@ -494,6 +538,7 @@ export function MyMoveDashboard({
     totalItems: number,
     movePreset: string | null
   ) => {
+    if (!copyAllowed) return;
     if (inventory.length === 0) {
       toast.error('Inventory is empty');
       return;
@@ -518,6 +563,7 @@ export function MyMoveDashboard({
     movePreset: string | null,
     inventoryId: string
   ) => {
+    if (!copyAllowed) return;
     setEmailingId(inventoryId);
     try {
       const res = await fetch('/api/save-my-move/email-inventory', {
@@ -562,6 +608,7 @@ export function MyMoveDashboard({
       toast.message('Demo mode — rename not saved');
       return;
     }
+    if (!copyAllowed) return;
     const inv = shell.inventories.find((i) => i.id === id);
     if (!inv) return;
     try {
@@ -590,6 +637,7 @@ export function MyMoveDashboard({
       toast.message('Demo mode — duplicate not saved');
       return;
     }
+    if (!copyAllowed) return;
     const inv = shell.inventories.find((i) => i.id === id);
     if (!inv) return;
     try {

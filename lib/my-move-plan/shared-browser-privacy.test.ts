@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import { test } from 'node:test';
 import {
   applyServerAccountPlanRelease,
@@ -16,11 +18,12 @@ import {
   snapshotSessionPlanToLibrary,
   upsertLocalWithCloudId,
 } from './plan-library';
+import { cloudListMatchesTab } from './account-upload';
 import { localPlansToInsert } from './plan-sync';
 import { MY_MOVE_PLAN_EVENT, saveMyMovePlan } from './storage';
 import { EMPTY_PLAN_STATE, MY_MOVE_PLAN_STORAGE_KEY, type MyMovePlanState } from './types';
 import { ACCOUNT_PLAN_RELEASE_COOKIE } from '@/lib/save-my-move/account-plan-release-cookie';
-import { storageKeyFor } from '@/lib/save-my-move/device-partition';
+import { activeAccountPartition, storageKeyFor } from '@/lib/save-my-move/device-partition';
 
 const ACCOUNT_A = '11111111-1111-4111-8111-111111111111';
 const ACCOUNT_B = '22222222-2222-4222-8222-222222222222';
@@ -464,4 +467,149 @@ test('the plan event does not loop when a screen reads the plan again', () => {
   handleMoveAuthIdentity(null);
   assert.ok(browser.planEvents < 10);
   notSeen('A_LOOP');
+});
+
+test('T13: a plan saved before the provider mounts belongs to A, not guest or B', async () => {
+  installBrowser().use('fresh');
+  const owner = await import('./plan-owner');
+  const arm = owner.armIdentityCheckIfUnchecked;
+  if (typeof arm === 'function') arm();
+  saveActiveGuestPlan(planWith('A_BEFORE_PROVIDER'));
+  handleMoveAuthIdentity(ACCOUNT_A);
+  const row = listLocalPlans({ includeArchived: true }).find((plan) =>
+    JSON.stringify(plan).includes('A_BEFORE_PROVIDER'));
+  assert.equal(row?.owner, ACCOUNT_A);
+  seen('A_BEFORE_PROVIDER');
+  handleMoveAuthIdentity(null);
+  notSeen('A_BEFORE_PROVIDER');
+  handleMoveAuthIdentity(ACCOUNT_B);
+  notSeen('A_BEFORE_PROVIDER', ACCOUNT_B);
+  const deferred = fs.readFileSync(path.join('components', 'performance', 'deferred-save-my-move.tsx'), 'utf8');
+  assert.equal(deferred.includes('armIdentityCheckIfUnchecked'), true);
+  assert.equal(deferred.includes('useLayoutEffect'), true);
+  assert.equal(deferred.includes('@/lib/supabase'), false);
+});
+
+test('T14: dashboard data follows A, then signed out, then B, then A', async () => {
+  type ChoiceInput = {
+    dataUserId: string | null;
+    userId: string | null;
+    demo: boolean;
+    retryToken: number;
+    initialDataUserId: string | null;
+    previousUserId: string | null | undefined;
+  };
+  type Choice = { showUserId: string | null; skipFetch: boolean; clearSelection: boolean };
+  function oldDashboardDataChoice(input: ChoiceInput): Choice {
+    return {
+      showUserId: input.dataUserId,
+      skipFetch: input.retryToken === 0 && input.initialDataUserId != null,
+      clearSelection: false,
+    };
+  }
+  let choose = oldDashboardDataChoice;
+  try {
+    const viewer = await import('@/lib/save-my-move/dashboard-viewer');
+    if (typeof viewer.dashboardDataChoice === 'function') choose = viewer.dashboardDataChoice;
+  } catch {
+    choose = oldDashboardDataChoice;
+  }
+
+  const first = choose({
+    dataUserId: ACCOUNT_A,
+    userId: ACCOUNT_A,
+    demo: false,
+    retryToken: 0,
+    initialDataUserId: ACCOUNT_A,
+    previousUserId: null,
+  });
+  assert.equal(first.showUserId, ACCOUNT_A);
+  assert.equal(first.skipFetch, true);
+  assert.equal(first.clearSelection, false);
+
+  const signedOut = choose({
+    dataUserId: ACCOUNT_A,
+    userId: null,
+    demo: false,
+    retryToken: 0,
+    initialDataUserId: ACCOUNT_A,
+    previousUserId: ACCOUNT_A,
+  });
+  assert.equal(signedOut.showUserId, null);
+  assert.equal(signedOut.clearSelection, true);
+
+  const toB = choose({
+    dataUserId: ACCOUNT_A,
+    userId: ACCOUNT_B,
+    demo: false,
+    retryToken: 0,
+    initialDataUserId: ACCOUNT_A,
+    previousUserId: ACCOUNT_A,
+  });
+  assert.equal(toB.showUserId, null);
+  assert.equal(toB.skipFetch, false);
+  assert.equal(toB.clearSelection, true);
+  const loadedB = choose({
+    dataUserId: ACCOUNT_B,
+    userId: ACCOUNT_B,
+    demo: false,
+    retryToken: 0,
+    initialDataUserId: ACCOUNT_A,
+    previousUserId: ACCOUNT_B,
+  });
+  assert.equal(loadedB.showUserId, ACCOUNT_B);
+  assert.equal(loadedB.skipFetch, true);
+
+  const backToA = choose({
+    dataUserId: ACCOUNT_B,
+    userId: ACCOUNT_A,
+    demo: false,
+    retryToken: 0,
+    initialDataUserId: ACCOUNT_A,
+    previousUserId: ACCOUNT_B,
+  });
+  assert.equal(backToA.showUserId, null);
+  assert.equal(backToA.skipFetch, false);
+  const reloadedA = choose({
+    dataUserId: ACCOUNT_A,
+    userId: ACCOUNT_A,
+    demo: false,
+    retryToken: 0,
+    initialDataUserId: ACCOUNT_A,
+    previousUserId: ACCOUNT_A,
+  });
+  assert.equal(reloadedA.showUserId, ACCOUNT_A);
+
+  const demo = choose({
+    dataUserId: 'demo-user',
+    userId: ACCOUNT_A,
+    demo: true,
+    retryToken: 0,
+    initialDataUserId: null,
+    previousUserId: null,
+  });
+  assert.equal(demo.showUserId, 'demo-user');
+
+  const dashboard = fs.readFileSync(path.join('components', 'save-my-move', 'my-move-dashboard.tsx'), 'utf8');
+  assert.equal(dashboard.includes('dashboardDataChoice'), true);
+  assert.equal(dashboard.includes('MOVE_VIEWER_EVENT'), true);
+  assert.equal(/if\s*\(\s*!user\s*\)\s*\{[^}]*setData\(\s*null\s*\)/s.test(dashboard), false);
+});
+
+test('T15: a welcome-bar answer for A that arrives after sign-out is dropped', async () => {
+  installBrowser().use('t15');
+  handleMoveAuthIdentity(ACCOUNT_A);
+  const savedBeforeRequest = activeAccountPartition();
+  handleMoveAuthIdentity(null);
+  const upload = await import('./account-upload');
+  const applies = typeof upload.welcomeCloudListApplies === 'function'
+    ? upload.welcomeCloudListApplies
+    : (accountId: string | null) => cloudListMatchesTab(savedBeforeRequest, accountId);
+  assert.equal(applies(ACCOUNT_A), false);
+  const source = fs.readFileSync(path.join('components', 'home', 'home-welcome-back-bar.tsx'), 'utf8');
+  const thenAt = source.indexOf('.then(');
+  const catchAt = source.indexOf('.catch(', thenAt);
+  const arrived = source.slice(thenAt, catchAt);
+  assert.equal(arrived.includes('tabAccountId'), false);
+  assert.equal(arrived.includes('welcomeCloudListApplies') || arrived.includes('activeAccountPartition()'), true);
 });

@@ -209,6 +209,16 @@ test('T2: each tab clears its own copy after the release cookie is consumed', ()
   assert.equal(JSON.stringify(ensureActivePlanInSession()).includes(A_FINDING), false);
 });
 
+test('another tab removing the auth token clears the account plan', () => {
+  installStorage();
+  openAccountPlan(ACCOUNT_A, 'cloud-a', A_FINDING);
+  assert.equal(applyExternalAuthStorageEvent('sb-project-auth-token', null), true);
+  assert.equal(screenText().includes(A_FINDING), false);
+  assert.equal(applyExternalAuthStorageEvent('sb-project-auth-token', 'next-session'), false);
+  assert.equal(applyExternalAuthStorageEvent('unrelated', null), false);
+  assert.equal(applyExternalAuthStorageEvent(null, null), false);
+});
+
 test('a cloud row without quote checks does not erase the device checks', () => {
   installStorage();
   openAccountPlan(ACCOUNT_A, 'cloud-a', A_FINDING);
