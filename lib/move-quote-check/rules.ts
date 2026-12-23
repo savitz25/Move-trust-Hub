@@ -13,6 +13,7 @@ import {
   inventoryComparisonFindings,
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
+import { LBS_PER_CU_FT } from '@/lib/moving-calculator/estimates';
 
 function parseMoney(raw: string): number | null {
   const n = Number(String(raw).replace(/[,$]/g, '').trim());
@@ -66,6 +67,73 @@ export function evaluateQuoteCheck(
     useUserInventory: options?.useUserInventory !== false,
   });
   findings.push(...inventoryComparisonFindings(inventoryComparison));
+
+  const statedCuFt = parseMoney(answers.estimateCubicFeet);
+  const statedWeight = parseMoney(answers.estimateWeightLbs);
+  if (statedCuFt != null && statedCuFt > 0 && statedWeight != null && statedWeight > 0) {
+    const implied = Math.round(statedCuFt * LBS_PER_CU_FT);
+    const gap = Math.abs(statedWeight - implied);
+    const pctGap = gap / Math.max(implied, statedWeight, 1);
+    const cuLabel = Math.round(statedCuFt).toLocaleString('en-US');
+    const wtLabel = Math.round(statedWeight).toLocaleString('en-US');
+    if (pctGap >= 0.25 && gap >= 500) {
+      findings.push(
+        finding({
+          id: 'vol-weight-inconsistent',
+          family: 'inventory',
+          severity: 'review',
+          status: 'needs_review',
+          title: 'Stated volume and weight do not line up',
+          explanation: `The estimate states about ${cuLabel} cu. ft. and ${wtLabel} lbs. At the planning factor of ${LBS_PER_CU_FT} lb per cu. ft., ${cuLabel} cu. ft. is about ${implied.toLocaleString('en-US')} lbs. The stated weight differs by about ${Math.round(pctGap * 100)}%. This is a document check, not a price score and not a scam verdict.`,
+          action:
+            'Ask the company which figure the price uses, and for the inventory list behind both numbers, before you sign or pay.',
+          citation:
+            'Household-goods planning density (7 lb per cu. ft.) — educational comparison only, not a legal standard.',
+        })
+      );
+    } else {
+      findings.push(
+        finding({
+          id: 'vol-weight-read',
+          family: 'inventory',
+          severity: 'info',
+          status: 'present',
+          title: `Estimate states about ${cuLabel} cu. ft. and ${wtLabel} lbs`,
+          explanation: `Those figures were read from the estimate. At ${LBS_PER_CU_FT} lb per cu. ft. they are in a similar range. Still confirm the inventory list. This is not a price score.`,
+          action: 'Compare the stated volume and weight with your own item list.',
+          citation: 'Figures read from the written estimate — educational only.',
+        })
+      );
+    }
+  } else if (statedCuFt != null && statedCuFt > 0) {
+    findings.push(
+      finding({
+        id: 'vol-read',
+        family: 'inventory',
+        severity: 'info',
+        status: 'present',
+        title: `Estimate states about ${Math.round(statedCuFt).toLocaleString('en-US')} cu. ft.`,
+        explanation:
+          'A volume figure was read from the estimate. Weight was not stated beside it, so the two figures cannot be compared.',
+        action: 'Ask for the weight basis that goes with this volume.',
+        citation: 'Figure read from the written estimate — educational only.',
+      })
+    );
+  } else if (statedWeight != null && statedWeight > 0) {
+    findings.push(
+      finding({
+        id: 'weight-read',
+        family: 'inventory',
+        severity: 'info',
+        status: 'present',
+        title: `Estimate states about ${Math.round(statedWeight).toLocaleString('en-US')} lbs`,
+        explanation:
+          'A weight figure was read from the estimate. Volume was not stated beside it, so the two figures cannot be compared.',
+        action: 'Ask for the cubic feet that go with this weight.',
+        citation: 'Figure read from the written estimate — educational only.',
+      })
+    );
+  }
 
   // —— A. Estimate type / exposure ——
   if (answers.estimateType === 'non_binding') {
@@ -338,19 +406,37 @@ export function evaluateQuoteCheck(
   // —— E. Deposit / payment ——
   if (deposit != null && total != null && total > 0) {
     const ratio = deposit / total;
-    if (ratio >= 0.5) {
+    const pct = Math.round(ratio * 100);
+    const amountLabel = `$${deposit.toLocaleString('en-US')}`;
+    const totalLabel = `$${total.toLocaleString('en-US')}`;
+    if (ratio > 0.3) {
       findings.push(
         finding({
           id: 'dep-large-pct',
           family: 'deposit',
+          severity: 'high',
+          status: 'needs_review',
+          title: `Deposit ${amountLabel} is ${pct}% of the estimate`,
+          explanation: `The estimate shows a deposit of ${amountLabel}, about ${pct}% of the ${totalLabel} total. A deposit above 30% of the written total is a gap to resolve before you pay. This is not a price score, not a scam verdict, and not a legal maximum.`,
+          action:
+            'Ask what the deposit covers, whether it is refundable, and when the rest is due — in writing.',
+          citation:
+            'Consumer warnings about large upfront deposits — educational patterns, not a statutory calculator.',
+        })
+      );
+    } else if (ratio >= 0.2) {
+      findings.push(
+        finding({
+          id: 'dep-elevated-pct',
+          family: 'deposit',
           severity: 'review',
           status: 'needs_review',
-          title: 'Deposit is a large share of the estimate',
-          explanation: `Your entered deposit is about ${Math.round(ratio * 100)}% of the estimate total. Large upfront payments increase consumer risk if service is delayed or disputed. This tool does not invent a legal maximum deposit percentage.`,
+          title: `Deposit ${amountLabel} is ${pct}% of the estimate`,
+          explanation: `The estimate shows a deposit of ${amountLabel}, about ${pct}% of the ${totalLabel} total. A deposit of 20% or more of the written total deserves written terms before you pay. This is not a price score and not legal advice.`,
           action:
-            'Ask what the deposit covers, whether it is refundable, and when remaining balances are due — in writing.',
+            'Ask what the deposit covers, whether it is refundable, and when the rest is due — in writing.',
           citation:
-            'FMCSA-style consumer warnings about deposits and payment pressure — educational patterns, not a statutory calculator.',
+            'Consumer warnings about upfront deposits — educational patterns, not a statutory calculator.',
         })
       );
     } else if (deposit >= 1000) {
@@ -642,7 +728,7 @@ function buildQuestions(
   if (ids.has('inv-thin') || ids.has('inv-volume') || ids.has('inv-unsure')) {
     qs.push('Please provide an itemized inventory attachment that supports this estimate total.');
   }
-  if (ids.has('dep-large-pct') || ids.has('dep-large-abs') || ids.has('pay-pressure')) {
+  if (ids.has('dep-large-pct') || ids.has('dep-elevated-pct') || ids.has('dep-large-abs') || ids.has('pay-pressure')) {
     qs.push(
       'What payment methods do you accept, when is each payment due, and what is your written refund/cancellation policy for the deposit?'
     );
