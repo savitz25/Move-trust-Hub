@@ -1,3 +1,5 @@
+import { haversineMiles } from '@/lib/destinations/hub-proximity';
+import { markets } from '@/lib/destinations/markets';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import type { LocalCounty } from '@/lib/local-movers/types';
 import type { Company } from '@/types';
@@ -86,6 +88,79 @@ export function isNationalCarrier(company: Company): boolean {
   return NATIONAL_COVERAGE.has(String(company.coverage || ''));
 }
 
+const MOVER_WORDS =
+  /\b(movers?|moving|van\s+lines|relocation|relocators?|hauling|household\s+goods|storage)\b/i;
+const NOT_HOUSEHOLD_GOODS =
+  /\b(caf[eé]s?|coffee\s+shop|coffeehouse|restaurants?|baker(?:y|ies)|bistros?|pizzerias?|pizza|salons?|boutiques?|galleries|gallery|fine\s+arts|furniture|dentists?|dental|realty|real\s+estate|law\s+firm|attorneys?)\b/i;
+
+function companySignals(company: Company): string {
+  return [company.name, ...(company.services ?? []), ...(company.specialties ?? [])].join(' ');
+}
+
+/**
+ * Household-goods movers stay on the shortlist. A furniture store, cafe, or
+ * other named business does not, even when a directory template calls it a carrier.
+ * A mover word in the name keeps a company ("Furniture Movers", "Moving Cafe").
+ */
+export function isHouseholdGoodsShortlistEntity(company: Company): boolean {
+  const name = company.name || '';
+  if (MOVER_WORDS.test(name)) return true;
+  const signals = companySignals(company);
+  if (NOT_HOUSEHOLD_GOODS.test(signals)) return false;
+  const services = (company.services ?? []).map((service) => String(service).toLowerCase());
+  if (services.length > 0 && services.every((service) => /auto\s*transport/.test(service))) {
+    return false;
+  }
+  return true;
+}
+
+function normalizeCity(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/\bst\.\b/g, 'saint')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function parseHeadquarters(headquarters: string): { city: string; stateCode: string } | null {
+  const match = headquarters.trim().match(/^(.+?),\s*([A-Za-z]{2})(?:\s+\d{5}(?:-\d{4})?)?$/);
+  if (!match) return null;
+  return { city: match[1].trim(), stateCode: match[2].toUpperCase() };
+}
+
+let cityPoints: Map<string, { lat: number; lng: number }> | null = null;
+
+function pointForCity(city: string, stateCode: string): { lat: number; lng: number } | null {
+  if (!cityPoints) {
+    cityPoints = new Map();
+    for (const market of markets) {
+      if (market.isClusterParent) continue;
+      if (!Number.isFinite(market.lat) || !Number.isFinite(market.lng)) continue;
+      const key = `${normalizeCity(market.displayName)}|${String(market.stateCode || '').toUpperCase()}`;
+      if (!cityPoints.has(key)) {
+        cityPoints.set(key, { lat: market.lat, lng: market.lng });
+      }
+    }
+  }
+  return cityPoints.get(`${normalizeCity(city)}|${stateCode.toUpperCase()}`) ?? null;
+}
+
+/** Miles from the pickup place to the company's headquarters city. Null when unknown. */
+export function pickupDistanceMiles(company: Company, place: UsZipPlace): number | null {
+  if (!Number.isFinite(place.lat) || !Number.isFinite(place.lng) || !place.city?.trim()) return null;
+  const parsed = parseHeadquarters(company.headquarters || '');
+  if (!parsed) return null;
+  if (
+    normalizeCity(parsed.city) === normalizeCity(place.city) &&
+    parsed.stateCode === place.stateCode.toUpperCase()
+  ) {
+    return 0;
+  }
+  const point = pointForCity(parsed.city, parsed.stateCode);
+  if (!point) return null;
+  return haversineMiles(place, point);
+}
+
 /**
  * Pickup-state companies stay. Other states stay only when they publish
  * national coverage. Interstate routes also require interstate authority,
@@ -104,9 +179,12 @@ export function servesPickupShortlist(
 }
 
 /**
- * Order movers by coverage relevance: local, then statewide, then national.
- * Within a tier, order by name. Never by a proprietary score.
- * Returns up to `limit` unique companies.
+ * Order movers for a shortlist. This is not a ranking and not a score.
+ * ZIP and city routes: local, then statewide, then national, and closest to
+ * the pickup area first inside each group.
+ * State-only routes: pickup-state movers, then national carriers, by name
+ * inside each group.
+ * Returns up to `limit` unique household-goods movers.
  */
 export function rankMoversForPickup(
   companies: Company[],
@@ -118,14 +196,22 @@ export function rankMoversForPickup(
     localSlugs?: ReadonlySet<string>;
     /** Origin state differs from destination state. */
     interstate?: boolean;
+    /** proximity for ZIP/city. name for a state-only pickup. */
+    order?: 'proximity' | 'name';
   }
 ): RankedCompany[] {
   const limit = options?.limit ?? 10;
   const localSlugs = options?.localSlugs;
   const interstate = options?.interstate === true;
+  const byProximity =
+    options?.order === 'proximity' ||
+    (options?.order !== 'name' &&
+      Boolean(place.city?.trim()) &&
+      Number.isFinite(place.lat) &&
+      Number.isFinite(place.lng));
 
   const ranked: RankedCompany[] = companies
-    .filter((c) => servesPickupShortlist(c, place, interstate))
+    .filter((c) => isHouseholdGoodsShortlistEntity(c) && servesPickupShortlist(c, place, interstate))
     .map((c) => ({
     ...c,
     coverageTier: classifyMoverCoverage(c, place, county, localSlugs),
@@ -134,6 +220,13 @@ export function rankMoversForPickup(
   ranked.sort((a, b) => {
     const tierDiff = TIER_ORDER[a.coverageTier] - TIER_ORDER[b.coverageTier];
     if (tierDiff !== 0) return tierDiff;
+    if (byProximity) {
+      const left = pickupDistanceMiles(a, place);
+      const right = pickupDistanceMiles(b, place);
+      if (left != null && right != null && Math.abs(left - right) > 0.05) return left - right;
+      if (left != null && right == null) return -1;
+      if (left == null && right != null) return 1;
+    }
     return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
   });
 
