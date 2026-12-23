@@ -27,7 +27,7 @@ export function dashboardDataChoice(input: {
   const owned = input.userId != null && input.dataUserId === input.userId;
   return {
     showUserId: demoData || owned ? input.dataUserId : null,
-    skipFetch: input.retryToken === 0 && owned,
+    skipFetch: owned,
     clearSelection: input.previousUserId != null && input.previousUserId !== input.userId,
   };
 }

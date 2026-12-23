@@ -200,6 +200,19 @@ export function MyMoveDashboard({
         try {
           const next = await getMyMoveDashboardData();
           if (cancelled) return;
+          if (next && next.user.id !== user!.id) {
+            // The server session is a different account than this tab. Do not keep
+            // or show that payload. Hold this tab's own empty shell with a warning,
+            // so the load stops and Retry stays available.
+            const mismatch = emptyHqPayload(
+              user!,
+              'Cloud plans unavailable. Tools on this device still work.'
+            );
+            setData(mismatch);
+            setCloudWarning(mismatch.cloudSyncWarning ?? null);
+            setDataLoading(false);
+            return;
+          }
           if (next) {
             setData(next);
             setCloudWarning(next.cloudSyncWarning ?? null);
@@ -235,7 +248,7 @@ export function MyMoveDashboard({
     return () => {
       cancelled = true;
     };
-  }, [user, demo, retryToken, data, initialData]);
+  }, [user, demo, retryToken, initialData]);
 
   const viewerChoice = dashboardDataChoice({
     dataUserId: data?.user.id ?? null,
