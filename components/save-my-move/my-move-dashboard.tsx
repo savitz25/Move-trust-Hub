@@ -479,6 +479,7 @@ export function MyMoveDashboard({
         // A non-uuid id is not a device partition. The account delete already finished.
       }
       toast.success('Account deleted');
+      handleMoveAuthIdentity(null);
       window.location.href = '/';
     } catch {
       toast.error('Could not delete account');

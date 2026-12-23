@@ -200,7 +200,7 @@ async function fetchByUsdots(usdots: string[]): Promise<Company[]> {
     const listed: Company[] = [];
     for (const row of data ?? []) {
       try {
-        const company = mapCompanyRow(row as Record<string, unknown>);
+        const company = mapCompanyRow(row as unknown as Record<string, unknown>);
         if (isConsumerVisibleCompany(company)) listed.push(company);
       } catch {
         /* skip unmappable */

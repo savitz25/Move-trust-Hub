@@ -68,7 +68,8 @@ import {
 } from '@/lib/my-move-plan/readiness';
 import { ensureActivePlanInSession } from '@/lib/my-move-plan/active-plan';
 import { incomingRouteConflicts } from '@/lib/my-move-plan/connect';
-import { loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { readAccountEpoch } from '@/lib/my-move-plan/plan-owner';
+import { loadMyMovePlan, MOVE_VIEWER_EVENT, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { upsertActivePlanFromState } from '@/lib/my-move-plan/plan-library';
 import type {
   MyMovePlanState,
@@ -194,6 +195,9 @@ export function MyMovePlanWizard({
     prefillTextRef.current = { from: fromText, to: toText };
   }, [fromText, toText]);
   useEffect(() => () => prefillAbort.current?.abort(), []);
+  const epochRef = useRef<string | null>(null);
+  if (epochRef.current === null) epochRef.current = readAccountEpoch();
+  const skipPersistRef = useRef(false);
   const outreachHandledRef = useRef(false);
   const emailReportHandledRef = useRef(false);
   const pendingEmailModalOpenedRef = useRef(false);
@@ -315,7 +319,32 @@ export function MyMovePlanWizard({
   );
 
   useEffect(() => {
+    const onViewer = () => {
+      skipPersistRef.current = true;
+      epochRef.current = readAccountEpoch();
+      setStep('route');
+      setFromText('');
+      setToText('');
+      setFromPlace(null);
+      setToPlace(null);
+      setDrivingMiles(null);
+      setShortlist([]);
+      setPreset(null);
+      setInventory([]);
+      setQuoteChecks([]);
+      setRoute(null);
+    };
+    window.addEventListener(MOVE_VIEWER_EVENT, onViewer);
+    return () => window.removeEventListener(MOVE_VIEWER_EVENT, onViewer);
+  }, []);
+
+  useEffect(() => {
     if (!hydrated) return;
+    if (skipPersistRef.current || epochRef.current !== readAccountEpoch()) {
+      skipPersistRef.current = false;
+      epochRef.current = readAccountEpoch();
+      return;
+    }
     // A route query clears the confirmed place until prefill returns.
     // Do not write that empty place over a plan that is already saved.
     if (!fromPlace && step === 'route') return;
@@ -324,14 +353,16 @@ export function MyMovePlanWizard({
       planSnapshot.inventory.length > 0 ||
       planSnapshot.shortlist.length > 0 ||
       (planSnapshot.quoteChecks?.length ?? 0) > 0;
-    saveMyMovePlan(planSnapshot);
-    // Persist into multi-plan library once the visitor has something to keep
-    if (hasWork) {
-      try {
-        upsertActivePlanFromState(planSnapshot);
-      } catch {
-        // library write is best-effort
-      }
+    if (!hasWork) {
+      saveMyMovePlan(planSnapshot, { owner: loadMyMovePlan()?.planOwner ?? null });
+      return;
+    }
+    try {
+      const record = upsertActivePlanFromState(planSnapshot);
+      if (!record) return;
+      saveMyMovePlan(planSnapshot, { owner: record.owner ?? null });
+    } catch {
+      // library write is best-effort
     }
   }, [planSnapshot, hydrated, fromPlace, step]);
 
@@ -347,6 +378,7 @@ export function MyMovePlanWizard({
       return;
     }
 
+    const epochAtFetch = readAccountEpoch();
     const timer = window.setTimeout(() => {
       routeAbort.current?.abort();
       const abort = new AbortController();
@@ -360,6 +392,7 @@ export function MyMovePlanWizard({
         .then(async (res) => {
           const data = (await res.json()) as RouteResponse;
           if (!res.ok) throw new Error(data.error || 'Could not resolve route');
+          if (abort.signal.aborted || readAccountEpoch() !== epochAtFetch) return;
           setRoute(data);
           if (typeof data.drivingMiles === 'number') {
             setDrivingMiles(data.drivingMiles);
@@ -502,7 +535,10 @@ export function MyMovePlanWizard({
   };
 
   const persistPlan = useCallback(() => {
-    saveMyMovePlan(planSnapshot);
+    if (skipPersistRef.current || epochRef.current !== readAccountEpoch()) return;
+    const record = upsertActivePlanFromState(planSnapshot);
+    if (!record) return;
+    saveMyMovePlan(planSnapshot, { owner: record.owner ?? null });
   }, [planSnapshot]);
 
   const persistPlanAndReturnPath = useCallback(() => {
@@ -511,7 +547,9 @@ export function MyMovePlanWizard({
   }, [persistPlan, returnPath]);
 
   const openFullCalculator = useCallback(() => {
-    saveMyMovePlan(planSnapshot);
+    if (skipPersistRef.current || epochRef.current !== readAccountEpoch()) return;
+    const record = upsertActivePlanFromState(planSnapshot);
+    if (record) saveMyMovePlan(planSnapshot, { owner: record.owner ?? null });
     const loadFromShare = useCalculatorStore.getState().loadFromShare;
     seedCalculatorFromPlan({ loadFromShare });
     window.location.href = CALCULATOR_FROM_PLAN_HREF;

@@ -17,8 +17,15 @@ const A_FINDING = 'A-only deposit finding';
 const GUEST_FINDING = 'Guest own unsaved finding';
 
 function installStorage() {
+  installTabbedStorage().use('only');
+}
+
+function installTabbedStorage() {
   const local = new Map<string, string>();
-  const session = new Map<string, string>();
+  const tabs = new Map<string, Map<string, string>>();
+  const cookies = new Map<string, string>();
+  const listeners = new Map<string, Array<() => void>>();
+  let planEvents = 0;
   const make = (mem: Map<string, string>) => ({
     getItem: (key: string) => (mem.has(key) ? mem.get(key)! : null),
     setItem: (key: string, value: string) => {
@@ -32,12 +39,38 @@ function installStorage() {
       return mem.size;
     },
   });
-  Object.defineProperty(globalThis, 'localStorage', { value: make(local), configurable: true });
-  Object.defineProperty(globalThis, 'sessionStorage', { value: make(session), configurable: true });
-  Object.defineProperty(globalThis, 'window', {
-    value: { dispatchEvent: () => true },
-    configurable: true,
-  });
+  const browser = {
+    cookies,
+    cookieHeader() {
+      return Array.from(cookies).map(([key, value]) => `${key}=${value}`).join('; ');
+    },
+    use(name: string) {
+      if (!tabs.has(name)) tabs.set(name, new Map());
+      Object.defineProperty(globalThis, 'localStorage', { value: make(local), configurable: true });
+      Object.defineProperty(globalThis, 'sessionStorage', { value: make(tabs.get(name)!), configurable: true });
+      Object.defineProperty(globalThis, 'window', {
+        value: {
+          addEventListener(type: string, fn: () => void) {
+            const list = listeners.get(type) ?? [];
+            list.push(fn);
+            listeners.set(type, list);
+          },
+          removeEventListener() {},
+          dispatchEvent(event: { type?: string }) {
+            if (event?.type === 'mth-my-move-plan') {
+              planEvents += 1;
+              if (planEvents > 40) throw new Error('plan event loop');
+            }
+            for (const fn of listeners.get(event?.type ?? '') ?? []) fn();
+            return true;
+          },
+        },
+        configurable: true,
+      });
+    },
+  };
+  browser.use('only');
+  return browser;
 }
 
 function quoteCheck(finding: string) {
@@ -127,22 +160,53 @@ test('switching accounts on the same tab drops the previous account plan', () =>
   assert.equal(snapshotSessionPlanToLibrary(), null);
 });
 
-test('a server sign-out cookie and another tab sign-out clear the account plan', () => {
-  installStorage();
+test('T1: tab 2 reports refresh and a third tab do not keep A after sign-out', () => {
+  const browser = installTabbedStorage();
+  browser.use('t1');
   openAccountPlan(ACCOUNT_A, 'cloud-a', A_FINDING);
-  let cookie = `${ACCOUNT_PLAN_RELEASE_COOKIE}=1`;
-  assert.equal(applyServerAccountPlanRelease(cookie, () => {
-    cookie = '';
-  }), true);
-  assert.equal(cookie, '');
+  browser.use('t2');
+  handleMoveAuthIdentity(ACCOUNT_A);
+  const record = listLocalPlans({ includeArchived: true }).find((plan) => plan.cloudId === 'cloud-a');
+  assert.ok(record);
+  openPlanInSession(record.id);
+  browser.use('t1');
+  handleMoveAuthIdentity(null);
+  browser.use('t2');
+  handleMoveAuthIdentity(null);
+  handleMoveAuthIdentity(ACCOUNT_B);
+  assert.equal(snapshotSessionPlanToLibrary(), null);
+  assert.equal(screenText().includes(A_FINDING), false);
+  assert.equal(JSON.stringify(localPlansToInsert(listLocalPlans({ includeArchived: true }), [], ACCOUNT_B)).includes(A_FINDING), false);
+  browser.use('t3');
+  handleMoveAuthIdentity(null);
   assert.equal(screenText().includes(A_FINDING), false);
   assert.equal(JSON.stringify(listLocalPlans({ includeArchived: true })).includes(A_FINDING), false);
+  assert.equal(JSON.stringify(localPlansToInsert(listLocalPlans({ includeArchived: true }), [])).includes(A_FINDING), false);
+});
 
+test('T2: each tab clears its own copy after the release cookie is consumed', () => {
+  const browser = installTabbedStorage();
+  browser.use('t1');
   openAccountPlan(ACCOUNT_A, 'cloud-a', A_FINDING);
-  assert.equal(applyExternalAuthStorageEvent('sb-project-auth-token', null), true);
+  browser.use('t2');
+  handleMoveAuthIdentity(ACCOUNT_A);
+  const record = listLocalPlans({ includeArchived: true }).find((plan) => plan.cloudId === 'cloud-a');
+  assert.ok(record);
+  openPlanInSession(record.id);
+  browser.cookies.set(ACCOUNT_PLAN_RELEASE_COOKIE, '1');
+  browser.use('t1');
+  assert.equal(applyServerAccountPlanRelease(browser.cookieHeader(), () => {
+    browser.cookies.delete(ACCOUNT_PLAN_RELEASE_COOKIE);
+  }), true);
+  handleMoveAuthIdentity(null);
   assert.equal(screenText().includes(A_FINDING), false);
-  assert.equal(applyExternalAuthStorageEvent('sb-project-auth-token', 'next-session'), false);
-  assert.equal(applyExternalAuthStorageEvent('unrelated', null), false);
+  browser.use('t2');
+  assert.equal(applyServerAccountPlanRelease(browser.cookieHeader(), () => {
+    browser.cookies.delete(ACCOUNT_PLAN_RELEASE_COOKIE);
+  }), false);
+  handleMoveAuthIdentity(null);
+  assert.equal(screenText().includes(A_FINDING), false);
+  assert.equal(JSON.stringify(ensureActivePlanInSession()).includes(A_FINDING), false);
 });
 
 test('a cloud row without quote checks does not erase the device checks', () => {

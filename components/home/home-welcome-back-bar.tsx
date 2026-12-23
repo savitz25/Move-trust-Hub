@@ -10,7 +10,10 @@ import {
   welcomeBackRouteText,
   type WelcomeBackSummary,
 } from '@/lib/home/welcome-back';
+import { cloudListMatchesTab } from '@/lib/my-move-plan/account-upload';
+import { MOVE_VIEWER_EVENT } from '@/lib/my-move-plan/storage';
 import { MY_MOVE_PLAN_STORAGE_KEY, type MyMovePlanState } from '@/lib/my-move-plan/types';
+import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 
 /** Same keys as lib/my-move-plan/plan-library (not imported, to keep this bundle small). */
 const PLAN_LIBRARY_KEY = 'mth-my-move-plans-library-v1';
@@ -30,7 +33,12 @@ function readJson(storage: Storage, key: string): unknown {
 }
 
 function readLocalSummary(): WelcomeBackSummary | null {
-  const session = readJson(window.sessionStorage, MY_MOVE_PLAN_STORAGE_KEY);
+  const parsed = readJson(window.sessionStorage, MY_MOVE_PLAN_STORAGE_KEY);
+  const sessionPlan = parsed && typeof parsed === 'object' ? (parsed as MyMovePlanState) : null;
+  const sessionOwner = sessionPlan?.planOwner;
+  const session = sessionOwner && sessionOwner !== 'guest' && sessionOwner !== activeAccountPartition()
+    ? null
+    : sessionPlan;
   const library = readJson(window.localStorage, PLAN_LIBRARY_KEY);
   let activePlanId: string | null = null;
   try {
@@ -45,7 +53,7 @@ function readLocalSummary(): WelcomeBackSummary | null {
     )
     .map((row) => ({ id: row.id, plan: row.plan, updatedAt: String(row.updatedAt ?? '') }));
   const plan = pickWelcomeBackPlan({
-    sessionPlan: session && typeof session === 'object' ? (session as MyMovePlanState) : null,
+    sessionPlan: session,
     activePlanId,
     savedPlans,
   });
@@ -67,31 +75,40 @@ export function HomeWelcomeBackBar() {
       // storage blocked: continue
     }
 
-    const local = readLocalSummary();
-    if (local) {
-      setSummary(local);
-      return;
-    }
+    const apply = () => {
+      const local = readLocalSummary();
+      if (local) {
+        setSummary(local);
+        return;
+      }
+      setSummary(null);
 
-    // Signed-in visitors on a new device: read their own saved plans.
-    if (!AUTH_COOKIE.test(document.cookie)) return;
-    listCloudMovePlansAction()
-      .then(({ plans }) => {
-        if (cancelled) return;
-        const plan = pickWelcomeBackPlan({
-          sessionPlan: null,
-          activePlanId: null,
-          savedPlans: plans
-            .filter((row) => !row.archived)
-            .map((row) => ({ id: row.id, plan: row.plan, updatedAt: row.updated_at })),
+      // Signed-in visitors on a new device: read their own saved plans.
+      if (!AUTH_COOKIE.test(document.cookie)) return;
+      const tabAccountId = activeAccountPartition();
+      listCloudMovePlansAction()
+        .then(({ plans, accountId }) => {
+          if (cancelled || !cloudListMatchesTab(tabAccountId, accountId)) return;
+          const plan = pickWelcomeBackPlan({
+            sessionPlan: null,
+            activePlanId: null,
+            savedPlans: plans
+              .filter((row) => !row.archived)
+              .map((row) => ({ id: row.id, plan: row.plan, updatedAt: row.updated_at })),
+          });
+          setSummary(buildWelcomeBackSummary(plan));
+        })
+        .catch(() => {
+          // No bar when the account read fails.
         });
-        setSummary(buildWelcomeBackSummary(plan));
-      })
-      .catch(() => {
-        // No bar when the account read fails.
-      });
+    };
+    apply();
+    window.addEventListener(MOVE_VIEWER_EVENT, apply);
+    window.addEventListener('focus', apply);
     return () => {
       cancelled = true;
+      window.removeEventListener(MOVE_VIEWER_EVENT, apply);
+      window.removeEventListener('focus', apply);
     };
   }, []);
 

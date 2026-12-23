@@ -26,11 +26,11 @@ import {
   saveMoverAction,
 } from '@/actions/save-my-move';
 import { getLocalSavedMoverSlugs } from '@/lib/save-my-move/local-shortlist';
-import { rememberAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
   applyExternalAuthStorageEvent,
   applyServerAccountPlanRelease,
   handleMoveAuthIdentity,
+  markIdentityCheckPending,
 } from '@/lib/my-move-plan/account-tab';
 import { ACCOUNT_PLAN_RELEASE_COOKIE } from '@/lib/save-my-move/account-plan-release-cookie';
 import { applySlugRead } from '@/lib/save-my-move/saved-mover-reconciliation';
@@ -54,9 +54,6 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
   const [showMerge, setShowMerge] = useState(false);
   const slugEpoch = useRef(0);
 
-  useEffect(() => {
-    rememberAccountPartition(user?.id ?? null);
-  }, [user]);
   const appliedSlugEpoch = useRef(0);
 
   const markMoverSaved = useCallback((companySlug: string) => {
@@ -188,33 +185,46 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
   }, [user?.id]);
 
   useEffect(() => {
-    const releaseFromServerCookie = () => {
+    let cancelled = false;
+    const supabase = createBrowserSupabaseClient();
+    const recheckSignedInAccount = () => {
+      markIdentityCheckPending();
       applyServerAccountPlanRelease(document.cookie, () => {
         document.cookie = `${ACCOUNT_PLAN_RELEASE_COOKIE}=; Path=/; Max-Age=0`;
+      });
+      if (!supabase) {
+        handleMoveAuthIdentity(null);
+        setLoading(false);
+        return;
+      }
+      void supabase.auth.getUser().then(({ data }) => {
+        if (cancelled) return;
+        handleMoveAuthIdentity(data.user?.id ?? null);
+        setUser(data.user ?? null);
+        setLoading(false);
       });
     };
     const onStorage = (event: StorageEvent) => {
       if (applyExternalAuthStorageEvent(event.key, event.newValue)) setUser(null);
     };
-    releaseFromServerCookie();
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') recheckSignedInAccount();
+    };
+    recheckSignedInAccount();
     window.addEventListener('storage', onStorage);
-    window.addEventListener('focus', releaseFromServerCookie);
+    window.addEventListener('focus', recheckSignedInAccount);
+    window.addEventListener('pageshow', recheckSignedInAccount);
+    document.addEventListener('visibilitychange', onVisible);
 
-    const supabase = createBrowserSupabaseClient();
     if (!supabase) {
-      handleMoveAuthIdentity(null);
-      setLoading(false);
       return () => {
+        cancelled = true;
         window.removeEventListener('storage', onStorage);
-        window.removeEventListener('focus', releaseFromServerCookie);
+        window.removeEventListener('focus', recheckSignedInAccount);
+        window.removeEventListener('pageshow', recheckSignedInAccount);
+        document.removeEventListener('visibilitychange', onVisible);
       };
     }
-
-    supabase.auth.getUser().then(({ data }) => {
-      handleMoveAuthIdentity(data.user?.id ?? null);
-      setUser(data.user ?? null);
-      setLoading(false);
-    });
 
     const { data: sub } = supabase.auth.onAuthStateChange((event, session) => {
       const nextUser = session?.user ?? null;
@@ -236,9 +246,12 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
     });
 
     return () => {
+      cancelled = true;
       sub.subscription.unsubscribe();
       window.removeEventListener('storage', onStorage);
-      window.removeEventListener('focus', releaseFromServerCookie);
+      window.removeEventListener('focus', recheckSignedInAccount);
+      window.removeEventListener('pageshow', recheckSignedInAccount);
+      document.removeEventListener('visibilitychange', onVisible);
     };
   }, [executePendingSaveAction]);
 

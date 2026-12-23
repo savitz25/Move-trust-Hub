@@ -17,6 +17,8 @@ export type SyncPlan = {
   readiness: number;
   cloudId?: string | null;
   syncNotice?: string | null;
+  /** "guest", an account id, or absent when the owner was never recorded. */
+  owner?: 'guest' | string;
 };
 
 export type CloudPlanRow = {
@@ -67,11 +69,18 @@ export function mergeCloudIntoPlans(library: SyncPlan[], cloudRows: CloudPlanRow
   return { records, notices };
 }
 
-export function localPlansToInsert<T extends SyncPlan>(local: T[], cloud: Array<{ id: string; plan?: { devicePlanId?: string } | null }>): T[] {
+export function localPlansToInsert<T extends SyncPlan>(
+  local: T[],
+  cloud: Array<{ id: string; plan?: { devicePlanId?: string } | null }>,
+  accountId?: string | null,
+): T[] {
   const claimed = new Set(cloud.map((row) => row.plan?.devicePlanId).filter((id): id is string => typeof id === "string" && id.length > 0));
   return local.filter((plan) => {
     if (plan.cloudId) return false;
     if (claimed.has(plan.id)) return false;
+    const ownedByGuest = plan.owner === "guest";
+    const ownedByAccount = Boolean(accountId) && plan.owner === accountId;
+    if (!ownedByGuest && !ownedByAccount) return false;
     const inventory = plan.plan.inventory;
     const quoteChecks = plan.plan.quoteChecks;
     const hasInventory = Array.isArray(inventory) && inventory.length > 0;

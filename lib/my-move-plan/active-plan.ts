@@ -17,7 +17,9 @@ import {
   setActivePlanId,
   upsertActivePlanFromState,
 } from '@/lib/my-move-plan/plan-library';
+import { normalizePlanOwner } from '@/lib/my-move-plan/plan-owner';
 import { clearMyMovePlan, loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
   EMPTY_PLAN_STATE,
   type MyMovePlanState,
@@ -44,12 +46,26 @@ function stamp(plan: MyMovePlanState): MyMovePlanState {
 export function ensureActivePlanInSession(): MyMovePlanState | null {
   const session = loadMyMovePlan();
   const activeId = getActivePlanId();
-  const active = activeId ? listLocalPlans({ includeArchived: true }).find((row) => row.id === activeId) : null;
-  if (activeId && !active) {
-    setActivePlanId(null);
-    clearMyMovePlan();
+  const active = activeId ? listLocalPlans({ includeArchived: true }).find((row) => row.id === activeId) ?? null : null;
+  const sessionOwner = normalizePlanOwner(session?.planOwner);
+  const partition = activeAccountPartition();
+  const sessionIsForeign = Boolean(sessionOwner && sessionOwner !== 'guest' && sessionOwner !== partition);
+
+  if (sessionIsForeign) {
+    if (activeId && !active) setActivePlanId(null);
+    if (session) clearMyMovePlan();
     return null;
   }
+
+  if (activeId && !active) {
+    setActivePlanId(null);
+    if (!sessionOwner) {
+      if (session) clearMyMovePlan();
+      return null;
+    }
+    return session;
+  }
+
   const sessionWork = planHasSavedWork(session);
   const libraryWork = Boolean(active && planHasSavedWork(active.plan));
 
@@ -57,14 +73,14 @@ export function ensureActivePlanInSession(): MyMovePlanState | null {
     const sessionTime = Date.parse(session?.updatedAt ?? '') || 0;
     const libraryTime = Date.parse(active.updatedAt) || 0;
     if (libraryTime > sessionTime) {
-      saveMyMovePlan(stamp(active.plan));
+      saveMyMovePlan(stamp(active.plan), { owner: active.owner ?? null });
       return loadMyMovePlan();
     }
     return session;
   }
   if (sessionWork) return session;
   if (libraryWork && active) {
-    saveMyMovePlan(stamp(active.plan));
+    saveMyMovePlan(stamp(active.plan), { owner: active.owner ?? null });
     return loadMyMovePlan();
   }
   return session;
@@ -76,11 +92,15 @@ export function saveActiveGuestPlan(
   opts?: { forceNew?: boolean }
 ): MyMovePlanState {
   const plan = stamp(state);
-  saveMyMovePlan(plan);
-  if (planHasSavedWork(plan)) {
-    upsertActivePlanFromState(plan, { forceNew: opts?.forceNew });
+  const saved = saveMyMovePlan(plan);
+  if (!saved) return loadMyMovePlan() ?? plan;
+  if (planHasSavedWork(saved)) {
+    const record = upsertActivePlanFromState(saved, { forceNew: opts?.forceNew });
+    if (record && record.owner !== saved.planOwner) {
+      saveMyMovePlan(saved, { owner: record.owner ?? null });
+    }
   }
-  return plan;
+  return loadMyMovePlan() ?? saved;
 }
 
 export function saveInventoryOntoActivePlan(

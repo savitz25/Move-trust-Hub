@@ -1,11 +1,24 @@
-import { releaseAccountPlanFromTab } from '@/lib/my-move-plan/plan-library';
+import { labelTouchedPlans, releaseAccountPlanFromTab } from '@/lib/my-move-plan/plan-library';
+import { bumpAccountEpoch, markIdentityCheckPending, takeTouchedPlanIds } from '@/lib/my-move-plan/plan-owner';
+import { notifyMoveViewerChanged } from '@/lib/my-move-plan/storage';
 import { ACCOUNT_PLAN_RELEASE_COOKIE } from '@/lib/save-my-move/account-plan-release-cookie';
-import { rememberAccountPartition } from '@/lib/save-my-move/device-partition';
+import { activeAccountPartition, isOpaqueAccountId, rememberAccountPartition } from '@/lib/save-my-move/device-partition';
+
+export { markIdentityCheckPending };
 
 /** Sign-out, expiry, and account change all come through here. */
 export function handleMoveAuthIdentity(nextAccountId: string | null): void {
-  releaseAccountPlanFromTab(nextAccountId);
-  rememberAccountPartition(nextAccountId);
+  const previous = activeAccountPartition();
+  const next = isOpaqueAccountId(nextAccountId) ? nextAccountId : null;
+  releaseAccountPlanFromTab(next);
+  const touched = takeTouchedPlanIds();
+  // Remember the new partition before labelling, so the session owner is not dropped as stale.
+  rememberAccountPartition(next);
+  if (touched.length > 0) labelTouchedPlans(touched, next);
+  if (isOpaqueAccountId(previous) && previous !== next) {
+    bumpAccountEpoch();
+    notifyMoveViewerChanged();
+  }
 }
 
 /** Another tab removed the Supabase auth token. */
@@ -22,6 +35,5 @@ export function applyServerAccountPlanRelease(cookieHeader: string, clearCookie:
   const present = cookieHeader.split(';').some((part) => part.trim() === marker);
   if (!present) return false;
   clearCookie();
-  handleMoveAuthIdentity(null);
   return true;
 }

@@ -34,7 +34,7 @@ test("an equal or newer account timestamp does not replace the device plan", () 
 });
 
 test("a plan without a cloud id is inserted once and then skipped", () => {
-  const local = devicePlan({ cloudId: null, plan: { fromPlace: { label: "Origin" }, inventory: [{ name: "Box" }] } });
+  const local = devicePlan({ cloudId: null, owner: "guest", plan: { fromPlace: { label: "Origin" }, inventory: [{ name: "Box" }] } });
   const first = localPlansToInsert([local], []);
   assert.equal(first.length, 1);
   const second = localPlansToInsert([local], [{ id: "cloud-9", plan: { devicePlanId: "local-1" } }]);
@@ -46,6 +46,7 @@ test("a plan without a cloud id is inserted once and then skipped", () => {
 test("a plan that holds only quote checks is still uploaded", () => {
   const quoteOnly = devicePlan({
     cloudId: null,
+    owner: "guest",
     plan: {
       fromPlace: null,
       inventory: [],

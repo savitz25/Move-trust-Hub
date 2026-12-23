@@ -3,6 +3,7 @@
 import { revalidatePath } from 'next/cache';
 import { createClient } from '@/lib/supabase/server';
 import { enforceCustomerResearch, getAuthenticatedUser } from '@/lib/save-my-move/auth';
+import { cloudWriteDecision } from '@/lib/my-move-plan/account-upload';
 import { computeMoveReadiness } from '@/lib/my-move-plan/readiness';
 import type { MyMovePlanState } from '@/lib/my-move-plan/types';
 
@@ -59,9 +60,9 @@ function mapLiveRow(row: LivePlanRow): CloudMovePlanRow {
 
 export async function listCloudMovePlansAction(opts?: {
   includeArchived?: boolean;
-}): Promise<{ plans: CloudMovePlanRow[]; error?: string }> {
+}): Promise<{ plans: CloudMovePlanRow[]; accountId?: string | null; error?: string }> {
   const user = await getAuthenticatedUser();
-  if (!user) return { plans: [] };
+  if (!user) return { plans: [], accountId: null };
 
   try {
     const supabase = await createClient();
@@ -88,16 +89,18 @@ export async function listCloudMovePlansAction(opts?: {
         hint: error.hint,
       });
       // Soft-fail: empty plans, optional error for UI toast (not fatal HQ wall)
-      return { plans: [], error: error.message };
+      return { plans: [], accountId: user.id, error: error.message };
     }
 
     return {
       plans: ((data ?? []) as LivePlanRow[]).map(mapLiveRow),
+      accountId: user.id,
     };
   } catch (e) {
     console.error('[listCloudMovePlansAction]', e);
     return {
       plans: [],
+      accountId: user.id,
       error: e instanceof Error ? e.message : 'Could not load plans',
     };
   }
@@ -108,9 +111,16 @@ export async function upsertCloudMovePlanAction(input: {
   name: string;
   plan: MyMovePlanState;
   archived?: boolean;
+  expectedAccountId?: string | null;
 }): Promise<{ success: boolean; cloudId?: string; error?: string }> {
-  const user = await getAuthenticatedUser();
-  if (!user) return { success: false, error: 'Sign in required' };
+  let user: Awaited<ReturnType<typeof getAuthenticatedUser>> = null;
+  try {
+    user = await getAuthenticatedUser();
+  } catch {
+    user = null;
+  }
+  const decision = cloudWriteDecision(user?.id ?? null, input.expectedAccountId);
+  if (!decision.ok || !user) return { success: false, error: decision.ok ? 'Sign in required' : decision.error };
   if (!(await enforceCustomerResearch(user)).ok) {
     return { success: false, error: 'This Move session cannot change saved research.' };
   }

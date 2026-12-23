@@ -12,6 +12,7 @@ import {
   type MyMovePlanState,
 } from '@/lib/my-move-plan/types';
 import { clearMyMovePlan, loadMyMovePlan, notifyMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { noteTouchedPlan, normalizePlanOwner, ownerForNewPlan, staleAccountWrite, type PlanOwnerLabel } from '@/lib/my-move-plan/plan-owner';
 import { activeAccountPartition, HIDDEN_UNKNOWN_OWNER_KEY, isOpaqueAccountId, storageKeyFor } from '@/lib/save-my-move/device-partition';
 import { adoptHiddenByCloudId, mergeCloudIntoPlans, type SyncNotice } from '@/lib/my-move-plan/plan-sync';
 
@@ -30,6 +31,8 @@ export type MovePlanRecord = {
   cloudId?: string | null;
   /** Set when an account copy was not allowed to replace this device plan. */
   syncNotice?: string | null;
+  /** "guest" or an account id. Absent means the owner is unknown. */
+  owner?: PlanOwnerLabel;
 };
 
 function newId(): string {
@@ -81,12 +84,36 @@ export function planStats(plan: MyMovePlanState) {
   };
 }
 
+function planBody(plan: MyMovePlanState): MyMovePlanState {
+  const body = { ...plan };
+  delete body.planOwner;
+  return body;
+}
+
+/** Route, inventory, shortlist, preset, and Quote Check findings. Not step, time, or mileage. */
+function planContentKey(plan: MyMovePlanState | null | undefined): string {
+  return JSON.stringify({
+    fromPlace: plan?.fromPlace ?? null,
+    toPlace: plan?.toPlace ?? null,
+    shortlist: Array.isArray(plan?.shortlist) ? plan.shortlist : [],
+    preset: plan?.preset ?? null,
+    inventory: Array.isArray(plan?.inventory) ? plan.inventory : [],
+    quoteChecks: normalizeQuoteChecks(plan?.quoteChecks),
+  });
+}
+
+function contentChanged(previous: MyMovePlanState | null | undefined, next: MyMovePlanState): boolean {
+  return planContentKey(previous) !== planContentKey(next);
+}
+
 function normalizePlan(record: MovePlanRecord): MovePlanRecord {
+  const owner = normalizePlanOwner(record.owner);
   return {
     ...record,
+    ...(owner ? { owner } : { owner: undefined }),
     plan: {
       ...EMPTY_PLAN_STATE,
-      ...record.plan,
+      ...planBody(record.plan),
       shortlist: Array.isArray(record.plan.shortlist) ? record.plan.shortlist : [],
       inventory: Array.isArray(record.plan.inventory) ? record.plan.inventory : [],
       quoteChecks: normalizeQuoteChecks(record.plan?.quoteChecks),
@@ -118,17 +145,29 @@ function readLibraryRaw(): MovePlanRecord[] {
   if (typeof localStorage === 'undefined') return [];
   try {
     const stored = readPlanKey(PLAN_LIBRARY_KEY);
-    const guest = stored.filter((plan) => !plan.cloudId);
-    const legacy = stored.filter((plan) => plan.cloudId);
-    if (legacy.length > 0) {
-      const hidden = readPlanKey(HIDDEN_UNKNOWN_OWNER_KEY);
-      const seen = new Set(hidden.map((plan) => plan.id));
-      writePlanKey(HIDDEN_UNKNOWN_OWNER_KEY, [...hidden, ...legacy.filter((plan) => !seen.has(plan.id))]);
-      writePlanKey(PLAN_LIBRARY_KEY, guest);
+    const hiddenLegacy = stored.filter((plan) => plan.cloudId && plan.owner == null);
+    const labelledAccount = stored.filter((plan) => isOpaqueAccountId(plan.owner));
+    const guestVisible = stored.filter((plan) => !hiddenLegacy.includes(plan) && !labelledAccount.includes(plan));
+    if (hiddenLegacy.length > 0 || labelledAccount.length > 0) {
+      if (hiddenLegacy.length > 0) {
+        const hidden = readPlanKey(HIDDEN_UNKNOWN_OWNER_KEY);
+        const seen = new Set(hidden.map((plan) => plan.id));
+        writePlanKey(HIDDEN_UNKNOWN_OWNER_KEY, [...hidden, ...hiddenLegacy.filter((plan) => !seen.has(plan.id))]);
+      }
+      for (const row of labelledAccount) {
+        const key = storageKeyFor(PLAN_LIBRARY_KEY, row.owner as string);
+        const existing = readPlanKey(key).filter((plan) => plan.id !== row.id);
+        writePlanKey(key, [row, ...existing]);
+      }
+      writePlanKey(PLAN_LIBRARY_KEY, guestVisible);
     }
     const accountId = activeAccountPartition();
-    if (!accountId) return guest;
-    return [...guest, ...readPlanKey(storageKeyFor(PLAN_LIBRARY_KEY, accountId))];
+    if (!accountId) return guestVisible;
+    const accountRows = readPlanKey(storageKeyFor(PLAN_LIBRARY_KEY, accountId)).map((plan) => ({
+      ...plan,
+      owner: plan.owner ?? accountId,
+    }));
+    return [...guestVisible, ...accountRows];
   } catch {
     return [];
   }
@@ -137,26 +176,49 @@ function readLibraryRaw(): MovePlanRecord[] {
 function writeLibrary(records: MovePlanRecord[]): void {
   if (typeof localStorage === 'undefined') return;
   try {
-    const guest = records.filter((plan) => !plan.cloudId);
-    const accountRows = records.filter((plan) => plan.cloudId);
+    const guest: MovePlanRecord[] = [];
+    const byAccount = new Map<string, MovePlanRecord[]>();
+    const hiddenAdd: MovePlanRecord[] = [];
+    for (const record of records) {
+      if (record.owner == null && record.cloudId) {
+        hiddenAdd.push(record);
+        continue;
+      }
+      if (isOpaqueAccountId(record.owner)) {
+        const list = byAccount.get(record.owner) ?? [];
+        list.push(record);
+        byAccount.set(record.owner, list);
+        continue;
+      }
+      guest.push(record.owner === 'guest' ? record : { ...record, owner: undefined });
+    }
     writePlanKey(PLAN_LIBRARY_KEY, guest);
-    const accountId = activeAccountPartition();
-    if (accountId) {
-      writePlanKey(storageKeyFor(PLAN_LIBRARY_KEY, accountId), accountRows);
-      notifyMyMovePlan();
-      return;
+    const current = activeAccountPartition();
+    if (current) {
+      writePlanKey(storageKeyFor(PLAN_LIBRARY_KEY, current), byAccount.get(current) ?? []);
+      byAccount.delete(current);
     }
-    if (accountRows.length === 0) {
-      notifyMyMovePlan();
-      return;
+    for (const [accountId, rows] of byAccount) {
+      const key = storageKeyFor(PLAN_LIBRARY_KEY, accountId);
+      const incoming = new Set(rows.map((row) => row.id));
+      const kept = readPlanKey(key).filter((row) => !incoming.has(row.id));
+      writePlanKey(key, [...rows, ...kept]);
     }
-    const hidden = readPlanKey(HIDDEN_UNKNOWN_OWNER_KEY);
-    const seen = new Set(hidden.map((plan) => plan.id));
-    writePlanKey(HIDDEN_UNKNOWN_OWNER_KEY, [...hidden, ...accountRows.filter((plan) => !seen.has(plan.id))]);
+    if (hiddenAdd.length > 0) {
+      const hidden = readPlanKey(HIDDEN_UNKNOWN_OWNER_KEY);
+      const seen = new Set(hidden.map((plan) => plan.id));
+      writePlanKey(HIDDEN_UNKNOWN_OWNER_KEY, [...hidden, ...hiddenAdd.filter((plan) => !seen.has(plan.id))]);
+    }
     notifyMyMovePlan();
   } catch {
     // quota
   }
+}
+
+function rowVisibleTo(accountId: string | null, id: string): boolean {
+  if (readPlanKey(PLAN_LIBRARY_KEY).some((plan) => plan.id === id && !plan.cloudId)) return true;
+  if (!isOpaqueAccountId(accountId)) return false;
+  return readPlanKey(storageKeyFor(PLAN_LIBRARY_KEY, accountId)).some((plan) => plan.id === id);
 }
 
 export function listLocalPlans(opts?: { includeArchived?: boolean }): MovePlanRecord[] {
@@ -191,20 +253,55 @@ export function setActivePlanId(id: string | null): void {
 }
 
 /**
- * The open tab keeps a guest plan. An account plan is cleared when that
- * account is no longer the signed-in account.
+ * Clear this tab from the owner recorded on its own copy.
+ * The shared active id is cleared only when the next viewer cannot see that row.
  */
 export function releaseAccountPlanFromTab(nextAccountId: string | null): void {
+  const previous = activeAccountPartition();
+  const session = loadMyMovePlan();
+  const owner = normalizePlanOwner(session?.planOwner);
   const activeId = getActivePlanId();
-  if (!activeId) return;
-  const guestOwned = readPlanKey(PLAN_LIBRARY_KEY).some((plan) => plan.id === activeId && !plan.cloudId);
-  if (guestOwned) return;
-  if (isOpaqueAccountId(nextAccountId)) {
-    const stillThere = readPlanKey(storageKeyFor(PLAN_LIBRARY_KEY, nextAccountId)).some((plan) => plan.id === activeId);
-    if (stillThere) return;
+  const next = isOpaqueAccountId(nextAccountId) ? nextAccountId : null;
+  let keep = false;
+  if (owner === 'guest' || (owner != null && owner === next)) {
+    keep = true;
+  } else if (owner != null) {
+    keep = false;
+  } else if (activeId && readPlanKey(PLAN_LIBRARY_KEY).some((plan) => plan.id === activeId && !plan.cloudId)) {
+    keep = true;
+  } else if (!activeId) {
+    keep = !isOpaqueAccountId(previous);
+  } else {
+    keep = Boolean(next && rowVisibleTo(next, activeId));
   }
-  setActivePlanId(null);
-  clearMyMovePlan();
+  const activeHidden = Boolean(activeId && !rowVisibleTo(next, activeId));
+  if (!keep) {
+    // Drop the shared id before the plan event. A listener that reads the plan
+    // again must not copy this account's row back into the tab.
+    if (activeHidden) setActivePlanId(null);
+    clearMyMovePlan();
+    return;
+  }
+  if (activeHidden) setActivePlanId(null);
+}
+
+/** Label rows this page load saved before the sign-in check finished. */
+export function labelTouchedPlans(ids: string[], nextAccountId: string | null): void {
+  if (ids.length === 0) return;
+  const owner: PlanOwnerLabel = isOpaqueAccountId(nextAccountId) ? nextAccountId : 'guest';
+  const guest = readPlanKey(PLAN_LIBRARY_KEY).map((row) =>
+    ids.includes(row.id) && row.owner == null ? { ...row, owner } : row,
+  );
+  const current = activeAccountPartition();
+  const currentRows = current
+    ? readPlanKey(storageKeyFor(PLAN_LIBRARY_KEY, current)).map((row) => ({ ...row, owner: row.owner ?? current }))
+    : [];
+  writeLibrary([...guest, ...currentRows]);
+  const activeId = getActivePlanId();
+  const session = loadMyMovePlan();
+  if (session && activeId && ids.includes(activeId) && !staleAccountWrite(owner)) {
+    saveMyMovePlan(session, { owner });
+  }
 }
 
 /**
@@ -213,17 +310,19 @@ export function releaseAccountPlanFromTab(nextAccountId: string | null): void {
  */
 export function upsertActivePlanFromState(
   state: MyMovePlanState,
-  opts?: { forceNew?: boolean; name?: string }
+  opts?: { forceNew?: boolean; name?: string; claim?: boolean }
 ): MovePlanRecord | null {
+  if (staleAccountWrite(state.planOwner)) return null;
   const now = new Date().toISOString();
   const library = readLibraryRaw();
   const activeId = opts?.forceNew ? null : getActivePlanId();
   const existingIdx = activeId ? library.findIndex((p) => p.id === activeId) : -1;
+  const accountId = activeAccountPartition();
 
   const previous = existingIdx >= 0 ? library[existingIdx].plan : null;
   const plan: MyMovePlanState = {
     ...EMPTY_PLAN_STATE,
-    ...state,
+    ...planBody(state),
     shortlist: Array.isArray(state?.shortlist) ? state.shortlist.filter(Boolean) : [],
     inventory: Array.isArray(state?.inventory) ? state.inventory.filter(Boolean) : [],
     quoteChecks: Array.isArray(state?.quoteChecks)
@@ -236,14 +335,21 @@ export function upsertActivePlanFromState(
 
   if (existingIdx >= 0) {
     const prev = library[existingIdx];
+    let owner = prev.owner;
+    const claims = Boolean(opts?.claim) || contentChanged(prev.plan, plan);
+    if (isOpaqueAccountId(accountId) && (owner === 'guest' || owner == null) && claims) {
+      owner = accountId;
+    }
     const updated: MovePlanRecord = {
       ...prev,
+      ...(owner ? { owner } : { owner: undefined }),
       name: opts?.name?.trim() ? name : prev.name || name,
       updatedAt: now,
       plan,
       readiness,
       archived: false,
     };
+    if (owner == null) noteTouchedPlan(updated.id);
     library[existingIdx] = updated;
     writeLibrary(library);
     setActivePlanId(updated.id);
@@ -258,8 +364,10 @@ export function upsertActivePlanFromState(
     return null;
   }
 
+  const owner = normalizePlanOwner(state.planOwner) ?? ownerForNewPlan();
   const created: MovePlanRecord = {
     id: newId(),
+    ...(owner ? { owner } : {}),
     name,
     createdAt: now,
     updatedAt: now,
@@ -267,6 +375,7 @@ export function upsertActivePlanFromState(
     plan,
     readiness,
   };
+  if (!owner) noteTouchedPlan(created.id);
   library.unshift(created);
   writeLibrary(library);
   setActivePlanId(created.id);
@@ -274,16 +383,17 @@ export function upsertActivePlanFromState(
 }
 
 /** Save whatever is currently in sessionStorage into the library. */
-export function snapshotSessionPlanToLibrary(): MovePlanRecord | null {
+export function snapshotSessionPlanToLibrary(opts?: { claim?: boolean }): MovePlanRecord | null {
   const session = loadMyMovePlan();
-  if (!planHasSavedWork(session)) return null;
-  return upsertActivePlanFromState(session);
+  if (!session || !planHasSavedWork(session)) return null;
+  if (staleAccountWrite(session.planOwner)) return null;
+  return upsertActivePlanFromState(session, { claim: opts?.claim });
 }
 
 export function openPlanInSession(id: string): MovePlanRecord | null {
   const record = getLocalPlan(id);
   if (!record) return null;
-  saveMyMovePlan(record.plan);
+  saveMyMovePlan(record.plan, { owner: record.owner ?? null });
   setActivePlanId(record.id);
   return record;
 }
@@ -310,9 +420,13 @@ export function renameLocalPlan(id: string, name: string): void {
   const library = readLibraryRaw();
   const idx = library.findIndex((p) => p.id === id);
   if (idx < 0) return;
+  const accountId = activeAccountPartition();
+  const current = library[idx];
+  const owner = current.owner == null && isOpaqueAccountId(accountId) ? accountId : current.owner;
   library[idx] = {
-    ...library[idx],
-    name: name.trim() || library[idx].name,
+    ...current,
+    ...(owner ? { owner } : { owner: undefined }),
+    name: name.trim() || current.name,
     updatedAt: new Date().toISOString(),
   };
   writeLibrary(library);
@@ -327,10 +441,12 @@ export function mergeCloudPlansIntoLocal(
     archived: boolean;
     created_at: string;
     updated_at: string;
-  }>
+  }>,
+  opts?: { listedForAccountId?: string | null },
 ): SyncNotice[] {
-  const library = readLibraryRaw();
   const accountId = activeAccountPartition();
+  if (opts?.listedForAccountId && opts.listedForAccountId !== accountId) return [];
+  const library = readLibraryRaw();
   if (accountId && typeof localStorage !== 'undefined') {
     const hidden = readPlanKey(HIDDEN_UNKNOWN_OWNER_KEY);
     const adopted = adoptHiddenByCloudId(hidden, cloudRows.map((row) => row.id));
@@ -360,21 +476,40 @@ export function mergeCloudPlansIntoLocal(
       },
     };
   }));
-  const withReadiness = merged.records.map((record) => ({
-    ...record,
-    readiness: record.cloudId && record.readiness === 0 ? computeMoveReadiness(record.plan) : record.readiness,
-  }));
+  const withReadiness = merged.records.map((record) => {
+    const owner = record.owner ?? (record.cloudId && isOpaqueAccountId(accountId) ? accountId : undefined);
+    return {
+      ...record,
+      ...(owner ? { owner } : { owner: undefined }),
+      readiness: record.cloudId && record.readiness === 0 ? computeMoveReadiness(record.plan) : record.readiness,
+    };
+  });
   writeLibrary(withReadiness);
   return merged.notices;
 }
 
 export function upsertLocalWithCloudId(
   localId: string,
-  cloudId: string
+  cloudId: string,
+  expectedAccountId?: string | null,
 ): void {
+  const accountId = activeAccountPartition();
+  if (expectedAccountId && expectedAccountId !== accountId) return;
   const library = readLibraryRaw();
   const idx = library.findIndex((p) => p.id === localId);
   if (idx < 0) return;
-  library[idx] = { ...library[idx], cloudId };
+  const current = library[idx];
+  const owner = isOpaqueAccountId(accountId) && (current.owner == null || current.owner === 'guest')
+    ? accountId
+    : current.owner;
+  library[idx] = {
+    ...current,
+    cloudId,
+    ...(owner ? { owner } : { owner: undefined }),
+  };
   writeLibrary(library);
+  if (getActivePlanId() === localId && isOpaqueAccountId(owner)) {
+    const session = loadMyMovePlan();
+    if (session) saveMyMovePlan(session, { owner });
+  }
 }

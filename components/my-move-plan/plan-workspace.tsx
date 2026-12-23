@@ -6,8 +6,8 @@ import { ArrowLeft, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { MyMovePlanWizard } from '@/components/my-move-plan/my-move-plan-wizard';
-import { openPlanInSession } from '@/lib/my-move-plan/plan-library';
-import { saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { getLocalPlan, openPlanInSession } from '@/lib/my-move-plan/plan-library';
+import { MOVE_VIEWER_EVENT, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { MY_MOVE_PLAN_RETURN_PATH } from '@/lib/my-move-plan/return-path';
 import type { MyMovePlanStep } from '@/lib/my-move-plan/types';
 
@@ -40,10 +40,21 @@ export function PlanWorkspace({ planId, step = null, autoSend = false }: Props) 
     }
     setPlanName(record.name);
     if (step) {
-      saveMyMovePlan({ ...record.plan, step });
+      saveMyMovePlan({ ...record.plan, step }, { owner: record.owner ?? null });
     }
     setReady(true);
   }, [planId, step]);
+
+  useEffect(() => {
+    const onViewer = () => {
+      if (!getLocalPlan(planId)) {
+        setMissing(true);
+        setPlanName(null);
+      }
+    };
+    window.addEventListener(MOVE_VIEWER_EVENT, onViewer);
+    return () => window.removeEventListener(MOVE_VIEWER_EVENT, onViewer);
+  }, [planId]);
 
   if (!ready) {
     return (
