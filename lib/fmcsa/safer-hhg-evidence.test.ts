@@ -1,8 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { reviewedSaferSnapshots } from './reviewed-safer-snapshots';
 import {
+  evidenceFromReviewedSnapshot,
   parseSaferHhgAuthority,
   saferEvidencePasses,
+  saferEvidenceUnknown,
   type SaferHhgEvidence,
 } from './safer-hhg-evidence';
 
@@ -16,6 +19,8 @@ function evidence(partial: Partial<SaferHhgEvidence>): SaferHhgEvidence {
     lookupDate: '2026-12-23',
     saferAsOf: '2026-12-20',
     url: 'https://safer.fmcsa.dot.gov/',
+    outOfServiceOrder: 'no-order',
+    outOfServiceDate: null,
     ...partial,
   };
 }
@@ -73,4 +78,28 @@ test('property-only, forwarder, inactive, and missing dates do not pass', () => 
   assert.equal(saferEvidencePasses(evidence({ lookupDate: null })), false);
   assert.equal(saferEvidencePasses(evidence({ lookupDate: '' })), false);
   assert.equal(saferEvidencePasses(evidence({})), true);
+});
+
+test('household authority needs an active USDOT and an explicit no-order result', () => {
+  assert.equal(saferEvidencePasses(evidence({})), true);
+  assert.equal(saferEvidencePasses(evidence({ usdotStatus: 'INACTIVE', category: 'inactive' })), false);
+  assert.equal(
+    saferEvidencePasses(evidence({ outOfServiceOrder: 'order', outOfServiceDate: '2026-12-01' })),
+    false
+  );
+  assert.equal(saferEvidencePasses(evidence({ usdotStatus: '' })), false);
+  assert.equal(saferEvidencePasses(evidence({ outOfServiceOrder: null })), false);
+  assert.equal(saferEvidenceUnknown(evidence({ usdotStatus: '' })), true);
+  assert.equal(saferEvidenceUnknown(evidence({ outOfServiceOrder: null })), true);
+});
+
+test('reviewed snapshots stay unknown when the out-of-service result was not captured', () => {
+  assert.equal(reviewedSaferSnapshots.length, 5);
+  for (const snapshot of reviewedSaferSnapshots) {
+    const evidence = evidenceFromReviewedSnapshot(snapshot);
+    assert.equal(snapshot.outOfServiceOrder, undefined);
+    assert.equal(evidence.outOfServiceOrder, null);
+    assert.equal(saferEvidenceUnknown(evidence), true);
+    assert.equal(saferEvidencePasses(evidence), false);
+  }
 });

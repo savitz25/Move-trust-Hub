@@ -21,6 +21,8 @@ function syntheticCarrierLookup(usdots: string[]) {
       lookupDate: '2026-12-23',
       saferAsOf: '2026-12-20',
       url: `https://safer.fmcsa.dot.gov/query.asp?query_string=${key}`,
+      outOfServiceOrder: 'no-order',
+      outOfServiceDate: null,
     };
   };
 }

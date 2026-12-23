@@ -17,7 +17,16 @@ import {
 
 /** Synthetic SAFER rows for tests only. Not reviewed snapshots. */
 function syntheticLookup(
-  rows: Record<string, { authorityText: string; status: string; lookupDate?: string | null }>
+  rows: Record<
+    string,
+    {
+      authorityText: string;
+      status: string;
+      lookupDate?: string | null;
+      outOfServiceOrder?: 'no-order' | 'order' | null;
+      outOfServiceDate?: string | null;
+    }
+  >
 ): SaferLookup {
   return (usdot) => {
     const row = rows[String(usdot ?? '')];
@@ -32,6 +41,8 @@ function syntheticLookup(
       lookupDate: row.lookupDate === undefined ? '2026-12-23' : row.lookupDate,
       saferAsOf: '2026-12-20',
       url: `https://safer.fmcsa.dot.gov/query.asp?query_string=${usdot}`,
+      outOfServiceOrder: row.outOfServiceOrder === undefined ? 'no-order' : row.outOfServiceOrder,
+      outOfServiceDate: row.outOfServiceDate ?? null,
     };
     return evidence;
   };
@@ -192,6 +203,63 @@ test('interstate SAFER rules cover order, property-only, forwarder, status, date
   assert.equal(isActiveInterstateCarrier(mover('20'), lookup), true);
   assert.equal(isActiveInterstateBroker(mover('20'), lookup), false);
   assert.equal(lookup('20')?.category, 'hhg-carrier-broker');
+});
+
+test('interstate lists need household authority, active USDOT, and an explicit no-order result', () => {
+  const lookup = syntheticLookup({
+    '31': {
+      authorityText: 'Authorized for Motor Carrier of Household Goods.',
+      status: 'ACTIVE',
+      outOfServiceOrder: 'no-order',
+    },
+    '32': {
+      authorityText: 'Authorized for Motor Carrier of Household Goods.',
+      status: 'INACTIVE',
+      outOfServiceOrder: 'no-order',
+    },
+    '33': {
+      authorityText: 'Authorized for Motor Carrier of Household Goods.',
+      status: 'ACTIVE',
+      outOfServiceOrder: 'order',
+      outOfServiceDate: '2026-12-01',
+    },
+    '34': {
+      authorityText: 'Authorized for Motor Carrier of Household Goods.',
+      status: '',
+      outOfServiceOrder: 'no-order',
+    },
+    '35': {
+      authorityText: 'Authorized for Motor Carrier of Household Goods.',
+      status: 'ACTIVE',
+      outOfServiceOrder: null,
+    },
+    '36': {
+      authorityText: 'Authorized for Broker of Household Goods.',
+      status: 'ACTIVE',
+      outOfServiceOrder: 'no-order',
+    },
+    '37': {
+      authorityText: 'Authorized for Broker of Household Goods.',
+      status: 'ACTIVE',
+      outOfServiceOrder: null,
+    },
+  });
+  const mover = (usdot: string) =>
+    company({
+      id: usdot,
+      slug: `status-${usdot}`,
+      name: `Status Mover ${usdot}`,
+      headquarters: 'Newark, NJ',
+      usdotNumber: usdot,
+    });
+
+  assert.equal(isActiveInterstateCarrier(mover('31'), lookup), true);
+  assert.equal(isActiveInterstateCarrier(mover('32'), lookup), false);
+  assert.equal(isActiveInterstateCarrier(mover('33'), lookup), false);
+  assert.equal(isActiveInterstateCarrier(mover('34'), lookup), false);
+  assert.equal(isActiveInterstateCarrier(mover('35'), lookup), false);
+  assert.equal(isActiveInterstateBroker(mover('36'), lookup), true);
+  assert.equal(isActiveInterstateBroker(mover('37'), lookup), false);
 });
 
 test('inactive, revoked, and census-inactive companies are left out', () => {
