@@ -119,6 +119,87 @@ test('inactive, revoked, and census-inactive companies are left out', () => {
   );
 });
 
+test('a Cherry Hill broker-only record stays off the carrier list', () => {
+  const nj = statePlaceForRoute('NJ')!;
+  const brokerOnly = company({
+    id: 'ab',
+    slug: 'cherry-hill-broker',
+    name: 'Cherry Hill Broker Services',
+    headquarters: 'CHERRY HILL, NJ',
+    usdotNumber: '4094266',
+    mcNumber: '1560398',
+    entityType: 'Broker',
+    services: ['Broker'],
+    authorityActive: true,
+    outOfService: false,
+    usdotCensusStatus: 'A',
+    commonAuthorityStatus: 'N',
+    contractAuthorityStatus: 'N',
+    brokerAuthorityStatus: 'A',
+    serviceScope: 'interstate',
+  });
+  const carriers = [
+    company({
+      id: '101',
+      slug: 'wallington-carrier',
+      name: 'Wallington Interstate Carrier',
+      headquarters: 'WALLINGTON, NJ',
+      usdotNumber: '4024556',
+      entityType: 'Carrier',
+      services: ['Carrier'],
+      commonAuthorityStatus: 'A',
+      contractAuthorityStatus: 'N',
+      brokerAuthorityStatus: 'N',
+    }),
+    company({
+      id: 'santini',
+      slug: 'dayton-carrier',
+      name: 'Dayton Moving and Storage',
+      headquarters: 'DAYTON, NJ',
+      usdotNumber: '6045',
+      entityType: 'Carrier',
+      services: ['Carrier'],
+      commonAuthorityStatus: 'A',
+      contractAuthorityStatus: 'A',
+      brokerAuthorityStatus: 'N',
+    }),
+    company({
+      id: 'fazio',
+      slug: 'ramsey-carrier',
+      name: 'Ramsey Moving and Storage',
+      headquarters: 'RAMSEY, NJ',
+      usdotNumber: '117631',
+      entityType: 'Carrier',
+      services: ['Carrier'],
+      commonAuthorityStatus: 'A',
+      contractAuthorityStatus: 'N',
+      brokerAuthorityStatus: 'N',
+    }),
+  ];
+
+  assert.equal(classifyShortlistAuthority(brokerOnly).kind, 'active-broker');
+  assert.equal(isActiveInterstateCarrier(brokerOnly), false);
+  assert.equal(isActiveInterstateBroker(brokerOnly), true);
+  for (const carrier of carriers) {
+    assert.equal(isActiveInterstateCarrier(carrier), true);
+  }
+
+  const rankedCarriers = rankMoversForPickup([brokerOnly, ...carriers], nj, null, {
+    interstate: true,
+    order: 'name',
+  });
+  const rankedBrokers = rankMoversForPickup([brokerOnly, ...carriers], nj, null, {
+    interstate: true,
+    order: 'name',
+    role: 'broker',
+  });
+  assert.deepEqual(
+    rankedCarriers.map((mover) => mover.slug),
+    ['dayton-carrier', 'ramsey-carrier', 'wallington-carrier']
+  );
+  assert.deepEqual(rankedBrokers.map((mover) => mover.slug), ['cherry-hill-broker']);
+});
+
 test('the interstate shortlist keeps active carriers and separates brokers', () => {
   const nj = statePlaceForRoute('NJ')!;
   const movers = [

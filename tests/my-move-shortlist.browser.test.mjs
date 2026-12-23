@@ -43,6 +43,23 @@ const brokers = [
     authorityNote: 'Stored evidence shows a broker, not a household-goods carrier.',
     shortlistRole: 'broker',
   },
+  {
+    slug: 'cherry-hill-broker',
+    name: 'Cherry Hill Broker Services',
+    headquarters: 'CHERRY HILL, NJ',
+    overallRating: 0,
+    reviewCount: 0,
+    reputationScore: 0,
+    isVerified: true,
+    usdotNumber: '4094266',
+    mcNumber: '1560398',
+    shortDescription: 'Federally authorized interstate household-goods broker',
+    services: ['Broker'],
+    coverageTier: 'state',
+    entityType: 'Broker',
+    authorityNote: 'Stored evidence shows a broker, not a household-goods carrier.',
+    shortlistRole: 'broker',
+  },
 ];
 
 const stubs = {
@@ -244,6 +261,8 @@ test('Chromium: preview and shortlist hide stars and 0.0 when reviews are not re
       await previewCards.first().waitFor({ timeout: 15000 });
       assert.equal(await previewCards.count() > 0, true);
       assert.equal(await page.locator('[data-preview-mover="broker-1"]').count(), 0);
+      assert.equal(await page.locator('[data-preview-mover="cherry-hill-broker"]').count(), 0);
+      assert.equal(await page.getByText('Cherry Hill Broker Services').count(), 0);
       for (const card of await previewCards.all()) {
         await assertNoEmptyRating(page, card);
       }
@@ -254,7 +273,10 @@ test('Chromium: preview and shortlist hide stars and 0.0 when reviews are not re
       for (const card of await shortlistCards.all()) {
         await assertNoEmptyRating(page, card);
       }
+      assert.equal(await page.locator('[data-shortlist-mover="cherry-hill-broker"]').count(), 0);
       const brokerCards = page.locator('[data-shortlist-broker]');
+      await page.locator('[data-shortlist-broker="cherry-hill-broker"]').waitFor();
+      assert.match(await page.locator('[data-shortlist-broker="cherry-hill-broker"]').innerText(), /Broker/);
       if (await brokerCards.count()) {
         for (const card of await brokerCards.all()) {
           await assertNoEmptyRating(page, card);
