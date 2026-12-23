@@ -255,10 +255,10 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
       name,
       plan: current.plan,
       archived: current.archived,
-      renameAccount: (payload) => upsertCloudMovePlanAction({ ...payload, expectedAccountId: user.id }),
+      renameAccount: (payload) => upsertCloudMovePlanAction({ ...payload, expectedAccountId: user!.id }),
       renameDevice: (nextCloudId) => {
         renameLocalPlan(id, name);
-        if (nextCloudId) upsertLocalWithCloudId(id, nextCloudId, user.id);
+        if (nextCloudId) upsertLocalWithCloudId(id, nextCloudId, user!.id);
       },
     });
     if (outcome === 'kept') {

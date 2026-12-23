@@ -234,6 +234,7 @@ test('T4: A claiming a guest plan hides the edits, and A gets them back', () => 
   handleMoveAuthIdentity(null);
   saveActiveGuestPlan(planWith('GUEST_BASE'));
   const id = getActivePlanId();
+  assert.ok(id);
   handleMoveAuthIdentity(ACCOUNT_A);
   const current = ensureActivePlanInSession();
   assert.ok(current);

@@ -13,7 +13,7 @@ export type PlanOwnerLabel = 'guest' | string;
 
 export function normalizePlanOwner(value: unknown): PlanOwnerLabel | undefined {
   if (value === 'guest') return 'guest';
-  if (isOpaqueAccountId(typeof value === 'string' ? value : null)) return value;
+  if (typeof value === 'string' && isOpaqueAccountId(value)) return value;
   return undefined;
 }
 
