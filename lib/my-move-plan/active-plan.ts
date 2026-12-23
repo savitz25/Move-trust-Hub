@@ -25,6 +25,8 @@ import {
 } from '@/lib/my-move-plan/types';
 import type { MovePresetId } from '@/lib/moving-calculator/move-presets';
 
+let ensuringActivePlan = false;
+
 function stamp(plan: MyMovePlanState): MyMovePlanState {
   return {
     ...EMPTY_PLAN_STATE,
@@ -42,27 +44,33 @@ function stamp(plan: MyMovePlanState): MyMovePlanState {
  * A cleared active id does not pull an older plan back in.
  */
 export function ensureActivePlanInSession(): MyMovePlanState | null {
-  const session = loadMyMovePlan();
-  const activeId = getActivePlanId();
-  const active = activeId ? listLocalPlans({ includeArchived: true }).find((row) => row.id === activeId) : null;
-  const sessionWork = planHasSavedWork(session);
-  const libraryWork = Boolean(active && planHasSavedWork(active.plan));
+  if (ensuringActivePlan) return loadMyMovePlan();
+  ensuringActivePlan = true;
+  try {
+    const session = loadMyMovePlan();
+    const activeId = getActivePlanId();
+    const active = activeId ? listLocalPlans({ includeArchived: true }).find((row) => row.id === activeId) : null;
+    const sessionWork = planHasSavedWork(session);
+    const libraryWork = Boolean(active && planHasSavedWork(active.plan));
 
-  if (sessionWork && libraryWork && active) {
-    const sessionTime = Date.parse(session?.updatedAt ?? '') || 0;
-    const libraryTime = Date.parse(active.updatedAt) || 0;
-    if (libraryTime > sessionTime) {
+    if (sessionWork && libraryWork && active) {
+      const sessionTime = Date.parse(session?.updatedAt ?? '') || 0;
+      const libraryTime = Date.parse(active.updatedAt) || 0;
+      if (libraryTime > sessionTime) {
+        saveMyMovePlan(stamp(active.plan));
+        return loadMyMovePlan();
+      }
+      return session;
+    }
+    if (sessionWork) return session;
+    if (libraryWork && active) {
       saveMyMovePlan(stamp(active.plan));
       return loadMyMovePlan();
     }
     return session;
+  } finally {
+    ensuringActivePlan = false;
   }
-  if (sessionWork) return session;
-  if (libraryWork && active) {
-    saveMyMovePlan(stamp(active.plan));
-    return loadMyMovePlan();
-  }
-  return session;
 }
 
 /** Write the plan to this tab and to the device library. */
