@@ -1,3 +1,4 @@
+import { officialMcDigits } from '@/lib/fmcsa/mc-identity';
 import { digitsOnly, normalizeSearchText, searchTokens } from '@/lib/search/normalize';
 import type { SearchMatchTier, SearchMatchType } from '@/lib/search/types';
 import type { Company } from '@/types';
@@ -207,13 +208,21 @@ export function matchCompanyIdentity(
   const legal = normalizeSearchText(legalName(company));
   const usdot = digitsOnly(company.usdotNumber ?? '');
   const mc = digitsOnly(company.mcNumber ?? '');
+  const official = officialMcDigits(company.usdotNumber) ?? [];
   const digits = options?.identifierDigits || digitsOnly(query);
+  const queryMc = digits.replace(/^0+/, '');
   const hq = normalizeSearchText(company.headquarters ?? '');
 
   const textScore = Math.max(textualIdentityScore(company.name, query), textualIdentityScore(legalName(company), query));
 
   if (options?.namespace === 'DOT' && digits && usdot === digits) {
     return { type: 'exact_usdot', tier: 1, explanation: explainMatch('exact_usdot'), score: 1200, textScore };
+  }
+  if (options?.namespace === 'MC' && digits && official.length) {
+    if (official.includes(queryMc)) {
+      return { type: 'exact_mc', tier: 2, explanation: explainMatch('exact_mc'), score: 1190, textScore };
+    }
+    return null;
   }
   if (options?.namespace === 'MC' && digits && mc === digits) {
     return { type: 'exact_mc', tier: 2, explanation: explainMatch('exact_mc'), score: 1190, textScore };
@@ -222,6 +231,10 @@ export function matchCompanyIdentity(
     if (usdot === digits) {
       return { type: 'exact_usdot', tier: 3, explanation: 'Exact USDOT match', score: 1180, textScore };
     }
+    if (official.includes(queryMc)) {
+      return { type: 'exact_mc', tier: 3, explanation: 'Exact MC match', score: 1170, textScore };
+    }
+    if (official.length && mc === digits) return null;
     if (mc === digits) {
       return { type: 'exact_mc', tier: 3, explanation: 'Exact MC match', score: 1170, textScore };
     }

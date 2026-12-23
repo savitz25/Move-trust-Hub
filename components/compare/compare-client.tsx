@@ -18,6 +18,7 @@ import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
 import { X } from 'lucide-react';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
+import { authorityFieldsForDisplay } from '@/lib/fmcsa/authority-display';
 import { getLicenseDisplay, LICENSE_PENDING_MESSAGE } from '@/lib/trust/company-display-policy';
 import { SaveComparisonButton } from '@/components/save-my-move/save-comparison-button';
 import { resolveYearsInBusiness } from '@/lib/directory/normalize-company';
@@ -31,6 +32,12 @@ interface Props {
 function safeJoin(arr: unknown, sep: string): string {
   if (!Array.isArray(arr) || arr.length === 0) return '—';
   return arr.map((x) => (x == null ? '' : String(x))).filter(Boolean).join(sep) || '—';
+}
+
+function shownMcLabel(company: Company): string {
+  const auth = authorityFieldsForDisplay(company);
+  if (auth.citeSnapshot && auth.mcFormatted) return auth.mcFormatted;
+  return company.mcNumber?.trim() || '';
 }
 
 function safeLocale(n: unknown): string {
@@ -313,10 +320,11 @@ export function CompareClient({ allCompanies }: Props) {
         try {
           const display = getLicenseDisplay(c);
           if (display.status === 'verified') {
+            const mc = shownMcLabel(c);
             return (
               <span className="font-mono text-xs">
                 {display.usdot}
-                {display.mc ? ` / ${display.mc}` : ''}
+                {mc ? ` / ${mc}` : ''}
               </span>
             );
           }
@@ -325,10 +333,11 @@ export function CompareClient({ allCompanies }: Props) {
           }
           // Still show raw digits when present even if policy says pending
           if (c.usdotNumber?.trim()) {
+            const mc = shownMcLabel(c);
             return (
               <span className="font-mono text-xs">
                 {c.usdotNumber}
-                {c.mcNumber ? ` / ${c.mcNumber}` : ''}
+                {mc ? ` / ${mc}` : ''}
               </span>
             );
           }
