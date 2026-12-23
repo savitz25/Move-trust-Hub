@@ -33,6 +33,12 @@ import {
 import { MetricLabel } from '@/components/trust/metric-label';
 import { withheldRatingLabel } from '@/lib/verification/rating-provenance';
 import { FmcsaLastVerified } from '@/components/fmcsa/fmcsa-last-verified';
+import {
+  authorityFieldsForDisplay,
+  companyForRoleDisplay,
+} from '@/lib/fmcsa/authority-display';
+import { bbbProfileMatchesCompany } from '@/lib/fmcsa/bbb-entity-match';
+import { normalizeBbbPublicDisplay } from '@/lib/verification/bbb-public-display';
 
 import { directoryVerifiedLabel } from '@/lib/trust/company-display-policy';
 import { getCompanyVerificationStatus } from '@/lib/trust/verification-status';
@@ -139,7 +145,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Thin stubs: noindex,follow — still usable if someone lands with a direct URL.
   return buildMovePageMetadata({
     title: profileSeoTitle(company),
-    description: profileSeoDescription(company),
+    description: profileSeoDescription(companyForRoleDisplay(company)),
     path: `/companies/${company.slug}`,
     noIndex: !profileQuality.indexable || !isSeoIndexableCompany(company),
     contextualImage: true,
@@ -192,6 +198,8 @@ export default async function CompanyProfilePage({ params }: Props) {
   );
 
   const displayCompany = finalizeCompanyEnrichmentForDisplay(company);
+  const authority = authorityFieldsForDisplay(company);
+  const roleCompany = companyForRoleDisplay(company);
   const verification = getCompanyVerificationStatus(displayCompany);
   const verifiedLabel = directoryVerifiedLabel(displayCompany);
   // Single source of truth: Places from googleData / verification_sources; BBB only when confirmed.
@@ -199,9 +207,19 @@ export default async function CompanyProfilePage({ params }: Props) {
     resolveGooglePlacesForCompany(displayCompany) ?? displayCompany.googleData ?? null;
   const scrapeBbb = resolveConfirmedPublicScrapeForCompany(displayCompany);
   const showScrapeBbb = Boolean(scrapeBbb) && verification.bbb === 'verified';
-  // BBB trust signal only when a confirmed public BBB listing exists — never legacy/unverified.
+  const bbbProfileUrl = scrapeBbb ? normalizeBbbPublicDisplay(scrapeBbb).profileUrl : null;
+  const bbbSameEntity = bbbProfileUrl
+    ? bbbProfileMatchesCompany(bbbProfileUrl, [
+        company.name,
+        company.fmcsaLegalName,
+        authority.legalName,
+        authority.dbaName,
+      ])
+    : true;
+  const showMatchedBbb = showScrapeBbb && bbbSameEntity;
+  // BBB trust signal only when the scraped profile names this company.
   const bbbTrustSignal =
-    showScrapeBbb && scrapeBbb?.bbb_rating
+    showMatchedBbb && scrapeBbb?.bbb_rating
       ? `BBB ${scrapeBbb.bbb_rating}${scrapeBbb.bbb_accredited ? ' Accredited' : ''} (public)`
       : null;
 
@@ -221,7 +239,7 @@ export default async function CompanyProfilePage({ params }: Props) {
     ...company,
     capabilityEvidenceState: evidenceState,
   };
-  const regulatoryCopy = regulatoryCopyForProvider(company, {
+  const regulatoryCopy = regulatoryCopyForProvider(roleCompany, {
     evidenceState,
     networkKind: isVanLineNetworkCompany(company.id) ? 'van_line' : undefined,
     historicalAuthority: company.id === 'graebel',
@@ -253,7 +271,7 @@ export default async function CompanyProfilePage({ params }: Props) {
         fdacsNumber: waveMember?.fdacsIm ?? '',
         usdot: company.usdotNumber ?? null,
       }).graph
-    : buildCompanyDirectorySchemaGraph(company);
+    : buildCompanyDirectorySchemaGraph(roleCompany);
 
   // Fail-closed: only PUBLISHED county credentials for anonymously public companies.
   // Not included in JSON-LD / OG (HOLD_FROM_STRUCTURED_DATA_V1).
@@ -298,9 +316,12 @@ export default async function CompanyProfilePage({ params }: Props) {
           <div className="mt-3 space-y-2">
             <p className="text-xs text-muted-foreground max-w-xl leading-relaxed">
               <strong className="text-foreground">
-                {waveChromeCopy?.headline ?? regulatoryCopy.headline}
+                {waveChromeCopy?.headline ?? authority.roleHeadline ?? regulatoryCopy.headline}
               </strong>{' '}
-              — {waveChromeCopy?.detail ?? regulatoryCopy.detail}
+              — {waveChromeCopy?.detail ?? authority.roleDetail ?? regulatoryCopy.detail}
+              {authority.citeSnapshot && authority.snapshotAsOfLabel
+                ? ` This role follows the FMCSA SAFER snapshot as of ${authority.snapshotAsOfLabel}.`
+                : ''}
             </p>
             {verification.directoryVerified || verification.fmcsa || verification.bbb === 'verified' ? (
               <SeeHowWeVetLink className="text-xs" />
@@ -314,6 +335,7 @@ export default async function CompanyProfilePage({ params }: Props) {
         fmcsaLastChecked={company.fmcsaLastChecked}
         bbbLastChecked={company.bbbLastChecked}
         lastUpdated={company.lastUpdated}
+        saferHref={authority.saferUrl}
         className="mb-6"
       />
 
@@ -343,7 +365,7 @@ export default async function CompanyProfilePage({ params }: Props) {
       ) : null}
 
       <CompanyProfileIdentity
-        company={displayCompany}
+        company={roleCompany}
         presentation={waveChrome ? 'florida-state-wave' : 'default'}
       />
 
@@ -391,7 +413,7 @@ export default async function CompanyProfilePage({ params }: Props) {
             </CardContent>
           </Card>
 
-          {company.serviceScope === 'intrastate' ? (
+          {company.serviceScope === 'intrastate' && !authority.suppressIntrastate ? (
             <Card className="border-emerald-200 bg-emerald-50/40">
               <CardHeader>
                 <CardTitle>Local / in-state mover</CardTitle>
@@ -442,14 +464,24 @@ export default async function CompanyProfilePage({ params }: Props) {
                   tooltip="Interstate household-goods operating authority as reported by FMCSA. Separate from state/intrastate authority."
                 />
                 <div className="mt-1 text-sm">
-                  {company.authorityActive === false || company.outOfService
-                    ? company.outOfService
-                      ? 'Out-of-service order reported'
-                      : 'Inactive or revoked'
-                    : company.authorityActive === true
-                      ? 'Active'
-                      : 'Unknown — not confirmed on this profile'}
+                  {authority.statusText}
                 </div>
+                {authority.saferUrl ? (
+                  <a
+                    href={authority.saferUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 inline-flex min-h-11 items-center text-sm text-primary underline underline-offset-2"
+                  >
+                    Official FMCSA SAFER snapshot
+                  </a>
+                ) : null}
+                {authority.withheldStoredMc ? (
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    Stored MC {authority.withheldStoredMc} does not match this SAFER snapshot and is
+                    not shown as the MC number.
+                  </p>
+                ) : null}
               </div>
               {company.authorityActive === false || company.outOfService ? (
                 <div className="sm:col-span-2 rounded-md border border-destructive/30 bg-destructive/5 p-3 text-sm">
@@ -460,9 +492,19 @@ export default async function CompanyProfilePage({ params }: Props) {
                 </div>
               ) : null}
               <div className="sm:col-span-2">
-                <FmcsaLastVerified checkedAt={company.fmcsaLastChecked} />
+                {authority.citeSnapshot ? (
+                  <p className="text-xs text-muted-foreground">{authority.refreshText}</p>
+                ) : (
+                  <FmcsaLastVerified checkedAt={company.fmcsaLastChecked} />
+                )}
               </div>
-              {showScrapeBbb && scrapeBbb ? (
+              {showScrapeBbb && scrapeBbb && !bbbSameEntity ? (
+                <div className="sm:col-span-2 rounded-md border border-dashed p-3 text-sm text-muted-foreground">
+                  A scraped BBB listing on file names a different business, so it is not shown as
+                  this company&apos;s BBB profile.
+                </div>
+              ) : null}
+              {showMatchedBbb && scrapeBbb ? (
                 <div className="sm:col-span-2 rounded-md border border-dashed p-3">
                   <div className="text-muted-foreground text-xs mb-2">BBB — Public / scraped</div>
                   <BbbPublicDetail data={scrapeBbb} />
@@ -641,7 +683,7 @@ export default async function CompanyProfilePage({ params }: Props) {
           summaryLines={[
             company.name,
             company.usdotNumber ? `USDOT ${company.usdotNumber}` : undefined,
-            company.mcNumber ? `MC ${company.mcNumber}` : undefined,
+            roleCompany.mcNumber ? `MC ${roleCompany.mcNumber}` : undefined,
             `Profile: ${SITE_URL.replace(/\/$/, '')}/companies/${company.slug}`,
             'Verify on FMCSA SAFER before booking',
           ].filter(Boolean) as string[]}

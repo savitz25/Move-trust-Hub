@@ -15,6 +15,7 @@ import {
   researchRole,
   roleExplanation,
 } from '@/lib/company/research-profile';
+import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import type { Company } from '@/types';
 
 export function CompanyResearchHero({
@@ -24,13 +25,17 @@ export function CompanyResearchHero({
   company: Company;
   duplicateNameCount?: number;
 }) {
-  const legalDiffers = namesDiffer(company);
-  const legal = company.fmcsaLegalName?.trim() || null;
+  const shown = companyForRoleDisplay(company);
+  const auth = authorityFieldsForDisplay(company);
+  const legalDiffers = namesDiffer(shown);
+  const legal = shown.fmcsaLegalName?.trim() || null;
   const usdot = company.usdotNumber?.trim() || '';
-  const mc = company.mcNumber?.trim() || '';
-  const role = researchRole(company);
-  const authority = authorityLabel(company);
-  const refresh = formatObservedRefresh(company.fmcsaLastChecked);
+  const mc = shown.mcNumber?.trim() || '';
+  const role = researchRole(shown);
+  const authority = auth.citeSnapshot ? auth.statusText : authorityLabel(company);
+  const refresh = auth.citeSnapshot
+    ? auth.refreshText
+    : (formatObservedRefresh(company.fmcsaLastChecked) ?? 'FMCSA data not yet refreshed');
   const verifyHref = usdot
     ? buildVerifyDotHref(`DOT ${usdot}`, { type: 'DOT', value: usdot.replace(/\D/g, ''), display: `DOT ${usdot}` })
     : mc
@@ -183,12 +188,34 @@ export function CompanyResearchHero({
               : null}
             {authority === 'Authority status unknown' ? ' Unknown is not inactive.' : null}
           </p>
+          {auth.saferUrl ? (
+            <a
+              href={auth.saferUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2 inline-flex min-h-11 items-center text-sm font-medium text-primary underline underline-offset-2"
+            >
+              Official FMCSA SAFER snapshot
+            </a>
+          ) : null}
+          {auth.withheldStoredMc ? (
+            <p className="mt-2 text-sm leading-relaxed text-[#1E293B]">
+              Stored MC {auth.withheldStoredMc} does not match this SAFER snapshot and is not shown
+              as the MC number.
+            </p>
+          ) : null}
+          {auth.otherDockets.length > 0 ? (
+            <p className="mt-2 text-sm leading-relaxed text-[#1E293B]">
+              Other docket on this SAFER snapshot: {auth.otherDockets.join(', ')}. This is not an MC
+              number.
+            </p>
+          ) : null}
         </section>
       </div>
 
       <p className="mt-3 text-sm text-[#1E293B]">
         <span className="font-medium">Latest FMCSA refresh observed: </span>
-        {refresh ?? 'Refresh date unavailable.'}
+        {refresh}
         <span className="mt-1 block text-xs text-muted-foreground">
           A recent refresh does not mean safer or recommended. An older or missing refresh does not
           mean inactive or unsafe.
