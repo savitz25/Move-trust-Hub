@@ -5,9 +5,41 @@ import {
   classifyShortlistAuthority,
   isActiveInterstateBroker,
   isActiveInterstateCarrier,
+  type SaferLookup,
 } from './shortlist-authority';
 import { rankMoversForPickup } from './rank-movers-for-route';
 import { statePlaceForRoute } from './state-route-place';
+import {
+  parseSaferHhgAuthority,
+  type SaferHhgCategory,
+  type SaferHhgEvidence,
+} from '@/lib/fmcsa/safer-hhg-evidence';
+
+/** Synthetic SAFER rows for tests only. Not reviewed snapshots. */
+function syntheticLookup(
+  rows: Record<string, { authorityText: string; status: string; lookupDate?: string | null }>
+): SaferLookup {
+  return (usdot) => {
+    const row = rows[String(usdot ?? '')];
+    if (!row) return null;
+    const parsed = parseSaferHhgAuthority(row.authorityText, row.status);
+    const evidence: SaferHhgEvidence = {
+      usdot: String(usdot ?? ''),
+      category: parsed.category,
+      authorityText: row.authorityText,
+      usdotStatus: parsed.usdotStatus,
+      mcNumbers: ['1'],
+      lookupDate: row.lookupDate === undefined ? '2026-12-23' : row.lookupDate,
+      saferAsOf: '2026-12-20',
+      url: `https://safer.fmcsa.dot.gov/query.asp?query_string=${usdot}`,
+    };
+    return evidence;
+  };
+}
+
+function categoryOf(lookup: SaferLookup, usdot: string): SaferHhgCategory | 'missing' {
+  return lookup(usdot)?.category ?? 'missing';
+}
 
 function company(partial: Partial<Company> & Pick<Company, 'id' | 'slug' | 'name' | 'headquarters'>): Company {
   return {
@@ -44,9 +76,10 @@ function company(partial: Partial<Company> & Pick<Company, 'id' | 'slug' | 'name
   } as Company;
 }
 
-test('an active interstate carrier needs stored carrier authority, not just a USDOT number', () => {
+test('stored licensing flags that are all active do not pass without a SAFER result', () => {
   const active = company({ id: 'a', slug: 'active', name: 'Active Carrier', headquarters: 'Newark, NJ' });
-  assert.equal(isActiveInterstateCarrier(active), true);
+  assert.equal(classifyShortlistAuthority(active).kind, 'active-carrier');
+  assert.equal(isActiveInterstateCarrier(active), false);
 
   const numberedOnly = company({
     id: 'n',
@@ -71,13 +104,94 @@ test('broker-only companies are brokers, not carriers', () => {
     slug: 'broker',
     name: 'Garden State Broker',
     headquarters: 'Newark, NJ',
+    usdotNumber: '3001',
     entityType: 'Broker',
     services: ['Broker'],
     commonAuthorityStatus: 'N',
     brokerAuthorityStatus: 'A',
   });
-  assert.equal(isActiveInterstateBroker(broker), true);
-  assert.equal(isActiveInterstateCarrier(broker), false);
+  const lookup = syntheticLookup({
+    '3001': {
+      authorityText: 'Authorized for Broker of Household Goods.',
+      status: 'ACTIVE',
+    },
+  });
+  assert.equal(isActiveInterstateBroker(broker, lookup), true);
+  assert.equal(isActiveInterstateCarrier(broker, lookup), false);
+});
+
+test('interstate SAFER rules cover order, property-only, forwarder, status, date, and both roles', () => {
+  const lookup = syntheticLookup({
+    '11': {
+      authorityText:
+        'Authorized for Motor Carrier of Household Goods and Motor Carrier of Property (Except Household Goods).',
+      status: 'ACTIVE',
+    },
+    '12': {
+      authorityText:
+        'Authorized for Motor Carrier of Property (Except Household Goods) and Motor Carrier of Household Goods.',
+      status: 'ACTIVE',
+    },
+    '13': {
+      authorityText: 'Authorized for Motor Carrier of Property (Except Household Goods).',
+      status: 'ACTIVE',
+    },
+    '14': {
+      authorityText: 'Authorized for Freight Forwarder of Household Goods.',
+      status: 'ACTIVE',
+    },
+    '15': {
+      authorityText: 'Authorized for Motor Carrier of Household Goods.',
+      status: 'NOT AUTHORIZED',
+    },
+    '16': {
+      authorityText: 'Authorized for Motor Carrier of Household Goods.',
+      status: 'OUT OF SERVICE',
+    },
+    '17': {
+      authorityText: 'Authorized for Motor Carrier of Household Goods.',
+      status: 'INACTIVE',
+    },
+    '18': {
+      authorityText: 'Authorized for Motor Carrier of Household Goods.',
+      status: 'ACTIVE',
+      lookupDate: null,
+    },
+    '19': {
+      authorityText: 'Authorized for Broker of Household Goods.',
+      status: 'ACTIVE',
+    },
+    '20': {
+      authorityText:
+        'Authorized for Broker of Household Goods and Motor Carrier of Household Goods.',
+      status: 'ACTIVE',
+    },
+  });
+
+  const mover = (usdot: string) =>
+    company({
+      id: usdot,
+      slug: `mover-${usdot}`,
+      name: `Mover ${usdot}`,
+      headquarters: 'Newark, NJ',
+      usdotNumber: usdot,
+    });
+
+  assert.equal(isActiveInterstateCarrier(mover('11'), lookup), true);
+  assert.equal(isActiveInterstateCarrier(mover('12'), lookup), true);
+  assert.equal(isActiveInterstateCarrier(mover('13'), lookup), false);
+  assert.equal(isActiveInterstateCarrier(mover('14'), lookup), false);
+  assert.equal(isActiveInterstateCarrier(mover('15'), lookup), false);
+  assert.equal(isActiveInterstateCarrier(mover('16'), lookup), false);
+  assert.equal(isActiveInterstateCarrier(mover('17'), lookup), false);
+  assert.equal(isActiveInterstateCarrier(mover('18'), lookup), false);
+  assert.equal(categoryOf(lookup, '99'), 'missing');
+  assert.equal(isActiveInterstateCarrier(mover('99'), lookup), false);
+  assert.equal(isActiveInterstateBroker(mover('19'), lookup), true);
+  assert.equal(isActiveInterstateCarrier(mover('19'), lookup), false);
+  assert.equal(isActiveInterstateCarrier(mover('20'), lookup), true);
+  assert.equal(isActiveInterstateBroker(mover('20'), lookup), false);
+  assert.equal(lookup('20')?.category, 'hhg-carrier-broker');
 });
 
 test('inactive, revoked, and census-inactive companies are left out', () => {
@@ -177,21 +291,28 @@ test('a Cherry Hill broker-only record stays off the carrier list', () => {
     }),
   ];
 
-  assert.equal(classifyShortlistAuthority(brokerOnly).kind, 'active-broker');
-  assert.equal(isActiveInterstateCarrier(brokerOnly), false);
-  assert.equal(isActiveInterstateBroker(brokerOnly), true);
+  const lookup = syntheticLookup({
+    '4094266': { authorityText: 'Authorized for Broker of Household Goods.', status: 'ACTIVE' },
+    '4024556': { authorityText: 'Authorized for Motor Carrier of Household Goods.', status: 'ACTIVE' },
+    '6045': { authorityText: 'Authorized for Motor Carrier of Household Goods.', status: 'ACTIVE' },
+    '117631': { authorityText: 'Authorized for Motor Carrier of Household Goods.', status: 'ACTIVE' },
+  });
+  assert.equal(isActiveInterstateCarrier(brokerOnly, lookup), false);
+  assert.equal(isActiveInterstateBroker(brokerOnly, lookup), true);
   for (const carrier of carriers) {
-    assert.equal(isActiveInterstateCarrier(carrier), true);
+    assert.equal(isActiveInterstateCarrier(carrier, lookup), true);
   }
 
   const rankedCarriers = rankMoversForPickup([brokerOnly, ...carriers], nj, null, {
     interstate: true,
     order: 'name',
+    saferLookup: lookup,
   });
   const rankedBrokers = rankMoversForPickup([brokerOnly, ...carriers], nj, null, {
     interstate: true,
     order: 'name',
     role: 'broker',
+    saferLookup: lookup,
   });
   assert.deepEqual(
     rankedCarriers.map((mover) => mover.slug),
@@ -203,12 +324,13 @@ test('a Cherry Hill broker-only record stays off the carrier list', () => {
 test('the interstate shortlist keeps active carriers and separates brokers', () => {
   const nj = statePlaceForRoute('NJ')!;
   const movers = [
-    company({ id: '1', slug: 'carrier', name: 'A Carrier', headquarters: 'Newark, NJ' }),
+    company({ id: '1', slug: 'carrier', name: 'A Carrier Movers', headquarters: 'Newark, NJ', usdotNumber: '1001' }),
     company({
       id: '2',
       slug: 'broker',
-      name: 'B Broker',
+      name: 'B Broker Movers',
       headquarters: 'Newark, NJ',
+      usdotNumber: '3001',
       entityType: 'Broker',
       services: ['Broker'],
       commonAuthorityStatus: 'N',
@@ -217,15 +339,17 @@ test('the interstate shortlist keeps active carriers and separates brokers', () 
     company({
       id: '3',
       slug: 'inactive',
-      name: 'C Inactive',
+      name: 'C Inactive Movers',
       headquarters: 'Newark, NJ',
+      usdotNumber: '1003',
       usdotCensusStatus: 'I',
     }),
     company({
       id: '4',
       slug: 'unknown',
-      name: 'D Unknown',
+      name: 'D Unknown Movers',
       headquarters: 'Newark, NJ',
+      usdotNumber: '1004',
       authorityActive: null,
       commonAuthorityStatus: null,
       contractAuthorityStatus: null,
@@ -233,11 +357,21 @@ test('the interstate shortlist keeps active carriers and separates brokers', () 
       usdotCensusStatus: null,
     }),
   ];
-  const carriers = rankMoversForPickup(movers, nj, null, { interstate: true, order: 'name' });
+  const lookup = syntheticLookup({
+    '1001': { authorityText: 'Authorized for Motor Carrier of Household Goods.', status: 'ACTIVE' },
+    '3001': { authorityText: 'Authorized for Broker of Household Goods.', status: 'ACTIVE' },
+    '1003': { authorityText: 'Authorized for Motor Carrier of Household Goods.', status: 'INACTIVE' },
+  });
+  const carriers = rankMoversForPickup(movers, nj, null, {
+    interstate: true,
+    order: 'name',
+    saferLookup: lookup,
+  });
   const brokers = rankMoversForPickup(movers, nj, null, {
     interstate: true,
     order: 'name',
     role: 'broker',
+    saferLookup: lookup,
   });
   assert.deepEqual(carriers.map((mover) => mover.slug), ['carrier']);
   assert.deepEqual(brokers.map((mover) => mover.slug), ['broker']);

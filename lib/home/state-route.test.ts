@@ -3,6 +3,27 @@ import test from 'node:test';
 import type { ConfirmedPlace } from '@/components/location/location-place-input';
 import type { Company } from '@/types';
 import { rankMoversForPickup } from './rank-movers-for-route';
+import { parseSaferHhgAuthority, type SaferHhgEvidence } from '@/lib/fmcsa/safer-hhg-evidence';
+
+function syntheticCarrierLookup(usdots: string[]) {
+  const allowed = new Set(usdots);
+  return (usdot: string | null | undefined): SaferHhgEvidence | null => {
+    const key = String(usdot ?? '');
+    if (!allowed.has(key)) return null;
+    const authorityText = 'Authorized for Motor Carrier of Household Goods.';
+    const parsed = parseSaferHhgAuthority(authorityText, 'ACTIVE');
+    return {
+      usdot: key,
+      category: parsed.category,
+      authorityText,
+      usdotStatus: parsed.usdotStatus,
+      mcNumbers: ['1'],
+      lookupDate: '2026-12-23',
+      saferAsOf: '2026-12-20',
+      url: `https://safer.fmcsa.dot.gov/query.asp?query_string=${key}`,
+    };
+  };
+}
 import { statePlaceForRoute } from './state-route-place';
 import { homeRouteQuery } from '@/lib/my-move-plan/route-query';
 import { statePlaceFromText } from '@/lib/my-move-plan/prefill-place';
@@ -71,7 +92,11 @@ test('an interstate state-only shortlist is non-empty and keeps interstate autho
     company({ id: '3', slug: 'national', name: 'C National Van Line', headquarters: 'Dallas, TX', coverage: 'All 50 States', usdotNumber: '333' }),
     company({ id: '4', slug: 'pa-local', name: 'D Penn Local', headquarters: 'Philadelphia, PA', usdotNumber: '444' }),
   ];
-  const ranked = rankMoversForPickup(movers, nj, null, { limit: 10, interstate: true });
+  const ranked = rankMoversForPickup(movers, nj, null, {
+    limit: 10,
+    interstate: true,
+    saferLookup: syntheticCarrierLookup(['111', '333']),
+  });
   assert.deepEqual(ranked.map((m) => m.slug), ['nj-interstate', 'national']);
   assert.deepEqual(ranked.map((m) => m.coverageTier), ['state', 'national']);
 
@@ -113,7 +138,12 @@ test('a state-only shortlist stays in name order and omits non-movers', () => {
       usdotNumber: '333',
     }),
   ];
-  const ranked = rankMoversForPickup(movers, nj, null, { limit: 10, interstate: true, order: 'name' });
+  const ranked = rankMoversForPickup(movers, nj, null, {
+    limit: 10,
+    interstate: true,
+    order: 'name',
+    saferLookup: syntheticCarrierLookup(['111', '222', '333']),
+  });
   assert.deepEqual(ranked.map((mover) => mover.slug), ['one-movers', 'b-movers', 'national']);
   assert.deepEqual(ranked.map((mover) => mover.coverageTier), ['state', 'state', 'national']);
 });

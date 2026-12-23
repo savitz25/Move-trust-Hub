@@ -21,8 +21,9 @@ const carriers = Array.from({ length: 12 }, (_, index) => ({
   services: ['Carrier'],
   coverageTier: 'state',
   entityType: 'Carrier',
-  authorityNote: 'Stored evidence shows active interstate carrier authority.',
+  authorityNote: 'Household mover authority confirmed on FMCSA SAFER, checked Dec 23, 2026',
   shortlistRole: 'carrier',
+  saferUrl: `https://safer.fmcsa.dot.gov/query.asp?query_string=${1000 + index}`,
 }));
 
 const brokers = [
@@ -40,8 +41,9 @@ const brokers = [
     services: ['Broker'],
     coverageTier: 'state',
     entityType: 'Broker',
-    authorityNote: 'Stored evidence shows a broker, not a household-goods carrier.',
+    authorityNote: 'Household-goods broker authority confirmed on FMCSA SAFER, checked Dec 23, 2026',
     shortlistRole: 'broker',
+    saferUrl: 'https://safer.fmcsa.dot.gov/query.asp?query_string=3001',
   },
   {
     slug: 'cherry-hill-broker',
@@ -57,8 +59,9 @@ const brokers = [
     services: ['Broker'],
     coverageTier: 'state',
     entityType: 'Broker',
-    authorityNote: 'Stored evidence shows a broker, not a household-goods carrier.',
+    authorityNote: 'Household-goods broker authority confirmed on FMCSA SAFER, checked Dec 23, 2026',
     shortlistRole: 'broker',
+    saferUrl: 'https://safer.fmcsa.dot.gov/query.asp?query_string=4094266',
   },
 ];
 
@@ -346,9 +349,15 @@ test('Chromium: shortlist pages, selects, unselects, hides empty ratings, and ke
       await page.goto(`${origin}/my-move?from=New+Jersey&to=Florida`);
       await page.getByRole('button', { name: /Continue to shortlist/ }).click();
       await page.getByText('Carriers 1–10 of 12').waitFor();
+      await page.getByText('Household mover authority confirmed on FMCSA SAFER, checked Dec 23, 2026').first().waitFor();
+      assert.equal(
+        await page.locator('[data-shortlist-mover="carrier-1"]').getByRole('link', { name: 'FMCSA SAFER' }).count(),
+        1
+      );
       await page.getByText('Not reported').first().waitFor();
       assert.equal(await page.locator('text=0.0').count(), 0);
       await page.locator('#my-move-plan').getByText('Saved Ineligible Movers').waitFor();
+      await page.getByText('Household-goods authority is not confirmed for them from a reviewed FMCSA SAFER lookup.').waitFor();
       await page.getByText('Brokers', { exact: true }).waitFor();
       await page.getByText('Broker One').waitFor();
 

@@ -1349,10 +1349,10 @@ export function MyMovePlanWizard({
             <p className="text-xs text-muted-foreground" data-shortlist-order="not-a-ranking">
               {stateOnlyPickup
                 ? interstatePlan
-                  ? 'Carriers with stored evidence of active interstate authority, pickup-state first, then national carriers, in name order. Brokers are listed separately. Order is not a ranking.'
+                  ? 'Carriers with confirmed FMCSA SAFER household-goods authority, pickup-state first, then national carriers, in name order. Brokers are listed separately. Order is not a ranking.'
                   : 'Pickup-state movers first, then national carriers, in name order. Order is not a ranking.'
                 : interstatePlan
-                  ? 'Closest to the pickup area first. Interstate routes list carriers with stored evidence of active interstate authority. Brokers are listed separately. Order is not a ranking.'
+                  ? 'Closest to the pickup area first. Interstate routes list carriers with confirmed FMCSA SAFER household-goods authority. Brokers are listed separately. Order is not a ranking.'
                   : 'Closest to the pickup area first. Order is not a ranking.'}
             </p>
 
@@ -1366,7 +1366,7 @@ export function MyMovePlanWizard({
               <p className="text-sm text-muted-foreground">
                 {route.unconfirmedAuthorityCount}{' '}
                 {route.unconfirmedAuthorityCount === 1 ? 'company is' : 'companies are'} left off
-                this list because stored evidence does not confirm active interstate authority.
+                this list because household-goods authority is not confirmed from a reviewed FMCSA SAFER lookup.
               </p>
             ) : null}
 
@@ -1378,7 +1378,7 @@ export function MyMovePlanWizard({
                 <div className="space-y-2 rounded-2xl border border-amber-200 bg-amber-50/80 p-3">
                   <p className="text-sm font-medium text-amber-950">Saved on this plan</p>
                   <p className="text-xs text-amber-900">
-                    These saved movers are kept even though they are not in the current eligible list.
+                    These saved movers stay on this plan. Household-goods authority is not confirmed for them from a reviewed FMCSA SAFER lookup.
                   </p>
                   {savedOffList.map((mover) => (
                     <label
@@ -1396,7 +1396,7 @@ export function MyMovePlanWizard({
                         <span className="block text-xs text-muted-foreground">{mover.headquarters}</span>
                         <span className="mt-1 block text-xs text-amber-950">
                           {mover.authorityNote ||
-                            'This saved mover is not in the current eligible list. Stored shortlist data does not confirm active interstate carrier authority.'}
+                            'Saved on this plan. Household-goods authority is not confirmed from a reviewed FMCSA SAFER lookup.'}
                         </span>
                       </span>
                     </label>
@@ -1413,15 +1413,56 @@ export function MyMovePlanWizard({
               </p>
             ) : movers.length === 0 ? (
               <p className="text-sm text-muted-foreground">
-                No carriers with stored evidence of active interstate authority were found for{' '}
-                {fromPlace?.label || 'this pickup state'}.{' '}
-                <Link href="/companies" className="font-medium text-primary hover:underline">
-                  Browse the directory
-                </Link>{' '}
-                or continue and add movers later.
+                {interstatePlan
+                  ? `No confirmed household movers were found for ${fromPlace?.label || 'this pickup state'}. `
+                  : `No movers were found for ${fromPlace?.label || 'this pickup state'}. `}
+                {interstatePlan ? (
+                  <>
+                    Check{' '}
+                    <a
+                      href="https://safer.fmcsa.dot.gov/CompanySnapshot.aspx"
+                      className="font-medium text-primary hover:underline"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      FMCSA SAFER
+                    </a>
+                    {' '}or{' '}
+                    <Link href="/companies" className="font-medium text-primary hover:underline">
+                      search companies
+                    </Link>
+                    .
+                  </>
+                ) : (
+                  <>
+                    <Link href="/companies" className="font-medium text-primary hover:underline">
+                      Browse the directory
+                    </Link>{' '}
+                    or continue and add movers later.
+                  </>
+                )}
               </p>
             ) : (
               <div className="space-y-4">
+                {interstatePlan && movers.length > 0 && movers.length < 3 ? (
+                  <p className="text-sm text-muted-foreground">
+                    Only {movers.length} confirmed household {movers.length === 1 ? 'mover' : 'movers'}{' '}
+                    {movers.length === 1 ? 'is' : 'are'} listed for this route. Check{' '}
+                    <a
+                      href="https://safer.fmcsa.dot.gov/CompanySnapshot.aspx"
+                      className="font-medium text-primary hover:underline"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      FMCSA SAFER
+                    </a>
+                    {' '}or{' '}
+                    <Link href="/companies" className="font-medium text-primary hover:underline">
+                      search companies
+                    </Link>
+                    .
+                  </p>
+                ) : null}
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <p className="text-sm text-muted-foreground" aria-live="polite">
                     Carriers {pageLabel(carrierPage, movers.length)}
@@ -1460,57 +1501,70 @@ export function MyMovePlanWizard({
                     const selected = shortlist.some((s) => s.slug === m.slug);
                     const checkboxId = `shortlist-${m.slug}`;
                     return (
-                      <label
+                      <div
                         key={m.slug}
-                        htmlFor={checkboxId}
                         data-shortlist-mover={m.slug}
                         data-coverage-tier={m.coverageTier ?? 'national'}
                         className={cn(
-                          'flex cursor-pointer rounded-2xl border p-3 text-left transition-all',
+                          'rounded-2xl border p-3 text-left transition-all',
                           selected
                             ? 'border-violet-500 bg-violet-50 shadow-sm ring-1 ring-violet-200'
                             : 'border-border bg-card hover:border-violet-300'
                         )}
                       >
-                        <input
-                          id={checkboxId}
-                          type="checkbox"
-                          className="mt-1 h-4 w-4 shrink-0"
-                          checked={selected}
-                          onChange={() => toggleMover(m)}
-                        />
-                        <span className="ml-3 min-w-0 flex-1">
-                          <span className="block font-semibold tracking-tight leading-snug">
-                            {m.name}
-                          </span>
-                          <Badge
-                            variant="outline"
-                            className="mt-1 border-violet-200 bg-background px-1.5 py-0 text-[10px] font-medium capitalize text-violet-800"
-                          >
-                            {m.entityType || m.coverageTier || 'Carrier'}
-                          </Badge>
-                          <span className="mt-1 block text-xs text-muted-foreground">
-                            {m.headquarters}
-                          </span>
-                          {m.authorityNote ? (
-                            <span className="mt-1 block text-xs text-muted-foreground">
-                              {m.authorityNote}
+                        <label htmlFor={checkboxId} className="flex cursor-pointer">
+                          <input
+                            id={checkboxId}
+                            type="checkbox"
+                            className="mt-1 h-4 w-4 shrink-0"
+                            checked={selected}
+                            onChange={() => toggleMover(m)}
+                          />
+                          <span className="ml-3 min-w-0 flex-1">
+                            <span className="block font-semibold tracking-tight leading-snug">
+                              {m.name}
                             </span>
-                          ) : null}
-                          <span className="mt-2 flex items-center gap-2">
-                            {hasReportedRating(m) ? (
-                              <StarRating rating={m.overallRating} size="sm" />
-                            ) : (
-                              <span className="text-xs text-muted-foreground">Not reported</span>
-                            )}
-                            {hasReportedRating(m) ? (
-                              <span className="text-xs text-muted-foreground">
-                                <EditorialReviewVolume count={m.reviewCount} linkToMethodology={false} />
+                            <Badge
+                              variant="outline"
+                              className="mt-1 border-violet-200 bg-background px-1.5 py-0 text-[10px] font-medium capitalize text-violet-800"
+                            >
+                              {m.authorityNote?.includes('broker authority')
+                                ? 'Carrier / Broker'
+                                : m.entityType || m.coverageTier || 'Carrier'}
+                            </Badge>
+                            <span className="mt-1 block text-xs text-muted-foreground">
+                              {m.headquarters}
+                            </span>
+                            {m.authorityNote ? (
+                              <span className="mt-1 block text-xs text-muted-foreground">
+                                {m.authorityNote}
                               </span>
                             ) : null}
+                            <span className="mt-2 flex items-center gap-2">
+                              {hasReportedRating(m) ? (
+                                <StarRating rating={m.overallRating} size="sm" />
+                              ) : (
+                                <span className="text-xs text-muted-foreground">Not reported</span>
+                              )}
+                              {hasReportedRating(m) ? (
+                                <span className="text-xs text-muted-foreground">
+                                  <EditorialReviewVolume count={m.reviewCount} linkToMethodology={false} />
+                                </span>
+                              ) : null}
+                            </span>
                           </span>
-                        </span>
-                      </label>
+                        </label>
+                        {m.saferUrl ? (
+                          <a
+                            href={m.saferUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="mt-2 inline-block text-xs font-medium text-primary hover:underline"
+                          >
+                            FMCSA SAFER
+                          </a>
+                        ) : null}
+                      </div>
                     );
                   })}
                 </div>
@@ -1561,35 +1615,49 @@ export function MyMovePlanWizard({
                     const selected = shortlist.some((s) => s.slug === m.slug);
                     const checkboxId = `shortlist-broker-${m.slug}`;
                     return (
-                      <label
+                      <div
                         key={m.slug}
-                        htmlFor={checkboxId}
                         data-shortlist-broker={m.slug}
                         className={cn(
-                          'flex cursor-pointer rounded-2xl border p-3 text-left',
+                          'rounded-2xl border p-3 text-left',
                           selected
                             ? 'border-violet-500 bg-violet-50 shadow-sm ring-1 ring-violet-200'
                             : 'border-border bg-card'
                         )}
                       >
-                        <input
-                          id={checkboxId}
-                          type="checkbox"
-                          className="mt-1 h-4 w-4 shrink-0"
-                          checked={selected}
-                          onChange={() => toggleMover(m)}
-                        />
-                        <span className="ml-3 min-w-0 flex-1">
-                          <span className="block font-semibold">{m.name}</span>
-                          <Badge variant="outline" className="mt-1 text-[10px]">
-                            Broker
-                          </Badge>
-                          <span className="mt-1 block text-xs text-muted-foreground">{m.headquarters}</span>
-                          <span className="mt-2 block text-xs text-muted-foreground">
-                            {hasReportedRating(m) ? `${m.overallRating.toFixed(1)}` : 'Not reported'}
+                        <label htmlFor={checkboxId} className="flex cursor-pointer">
+                          <input
+                            id={checkboxId}
+                            type="checkbox"
+                            className="mt-1 h-4 w-4 shrink-0"
+                            checked={selected}
+                            onChange={() => toggleMover(m)}
+                          />
+                          <span className="ml-3 min-w-0 flex-1">
+                            <span className="block font-semibold">{m.name}</span>
+                            <Badge variant="outline" className="mt-1 text-[10px]">
+                              Broker
+                            </Badge>
+                            <span className="mt-1 block text-xs text-muted-foreground">{m.headquarters}</span>
+                            {m.authorityNote ? (
+                              <span className="mt-1 block text-xs text-muted-foreground">{m.authorityNote}</span>
+                            ) : null}
+                            <span className="mt-2 block text-xs text-muted-foreground">
+                              {hasReportedRating(m) ? `${m.overallRating.toFixed(1)}` : 'Not reported'}
+                            </span>
                           </span>
-                        </span>
-                      </label>
+                        </label>
+                        {m.saferUrl ? (
+                          <a
+                            href={m.saferUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="mt-2 inline-block text-xs font-medium text-primary hover:underline"
+                          >
+                            FMCSA SAFER
+                          </a>
+                        ) : null}
+                      </div>
                     );
                   })}
                 </div>

@@ -3,9 +3,9 @@ import { markets } from '@/lib/destinations/markets';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import type { LocalCounty } from '@/lib/local-movers/types';
 import {
-  classifyShortlistAuthority,
   isActiveInterstateBroker,
   isActiveInterstateCarrier,
+  type SaferLookup,
 } from '@/lib/home/shortlist-authority';
 import type { Company } from '@/types';
 
@@ -83,8 +83,8 @@ export function classifyMoverCoverage(
 export type RankedCompany = Company & { coverageTier: MoverCoverageTier };
 
 /**
- * Interstate shortlist authority from stored evidence.
- * A USDOT or MC number, or serviceScope alone, is not treated as active authority.
+ * Interstate shortlist authority from a confirmed FMCSA SAFER household-goods lookup.
+ * A USDOT or MC number, serviceScope, or stored licensing flags are not proof.
  */
 export function hasInterstateAuthority(company: Company): boolean {
   return isActiveInterstateCarrier(company);
@@ -175,26 +175,28 @@ export function pickupDistanceMiles(company: Company, place: UsZipPlace): number
 export function servesPickupShortlist(
   company: Company,
   place: UsZipPlace,
-  interstate: boolean
+  interstate: boolean,
+  lookup?: SaferLookup
 ): boolean {
   const inPickup = hqInState(company.headquarters || '', place);
   const national = isNationalCarrier(company);
   if (!inPickup && !national) return false;
   if (!interstate) return true;
-  return isActiveInterstateCarrier(company);
+  return isActiveInterstateCarrier(company, lookup);
 }
 
-/** Brokers stay off the carrier list. Interstate broker authority must be stored. */
+/** Brokers stay off the carrier list. Interstate broker authority needs a confirmed SAFER household-goods broker line. */
 export function servesPickupBrokerShortlist(
   company: Company,
   place: UsZipPlace,
-  interstate: boolean
+  interstate: boolean,
+  lookup?: SaferLookup
 ): boolean {
   const inPickup = hqInState(company.headquarters || '', place);
   const national = isNationalCarrier(company);
   if (!inPickup && !national) return false;
   if (!interstate) return false;
-  return isActiveInterstateBroker(company);
+  return isActiveInterstateBroker(company, lookup);
 }
 
 /**
@@ -220,6 +222,8 @@ export function rankMoversForPickup(
     order?: 'proximity' | 'name';
     /** carriers (default) or brokers. Brokers are never mixed into the carrier list. */
     role?: 'carrier' | 'broker';
+    /** Test-only SAFER lookup. Production uses reviewed snapshots. */
+    saferLookup?: SaferLookup;
   }
 ): RankedCompany[] {
   const limit = options?.limit;
@@ -236,8 +240,8 @@ export function rankMoversForPickup(
   const ranked: RankedCompany[] = companies
     .filter((c) => {
       if (!isHouseholdGoodsShortlistEntity(c)) return false;
-      if (role === 'broker') return servesPickupBrokerShortlist(c, place, interstate);
-      return servesPickupShortlist(c, place, interstate);
+      if (role === 'broker') return servesPickupBrokerShortlist(c, place, interstate, options?.saferLookup);
+      return servesPickupShortlist(c, place, interstate, options?.saferLookup);
     })
     .map((c) => ({
     ...c,
@@ -272,7 +276,8 @@ export function rankMoversForPickup(
 export function countUnconfirmedPickupAuthority(
   companies: Company[],
   place: UsZipPlace,
-  interstate: boolean
+  interstate: boolean,
+  lookup?: SaferLookup
 ): number {
   if (!interstate) return 0;
   const seen = new Set<string>();
@@ -282,7 +287,7 @@ export function countUnconfirmedPickupAuthority(
     const inPickup = hqInState(company.headquarters || '', place);
     const national = isNationalCarrier(company);
     if (!inPickup && !national) continue;
-    if (classifyShortlistAuthority(company).kind !== 'unknown') continue;
+    if (isActiveInterstateCarrier(company, lookup) || isActiveInterstateBroker(company, lookup)) continue;
     if (seen.has(company.slug)) continue;
     seen.add(company.slug);
     count += 1;

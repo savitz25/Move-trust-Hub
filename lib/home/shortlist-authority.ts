@@ -1,5 +1,13 @@
 import { researchRole, type ResearchRole } from '@/lib/company/research-profile';
+import {
+  lookupSaferHhgEvidence,
+  saferEvidencePasses,
+  saferEvidenceSentence,
+  type SaferHhgEvidence,
+} from '@/lib/fmcsa/safer-hhg-evidence';
 import type { Company } from '@/types';
+
+export type SaferLookup = (usdot: string | null | undefined) => SaferHhgEvidence | null;
 
 export type ShortlistAuthorityKind = 'active-carrier' | 'active-broker' | 'inactive' | 'unknown';
 
@@ -135,12 +143,38 @@ export function classifyShortlistAuthority(company: Company): ShortlistAuthority
   };
 }
 
-export function isActiveInterstateCarrier(company: Company): boolean {
-  return classifyShortlistAuthority(company).kind === 'active-carrier';
+export function interstateSaferEvidence(
+  company: Company,
+  lookup: SaferLookup = lookupSaferHhgEvidence
+): SaferHhgEvidence | null {
+  const evidence = lookup(company.usdotNumber);
+  if (!saferEvidencePasses(evidence)) return null;
+  return evidence;
 }
 
-export function isActiveInterstateBroker(company: Company): boolean {
-  return classifyShortlistAuthority(company).kind === 'active-broker';
+/** Interstate main list: confirmed SAFER household-goods motor carrier, including carrier+broker. */
+export function isActiveInterstateCarrier(
+  company: Company,
+  lookup: SaferLookup = lookupSaferHhgEvidence
+): boolean {
+  const evidence = interstateSaferEvidence(company, lookup);
+  return evidence?.category === 'hhg-carrier' || evidence?.category === 'hhg-carrier-broker';
+}
+
+/** Interstate broker list: confirmed SAFER household-goods broker, and not also a household-goods carrier. */
+export function isActiveInterstateBroker(
+  company: Company,
+  lookup: SaferLookup = lookupSaferHhgEvidence
+): boolean {
+  return interstateSaferEvidence(company, lookup)?.category === 'hhg-broker';
+}
+
+export function interstateSaferNote(
+  company: Company,
+  lookup: SaferLookup = lookupSaferHhgEvidence
+): string | null {
+  const evidence = interstateSaferEvidence(company, lookup);
+  return evidence ? saferEvidenceSentence(evidence) : null;
 }
 
 export function shortlistAuthorityNote(company: Company): string {

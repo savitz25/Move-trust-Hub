@@ -5,6 +5,27 @@ import type { LocalCounty } from '@/lib/local-movers/types';
 import type { Company } from '@/types';
 import { readFileSync } from 'node:fs';
 import { classifyMoverCoverage, rankMoversForPickup } from './rank-movers-for-route';
+import { parseSaferHhgAuthority, type SaferHhgEvidence } from '@/lib/fmcsa/safer-hhg-evidence';
+
+function syntheticCarrierLookup(usdots: string[]) {
+  const allowed = new Set(usdots);
+  return (usdot: string | null | undefined): SaferHhgEvidence | null => {
+    const key = String(usdot ?? '');
+    if (!allowed.has(key)) return null;
+    const authorityText = 'Authorized for Motor Carrier of Household Goods.';
+    const parsed = parseSaferHhgAuthority(authorityText, 'ACTIVE');
+    return {
+      usdot: key,
+      category: parsed.category,
+      authorityText,
+      usdotStatus: parsed.usdotStatus,
+      mcNumbers: ['1'],
+      lookupDate: '2026-12-23',
+      saferAsOf: '2026-12-20',
+      url: `https://safer.fmcsa.dot.gov/query.asp?query_string=${key}`,
+    };
+  };
+}
 
 const newark: UsZipPlace = {
   zip: '07102',
@@ -120,7 +141,11 @@ test('an interstate Newark plan keeps interstate authority and drops DE, MA, and
     }),
   ];
 
-  const ranked = rankMoversForPickup(movers, newark, essexNj, { interstate: true, limit: 10 });
+  const ranked = rankMoversForPickup(movers, newark, essexNj, {
+    interstate: true,
+    limit: 10,
+    saferLookup: syntheticCarrierLookup(['100', '400']),
+  });
   const states = ranked.map((mover) => mover.headquarters);
   assert.deepEqual(ranked.map((mover) => mover.slug), ['newark-nj', 'national-tx']);
   assert.equal(states.some((hq) => /\b(DE|MA|VT)\b/.test(hq)), false);
@@ -173,7 +198,12 @@ test('a ZIP route lists the closer household-goods mover first and drops non-mov
       usdotNumber: '400',
     }),
   ];
-  const ranked = rankMoversForPickup(movers, hoboken, null, { interstate: true, limit: 10, order: 'proximity' });
+  const ranked = rankMoversForPickup(movers, hoboken, null, {
+    interstate: true,
+    limit: 10,
+    order: 'proximity',
+    saferLookup: syntheticCarrierLookup(['100', '200']),
+  });
   assert.deepEqual(ranked.map((mover) => mover.slug), ['zebra-hoboken', 'alpha-jersey-city']);
 });
 

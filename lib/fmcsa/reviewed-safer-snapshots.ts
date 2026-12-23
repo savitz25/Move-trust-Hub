@@ -2,6 +2,8 @@
  * Read-only FMCSA SAFER observations for high-visibility profiles.
  * Display may cite these. They are not a database write and they are not a rank.
  * Each sentence is the operating-authority line from that snapshot, not an inference.
+ * Interstate shortlist eligibility reads this same list through the USDOT lookup
+ * in lib/fmcsa/safer-hhg-evidence.ts. Do not add rows that have not been reviewed.
  */
 export type ReviewedSaferSnapshot = {
   usdot: string;
