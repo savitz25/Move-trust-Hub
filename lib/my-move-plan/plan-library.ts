@@ -3,6 +3,7 @@
  * Guests: localStorage. Active wizard plan remains in sessionStorage.
  */
 
+import { normalizeQuoteChecks, planHasSavedWork } from '@/lib/my-move-plan/connect';
 import { computeMoveReadiness } from '@/lib/my-move-plan/readiness';
 import { planInventoryTotals } from '@/lib/my-move-plan/inventory';
 import { estimateWeight, getMoveRecommendation } from '@/lib/moving-calculator/estimates';
@@ -10,8 +11,8 @@ import {
   EMPTY_PLAN_STATE,
   type MyMovePlanState,
 } from '@/lib/my-move-plan/types';
-import { loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
-import { activeAccountPartition, HIDDEN_UNKNOWN_OWNER_KEY, storageKeyFor } from '@/lib/save-my-move/device-partition';
+import { clearMyMovePlan, loadMyMovePlan, notifyMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { activeAccountPartition, HIDDEN_UNKNOWN_OWNER_KEY, isOpaqueAccountId, storageKeyFor } from '@/lib/save-my-move/device-partition';
 import { adoptHiddenByCloudId, mergeCloudIntoPlans, type SyncNotice } from '@/lib/my-move-plan/plan-sync';
 
 export const PLAN_LIBRARY_KEY = 'mth-my-move-plans-library-v1';
@@ -88,6 +89,7 @@ function normalizePlan(record: MovePlanRecord): MovePlanRecord {
       ...record.plan,
       shortlist: Array.isArray(record.plan.shortlist) ? record.plan.shortlist : [],
       inventory: Array.isArray(record.plan.inventory) ? record.plan.inventory : [],
+      quoteChecks: normalizeQuoteChecks(record.plan?.quoteChecks),
     },
     archived: Boolean(record.archived),
     readiness: typeof record.readiness === 'number' ? record.readiness : computeMoveReadiness(record.plan),
@@ -141,12 +143,17 @@ function writeLibrary(records: MovePlanRecord[]): void {
     const accountId = activeAccountPartition();
     if (accountId) {
       writePlanKey(storageKeyFor(PLAN_LIBRARY_KEY, accountId), accountRows);
+      notifyMyMovePlan();
       return;
     }
-    if (accountRows.length === 0) return;
+    if (accountRows.length === 0) {
+      notifyMyMovePlan();
+      return;
+    }
     const hidden = readPlanKey(HIDDEN_UNKNOWN_OWNER_KEY);
     const seen = new Set(hidden.map((plan) => plan.id));
     writePlanKey(HIDDEN_UNKNOWN_OWNER_KEY, [...hidden, ...accountRows.filter((plan) => !seen.has(plan.id))]);
+    notifyMyMovePlan();
   } catch {
     // quota
   }
@@ -184,23 +191,44 @@ export function setActivePlanId(id: string | null): void {
 }
 
 /**
+ * The open tab keeps a guest plan. An account plan is cleared when that
+ * account is no longer the signed-in account.
+ */
+export function releaseAccountPlanFromTab(nextAccountId: string | null): void {
+  const activeId = getActivePlanId();
+  if (!activeId) return;
+  const guestOwned = readPlanKey(PLAN_LIBRARY_KEY).some((plan) => plan.id === activeId && !plan.cloudId);
+  if (guestOwned) return;
+  if (isOpaqueAccountId(nextAccountId)) {
+    const stillThere = readPlanKey(storageKeyFor(PLAN_LIBRARY_KEY, nextAccountId)).some((plan) => plan.id === activeId);
+    if (stillThere) return;
+  }
+  setActivePlanId(null);
+  clearMyMovePlan();
+}
+
+/**
  * Upsert the current wizard plan into the local library.
  * Creates a new record if no active id / not found.
  */
 export function upsertActivePlanFromState(
   state: MyMovePlanState,
   opts?: { forceNew?: boolean; name?: string }
-): MovePlanRecord {
+): MovePlanRecord | null {
   const now = new Date().toISOString();
   const library = readLibraryRaw();
   const activeId = opts?.forceNew ? null : getActivePlanId();
   const existingIdx = activeId ? library.findIndex((p) => p.id === activeId) : -1;
 
+  const previous = existingIdx >= 0 ? library[existingIdx].plan : null;
   const plan: MyMovePlanState = {
     ...EMPTY_PLAN_STATE,
     ...state,
     shortlist: Array.isArray(state?.shortlist) ? state.shortlist.filter(Boolean) : [],
     inventory: Array.isArray(state?.inventory) ? state.inventory.filter(Boolean) : [],
+    quoteChecks: Array.isArray(state?.quoteChecks)
+      ? normalizeQuoteChecks(state.quoteChecks)
+      : normalizeQuoteChecks(previous?.quoteChecks),
     updatedAt: now,
   };
   const readiness = computeMoveReadiness(plan);
@@ -222,6 +250,14 @@ export function upsertActivePlanFromState(
     return updated;
   }
 
+  // The active id points at a plan this viewer cannot see. Do not copy it
+  // into the guest library.
+  if (activeId) {
+    setActivePlanId(null);
+    clearMyMovePlan();
+    return null;
+  }
+
   const created: MovePlanRecord = {
     id: newId(),
     name,
@@ -240,9 +276,7 @@ export function upsertActivePlanFromState(
 /** Save whatever is currently in sessionStorage into the library. */
 export function snapshotSessionPlanToLibrary(): MovePlanRecord | null {
   const session = loadMyMovePlan();
-  if (!session?.fromPlace && !(session?.inventory?.length)) return null;
-  // Need at least a route or inventory to be meaningful
-  if (!session.fromPlace && session.inventory.length === 0) return null;
+  if (!planHasSavedWork(session)) return null;
   return upsertActivePlanFromState(session);
 }
 
@@ -307,15 +341,25 @@ export function mergeCloudPlansIntoLocal(
     }
   }
   const visible = readLibraryRaw();
-  const merged = mergeCloudIntoPlans(visible.length > 0 ? visible : library, cloudRows.map((row) => ({
-    ...row,
-    plan: {
-      ...EMPTY_PLAN_STATE,
-      ...row.plan,
-      shortlist: Array.isArray(row.plan?.shortlist) ? row.plan.shortlist : [],
-      inventory: Array.isArray(row.plan?.inventory) ? row.plan.inventory : [],
-    },
-  })));
+  const source = visible.length > 0 ? visible : library;
+  const deviceByCloudId = new Map(
+    source.filter((plan) => plan.cloudId).map((plan) => [plan.cloudId as string, plan])
+  );
+  const merged = mergeCloudIntoPlans(source, cloudRows.map((row) => {
+    const device = deviceByCloudId.get(row.id);
+    return {
+      ...row,
+      plan: {
+        ...EMPTY_PLAN_STATE,
+        ...row.plan,
+        shortlist: Array.isArray(row.plan?.shortlist) ? row.plan.shortlist : [],
+        inventory: Array.isArray(row.plan?.inventory) ? row.plan.inventory : [],
+        quoteChecks: Array.isArray(row.plan?.quoteChecks)
+          ? normalizeQuoteChecks(row.plan.quoteChecks)
+          : normalizeQuoteChecks(device?.plan.quoteChecks),
+      },
+    };
+  }));
   const withReadiness = merged.records.map((record) => ({
     ...record,
     readiness: record.cloudId && record.readiness === 0 ? computeMoveReadiness(record.plan) : record.readiness,

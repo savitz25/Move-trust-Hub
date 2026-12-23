@@ -29,6 +29,7 @@ import {
   deleteAccountAction,
 } from '@/actions/account';
 import { createBrowserSupabaseClient } from '@/lib/supabase/client';
+import { handleMoveAuthIdentity } from '@/lib/my-move-plan/account-tab';
 import type { InventoryItem } from '@/store/calculator-store';
 import { parseInventoryJson } from '@/lib/save-my-move/types';
 import { generateInventoryPdf } from '@/lib/moving-calculator/pdf-export';
@@ -117,6 +118,7 @@ export function MyMoveDashboard({
 
   const handleSignOut = async () => {
     // Always leave a clean page — never leave the user on a crashed client tree.
+    handleMoveAuthIdentity(null);
     try {
       setSettingsOpen(false);
       const supabase = createBrowserSupabaseClient();

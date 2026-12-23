@@ -27,6 +27,12 @@ import {
 } from '@/actions/save-my-move';
 import { getLocalSavedMoverSlugs } from '@/lib/save-my-move/local-shortlist';
 import { rememberAccountPartition } from '@/lib/save-my-move/device-partition';
+import {
+  applyExternalAuthStorageEvent,
+  applyServerAccountPlanRelease,
+  handleMoveAuthIdentity,
+} from '@/lib/my-move-plan/account-tab';
+import { ACCOUNT_PLAN_RELEASE_COOKIE } from '@/lib/save-my-move/account-plan-release-cookie';
 import { applySlugRead } from '@/lib/save-my-move/saved-mover-reconciliation';
 import {
   trackSaveMyMoveComparison,
@@ -182,19 +188,44 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
   }, [user?.id]);
 
   useEffect(() => {
+    const releaseFromServerCookie = () => {
+      applyServerAccountPlanRelease(document.cookie, () => {
+        document.cookie = `${ACCOUNT_PLAN_RELEASE_COOKIE}=; Path=/; Max-Age=0`;
+      });
+    };
+    const onStorage = (event: StorageEvent) => {
+      if (applyExternalAuthStorageEvent(event.key, event.newValue)) setUser(null);
+    };
+    releaseFromServerCookie();
+    window.addEventListener('storage', onStorage);
+    window.addEventListener('focus', releaseFromServerCookie);
+
     const supabase = createBrowserSupabaseClient();
     if (!supabase) {
+      handleMoveAuthIdentity(null);
       setLoading(false);
-      return;
+      return () => {
+        window.removeEventListener('storage', onStorage);
+        window.removeEventListener('focus', releaseFromServerCookie);
+      };
     }
 
     supabase.auth.getUser().then(({ data }) => {
+      handleMoveAuthIdentity(data.user?.id ?? null);
       setUser(data.user ?? null);
       setLoading(false);
     });
 
     const { data: sub } = supabase.auth.onAuthStateChange((event, session) => {
       const nextUser = session?.user ?? null;
+      if (event === 'SIGNED_OUT') {
+        handleMoveAuthIdentity(null);
+      } else if (
+        nextUser &&
+        (event === 'SIGNED_IN' || event === 'USER_UPDATED' || event === 'TOKEN_REFRESHED')
+      ) {
+        handleMoveAuthIdentity(nextUser.id);
+      }
       setUser(nextUser);
       if (nextUser && (event === 'SIGNED_IN' || event === 'INITIAL_SESSION')) {
         void executePendingSaveAction();
@@ -204,7 +235,11 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
       }
     });
 
-    return () => sub.subscription.unsubscribe();
+    return () => {
+      sub.subscription.unsubscribe();
+      window.removeEventListener('storage', onStorage);
+      window.removeEventListener('focus', releaseFromServerCookie);
+    };
   }, [executePendingSaveAction]);
 
   usePostLoginRedirect(user);

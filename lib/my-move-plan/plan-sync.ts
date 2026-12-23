@@ -73,7 +73,10 @@ export function localPlansToInsert<T extends SyncPlan>(local: T[], cloud: Array<
     if (plan.cloudId) return false;
     if (claimed.has(plan.id)) return false;
     const inventory = plan.plan.inventory;
-    if (!plan.plan.fromPlace && (!Array.isArray(inventory) || inventory.length === 0)) return false;
+    const quoteChecks = plan.plan.quoteChecks;
+    const hasInventory = Array.isArray(inventory) && inventory.length > 0;
+    const hasQuoteChecks = Array.isArray(quoteChecks) && quoteChecks.length > 0;
+    if (!plan.plan.fromPlace && !hasInventory && !hasQuoteChecks) return false;
     return true;
   });
 }

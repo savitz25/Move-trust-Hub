@@ -24,6 +24,7 @@ import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
 import { useSaveMyMove } from '@/components/save-my-move/save-my-move-provider';
 import { createBrowserSupabaseClient } from '@/lib/supabase/client';
+import { handleMoveAuthIdentity } from '@/lib/my-move-plan/account-tab';
 import {
   archiveLocalPlan,
   buildPlanName,
@@ -528,6 +529,7 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
   }
 
   async function handleReportsSignOut() {
+    handleMoveAuthIdentity(null);
     try {
       const supabase = createBrowserSupabaseClient();
       if (supabase) {

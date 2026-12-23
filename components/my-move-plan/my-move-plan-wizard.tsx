@@ -66,12 +66,15 @@ import {
   phaseProgress,
   stepToPhase,
 } from '@/lib/my-move-plan/readiness';
+import { ensureActivePlanInSession } from '@/lib/my-move-plan/active-plan';
+import { incomingRouteConflicts } from '@/lib/my-move-plan/connect';
 import { loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { upsertActivePlanFromState } from '@/lib/my-move-plan/plan-library';
 import type {
   MyMovePlanState,
   MyMovePlanStep,
   PlanInventoryItem,
+  PlanQuoteCheckSummary,
 } from '@/lib/my-move-plan/types';
 import {
   CALCULATOR_FROM_PLAN_HREF,
@@ -144,6 +147,11 @@ type WizardProps = {
   /** Search prefill. A state name, city, or ZIP. */
   initialFrom?: string;
   initialTo?: string;
+  /**
+   * When true, a from/to query is not applied. Used when the visitor already
+   * has a saved plan and has not chosen to start a new one.
+   */
+  ignoreRouteQuery?: boolean;
 };
 
 export function MyMovePlanWizard({
@@ -154,6 +162,7 @@ export function MyMovePlanWizard({
   autoSendReport = false,
   initialFrom = '',
   initialTo = '',
+  ignoreRouteQuery = false,
 }: WizardProps) {
   const fromId = useId();
   const toId = useId();
@@ -170,6 +179,7 @@ export function MyMovePlanWizard({
   const [shortlist, setShortlist] = useState<HomeRouteMover[]>([]);
   const [preset, setPreset] = useState<MovePresetId | null>(null);
   const [inventory, setInventory] = useState<PlanInventoryItem[]>([]);
+  const [quoteChecks, setQuoteChecks] = useState<PlanQuoteCheckSummary[]>([]);
   const [hydrated, setHydrated] = useState(false);
   const [emailPendingSlug, setEmailPendingSlug] = useState<string | null>(null);
   const [emailSending, setEmailSending] = useState(false);
@@ -207,18 +217,23 @@ export function MyMovePlanWizard({
     if (Array.isArray(saved.shortlist)) setShortlist(saved.shortlist);
     if (saved.preset !== undefined) setPreset(saved.preset);
     if (Array.isArray(saved.inventory)) setInventory(saved.inventory);
+    setQuoteChecks(Array.isArray(saved.quoteChecks) ? saved.quoteChecks : []);
     if (saved.step) setStep(saved.step);
   }, []);
 
   // Resume session + scroll back after profile / calculator navigation
   useEffect(() => {
-    const saved = loadMyMovePlan();
+    const saved = ensureActivePlanInSession();
     const params = new URLSearchParams(window.location.search);
     const fromQ = (initialFrom || params.get('from') || '').trim();
     const toQ = (initialTo || params.get('to') || '').trim();
-    if (fromQ || toQ) {
+    const holdRoute = ignoreRouteQuery || incomingRouteConflicts(saved, fromQ, toQ);
+    if (!holdRoute && (fromQ || toQ)) {
       if (saved?.preset !== undefined) setPreset(saved.preset);
       if (Array.isArray(saved?.inventory)) setInventory(saved.inventory);
+      if (Array.isArray(saved?.shortlist)) setShortlist(saved.shortlist);
+      setQuoteChecks(Array.isArray(saved?.quoteChecks) ? saved.quoteChecks : []);
+      if (typeof saved?.drivingMiles === 'number') setDrivingMiles(saved.drivingMiles);
       setFromText(fromQ);
       setToText(toQ);
       setFromPlace(null);
@@ -260,14 +275,14 @@ export function MyMovePlanWizard({
           ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     }
-  }, [applySavedPlan, initialFrom, initialTo]);
+  }, [applySavedPlan, ignoreRouteQuery, initialFrom, initialTo]);
 
   // Re-apply plan when returning from the full calculator (SPA or bfcache)
   useEffect(() => {
     const rehydrate = () => {
       const params = new URLSearchParams(window.location.search);
-      if (params.get('from') || params.get('to')) return;
-      const saved = loadMyMovePlan();
+      if (!ignoreRouteQuery && (params.get('from') || params.get('to'))) return;
+      const saved = ensureActivePlanInSession();
       if (!saved?.inventory?.length && !saved?.step) return;
       applySavedPlan(saved);
       if (window.location.hash === `#${MY_MOVE_PLAN_SECTION_ID}`) {
@@ -282,7 +297,7 @@ export function MyMovePlanWizard({
       window.removeEventListener('pageshow', rehydrate);
       window.removeEventListener('focus', rehydrate);
     };
-  }, [applySavedPlan]);
+  }, [applySavedPlan, ignoreRouteQuery]);
 
   const planSnapshot: MyMovePlanState = useMemo(
     () => ({
@@ -293,17 +308,25 @@ export function MyMovePlanWizard({
       shortlist,
       preset,
       inventory,
+      quoteChecks,
       updatedAt: new Date().toISOString(),
     }),
-    [step, fromPlace, toPlace, drivingMiles, shortlist, preset, inventory]
+    [step, fromPlace, toPlace, drivingMiles, shortlist, preset, inventory, quoteChecks]
   );
 
   useEffect(() => {
     if (!hydrated) return;
+    // A route query clears the confirmed place until prefill returns.
+    // Do not write that empty place over a plan that is already saved.
     if (!fromPlace && step === 'route') return;
+    const hasWork =
+      Boolean(fromPlace) ||
+      planSnapshot.inventory.length > 0 ||
+      planSnapshot.shortlist.length > 0 ||
+      (planSnapshot.quoteChecks?.length ?? 0) > 0;
     saveMyMovePlan(planSnapshot);
-    // Persist into multi-plan library once the user has a route or inventory
-    if (fromPlace || planSnapshot.inventory.length > 0) {
+    // Persist into multi-plan library once the visitor has something to keep
+    if (hasWork) {
       try {
         upsertActivePlanFromState(planSnapshot);
       } catch {
@@ -500,11 +523,12 @@ export function MyMovePlanWizard({
       shortlist,
       preset,
       inventory,
+      quoteChecks,
       updatedAt: new Date().toISOString(),
     });
     storeCompanyReturnPath(returnPath);
     return buildCompanyProfileHref(slug);
-  }, [step, fromPlace, toPlace, drivingMiles, shortlist, preset, inventory, returnPath]);
+  }, [step, fromPlace, toPlace, drivingMiles, shortlist, preset, inventory, quoteChecks, returnPath]);
 
   const openEstimateMailto = useCallback(
     (mover: HomeRouteMover, planOverride?: MyMovePlanState | null) => {
@@ -634,6 +658,7 @@ export function MyMovePlanWizard({
       shortlist: movers,
       preset: movePreset,
       inventory: items,
+      quoteChecks: sessionPlan?.quoteChecks ?? quoteChecks,
       updatedAt: new Date().toISOString(),
     };
 
@@ -714,6 +739,7 @@ export function MyMovePlanWizard({
     toPlace,
     drivingMiles,
     shortlist,
+    quoteChecks,
     saveMyMove.user?.email,
   ]);
 

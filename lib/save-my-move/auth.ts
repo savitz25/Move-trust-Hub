@@ -2,6 +2,7 @@ import 'server-only';
 
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient } from '@/lib/supabase/admin';
+import { markAccountPlanRelease } from '@/lib/save-my-move/account-plan-release.server';
 import {
   classifyIdentityLinkRead,
   customerResearchDecisionFromLink,
@@ -19,6 +20,7 @@ export async function getAuthenticatedUser() {
   const decision = await enforceCustomerResearch(user, supabase);
   if (!decision.ok) {
     await supabase.auth.signOut();
+    await markAccountPlanRelease();
     return null;
   }
   return user;

@@ -43,6 +43,23 @@ test("a plan without a cloud id is inserted once and then skipped", () => {
   assert.equal(stamped.length, 0);
 });
 
+test("a plan that holds only quote checks is still uploaded", () => {
+  const quoteOnly = devicePlan({
+    cloudId: null,
+    plan: {
+      fromPlace: null,
+      inventory: [],
+      quoteChecks: [{ id: "qc-only", savedAt: "2026-12-23T00:00:00.000Z", findingTitles: ["Deposit"] }],
+    },
+  });
+  assert.equal(localPlansToInsert([quoteOnly], []).length, 1);
+  const empty = devicePlan({
+    cloudId: null,
+    plan: { fromPlace: null, inventory: [], quoteChecks: [] },
+  });
+  assert.equal(localPlansToInsert([empty], []).length, 0);
+});
+
 test("a hidden legacy row is adopted only by the account that already has that cloud id", () => {
   const hidden = [{ id: "legacy", cloudId: "cloud-1" }, { id: "other", cloudId: "cloud-2" }];
   const adopted = adoptHiddenByCloudId(hidden, ["cloud-1"]);

@@ -36,6 +36,7 @@ import {
   trackCompareVerifyDotClick,
 } from '@/lib/move-quote-check/compare-analytics';
 import { saveCompareSummary } from '@/lib/move-quote-check/compare-save';
+import { attachQuoteCheckToActivePlan } from '@/lib/my-move-plan/active-plan';
 import {
   matchQuoteCheckDirectory,
   type QuoteCheckDirectoryMatch,
@@ -151,7 +152,7 @@ export function CompareTwoEstimatesClient() {
 
   function saveSummary() {
     if (!report) return;
-    saveCompareSummary({
+    const saved = saveCompareSummary({
       companyA: report.sideA.companyName,
       companyB: report.sideB.companyName,
       priceA:
@@ -164,8 +165,18 @@ export function CompareTwoEstimatesClient() {
           : undefined,
       calloutTitles: report.callouts.map((c) => c.title).slice(0, 8),
     });
+    const companyA = saved.companyA.trim() || 'Estimate A';
+    const companyB = saved.companyB.trim() || 'Estimate B';
+    attachQuoteCheckToActivePlan({
+      id: saved.id,
+      savedAt: saved.savedAt,
+      estimateTypeLabel: 'Two estimates',
+      summaryHeadline: `${companyA} and ${companyB}`,
+      findingTitles: saved.calloutTitles,
+      toolPath: saved.toolPath,
+    });
     trackCompareSaveSummary();
-    setSaveMsg('Comparison summary saved on this device. Raw paste text was not saved.');
+    setSaveMsg('Comparison flags saved in My Move on this device. Raw paste text was not saved.');
   }
 
   return (

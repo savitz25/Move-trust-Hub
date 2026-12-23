@@ -12,6 +12,18 @@ export type PlanInventoryItem = {
   room?: string;
 };
 
+/** Compact Quote Check result. Never includes pasted estimate text. */
+export type PlanQuoteCheckSummary = {
+  id: string;
+  savedAt: string;
+  estimateTypeLabel: string;
+  summaryHeadline: string;
+  findingTitles: string[];
+  usdot?: string;
+  companyName?: string;
+  toolPath: string;
+};
+
 export type MyMovePlanState = {
   step: MyMovePlanStep;
   fromPlace: ConfirmedPlace | null;
@@ -20,6 +32,8 @@ export type MyMovePlanState = {
   shortlist: HomeRouteMover[];
   preset: MovePresetId | null;
   inventory: PlanInventoryItem[];
+  /** Quote Check findings saved onto this plan. Absent on plans saved before this field. */
+  quoteChecks?: PlanQuoteCheckSummary[];
   updatedAt: string;
   /** Stable device id copied onto an account payload so sync does not insert twice. */
   devicePlanId?: string;
@@ -35,5 +49,6 @@ export const EMPTY_PLAN_STATE: MyMovePlanState = {
   shortlist: [],
   preset: null,
   inventory: [],
+  quoteChecks: [],
   updatedAt: new Date(0).toISOString(),
 };
