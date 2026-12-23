@@ -5,6 +5,7 @@ import { resolveDirectoryPlaceQuery } from '@/lib/directory/resolve-place-query'
 import { buildVerifyDotHref } from '@/lib/directory/verify-dot-link';
 import { logger } from '@/lib/logging/logger';
 import { classifySearchQuery } from '@/lib/search/classify-intent';
+import { mcDigitsForDisplay, searchedMcAcceptsCompany, usdotsForOfficialMc } from '@/lib/fmcsa/mc-identity';
 import {
   applyLocationFilter,
   authorityStatusLabel,
@@ -77,7 +78,7 @@ function toHit(company: Company, match: IdentityMatch): SearchCompanyHit {
     legalName: legal && normalizeSearchText(legal) !== normalizeSearchText(display) ? legal : null,
     headquarters: company.headquarters ?? '',
     usdot: company.usdotNumber ?? '',
-    mc: company.mcNumber ?? '',
+    mc: mcDigitsForDisplay(company.usdotNumber, company.mcNumber),
     role: roleLabel(company),
     authorityStatus: authorityStatusLabel(company),
     matchType: match.type,
@@ -181,8 +182,58 @@ export async function loadIdentityCandidates(
   const tDb = Date.now();
   const rpc = await querySuggestionsRpc(classified.raw, limit);
   const sql = rpc ?? (await queryViaSql(classified, limit));
-  const companies = sql ? await fetchByIds(sql.ids) : [];
+  const listed = sql ? await fetchByIds(sql.ids) : [];
+  const companies = await alignSaferMcCandidates(listed, classified);
   return { companies, path: sql?.path ?? 'none', dbMs: Date.now() - tDb };
+}
+
+async function fetchByUsdots(usdots: string[]): Promise<Company[]> {
+  const supabase = anonClient();
+  if (!supabase || !usdots.length) return [];
+  for (const columns of companyListProjectionCandidates(false)) {
+    const { data, error } = await supabase.from('companies').select(columns).in('usdot_number', usdots);
+    if (error) {
+      if (error.code === '42703' || error.code === 'PGRST204' || /column/i.test(error.message)) continue;
+      logger.warn('search.fetch_by_usdot_failed', { message: error.message, code: error.code });
+      return [];
+    }
+    const listed: Company[] = [];
+    for (const row of data ?? []) {
+      try {
+        const company = mapCompanyRow(row as Record<string, unknown>);
+        if (isConsumerVisibleCompany(company)) listed.push(company);
+      } catch {
+        /* skip unmappable */
+      }
+    }
+    return attributeDirectoryPageCompanies(listed);
+  }
+  return [];
+}
+
+/** MC search uses the reviewed SAFER MC when the stored number disagrees. */
+async function alignSaferMcCandidates(
+  companies: Company[],
+  classified: ReturnType<typeof classifySearchQuery>,
+): Promise<Company[]> {
+  const digits = classified.identifier?.digits ?? '';
+  const namespace = classified.identifier?.namespace ?? null;
+  if (!digits || (namespace !== 'MC' && namespace !== 'BARE')) return companies;
+  const dots = usdotsForOfficialMc(digits);
+  let next = companies;
+  if (dots.length) {
+    const extra = await fetchByUsdots(dots);
+    const seen = new Set(next.map((company) => company.id));
+    next = next.concat(extra.filter((company) => !seen.has(company.id)));
+  }
+  if (namespace === 'MC') {
+    return next.filter((company) => searchedMcAcceptsCompany(company.usdotNumber, company.mcNumber, digits));
+  }
+  return next.filter((company) => {
+    const query = digits.replace(/^0+/, '');
+    if (searchedMcAcceptsCompany(company.usdotNumber, company.mcNumber, query)) return true;
+    return (company.usdotNumber ?? '').replace(/\D/g, '').replace(/^0+/, '') === query;
+  });
 }
 
 async function queryViaSql(classified: ReturnType<typeof classifySearchQuery>, limit: number): Promise<{ ids: string[]; path: string } | null> {

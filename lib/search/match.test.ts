@@ -56,6 +56,15 @@ test('exact USDOT / MC / name / legal name tiers', () => {
   assert.equal(matchCompanyIdentity(shifl, 'MC 1019808', { namespace: 'MC', identifierDigits: '1019808' })?.tier, 2);
   assert.equal(matchCompanyIdentity(shifl, '1019808', { namespace: 'BARE', identifierDigits: '1019808' })?.type, 'exact_mc');
   assert.equal(matchCompanyIdentity(shifl, 'SHIFL INC')?.type, 'exact_display_name');
+  const american = company({
+    id: 'american-van-lines',
+    slug: 'american-van-lines',
+    name: 'American Van Lines',
+    usdotNumber: '614506',
+    mcNumber: '295026',
+  });
+  assert.equal(matchCompanyIdentity(american, 'MC 294798', { namespace: 'MC', identifierDigits: '294798' })?.type, 'exact_mc');
+  assert.equal(matchCompanyIdentity(american, 'MC 295026', { namespace: 'MC', identifierDigits: '295026' }), null);
 });
 
 test('duplicate brand never unique-jumps', () => {

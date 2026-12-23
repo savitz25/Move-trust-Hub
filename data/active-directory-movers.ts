@@ -2688,7 +2688,7 @@ export const activeDirectoryMovers: Record<string, LocalMover> = {
     services: ["Long Distance","Storage","Long Distance"],
     specialties: ["White Glove","Art","Antiques","Pianos"],
     usdotNumber: "373544",
-    mcNumber: "228137",
+    mcNumber: "218762",
     fmcsaSafetyRating: "Not Rated",
     bbbRating: "A+",
     city: "Somerville",
