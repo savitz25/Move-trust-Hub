@@ -55,7 +55,11 @@ export function LocalMergeDialog({ open, onOpenChange }: LocalMergeDialogProps) 
       });
       const disposition = mergeDialogDisposition({ dismissed: false, failed: false, result });
       if (disposition.toast === 'conflict') {
-        toast.error(recoverConflictedImportAttempt(localStorage, fingerprint).message);
+        if (disposition.clearAttempt) {
+          toast.error(recoverConflictedImportAttempt(localStorage, fingerprint).message);
+        } else {
+          toast.error('This import did not finish. Your device research is still here. Save again to continue this attempt.');
+        }
         return;
       }
       if (disposition.toast !== 'saved') {

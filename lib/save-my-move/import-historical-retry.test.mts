@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import {
   combineImportCandidates,
   comparisonAttemptName,
+  clearDurableImportAttempt,
   deviceImportFingerprint,
   durableImportAttemptId,
   inventoryAttemptName,
@@ -388,6 +389,100 @@ test("normal import, conflict, cancellation, and unexpected failure use the type
   assert.equal(failed.toast, "unavailable");
   assert.equal(failed.clearAttempt, false);
   assert.equal(failed.clearDeviceResearch, false);
+});
+
+test("a comparison conflict after committed inventory keeps the attempt and does not insert again", () => {
+  const store: Stored[] = [];
+  const storage = memoryStorage();
+  const slugs = ["beta", "alpha"];
+  const fingerprint = deviceImportFingerprint({ inventory: payload.inventory, compareSlugs: slugs });
+  const attemptId = durableImportAttemptId(storage, fingerprint, () => attempt);
+  assert.equal(attemptId, attempt);
+  const created = retry(store, {
+    userId: "owner",
+    attemptId,
+    columnPresent: true,
+    indexes: { name: true, attempt: true },
+    newId: "saved-1",
+  });
+  assert.equal(created.status, "inserted");
+  assert.equal(created.rowId, "saved-1");
+  const comparison = planComparisonImport([{
+    id: "cmp-existing",
+    name: comparisonAttemptName(attempt),
+    companySlugs: ["other-mover"],
+    attemptId: attempt,
+  }], slugs, attempt);
+  assert.equal(comparison.action, "conflict");
+  const disposition = mergeDialogDisposition({
+    dismissed: false,
+    failed: false,
+    result: { ok: false, reason: "import_attempt_conflict", inventoryId: created.rowId },
+  });
+  assert.equal(disposition.toast, "conflict");
+  assert.equal(disposition.clearAttempt, false);
+  assert.equal(disposition.clearDeviceResearch, false);
+  assert.equal(durableImportAttemptId(storage, fingerprint, () => otherAttempt), attempt);
+  const again = retry(store, {
+    userId: "owner",
+    attemptId: attempt,
+    columnPresent: true,
+    indexes: { name: true, attempt: true },
+    newId: "saved-2",
+  });
+  assert.equal(again.status, "reused");
+  assert.equal(again.rowId, "saved-1");
+  const third = retry(store, {
+    userId: "owner",
+    attemptId: attempt,
+    columnPresent: true,
+    indexes: { name: true, attempt: true },
+    newId: "saved-3",
+  });
+  assert.equal(third.status, "reused");
+  assert.equal(store.length, 1);
+  assert.equal(store[0].inventory, payload.inventory);
+  const changed = planInventoryImport(store.map((row) => ({
+    id: row.id,
+    name: row.name,
+    inventory: row.inventory,
+    mode: row.mode,
+    movePreset: row.movePreset,
+    attemptId: row.attemptId,
+  })), otherPayload, attempt);
+  assert.equal(changed.action, "conflict");
+  assert.equal(store.length, 1);
+  assert.equal(store[0].inventory, payload.inventory);
+  const contrast = store.map((row) => ({ ...row }));
+  clearDurableImportAttempt(storage, fingerprint);
+  const minted = durableImportAttemptId(storage, fingerprint, () => otherAttempt);
+  assert.equal(minted, otherAttempt);
+  const duplicated = retry(contrast, {
+    userId: "owner",
+    attemptId: minted,
+    columnPresent: true,
+    indexes: { name: true, attempt: true },
+    newId: "saved-dup",
+  });
+  assert.equal(duplicated.status, "inserted");
+  assert.equal(contrast.length, 2);
+  assert.equal(store.length, 1);
+});
+
+test("the comparison conflict keeps a committed inventory id and the dialog does not clear that attempt", () => {
+  const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
+  const action = readFileSync(join(root, "actions", "save-my-move.ts"), "utf8");
+  const dialog = readFileSync(join(root, "components", "save-my-move", "local-merge-dialog.tsx"), "utf8");
+  const comparison = action.slice(action.indexOf("if (input.compareSlugs"));
+  assert.match(comparison, /importAttemptConflict\(results\.inventoryId\)/);
+  assert.doesNotMatch(comparison, /\.delete\(/);
+  assert.doesNotMatch(comparison, /\.update\(/);
+  const conflict = dialog.slice(dialog.indexOf("disposition.toast === 'conflict'"), dialog.indexOf("disposition.toast !== 'saved'"));
+  assert.match(conflict, /disposition\.clearAttempt/);
+  assert.match(conflict, /recoverConflictedImportAttempt/);
+  assert.match(conflict, /continue this attempt/);
+  assert.doesNotMatch(conflict, /clearLocalMergeStorage/);
+  assert.doesNotMatch(conflict, /clearDurableImportAttempt/);
 });
 
 test("candidate pages from the two lookups keep one copy of a row", () => {

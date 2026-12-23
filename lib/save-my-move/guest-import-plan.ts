@@ -72,7 +72,8 @@ export function deviceImportFingerprint(input: { inventory?: unknown; compareSlu
 
 /**
  * One browser profile shares this id across tabs. A lost response keeps the id.
- * Success or a conflict recovery removes it. The next intentional import gets a new id.
+ * Success removes it. A conflict before any inventory commit removes it.
+ * A conflict after inventory has committed keeps it so the retry reuses that row.
  */
 export function durableImportAttemptId(storage: AttemptStorage, fingerprint: string, createId: () => string): string | null {
   const map = readAttemptMap(storage);
@@ -235,11 +236,12 @@ export type MergeDialogDisposition = {
 export function mergeDialogDisposition(input: {
   dismissed: boolean;
   failed: boolean;
-  result?: { ok: true } | { ok: false; reason: "import_attempt_conflict" } | null;
+  result?: { ok: true } | { ok: false; reason: "import_attempt_conflict"; inventoryId?: string } | null;
 }): MergeDialogDisposition {
   if (input.dismissed) return { clearAttempt: false, clearDeviceResearch: false, toast: "none" };
   if (!input.failed && input.result && !input.result.ok && input.result.reason === "import_attempt_conflict") {
-    return { clearAttempt: true, clearDeviceResearch: false, toast: "conflict" };
+    const inventoryCommitted = typeof input.result.inventoryId === "string" && input.result.inventoryId.length > 0;
+    return { clearAttempt: !inventoryCommitted, clearDeviceResearch: false, toast: "conflict" };
   }
   if (input.failed || !input.result || !input.result.ok) {
     return { clearAttempt: false, clearDeviceResearch: false, toast: "unavailable" };

@@ -36,9 +36,14 @@ export type MergeLocalDataResult =
       reusedInventory?: boolean;
       reusedComparison?: boolean;
     }
-  | { ok: false; reason: 'import_attempt_conflict' };
+  | { ok: false; reason: 'import_attempt_conflict'; inventoryId?: string };
 
 const IMPORT_CONFLICT: MergeLocalDataResult = { ok: false, reason: 'import_attempt_conflict' };
+
+function importAttemptConflict(inventoryId?: string): MergeLocalDataResult {
+  if (inventoryId) return { ok: false, reason: 'import_attempt_conflict', inventoryId };
+  return IMPORT_CONFLICT;
+}
 
 async function refuseStaleSpecialistSession(user: { id: string; app_metadata?: unknown }): Promise<void> {
   const decision = await enforceCustomerResearch(user);
@@ -480,7 +485,7 @@ export async function mergeLocalDataAction(input: {
       input.attemptId,
     );
     if (decision.action === 'rejected' || decision.action === 'conflict' || decision.action === 'incomplete') {
-      return IMPORT_CONFLICT;
+      return importAttemptConflict(results.inventoryId);
     }
     if (decision.action === 'reuse') {
       results.comparisonId = decision.rowId;
@@ -510,7 +515,7 @@ export async function mergeLocalDataAction(input: {
           });
           const recovered = recoverRacedImport(planComparisonImport(raced.map(toComparisonImportRow), input.compareSlugs, input.attemptId));
           if (recovered.outcome === 'unexplained') throw error;
-          if (recovered.outcome === 'conflict') return IMPORT_CONFLICT;
+          if (recovered.outcome === 'conflict') return importAttemptConflict(results.inventoryId);
           results.comparisonId = recovered.rowId;
           results.reusedComparison = true;
         }
