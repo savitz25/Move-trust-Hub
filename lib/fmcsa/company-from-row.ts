@@ -24,6 +24,10 @@ function stringOrNull(value: unknown): string | null {
 export type FmcsaFieldsFromRow = {
   entityType: string | null;
   usdotStatus: UsdotStatusLabel | null;
+  usdotCensusStatus: string | null;
+  commonAuthorityStatus: string | null;
+  contractAuthorityStatus: string | null;
+  brokerAuthorityStatus: string | null;
   powerUnits: number | null;
   services: ServiceType[];
   /** Prefer persisted columns; fall back to fmcsa_raw */
@@ -81,6 +85,10 @@ export function extractFmcsaFieldsFromRow(
 
   const powerUnits = carrier ? extractPowerUnits(carrier) : null;
   const services = mergeServicesWithEntityType(existingServices, entityType);
+  const usdotCensusStatus = carrier ? stringOrNull(carrier.statusCode) : null;
+  const commonAuthorityStatus = carrier ? stringOrNull(carrier.commonAuthorityStatus) : null;
+  const contractAuthorityStatus = carrier ? stringOrNull(carrier.contractAuthorityStatus) : null;
+  const brokerAuthorityStatus = carrier ? stringOrNull(carrier.brokerAuthorityStatus) : null;
   const fromRawContact = extractContactFromFmcsaRaw(row.fmcsa_raw);
   // Prefer legacy google_data column, then verification_sources.google (production path).
   const googlePhone =
@@ -100,6 +108,10 @@ export function extractFmcsaFieldsFromRow(
   return {
     entityType,
     usdotStatus,
+    usdotCensusStatus,
+    commonAuthorityStatus,
+    contractAuthorityStatus,
+    brokerAuthorityStatus,
     powerUnits,
     services,
     physicalAddress:

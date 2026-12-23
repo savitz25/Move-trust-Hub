@@ -211,7 +211,7 @@ test('Chromium: preview and report profile links stay idle, persist on click, an
         assert.equal(restoredPreview?.step, 'route');
 
         await page.getByRole('button', { name: /Continue to shortlist/ }).click();
-        await page.getByRole('button', { name: /Preview Mover NJ/ }).click();
+        await page.getByRole('checkbox', { name: /Preview Mover NJ/ }).click();
         await page.getByRole('button', { name: /Continue to inventory/ }).click();
         await page.getByRole('button', { name: /Studio/ }).click();
         await page.getByRole('button', { name: /See my move report/ }).click();

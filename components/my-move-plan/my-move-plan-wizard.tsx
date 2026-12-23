@@ -6,6 +6,7 @@ import {
   ArrowRight,
   Check,
   ChevronLeft,
+  ChevronRight,
   Loader2,
   Navigation,
   Route,
@@ -85,7 +86,12 @@ import { ErrorBoundary } from '@/components/error-boundary';
 import { useCalculatorStore } from '@/store/calculator-store';
 import { cn } from '@/lib/utils';
 import { SHARED_BRIEF_SENTENCE } from '@/lib/my-move-plan/book-copy';
-import { resolvePrefillPlace } from '@/lib/my-move-plan/prefill-place';
+import {
+  continueBlockedReason,
+  inspectPrefillPlace,
+  type PrefillInspection,
+} from '@/lib/my-move-plan/prefill-place';
+import type { PlaceSearchHit } from '@/lib/geo/us-place-types';
 import { homeRouteQuery } from '@/lib/my-move-plan/route-query';
 
 type RouteResponse = HomeRouteResult & {
@@ -94,6 +100,23 @@ type RouteResponse = HomeRouteResult & {
 };
 
 const PRESET_OPTIONS = MOVE_PRESETS.filter((p) => p.id !== 'custom');
+const SHORTLIST_PAGE_SIZE = 10;
+
+function hasReportedRating(mover: { overallRating?: number; reviewCount?: number }): boolean {
+  return Number(mover.overallRating) > 0 && Number(mover.reviewCount) > 0;
+}
+
+function pageSlice<T>(items: T[], page: number, size = SHORTLIST_PAGE_SIZE): T[] {
+  const start = page * size;
+  return items.slice(start, start + size);
+}
+
+function pageLabel(page: number, total: number, size = SHORTLIST_PAGE_SIZE): string {
+  if (total <= 0) return '0 of 0';
+  const start = page * size + 1;
+  const end = Math.min(total, (page + 1) * size);
+  return `${start}–${end} of ${total}`;
+}
 
 const PHASES = [
   { id: 'plan', label: 'Plan', hint: 'Route' },
@@ -173,6 +196,10 @@ export function MyMovePlanWizard({
   const [toText, setToText] = useState(initialTo ?? '');
   const [fromPlace, setFromPlace] = useState<ConfirmedPlace | null>(null);
   const [toPlace, setToPlace] = useState<ConfirmedPlace | null>(null);
+  const [fromInspect, setFromInspect] = useState<PrefillInspection | null>(null);
+  const [toInspect, setToInspect] = useState<PrefillInspection | null>(null);
+  const [carrierPage, setCarrierPage] = useState(0);
+  const [brokerPage, setBrokerPage] = useState(0);
   const [routeLoading, setRouteLoading] = useState(false);
   const [route, setRoute] = useState<RouteResponse | null>(null);
   const [drivingMiles, setDrivingMiles] = useState<number | null>(null);
@@ -246,10 +273,14 @@ export function MyMovePlanWizard({
       prefillAbort.current = abort;
       const confirmPrefill = async (text: string, which: 'from' | 'to') => {
         try {
-          const place = await resolvePrefillPlace(text, fetch, abort.signal);
-          if (!place || abort.signal.aborted) return;
+          const inspected = await inspectPrefillPlace(text, fetch, abort.signal);
+          if (abort.signal.aborted) return;
           // Skip if the visitor already changed the field.
           if (prefillTextRef.current[which] !== text) return;
+          if (which === 'from') setFromInspect(inspected);
+          else setToInspect(inspected);
+          if (inspected.status !== 'confirmed') return;
+          const place = inspected.place;
           if (which === 'from') {
             setFromPlace(place);
             setFromText(place.label);
@@ -375,11 +406,59 @@ export function MyMovePlanWizard({
     return () => window.clearTimeout(timer);
   }, [routeQuery]);
 
+  useEffect(() => {
+    setCarrierPage(0);
+    setBrokerPage(0);
+  }, [routeQuery]);
+
+  useEffect(() => {
+    if (fromPlace || fromText.trim().length < 2) {
+      if (!fromText.trim()) setFromInspect(null);
+      return;
+    }
+    const abort = new AbortController();
+    const timer = window.setTimeout(() => {
+      void inspectPrefillPlace(fromText, fetch, abort.signal)
+        .then((inspected) => {
+          if (!abort.signal.aborted) setFromInspect(inspected);
+        })
+        .catch(() => {
+          if (!abort.signal.aborted) setFromInspect({ status: 'unmatched', query: fromText.trim() });
+        });
+    }, 280);
+    return () => {
+      abort.abort();
+      window.clearTimeout(timer);
+    };
+  }, [fromText, fromPlace]);
+
+  useEffect(() => {
+    if (toPlace || toText.trim().length < 2) {
+      if (!toText.trim()) setToInspect(null);
+      return;
+    }
+    const abort = new AbortController();
+    const timer = window.setTimeout(() => {
+      void inspectPrefillPlace(toText, fetch, abort.signal)
+        .then((inspected) => {
+          if (!abort.signal.aborted) setToInspect(inspected);
+        })
+        .catch(() => {
+          if (!abort.signal.aborted) setToInspect({ status: 'unmatched', query: toText.trim() });
+        });
+    }, 280);
+    return () => {
+      abort.abort();
+      window.clearTimeout(timer);
+    };
+  }, [toText, toPlace]);
+
   const movers = route?.topMovers?.length
     ? route.topMovers
     : shortlist.length
-      ? shortlist
+      ? shortlist.filter((mover) => mover.shortlistRole !== 'broker')
       : fallbackMovers;
+  const brokerMovers = route?.brokerMovers ?? [];
   const restoredPlan = Boolean(
     fromPlace || toPlace || fromText.trim() || toText.trim() || shortlist.length
   );
@@ -387,6 +466,7 @@ export function MyMovePlanWizard({
     moverCount: movers.length,
     routeLoading,
     restored: restoredPlan,
+    routeResolved: Boolean(route),
   });
   const interstatePlan = Boolean(
     fromPlace && toPlace && fromPlace.stateCode !== toPlace.stateCode
@@ -411,6 +491,35 @@ export function MyMovePlanWizard({
       }
       return [...prev, m];
     });
+  };
+
+  const confirmPlaceHit = async (hit: PlaceSearchHit, which: 'from' | 'to') => {
+    const params = new URLSearchParams({ city: hit.city, state: hit.stateCode });
+    const res = await fetch(`/api/place-resolve?${params}`, {
+      headers: { Accept: 'application/json' },
+    });
+    if (!res.ok) return;
+    const data = (await res.json()) as ConfirmedPlace & { label: string };
+    const place: ConfirmedPlace = {
+      kind: 'city',
+      label: data.label,
+      city: data.city,
+      stateCode: data.stateCode,
+      stateSlug: data.stateSlug,
+      zip: data.zip,
+      moversHref: data.moversHref,
+      countySlug: data.countySlug,
+      countyName: data.countyName,
+    };
+    if (which === 'from') {
+      setFromPlace(place);
+      setFromText(place.label);
+      setFromInspect({ status: 'confirmed', place });
+    } else {
+      setToPlace(place);
+      setToText(place.label);
+      setToInspect({ status: 'confirmed', place });
+    }
   };
 
   const applyPreset = (id: MovePresetId) => {
@@ -1036,10 +1145,15 @@ export function MyMovePlanWizard({
                 label="Moving from"
                 placeholder="City or From ZIP"
                 value={fromText}
-                onChange={setFromText}
+                onChange={(value) => {
+                  setFromText(value);
+                  setFromInspect(null);
+                }}
                 confirmed={fromPlace}
                 onConfirm={setFromPlace}
                 autoFocus
+                describedBy={!fromPlace && fromText.trim() ? 'from-place-status' : undefined}
+                invalid={!fromPlace && Boolean(fromText.trim())}
               />
               <div
                 className="hidden h-14 w-12 shrink-0 items-center justify-center sm:flex sm:h-16"
@@ -1054,9 +1168,14 @@ export function MyMovePlanWizard({
                 label="Moving to"
                 placeholder="City or To ZIP (optional)"
                 value={toText}
-                onChange={setToText}
+                onChange={(value) => {
+                  setToText(value);
+                  setToInspect(null);
+                }}
                 confirmed={toPlace}
                 onConfirm={setToPlace}
+                describedBy={!toPlace && toText.trim() ? 'to-place-status' : undefined}
+                invalid={!toPlace && Boolean(toText.trim())}
               />
             </div>
 
@@ -1084,11 +1203,78 @@ export function MyMovePlanWizard({
               </p>
             )}
 
+            {!fromPlace && fromText.trim() ? (
+              <div
+                id="from-place-status"
+                role="status"
+                aria-live="polite"
+                className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2.5 text-sm text-amber-950"
+              >
+                <p>
+                  Moving from still needs a city and state.
+                  {fromInspect?.status === 'ambiguous'
+                    ? ` “${fromText.trim()}” matches more than one place. Pick the city and state.`
+                    : fromInspect?.status === 'unmatched'
+                      ? ` “${fromText.trim()}” could not be matched. Add the state, or enter a ZIP.`
+                      : ' Confirm City, State, or enter a ZIP.'}
+                </p>
+                {fromInspect?.status === 'ambiguous' ? (
+                  <ul className="mt-2 flex flex-col gap-1.5">
+                    {fromInspect.matches.map((hit) => (
+                      <li key={`${hit.city}-${hit.stateCode}`}>
+                        <button
+                          type="button"
+                          className="w-full rounded-lg border border-amber-300 bg-white px-3 py-2 text-left text-sm font-medium hover:border-sky-400"
+                          onClick={() => void confirmPlaceHit(hit, 'from')}
+                        >
+                          {hit.label}
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+              </div>
+            ) : null}
+
+            {!toPlace && toText.trim() ? (
+              <div
+                id="to-place-status"
+                role="status"
+                aria-live="polite"
+                className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2.5 text-sm text-amber-950"
+              >
+                <p>
+                  Moving to still needs a city and state.
+                  {toInspect?.status === 'ambiguous'
+                    ? ` “${toText.trim()}” matches more than one place. Pick the city and state.`
+                    : toInspect?.status === 'unmatched'
+                      ? ` “${toText.trim()}” could not be matched. Add the state, or enter a ZIP.`
+                      : ' Confirm City, State, or enter a ZIP. Destination is optional.'}
+                </p>
+                {toInspect?.status === 'ambiguous' ? (
+                  <ul className="mt-2 flex flex-col gap-1.5">
+                    {toInspect.matches.map((hit) => (
+                      <li key={`${hit.city}-${hit.stateCode}`}>
+                        <button
+                          type="button"
+                          className="w-full rounded-lg border border-amber-300 bg-white px-3 py-2 text-left text-sm font-medium hover:border-sky-400"
+                          onClick={() => void confirmPlaceHit(hit, 'to')}
+                        >
+                          {hit.label}
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+              </div>
+            ) : null}
+
             <Button
               type="button"
               size="lg"
               disabled={!fromPlace}
               onClick={goToShortlist}
+              aria-describedby={!fromPlace ? 'continue-shortlist-reason' : undefined}
               className="h-14 w-full gap-2 rounded-2xl bg-sky-600 text-base font-semibold shadow-md hover:bg-sky-700 sm:h-16 sm:text-lg"
             >
               {routeLoading ? (
@@ -1099,6 +1285,23 @@ export function MyMovePlanWizard({
               Continue to shortlist
               <ArrowRight className="h-5 w-5" aria-hidden />
             </Button>
+            {!fromPlace ? (
+              <p id="continue-shortlist-reason" className="text-sm text-muted-foreground" role="status">
+                {continueBlockedReason({
+                  fromText,
+                  toText,
+                  fromPlace,
+                  toPlace,
+                  fromInspect,
+                  toInspect,
+                })}
+              </p>
+            ) : toText.trim() && !toPlace ? (
+              <p id="continue-shortlist-reason" className="text-sm text-muted-foreground" role="status">
+                Moving to still needs a city and state. Destination is optional, so you can continue
+                after Moving from is confirmed.
+              </p>
+            ) : null}
           </div>
         ) : null}
 
@@ -1147,12 +1350,61 @@ export function MyMovePlanWizard({
             <p className="text-xs text-muted-foreground" data-shortlist-order="not-a-ranking">
               {stateOnlyPickup
                 ? interstatePlan
-                  ? 'Pickup-state movers with interstate authority first, then national carriers, in name order. Order is not a ranking.'
+                  ? 'Carriers with confirmed FMCSA SAFER household-goods authority, pickup-state first, then national carriers, in name order. Brokers are listed separately. Order is not a ranking.'
                   : 'Pickup-state movers first, then national carriers, in name order. Order is not a ranking.'
                 : interstatePlan
-                  ? 'Closest to the pickup area first. Interstate routes list movers with interstate authority. Order is not a ranking.'
+                  ? 'Closest to the pickup area first. Interstate routes list carriers with confirmed FMCSA SAFER household-goods authority. Brokers are listed separately. Order is not a ranking.'
                   : 'Closest to the pickup area first. Order is not a ranking.'}
             </p>
+
+            {shortlist.length === 3 ? (
+              <p className="rounded-xl border border-violet-200 bg-violet-50 px-3 py-2 text-sm text-violet-950" role="status">
+                Shortlist is full. You can pick up to 3 movers. Unselect one to choose a different company.
+              </p>
+            ) : null}
+
+            {route?.unconfirmedAuthorityCount ? (
+              <p className="text-sm text-muted-foreground">
+                {route.unconfirmedAuthorityCount}{' '}
+                {route.unconfirmedAuthorityCount === 1 ? 'company is' : 'companies are'} left off
+                this list because household-goods authority is not confirmed from a reviewed FMCSA SAFER lookup.
+              </p>
+            ) : null}
+
+            {(() => {
+              const listed = new Set([...movers, ...brokerMovers].map((mover) => mover.slug));
+              const savedOffList = shortlist.filter((mover) => !listed.has(mover.slug));
+              if (!savedOffList.length) return null;
+              return (
+                <div className="space-y-2 rounded-2xl border border-amber-200 bg-amber-50/80 p-3">
+                  <p className="text-sm font-medium text-amber-950">Saved on this plan</p>
+                  <p className="text-xs text-amber-900">
+                    These saved movers stay on this plan. Household-goods authority is not confirmed for them from a reviewed FMCSA SAFER lookup.
+                  </p>
+                  {savedOffList.map((mover) => (
+                    <label
+                      key={mover.slug}
+                      className="flex cursor-pointer items-start gap-3 rounded-xl border border-amber-200 bg-white p-3"
+                    >
+                      <input
+                        type="checkbox"
+                        className="mt-1 h-4 w-4"
+                        checked
+                        onChange={() => toggleMover(mover)}
+                      />
+                      <span>
+                        <span className="block font-semibold">{mover.name}</span>
+                        <span className="block text-xs text-muted-foreground">{mover.headquarters}</span>
+                        <span className="mt-1 block text-xs text-amber-950">
+                          {mover.authorityNote ||
+                            'Saved on this plan. Household-goods authority is not confirmed from a reviewed FMCSA SAFER lookup.'}
+                        </span>
+                      </span>
+                    </label>
+                  ))}
+                </div>
+              );
+            })()}
 
             {areaState === 'loading' ? (
               <p className="text-sm text-muted-foreground">Loading movers for this route…</p>
@@ -1160,100 +1412,258 @@ export function MyMovePlanWizard({
               <p className="text-sm text-muted-foreground">
                 Your saved route is restored. Listed movers appear when the pickup area resolves.
               </p>
-            ) : areaState === 'empty' ? (
+            ) : movers.length === 0 ? (
               <p className="text-sm text-muted-foreground">
-                No area matches yet —{' '}
-                <Link href="/companies" className="font-medium text-primary hover:underline">
-                  browse the directory
-                </Link>{' '}
-                or continue and add movers later.
+                {interstatePlan
+                  ? `No confirmed household movers were found for ${fromPlace?.label || 'this pickup state'}. `
+                  : `No movers were found for ${fromPlace?.label || 'this pickup state'}. `}
+                {interstatePlan ? (
+                  <>
+                    Check{' '}
+                    <a
+                      href="https://safer.fmcsa.dot.gov/CompanySnapshot.aspx"
+                      className="font-medium text-primary hover:underline"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      FMCSA SAFER
+                    </a>
+                    {' '}or{' '}
+                    <Link href="/companies" className="font-medium text-primary hover:underline">
+                      search companies
+                    </Link>
+                    .
+                  </>
+                ) : (
+                  <>
+                    <Link href="/companies" className="font-medium text-primary hover:underline">
+                      Browse the directory
+                    </Link>{' '}
+                    or continue and add movers later.
+                  </>
+                )}
               </p>
             ) : (
-              <div className="max-h-[28rem] space-y-4 overflow-y-auto pr-0.5 sm:max-h-none">
-                {(
-                  [
-                    {
-                      tier: 'local' as const,
-                      label: `Local · ${route?.localAreaLabel || fromPlace?.label || 'your area'}`,
-                    },
-                    {
-                      tier: 'state' as const,
-                      label: `Statewide · ${fromPlace?.stateCode || 'your state'}`,
-                    },
-                    { tier: 'national' as const, label: 'National carriers' },
-                  ] as const
-                ).map((group) => {
-                  const groupMovers = movers
-                    .filter((m) => (m.coverageTier ?? 'national') === group.tier)
-                    .slice(0, 10);
-                  if (!groupMovers.length) return null;
-                  return (
-                    <div key={group.tier}>
-                      <div className="mb-2 flex items-center gap-2">
-                        <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-                          {group.label}
-                        </span>
-                        <span className="h-px flex-1 bg-border" aria-hidden />
-                      </div>
-                      <div className="grid gap-2 sm:grid-cols-2">
-                        {groupMovers.map((m) => {
-                          const selected = shortlist.some((s) => s.slug === m.slug);
-                          return (
-                            <button
-                              key={m.slug}
-                              type="button"
-                              data-shortlist-mover={m.slug}
-                              data-coverage-tier={m.coverageTier ?? 'national'}
-                              onClick={() => toggleMover(m)}
-                              className={cn(
-                                'rounded-2xl border p-3 text-left transition-all',
-                                selected
-                                  ? 'border-violet-500 bg-violet-50 shadow-sm ring-1 ring-violet-200'
-                                  : 'border-border bg-card hover:border-violet-300'
-                              )}
+              <div className="space-y-4">
+                {interstatePlan && movers.length > 0 && movers.length < 3 ? (
+                  <p className="text-sm text-muted-foreground">
+                    Only {movers.length} confirmed household {movers.length === 1 ? 'mover' : 'movers'}{' '}
+                    {movers.length === 1 ? 'is' : 'are'} listed for this route. Check{' '}
+                    <a
+                      href="https://safer.fmcsa.dot.gov/CompanySnapshot.aspx"
+                      className="font-medium text-primary hover:underline"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      FMCSA SAFER
+                    </a>
+                    {' '}or{' '}
+                    <Link href="/companies" className="font-medium text-primary hover:underline">
+                      search companies
+                    </Link>
+                    .
+                  </p>
+                ) : null}
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p className="text-sm text-muted-foreground" aria-live="polite">
+                    Carriers {pageLabel(carrierPage, movers.length)}
+                  </p>
+                  <div className="flex gap-2">
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() => setCarrierPage((page) => Math.max(0, page - 1))}
+                      disabled={carrierPage <= 0}
+                      aria-label="Previous carriers"
+                    >
+                      <ChevronLeft className="h-4 w-4" />
+                      Previous
+                    </Button>
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() =>
+                        setCarrierPage((page) =>
+                          Math.min(Math.ceil(movers.length / SHORTLIST_PAGE_SIZE) - 1, page + 1)
+                        )
+                      }
+                      disabled={(carrierPage + 1) * SHORTLIST_PAGE_SIZE >= movers.length}
+                      aria-label="Next carriers"
+                    >
+                      Next
+                      <ChevronRight className="h-4 w-4" />
+                    </Button>
+                  </div>
+                </div>
+                <div className="grid gap-2 sm:grid-cols-2">
+                  {pageSlice(movers, carrierPage).map((m) => {
+                    const selected = shortlist.some((s) => s.slug === m.slug);
+                    const checkboxId = `shortlist-${m.slug}`;
+                    return (
+                      <div
+                        key={m.slug}
+                        data-shortlist-mover={m.slug}
+                        data-coverage-tier={m.coverageTier ?? 'national'}
+                        className={cn(
+                          'rounded-2xl border p-3 text-left transition-all',
+                          selected
+                            ? 'border-violet-500 bg-violet-50 shadow-sm ring-1 ring-violet-200'
+                            : 'border-border bg-card hover:border-violet-300'
+                        )}
+                      >
+                        <label htmlFor={checkboxId} className="flex cursor-pointer">
+                          <input
+                            id={checkboxId}
+                            type="checkbox"
+                            className="mt-1 h-4 w-4 shrink-0"
+                            checked={selected}
+                            onChange={() => toggleMover(m)}
+                          />
+                          <span className="ml-3 min-w-0 flex-1">
+                            <span className="block font-semibold tracking-tight leading-snug">
+                              {m.name}
+                            </span>
+                            <Badge
+                              variant="outline"
+                              className="mt-1 border-violet-200 bg-background px-1.5 py-0 text-[10px] font-medium capitalize text-violet-800"
                             >
-                              <div className="flex items-start justify-between gap-2">
-                                <div className="min-w-0">
-                                  <div className="font-semibold tracking-tight leading-snug">
-                                    {m.name}
-                                  </div>
-                                  <Badge
-                                    variant="outline"
-                                    className="mt-1 border-violet-200 bg-background px-1.5 py-0 text-[10px] font-medium capitalize text-violet-800"
-                                  >
-                                    {group.tier}
-                                  </Badge>
-                                </div>
-                                <span
-                                  className={cn(
-                                    'flex h-5 w-5 shrink-0 items-center justify-center rounded-full border text-[10px]',
-                                    selected
-                                      ? 'border-violet-600 bg-violet-600 text-white'
-                                      : 'border-muted-foreground/30'
-                                  )}
-                                >
-                                  {selected ? <Check className="h-3 w-3" /> : null}
-                                </span>
-                              </div>
-                              <div className="mt-1 text-xs text-muted-foreground">
-                                {m.headquarters}
-                              </div>
-                              <div className="mt-2 flex items-center gap-2">
+                              {m.authorityNote?.includes('broker authority')
+                                ? 'Carrier / Broker'
+                                : m.entityType || m.coverageTier || 'Carrier'}
+                            </Badge>
+                            <span className="mt-1 block text-xs text-muted-foreground">
+                              {m.headquarters}
+                            </span>
+                            {m.authorityNote ? (
+                              <span className="mt-1 block text-xs text-muted-foreground">
+                                {m.authorityNote}
+                              </span>
+                            ) : null}
+                            <span className="mt-2 flex items-center gap-2">
+                              {hasReportedRating(m) ? (
                                 <StarRating rating={m.overallRating} size="sm" />
+                              ) : (
+                                <span className="text-xs text-muted-foreground">Not reported</span>
+                              )}
+                              {hasReportedRating(m) ? (
                                 <span className="text-xs text-muted-foreground">
-                                  <EditorialReviewVolume count={m.reviewCount} />
+                                  <EditorialReviewVolume count={m.reviewCount} linkToMethodology={false} />
                                 </span>
-                              </div>
-
-                            </button>
-                          );
-                        })}
+                              ) : null}
+                            </span>
+                          </span>
+                        </label>
+                        {m.saferUrl ? (
+                          <a
+                            href={m.saferUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="mt-2 inline-block text-xs font-medium text-primary hover:underline"
+                          >
+                            FMCSA SAFER
+                          </a>
+                        ) : null}
                       </div>
-                    </div>
-                  );
-                })}
+                    );
+                  })}
+                </div>
               </div>
             )}
+
+            {brokerMovers.length > 0 ? (
+              <div className="space-y-3 rounded-2xl border border-slate-200 bg-slate-50/80 p-3">
+                <div>
+                  <p className="text-sm font-semibold text-slate-900">Brokers</p>
+                  <p className="text-xs text-muted-foreground">
+                    These companies are brokers, not household-goods carriers. They are listed separately.
+                  </p>
+                </div>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p className="text-sm text-muted-foreground" aria-live="polite">
+                    Brokers {pageLabel(brokerPage, brokerMovers.length)}
+                  </p>
+                  <div className="flex gap-2">
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() => setBrokerPage((page) => Math.max(0, page - 1))}
+                      disabled={brokerPage <= 0}
+                      aria-label="Previous brokers"
+                    >
+                      Previous
+                    </Button>
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() =>
+                        setBrokerPage((page) =>
+                          Math.min(Math.ceil(brokerMovers.length / SHORTLIST_PAGE_SIZE) - 1, page + 1)
+                        )
+                      }
+                      disabled={(brokerPage + 1) * SHORTLIST_PAGE_SIZE >= brokerMovers.length}
+                      aria-label="Next brokers"
+                    >
+                      Next
+                    </Button>
+                  </div>
+                </div>
+                <div className="grid gap-2 sm:grid-cols-2">
+                  {pageSlice(brokerMovers, brokerPage).map((m) => {
+                    const selected = shortlist.some((s) => s.slug === m.slug);
+                    const checkboxId = `shortlist-broker-${m.slug}`;
+                    return (
+                      <div
+                        key={m.slug}
+                        data-shortlist-broker={m.slug}
+                        className={cn(
+                          'rounded-2xl border p-3 text-left',
+                          selected
+                            ? 'border-violet-500 bg-violet-50 shadow-sm ring-1 ring-violet-200'
+                            : 'border-border bg-card'
+                        )}
+                      >
+                        <label htmlFor={checkboxId} className="flex cursor-pointer">
+                          <input
+                            id={checkboxId}
+                            type="checkbox"
+                            className="mt-1 h-4 w-4 shrink-0"
+                            checked={selected}
+                            onChange={() => toggleMover(m)}
+                          />
+                          <span className="ml-3 min-w-0 flex-1">
+                            <span className="block font-semibold">{m.name}</span>
+                            <Badge variant="outline" className="mt-1 text-[10px]">
+                              Broker
+                            </Badge>
+                            <span className="mt-1 block text-xs text-muted-foreground">{m.headquarters}</span>
+                            {m.authorityNote ? (
+                              <span className="mt-1 block text-xs text-muted-foreground">{m.authorityNote}</span>
+                            ) : null}
+                            <span className="mt-2 block text-xs text-muted-foreground">
+                              {hasReportedRating(m) ? `${m.overallRating.toFixed(1)}` : 'Not reported'}
+                            </span>
+                          </span>
+                        </label>
+                        {m.saferUrl ? (
+                          <a
+                            href={m.saferUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="mt-2 inline-block text-xs font-medium text-primary hover:underline"
+                          >
+                            FMCSA SAFER
+                          </a>
+                        ) : null}
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            ) : null}
 
             <div className="flex flex-col gap-2 sm:flex-row sm:justify-between">
               <Button type="button" variant="ghost" onClick={() => setStep('route')} className="gap-1">
@@ -1518,20 +1928,30 @@ export function MyMovePlanWizard({
             </button>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-            {movers.slice(0, 4).map((m) => (
+            {movers
+              .filter((m) => m.shortlistRole !== 'broker')
+              .slice(0, 4)
+              .map((m) => (
               <Link
                 key={m.slug}
                 href={profileHref(m.slug)}
                 onClick={() => persistPlanAndReturnPath()}
+                data-preview-mover={m.slug}
                 className="group rounded-2xl border bg-card p-4 shadow-sm transition-all hover:border-primary/40 hover:shadow-md"
               >
                 <div className="mb-1 font-semibold group-hover:text-primary">{m.name}</div>
                 <div className="text-xs text-muted-foreground">{m.headquarters}</div>
                 <div className="mt-2 flex items-center gap-2">
-                  <StarRating rating={m.overallRating} size="sm" />
-                  <span className="text-xs text-muted-foreground">
-                    <EditorialReviewVolume count={m.reviewCount} />
-                  </span>
+                  {hasReportedRating(m) ? (
+                    <>
+                      <StarRating rating={m.overallRating} size="sm" />
+                      <span className="text-xs text-muted-foreground">
+                        <EditorialReviewVolume count={m.reviewCount} />
+                      </span>
+                    </>
+                  ) : (
+                    <span className="text-xs text-muted-foreground">Not reported</span>
+                  )}
                 </div>
               </Link>
             ))}

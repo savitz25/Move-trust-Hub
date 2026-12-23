@@ -13,6 +13,12 @@ import {
   type CountyMatchMethod,
 } from '@/lib/home/resolve-local-movers-href';
 import type { MoverCoverageTier } from '@/lib/home/rank-movers-for-route';
+import {
+  classifyShortlistAuthority,
+  interstateSaferEvidence,
+  interstateSaferNote,
+} from '@/lib/home/shortlist-authority';
+import { buildFmcsaSaferUrl } from '@/lib/trust/license-verification';
 import type { Company } from '@/types';
 
 export type { CountyMatchMethod };
@@ -35,6 +41,10 @@ export type HomeRouteMover = {
   services: string[];
   /** local (county) → state → national for shortlist ranking UI */
   coverageTier?: MoverCoverageTier;
+  entityType?: string | null;
+  authorityNote?: string;
+  shortlistRole?: 'carrier' | 'broker' | 'saved';
+  saferUrl?: string | null;
 };
 
 export type HomeRouteResult = {
@@ -45,14 +55,21 @@ export type HomeRouteResult = {
   calculatorHref: string;
   localAreaLabel: string;
   topMovers: HomeRouteMover[];
+  /** Active interstate brokers, kept separate from carriers. */
+  brokerMovers?: HomeRouteMover[];
+  /** Pickup companies whose authority could not be confirmed from stored evidence. */
+  unconfirmedAuthorityCount?: number;
   /** How the county page was chosen (analytics / debugging). */
   countyMatchMethod?: CountyMatchMethod;
 };
 
 export function toHomeRouteMover(
   company: Company,
-  coverageTier?: MoverCoverageTier
+  coverageTier?: MoverCoverageTier,
+  interstate = false
 ): HomeRouteMover {
+  const safer = interstate ? interstateSaferEvidence(company) : null;
+  const saferNote = interstate ? interstateSaferNote(company) : null;
   return {
     slug: company.slug,
     name: company.name,
@@ -66,6 +83,10 @@ export function toHomeRouteMover(
     shortDescription: company.shortDescription,
     services: (company.services || []).slice(0, 2),
     coverageTier,
+    entityType: company.entityType ?? null,
+    authorityNote: saferNote ?? classifyShortlistAuthority(company).note,
+    shortlistRole: safer?.category === 'hhg-broker' ? 'broker' : 'carrier',
+    saferUrl: safer ? safer.url || buildFmcsaSaferUrl(company.usdotNumber) : null,
   };
 }
 
@@ -79,13 +100,21 @@ export async function buildStateRouteResult(
   to: UsZipPlace | null
 ): Promise<HomeRouteResult> {
   const all = prepareCompaniesForDirectoryClient(await getUnifiedDirectoryCompanies());
-  const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
+  const { rankMoversForPickup, countUnconfirmedPickupAuthority } = await import(
+    '@/lib/home/rank-movers-for-route'
+  );
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
   const ranked = rankMoversForPickup(all, from, null, {
-    limit: 10,
     interstate,
     order: 'name',
   });
+  const brokers = interstate
+    ? rankMoversForPickup(all, from, null, {
+        interstate,
+        order: 'name',
+        role: 'broker',
+      })
+    : [];
 
   return {
     from,
@@ -94,7 +123,9 @@ export async function buildStateRouteResult(
     directoryHref: `/companies?search=${encodeURIComponent(from.stateName)}`,
     calculatorHref: '/moving-calculator',
     localAreaLabel: from.stateName,
-    topMovers: ranked.map((c) => toHomeRouteMover(c, c.coverageTier)),
+    topMovers: ranked.map((c) => toHomeRouteMover(c, c.coverageTier, interstate)),
+    brokerMovers: brokers.map((c) => toHomeRouteMover(c, c.coverageTier, interstate)),
+    unconfirmedAuthorityCount: countUnconfirmedPickupAuthority(all, from, interstate),
   };
 }
 
@@ -147,16 +178,25 @@ export async function buildHomeRouteResult(
     }
   }
 
-  const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
+  const { rankMoversForPickup, countUnconfirmedPickupAuthority } = await import(
+    '@/lib/home/rank-movers-for-route'
+  );
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
   const ranked = rankMoversForPickup(all, from, local.county, {
-    limit: 10,
     localSlugs,
     interstate,
     order: 'proximity',
   });
+  const brokers = interstate
+    ? rankMoversForPickup(all, from, local.county, {
+        localSlugs,
+        interstate,
+        order: 'proximity',
+        role: 'broker',
+      })
+    : [];
 
-  const topMovers = ranked.map((c) => toHomeRouteMover(c, c.coverageTier));
+  const topMovers = ranked.map((c) => toHomeRouteMover(c, c.coverageTier, interstate));
 
   return {
     from,
@@ -166,6 +206,8 @@ export async function buildHomeRouteResult(
     calculatorHref,
     localAreaLabel: local.label,
     topMovers,
+    brokerMovers: brokers.map((c) => toHomeRouteMover(c, c.coverageTier, interstate)),
+    unconfirmedAuthorityCount: countUnconfirmedPickupAuthority(all, from, interstate),
     countyMatchMethod: local.method,
   };
 }
