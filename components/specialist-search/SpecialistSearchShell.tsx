@@ -7,7 +7,7 @@ import { captureSearchSubmitted } from '@/components/analytics/posthog-beacons';
 export const MOVE_SEARCH_EXAMPLES = [
   'current interstate movers headquartered in Florida',
   'moving brokers in Florida',
-  'USDOT 3244649',
+  'who is the carrier on this estimate',
   'Florida intrastate movers',
   'carrier vs broker',
 ];

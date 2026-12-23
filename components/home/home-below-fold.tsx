@@ -138,7 +138,7 @@ export function HomeBelowFold() {
                   Mover directory
                 </h3>
                 <p className="text-sm text-muted-foreground">
-                  Filter FMCSA-licensed carriers by reputation, price, services, and complaints.
+                  Read published profiles. Order is not a ranking.
                 </p>
               </Card>
             </Link>

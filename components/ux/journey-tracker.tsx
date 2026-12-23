@@ -41,7 +41,7 @@ export function JourneyTracker({ hub }: { hub: HubId }) {
   const progress = useMemo(() => journeyProgressPercent(milestones), [milestones]);
 
   // Keep verification tool free of progress chrome.
-  if (hub !== 'move' || milestones.length === 0 || pathname === '/verify-dot') return null;
+  if (hub !== 'move' || milestones.length === 0 || pathname === '/verify-dot' || pathname === '/') return null;
 
   return (
     <div

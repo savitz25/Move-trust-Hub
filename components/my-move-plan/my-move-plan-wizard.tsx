@@ -368,6 +368,7 @@ export function MyMovePlanWizard({
   const interstatePlan = Boolean(
     fromPlace && toPlace && fromPlace.stateCode !== toPlace.stateCode
   );
+  const stateOnlyPickup = Boolean(fromPlace && !String(fromPlace.city || '').trim());
   const readiness = computeMoveReadiness(planSnapshot);
   const activePhase = stepToPhase(step);
   const barPct = phaseProgress(step);
@@ -1010,8 +1011,7 @@ export function MyMovePlanWizard({
                 Where are you moving?
               </h2>
               <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-                Start with your pickup city or ZIP. Destination is optional — we&apos;ll match
-                trusted movers near origin and estimate distance for your report.
+                Start with your pickup city or ZIP. Destination is optional. Move Trust Hub does not match or email movers.
               </p>
             </div>
 
@@ -1129,10 +1129,14 @@ export function MyMovePlanWizard({
               </p>
             </div>
 
-            <p className="text-xs text-muted-foreground">
-              {interstatePlan
-                ? 'Up to 10 movers for this interstate route — pickup-state carriers with interstate authority, then national interstate carriers, in name order. Not a quality ranking.'
-                : 'Up to 10 movers for your pickup area — local first, then statewide, then national, in name order. Not a quality ranking.'}
+            <p className="text-xs text-muted-foreground" data-shortlist-order="not-a-ranking">
+              {stateOnlyPickup
+                ? interstatePlan
+                  ? 'Pickup-state movers with interstate authority first, then national carriers, in name order. Order is not a ranking.'
+                  : 'Pickup-state movers first, then national carriers, in name order. Order is not a ranking.'
+                : interstatePlan
+                  ? 'Closest to the pickup area first. Interstate routes list movers with interstate authority. Order is not a ranking.'
+                  : 'Closest to the pickup area first. Order is not a ranking.'}
             </p>
 
             {areaState === 'loading' ? (

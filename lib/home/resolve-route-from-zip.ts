@@ -81,7 +81,11 @@ export async function buildStateRouteResult(
   const all = prepareCompaniesForDirectoryClient(await getUnifiedDirectoryCompanies());
   const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
-  const ranked = rankMoversForPickup(all, from, null, { limit: 10, interstate });
+  const ranked = rankMoversForPickup(all, from, null, {
+    limit: 10,
+    interstate,
+    order: 'name',
+  });
 
   return {
     from,
@@ -149,6 +153,7 @@ export async function buildHomeRouteResult(
     limit: 10,
     localSlugs,
     interstate,
+    order: 'proximity',
   });
 
   const topMovers = ranked.map((c) => toHomeRouteMover(c, c.coverageTier));

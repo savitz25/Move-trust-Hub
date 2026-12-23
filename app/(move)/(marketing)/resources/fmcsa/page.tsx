@@ -88,7 +88,7 @@ export default function FmcsaPage() {
 
       <h3>Key Metrics to Understand</h3>
       <ul>
-        <li><strong>Complaints per 1,000 shipments</strong>: This is the most useful number. Lower is better.</li>
+        <li><strong>Complaint count next to shipment volume</strong>: Shown only when both records exist. This is not a score.</li>
         <li><strong>Types of complaints</strong>: Look for patterns — repeated “lost items,” “damage,” or “price increases on delivery day.”</li>
         <li><strong>Trend over time</strong>: Is the company improving or getting worse?</li>
       </ul>
