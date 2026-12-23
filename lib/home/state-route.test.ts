@@ -68,3 +68,41 @@ test('an interstate state-only shortlist is non-empty and keeps interstate autho
   const inState = rankMoversForPickup(movers, nj, null, { limit: 10, interstate: false });
   assert.deepEqual(inState.map((m) => m.slug), ['nj-local', 'nj-interstate', 'national']);
 });
+
+test('a state-only shortlist stays in name order and omits non-movers', () => {
+  const nj = statePlaceForRoute('NJ')!;
+  const movers = [
+    company({
+      id: 'b',
+      slug: 'b-movers',
+      name: 'B Jersey Movers',
+      headquarters: 'Newark, NJ',
+      usdotNumber: '222',
+    }),
+    company({
+      id: 'one',
+      slug: 'one-movers',
+      name: '1 St Moving CORP',
+      headquarters: 'Howell, NJ',
+      usdotNumber: '111',
+    }),
+    company({
+      id: 'cafe',
+      slug: 'nj-cafe',
+      name: '1 Newark Cafe',
+      headquarters: 'Newark, NJ',
+      usdotNumber: '999',
+    }),
+    company({
+      id: 'national',
+      slug: 'national',
+      name: 'A National Van Lines',
+      headquarters: 'Dallas, TX',
+      coverage: 'All 50 States',
+      usdotNumber: '333',
+    }),
+  ];
+  const ranked = rankMoversForPickup(movers, nj, null, { limit: 10, interstate: true, order: 'name' });
+  assert.deepEqual(ranked.map((mover) => mover.slug), ['one-movers', 'b-movers', 'national']);
+  assert.deepEqual(ranked.map((mover) => mover.coverageTier), ['state', 'state', 'national']);
+});
