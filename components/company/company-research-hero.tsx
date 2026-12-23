@@ -1,3 +1,4 @@
+import { BeforeYouBook } from '@/components/company/before-you-book';
 import { AssociationDisclosure } from './association-disclosure';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -67,6 +68,8 @@ export function CompanyResearchHero({
       <p className="mt-3 text-sm leading-relaxed text-[#1E293B]">
         MoveTrustHub is not recommending this mover. This page organizes public evidence. You decide.
       </p>
+
+      <BeforeYouBook company={company} />
 
       <AssociationDisclosure integrity={company.identifierIntegrity} />
       {duplicateNameCount > 1 ? (
