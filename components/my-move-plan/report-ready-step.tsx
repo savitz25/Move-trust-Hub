@@ -27,6 +27,7 @@ import type { PlanInventoryItem } from '@/lib/my-move-plan/types';
 import { NetworkHandoff } from '@/components/network/network-handoff';
 import { BeforeYouReachOut } from '@/components/research/before-you-reach-out';
 import { BOOK_STEP_SENTENCE } from '@/lib/my-move-plan/book-copy';
+import { storeCompanyReturnPath } from '@/lib/directory/profile-back-link';
 
 type TruckRec = {
   truck: string;
@@ -56,6 +57,7 @@ type Props = {
   reportEmailed?: boolean;
   emailedTo?: string | null;
   profileHref: (slug: string) => string;
+  profileReturnPath?: string;
   onEmailMeReport: () => void;
   onEmailMover: (mover: HomeRouteMover) => void;
   onCopyTemplate: (mover: HomeRouteMover) => void;
@@ -88,6 +90,7 @@ export function ReportReadyStep({
   reportEmailed = false,
   emailedTo = null,
   profileHref,
+  profileReturnPath,
   onEmailMeReport,
   onEmailMover,
   onCopyTemplate,
@@ -219,6 +222,7 @@ export function ReportReadyStep({
                     onClick={() => {
                       try {
                         onPersistPlan();
+                        storeCompanyReturnPath(profileReturnPath);
                       } catch {
                         // non-fatal
                       }
@@ -616,6 +620,7 @@ export function ReportReadyStep({
                           onClick={() => {
                             try {
                               onPersistPlan();
+                              storeCompanyReturnPath(profileReturnPath);
                             } catch {
                               // non-fatal
                             }
