@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Building2, MapPin } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
+import { companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
 import type { Company } from '@/types';
 
@@ -10,13 +11,14 @@ import type { Company } from '@/types';
  * Does not invent missing regulatory fields.
  */
 export function CompanyProfileIdentity({
-  company,
+  company: source,
   presentation = 'default',
 }: {
   company: Company;
   presentation?: 'default' | 'florida-state-wave';
 }) {
   const stateOnly = presentation === 'florida-state-wave';
+  const company = stateOnly ? source : companyForRoleDisplay(source);
   const hq = parseHeadquarters(company.headquarters);
   const legal =
     company.fmcsaLegalName?.trim() &&

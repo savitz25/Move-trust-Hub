@@ -25,6 +25,7 @@ import { evaluateQuoteCheck } from '@/lib/move-quote-check/rules';
 import {
   applyPasteSuggestions,
   parseEstimatePasteText,
+  resolveAnswersForAnalysis,
   type PasteSuggestion,
 } from '@/lib/move-quote-check/paste-parse';
 import { saveQuoteCheckSummary } from '@/lib/move-quote-check/local-report-store';
@@ -209,10 +210,19 @@ export function MoveQuoteCheckClient() {
   }
 
   async function goReport() {
+    const resolved =
+      step === 'paste' ? resolveAnswersForAnalysis(answers, pasteText) : null;
+    const working = resolved?.answers ?? answers;
+    if (resolved?.consumedPaste) {
+      trackQuoteCheckPasteUsed();
+      setAnswers(working);
+      setPasteNotices(resolved.notices);
+      setFieldSources((prev) => ({ ...prev, ...resolved.sources }));
+    }
     // Refresh inventory at report time (user may have updated calculator)
     const inv = loadUserInventoryTotals();
     setUserInventory(inv);
-    const r = evaluateQuoteCheck(answers, {
+    const r = evaluateQuoteCheck(working, {
       userInventory: inv,
       useUserInventory: useUserInventory && Boolean(inv),
     });
@@ -223,7 +233,7 @@ export function MoveQuoteCheckClient() {
       high_count: r.highCount,
       review_count: r.reviewCount,
       has_usdot: Boolean(r.verifyDotHref),
-      estimate_type: answers.estimateType,
+      estimate_type: working.estimateType,
     });
     if (r.inventoryComparison) {
       trackQuoteCheckInventoryCompareShown({
@@ -238,8 +248,8 @@ export function MoveQuoteCheckClient() {
     setDirectoryMatch(null);
     try {
       const match = await matchQuoteCheckDirectory({
-        usdot: answers.usdot,
-        companyName: answers.companyName,
+        usdot: working.usdot,
+        companyName: working.companyName,
       });
       setDirectoryMatch(match);
     } catch {
@@ -401,7 +411,7 @@ export function MoveQuoteCheckClient() {
       {step === 'paste' ? (
         <Section
           title="Upload or paste estimate"
-          help="Upload a PDF or paste the estimate to analyze terms immediately and see findings, checklist, and questions. The questionnaire is optional if you want to refine answers. Extraction is not a legal review — you confirm every answer."
+          help="Paste the estimate or upload a PDF, then choose Analyze this estimate. That button reads the pasted text. A separate scan is optional. This is a document check, not a price score, not a scam verdict, and not legal advice."
         >
           <EstimateUploadAssist
             onExtracted={onUploadExtracted}
@@ -438,9 +448,6 @@ export function MoveQuoteCheckClient() {
             </ul>
           ) : null}
           <div className="flex flex-wrap gap-3">
-            <Button type="button" onClick={applyPaste} disabled={pasteText.trim().length < 20}>
-              Scan pasted text
-            </Button>
             <Button
               type="button"
               onClick={() => void goReport()}
@@ -448,6 +455,14 @@ export function MoveQuoteCheckClient() {
             >
               Analyze this estimate
               <ArrowRight className="ml-2 h-4 w-4" aria-hidden />
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
+              onClick={applyPaste}
+              disabled={pasteText.trim().length < 20}
+            >
+              Scan pasted text
             </Button>
             <Button type="button" variant="outline" onClick={() => setStep('estimate')}>
               Refine with questionnaire
@@ -777,9 +792,9 @@ export function MoveQuoteCheckClient() {
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{report.summaryBody}</p>
             {Object.keys(fieldSources).length > 0 ? (
               <p className="mt-2 text-xs text-muted-foreground">
-                Some answers were suggested from your{' '}
-                {uploadSourceLabel ? 'upload' : 'paste'} and confirmed by you — this is not a full
-                legal review of the document.
+                Some answers were read from your{' '}
+                {uploadSourceLabel ? 'upload' : 'paste'}. This is a document check, not a full
+                legal review, not a price score, and not a scam verdict.
               </p>
             ) : null}
             <dl className="mt-4 grid gap-2 sm:grid-cols-3 text-sm">
