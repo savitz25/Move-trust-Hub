@@ -116,15 +116,51 @@ async function withFixture(run) {
       return;
     }
     if (url.pathname === '/api/home-route') {
+      const fromState = url.searchParams.get('fromState') || '';
+      const fromZip = url.searchParams.get('from') || '';
+      const label = fromZip === '07030'
+        ? 'Hoboken, NJ'
+        : fromState === 'TX'
+          ? 'Texas'
+          : fromState === 'NY'
+            ? 'New York'
+            : fromState === 'FL' || url.searchParams.get('from') === '33427'
+              ? 'Boca Raton, FL'
+              : 'New Jersey';
       res.setHeader('Content-Type', 'application/json');
       res.end(JSON.stringify({
-        localAreaLabel: 'New Jersey',
+        localAreaLabel: label,
         moversHref: '/local-movers/new-jersey',
         directoryHref: '/companies',
         calculatorHref: '/moving-calculator',
         drivingMiles: null,
         topMovers: [mover],
       }));
+      return;
+    }
+    if (url.pathname === '/api/place-search') {
+      const q = (url.searchParams.get('q') || '').toLowerCase();
+      const results = q.includes('boca')
+        ? [{ city: 'Boca Raton', stateCode: 'FL', stateSlug: 'florida', stateName: 'Florida', label: 'Boca Raton, FL', countySlug: 'palm-beach', countyName: 'Palm Beach', priority: 1, score: 1 }]
+        : q.includes('austin')
+          ? [{ city: 'Austin', stateCode: 'TX', stateSlug: 'texas', stateName: 'Texas', label: 'Austin, TX', countySlug: 'travis', countyName: 'Travis', priority: 1, score: 1 }]
+          : [];
+      res.setHeader('Content-Type', 'application/json');
+      res.end(JSON.stringify({ query: q, results, highConfidence: results.length === 1 }));
+      return;
+    }
+    if (url.pathname === '/api/place-resolve') {
+      const zip = url.searchParams.get('zip') || '';
+      const city = url.searchParams.get('city') || '';
+      const places = {
+        '07030': { city: 'Hoboken', stateCode: 'NJ', stateSlug: 'new-jersey', stateName: 'New Jersey', label: 'Hoboken, NJ', countySlug: 'hudson', countyName: 'Hudson', moversHref: '/local-movers/new-jersey/hudson', zip: '07030' },
+        '33101': { city: 'Miami', stateCode: 'FL', stateSlug: 'florida', stateName: 'Florida', label: 'Miami, FL', countySlug: 'miami-dade', countyName: 'Miami-Dade', moversHref: '/local-movers/florida/miami-dade', zip: '33101' },
+        'Boca Raton': { city: 'Boca Raton', stateCode: 'FL', stateSlug: 'florida', stateName: 'Florida', label: 'Boca Raton, FL', countySlug: 'palm-beach', countyName: 'Palm Beach', moversHref: '/local-movers/florida/palm-beach', zip: '33427' },
+        Austin: { city: 'Austin', stateCode: 'TX', stateSlug: 'texas', stateName: 'Texas', label: 'Austin, TX', countySlug: 'travis', countyName: 'Travis', moversHref: '/local-movers/texas/travis', zip: '78701' },
+      };
+      const place = places[zip] || places[city];
+      res.setHeader('Content-Type', 'application/json');
+      res.end(JSON.stringify(place || { error: 'Place not found' }));
       return;
     }
     if (url.pathname.startsWith('/companies/')) {
@@ -181,6 +217,101 @@ function readPlan(page) {
   return page.evaluate(() => JSON.parse(sessionStorage.getItem('mth-my-move-plan-v1') || 'null'));
 }
 
+const njPlace = {
+  kind: 'city',
+  label: 'New Jersey',
+  city: '',
+  stateCode: 'NJ',
+  stateSlug: 'new-jersey',
+  zip: null,
+  moversHref: '/local-movers/new-jersey',
+  countySlug: null,
+  countyName: null,
+};
+const flPlace = {
+  kind: 'city',
+  label: 'Florida',
+  city: '',
+  stateCode: 'FL',
+  stateSlug: 'florida',
+  zip: null,
+  moversHref: '/local-movers/florida',
+  countySlug: null,
+  countyName: null,
+};
+
+function frozenPlan(overrides = {}) {
+  return {
+    step: 'route',
+    fromPlace: njPlace,
+    toPlace: flPlace,
+    drivingMiles: null,
+    shortlist: [],
+    preset: null,
+    inventory: [],
+    quoteChecks: [],
+    updatedAt: '2026-12-23T12:00:00.000Z',
+    ...overrides,
+  };
+}
+
+function fullSavedPlan() {
+  return frozenPlan({
+    shortlist: [mover],
+    inventory: [{ id: 'sofa', name: 'Sofa', volume: 35, quantity: 1, room: 'Living Room' }],
+    quoteChecks: [{
+      id: 'qc-frozen',
+      savedAt: '2026-12-23T12:00:00.000Z',
+      estimateTypeLabel: 'Binding',
+      summaryHeadline: 'Deposit needs a closer look',
+      findingTitles: ['Large deposit'],
+      toolPath: '/tools/move-quote-check',
+    }],
+  });
+}
+
+async function seedSavedPlan(context, plan) {
+  const id = 'plan-frozen-nj-fl';
+  await context.addInitScript(({ plan, id }) => {
+    sessionStorage.setItem('mth-my-move-plan-v1', JSON.stringify(plan));
+    localStorage.setItem('mth-my-move-plans-library-v1', JSON.stringify([{
+      id,
+      name: 'New Jersey → Florida',
+      createdAt: plan.updatedAt,
+      updatedAt: plan.updatedAt,
+      archived: false,
+      plan,
+      readiness: 0,
+    }]));
+    localStorage.setItem('mth-my-move-plan-active-id', id);
+    window.__planEvents = 0;
+    window.addEventListener('mth-my-move-plan', () => {
+      window.__planEvents += 1;
+    });
+  }, { plan, id });
+}
+
+function planWork(plan) {
+  return {
+    from: plan?.fromPlace ?? null,
+    to: plan?.toPlace ?? null,
+    inventory: plan?.inventory ?? [],
+    shortlist: plan?.shortlist ?? [],
+    quoteChecks: plan?.quoteChecks ?? [],
+    step: plan?.step ?? null,
+  };
+}
+
+async function assertSettledPreview(page, label) {
+  await page.getByText('Preview movers near', { exact: false }).waitFor({ timeout: 10000 });
+  await page.locator('a.group[href="/companies/preview-mover-nj"]').waitFor({ timeout: 10000 });
+  const settled = await page.evaluate(() => window.__planEvents);
+  await page.waitForTimeout(2000);
+  const later = await page.evaluate(() => window.__planEvents);
+  assert.equal(later, settled, `${label} plan events grew from ${settled} to ${later}`);
+  assert.equal(settled < 20, true, `${label} load dispatched ${settled} plan events`);
+}
+
 test('Chromium: preview and report profile links stay idle, persist on click, and Back restores the plan', async () => {
   await withFixture(async ({ browser, origin }) => {
     for (const viewport of VIEWPORTS) {
@@ -233,6 +364,70 @@ test('Chromium: preview and report profile links stay idle, persist on click, an
         const restoredReport = await readPlan(page);
         assert.equal(restoredReport?.step, 'report');
         assert.equal(restoredReport?.shortlist?.[0]?.slug, mover.slug);
+        assert.equal(errors.some((text) => /Minified React error #185|#185/.test(text)), false, errors.join('\n'));
+        await context.close();
+      }
+    }
+  });
+});
+
+test('Chromium: stuck-browser recovery keeps a saved NJ to FL plan', async () => {
+  await withFixture(async ({ browser, origin }) => {
+    const seeds = [
+      { name: 'empty-route', plan: frozenPlan() },
+      { name: 'full-plan', plan: fullSavedPlan() },
+    ];
+    const opens = [
+      { name: 'no-query', path: '/my-move' },
+      { name: 'same-route-query', path: '/my-move?from=New+Jersey&to=Florida' },
+    ];
+    for (const viewport of VIEWPORTS) {
+      for (const seed of seeds) {
+        for (const open of opens) {
+          const context = await browser.newContext({ viewport });
+          await seedSavedPlan(context, seed.plan);
+          const page = await context.newPage();
+          const errors = collectErrors(page);
+          await page.goto(`${origin}${open.path}`);
+          await assertSettledPreview(page, `${viewport.name} ${seed.name} ${open.name}`);
+          const loaded = await readPlan(page);
+          assert.deepEqual(planWork(loaded), planWork(seed.plan));
+          const library = await page.evaluate(() => JSON.parse(localStorage.getItem('mth-my-move-plans-library-v1') || '[]'));
+          assert.equal(library.length, 1);
+          assert.deepEqual(planWork(library[0]?.plan), planWork(seed.plan));
+          assert.equal(await page.evaluate(() => localStorage.getItem('mth-my-move-plan-active-id')), 'plan-frozen-nj-fl');
+          assert.equal(errors.some((text) => /Minified React error #185|#185/.test(text)), false, errors.join('\n'));
+          await context.close();
+        }
+      }
+    }
+  });
+});
+
+test('Chromium: extra routes settle without a plan-event loop', async () => {
+  await withFixture(async ({ browser, origin }) => {
+    const routes = [
+      { name: 'Texas-California', query: 'from=Texas&to=California', from: 'TX', to: 'CA' },
+      { name: 'NewYork-Georgia', query: 'from=New+York&to=Georgia', from: 'NY', to: 'GA' },
+      { name: 'BocaRaton-Austin', query: 'from=Boca+Raton&to=Austin', from: 'FL', to: 'TX' },
+      { name: 'ZIP-07030-33101', query: 'from=07030&to=33101', from: 'NJ', to: 'FL' },
+    ];
+    for (const viewport of VIEWPORTS) {
+      for (const route of routes) {
+        const context = await browser.newContext({ viewport });
+        await context.addInitScript(() => {
+          window.__planEvents = 0;
+          window.addEventListener('mth-my-move-plan', () => {
+            window.__planEvents += 1;
+          });
+        });
+        const page = await context.newPage();
+        const errors = collectErrors(page);
+        await page.goto(`${origin}/my-move?${route.query}`);
+        await assertSettledPreview(page, `${viewport.name} ${route.name}`);
+        const plan = await readPlan(page);
+        assert.equal(plan?.fromPlace?.stateCode, route.from);
+        assert.equal(plan?.toPlace?.stateCode, route.to);
         assert.equal(errors.some((text) => /Minified React error #185|#185/.test(text)), false, errors.join('\n'));
         await context.close();
       }
