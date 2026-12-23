@@ -11,7 +11,7 @@ import {
   ResearchNextSteps,
   type ResearchNextLink,
 } from '@/components/research/research-next-steps';
-import { MyMovePlanWizard } from '@/components/my-move-plan/my-move-plan-wizard';
+import { ConnectedMoveWorkspace } from '@/components/my-move-plan/connected-workspace';
 
 const MY_MOVE_RESEARCH: ResearchNextLink[] = [
   {
@@ -126,11 +126,9 @@ export default async function MyMovePage({ searchParams }: PageProps) {
               : 'Your independent command center — inventories, shortlists, and comparisons stay on this device. Every tool on Move Trust Hub still works without signing in.'}
         </p>
       </header>
-      {planFrom || planTo ? (
-        <section className="mb-8" aria-label="Move plan" data-move-from={planFrom} data-move-to={planTo}>
-          <MyMovePlanWizard initialFrom={planFrom} initialTo={planTo} planReturnPath="/my-move" />
-        </section>
-      ) : null}
+      <section className="mb-8" aria-label="Move plan" data-move-from={planFrom} data-move-to={planTo}>
+        <ConnectedMoveWorkspace initialFrom={planFrom} initialTo={planTo} />
+      </section>
       <Suspense fallback={null}>
         <AuthErrorToast />
       </Suspense>

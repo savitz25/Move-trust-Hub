@@ -14,6 +14,7 @@ import { CostRangeEstimate } from '@/components/moving-calculator/cost-range-est
 import { ExportActions } from '@/components/moving-calculator/export-actions';
 import { ReturnToPlanPrimaryButton } from '@/components/moving-calculator/return-to-plan-actions';
 import { SaveInventoryButton } from '@/components/save-my-move/save-inventory-button';
+import { SaveInventoryToPlanButton } from '@/components/moving-calculator/save-inventory-to-plan';
 import {
   formatItemDisplayName,
   isSpecialHandlingItem,
@@ -307,6 +308,12 @@ export function MoveSummaryBody({
 
       {inventory.length > 0 && (
         <div className="space-y-2">
+          <SaveInventoryToPlanButton
+            inventory={inventory}
+            movePreset={movePreset}
+            size={touchFriendly ? 'lg' : 'default'}
+            className="w-full min-h-11"
+          />
           <SaveInventoryButton
             inventory={inventory}
             mode={mode}

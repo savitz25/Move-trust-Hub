@@ -117,7 +117,7 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
         const local = listLocalPlans({ includeArchived: true });
         for (const p of local) {
           if (p.cloudId) continue;
-          if (!p.plan.fromPlace && p.plan.inventory.length === 0) continue;
+          if (!p.plan.fromPlace && p.plan.inventory.length === 0 && !(p.plan.quoteChecks?.length)) continue;
           const res = await upsertCloudMovePlanAction({
             name: p.name,
             plan: p.plan,

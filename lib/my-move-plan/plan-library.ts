@@ -3,6 +3,7 @@
  * Guests: localStorage. Active wizard plan remains in sessionStorage.
  */
 
+import { normalizeQuoteChecks, planHasSavedWork } from '@/lib/my-move-plan/connect';
 import { computeMoveReadiness } from '@/lib/my-move-plan/readiness';
 import { planInventoryTotals } from '@/lib/my-move-plan/inventory';
 import { estimateWeight, getMoveRecommendation } from '@/lib/moving-calculator/estimates';
@@ -10,7 +11,7 @@ import {
   EMPTY_PLAN_STATE,
   type MyMovePlanState,
 } from '@/lib/my-move-plan/types';
-import { loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { loadMyMovePlan, notifyMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 
 export const PLAN_LIBRARY_KEY = 'mth-my-move-plans-library-v1';
 export const ACTIVE_PLAN_ID_KEY = 'mth-my-move-plan-active-id';
@@ -92,6 +93,7 @@ function readLibraryRaw(): MovePlanRecord[] {
           ...p.plan,
           shortlist: Array.isArray(p.plan.shortlist) ? p.plan.shortlist : [],
           inventory: Array.isArray(p.plan.inventory) ? p.plan.inventory : [],
+          quoteChecks: normalizeQuoteChecks(p.plan.quoteChecks),
         },
         archived: Boolean(p.archived),
         readiness: typeof p.readiness === 'number' ? p.readiness : computeMoveReadiness(p.plan),
@@ -105,6 +107,7 @@ function writeLibrary(records: MovePlanRecord[]): void {
   if (typeof window === 'undefined') return;
   try {
     localStorage.setItem(PLAN_LIBRARY_KEY, JSON.stringify(records));
+    notifyMyMovePlan();
   } catch {
     // quota
   }
@@ -154,11 +157,15 @@ export function upsertActivePlanFromState(
   const activeId = opts?.forceNew ? null : getActivePlanId();
   const existingIdx = activeId ? library.findIndex((p) => p.id === activeId) : -1;
 
+  const previous = existingIdx >= 0 ? library[existingIdx].plan : null;
   const plan: MyMovePlanState = {
     ...EMPTY_PLAN_STATE,
     ...state,
     shortlist: Array.isArray(state?.shortlist) ? state.shortlist.filter(Boolean) : [],
     inventory: Array.isArray(state?.inventory) ? state.inventory.filter(Boolean) : [],
+    quoteChecks: Array.isArray(state?.quoteChecks)
+      ? normalizeQuoteChecks(state.quoteChecks)
+      : normalizeQuoteChecks(previous?.quoteChecks),
     updatedAt: now,
   };
   const readiness = computeMoveReadiness(plan);
@@ -198,9 +205,7 @@ export function upsertActivePlanFromState(
 /** Save whatever is currently in sessionStorage into the library. */
 export function snapshotSessionPlanToLibrary(): MovePlanRecord | null {
   const session = loadMyMovePlan();
-  if (!session?.fromPlace && !(session?.inventory?.length)) return null;
-  // Need at least a route or inventory to be meaningful
-  if (!session.fromPlace && session.inventory.length === 0) return null;
+  if (!planHasSavedWork(session)) return null;
   return upsertActivePlanFromState(session);
 }
 
@@ -265,6 +270,9 @@ export function mergeCloudPlansIntoLocal(
       ...row.plan,
       shortlist: Array.isArray(row.plan?.shortlist) ? row.plan.shortlist : [],
       inventory: Array.isArray(row.plan?.inventory) ? row.plan.inventory : [],
+      quoteChecks: Array.isArray(row.plan?.quoteChecks)
+        ? normalizeQuoteChecks(row.plan.quoteChecks)
+        : normalizeQuoteChecks(existing?.plan.quoteChecks),
     };
     if (existing) {
       const idx = library.findIndex((p) => p.id === existing.id);
