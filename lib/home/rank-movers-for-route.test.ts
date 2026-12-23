@@ -44,9 +44,17 @@ function company(partial: Partial<Company> & Pick<Company, 'id' | 'slug' | 'name
     avgPricePerMove: 0,
     priceRange: '',
     coverage: 'Northeast',
-    services: [],
+    services: ['Carrier'],
     specialties: [],
     ratingBreakdown: { fiveStar: 0, fourStar: 0, threeStar: 0, twoStar: 0, oneStar: 0 },
+    entityType: 'Carrier',
+    authorityActive: true,
+    outOfService: false,
+    usdotCensusStatus: 'A',
+    commonAuthorityStatus: 'A',
+    contractAuthorityStatus: 'N',
+    brokerAuthorityStatus: 'N',
+    serviceScope: 'interstate',
     ...partial,
   } as Company;
 }

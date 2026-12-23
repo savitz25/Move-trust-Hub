@@ -2,6 +2,11 @@ import { haversineMiles } from '@/lib/destinations/hub-proximity';
 import { markets } from '@/lib/destinations/markets';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import type { LocalCounty } from '@/lib/local-movers/types';
+import {
+  classifyShortlistAuthority,
+  isActiveInterstateBroker,
+  isActiveInterstateCarrier,
+} from '@/lib/home/shortlist-authority';
 import type { Company } from '@/types';
 
 export type MoverCoverageTier = 'local' | 'state' | 'national';
@@ -77,11 +82,12 @@ export function classifyMoverCoverage(
 
 export type RankedCompany = Company & { coverageTier: MoverCoverageTier };
 
-/** Federal interstate authority signal stored on the company. Not a quality score. */
+/**
+ * Interstate shortlist authority from stored evidence.
+ * A USDOT or MC number, or serviceScope alone, is not treated as active authority.
+ */
 export function hasInterstateAuthority(company: Company): boolean {
-  if (company.serviceScope === 'intrastate') return false;
-  if (company.serviceScope === 'interstate') return true;
-  return Boolean(company.usdotNumber?.trim() || company.mcNumber?.trim());
+  return isActiveInterstateCarrier(company);
 }
 
 export function isNationalCarrier(company: Company): boolean {
@@ -175,7 +181,20 @@ export function servesPickupShortlist(
   const national = isNationalCarrier(company);
   if (!inPickup && !national) return false;
   if (!interstate) return true;
-  return hasInterstateAuthority(company);
+  return isActiveInterstateCarrier(company);
+}
+
+/** Brokers stay off the carrier list. Interstate broker authority must be stored. */
+export function servesPickupBrokerShortlist(
+  company: Company,
+  place: UsZipPlace,
+  interstate: boolean
+): boolean {
+  const inPickup = hqInState(company.headquarters || '', place);
+  const national = isNationalCarrier(company);
+  if (!inPickup && !national) return false;
+  if (!interstate) return false;
+  return isActiveInterstateBroker(company);
 }
 
 /**
@@ -184,7 +203,8 @@ export function servesPickupShortlist(
  * the pickup area first inside each group.
  * State-only routes: pickup-state movers, then national carriers, by name
  * inside each group.
- * Returns up to `limit` unique household-goods movers.
+ * Returns unique household-goods movers. Pass `limit` to cap the list;
+ * omit it to return every eligible company.
  */
 export function rankMoversForPickup(
   companies: Company[],
@@ -198,9 +218,12 @@ export function rankMoversForPickup(
     interstate?: boolean;
     /** proximity for ZIP/city. name for a state-only pickup. */
     order?: 'proximity' | 'name';
+    /** carriers (default) or brokers. Brokers are never mixed into the carrier list. */
+    role?: 'carrier' | 'broker';
   }
 ): RankedCompany[] {
-  const limit = options?.limit ?? 10;
+  const limit = options?.limit;
+  const role = options?.role ?? 'carrier';
   const localSlugs = options?.localSlugs;
   const interstate = options?.interstate === true;
   const byProximity =
@@ -211,7 +234,11 @@ export function rankMoversForPickup(
       Number.isFinite(place.lng));
 
   const ranked: RankedCompany[] = companies
-    .filter((c) => isHouseholdGoodsShortlistEntity(c) && servesPickupShortlist(c, place, interstate))
+    .filter((c) => {
+      if (!isHouseholdGoodsShortlistEntity(c)) return false;
+      if (role === 'broker') return servesPickupBrokerShortlist(c, place, interstate);
+      return servesPickupShortlist(c, place, interstate);
+    })
     .map((c) => ({
     ...c,
     coverageTier: classifyMoverCoverage(c, place, county, localSlugs),
@@ -236,9 +263,31 @@ export function rankMoversForPickup(
     if (seen.has(c.slug)) continue;
     seen.add(c.slug);
     out.push(c);
-    if (out.length >= limit) break;
+    if (limit != null && out.length >= limit) break;
   }
   return out;
+}
+
+/** Pickup-state companies whose interstate authority cannot be confirmed. */
+export function countUnconfirmedPickupAuthority(
+  companies: Company[],
+  place: UsZipPlace,
+  interstate: boolean
+): number {
+  if (!interstate) return 0;
+  const seen = new Set<string>();
+  let count = 0;
+  for (const company of companies) {
+    if (!isHouseholdGoodsShortlistEntity(company)) continue;
+    const inPickup = hqInState(company.headquarters || '', place);
+    const national = isNationalCarrier(company);
+    if (!inPickup && !national) continue;
+    if (classifyShortlistAuthority(company).kind !== 'unknown') continue;
+    if (seen.has(company.slug)) continue;
+    seen.add(company.slug);
+    count += 1;
+  }
+  return count;
 }
 
 export function tierLabel(

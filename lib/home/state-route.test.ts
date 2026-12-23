@@ -12,8 +12,11 @@ function company(partial: Partial<Company> & Pick<Company, 'id' | 'slug' | 'name
     shortDescription: '', description: '', foundedYear: 2000, website: '', usdotNumber: '', mcNumber: '',
     fmcsaSafetyRating: 'Not Rated', fmcsaComplaints: 0, fmcsaShipments: 0, bbbRating: 'NR',
     bbbAccredited: false, overallRating: 0, reviewCount: 0, reputationScore: 0, yearsInBusiness: 1,
-    avgPricePerMove: 0, priceRange: '', coverage: 'Northeast', services: [], specialties: [],
+    avgPricePerMove: 0, priceRange: '', coverage: 'Northeast', services: ['Carrier'], specialties: [],
     ratingBreakdown: { fiveStar: 0, fourStar: 0, threeStar: 0, twoStar: 0, oneStar: 0 },
+    entityType: 'Carrier', authorityActive: true, outOfService: false, usdotCensusStatus: 'A',
+    commonAuthorityStatus: 'A', contractAuthorityStatus: 'N', brokerAuthorityStatus: 'N',
+    serviceScope: 'interstate',
     ...partial,
   } as Company;
 }
@@ -56,7 +59,15 @@ test('an interstate state-only shortlist is non-empty and keeps interstate autho
   const nj = statePlaceForRoute('NJ')!;
   const movers = [
     company({ id: '1', slug: 'nj-interstate', name: 'B Jersey Interstate', headquarters: 'Newark, NJ', usdotNumber: '111' }),
-    company({ id: '2', slug: 'nj-local', name: 'A Jersey Local', headquarters: 'Trenton, NJ', serviceScope: 'intrastate' }),
+    company({
+      id: '2',
+      slug: 'nj-local',
+      name: 'A Jersey Local',
+      headquarters: 'Trenton, NJ',
+      serviceScope: 'intrastate',
+      commonAuthorityStatus: 'N',
+      authorityActive: null,
+    }),
     company({ id: '3', slug: 'national', name: 'C National Van Line', headquarters: 'Dallas, TX', coverage: 'All 50 States', usdotNumber: '333' }),
     company({ id: '4', slug: 'pa-local', name: 'D Penn Local', headquarters: 'Philadelphia, PA', usdotNumber: '444' }),
   ];

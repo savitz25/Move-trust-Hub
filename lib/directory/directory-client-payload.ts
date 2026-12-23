@@ -86,6 +86,11 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           authorityActive: c.authorityActive,
           outOfService: c.outOfService,
           usdotStatus: c.usdotStatus,
+          usdotCensusStatus: c.usdotCensusStatus ?? null,
+          commonAuthorityStatus: c.commonAuthorityStatus ?? null,
+          contractAuthorityStatus: c.contractAuthorityStatus ?? null,
+          brokerAuthorityStatus: c.brokerAuthorityStatus ?? null,
+          revocationDate: c.revocationDate ?? null,
           entityType: c.entityType ?? null,
           /** Required for Local Mover vs Carrier type badges on directory cards */
           serviceScope: c.serviceScope ?? null,

@@ -82,6 +82,14 @@ export interface Company {
   entityType?: string | null;
   /** FMCSA operating status derived from fmcsa_raw */
   usdotStatus?: 'ACTIVE' | 'OUT OF SERVICE' | 'INACTIVE' | null;
+  /** FMCSA census statusCode from fmcsa_raw (A/I). Not inferred from a USDOT number. */
+  usdotCensusStatus?: string | null;
+  /** FMCSA common authority code from fmcsa_raw (A/I/N). */
+  commonAuthorityStatus?: string | null;
+  /** FMCSA contract authority code from fmcsa_raw (A/I/N). */
+  contractAuthorityStatus?: string | null;
+  /** FMCSA broker authority code from fmcsa_raw (A/I/N). */
+  brokerAuthorityStatus?: string | null;
   /** Fleet size from FMCSA census */
   powerUnits?: number | null;
   bbbRating: 'A+' | 'A' | 'A-' | 'B+' | 'B' | 'B-' | 'C+' | 'C' | 'C-' | 'D+' | 'D' | 'D-' | 'F' | 'NR';
