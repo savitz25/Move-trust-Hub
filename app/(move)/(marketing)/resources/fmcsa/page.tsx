@@ -99,7 +99,7 @@ export default function FmcsaPage() {
 
       <h2>How We Use This Data at Move Trust Hub</h2>
       <p>
-        We show official FMCSA authority, safety rating, and complaint records next to attributed reviews, BBB status when a public listing is confirmed, and years on file. We do not publish a score or a rank.
+        We show official FMCSA authority, safety rating, and complaint records next to attributed reviews, BBB status when a public listing is confirmed, and years on file. We do not calculate a Reputation Score or a safer-choice rank.
       </p>
 
       <div className="not-prose bg-muted/50 border rounded-lg p-4 my-6 text-sm">
