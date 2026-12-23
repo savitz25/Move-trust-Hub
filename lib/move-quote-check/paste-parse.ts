@@ -104,8 +104,12 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     notices.push(`MC-${mcMatch[1]}`);
   }
 
-  // Broker language
-  if (/\bbroker\b|\barrange(?:s|d)?\s+(?:transportation|shipment)\b/i.test(text)) {
+  // Broker language — carriers that haul stay on the carrier branch below.
+  if (
+    /\bbroker\b|\bnetwork\s+of\s+carriers\b|\bwe\s+(?:will\s+|'ll\s+)?arrange\b|\barrange(?:s|d)?\s+(?:for\s+)?(?:transportation|shipment|your\s+move|the\s+move|a\s+carrier|carriers)\b/i.test(
+      text
+    )
+  ) {
     suggestions.push({
       field: 'companyRole',
       value: 'broker' satisfies CompanyRole,
@@ -170,8 +174,16 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     });
   }
 
-  // Payment methods
-  if (/\bwire\s+transfer\b|\bwiring\s+instructions\b/i.test(text)) {
+  // Payment methods. Cash, Zelle, and wire outrank a card mention on the same page.
+  if (/\bzelle\b|\bcash\s+app\b|\bvenmo\b/i.test(text)) {
+    suggestions.push({
+      field: 'paymentMethod',
+      value: 'zelle' satisfies PaymentMethod,
+      note: 'Zelle or instant-transfer language found',
+      confidence: 'medium',
+    });
+    notices.push('Zelle or instant-transfer payment language');
+  } else if (/\bwire\s+transfer\b|\bwiring\b|\bwire\b/i.test(text)) {
     suggestions.push({
       field: 'paymentMethod',
       value: 'wire' satisfies PaymentMethod,
@@ -179,21 +191,14 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
       confidence: 'medium',
     });
     notices.push('Wire payment language');
-  } else if (/\bzelle\b|\bcash\s+app\b|\bvenmo\b/i.test(text)) {
-    suggestions.push({
-      field: 'paymentMethod',
-      value: 'zelle' satisfies PaymentMethod,
-      note: 'Instant-transfer app language found',
-      confidence: 'medium',
-    });
-    notices.push('Instant-transfer payment language');
-  } else if (/\bcash\s+only\b|\bpay\s+in\s+cash\b/i.test(text)) {
+  } else if (/\bcash\b/i.test(text)) {
     suggestions.push({
       field: 'paymentMethod',
       value: 'cash' satisfies PaymentMethod,
       note: 'Cash payment language found',
       confidence: 'medium',
     });
+    notices.push('Cash payment language');
   } else if (/\bcredit\s+card\b|\bdebit\s+card\b|\bvisa\b|\bmastercard\b/i.test(text)) {
     suggestions.push({
       field: 'paymentMethod',
@@ -236,76 +241,73 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     });
   }
 
-  // Cubic feet
-  const cuFtMatch = text.match(
-    /(\d{2,5}(?:\.\d+)?)\s*(?:cu\.?\s*ft\.?|cubic\s*feet|cf\b)/i
+  const amount = String.raw`(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)`;
+  const readNumber = (match: RegExpMatchArray | null): number | null => {
+    const raw = match?.[1] ?? match?.[2];
+    if (!raw) return null;
+    const n = Number(raw.replace(/,/g, ''));
+    return Number.isFinite(n) ? n : null;
+  };
+
+  // Cubic feet — commas and a "Volume:" label both count.
+  const cuFt = readNumber(
+    text.match(
+      new RegExp(
+        `(?:estimated\\s+)?(?:volume|cubic\\s+feet|cu\\.?\\s*ft\\.?)\\s*(?:of|:)?\\s*${amount}|${amount}\\s*(?:cubic\\s+feet|cu\\.?\\s*ft\\.?|cf)\\b`,
+        'i'
+      )
+    )
   );
-  if (cuFtMatch) {
-    const n = Number(cuFtMatch[1]);
-    if (Number.isFinite(n) && n >= 50 && n <= 50_000) {
-      suggestions.push({
-        field: 'estimateCubicFeet',
-        value: String(n),
-        note: `Found ~${n} cubic feet wording`,
-        confidence: 'high',
-      });
-      notices.push(`Possible volume ${n} cu. ft.`);
-    }
+  if (cuFt != null && cuFt >= 50 && cuFt <= 50_000) {
+    suggestions.push({
+      field: 'estimateCubicFeet',
+      value: String(cuFt),
+      note: `Found ~${cuFt.toLocaleString('en-US')} cubic feet wording`,
+      confidence: 'high',
+    });
+    notices.push(`Possible volume ${cuFt.toLocaleString('en-US')} cu. ft.`);
   }
 
-  // Weight (lbs)
-  const weightMatch = text.match(
-    /(\d{3,6}(?:,\d{3})?)\s*(?:lbs?\.?|pounds)\b/i
+  // Weight (lbs) — "8,400 pounds" and "8400 lbs" both count.
+  const weight = readNumber(
+    text.match(
+      new RegExp(
+        `(?:estimated\\s+)?(?:weight|net\\s+weight)\\s*(?:of|:)?\\s*${amount}|${amount}\\s*(?:pounds|lbs?\\.?)\\b`,
+        'i'
+      )
+    )
   );
-  if (weightMatch) {
-    const n = Number(weightMatch[1].replace(/,/g, ''));
-    if (Number.isFinite(n) && n >= 200 && n <= 100_000) {
-      suggestions.push({
-        field: 'estimateWeightLbs',
-        value: String(n),
-        note: `Found ~${n.toLocaleString('en-US')} lbs wording`,
-        confidence: 'medium',
-      });
-      notices.push(`Possible weight ${n.toLocaleString('en-US')} lbs`);
-    }
+  if (weight != null && weight >= 200 && weight <= 100_000) {
+    suggestions.push({
+      field: 'estimateWeightLbs',
+      value: String(weight),
+      note: `Found ~${weight.toLocaleString('en-US')} lbs wording`,
+      confidence: 'high',
+    });
+    notices.push(`Possible weight ${weight.toLocaleString('en-US')} lbs`);
   }
 
-  // Deposit
-  const depositLine = text.match(
-    /deposit(?:\s+amount)?\s*(?:of|:)?\s*\$?\s*(\d{1,3}(?:,\d{3})*(?:\.\d{2})?|\d+)/i
-  );
-  if (depositLine) {
-    const n = Number(depositLine[1].replace(/,/g, ''));
-    if (Number.isFinite(n) && n >= 25) {
-      suggestions.push({
-        field: 'depositAmount',
-        value: String(n),
-        note: `Deposit amount near “deposit” wording: $${n.toLocaleString('en-US')}`,
-        confidence: 'medium',
-      });
-      notices.push(`Possible deposit $${n.toLocaleString('en-US')}`);
-    }
-  }
-
-  // Estimated total — prefer lines with estimate/total
+  // Estimated total first, so a percent deposit can be turned into dollars.
   const totalLine = text.match(
-    /(?:estimated?\s+total|total\s+estimated?\s+charges|estimate\s+total|grand\s+total|total\s+charges)\s*(?:of|:)?\s*\$?\s*(\d{1,3}(?:,\d{3})*(?:\.\d{2})?|\d+)/i
+    new RegExp(
+      `(?:estimated?\\s+total|total\\s+estimated?\\s+charges|estimate\\s+total|grand\\s+total|total\\s+charges)\\s*(?:of|:)?\\s*\\$?\\s*${amount}`,
+      'i'
+    )
   );
-  if (totalLine) {
-    const n = Number(totalLine[1].replace(/,/g, ''));
-    if (Number.isFinite(n) && n >= 100) {
-      suggestions.push({
-        field: 'estimatedTotal',
-        value: String(n),
-        note: `Total near estimate wording: $${n.toLocaleString('en-US')}`,
-        confidence: 'medium',
-      });
-      notices.push(`Possible estimate total $${n.toLocaleString('en-US')}`);
-    }
+  let totalAmount = readNumber(totalLine);
+  if (totalAmount != null && totalAmount >= 100) {
+    suggestions.push({
+      field: 'estimatedTotal',
+      value: String(totalAmount),
+      note: `Total near estimate wording: $${totalAmount.toLocaleString('en-US')}`,
+      confidence: 'medium',
+    });
+    notices.push(`Possible estimate total $${totalAmount.toLocaleString('en-US')}`);
   } else {
+    totalAmount = null;
     const monies = moneyCandidates(text).sort((a, b) => b - a);
-    // Heuristic: largest $ amount often the total if no labeled total
     if (monies[0] && monies[0] >= 500) {
+      totalAmount = monies[0];
       suggestions.push({
         field: 'estimatedTotal',
         value: String(monies[0]),
@@ -314,6 +316,42 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
       });
       notices.push(`Largest $ amount $${monies[0].toLocaleString('en-US')} (confirm as total)`);
     }
+  }
+
+  // Deposit dollars, or a stated percent of the total.
+  const depositLine = text.match(
+    new RegExp(
+      `deposit(?:\\s+amount)?\\s*(?:of|:)?\\s*\\$?\\s*${amount}`,
+      'i'
+    )
+  );
+  const depositPctMatch =
+    text.match(/deposit[^%\n]{0,48}(\d{1,2}(?:\.\d+)?)\s*%/i) ||
+    text.match(/(\d{1,2}(?:\.\d+)?)\s*%[^.\n]{0,32}deposit/i);
+  const depositPct = depositPctMatch ? Number(depositPctMatch[1]) : null;
+  let depositAmount = readNumber(depositLine);
+  // "Deposit 40%" captures 40 as dollars. A percent of the total is the amount.
+  if (
+    depositPct != null &&
+    depositPct > 0 &&
+    depositPct <= 100 &&
+    totalAmount != null &&
+    (depositAmount == null || depositAmount <= 100)
+  ) {
+    depositAmount = Math.round(totalAmount * depositPct) / 100;
+  }
+  if (depositAmount != null && depositAmount >= 25) {
+    const pctNote =
+      depositPct != null && depositPct > 0 && depositPct <= 100
+        ? ` (${depositPct}%)`
+        : '';
+    suggestions.push({
+      field: 'depositAmount',
+      value: String(depositAmount),
+      note: `Deposit amount near “deposit” wording: $${depositAmount.toLocaleString('en-US')}${pctNote}`,
+      confidence: 'medium',
+    });
+    notices.push(`Possible deposit $${depositAmount.toLocaleString('en-US')}`);
   }
 
   // Company name — first line-ish with Moving/Movers/Van
@@ -381,4 +419,31 @@ export function applyPasteSuggestions(
   }
 
   return { next, applied, sources };
+}
+
+/**
+ * Answers the primary Analyze action should score.
+ * Pasted text fills empty fields. A separate Scan click is not required.
+ */
+export function resolveAnswersForAnalysis(
+  answers: QuoteCheckAnswers,
+  pasteText: string
+): {
+  answers: QuoteCheckAnswers;
+  notices: string[];
+  sources: Partial<Record<keyof QuoteCheckAnswers, string>>;
+  consumedPaste: boolean;
+} {
+  const trimmed = pasteText.trim();
+  if (trimmed.length < 20) {
+    return { answers, notices: [], sources: {}, consumedPaste: false };
+  }
+  const parsed = parseEstimatePasteText(trimmed);
+  const applied = applyPasteSuggestions(answers, parsed.suggestions);
+  return {
+    answers: applied.next,
+    notices: parsed.notices,
+    sources: applied.sources,
+    consumedPaste: true,
+  };
 }
