@@ -5,10 +5,14 @@ import { useSearchParams } from 'next/navigation';
 import { Suspense } from 'react';
 import { isCalculatorFromPlan } from '@/lib/my-move-plan/calculator-bridge';
 import { ReturnToPlanPrimaryButton } from '@/components/moving-calculator/return-to-plan-actions';
+import { SaveInventoryToPlanButton } from '@/components/moving-calculator/save-inventory-to-plan';
+import { useCalculatorStore } from '@/store/calculator-store';
 
 function CalculatorPageFooterInner() {
   const searchParams = useSearchParams();
   const fromPlan = isCalculatorFromPlan(searchParams);
+  const inventory = useCalculatorStore((state) => state.inventory);
+  const movePreset = useCalculatorStore((state) => state.movePreset);
 
   if (fromPlan) {
     return (
@@ -71,10 +75,17 @@ function CalculatorPageFooterInner() {
             </Link>
           </li>
           <li>
-            <Link href="/my-move" className="text-primary font-medium hover:underline">
-              Save this inventory in My Move
-            </Link>{' '}
-            — optional workspace for shortlists and plans
+            <SaveInventoryToPlanButton
+              inventory={inventory}
+              movePreset={movePreset}
+              size="sm"
+              className="mt-1"
+            />
+            {inventory.length === 0 ? (
+              <span>Add items above, then save this inventory in My Move.</span>
+            ) : (
+              <span> Saves onto your My Move plan on this device. No account required.</span>
+            )}
           </li>
           <li>
             <Link

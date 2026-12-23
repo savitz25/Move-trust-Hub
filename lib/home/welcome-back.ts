@@ -38,11 +38,13 @@ function placeName(place: MyMovePlanState['fromPlace']): string | null {
 export function planHasSavedData(plan: MyMovePlanState | null | undefined): boolean {
   if (!plan || typeof plan !== 'object') return false;
   const shortlist = Array.isArray(plan.shortlist) ? plan.shortlist.filter(Boolean) : [];
+  const quoteChecks = Array.isArray(plan.quoteChecks) ? plan.quoteChecks.filter(Boolean) : [];
   return (
     Boolean(placeName(plan.fromPlace)) ||
     Boolean(placeName(plan.toPlace)) ||
     shortlist.length > 0 ||
-    planInventoryTotals(plan.inventory).totalVolume > 0
+    planInventoryTotals(plan.inventory).totalVolume > 0 ||
+    quoteChecks.length > 0
   );
 }
 

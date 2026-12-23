@@ -29,6 +29,7 @@ import {
   type PasteSuggestion,
 } from '@/lib/move-quote-check/paste-parse';
 import { saveQuoteCheckSummary } from '@/lib/move-quote-check/local-report-store';
+import { attachQuoteCheckToActivePlan } from '@/lib/my-move-plan/active-plan';
 import {
   loadUserInventoryTotals,
   type UserInventoryTotals,
@@ -274,7 +275,7 @@ export function MoveQuoteCheckClient() {
 
   function saveSummary() {
     if (!report) return;
-    saveQuoteCheckSummary({
+    const saved = saveQuoteCheckSummary({
       estimateType: answers.estimateType,
       estimateTypeLabel: report.estimateTypeLabel,
       summaryHeadline: report.summaryHeadline,
@@ -286,8 +287,18 @@ export function MoveQuoteCheckClient() {
       depositAmount: answers.depositAmount.trim() || undefined,
       matchedProfileSlug: directoryMatch?.slug,
     });
+    attachQuoteCheckToActivePlan({
+      id: saved.id,
+      savedAt: saved.savedAt,
+      estimateTypeLabel: saved.estimateTypeLabel,
+      summaryHeadline: saved.summaryHeadline,
+      findingTitles: saved.findingTitles,
+      usdot: saved.usdot,
+      companyName: saved.companyName,
+      toolPath: saved.toolPath,
+    });
     trackQuoteCheckSaveToMyMove();
-    setSaveMsg('Summary saved on this device (My Move guest storage). Raw estimate text was not saved.');
+    setSaveMsg('Findings saved in My Move on this device. Raw estimate text was not saved.');
   }
 
   function back() {

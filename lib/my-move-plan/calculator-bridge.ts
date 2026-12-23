@@ -4,12 +4,9 @@
 
 import type { InventoryItem } from '@/store/calculator-store';
 import type { MovePresetId } from '@/lib/moving-calculator/move-presets';
-import {
-  loadMyMovePlan,
-  saveMyMovePlan,
-} from '@/lib/my-move-plan/storage';
+import { saveActiveGuestPlan, saveInventoryOntoActivePlan } from '@/lib/my-move-plan/active-plan';
+import { loadMyMovePlan } from '@/lib/my-move-plan/storage';
 import type { PlanInventoryItem } from '@/lib/my-move-plan/types';
-import { MY_MOVE_PLAN_RETURN_PATH } from '@/lib/my-move-plan/return-path';
 
 /** Query flag: calculator was opened from the My Move Plan wizard. */
 export const FROM_PLAN_QUERY = 'fromPlan';
@@ -65,28 +62,25 @@ export function seedCalculatorFromPlan(opts: {
 }
 
 /**
- * Write calculator inventory back into the My Move Plan session and
- * land the user on Report Ready when they return home.
+ * Write calculator inventory into the active device plan.
+ * Route, shortlist, and Quote Check findings already on the plan stay.
+ * Creates a plan when the visitor has not started one.
  */
 export function pushCalculatorInventoryIntoPlan(opts: {
   inventory: InventoryItem[];
   movePreset?: MovePresetId | null;
   step?: 'inventory' | 'report';
 }): void {
-  const existing = loadMyMovePlan();
-  const nextInventory = calculatorItemsToPlan(opts.inventory);
-  saveMyMovePlan({
-    step: opts.step ?? 'report',
-    fromPlace: existing?.fromPlace ?? null,
-    toPlace: existing?.toPlace ?? null,
-    drivingMiles: existing?.drivingMiles ?? null,
-    shortlist: existing?.shortlist ?? [],
-    preset: opts.movePreset ?? existing?.preset ?? null,
-    inventory: nextInventory.length ? nextInventory : existing?.inventory ?? [],
-    updatedAt: new Date().toISOString(),
-  });
+  const saved = saveInventoryOntoActivePlan(
+    calculatorItemsToPlan(opts.inventory),
+    opts.movePreset
+  );
+  if (opts.step && saved.fromPlace && saved.step !== opts.step) {
+    saveActiveGuestPlan({ ...saved, step: opts.step });
+  }
 }
 
+/** Finished calculator work opens the My Move workspace. */
 export function returnToMyMoveReportPath(): string {
-  return MY_MOVE_PLAN_RETURN_PATH;
+  return '/my-move';
 }

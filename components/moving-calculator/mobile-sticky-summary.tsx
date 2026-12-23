@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ChevronUp, Truck } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SaveInventoryButton } from '@/components/save-my-move/save-inventory-button';
+import { SaveInventoryToPlanButton } from '@/components/moving-calculator/save-inventory-to-plan';
 import { AnimatedNumber } from '@/components/moving-calculator/animated-number';
 import { MobileBottomSheet } from '@/components/moving-calculator/mobile-bottom-sheet';
 import { MoveSummaryBody, type MoveSummaryBodyProps } from '@/components/moving-calculator/move-summary-body';
@@ -81,7 +82,7 @@ export function MobileStickySummary(props: MobileStickySummaryProps) {
         </button>
 
         {totalVolume > 0 && (
-          <div className="flex gap-2 px-4 pb-3">
+          <div className="flex flex-col gap-2 px-4 pb-3">
             {fromPlan ? (
               <ReturnToPlanPrimaryButton
                 size="lg"
@@ -90,19 +91,27 @@ export function MobileStickySummary(props: MobileStickySummaryProps) {
               />
             ) : (
               <>
-                <SaveInventoryButton
+                <SaveInventoryToPlanButton
                   inventory={inventory}
-                  mode={mode}
                   movePreset={movePreset}
-                  totalVolume={totalVolume}
-                  variant="default"
                   size="lg"
-                  label="Save for later"
-                  className="flex-1 min-h-12 text-sm font-semibold"
+                  className="min-h-12 w-full text-sm"
                 />
-                <Button size="lg" variant="outline" className="min-h-12 px-4 shrink-0" asChild>
-                  <Link href="/compare">Compare</Link>
-                </Button>
+                <div className="flex gap-2">
+                  <SaveInventoryButton
+                    inventory={inventory}
+                    mode={mode}
+                    movePreset={movePreset}
+                    totalVolume={totalVolume}
+                    variant="outline"
+                    size="lg"
+                    label="Save to account"
+                    className="flex-1 min-h-12 text-sm font-semibold"
+                  />
+                  <Button size="lg" variant="outline" className="min-h-12 px-4 shrink-0" asChild>
+                    <Link href="/compare">Compare</Link>
+                  </Button>
+                </div>
               </>
             )}
           </div>

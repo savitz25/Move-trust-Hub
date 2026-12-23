@@ -1,8 +1,16 @@
+import { normalizeQuoteChecks } from '@/lib/my-move-plan/connect';
 import {
   EMPTY_PLAN_STATE,
   MY_MOVE_PLAN_STORAGE_KEY,
   type MyMovePlanState,
 } from '@/lib/my-move-plan/types';
+
+export const MY_MOVE_PLAN_EVENT = 'mth-my-move-plan';
+
+export function notifyMyMovePlan(): void {
+  if (typeof window === 'undefined') return;
+  window.dispatchEvent(new Event(MY_MOVE_PLAN_EVENT));
+}
 
 export function loadMyMovePlan(): MyMovePlanState | null {
   if (typeof window === 'undefined') return null;
@@ -20,6 +28,7 @@ export function loadMyMovePlan(): MyMovePlanState | null {
       inventory: Array.isArray(parsed.inventory)
         ? parsed.inventory.filter((i) => i && typeof i === 'object')
         : [],
+      quoteChecks: normalizeQuoteChecks(parsed.quoteChecks),
     };
   } catch {
     return null;
@@ -31,8 +40,13 @@ export function saveMyMovePlan(state: MyMovePlanState): void {
   try {
     sessionStorage.setItem(
       MY_MOVE_PLAN_STORAGE_KEY,
-      JSON.stringify({ ...state, updatedAt: new Date().toISOString() })
+      JSON.stringify({
+        ...state,
+        quoteChecks: normalizeQuoteChecks(state.quoteChecks),
+        updatedAt: new Date().toISOString(),
+      })
     );
+    notifyMyMovePlan();
   } catch {
     // quota / private mode
   }
@@ -42,6 +56,7 @@ export function clearMyMovePlan(): void {
   if (typeof window === 'undefined') return;
   try {
     sessionStorage.removeItem(MY_MOVE_PLAN_STORAGE_KEY);
+    notifyMyMovePlan();
   } catch {
     // ignore
   }
