@@ -21,6 +21,7 @@ import {
   isLocalMover,
   type LocalMoverInput,
 } from '@/lib/companies/is-local-mover';
+import { findReviewedSaferSnapshot } from '@/lib/fmcsa/authority-display';
 import { classifyProvider } from '@/lib/provider/classification';
 import { mergeServicesWithEntityType } from '@/lib/fmcsa/derive-directory-services';
 import {
@@ -220,6 +221,25 @@ function resolveInterstateTypeBadge(input: TypeBadgeInput): CompanyTypeBadge {
  * Carrier + Broker is derived from independent capabilities, not a single stored type.
  */
 export function resolveCompanyTypeBadges(input: TypeBadgeInput): CompanyTypeBadge[] {
+  const snapshot = findReviewedSaferSnapshot(input.usdotNumber);
+  if (snapshot) {
+    const badges: CompanyTypeBadge[] = [];
+    if (snapshot.entityType === 'Carrier/Broker') badges.push(CARRIER_BROKER_BADGE);
+    else if (snapshot.entityType === 'Broker') badges.push(BROKER_BADGE);
+    else badges.push(CARRIER_BADGE);
+    const classified = classifyProvider({
+      ...input,
+      serviceScope: 'interstate',
+      entityType: snapshot.entityType,
+      services: (input.services ?? []).filter((item) => !/^local\s*mover$/i.test(String(item))),
+    });
+    for (const role of classified.roles) {
+      if (role === 'auto_carrier') badges.push(AUTO_CARRIER_BADGE);
+      if (role === 'auto_broker') badges.push(AUTO_BROKER_BADGE);
+      if (role === 'auto_carrier_broker') badges.push(AUTO_CARRIER_BROKER_BADGE);
+    }
+    return badges;
+  }
   const classified = classifyProvider(input);
   const badges: CompanyTypeBadge[] = [];
   for (const role of classified.roles) {

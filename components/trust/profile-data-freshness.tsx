@@ -11,6 +11,8 @@ type ProfileDataFreshnessProps = {
   bbbLastChecked?: string | null;
   lastUpdated?: string | null;
   googleSyncedAt?: string | null;
+  /** USDOT-specific SAFER snapshot. Falls back to the SAFER home page. */
+  saferHref?: string | null;
   className?: string;
 };
 
@@ -23,8 +25,10 @@ export function ProfileDataFreshness({
   bbbLastChecked,
   lastUpdated,
   googleSyncedAt,
+  saferHref,
   className,
 }: ProfileDataFreshnessProps) {
+  const saferLink = saferHref?.trim() || 'https://safer.fmcsa.dot.gov/';
   const regulatory = primaryRegulatoryDate({ fmcsaLastChecked, lastUpdated });
   const stamps = buildCompanyDateStamps({
     fmcsaLastChecked,
@@ -49,7 +53,7 @@ export function ProfileDataFreshness({
             <>
               <strong className="font-semibold">Regulatory data</strong> last refreshed from{' '}
               <a
-                href="https://safer.fmcsa.dot.gov/"
+                href={saferLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium underline underline-offset-2 hover:text-emerald-800"
@@ -63,12 +67,12 @@ export function ProfileDataFreshness({
               <strong className="font-semibold">FMCSA licensing data</strong> has no recorded refresh
               timestamp on this profile — verify current authority on{' '}
               <a
-                href="https://safer.fmcsa.dot.gov/"
+                href={saferLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium underline underline-offset-2 hover:text-emerald-800"
               >
-                FMCSA SAFER
+                Official FMCSA SAFER snapshot
               </a>{' '}
               before booking.
             </>

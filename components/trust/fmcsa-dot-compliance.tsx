@@ -5,6 +5,7 @@ import {
   ENTITY_TYPE_NOT_AVAILABLE,
   resolveEntityTypeLabelForProfile,
 } from '@/lib/fmcsa/entity-type-display';
+import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import {
   buildFmcsaSaferUrl,
   normalizeMc,
@@ -102,9 +103,11 @@ function hasFmcsaComplianceContext(
   );
 }
 
-export function FmcsaDotCompliance({ company, fmcsaRaw, className = '' }: Props) {
+export function FmcsaDotCompliance({ company: source, fmcsaRaw, className = '' }: Props) {
+  const auth = authorityFieldsForDisplay(source);
+  const company = companyForRoleDisplay(source);
   const usdotLabel = formatUsdot(company.usdotNumber);
-  const mcLabel = formatMc(company.mcNumber);
+  const mcLabel = auth.mcFormatted ?? formatMc(company.mcNumber);
   const hasFmcsaContext = hasFmcsaComplianceContext(company);
 
   const entityTypeDisplay = resolveEntityTypeLabelForProfile(
@@ -148,7 +151,11 @@ export function FmcsaDotCompliance({ company, fmcsaRaw, className = '' }: Props)
     { label: 'US DOT Number', value: usdotLabel, mono: true },
     { label: 'MC Number', value: mcLabel, mono: true },
     { label: 'US DOT Status', value: formatUsdotStatus(company.usdotStatus) },
-    { label: 'Authority Status', value: formatAuthorityStatus(company) },
+    {
+      label: 'Authority Status',
+      value: auth.citeSnapshot ? auth.statusText : formatAuthorityStatus(company),
+      wide: auth.citeSnapshot,
+    },
     {
       label: 'Power Units',
       value:
@@ -220,15 +227,27 @@ export function FmcsaDotCompliance({ company, fmcsaRaw, className = '' }: Props)
         {fmcsaUrl ? (
           <div className="sm:col-span-2">
             <Link
-              href={fmcsaUrl}
+              href={auth.saferUrl ?? fmcsaUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-sm text-primary hover:underline"
             >
-              Verify on FMCSA SAFER
+              Official FMCSA SAFER snapshot
               <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
           </div>
+        ) : null}
+        {auth.withheldStoredMc ? (
+          <p className="sm:col-span-2 text-sm text-muted-foreground">
+            Stored MC {auth.withheldStoredMc} does not match this SAFER snapshot and is not shown
+            as the MC number.
+          </p>
+        ) : null}
+        {auth.otherDockets.length > 0 ? (
+          <p className="sm:col-span-2 text-sm text-muted-foreground">
+            Other docket on this SAFER snapshot: {auth.otherDockets.join(', ')}. This is not an MC
+            number.
+          </p>
         ) : null}
       </div>
     </div>
