@@ -1,5 +1,14 @@
-import { ISOLATED_MOVE_BROWSER_AUTH_ORIGIN_ENV } from '@/lib/supabase/canonical-project';
-import { isIsolatedMoveBrowserAuthAdmitted } from '@/lib/supabase/config';
+import {
+  ISOLATED_MOVE_BROWSER_AUTH_ORIGIN_ENV,
+  MOVE_QA_PROJECT_REF,
+  MOVE_QA_SUPABASE_URL,
+  PROPOSED_MOVE_QA_LOOPBACK_ORIGIN,
+  extractSupabaseProjectRef,
+} from '@/lib/supabase/canonical-project';
+import {
+  deploymentEnv,
+  isIsolatedMoveBrowserAuthAdmitted,
+} from '@/lib/supabase/config';
 
 /** Default landing page after Save My Move sign-in. */
 export const DEFAULT_POST_LOGIN_PATH = '/my-move';
@@ -61,10 +70,91 @@ function isolatedAuthOriginOrThrow(): string {
   return origin;
 }
 
+function publicSupabaseRef(): string | null {
+  return extractSupabaseProjectRef(process.env.NEXT_PUBLIC_SUPABASE_URL?.trim());
+}
+
+function moveQaApprovalRequested(): boolean {
+  return process.env.NEXT_PUBLIC_MOVE_QA_AUTH_APPROVED === '1';
+}
+
+/** Explicit MOVE_QA runtime. Vercel production and any other project never qualify. */
+export function isIsolatedMoveQaAuthAdmitted(): boolean {
+  if (deploymentEnv() === 'production') return false;
+  if (!moveQaApprovalRequested()) return false;
+  return process.env.NEXT_PUBLIC_SUPABASE_URL?.trim() === MOVE_QA_SUPABASE_URL;
+}
+
+/** Loopback origin for admitted MOVE_QA. Request Host and forwarded headers are ignored. */
+export function approvedMoveQaAuthOrigin(): string | null {
+  if (!isIsolatedMoveQaAuthAdmitted()) return null;
+  const raw = process.env.NEXT_PUBLIC_MOVE_QA_AUTH_ORIGIN?.trim();
+  if (!raw) return null;
+  try {
+    const url = new URL(raw);
+    if (url.origin !== PROPOSED_MOVE_QA_LOOPBACK_ORIGIN) return null;
+    if (url.protocol !== 'http:') return null;
+    if (url.hostname !== '127.0.0.1') return null;
+    if (url.port !== '3411') return null;
+    if (url.username || url.password || url.search || url.hash) return null;
+    if (url.pathname !== '/' && url.pathname !== '') return null;
+    return url.origin;
+  } catch {
+    return null;
+  }
+}
+
+function rejectMismatchedMoveQaBinding(): void {
+  const ref = publicSupabaseRef();
+  const vercelProduction = deploymentEnv() === 'production';
+  if (vercelProduction && ref === MOVE_QA_PROJECT_REF) {
+    throw new Error(
+      'MOVE_QA callback settings are rejected when VERCEL_ENV is production.'
+    );
+  }
+  if (!vercelProduction && moveQaApprovalRequested() && ref !== MOVE_QA_PROJECT_REF) {
+    throw new Error(
+      'MOVE_QA callback approval does not match the configured project.'
+    );
+  }
+}
+
+function approvedMoveQaAuthOriginOrThrow(): string {
+  const origin = approvedMoveQaAuthOrigin();
+  if (!origin) {
+    throw new Error(
+      'MOVE_QA callback origin is missing or not the approved loopback origin. Production auth origins are not used.'
+    );
+  }
+  return origin;
+}
+
+/**
+ * Site origin for auth redirects. Production stays on www.movetrusthub.com.
+ * MOVE_QA never falls back to that origin.
+ */
+export function moveAuthSiteOrigin(): string {
+  rejectMismatchedMoveQaBinding();
+  if (deploymentEnv() === 'production') {
+    return PRODUCTION_SITE_ORIGIN;
+  }
+  if (isIsolatedMoveBrowserAuthAdmitted()) {
+    return isolatedAuthOriginOrThrow();
+  }
+  if (publicSupabaseRef() === MOVE_QA_PROJECT_REF) {
+    return approvedMoveQaAuthOriginOrThrow();
+  }
+  return PRODUCTION_SITE_ORIGIN;
+}
+
 export function productionAuthRedirect(path: string, request?: Request): string {
   const safePath = path.startsWith('/') ? path : `/${path}`;
+  rejectMismatchedMoveQaBinding();
   if (isIsolatedMoveBrowserAuthAdmitted()) {
     return `${isolatedAuthOriginOrThrow()}${safePath}`;
+  }
+  if (publicSupabaseRef() === MOVE_QA_PROJECT_REF) {
+    return `${approvedMoveQaAuthOriginOrThrow()}${safePath}`;
   }
   if (process.env.NODE_ENV === 'development') {
     const origin = request ? new URL(request.url).origin : 'http://localhost:3000';
@@ -75,6 +165,12 @@ export function productionAuthRedirect(path: string, request?: Request): string 
 
 /** Callback for the current runtime. Production stays on www.movetrusthub.com. */
 export function authCallbackUrl(): string {
+  if (
+    publicSupabaseRef() === MOVE_QA_PROJECT_REF ||
+    (moveQaApprovalRequested() && deploymentEnv() !== 'production')
+  ) {
+    return `${moveAuthSiteOrigin()}/auth/callback`;
+  }
   if (isIsolatedMoveBrowserAuthAdmitted()) {
     return `${isolatedAuthOriginOrThrow()}/auth/callback`;
   }
@@ -92,7 +188,56 @@ export function authCallbackUrlWithNext(nextPath?: string | null): string {
  * Supabase may substitute Site URL (e.g. localhost:3000) when allowlist is wrong.
  * Preserves `next` when present so portal OAuth still lands on /portal.
  */
+const MOVE_QA_AUTH_PATHS = new Set([
+  '/auth/callback',
+  '/auth/confirm',
+  '/auth/network-handoff',
+]);
+
+function isApprovedMoveQaRedirect(redirectTo: string, origin: string): boolean {
+  try {
+    const url = new URL(redirectTo);
+    if (url.origin !== origin) return false;
+    if (url.username || url.password) return false;
+    return MOVE_QA_AUTH_PATHS.has(url.pathname);
+  } catch {
+    return false;
+  }
+}
+
 export function ensureProductionOAuthUrl(oauthUrl: string): string {
+  const qaBound =
+    publicSupabaseRef() === MOVE_QA_PROJECT_REF ||
+    (moveQaApprovalRequested() && deploymentEnv() !== 'production');
+  if (qaBound) {
+    rejectMismatchedMoveQaBinding();
+    const origin = approvedMoveQaAuthOriginOrThrow();
+    let parsed: URL;
+    try {
+      parsed = new URL(oauthUrl);
+    } catch {
+      throw new Error('MOVE_QA OAuth URL could not be validated.');
+    }
+    const redirectTo = parsed.searchParams.get('redirect_to');
+    if (!redirectTo || !isApprovedMoveQaRedirect(redirectTo, origin)) {
+      let nextFromRedirect: string | null = null;
+      if (redirectTo) {
+        try {
+          nextFromRedirect = new URL(redirectTo).searchParams.get('next');
+        } catch {
+          nextFromRedirect = null;
+        }
+      }
+      parsed.searchParams.set(
+        'redirect_to',
+        nextFromRedirect
+          ? authCallbackUrlWithNext(nextFromRedirect)
+          : authCallbackUrl()
+      );
+    }
+    return parsed.toString();
+  }
+
   try {
     const parsed = new URL(oauthUrl);
     const redirectTo = parsed.searchParams.get('redirect_to');

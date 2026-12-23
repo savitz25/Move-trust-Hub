@@ -3,6 +3,7 @@ import 'server-only';
 import { createHash, randomBytes } from 'crypto';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
+import { moveAuthSiteOrigin } from '@/lib/save-my-move/redirect';
 
 export type NetworkHubId =
   | 'move'
@@ -255,7 +256,7 @@ export async function mintSessionTokenHashForUser(
     email: userData.user.email,
     options: {
       // Keep link project-scoped; we verify server-side via token_hash
-      redirectTo: HUB_ORIGINS[CURRENT_HUB],
+      redirectTo: moveAuthSiteOrigin(),
     },
   });
 

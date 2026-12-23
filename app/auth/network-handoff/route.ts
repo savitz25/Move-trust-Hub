@@ -9,7 +9,7 @@ import {
   isSupabaseAdminConfigured,
   isSupabaseConfigured,
 } from '@/lib/supabase/config';
-import { approvedIsolatedAuthOrigin } from '@/lib/save-my-move/redirect';
+import { approvedIsolatedAuthOrigin, moveAuthSiteOrigin } from '@/lib/save-my-move/redirect';
 import {
   consumeNetworkHandoff,
   CURRENT_HUB,
@@ -26,7 +26,12 @@ function failRedirect(reason: string) {
   if (isIsolatedMoveBrowserAuthAdmitted() && !approvedIsolatedAuthOrigin()) {
     return new NextResponse('Isolated auth origin is not approved.', { status: 503 });
   }
-  const origin = approvedIsolatedAuthOrigin() ?? HUB_ORIGINS.move;
+  let origin: string;
+  try {
+    origin = moveAuthSiteOrigin();
+  } catch {
+    return new NextResponse('Auth origin is not approved.', { status: 503 });
+  }
   const failUrl = new URL(HUB_DEFAULT_PATH.move, origin);
   failUrl.searchParams.set('handoff', 'failed');
   failUrl.searchParams.set('reason', reason);
@@ -97,7 +102,13 @@ export async function GET(request: Request) {
   }
 
   const destPath = sanitizeHandoffPath(consumed.destinationPath || nextHint, CURRENT_HUB);
-  const successUrl = new URL(destPath, HUB_ORIGINS.move);
+  let siteOrigin: string;
+  try {
+    siteOrigin = moveAuthSiteOrigin();
+  } catch {
+    return new NextResponse('Auth origin is not approved.', { status: 503 });
+  }
+  const successUrl = new URL(destPath, siteOrigin);
   successUrl.searchParams.set('handoff', 'ok');
 
   const response = NextResponse.redirect(successUrl);
