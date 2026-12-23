@@ -103,7 +103,7 @@ const PRESET_OPTIONS = MOVE_PRESETS.filter((p) => p.id !== 'custom');
 const SHORTLIST_PAGE_SIZE = 10;
 
 function hasReportedRating(mover: { overallRating?: number; reviewCount?: number }): boolean {
-  return Number(mover.overallRating) > 0;
+  return Number(mover.overallRating) > 0 && Number(mover.reviewCount) > 0;
 }
 
 function pageSlice<T>(items: T[], page: number, size = SHORTLIST_PAGE_SIZE): T[] {
@@ -1859,11 +1859,15 @@ export function MyMovePlanWizard({
             </button>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-            {movers.slice(0, 4).map((m) => (
+            {movers
+              .filter((m) => m.shortlistRole !== 'broker')
+              .slice(0, 4)
+              .map((m) => (
               <Link
                 key={m.slug}
                 href={profileHref(m.slug)}
                 onClick={() => persistPlanAndReturnPath()}
+                data-preview-mover={m.slug}
                 className="group rounded-2xl border bg-card p-4 shadow-sm transition-all hover:border-primary/40 hover:shadow-md"
               >
                 <div className="mb-1 font-semibold group-hover:text-primary">{m.name}</div>

@@ -227,6 +227,44 @@ test('Chromium: unresolved places explain the missing city and state', async () 
   });
 });
 
+async function assertNoEmptyRating(page, root) {
+  const text = await root.innerText();
+  assert.equal(/\b0\.0\b/.test(text), false, `found 0.0 in ${text.slice(0, 200)}`);
+  assert.equal(await root.locator('svg').count(), 0);
+}
+
+test('Chromium: preview and shortlist hide stars and 0.0 when reviews are not reported', async () => {
+  await withFixture(async ({ browser, origin }) => {
+    for (const viewport of VIEWPORTS) {
+      const context = await browser.newContext({ viewport });
+      const page = await context.newPage();
+      await page.goto(`${origin}/my-move?from=New+Jersey&to=Florida`);
+      await page.getByText('Preview movers near', { exact: false }).waitFor({ timeout: 15000 });
+      const previewCards = page.locator('[data-preview-mover]');
+      await previewCards.first().waitFor({ timeout: 15000 });
+      assert.equal(await previewCards.count() > 0, true);
+      assert.equal(await page.locator('[data-preview-mover="broker-1"]').count(), 0);
+      for (const card of await previewCards.all()) {
+        await assertNoEmptyRating(page, card);
+      }
+      await page.getByRole('button', { name: /Continue to shortlist/ }).click();
+      await page.getByText('Pick up to 3 movers').waitFor();
+      const shortlistCards = page.locator('[data-shortlist-mover]');
+      await shortlistCards.first().waitFor();
+      for (const card of await shortlistCards.all()) {
+        await assertNoEmptyRating(page, card);
+      }
+      const brokerCards = page.locator('[data-shortlist-broker]');
+      if (await brokerCards.count()) {
+        for (const card of await brokerCards.all()) {
+          await assertNoEmptyRating(page, card);
+        }
+      }
+      await context.close();
+    }
+  });
+});
+
 test('Chromium: shortlist pages, selects, unselects, hides empty ratings, and keeps a saved ineligible mover', async () => {
   await withFixture(async ({ browser, origin }) => {
     for (const viewport of VIEWPORTS) {
