@@ -32,6 +32,9 @@ import {
   isCalculatorFromPlan,
   seedCalculatorFromPlan,
 } from '@/lib/my-move-plan/calculator-bridge';
+import { hasFinishedIdentityCheck } from '@/lib/my-move-plan/plan-owner';
+import { clearCalculatorChangedMark, releaseCalculatorForViewer } from '@/lib/my-move-plan/storage';
+import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
   ReturnToPlanBanner,
   ReturnToPlanBottomPanel,
@@ -239,6 +242,11 @@ export function MovingCalculatorClient() {
 
   useEffect(() => {
     bindCalculatorInventoryGuard();
+    clearCalculatorChangedMark();
+    if (hasFinishedIdentityCheck()) {
+      const viewer = activeAccountPartition();
+      releaseCalculatorForViewer(viewer, viewer);
+    }
   }, []);
 
   // Keep Move Plan session inventory in sync while refining from the calculator.

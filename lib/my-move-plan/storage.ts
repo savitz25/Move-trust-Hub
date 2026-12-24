@@ -1,5 +1,6 @@
-import { normalizeQuoteChecks, planHasSavedWork } from '@/lib/my-move-plan/connect';
-import { normalizePlanOwner, ownerForNewPlan, staleAccountWrite } from '@/lib/my-move-plan/plan-owner';
+import { normalizeQuoteChecks } from '@/lib/my-move-plan/connect';
+import { isIdentityPending, normalizePlanOwner, ownerForNewPlan, staleAccountWrite } from '@/lib/my-move-plan/plan-owner';
+import { activeAccountPartition, isOpaqueAccountId } from '@/lib/save-my-move/device-partition';
 import {
   EMPTY_PLAN_STATE,
   MY_MOVE_PLAN_STORAGE_KEY,
@@ -20,170 +21,257 @@ export function notifyMoveViewerChanged(): void {
   window.dispatchEvent(new Event(MOVE_VIEWER_EVENT));
 }
 
-const REMOVED_PLAN_KEY = 'mth-move-removed-plan-v1';
-export const CALCULATOR_REVOKED_KEY = 'move-calculator-inventory-revoked';
-export const CALCULATOR_SOURCE_KEY = 'mth-calculator-inventory-source';
-export const CALCULATOR_TOUCHED_KEY = 'mth-calculator-inventory-touched';
+const TAB_COPY_ID_KEY = 'mth-my-move-plan-copy-id';
+const CALCULATOR_PERSIST_KEY = 'move-calculator-inventory';
+const CALCULATOR_CHANGED_BY_KEY = 'mth-calculator-changed-by';
+const PLAN_LIBRARY_KEY = 'mth-my-move-plans-library-v1';
+const ACTIVE_PLAN_ID_KEY = 'mth-my-move-plan-active-id';
+/** Same-tab calculator pages re-read the stored list. Other tabs use the storage event. */
+export const CALCULATOR_SYNC_EVENT = 'mth-calculator-sync';
 
-type RemovedPlanNote = {
-  fromLabel: string | null;
-  inventoryKeys: string[];
-  findings: string[];
+export type CalculatorListSource = { planId: string; owner: string | null } | null;
+
+function newCopyId(): string {
+  const cryptoApi = globalThis.crypto;
+  if (cryptoApi && typeof cryptoApi.randomUUID === 'function') return cryptoApi.randomUUID();
+  return `copy-${Date.now().toString(16)}-${Math.random().toString(16).slice(2)}`;
+}
+
+function dropRetiredPlanNotes(): void {
+  try {
+    sessionStorage.removeItem('mth-move-removed-plan-v1');
+    sessionStorage.removeItem('mth-calculator-inventory-source');
+    sessionStorage.removeItem('mth-calculator-inventory-touched');
+    localStorage.removeItem('move-calculator-inventory-revoked');
+  } catch {
+    // ignore
+  }
+}
+
+/** The id of the plan copy in this tab. A legacy copy gets one on first read. An id with no copy is dropped. */
+export function readTabCopyId(): string | null {
+  if (typeof sessionStorage === 'undefined') return null;
+  dropRetiredPlanNotes();
+  let hasPlan = false;
+  try {
+    hasPlan = sessionStorage.getItem(MY_MOVE_PLAN_STORAGE_KEY) != null;
+  } catch {
+    return null;
+  }
+  const existing = sessionStorage.getItem(TAB_COPY_ID_KEY);
+  if (!hasPlan) {
+    if (existing) sessionStorage.removeItem(TAB_COPY_ID_KEY);
+    return null;
+  }
+  if (existing) return existing;
+  const created = newCopyId();
+  try {
+    sessionStorage.setItem(TAB_COPY_ID_KEY, created);
+  } catch {
+    return null;
+  }
+  return created;
+}
+
+export function assignNewTabCopyId(): void {
+  if (typeof sessionStorage === 'undefined') return;
+  try {
+    sessionStorage.setItem(TAB_COPY_ID_KEY, newCopyId());
+  } catch {
+    // ignore
+  }
+}
+
+function clearTabCopyId(): void {
+  try {
+    sessionStorage.removeItem(TAB_COPY_ID_KEY);
+  } catch {
+    // ignore
+  }
+}
+
+type CalculatorPersist = {
+  state?: {
+    inventory?: unknown;
+    undoStack?: unknown;
+    inventorySource?: { planId?: string; owner?: string | null } | null;
+    inventoryPlanToken?: string | null;
+    [key: string]: unknown;
+  };
+  version?: number;
 };
 
-function textKeys(values: unknown[]): string[] {
-  return values.filter((value): value is string => typeof value === 'string' && value.length > 0);
-}
-
-function inventoryKeysOf(plan: MyMovePlanState | null | undefined): string[] {
-  const items = Array.isArray(plan?.inventory) ? plan.inventory : [];
-  return textKeys(items.map((item) => String(item?.id || item?.name || '')));
-}
-
-function findingKeysOf(plan: MyMovePlanState | null | undefined): string[] {
-  const checks = Array.isArray(plan?.quoteChecks) ? plan.quoteChecks : [];
-  return textKeys(checks.flatMap((check) => (Array.isArray(check?.findingTitles) ? check.findingTitles : [])));
-}
-
-function readRemovedNotes(): RemovedPlanNote[] {
-  if (typeof sessionStorage === 'undefined') return [];
+function readCalculatorPersist(): CalculatorPersist {
+  if (typeof localStorage === 'undefined') return { state: {}, version: 2 };
   try {
-    const raw = sessionStorage.getItem(REMOVED_PLAN_KEY);
-    const parsed = raw ? (JSON.parse(raw) as unknown) : [];
-    if (!Array.isArray(parsed)) return [];
-    return parsed.filter((note): note is RemovedPlanNote => Boolean(note) && typeof note === 'object');
+    const raw = localStorage.getItem(CALCULATOR_PERSIST_KEY);
+    if (!raw) return { state: {}, version: 2 };
+    const parsed = JSON.parse(raw) as CalculatorPersist;
+    if (!parsed || typeof parsed !== 'object') return { state: {}, version: 2 };
+    parsed.state = parsed.state && typeof parsed.state === 'object' ? parsed.state : {};
+    parsed.version = 2;
+    return parsed;
   } catch {
-    return [];
+    return { state: {}, version: 2 };
   }
 }
 
-function readRevokedCalculatorTokens(): string[] {
-  if (typeof localStorage === 'undefined') return [];
+const calculatorSyncHandlers = new Set<() => void>();
+
+/** The open calculator store applies a list write even when it is not the window that stored it. */
+export function subscribeCalculatorSync(handler: () => void): () => void {
+  calculatorSyncHandlers.add(handler);
+  return () => {
+    calculatorSyncHandlers.delete(handler);
+  };
+}
+
+function writeCalculatorPersist(blob: CalculatorPersist): void {
+  if (typeof localStorage === 'undefined') return;
+  blob.version = 2;
   try {
-    const raw = localStorage.getItem(CALCULATOR_REVOKED_KEY);
-    const parsed = raw ? (JSON.parse(raw) as unknown) : [];
-    return Array.isArray(parsed) ? parsed.filter((item): item is string => typeof item === 'string') : [];
+    localStorage.setItem(CALCULATOR_PERSIST_KEY, JSON.stringify(blob));
+    for (const handler of calculatorSyncHandlers) handler();
+    window.dispatchEvent(new Event(CALCULATOR_SYNC_EVENT));
   } catch {
-    return [];
+    // ignore
   }
 }
 
-/** Stable note for the list loaded from one plan. A pre-release list has none. */
-export function calculatorPlanToken(plan: MyMovePlanState | null | undefined): string {
-  const items = (Array.isArray(plan?.inventory) ? plan.inventory : [])
-    .map((item) => `${item?.id ?? ''}:${item?.name ?? ''}:${item?.quantity ?? ''}`)
-    .join(',');
-  return `plan:${plan?.fromPlace?.label ?? ''}:${items}`;
+export function readCalculatorListSource(): CalculatorListSource {
+  const source = readCalculatorPersist().state?.inventorySource;
+  if (!source || typeof source.planId !== 'string' || source.planId.length === 0) return null;
+  const owner = source.owner == null || source.owner === 'guest' || isOpaqueAccountId(source.owner) ? source.owner ?? null : null;
+  return { planId: source.planId, owner };
 }
 
-export function calculatorInventoryRevoked(token: string | null | undefined): boolean {
-  if (!token) return false;
-  return readRevokedCalculatorTokens().includes(token);
+/** The open calculator list came from this saved plan. */
+export function noteCalculatorListSource(planId: string, owner: string | null): void {
+  if (!planId) return;
+  const blob = readCalculatorPersist();
+  if (!blob.state) blob.state = {};
+  blob.state.inventorySource = { planId, owner };
+  writeCalculatorPersist(blob);
 }
 
-function revokeCalculatorPlanToken(plan: MyMovePlanState | null | undefined): void {
-  if (!plan?.inventory?.length || typeof localStorage === 'undefined') return;
-  const token = calculatorPlanToken(plan);
-  const revoked = readRevokedCalculatorTokens();
-  if (!revoked.includes(token)) {
+function currentViewerKey(): string {
+  const viewer = activeAccountPartition();
+  return isOpaqueAccountId(viewer) ? viewer : 'guest';
+}
+
+export function markCalculatorChangedByViewer(): void {
+  if (typeof sessionStorage === 'undefined') return;
+  try {
+    sessionStorage.setItem(CALCULATOR_CHANGED_BY_KEY, currentViewerKey());
+  } catch {
+    // ignore
+  }
+}
+
+export function clearCalculatorChangedMark(): void {
+  try {
+    sessionStorage.removeItem(CALCULATOR_CHANGED_BY_KEY);
+  } catch {
+    // ignore
+  }
+}
+
+export function calculatorChangedBy(): string | null {
+  if (typeof sessionStorage === 'undefined') return null;
+  try {
+    const value = sessionStorage.getItem(CALCULATOR_CHANGED_BY_KEY);
+    return value && value.length > 0 ? value : null;
+  } catch {
+    return null;
+  }
+}
+
+function savedPlanOwner(planId: string): string | null | undefined {
+  if (typeof localStorage === 'undefined') return undefined;
+  const keys = [PLAN_LIBRARY_KEY];
+  for (let index = 0; index < localStorage.length; index += 1) {
+    const key = localStorage.key(index);
+    if (key && key.startsWith(`${PLAN_LIBRARY_KEY}::acct:`)) keys.push(key);
+  }
+  for (const key of keys) {
     try {
-      localStorage.setItem(CALCULATOR_REVOKED_KEY, JSON.stringify([...revoked, token]));
+      const parsed = JSON.parse(localStorage.getItem(key) || 'null') as unknown;
+      if (!Array.isArray(parsed)) continue;
+      const row = parsed.find((item) => item && typeof item === 'object' && (item as { id?: string }).id === planId) as
+        | { owner?: string | null }
+        | undefined;
+      if (row) return typeof row.owner === 'string' ? row.owner : null;
     } catch {
       // ignore
     }
   }
-  try {
-    const raw = sessionStorage.getItem(CALCULATOR_SOURCE_KEY);
-    const parsed = raw ? (JSON.parse(raw) as { token?: string }) : null;
-    if (parsed?.token === token) sessionStorage.removeItem(CALCULATOR_SOURCE_KEY);
-    sessionStorage.removeItem(CALCULATOR_TOUCHED_KEY);
-  } catch {
-    // ignore
+  return undefined;
+}
+
+/** Give the open list the owner its plan just received. */
+export function noteCalculatorPlanOwner(planId: string, owner: string | null): void {
+  const source = readCalculatorListSource();
+  if (!source || source.planId !== planId || source.owner === owner) return;
+  if (source.owner && source.owner !== 'guest' && isOpaqueAccountId(source.owner)) return;
+  const blob = readCalculatorPersist();
+  if (!blob.state) blob.state = {};
+  blob.state.inventorySource = { planId, owner };
+  writeCalculatorPersist(blob);
+}
+
+function clearAccountCalculatorList(): void {
+  const blob = readCalculatorPersist();
+  if (!blob.state) blob.state = {};
+  blob.state.inventory = [];
+  blob.state.undoStack = [];
+  blob.state.inventorySource = null;
+  blob.state.inventoryPlanToken = null;
+  clearCalculatorChangedMark();
+  writeCalculatorPersist(blob);
+}
+
+/**
+ * At the end of a sign-in check, an account-owned list stays only for that account.
+ * A guest or unlabelled list is left in place. Its changed mark does not carry over.
+ */
+export function releaseCalculatorForViewer(nextAccountId: string | null, previousAccountId: string | null): void {
+  dropRetiredPlanNotes();
+  if (previousAccountId !== nextAccountId) clearCalculatorChangedMark();
+  const source = readCalculatorListSource();
+  if (source && (source.owner == null || source.owner === 'guest') && isOpaqueAccountId(nextAccountId)) {
+    const owner = savedPlanOwner(source.planId);
+    if (owner && isOpaqueAccountId(owner)) noteCalculatorPlanOwner(source.planId, owner);
+  }
+  const current = readCalculatorListSource();
+  if (current?.owner && current.owner !== 'guest' && isOpaqueAccountId(current.owner) && current.owner !== nextAccountId) {
+    clearAccountCalculatorList();
   }
 }
 
-/** Remember a plan whose tab copy was just removed, so a later save is not new work. */
-export function rememberRemovedPlan(plan: MyMovePlanState | null | undefined): void {
-  if (typeof sessionStorage === 'undefined' || !plan || !planHasSavedWork(plan)) return;
-  const note: RemovedPlanNote = {
-    fromLabel: plan.fromPlace?.label ?? null,
-    inventoryKeys: inventoryKeysOf(plan),
-    findings: findingKeysOf(plan),
-  };
-  if (!note.fromLabel && note.inventoryKeys.length === 0 && note.findings.length === 0) return;
-  const notes = readRemovedNotes().filter((item) => JSON.stringify(item) !== JSON.stringify(note));
-  notes.push(note);
+/** Automatic save may write the plan now in the tab, or a change made by the person on the page. */
+export function calculatorAutomaticSaveAllowed(): boolean {
+  if (isIdentityPending()) return false;
+  const changedBy = calculatorChangedBy();
+  if (changedBy && changedBy === currentViewerKey()) return true;
+  const source = readCalculatorListSource();
+  if (!source) return false;
+  const viewer = activeAccountPartition();
+  if (source.owner && source.owner !== 'guest' && isOpaqueAccountId(source.owner) && source.owner !== viewer) return false;
+  let activeId: string | null = null;
   try {
-    sessionStorage.setItem(REMOVED_PLAN_KEY, JSON.stringify(notes.slice(-8)));
+    activeId = localStorage.getItem(ACTIVE_PLAN_ID_KEY);
   } catch {
-    // ignore
+    activeId = null;
   }
-  revokeCalculatorPlanToken(plan);
+  if (!activeId || source.planId !== activeId) return false;
+  return loadMyMovePlan() != null;
 }
 
-/** True when this save still carries a plan whose tab copy was removed. */
-export function saveCarriesRemovedPlan(state: MyMovePlanState | null | undefined): boolean {
-  if (!state) return false;
-  const keys = new Set(inventoryKeysOf(state));
-  const findings = new Set(findingKeysOf(state));
-  const from = state.fromPlace?.label ?? null;
-  return readRemovedNotes().some((note) => {
-    if (note.inventoryKeys.some((key) => keys.has(key))) return true;
-    if (!note.fromLabel || from !== note.fromLabel) return false;
-    if (note.findings.length === 0) return note.inventoryKeys.length === 0;
-    return note.findings.some((key) => findings.has(key));
-  });
-}
-
-export function noteCalculatorSeedToken(plan: MyMovePlanState): string {
-  const token = calculatorPlanToken(plan);
-  (globalThis as { __mthCalcSeedToken?: string }).__mthCalcSeedToken = token;
-  try {
-    sessionStorage.setItem(CALCULATOR_SOURCE_KEY, JSON.stringify({ token }));
-    sessionStorage.removeItem(CALCULATOR_TOUCHED_KEY);
-  } catch {
-    // ignore
-  }
-  return token;
-}
-
-export function takeCalculatorSeedToken(): string | null {
-  const holder = globalThis as { __mthCalcSeedToken?: string };
-  const token = typeof holder.__mthCalcSeedToken === 'string' ? holder.__mthCalcSeedToken : null;
-  delete holder.__mthCalcSeedToken;
-  return token;
-}
-
-export function markCalculatorInventoryTouched(): void {
-  try {
-    sessionStorage.setItem(CALCULATOR_TOUCHED_KEY, '1');
-  } catch {
-    // ignore
-  }
-}
-
-/** Automatic calculator save: the plan now in the tab, or a change made this visit. */
-export function calculatorSeedAllowsAutomaticSave(): boolean {
-  if (typeof sessionStorage === 'undefined') return false;
-  let token: string | null = null;
-  try {
-    const raw = sessionStorage.getItem(CALCULATOR_SOURCE_KEY);
-    const parsed = raw ? (JSON.parse(raw) as { token?: string }) : null;
-    token = typeof parsed?.token === 'string' ? parsed.token : null;
-  } catch {
-    token = null;
-  }
-  if (calculatorInventoryRevoked(token)) return false;
-  let touched = false;
-  try {
-    touched = sessionStorage.getItem(CALCULATOR_TOUCHED_KEY) === '1';
-  } catch {
-    touched = false;
-  }
-  if (touched) return true;
-  if (!token) return false;
-  const plan = loadMyMovePlan();
-  return Boolean(plan) && calculatorPlanToken(plan) === token;
+/** A button may not save an account-owned list while the sign-in check is still running. */
+export function accountOwnedListBlockedWhilePending(): boolean {
+  if (!isIdentityPending()) return false;
+  const source = readCalculatorListSource();
+  return Boolean(source?.owner && source.owner !== 'guest' && isOpaqueAccountId(source.owner));
 }
 
 export function loadMyMovePlan(): MyMovePlanState | null {
@@ -212,18 +300,20 @@ export function loadMyMovePlan(): MyMovePlanState | null {
 }
 
 /**
- * Write this tab's copy. Returns null when the write began under an account
- * that is no longer signed in. A refused write clears the tab. It does not
- * send a plan event when the tab was already empty.
+ * Write this tab's copy.
+ * A screen passes expectedCopyId. Null means that screen loaded no id.
+ * A mismatch writes nothing and leaves the tab as it is.
+ * A save that began under an account that is no longer signed in clears the tab.
  * Pass owner null to keep the copy unlabelled (opening an unknown plan).
  */
 export function saveMyMovePlan(
   state: MyMovePlanState,
-  opts?: { owner?: 'guest' | string | null },
+  opts?: { owner?: 'guest' | string | null; expectedCopyId?: string | null; placeNewCopy?: boolean },
 ): MyMovePlanState | null {
   if (typeof window === 'undefined') return null;
+  const screenChecked = Boolean(opts && Object.prototype.hasOwnProperty.call(opts, 'expectedCopyId'));
+  if (screenChecked && (opts?.expectedCopyId ?? null) !== readTabCopyId()) return null;
   if (staleAccountWrite(state.planOwner) || staleAccountWrite(opts?.owner)) {
-    rememberRemovedPlan(loadMyMovePlan() ?? state);
     clearMyMovePlan();
     notifyMoveViewerChanged();
     return null;
@@ -237,10 +327,17 @@ export function saveMyMovePlan(
     updatedAt: new Date().toISOString(),
     ...(owner ? { planOwner: owner } : { planOwner: undefined }),
   };
+  let hadPlan = false;
+  try {
+    hadPlan = sessionStorage.getItem(MY_MOVE_PLAN_STORAGE_KEY) != null;
+  } catch {
+    hadPlan = false;
+  }
   try {
     const payload = { ...stored };
     if (!owner) delete payload.planOwner;
     sessionStorage.setItem(MY_MOVE_PLAN_STORAGE_KEY, JSON.stringify(payload));
+    if (opts?.placeNewCopy || !hadPlan) assignNewTabCopyId();
     notifyMyMovePlan();
     return stored;
   } catch {
@@ -253,8 +350,12 @@ export function clearMyMovePlan(): boolean {
   if (typeof window === 'undefined') return false;
   try {
     const had = sessionStorage.getItem(MY_MOVE_PLAN_STORAGE_KEY) !== null;
-    if (!had) return false;
+    if (!had) {
+      clearTabCopyId();
+      return false;
+    }
     sessionStorage.removeItem(MY_MOVE_PLAN_STORAGE_KEY);
+    clearTabCopyId();
     notifyMyMovePlan();
     return true;
   } catch {

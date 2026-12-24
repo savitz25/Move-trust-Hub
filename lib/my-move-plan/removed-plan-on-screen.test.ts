@@ -19,7 +19,7 @@ import {
 } from './plan-library';
 import { IDENTITY_CHECKED_KEY, markIdentityCheckPending } from './plan-owner';
 import { localPlansToInsert } from './plan-sync';
-import { loadMyMovePlan, MOVE_VIEWER_EVENT, saveMyMovePlan } from './storage';
+import { loadMyMovePlan, MOVE_VIEWER_EVENT, readTabCopyId, saveMyMovePlan } from './storage';
 import { EMPTY_PLAN_STATE, MY_MOVE_PLAN_STORAGE_KEY, type MyMovePlanState } from './types';
 import { ACTIVE_PARTITION_KEY, storageKeyFor } from '@/lib/save-my-move/device-partition';
 
@@ -105,12 +105,24 @@ function rowsWith(marker: string) {
   return rows;
 }
 
+/** Id of the removed copy, used only while the screen still shows that copy. */
+let heldCopy: { id: string | null; route: string; item: string } | null = null;
+
+function copyIdForScreen(state: MyMovePlanState): string | null {
+  if (!heldCopy?.id) return null;
+  const text = JSON.stringify(state ?? '');
+  if (text.includes(heldCopy.route) || text.includes(heldCopy.item)) return heldCopy.id;
+  return null;
+}
+
 /** The wizard autosave, Save button, and Open full calculator all do this. */
 function wizardSave(state: MyMovePlanState) {
   const snap: MyMovePlanState = { ...state };
   delete snap.planOwner;
-  const record = upsertActivePlanFromState(snap);
-  if (record) saveMyMovePlan(snap, { owner: record.owner ?? null });
+  const expectedCopyId = copyIdForScreen(snap);
+  const record = upsertActivePlanFromState(snap, { expectedCopyId });
+  if (record) saveMyMovePlan(snap, { owner: record.owner ?? null, expectedCopyId });
+  if (record && expectedCopyId == null) heldCopy = null;
   return record;
 }
 
@@ -128,9 +140,9 @@ function automaticCalculatorSave(opts: {
 }
 
 function screenOnReturn(screen: MyMovePlanState): 'clear' | 'keep' | MyMovePlanState {
-  const fn = (active as { planShownOnReturn?: (value: MyMovePlanState | null) => 'clear' | 'keep' | MyMovePlanState })
+  const fn = (active as { planShownOnReturn?: (value: MyMovePlanState | null, copyId?: string | null) => 'clear' | 'keep' | MyMovePlanState })
     .planShownOnReturn;
-  if (typeof fn === 'function') return fn(screen);
+  if (typeof fn === 'function') return fn(screen, copyIdForScreen(screen));
   const saved = active.ensureActivePlanInSession();
   if (!saved?.inventory?.length && !saved?.step) return 'keep';
   return saved;
@@ -164,6 +176,7 @@ function holdUnlabelled(routeMarker: string, inventoryMarker: string) {
   seedCloudA();
   const plan = planOf(routeMarker, inventoryMarker);
   sessionStorage.setItem(MY_MOVE_PLAN_STORAGE_KEY, JSON.stringify(plan));
+  heldCopy = { id: readTabCopyId(), route: routeMarker, item: inventoryMarker };
   localStorage.removeItem(ACTIVE_PLAN_ID_KEY);
   const screen = { current: { ...plan, inventory: [...plan.inventory] } };
   const memory = { current: { ...plan, inventory: [...plan.inventory] } };

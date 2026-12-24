@@ -34,10 +34,16 @@ export function SaveInventoryToPlanButton({
       className={cn('gap-2', className)}
       data-save-inventory="my-move"
       onClick={() => {
-        pushCalculatorInventoryIntoPlan({
+        const saved = pushCalculatorInventoryIntoPlan({
           inventory,
           movePreset: (movePreset as MovePresetId | null) ?? null,
         });
+        if (!saved) {
+          toast.error('Could not save this inventory', {
+            description: 'Nothing was saved. Stay here and try again once sign-in has finished.',
+          });
+          return;
+        }
         toast.success('Inventory saved in My Move', {
           description: 'It stays on this device. Sign-in is optional.',
         });

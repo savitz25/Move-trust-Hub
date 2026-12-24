@@ -69,7 +69,7 @@ import {
 import { ensureActivePlanInSession, planShownOnReturn } from '@/lib/my-move-plan/active-plan';
 import { incomingRouteConflicts } from '@/lib/my-move-plan/connect';
 import { readAccountEpoch } from '@/lib/my-move-plan/plan-owner';
-import { loadMyMovePlan, MOVE_VIEWER_EVENT, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { loadMyMovePlan, MOVE_VIEWER_EVENT, readTabCopyId, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { upsertActivePlanFromState } from '@/lib/my-move-plan/plan-library';
 import type {
   MyMovePlanState,
@@ -200,7 +200,10 @@ export function MyMovePlanWizard({
   const skipPersistRef = useRef(false);
   /** The plan on screen, read when the page returns so a removed tab copy can be dropped. */
   const screenRef = useRef<MyMovePlanState | null>(null);
+  /** Copy id this screen loaded. Null means this screen has no id. */
+  const loadedCopyIdRef = useRef<string | null>(null);
   const clearShownPlan = useCallback(() => {
+    loadedCopyIdRef.current = null;
     skipPersistRef.current = true;
     epochRef.current = readAccountEpoch();
     setStep('route');
@@ -241,6 +244,36 @@ export function MyMovePlanWizard({
     setQuoteChecks(Array.isArray(saved.quoteChecks) ? saved.quoteChecks : []);
     if (saved.step) setStep(saved.step);
   }, []);
+
+  const adoptShownPlan = useCallback((shown: 'clear' | 'keep' | MyMovePlanState) => {
+    if (shown === 'clear') {
+      clearShownPlan();
+      return;
+    }
+    if (shown === 'keep') return;
+    applySavedPlan(shown);
+    loadedCopyIdRef.current = readTabCopyId();
+  }, [applySavedPlan, clearShownPlan]);
+
+  const resyncRefusedScreen = useCallback(() => {
+    adoptShownPlan(planShownOnReturn(screenRef.current, loadedCopyIdRef.current));
+  }, [adoptShownPlan]);
+
+  const saveShownPlan = useCallback((snapshot: MyMovePlanState): boolean => {
+    const expectedCopyId = loadedCopyIdRef.current;
+    const record = upsertActivePlanFromState(snapshot, { expectedCopyId });
+    if (!record) {
+      resyncRefusedScreen();
+      return false;
+    }
+    const saved = saveMyMovePlan(snapshot, { owner: record.owner ?? null, expectedCopyId });
+    if (!saved) {
+      resyncRefusedScreen();
+      return false;
+    }
+    loadedCopyIdRef.current = readTabCopyId();
+    return true;
+  }, [resyncRefusedScreen]);
 
   // Resume session + scroll back after profile / calculator navigation
   useEffect(() => {
@@ -287,6 +320,7 @@ export function MyMovePlanWizard({
     } else {
       applySavedPlan(saved);
     }
+    loadedCopyIdRef.current = readTabCopyId();
     setHydrated(true);
 
     if (typeof window !== 'undefined' && window.location.hash === `#${MY_MOVE_PLAN_SECTION_ID}`) {
@@ -303,13 +337,9 @@ export function MyMovePlanWizard({
     const rehydrate = () => {
       const params = new URLSearchParams(window.location.search);
       if (!ignoreRouteQuery && (params.get('from') || params.get('to'))) return;
-      const shown = planShownOnReturn(screenRef.current);
-      if (shown === 'clear') {
-        clearShownPlan();
-        return;
-      }
-      if (shown === 'keep') return;
-      applySavedPlan(shown);
+      const shown = planShownOnReturn(screenRef.current, loadedCopyIdRef.current);
+      adoptShownPlan(shown);
+      if (shown === 'clear' || shown === 'keep') return;
       if (window.location.hash === `#${MY_MOVE_PLAN_SECTION_ID}`) {
         document
           .getElementById(MY_MOVE_PLAN_SECTION_ID)
@@ -322,7 +352,7 @@ export function MyMovePlanWizard({
       window.removeEventListener('pageshow', rehydrate);
       window.removeEventListener('focus', rehydrate);
     };
-  }, [applySavedPlan, clearShownPlan, ignoreRouteQuery]);
+  }, [adoptShownPlan, ignoreRouteQuery]);
 
   const planSnapshot: MyMovePlanState = useMemo(
     () => ({
@@ -342,11 +372,11 @@ export function MyMovePlanWizard({
 
   useEffect(() => {
     const onViewer = () => {
-      clearShownPlan();
+      adoptShownPlan(planShownOnReturn(screenRef.current, loadedCopyIdRef.current));
     };
     window.addEventListener(MOVE_VIEWER_EVENT, onViewer);
     return () => window.removeEventListener(MOVE_VIEWER_EVENT, onViewer);
-  }, [clearShownPlan]);
+  }, [adoptShownPlan]);
 
   useEffect(() => {
     if (!hydrated) return;
@@ -364,17 +394,21 @@ export function MyMovePlanWizard({
       planSnapshot.shortlist.length > 0 ||
       (planSnapshot.quoteChecks?.length ?? 0) > 0;
     if (!hasWork) {
-      saveMyMovePlan(planSnapshot, { owner: loadMyMovePlan()?.planOwner ?? null });
+      const expectedCopyId = loadedCopyIdRef.current;
+      const saved = saveMyMovePlan(planSnapshot, {
+        owner: loadMyMovePlan()?.planOwner ?? null,
+        expectedCopyId,
+      });
+      if (!saved) resyncRefusedScreen();
+      else loadedCopyIdRef.current = readTabCopyId();
       return;
     }
     try {
-      const record = upsertActivePlanFromState(planSnapshot);
-      if (!record) return;
-      saveMyMovePlan(planSnapshot, { owner: record.owner ?? null });
+      saveShownPlan(planSnapshot);
     } catch {
       // library write is best-effort
     }
-  }, [planSnapshot, hydrated, fromPlace, step]);
+  }, [planSnapshot, hydrated, fromPlace, step, resyncRefusedScreen, saveShownPlan]);
 
   useEffect(() => {
     onStepChange?.(step);
@@ -546,10 +580,8 @@ export function MyMovePlanWizard({
 
   const persistPlan = useCallback(() => {
     if (skipPersistRef.current || epochRef.current !== readAccountEpoch()) return;
-    const record = upsertActivePlanFromState(planSnapshot);
-    if (!record) return;
-    saveMyMovePlan(planSnapshot, { owner: record.owner ?? null });
-  }, [planSnapshot]);
+    saveShownPlan(planSnapshot);
+  }, [planSnapshot, saveShownPlan]);
 
   const persistPlanAndReturnPath = useCallback(() => {
     persistPlan();
@@ -558,14 +590,11 @@ export function MyMovePlanWizard({
 
   const openFullCalculator = useCallback(() => {
     if (skipPersistRef.current || epochRef.current !== readAccountEpoch()) return;
-    const record = upsertActivePlanFromState(planSnapshot);
-    if (!record) return;
-    const saved = saveMyMovePlan(planSnapshot, { owner: record.owner ?? null });
-    if (!saved) return;
+    if (!saveShownPlan(planSnapshot)) return;
     const loadFromShare = useCalculatorStore.getState().loadFromShare;
     seedCalculatorFromPlan({ loadFromShare });
     window.location.href = CALCULATOR_FROM_PLAN_HREF;
-  }, [planSnapshot]);
+  }, [planSnapshot, saveShownPlan]);
 
   const profileHref = useCallback((slug: string) => buildCompanyProfileHref(slug), []);
 

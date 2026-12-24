@@ -18,7 +18,7 @@ import {
   upsertActivePlanFromState,
 } from '@/lib/my-move-plan/plan-library';
 import { normalizePlanOwner } from '@/lib/my-move-plan/plan-owner';
-import { clearMyMovePlan, loadMyMovePlan, saveCarriesRemovedPlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { clearMyMovePlan, loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
   EMPTY_PLAN_STATE,
@@ -73,14 +73,14 @@ export function ensureActivePlanInSession(): MyMovePlanState | null {
     const sessionTime = Date.parse(session?.updatedAt ?? '') || 0;
     const libraryTime = Date.parse(active.updatedAt) || 0;
     if (libraryTime > sessionTime) {
-      saveMyMovePlan(stamp(active.plan), { owner: active.owner ?? null });
+      saveMyMovePlan(stamp(active.plan), { owner: active.owner ?? null, placeNewCopy: true });
       return loadMyMovePlan();
     }
     return session;
   }
   if (sessionWork) return session;
   if (libraryWork && active) {
-    saveMyMovePlan(stamp(active.plan), { owner: active.owner ?? null });
+    saveMyMovePlan(stamp(active.plan), { owner: active.owner ?? null, placeNewCopy: true });
     return loadMyMovePlan();
   }
   return session;
@@ -90,11 +90,14 @@ export function ensureActivePlanInSession(): MyMovePlanState | null {
  * What to show when the page returns from cache or gains focus.
  * A plan removed from the tab is cleared. Typing that was never that plan stays.
  */
-export function planShownOnReturn(screen: MyMovePlanState | null): 'clear' | 'keep' | MyMovePlanState {
+export function planShownOnReturn(
+  screen: MyMovePlanState | null,
+  copyId?: string | null,
+): 'clear' | 'keep' | MyMovePlanState {
   const saved = ensureActivePlanInSession();
   const tabHasPlan = Boolean(saved && ((saved.inventory?.length ?? 0) > 0 || saved.step));
-  if (tabHasPlan && saved && !saveCarriesRemovedPlan(saved)) return saved;
-  if (screen && saveCarriesRemovedPlan(screen)) return 'clear';
+  if (tabHasPlan && saved) return saved;
+  if (copyId) return 'clear';
   return 'keep';
 }
 

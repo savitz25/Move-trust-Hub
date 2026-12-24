@@ -11,7 +11,7 @@ import {
   EMPTY_PLAN_STATE,
   type MyMovePlanState,
 } from '@/lib/my-move-plan/types';
-import { clearMyMovePlan, loadMyMovePlan, notifyMoveViewerChanged, notifyMyMovePlan, rememberRemovedPlan, saveCarriesRemovedPlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { clearMyMovePlan, loadMyMovePlan, noteCalculatorPlanOwner, notifyMoveViewerChanged, notifyMyMovePlan, readTabCopyId, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { noteTouchedPlan, normalizePlanOwner, ownerForNewPlan, staleAccountWrite, type PlanOwnerLabel } from '@/lib/my-move-plan/plan-owner';
 import { activeAccountPartition, HIDDEN_UNKNOWN_OWNER_KEY, isOpaqueAccountId, storageKeyFor } from '@/lib/save-my-move/device-partition';
 import { adoptHiddenByCloudId, mergeCloudIntoPlans, type SyncNotice } from '@/lib/my-move-plan/plan-sync';
@@ -309,7 +309,6 @@ export function labelTouchedPlans(ids: string[], nextAccountId: string | null): 
  * The library row from the last successful save is left where it is.
  */
 function refuseStalePlanWrite(): null {
-  rememberRemovedPlan(loadMyMovePlan());
   const activeId = getActivePlanId();
   if (activeId && !rowVisibleTo(activeAccountPartition(), activeId)) setActivePlanId(null);
   clearMyMovePlan();
@@ -357,15 +356,19 @@ function ownerForCreatedPlan(
  */
 export function upsertActivePlanFromState(
   state: MyMovePlanState,
-  opts?: { forceNew?: boolean; name?: string; claim?: boolean }
+  opts?: { forceNew?: boolean; name?: string; claim?: boolean; expectedCopyId?: string | null }
 ): MovePlanRecord | null {
+  const screenChecked = Boolean(opts && Object.prototype.hasOwnProperty.call(opts, 'expectedCopyId'));
+  const tabCopyId = readTabCopyId();
+  if (screenChecked && (opts?.expectedCopyId ?? null) !== tabCopyId) return null;
   const priorTab = loadMyMovePlan();
   const statedOwner = normalizePlanOwner(state.planOwner);
   const priorOwner = normalizePlanOwner(priorTab?.planOwner);
   if (staleAccountWrite(statedOwner ?? priorOwner)) return refuseStalePlanWrite();
   const now = new Date().toISOString();
   const library = readLibraryRaw();
-  const activeId = opts?.forceNew ? null : getActivePlanId();
+  const freshScreen = screenChecked && (opts?.expectedCopyId ?? null) == null && tabCopyId == null;
+  const activeId = opts?.forceNew || freshScreen ? null : getActivePlanId();
   const existingIdx = activeId ? library.findIndex((p) => p.id === activeId) : -1;
   const accountId = activeAccountPartition();
 
@@ -382,13 +385,6 @@ export function upsertActivePlanFromState(
   };
   const readiness = computeMoveReadiness(plan);
   const name = opts?.name?.trim() || buildPlanName(plan);
-
-  // A plan whose tab copy was removed is not new work. Updating the row that
-  // already held it is still that person's own plan.
-  if (!opts?.forceNew && saveCarriesRemovedPlan(plan)) {
-    const existing = existingIdx >= 0 ? library[existingIdx].plan : null;
-    if (!existing || !saveCarriesRemovedPlan(existing)) return null;
-  }
 
   if (existingIdx >= 0) {
     const prev = library[existingIdx];
@@ -410,6 +406,7 @@ export function upsertActivePlanFromState(
     library[existingIdx] = updated;
     writeLibrary(library);
     setActivePlanId(updated.id);
+    noteCalculatorPlanOwner(updated.id, updated.owner ?? null);
     return updated;
   }
 
@@ -438,6 +435,7 @@ export function upsertActivePlanFromState(
   library.unshift(created);
   writeLibrary(library);
   setActivePlanId(created.id);
+  noteCalculatorPlanOwner(created.id, created.owner ?? null);
   return created;
 }
 
@@ -451,7 +449,7 @@ export function snapshotSessionPlanToLibrary(opts?: { claim?: boolean }): MovePl
 export function openPlanInSession(id: string): MovePlanRecord | null {
   const record = getLocalPlan(id);
   if (!record) return null;
-  saveMyMovePlan(record.plan, { owner: record.owner ?? null });
+  saveMyMovePlan(record.plan, { owner: record.owner ?? null, placeNewCopy: true });
   setActivePlanId(record.id);
   return record;
 }

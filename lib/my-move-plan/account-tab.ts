@@ -1,6 +1,6 @@
 import { labelTouchedPlans, releaseAccountPlanFromTab } from '@/lib/my-move-plan/plan-library';
 import { bumpAccountEpoch, markIdentityCheckFinished, markIdentityCheckPending, takeTouchedPlanIds } from '@/lib/my-move-plan/plan-owner';
-import { loadMyMovePlan, notifyMoveViewerChanged, rememberRemovedPlan } from '@/lib/my-move-plan/storage';
+import { loadMyMovePlan, notifyMoveViewerChanged, releaseCalculatorForViewer } from '@/lib/my-move-plan/storage';
 import { ACCOUNT_PLAN_RELEASE_COOKIE } from '@/lib/save-my-move/account-plan-release-cookie';
 import { activeAccountPartition, isOpaqueAccountId, rememberAccountPartition } from '@/lib/save-my-move/device-partition';
 
@@ -13,11 +13,11 @@ export function handleMoveAuthIdentity(nextAccountId: string | null): void {
   const sessionBefore = loadMyMovePlan();
   releaseAccountPlanFromTab(next);
   const removed = Boolean(sessionBefore && !loadMyMovePlan());
-  if (removed) rememberRemovedPlan(sessionBefore);
   const touched = takeTouchedPlanIds();
   // Remember the new partition before labelling, so the session owner is not dropped as stale.
   rememberAccountPartition(next);
   if (touched.length > 0) labelTouchedPlans(touched, next);
+  releaseCalculatorForViewer(next, isOpaqueAccountId(previous) ? previous : null);
   const accountChanged = isOpaqueAccountId(previous) && previous !== next;
   if (accountChanged) {
     bumpAccountEpoch();
