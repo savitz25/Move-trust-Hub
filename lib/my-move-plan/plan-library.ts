@@ -11,7 +11,7 @@ import {
   EMPTY_PLAN_STATE,
   type MyMovePlanState,
 } from '@/lib/my-move-plan/types';
-import { clearMyMovePlan, loadMyMovePlan, notifyMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { clearMyMovePlan, loadMyMovePlan, notifyMoveViewerChanged, notifyMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { noteTouchedPlan, normalizePlanOwner, ownerForNewPlan, staleAccountWrite, type PlanOwnerLabel } from '@/lib/my-move-plan/plan-owner';
 import { activeAccountPartition, HIDDEN_UNKNOWN_OWNER_KEY, isOpaqueAccountId, storageKeyFor } from '@/lib/save-my-move/device-partition';
 import { adoptHiddenByCloudId, mergeCloudIntoPlans, type SyncNotice } from '@/lib/my-move-plan/plan-sync';
@@ -305,6 +305,52 @@ export function labelTouchedPlans(ids: string[], nextAccountId: string | null): 
 }
 
 /**
+ * A refused save must not leave the previous account's plan in this tab.
+ * The library row from the last successful save is left where it is.
+ */
+function refuseStalePlanWrite(): null {
+  const activeId = getActivePlanId();
+  if (activeId && !rowVisibleTo(activeAccountPartition(), activeId)) setActivePlanId(null);
+  clearMyMovePlan();
+  notifyMoveViewerChanged();
+  return null;
+}
+
+/**
+ * Owner of a row created by this save.
+ * defer means the sign-in check has not finished, so the row is labelled when it ends.
+ * An automatic copy of an unlabelled plan is not deferred: unknown stays unknown.
+ */
+function ownerForCreatedPlan(
+  state: MyMovePlanState,
+  plan: MyMovePlanState,
+  prior: MyMovePlanState | null,
+  opts?: { forceNew?: boolean; claim?: boolean },
+): { owner: PlanOwnerLabel | undefined; defer: boolean } {
+  const stated = normalizePlanOwner(state.planOwner);
+  const priorOwner = opts?.forceNew ? undefined : normalizePlanOwner(prior?.planOwner);
+  const sessionWork = !opts?.forceNew && planHasSavedWork(prior);
+  const automaticUnknown =
+    sessionWork &&
+    priorOwner == null &&
+    stated == null &&
+    !opts?.claim &&
+    !contentChanged(prior, plan);
+  if (automaticUnknown) return { owner: undefined, defer: false };
+  // The tab copy being saved already belongs to an account. Keep that account,
+  // including while the sign-in check is still running. A new plan does not inherit it.
+  if (sessionWork && priorOwner && priorOwner !== 'guest' && stated == null) {
+    return { owner: priorOwner, defer: false };
+  }
+  const accountId = activeAccountPartition();
+  if (opts?.claim && isOpaqueAccountId(accountId)) return { owner: accountId, defer: false };
+  if (stated && stated !== 'guest') return { owner: stated, defer: false };
+  if (stated === 'guest') return { owner: 'guest', defer: false };
+  const owner = ownerForNewPlan();
+  return { owner, defer: owner == null };
+}
+
+/**
  * Upsert the current wizard plan into the local library.
  * Creates a new record if no active id / not found.
  */
@@ -312,7 +358,10 @@ export function upsertActivePlanFromState(
   state: MyMovePlanState,
   opts?: { forceNew?: boolean; name?: string; claim?: boolean }
 ): MovePlanRecord | null {
-  if (staleAccountWrite(state.planOwner)) return null;
+  const priorTab = loadMyMovePlan();
+  const statedOwner = normalizePlanOwner(state.planOwner);
+  const priorOwner = normalizePlanOwner(priorTab?.planOwner);
+  if (staleAccountWrite(statedOwner ?? priorOwner)) return refuseStalePlanWrite();
   const now = new Date().toISOString();
   const library = readLibraryRaw();
   const activeId = opts?.forceNew ? null : getActivePlanId();
@@ -349,7 +398,7 @@ export function upsertActivePlanFromState(
       readiness,
       archived: false,
     };
-    if (owner == null) noteTouchedPlan(updated.id);
+    if (owner == null && claims) noteTouchedPlan(updated.id);
     library[existingIdx] = updated;
     writeLibrary(library);
     setActivePlanId(updated.id);
@@ -361,10 +410,12 @@ export function upsertActivePlanFromState(
   if (activeId) {
     setActivePlanId(null);
     clearMyMovePlan();
+    notifyMoveViewerChanged();
     return null;
   }
 
-  const owner = normalizePlanOwner(state.planOwner) ?? ownerForNewPlan();
+  const createdOwner = ownerForCreatedPlan(state, plan, priorTab, opts);
+  const owner = createdOwner.owner;
   const created: MovePlanRecord = {
     id: newId(),
     ...(owner ? { owner } : {}),
@@ -375,7 +426,7 @@ export function upsertActivePlanFromState(
     plan,
     readiness,
   };
-  if (!owner) noteTouchedPlan(created.id);
+  if (createdOwner.defer) noteTouchedPlan(created.id);
   library.unshift(created);
   writeLibrary(library);
   setActivePlanId(created.id);
@@ -386,7 +437,6 @@ export function upsertActivePlanFromState(
 export function snapshotSessionPlanToLibrary(opts?: { claim?: boolean }): MovePlanRecord | null {
   const session = loadMyMovePlan();
   if (!session || !planHasSavedWork(session)) return null;
-  if (staleAccountWrite(session.planOwner)) return null;
   return upsertActivePlanFromState(session, { claim: opts?.claim });
 }
 

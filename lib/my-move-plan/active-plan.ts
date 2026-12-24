@@ -92,14 +92,17 @@ export function saveActiveGuestPlan(
   opts?: { forceNew?: boolean }
 ): MyMovePlanState {
   const plan = stamp(state);
-  const saved = saveMyMovePlan(plan);
-  if (!saved) return loadMyMovePlan() ?? plan;
-  if (planHasSavedWork(saved)) {
-    const record = upsertActivePlanFromState(saved, { forceNew: opts?.forceNew });
-    if (record && record.owner !== saved.planOwner) {
-      saveMyMovePlan(saved, { owner: record.owner ?? null });
-    }
+  if (!planHasSavedWork(plan)) {
+    const saved = saveMyMovePlan(plan);
+    if (!saved) return loadMyMovePlan() ?? { ...EMPTY_PLAN_STATE };
+    return loadMyMovePlan() ?? saved;
   }
+  // The library sees the tab's current label. Writing the tab first would
+  // drop that label while the sign-in check is still running.
+  const record = upsertActivePlanFromState(plan, { forceNew: opts?.forceNew });
+  if (!record) return loadMyMovePlan() ?? { ...EMPTY_PLAN_STATE };
+  const saved = saveMyMovePlan(plan, { owner: record.owner ?? null });
+  if (!saved) return loadMyMovePlan() ?? { ...EMPTY_PLAN_STATE };
   return loadMyMovePlan() ?? saved;
 }
 

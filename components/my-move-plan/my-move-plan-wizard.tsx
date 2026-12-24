@@ -549,7 +549,9 @@ export function MyMovePlanWizard({
   const openFullCalculator = useCallback(() => {
     if (skipPersistRef.current || epochRef.current !== readAccountEpoch()) return;
     const record = upsertActivePlanFromState(planSnapshot);
-    if (record) saveMyMovePlan(planSnapshot, { owner: record.owner ?? null });
+    if (!record) return;
+    const saved = saveMyMovePlan(planSnapshot, { owner: record.owner ?? null });
+    if (!saved) return;
     const loadFromShare = useCalculatorStore.getState().loadFromShare;
     seedCalculatorFromPlan({ loadFromShare });
     window.location.href = CALCULATOR_FROM_PLAN_HREF;

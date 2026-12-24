@@ -47,7 +47,8 @@ export function loadMyMovePlan(): MyMovePlanState | null {
 
 /**
  * Write this tab's copy. Returns null when the write began under an account
- * that is no longer signed in. A dropped write does not send a plan event.
+ * that is no longer signed in. A refused write clears the tab. It does not
+ * send a plan event when the tab was already empty.
  * Pass owner null to keep the copy unlabelled (opening an unknown plan).
  */
 export function saveMyMovePlan(
@@ -55,7 +56,11 @@ export function saveMyMovePlan(
   opts?: { owner?: 'guest' | string | null },
 ): MyMovePlanState | null {
   if (typeof window === 'undefined') return null;
-  if (staleAccountWrite(state.planOwner) || staleAccountWrite(opts?.owner)) return null;
+  if (staleAccountWrite(state.planOwner) || staleAccountWrite(opts?.owner)) {
+    clearMyMovePlan();
+    notifyMoveViewerChanged();
+    return null;
+  }
   const owner = opts && 'owner' in opts
     ? opts.owner ?? undefined
     : (normalizePlanOwner(state.planOwner) ?? ownerForNewPlan());
