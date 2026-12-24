@@ -11,7 +11,7 @@ import {
   EMPTY_PLAN_STATE,
   type MyMovePlanState,
 } from '@/lib/my-move-plan/types';
-import { clearMyMovePlan, loadMyMovePlan, notifyMoveViewerChanged, notifyMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { clearMyMovePlan, loadMyMovePlan, notifyMoveViewerChanged, notifyMyMovePlan, rememberRemovedPlan, saveCarriesRemovedPlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { noteTouchedPlan, normalizePlanOwner, ownerForNewPlan, staleAccountWrite, type PlanOwnerLabel } from '@/lib/my-move-plan/plan-owner';
 import { activeAccountPartition, HIDDEN_UNKNOWN_OWNER_KEY, isOpaqueAccountId, storageKeyFor } from '@/lib/save-my-move/device-partition';
 import { adoptHiddenByCloudId, mergeCloudIntoPlans, type SyncNotice } from '@/lib/my-move-plan/plan-sync';
@@ -309,6 +309,7 @@ export function labelTouchedPlans(ids: string[], nextAccountId: string | null): 
  * The library row from the last successful save is left where it is.
  */
 function refuseStalePlanWrite(): null {
+  rememberRemovedPlan(loadMyMovePlan());
   const activeId = getActivePlanId();
   if (activeId && !rowVisibleTo(activeAccountPartition(), activeId)) setActivePlanId(null);
   clearMyMovePlan();
@@ -381,6 +382,13 @@ export function upsertActivePlanFromState(
   };
   const readiness = computeMoveReadiness(plan);
   const name = opts?.name?.trim() || buildPlanName(plan);
+
+  // A plan whose tab copy was removed is not new work. Updating the row that
+  // already held it is still that person's own plan.
+  if (!opts?.forceNew && saveCarriesRemovedPlan(plan)) {
+    const existing = existingIdx >= 0 ? library[existingIdx].plan : null;
+    if (!existing || !saveCarriesRemovedPlan(existing)) return null;
+  }
 
   if (existingIdx >= 0) {
     const prev = library[existingIdx];

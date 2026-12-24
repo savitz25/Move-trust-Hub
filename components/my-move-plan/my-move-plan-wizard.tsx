@@ -66,7 +66,7 @@ import {
   phaseProgress,
   stepToPhase,
 } from '@/lib/my-move-plan/readiness';
-import { ensureActivePlanInSession } from '@/lib/my-move-plan/active-plan';
+import { ensureActivePlanInSession, planShownOnReturn } from '@/lib/my-move-plan/active-plan';
 import { incomingRouteConflicts } from '@/lib/my-move-plan/connect';
 import { readAccountEpoch } from '@/lib/my-move-plan/plan-owner';
 import { loadMyMovePlan, MOVE_VIEWER_EVENT, saveMyMovePlan } from '@/lib/my-move-plan/storage';
@@ -198,6 +198,23 @@ export function MyMovePlanWizard({
   const epochRef = useRef<string | null>(null);
   if (epochRef.current === null) epochRef.current = readAccountEpoch();
   const skipPersistRef = useRef(false);
+  /** The plan on screen, read when the page returns so a removed tab copy can be dropped. */
+  const screenRef = useRef<MyMovePlanState | null>(null);
+  const clearShownPlan = useCallback(() => {
+    skipPersistRef.current = true;
+    epochRef.current = readAccountEpoch();
+    setStep('route');
+    setFromText('');
+    setToText('');
+    setFromPlace(null);
+    setToPlace(null);
+    setDrivingMiles(null);
+    setShortlist([]);
+    setPreset(null);
+    setInventory([]);
+    setQuoteChecks([]);
+    setRoute(null);
+  }, []);
   const outreachHandledRef = useRef(false);
   const emailReportHandledRef = useRef(false);
   const pendingEmailModalOpenedRef = useRef(false);
@@ -286,9 +303,13 @@ export function MyMovePlanWizard({
     const rehydrate = () => {
       const params = new URLSearchParams(window.location.search);
       if (!ignoreRouteQuery && (params.get('from') || params.get('to'))) return;
-      const saved = ensureActivePlanInSession();
-      if (!saved?.inventory?.length && !saved?.step) return;
-      applySavedPlan(saved);
+      const shown = planShownOnReturn(screenRef.current);
+      if (shown === 'clear') {
+        clearShownPlan();
+        return;
+      }
+      if (shown === 'keep') return;
+      applySavedPlan(shown);
       if (window.location.hash === `#${MY_MOVE_PLAN_SECTION_ID}`) {
         document
           .getElementById(MY_MOVE_PLAN_SECTION_ID)
@@ -301,7 +322,7 @@ export function MyMovePlanWizard({
       window.removeEventListener('pageshow', rehydrate);
       window.removeEventListener('focus', rehydrate);
     };
-  }, [applySavedPlan, ignoreRouteQuery]);
+  }, [applySavedPlan, clearShownPlan, ignoreRouteQuery]);
 
   const planSnapshot: MyMovePlanState = useMemo(
     () => ({
@@ -317,26 +338,15 @@ export function MyMovePlanWizard({
     }),
     [step, fromPlace, toPlace, drivingMiles, shortlist, preset, inventory, quoteChecks]
   );
+  screenRef.current = planSnapshot;
 
   useEffect(() => {
     const onViewer = () => {
-      skipPersistRef.current = true;
-      epochRef.current = readAccountEpoch();
-      setStep('route');
-      setFromText('');
-      setToText('');
-      setFromPlace(null);
-      setToPlace(null);
-      setDrivingMiles(null);
-      setShortlist([]);
-      setPreset(null);
-      setInventory([]);
-      setQuoteChecks([]);
-      setRoute(null);
+      clearShownPlan();
     };
     window.addEventListener(MOVE_VIEWER_EVENT, onViewer);
     return () => window.removeEventListener(MOVE_VIEWER_EVENT, onViewer);
-  }, []);
+  }, [clearShownPlan]);
 
   useEffect(() => {
     if (!hydrated) return;

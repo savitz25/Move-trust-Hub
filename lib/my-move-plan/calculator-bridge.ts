@@ -5,7 +5,7 @@
 import type { InventoryItem } from '@/store/calculator-store';
 import type { MovePresetId } from '@/lib/moving-calculator/move-presets';
 import { saveActiveGuestPlan, saveInventoryOntoActivePlan } from '@/lib/my-move-plan/active-plan';
-import { loadMyMovePlan } from '@/lib/my-move-plan/storage';
+import { calculatorSeedAllowsAutomaticSave, loadMyMovePlan, noteCalculatorSeedToken } from '@/lib/my-move-plan/storage';
 import type { PlanInventoryItem } from '@/lib/my-move-plan/types';
 
 /** Query flag: calculator was opened from the My Move Plan wizard. */
@@ -53,6 +53,7 @@ export function seedCalculatorFromPlan(opts: {
 }): boolean {
   const plan = loadMyMovePlan();
   if (!plan?.inventory?.length) return false;
+  noteCalculatorSeedToken(plan);
   opts.loadFromShare(
     planItemsToCalculator(plan.inventory),
     'room',
@@ -66,6 +67,21 @@ export function seedCalculatorFromPlan(opts: {
  * Route, shortlist, and Quote Check findings already on the plan stay.
  * Creates a plan when the visitor has not started one.
  */
+/**
+ * The calculator's own timer. A leftover list, or a list from a plan that was
+ * removed, is not written. A list the person changed this visit still is.
+ */
+export function commitAutomaticCalculatorInventory(opts: {
+  inventory: InventoryItem[];
+  movePreset?: MovePresetId | null;
+  step?: 'inventory' | 'report';
+}): boolean {
+  if (!opts.inventory?.length) return false;
+  if (!calculatorSeedAllowsAutomaticSave()) return false;
+  pushCalculatorInventoryIntoPlan(opts);
+  return true;
+}
+
 export function pushCalculatorInventoryIntoPlan(opts: {
   inventory: InventoryItem[];
   movePreset?: MovePresetId | null;

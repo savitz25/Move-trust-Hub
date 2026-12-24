@@ -10,7 +10,7 @@ import {
   welcomeBackRouteText,
   type WelcomeBackSummary,
 } from '@/lib/home/welcome-back';
-import { welcomeCloudListApplies } from '@/lib/my-move-plan/account-upload';
+import { welcomeCloudListApplies, welcomeSavedRowVisible } from '@/lib/my-move-plan/account-upload';
 import { MOVE_VIEWER_EVENT } from '@/lib/my-move-plan/storage';
 import { MY_MOVE_PLAN_STORAGE_KEY, type MyMovePlanState } from '@/lib/my-move-plan/types';
 import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
@@ -46,11 +46,19 @@ function readLocalSummary(): WelcomeBackSummary | null {
   } catch {
     activePlanId = null;
   }
+  const viewerAccountId = activeAccountPartition();
   const savedPlans = (Array.isArray(library) ? library : [])
     .filter(
-      (row): row is { id: string; plan: MyMovePlanState; updatedAt: string; archived?: boolean } =>
-        Boolean(row) && typeof row.id === 'string' && Boolean(row.plan) && !row.archived
+      (row): row is {
+        id: string;
+        plan: MyMovePlanState;
+        updatedAt: string;
+        archived?: boolean;
+        owner?: string | null;
+        cloudId?: string | null;
+      } => Boolean(row) && typeof row.id === 'string' && Boolean(row.plan) && !row.archived
     )
+    .filter((row) => welcomeSavedRowVisible(row, viewerAccountId))
     .map((row) => ({ id: row.id, plan: row.plan, updatedAt: String(row.updatedAt ?? '') }));
   const plan = pickWelcomeBackPlan({
     sessionPlan: session,
@@ -104,10 +112,12 @@ export function HomeWelcomeBackBar() {
     apply();
     window.addEventListener(MOVE_VIEWER_EVENT, apply);
     window.addEventListener('focus', apply);
+    window.addEventListener('pageshow', apply);
     return () => {
       cancelled = true;
       window.removeEventListener(MOVE_VIEWER_EVENT, apply);
       window.removeEventListener('focus', apply);
+      window.removeEventListener('pageshow', apply);
     };
   }, []);
 

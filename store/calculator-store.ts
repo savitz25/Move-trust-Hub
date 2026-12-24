@@ -2,6 +2,13 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { furnitureItems } from '@/data/furniture';
 import {
+  CALCULATOR_TOUCHED_KEY,
+  calculatorInventoryRevoked,
+  markCalculatorInventoryTouched,
+  MOVE_VIEWER_EVENT,
+  takeCalculatorSeedToken,
+} from '@/lib/my-move-plan/storage';
+import {
   buildPresetInventory,
   type MovePresetId,
 } from '@/lib/moving-calculator/move-presets';
@@ -25,6 +32,8 @@ interface CalculatorState {
   movePreset: MovePresetId | null;
   onboardingDismissed: boolean;
   undoStack: UndoSnapshot[];
+  /** Which plan this list was loaded from. Absent on a list stored before this release. */
+  inventoryPlanToken: string | null;
   /** Session-only route inputs. They are not written to localStorage. */
   pickupZip: string;
   deliveryZip: string;
@@ -65,6 +74,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       movePreset: null,
       onboardingDismissed: false,
       undoStack: [],
+      inventoryPlanToken: null,
       pickupZip: '',
       deliveryZip: '',
 
@@ -86,6 +96,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       addItem: (name, room) => {
+        markCalculatorInventoryTouched();
         const itemDef = furnitureItems.find((i) => i.name === name);
         if (!itemDef) return;
 
@@ -118,6 +129,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       addCustomItem: (name, volume, room) => {
+        markCalculatorInventoryTouched();
         const { inventory, mode, undoStack } = get();
         const effectiveRoom = mode === 'room' ? room || get().selectedRoom || undefined : undefined;
 
@@ -136,6 +148,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       addSuggestedBoxes: (boxes) => {
+        markCalculatorInventoryTouched();
         const { inventory, undoStack } = get();
         set({ undoStack: [...undoStack.slice(-4), pushUndo(inventory)] });
 
@@ -166,6 +179,7 @@ export const useCalculatorStore = create<CalculatorState>()(
 
       updateQuantity: (id, newQuantity) => {
         if (newQuantity < 1) return;
+        markCalculatorInventoryTouched();
         const { inventory, undoStack } = get();
         set({
           undoStack: [...undoStack.slice(-4), pushUndo(inventory)],
@@ -177,6 +191,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       removeItem: (id) => {
+        markCalculatorInventoryTouched();
         const { inventory, undoStack } = get();
         set({
           undoStack: [...undoStack.slice(-4), pushUndo(inventory)],
@@ -186,6 +201,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       clearInventory: () => {
+        markCalculatorInventoryTouched();
         const { inventory, undoStack } = get();
         set({
           undoStack: [...undoStack.slice(-4), pushUndo(inventory)],
@@ -195,6 +211,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       loadPreset: (presetId) => {
+        markCalculatorInventoryTouched();
         const { inventory, undoStack } = get();
         const safeInventory = Array.isArray(inventory) ? inventory : [];
         set({ undoStack: [...undoStack.slice(-4), pushUndo(safeInventory)] });
@@ -224,6 +241,12 @@ export const useCalculatorStore = create<CalculatorState>()(
 
       loadFromShare: (items, mode, preset) => {
         const list = Array.isArray(items) ? items : [];
+        const token = takeCalculatorSeedToken();
+        try {
+          sessionStorage.removeItem(CALCULATOR_TOUCHED_KEY);
+        } catch {
+          // ignore
+        }
         set({
           inventory: list.map((item) => ({
             name: String(item?.name ?? 'Item'),
@@ -232,6 +255,8 @@ export const useCalculatorStore = create<CalculatorState>()(
             room: item?.room,
             id: generateId(),
           })),
+          inventoryPlanToken: token,
+          undoStack: [],
           mode: mode === 'quick' || mode === 'room' ? mode : 'room',
           movePreset: preset ?? null,
           onboardingDismissed: true,
@@ -239,8 +264,10 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       undo: () => {
-        const { undoStack, inventory } = get();
+        const { undoStack, inventory, inventoryPlanToken } = get();
+        if (calculatorInventoryRevoked(inventoryPlanToken)) return;
         if (undoStack.length === 0) return;
+        markCalculatorInventoryTouched();
         const previous = undoStack[undoStack.length - 1];
         set({
           inventory: previous,
@@ -256,6 +283,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       version: 2,
       partialize: (state) => ({
         inventory: state.inventory,
+        inventoryPlanToken: state.inventoryPlanToken,
         mode: state.mode,
         movePreset: state.movePreset,
         onboardingDismissed: state.onboardingDismissed,
@@ -263,7 +291,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       }),
       merge: (persisted, current) => {
         const p = (persisted ?? {}) as Partial<CalculatorState>;
-        const inventory = Array.isArray(p.inventory)
+        let inventory = Array.isArray(p.inventory)
           ? p.inventory.filter(
               (item) =>
                 item &&
@@ -272,10 +300,16 @@ export const useCalculatorStore = create<CalculatorState>()(
                 typeof (item as InventoryItem).id === 'string'
             )
           : current.inventory;
+        let inventoryPlanToken = typeof p.inventoryPlanToken === 'string' ? p.inventoryPlanToken : null;
+        if (calculatorInventoryRevoked(inventoryPlanToken)) {
+          inventory = [];
+          inventoryPlanToken = null;
+        }
         return {
           ...current,
           ...p,
           inventory,
+          inventoryPlanToken,
           mode: p.mode === 'quick' || p.mode === 'room' ? p.mode : current.mode,
           undoStack: [],
           pickupZip: '',
@@ -285,3 +319,27 @@ export const useCalculatorStore = create<CalculatorState>()(
     }
   )
 );
+
+/** Drop a list whose plan was removed, including one written back by another tab or undo. */
+export function bindCalculatorInventoryGuard(): void {
+  if (typeof window === 'undefined') return;
+  const holder = window as Window & { __mthCalcGuard?: boolean };
+  if (holder.__mthCalcGuard) return;
+  holder.__mthCalcGuard = true;
+  window.addEventListener(MOVE_VIEWER_EVENT, () => {
+    const token = useCalculatorStore.getState().inventoryPlanToken;
+    if (!calculatorInventoryRevoked(token)) return;
+    try {
+      sessionStorage.removeItem(CALCULATOR_TOUCHED_KEY);
+    } catch {
+      // ignore
+    }
+    useCalculatorStore.setState({
+      inventory: [],
+      undoStack: [],
+      inventoryPlanToken: null,
+    });
+  });
+}
+
+if (typeof window !== 'undefined') bindCalculatorInventoryGuard();

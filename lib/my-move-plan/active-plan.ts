@@ -18,7 +18,7 @@ import {
   upsertActivePlanFromState,
 } from '@/lib/my-move-plan/plan-library';
 import { normalizePlanOwner } from '@/lib/my-move-plan/plan-owner';
-import { clearMyMovePlan, loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
+import { clearMyMovePlan, loadMyMovePlan, saveCarriesRemovedPlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
   EMPTY_PLAN_STATE,
@@ -84,6 +84,18 @@ export function ensureActivePlanInSession(): MyMovePlanState | null {
     return loadMyMovePlan();
   }
   return session;
+}
+
+/**
+ * What to show when the page returns from cache or gains focus.
+ * A plan removed from the tab is cleared. Typing that was never that plan stays.
+ */
+export function planShownOnReturn(screen: MyMovePlanState | null): 'clear' | 'keep' | MyMovePlanState {
+  const saved = ensureActivePlanInSession();
+  const tabHasPlan = Boolean(saved && ((saved.inventory?.length ?? 0) > 0 || saved.step));
+  if (tabHasPlan && saved && !saveCarriesRemovedPlan(saved)) return saved;
+  if (screen && saveCarriesRemovedPlan(screen)) return 'clear';
+  return 'keep';
 }
 
 /** Write the plan to this tab and to the device library. */

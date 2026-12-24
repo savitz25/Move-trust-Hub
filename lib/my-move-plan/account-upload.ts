@@ -17,6 +17,20 @@ export function welcomeCloudListApplies(listedForAccountId: string | null | unde
   return cloudListMatchesTab(activeAccountPartition(), listedForAccountId);
 }
 
+/**
+ * A saved row may be named on the welcome bar only when this viewer may see it.
+ * A synced plan with no owner, and a plan labelled for someone else, stay hidden.
+ */
+export function welcomeSavedRowVisible(
+  row: { owner?: string | null; cloudId?: string | null },
+  viewerAccountId: string | null,
+): boolean {
+  const owner = row.owner ?? null;
+  if (row.cloudId && owner == null) return false;
+  if (owner && owner !== 'guest' && owner !== viewerAccountId) return false;
+  return true;
+}
+
 export function cloudWriteDecision(
   sessionUserId: string | null,
   expectedAccountId: string | null | undefined,
