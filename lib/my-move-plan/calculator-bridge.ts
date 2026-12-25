@@ -5,13 +5,16 @@
 import type { InventoryItem } from '@/store/calculator-store';
 import type { MovePresetId } from '@/lib/moving-calculator/move-presets';
 import { saveActiveGuestPlan, saveInventoryOntoActivePlan } from '@/lib/my-move-plan/active-plan';
-import { getActivePlanId } from '@/lib/my-move-plan/plan-library';
+import { getActivePlanId, listLocalPlans } from '@/lib/my-move-plan/plan-library';
 import {
   accountOwnedListBlockedWhilePending,
   calculatorAutomaticSaveAllowed,
+  clearMyMovePlan,
   loadMyMovePlan,
   noteCalculatorListSource,
+  readCalculatorListSource,
 } from '@/lib/my-move-plan/storage';
+import { isOpaqueAccountId } from '@/lib/save-my-move/device-partition';
 import type { PlanInventoryItem } from '@/lib/my-move-plan/types';
 
 /** Query flag: calculator was opened from the My Move Plan wizard. */
@@ -59,16 +62,25 @@ export function seedCalculatorFromPlan(opts: {
 }): boolean {
   const plan = loadMyMovePlan();
   if (!plan?.inventory?.length) return false;
+  const owner = typeof plan.planOwner === 'string' ? plan.planOwner : null;
+  if (isOpaqueAccountId(owner)) {
+    const sourceMatches = readCalculatorListSource()?.owner === owner;
+    const activeId = getActivePlanId();
+    const savedRow = activeId
+      ? listLocalPlans({ includeArchived: true }).find((row) => row.id === activeId)
+      : undefined;
+    if (!sourceMatches && savedRow?.owner !== owner) {
+      clearMyMovePlan();
+      return false;
+    }
+  }
   opts.loadFromShare(
     planItemsToCalculator(plan.inventory),
     'room',
     plan.preset ?? null
   );
   const planId = getActivePlanId();
-  if (planId) {
-    const owner = typeof plan.planOwner === 'string' ? plan.planOwner : null;
-    noteCalculatorListSource(planId, owner);
-  }
+  if (planId) noteCalculatorListSource(planId, owner);
   return true;
 }
 
