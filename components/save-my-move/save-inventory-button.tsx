@@ -6,7 +6,9 @@ import { Button } from '@/components/ui/button';
 import { useSaveMyMove } from '@/components/save-my-move/save-my-move-provider';
 import { saveInventoryAction } from '@/actions/save-my-move';
 import { stashPendingSaveAction } from '@/lib/save-my-move/pending-action';
-import type { InventoryItem } from '@/store/calculator-store';
+import { isOpaqueAccountId } from '@/lib/save-my-move/device-partition';
+import { isIdentityPending } from '@/lib/my-move-plan/plan-owner';
+import { useCalculatorStore, type InventoryItem } from '@/store/calculator-store';
 import { trackSaveMyMoveInventory } from '@/components/ga-events';
 import { toast } from 'sonner';
 import { cn } from '@/lib/utils';
@@ -39,6 +41,11 @@ export function SaveInventoryButton({
   if (inventory.length === 0) return null;
 
   const handleSave = async () => {
+    const owner = useCalculatorStore.getState().inventorySource?.owner;
+    if (isIdentityPending() && typeof owner === 'string' && owner !== 'guest' && isOpaqueAccountId(owner)) {
+      toast('We are checking your sign-in. Please try again in a moment.');
+      return;
+    }
     if (loading) return;
     const name =
       totalVolume > 0

@@ -5,8 +5,10 @@ import {
   CALCULATOR_SYNC_EVENT,
   clearCalculatorChangedMark,
   markCalculatorChangedByViewer,
+  subscribeCalculatorScreenRelease,
   subscribeCalculatorSync,
 } from '@/lib/my-move-plan/storage';
+import { activeAccountPartition, isOpaqueAccountId } from '@/lib/save-my-move/device-partition';
 import {
   buildPresetInventory,
   type MovePresetId,
@@ -72,6 +74,18 @@ function normalizeInventorySource(value: unknown): CalculatorListSource {
   if (typeof planId !== 'string' || planId.length === 0) return null;
   const owner = (value as { owner?: unknown }).owner;
   return { planId, owner: typeof owner === 'string' && owner.length > 0 ? owner : null };
+}
+
+let suppressCalculatorPersist = false;
+
+function withoutCalculatorPersist(apply: () => void): void {
+  const previous = suppressCalculatorPersist;
+  suppressCalculatorPersist = true;
+  try {
+    apply();
+  } finally {
+    suppressCalculatorPersist = previous;
+  }
 }
 
 export const useCalculatorStore = create<CalculatorState>()(
@@ -292,6 +306,7 @@ export const useCalculatorStore = create<CalculatorState>()(
           return raw ? (JSON.parse(raw) as { state: unknown; version?: number }) : null;
         },
         setItem: (name, value) => {
+          if (suppressCalculatorPersist) return;
           globalThis.localStorage?.setItem(name, JSON.stringify(value));
         },
         removeItem: (name) => {
@@ -342,11 +357,28 @@ type SyncedCalculatorBlob = {
 
 function applySyncedCalculatorList(): void {
   let parsed: SyncedCalculatorBlob | null = null;
+  let missing = false;
   try {
     const raw = globalThis.localStorage?.getItem('move-calculator-inventory') ?? null;
-    parsed = raw ? (JSON.parse(raw) as SyncedCalculatorBlob) : null;
+    if (!raw) {
+      missing = true;
+    } else {
+      parsed = JSON.parse(raw) as SyncedCalculatorBlob;
+    }
   } catch {
+    missing = true;
     parsed = null;
+  }
+  if (missing) {
+    withoutCalculatorPersist(() => {
+      useCalculatorStore.setState({
+        inventory: [],
+        inventorySource: null,
+        undoStack: [],
+        movePreset: null,
+      });
+    });
+    return;
   }
   const stored = parsed?.state;
   const patch: Partial<CalculatorState> = {
@@ -357,16 +389,90 @@ function applySyncedCalculatorList(): void {
   useCalculatorStore.setState(patch);
 }
 
+function accountIdOwner(source: CalculatorListSource): string | null {
+  const owner = source?.owner;
+  return owner && owner !== 'guest' && isOpaqueAccountId(owner) ? owner : null;
+}
+
+function readLiveCalculator(): {
+  present: boolean;
+  inventory: InventoryItem[];
+  inventorySource: CalculatorListSource;
+  movePreset: MovePresetId | null;
+} {
+  const empty = {
+    present: false,
+    inventory: [] as InventoryItem[],
+    inventorySource: null as CalculatorListSource,
+    movePreset: null as MovePresetId | null,
+  };
+  try {
+    const raw = globalThis.localStorage?.getItem('move-calculator-inventory') ?? null;
+    if (!raw) return empty;
+    const parsed = JSON.parse(raw) as {
+      state?: { inventory?: unknown; inventorySource?: unknown; movePreset?: unknown };
+    };
+    const state = parsed && typeof parsed === 'object' ? parsed.state : undefined;
+    const preset = state?.movePreset;
+    return {
+      present: true,
+      inventory: Array.isArray(state?.inventory) ? (state.inventory as InventoryItem[]) : [],
+      inventorySource: normalizeInventorySource(state?.inventorySource),
+      movePreset: typeof preset === 'string' ? (preset as MovePresetId) : null,
+    };
+  } catch {
+    return empty;
+  }
+}
+
+/** An account-owned list on this screen follows storage. A same-account edit is left alone. */
+function adoptAccountOwnedScreen(currentAccountId: string | null): void {
+  const screenOwner = accountIdOwner(useCalculatorStore.getState().inventorySource);
+  if (!screenOwner) return;
+  const stored = readLiveCalculator();
+  const storedOwner = stored.present ? accountIdOwner(stored.inventorySource) : null;
+  if (storedOwner && storedOwner === screenOwner && storedOwner === currentAccountId) return;
+  withoutCalculatorPersist(() => {
+    useCalculatorStore.setState({
+      inventory: stored.inventory,
+      inventorySource: stored.inventorySource,
+      movePreset: stored.movePreset,
+      undoStack: [],
+    });
+  });
+  clearCalculatorChangedMark();
+}
+
+function releaseScreenForViewer(nextAccountId: string | null, previousAccountId: string | null): void {
+  adoptAccountOwnedScreen(isOpaqueAccountId(nextAccountId) ? nextAccountId : null);
+  if (isOpaqueAccountId(previousAccountId) && previousAccountId !== nextAccountId) {
+    withoutCalculatorPersist(() => {
+      useCalculatorStore.setState({ undoStack: [] });
+    });
+  }
+}
+
+function onCalculatorStorage(event: StorageEvent): void {
+  if (event.key !== null && event.key !== 'move-calculator-inventory') return;
+  const viewer = activeAccountPartition();
+  adoptAccountOwnedScreen(isOpaqueAccountId(viewer) ? viewer : null);
+}
+
 let listenedWindow: Window | null = null;
 
-/** Same-tab sign-out writes the list, then this tab's store reads that write. */
+/** Same-tab sign-out writes the list, then this tab's store reads that write. Other tabs use storage. */
 export function bindCalculatorInventoryGuard(): void {
   if (typeof window === 'undefined' || listenedWindow === window) return;
-  if (listenedWindow) listenedWindow.removeEventListener(CALCULATOR_SYNC_EVENT, applySyncedCalculatorList);
+  if (listenedWindow) {
+    listenedWindow.removeEventListener(CALCULATOR_SYNC_EVENT, applySyncedCalculatorList);
+    listenedWindow.removeEventListener('storage', onCalculatorStorage);
+  }
   listenedWindow = window;
   window.addEventListener(CALCULATOR_SYNC_EVENT, applySyncedCalculatorList);
+  window.addEventListener('storage', onCalculatorStorage);
 }
 
 subscribeCalculatorSync(applySyncedCalculatorList);
+subscribeCalculatorScreenRelease(releaseScreenForViewer);
 
 if (typeof window !== 'undefined') bindCalculatorInventoryGuard();

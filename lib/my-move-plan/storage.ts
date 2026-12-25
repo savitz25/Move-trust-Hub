@@ -126,6 +126,18 @@ export function subscribeCalculatorSync(handler: () => void): () => void {
   };
 }
 
+type CalculatorScreenReleaseHandler = (nextAccountId: string | null, previousAccountId: string | null) => void;
+
+const calculatorScreenReleaseHandlers = new Set<CalculatorScreenReleaseHandler>();
+
+/** The open calculator applies the sign-in result to the list on this tab's screen. */
+export function subscribeCalculatorScreenRelease(handler: CalculatorScreenReleaseHandler): () => void {
+  calculatorScreenReleaseHandlers.add(handler);
+  return () => {
+    calculatorScreenReleaseHandlers.delete(handler);
+  };
+}
+
 function writeCalculatorPersist(blob: CalculatorPersist): void {
   if (typeof localStorage === 'undefined') return;
   blob.version = 2;
@@ -246,6 +258,7 @@ export function releaseCalculatorForViewer(nextAccountId: string | null, previou
   if (current?.owner && current.owner !== 'guest' && isOpaqueAccountId(current.owner) && current.owner !== nextAccountId) {
     clearAccountCalculatorList();
   }
+  for (const handler of calculatorScreenReleaseHandlers) handler(nextAccountId, previousAccountId);
 }
 
 /** Automatic save may write the plan now in the tab, or a change made by the person on the page. */
