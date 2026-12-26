@@ -97,6 +97,7 @@ import {
   resolveGooglePlacesForCompany,
 } from '@/lib/verification/display-enrichment';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 
 
 /** Keep aligned with directory ISR + CDN s-maxage (tag revalidation on publish). */
@@ -239,11 +240,21 @@ export default async function CompanyProfilePage({ params }: Props) {
     ...company,
     capabilityEvidenceState: evidenceState,
   };
-  const regulatoryCopy = regulatoryCopyForProvider(roleCompany, {
-    evidenceState,
-    networkKind: isVanLineNetworkCompany(company.id) ? 'van_line' : undefined,
-    historicalAuthority: company.id === 'graebel',
-  });
+  const profileEvidence = resolveRegulatoryEvidenceFromCompany(displayCompany);
+  const regulatoryCopy =
+    profileEvidence.interstateHhgAuthority === 'inactive'
+      ? {
+          headline: profileEvidence.roleHeadline ?? 'USDOT registration inactive',
+          badgeLabel: 'USDOT registration inactive',
+          detail:
+            profileEvidence.roleDetail ??
+            'Matched FMCSA census evidence shows this USDOT is inactive or not allowed to operate.',
+        }
+      : regulatoryCopyForProvider(roleCompany, {
+          evidenceState,
+          networkKind: isVanLineNetworkCompany(company.id) ? 'van_line' : undefined,
+          historicalAuthority: company.id === 'graebel',
+        });
   const waveChrome = shouldRenderFloridaStateWaveChrome({
     id: company.id,
     publicationState: company.publicationState,

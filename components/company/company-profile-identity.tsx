@@ -56,7 +56,12 @@ export function CompanyProfileIdentity({
   if (company.physicalAddress?.trim()) {
     rows.push({ label: 'Physical address', value: company.physicalAddress.trim() });
   }
-  if (company.serviceScope === 'intrastate') {
+  if (evidence.interstateHhgAuthority === 'inactive' || evidence.authorityActive === false) {
+    rows.push({
+      label: 'Service scope',
+      value: evidence.authorityStatusText || 'USDOT registration inactive',
+    });
+  } else if (company.serviceScope === 'intrastate') {
     rows.push({ label: 'Service scope', value: 'Local / in-state (intrastate)' });
   } else if (company.serviceScope === 'interstate') {
     rows.push({ label: 'Service scope', value: 'Interstate-capable listing' });

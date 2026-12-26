@@ -234,6 +234,21 @@ function inactiveUsdotStatusText(raw: unknown, carrier: CarrierLike | null): str
   return 'USDOT not allowed to operate';
 }
 
+/** Display label for an inactive census USDOT. `statusCode` I wins over allowed-to-operate. */
+export function inactiveUsdotRegistrationLabel(
+  raw: unknown,
+  carrier: CarrierLike | null = unwrapFmcsaCarrier(raw),
+): 'Inactive' | 'Not Authorized' | null {
+  if (!matchedRawIndicatesInactiveUsdot(raw, carrier)) return null;
+  const root = asRecord(raw);
+  const records = [carrier, root].filter((row): row is CarrierLike => Boolean(row));
+  for (const row of records) {
+    const status = normalizedFlag(row.statusCode);
+    if (status === 'I' || status === 'INACTIVE') return 'Inactive';
+  }
+  return 'Not Authorized';
+}
+
 export function decodeSafetyRating(
   value: string | null | undefined,
 ): SafetyRatingLabel | null {
@@ -629,6 +644,13 @@ export function resolveRegulatoryEvidence(
     interstateHhg = 'inactive';
     authorityStatusText = inactiveUsdotStatusText(input.fmcsaRaw, raw);
     operatingAuthorityText = authorityStatusText;
+    const registrationLabel = inactiveUsdotRegistrationLabel(input.fmcsaRaw, raw);
+    roleHeadline =
+      registrationLabel === 'Not Authorized'
+        ? 'USDOT not authorized to operate'
+        : 'USDOT registration inactive';
+    roleDetail =
+      'Matched FMCSA census evidence shows this USDOT is inactive or not allowed to operate. This listing is not a current interstate household-goods carrier record.';
   }
 
   const rawSafety = safetyFromRaw(raw);
@@ -782,6 +804,8 @@ export function applyRegulatoryEvidenceToCompany<T extends Company>(company: T):
       evidence.authorityActive === true || evidence.authorityActive === false
         ? evidence.authorityActive
         : company.authorityActive,
+    usdotStatus:
+      evidence.interstateHhgAuthority === 'inactive' ? 'INACTIVE' : company.usdotStatus,
     powerUnits: evidence.powerUnits ?? company.powerUnits ?? null,
     services,
   };

@@ -8,6 +8,7 @@ import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/au
 import {
   applyRegulatoryEvidenceToCompany,
   decodeSafetyRating,
+  inactiveUsdotRegistrationLabel,
   resolveRegulatoryEvidence,
   resolveRegulatoryEvidenceFromCompany,
 } from '@/lib/fmcsa/regulatory-evidence';
@@ -186,6 +187,7 @@ const inactiveUsdot = company({
   entityType: 'Carrier',
   serviceScope: 'interstate',
   authorityActive: true,
+  usdotStatus: 'ACTIVE',
   fmcsaSafetyRating: 'Not Rated',
   fmcsaLastChecked: '2026-11-25T00:00:00.000Z',
   fmcsaRaw: {
@@ -454,6 +456,10 @@ test('inactive USDOT 3985620 overrides stale active interstate flags', () => {
 
     const applied = applyRegulatoryEvidenceToCompany(row);
     assert.equal(applied.authorityActive, false, row.slug);
+    assert.equal(applied.usdotStatus, 'INACTIVE', row.slug);
+    const badges = resolveCompanyTypeBadgesFromCompany(applied).map((badge) => badge.label);
+    assert.equal(badges.includes('Interstate Carrier'), false, row.slug);
+    assert.equal(inactiveUsdotRegistrationLabel(row.fmcsaRaw), 'Inactive', row.slug);
 
     const book = buildBeforeYouBook(row);
     assert.equal(book.rows.find((item) => item.id === 'hhg-authority')?.value, 'Inactive', row.slug);
@@ -482,6 +488,34 @@ test('inactive USDOT 3985620 overrides stale active interstate flags', () => {
   assert.equal(allowedNo.authorityActive, false);
   assert.equal(allowedNo.interstateHhgAuthority, 'inactive');
   assert.match(allowedNo.authorityStatusText, /not allowed to operate/i);
+  assert.equal(
+    inactiveUsdotRegistrationLabel({
+      dotNumber: 3985620,
+      statusCode: 'A',
+      allowedToOperate: 'NO',
+    }),
+    'Not Authorized',
+  );
+  const allowedNoApplied = applyRegulatoryEvidenceToCompany(
+    company({
+      ...inactiveUsdot,
+      usdotStatus: 'ACTIVE',
+      fmcsaRaw: {
+        dotNumber: 3985620,
+        statusCode: 'A',
+        allowedToOperate: 'N',
+        commonAuthorityStatus: 'A',
+        cargoCarried: [],
+      },
+    }),
+  );
+  assert.equal(allowedNoApplied.usdotStatus, 'INACTIVE');
+  assert.equal(
+    resolveCompanyTypeBadgesFromCompany(allowedNoApplied)
+      .map((badge) => badge.label)
+      .includes('Interstate Carrier'),
+    false,
+  );
 });
 
 test('Unsatisfactory and U never decode as Satisfactory', () => {

@@ -238,12 +238,13 @@ export function resolveCompanyTypeBadges(input: TypeBadgeInput): CompanyTypeBadg
     const interstateAuthorityActive =
       evidence.interstateHhgAuthority === 'current' ||
       (evidence.authorityActive === true && evidence.serviceScope !== 'intrastate');
-    if (evidence.serviceScope === 'intrastate' && !interstateAuthorityActive) {
+    const inactiveUsdot = evidence.interstateHhgAuthority === 'inactive';
+    if (!inactiveUsdot && evidence.serviceScope === 'intrastate' && !interstateAuthorityActive) {
       badges.push(LOCAL_MOVER_BADGE);
-    } else if (evidence.role === 'Carrier / Broker') badges.push(CARRIER_BROKER_BADGE);
-    else if (evidence.role === 'Broker') badges.push(BROKER_BADGE);
-    else if (evidence.role === 'Carrier') badges.push(CARRIER_BADGE);
-    else if (snapshot) {
+    } else if (!inactiveUsdot && evidence.role === 'Carrier / Broker') badges.push(CARRIER_BROKER_BADGE);
+    else if (!inactiveUsdot && evidence.role === 'Broker') badges.push(BROKER_BADGE);
+    else if (!inactiveUsdot && evidence.role === 'Carrier') badges.push(CARRIER_BADGE);
+    else if (!inactiveUsdot && snapshot) {
       if (snapshot.entityType === 'Carrier/Broker') badges.push(CARRIER_BROKER_BADGE);
       else if (snapshot.entityType === 'Broker') badges.push(BROKER_BADGE);
       else badges.push(CARRIER_BADGE);
@@ -261,6 +262,7 @@ export function resolveCompanyTypeBadges(input: TypeBadgeInput): CompanyTypeBadg
       if (role === 'auto_broker') badges.push(AUTO_BROKER_BADGE);
       if (role === 'auto_carrier_broker') badges.push(AUTO_CARRIER_BROKER_BADGE);
     }
+    if (inactiveUsdot) return badges;
     if (badges.length) return badges;
   }
   const classified = classifyProvider(input);

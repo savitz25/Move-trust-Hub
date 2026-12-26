@@ -6,7 +6,10 @@ import {
   resolveEntityTypeLabelForProfile,
 } from '@/lib/fmcsa/entity-type-display';
 import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
-import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
+import {
+  inactiveUsdotRegistrationLabel,
+  resolveRegulatoryEvidence,
+} from '@/lib/fmcsa/regulatory-evidence';
 import {
   buildFmcsaSaferUrl,
   normalizeMc,
@@ -154,7 +157,13 @@ export function FmcsaDotCompliance({ company: source, fmcsaRaw, className = '' }
       : []),
     { label: 'US DOT Number', value: usdotLabel, mono: true },
     { label: 'MC Number', value: mcLabel, mono: true },
-    { label: 'US DOT Status', value: formatUsdotStatus(company.usdotStatus) },
+    {
+      label: 'US DOT Status',
+      value:
+        evidence.interstateHhgAuthority === 'inactive'
+          ? inactiveUsdotRegistrationLabel(fmcsaRaw ?? sourceWithRaw.fmcsaRaw) ?? 'Inactive'
+          : formatUsdotStatus(company.usdotStatus),
+    },
     {
       label: 'Authority Status',
       value: auth.citeSnapshot || evidence.source === 'fmcsa_raw'

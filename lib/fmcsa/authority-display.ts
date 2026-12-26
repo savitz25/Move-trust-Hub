@@ -131,6 +131,16 @@ export function companyForRoleDisplay<T extends AuthorityCompany>(company: T): T
     serviceScope: evidence.serviceScope ?? company.serviceScope,
     entityType: evidence.entityType ?? company.entityType,
     fmcsaLegalName: evidence.legalName ?? company.fmcsaLegalName,
+    authorityActive:
+      evidence.authorityActive === true || evidence.authorityActive === false
+        ? evidence.authorityActive
+        : company.authorityActive,
+    usdotStatus:
+      evidence.interstateHhgAuthority === 'inactive'
+        ? 'INACTIVE'
+        : 'usdotStatus' in company
+          ? (company as { usdotStatus?: Company['usdotStatus'] }).usdotStatus
+          : undefined,
     services,
   };
 }
