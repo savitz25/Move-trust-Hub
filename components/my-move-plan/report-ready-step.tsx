@@ -169,7 +169,7 @@ export function ReportReadyStep({
           </h2>
           <p className="relative mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
             We emailed your professional move report to{' '}
-            <strong className="text-foreground">{deliveredTo}</strong>.
+            <strong className="ph-no-capture text-foreground" data-ph-mask="">{deliveredTo}</strong>.
           </p>
         </div>
 
@@ -469,7 +469,7 @@ export function ReportReadyStep({
               {signedIn && userEmail ? (
                 <>
                   {' '}
-                  to <strong className="text-foreground">{userEmail}</strong>
+                  to <strong className="ph-no-capture text-foreground" data-ph-mask="">{userEmail}</strong>
                 </>
               ) : (
                 ' to your inbox'

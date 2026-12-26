@@ -594,11 +594,10 @@ export function MyMoveDashboard({
         return;
       }
 
-      const sentTo = user?.email ?? 'your inbox';
       toast.success('Inventory emailed', {
         description: payload?.pdfAttached
-          ? `Sent to ${sentTo} with PDF attached.`
-          : `Sent to ${sentTo}.`,
+          ? 'Sent to your email with PDF attached.'
+          : 'Sent to your email.',
       });
     } catch {
       toast.error('Could not send email. Check your connection and try again.');

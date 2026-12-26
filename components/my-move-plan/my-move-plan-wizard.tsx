@@ -788,7 +788,7 @@ export function MyMovePlanWizard({
       setReportEmailed(true);
       setStep('report');
       toast.success('Move report sent', {
-        description: deliveredTo ? `Delivered to ${deliveredTo}` : 'Check your inbox',
+        description: deliveredTo ? 'Delivered to your email' : 'Check your inbox',
       });
       return true;
     } catch (err) {

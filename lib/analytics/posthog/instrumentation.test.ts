@@ -65,6 +65,8 @@ describe('Move PostHog instrumentation surfaces', () => {
       'components/portal/portal-create-password-form.tsx',
       'app/(move)/portal/page.tsx',
       'app/(move)/portal/mfa/page.tsx',
+      'app/(move)/portal/security/page.tsx',
+      'components/my-move-plan/report-ready-step.tsx',
       'components/save-my-move/move-hq/mover-card.tsx',
     ];
     for (const file of files) {
@@ -72,6 +74,15 @@ describe('Move PostHog instrumentation surfaces', () => {
       assert.match(src, /ph-no-capture/);
       assert.match(src, /data-ph-mask/);
     }
+  });
+
+  it('email success toasts do not include the raw address', () => {
+    const dashboard = readFileSync(join(root, 'components/save-my-move/my-move-dashboard.tsx'), 'utf8');
+    const wizard = readFileSync(join(root, 'components/my-move-plan/my-move-plan-wizard.tsx'), 'utf8');
+    assert.match(dashboard, /Sent to your email/);
+    assert.doesNotMatch(dashboard, /Sent to \$\{/);
+    assert.match(wizard, /Delivered to your email/);
+    assert.doesNotMatch(wizard, /Delivered to \$\{/);
   });
 
   it('identity responses are not stored', () => {
