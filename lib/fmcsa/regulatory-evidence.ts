@@ -54,7 +54,13 @@ export type RegulatoryEvidence = {
   dbaName: string | null;
   role: ResearchRole;
   entityType: string | null;
-  interstateHhgAuthority: 'current' | 'not_current' | 'unknown' | 'broker_record' | 'intrastate';
+  interstateHhgAuthority:
+    | 'current'
+    | 'not_current'
+    | 'unknown'
+    | 'broker_record'
+    | 'intrastate'
+    | 'inactive';
   interstateHhgAuthorityLabel: string;
   interstateHhgAuthorityDetail: string;
   serviceScope: Company['serviceScope'];
@@ -171,6 +177,42 @@ function isActiveAuthorityCode(code: string | null | undefined): boolean {
   if (!code) return false;
   const normalized = code.trim().toUpperCase();
   return normalized === 'A' || normalized === 'ACTIVE';
+}
+
+function normalizedFlag(value: unknown): string {
+  return String(value ?? '').trim().toUpperCase();
+}
+
+/**
+ * Matched census can mark a USDOT inactive even when stored columns or
+ * operating-authority codes are stale. Registration status and allowed-to-operate
+ * are read from the unwrapped carrier and, if needed, the root payload.
+ */
+export function matchedRawIndicatesInactiveUsdot(
+  raw: unknown,
+  carrier: CarrierLike | null,
+): boolean {
+  const root = asRecord(raw);
+  const records = [carrier, root].filter((row): row is CarrierLike => Boolean(row));
+  for (const row of records) {
+    const status = normalizedFlag(row.statusCode);
+    if (status === 'I' || status === 'INACTIVE') return true;
+    const allowed = normalizedFlag(row.allowedToOperate ?? row.allowToOperate);
+    if (allowed === 'N' || allowed === 'NO') return true;
+  }
+  return false;
+}
+
+function inactiveUsdotStatusText(raw: unknown, carrier: CarrierLike | null): string {
+  const root = asRecord(raw);
+  const records = [carrier, root].filter((row): row is CarrierLike => Boolean(row));
+  for (const row of records) {
+    const status = normalizedFlag(row.statusCode);
+    if (status === 'I' || status === 'INACTIVE') {
+      return 'USDOT registration inactive';
+    }
+  }
+  return 'USDOT not allowed to operate';
 }
 
 export function decodeSafetyRating(
@@ -543,6 +585,13 @@ export function resolveRegulatoryEvidence(
     }
   }
 
+  if (raw && matchedRawIndicatesInactiveUsdot(input.fmcsaRaw, raw)) {
+    authorityActive = false;
+    interstateHhg = 'inactive';
+    authorityStatusText = inactiveUsdotStatusText(input.fmcsaRaw, raw);
+    operatingAuthorityText = authorityStatusText;
+  }
+
   const rawSafety = safetyFromRaw(raw);
   const storedSafety = decodeSafetyRating(input.fmcsaSafetyRating);
   const safetyRating: SafetyRatingLabel =
@@ -589,6 +638,10 @@ export function resolveRegulatoryEvidence(
   } else if (interstateHhg === 'not_current') {
     interstateHhgAuthorityLabel = 'Confirm before booking';
     interstateHhgAuthorityDetail = 'Stored evidence does not show current operating authority.';
+  } else if (interstateHhg === 'inactive') {
+    interstateHhgAuthorityLabel = 'Inactive';
+    interstateHhgAuthorityDetail =
+      'Matched FMCSA census evidence shows this USDOT is inactive or not allowed to operate. Stale active-authority flags are not treated as current interstate authority.';
   } else if (interstateHhg === 'broker_record') {
     interstateHhgAuthorityDetail =
       'The stored authority flag is a broker record, not interstate household-goods carrier authority.';

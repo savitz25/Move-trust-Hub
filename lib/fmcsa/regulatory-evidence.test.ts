@@ -175,6 +175,41 @@ const intrastateOnly = company({
   },
 });
 
+const inactiveUsdot = company({
+  id: 'checks-investments',
+  slug: '52-checks-investments-llc',
+  name: '52 Checks & Investments LLC',
+  headquarters: 'Lutz, FL',
+  usdotNumber: '3985620',
+  mcNumber: '',
+  entityType: 'Carrier',
+  serviceScope: 'interstate',
+  authorityActive: true,
+  fmcsaSafetyRating: 'Not Rated',
+  fmcsaLastChecked: '2026-11-25T00:00:00.000Z',
+  fmcsaRaw: {
+    dotNumber: 3985620,
+    legalName: '52 CHECKS & INVESTMENTS LLC',
+    statusCode: 'I',
+    cargoCarried: [],
+    allowedToOperate: 'Y',
+    carrierOperation: { carrierOperationDesc: 'Interstate' },
+  },
+});
+
+const inactiveUsdotStaleCommon = company({
+  ...inactiveUsdot,
+  id: 'checks-investments-stale-common',
+  fmcsaRaw: {
+    ...(inactiveUsdot.fmcsaRaw ?? {}),
+    statusCode: 'INACTIVE',
+    allowedToOperate: 'N',
+    commonAuthorityStatus: 'A',
+    contractAuthorityStatus: 'N',
+    brokerAuthorityStatus: 'N',
+  },
+});
+
 const sparse = company({
   id: 'sparse-1',
   slug: 'sparse-mover',
@@ -403,6 +438,47 @@ test('pure broker, intrastate-only, and sparse records stay honest', () => {
   assert.equal(book.rows.find((row) => row.id === 'freshness')?.value, 'Refresh date unavailable');
   assert.equal(book.rows.find((row) => row.id === 'business-role')?.value, 'Unknown');
   assert.equal(book.rows.find((row) => row.id === 'hhg-authority')?.value, 'Unknown');
+});
+
+test('inactive USDOT 3985620 overrides stale active interstate flags', () => {
+  for (const row of [inactiveUsdot, inactiveUsdotStaleCommon]) {
+    const evidence = resolveRegulatoryEvidenceFromCompany(row);
+    assert.equal(evidence.authorityActive, false, row.slug);
+    assert.equal(evidence.interstateHhgAuthority, 'inactive', row.slug);
+    assert.equal(evidence.interstateHhgAuthorityLabel, 'Inactive', row.slug);
+    assert.match(evidence.authorityStatusText, /inactive|not allowed to operate/i, row.slug);
+    assert.notEqual(evidence.interstateHhgAuthority, 'current', row.slug);
+
+    const applied = applyRegulatoryEvidenceToCompany(row);
+    assert.equal(applied.authorityActive, false, row.slug);
+
+    const book = buildBeforeYouBook(row);
+    assert.equal(book.rows.find((item) => item.id === 'hhg-authority')?.value, 'Inactive', row.slug);
+    assert.doesNotMatch(
+      `${book.rows.find((item) => item.id === 'hhg-authority')?.value} ${evidence.authorityStatusText}`,
+      /Current record|^Active$/i,
+    );
+
+    assert.equal(authorityFieldsForDisplay(row).statusText, evidence.authorityStatusText, row.slug);
+    assert.equal(factsFromAsk(row).authority, evidence.operatingAuthorityText, row.slug);
+    assert.doesNotMatch(factsFromAsk(row).authority, /Common: Active|Contract: Active|Broker: Active/);
+  }
+
+  const allowedNo = resolveRegulatoryEvidence({
+    usdotNumber: '3985620',
+    authorityActive: true,
+    serviceScope: 'interstate',
+    fmcsaRaw: {
+      dotNumber: 3985620,
+      statusCode: 'A',
+      allowedToOperate: 'NO',
+      commonAuthorityStatus: 'A',
+      cargoCarried: [],
+    },
+  });
+  assert.equal(allowedNo.authorityActive, false);
+  assert.equal(allowedNo.interstateHhgAuthority, 'inactive');
+  assert.match(allowedNo.authorityStatusText, /not allowed to operate/i);
 });
 
 test('mismatched fmcsa_raw is ignored rather than applied to the wrong USDOT', () => {
