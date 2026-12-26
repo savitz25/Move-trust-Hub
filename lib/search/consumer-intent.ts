@@ -8,7 +8,8 @@ export type ConsumerIntent =
   | { kind: 'quote'; href: '/tools/move-quote-check' }
   | { kind: 'move_plan'; href: string; origin: string; destination: string }
   | { kind: 'cost'; href: string; guideHref?: string }
-  | { kind: 'license'; href: '/verify-dot' };
+  | { kind: 'license'; href: '/verify-dot' }
+  | { kind: 'role_guide'; href: '/resources/carrier-vs-broker?check=one' };
 
 export type StateRoute = {
   origin: string;
@@ -83,6 +84,13 @@ function isLicenseHowTo(q: string): boolean {
     /\bhow (?:do|can|to|would)\b[\s\S]{0,80}\b(?:licen[cs]e|licen[cs]ed|authority|usdot|dot number)\b/i.test(q) ||
     /\b(?:check|verify)\b[\s\S]{0,40}\b(?:if|whether)\b[\s\S]{0,40}\b(?:mover|carrier|company)\b[\s\S]{0,40}\b(?:licen[cs]ed|licen[cs]e)\b/i.test(q)
   );
+}
+
+
+function isUnnamedRoleQuestion(q: string): boolean {
+  if (!/\b(?:brokers?|carriers?)\b/i.test(q)) return false;
+  if (/\b(?:usdot|dot|mc)\s*#?\s*\d{3,}/i.test(q)) return false;
+  return /\b(?:my|this|our|your)\s+(?:mover|moving company|company)\b/i.test(q);
 }
 
 function isReputationQuestion(q: string): boolean {
@@ -193,6 +201,9 @@ export function routeConsumerIntent(raw: string): ConsumerIntent | null {
 
   if (isQuoteQuestion(q)) return { kind: 'quote', href: '/tools/move-quote-check' };
   if (isLicenseHowTo(q)) return { kind: 'license', href: '/verify-dot' };
+  if (isUnnamedRoleQuestion(q)) {
+    return { kind: 'role_guide', href: '/resources/carrier-vs-broker?check=one' };
+  }
 
   if (isReputationQuestion(q)) {
     const companyName = extractReputationCompany(q);
@@ -206,7 +217,11 @@ export function routeConsumerIntent(raw: string): ConsumerIntent | null {
     return { kind: 'cost', href: cost.href, guideHref: cost.guideHref };
   }
 
-  if (isPersonalMove(q) || (route && (/\bmoving from\b/i.test(q) || bareRouteQuery(q, route)))) {
+  const statedMove =
+    isPersonalMove(q) ||
+    /\bmov(?:e|ing)\s+from\b/i.test(q) ||
+    Boolean(route && bareRouteQuery(q, route));
+  if (statedMove) {
     if (route) {
       return {
         kind: 'move_plan',
