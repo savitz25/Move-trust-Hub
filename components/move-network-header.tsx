@@ -45,8 +45,13 @@ function MoveCanonicalAccountEntry({
   }
 
   return (
-    <a href={href} className="th-btn-secondary !h-11 !text-sm" title={title} data-mth-account-entry="sign-in">
-      <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+    <a
+      href={href}
+      className="th-btn-secondary shrink-0 whitespace-nowrap"
+      title={title}
+      data-mth-account-entry="sign-in"
+    >
+      <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
       My TrustHub
     </a>
   );
@@ -86,8 +91,8 @@ export function MoveNetworkHeader() {
       <a href="#main-content" className="th-skip">
         Skip to content
       </a>
-      <div className="th-header-inner th-shell">
-        <MoveBrandLockup />
+      <div className="th-header-inner th-header-shell">
+        <MoveBrandLockup className="shrink-0" />
 
         <nav aria-label="Primary" className="th-header-nav">
           {MOVE_MEGA_NAV.map((item) => {
@@ -106,26 +111,28 @@ export function MoveNetworkHeader() {
           })}
         </nav>
 
-        <div className="th-header-actions">
-          <MoveCanonicalAccountEntry variant="desktop" />
-          <MyMoveNavLink variant="desktop" className="th-btn-secondary !h-11 !text-sm" />
-          <SwitchHubMenu currentHubId="move" />
-        </div>
+        <div className="th-header-cluster">
+          <div className="th-header-actions">
+            <MoveCanonicalAccountEntry variant="desktop" />
+            <MyMoveNavLink variant="desktop" className="th-btn-secondary shrink-0 whitespace-nowrap" />
+            <SwitchHubMenu currentHubId="move" className="shrink-0" />
+          </div>
 
-        <div className="th-header-mobile-actions">
-          <MoveCanonicalAccountEntry variant="mobile-header" />
-          <MyMoveNavLink variant="mobile-header" />
-          <button
-            ref={menuRef}
-            type="button"
-            className="th-btn-icon"
-            onClick={() => setOpen((v) => !v)}
-            aria-expanded={open}
-            aria-controls={drawerId}
-            aria-label={open ? 'Close menu' : 'Open menu'}
-          >
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
+          <div className="th-header-mobile-actions">
+            <MoveCanonicalAccountEntry variant="mobile-header" />
+            <MyMoveNavLink variant="mobile-header" />
+            <button
+              ref={menuRef}
+              type="button"
+              className="th-btn-icon shrink-0"
+              onClick={() => setOpen((v) => !v)}
+              aria-expanded={open}
+              aria-controls={drawerId}
+              aria-label={open ? 'Close menu' : 'Open menu'}
+            >
+              {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            </button>
+          </div>
         </div>
       </div>
 

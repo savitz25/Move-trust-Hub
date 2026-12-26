@@ -16,8 +16,8 @@ export function MoveDesktopNav() {
   const pathname = usePathname() || '/';
 
   return (
-    <div className="hidden shrink-0 items-center gap-2 text-sm lg:flex xl:gap-3">
-      <nav aria-label="Move product" className="flex shrink-0 items-center gap-1 xl:gap-2">
+    <div className="hidden min-w-0 shrink-0 items-center whitespace-nowrap text-sm xl:flex">
+      <nav aria-label="Move product" className="flex shrink-0 items-center gap-1 whitespace-nowrap 2xl:gap-2">
         {MOVE_MEGA_NAV.map((item) => {
           const active =
             pathname === item.href ||
@@ -30,15 +30,17 @@ export function MoveDesktopNav() {
         })}
       </nav>
 
-      <MyMoveNavLink variant="desktop" />
+      <div className="ml-3 flex shrink-0 items-center gap-2 whitespace-nowrap border-l border-[#E2E8F0] pl-3 2xl:ml-4 2xl:gap-3 2xl:pl-4">
+        <MyMoveNavLink variant="desktop" className="shrink-0" />
 
-      <Button size="sm" asChild className="move-cta min-h-9 min-w-[2.75rem] px-4">
-        <Link prefetch={false} href={MOVE_HEADER_CTA.href}>
-          {MOVE_HEADER_CTA.label}
-        </Link>
-      </Button>
+        <Button size="sm" asChild className="move-cta h-9 min-h-9 shrink-0 whitespace-nowrap px-3 2xl:px-4">
+          <Link prefetch={false} href={MOVE_HEADER_CTA.href}>
+            {MOVE_HEADER_CTA.label}
+          </Link>
+        </Button>
 
-      <SwitchHubMenu />
+        <SwitchHubMenu className="shrink-0" />
+      </div>
     </div>
   );
 }

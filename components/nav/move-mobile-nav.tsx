@@ -97,7 +97,7 @@ export function MoveMobileNav() {
   };
 
   return (
-    <div className="flex items-center gap-2 lg:hidden">
+    <div className="flex shrink-0 items-center gap-2 whitespace-nowrap xl:hidden">
       <MyMoveNavLink variant="mobile-header" onNavigate={close} />
       <Button size="sm" asChild className="move-cta min-h-[44px] px-3">
         <Link prefetch={false} href={MOVE_HEADER_CTA.href} onClick={close}>
