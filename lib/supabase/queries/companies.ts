@@ -399,6 +399,10 @@ export function mapCompanyRow(
     services: fmcsaFields.services,
     entityType: fmcsaFields.entityType,
     usdotStatus: fmcsaFields.usdotStatus,
+    usdotCensusStatus: fmcsaFields.usdotCensusStatus,
+    commonAuthorityStatus: fmcsaFields.commonAuthorityStatus,
+    contractAuthorityStatus: fmcsaFields.contractAuthorityStatus,
+    brokerAuthorityStatus: fmcsaFields.brokerAuthorityStatus,
     powerUnits: fmcsaFields.powerUnits,
     specialties: (row.specialties as string[]) || [],
     ratingBreakdown:

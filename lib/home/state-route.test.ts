@@ -3,6 +3,29 @@ import test from 'node:test';
 import type { ConfirmedPlace } from '@/components/location/location-place-input';
 import type { Company } from '@/types';
 import { rankMoversForPickup } from './rank-movers-for-route';
+import { parseSaferHhgAuthority, type SaferHhgEvidence } from '@/lib/fmcsa/safer-hhg-evidence';
+
+function syntheticCarrierLookup(usdots: string[]) {
+  const allowed = new Set(usdots);
+  return (usdot: string | null | undefined): SaferHhgEvidence | null => {
+    const key = String(usdot ?? '');
+    if (!allowed.has(key)) return null;
+    const authorityText = 'Authorized for Motor Carrier of Household Goods.';
+    const parsed = parseSaferHhgAuthority(authorityText, 'ACTIVE');
+    return {
+      usdot: key,
+      category: parsed.category,
+      authorityText,
+      usdotStatus: parsed.usdotStatus,
+      mcNumbers: ['1'],
+      lookupDate: '2026-12-23',
+      saferAsOf: '2026-12-20',
+      url: `https://safer.fmcsa.dot.gov/query.asp?query_string=${key}`,
+      outOfServiceOrder: 'no-order',
+      outOfServiceDate: null,
+    };
+  };
+}
 import { statePlaceForRoute } from './state-route-place';
 import { homeRouteQuery } from '@/lib/my-move-plan/route-query';
 import { statePlaceFromText } from '@/lib/my-move-plan/prefill-place';
@@ -12,8 +35,11 @@ function company(partial: Partial<Company> & Pick<Company, 'id' | 'slug' | 'name
     shortDescription: '', description: '', foundedYear: 2000, website: '', usdotNumber: '', mcNumber: '',
     fmcsaSafetyRating: 'Not Rated', fmcsaComplaints: 0, fmcsaShipments: 0, bbbRating: 'NR',
     bbbAccredited: false, overallRating: 0, reviewCount: 0, reputationScore: 0, yearsInBusiness: 1,
-    avgPricePerMove: 0, priceRange: '', coverage: 'Northeast', services: [], specialties: [],
+    avgPricePerMove: 0, priceRange: '', coverage: 'Northeast', services: ['Carrier'], specialties: [],
     ratingBreakdown: { fiveStar: 0, fourStar: 0, threeStar: 0, twoStar: 0, oneStar: 0 },
+    entityType: 'Carrier', authorityActive: true, outOfService: false, usdotCensusStatus: 'A',
+    commonAuthorityStatus: 'A', contractAuthorityStatus: 'N', brokerAuthorityStatus: 'N',
+    serviceScope: 'interstate',
     ...partial,
   } as Company;
 }
@@ -56,11 +82,23 @@ test('an interstate state-only shortlist is non-empty and keeps interstate autho
   const nj = statePlaceForRoute('NJ')!;
   const movers = [
     company({ id: '1', slug: 'nj-interstate', name: 'B Jersey Interstate', headquarters: 'Newark, NJ', usdotNumber: '111' }),
-    company({ id: '2', slug: 'nj-local', name: 'A Jersey Local', headquarters: 'Trenton, NJ', serviceScope: 'intrastate' }),
+    company({
+      id: '2',
+      slug: 'nj-local',
+      name: 'A Jersey Local',
+      headquarters: 'Trenton, NJ',
+      serviceScope: 'intrastate',
+      commonAuthorityStatus: 'N',
+      authorityActive: null,
+    }),
     company({ id: '3', slug: 'national', name: 'C National Van Line', headquarters: 'Dallas, TX', coverage: 'All 50 States', usdotNumber: '333' }),
     company({ id: '4', slug: 'pa-local', name: 'D Penn Local', headquarters: 'Philadelphia, PA', usdotNumber: '444' }),
   ];
-  const ranked = rankMoversForPickup(movers, nj, null, { limit: 10, interstate: true });
+  const ranked = rankMoversForPickup(movers, nj, null, {
+    limit: 10,
+    interstate: true,
+    saferLookup: syntheticCarrierLookup(['111', '333']),
+  });
   assert.deepEqual(ranked.map((m) => m.slug), ['nj-interstate', 'national']);
   assert.deepEqual(ranked.map((m) => m.coverageTier), ['state', 'national']);
 
@@ -102,7 +140,12 @@ test('a state-only shortlist stays in name order and omits non-movers', () => {
       usdotNumber: '333',
     }),
   ];
-  const ranked = rankMoversForPickup(movers, nj, null, { limit: 10, interstate: true, order: 'name' });
+  const ranked = rankMoversForPickup(movers, nj, null, {
+    limit: 10,
+    interstate: true,
+    order: 'name',
+    saferLookup: syntheticCarrierLookup(['111', '222', '333']),
+  });
   assert.deepEqual(ranked.map((mover) => mover.slug), ['one-movers', 'b-movers', 'national']);
   assert.deepEqual(ranked.map((mover) => mover.coverageTier), ['state', 'state', 'national']);
 });

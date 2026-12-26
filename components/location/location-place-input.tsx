@@ -39,6 +39,8 @@ type LocationPlaceInputProps = {
   className?: string;
   inputClassName?: string;
   variant?: 'hero' | 'default';
+  describedBy?: string;
+  invalid?: boolean;
 };
 
 function digitsOnly(value: string): string {
@@ -62,6 +64,8 @@ export function LocationPlaceInput({
   className,
   inputClassName,
   variant = 'hero',
+  describedBy,
+  invalid,
 }: LocationPlaceInputProps) {
   const autoId = useId();
   const id = idProp || autoId;
@@ -327,6 +331,8 @@ export function LocationPlaceInput({
             aria-expanded={open}
             aria-controls={listId}
             aria-autocomplete="list"
+            aria-describedby={describedBy}
+            aria-invalid={invalid || undefined}
             aria-activedescendant={
               open && suggestions[highlight]
                 ? `${listId}-opt-${highlight}`
