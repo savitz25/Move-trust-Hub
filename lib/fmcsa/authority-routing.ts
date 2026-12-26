@@ -138,11 +138,20 @@ export function hasActiveInterstateOperatingAuthority(
   return false;
 }
 
-/** USDOT census active / allowed to operate. */
+/** USDOT census active / allowed to operate. Inactive registration wins over allowedToOperate. */
 export function isFmcsaUsdotActive(input: AuthorityRoutingInput): boolean {
   const status = norm(input.usdotStatus);
+  if (
+    status === 'INACTIVE' ||
+    status === 'I' ||
+    status === 'OUT OF SERVICE' ||
+    status === 'NOT AUTHORIZED'
+  ) {
+    return false;
+  }
   if (status === 'ACTIVE') return true;
   const allowed = norm(input.allowedToOperate);
+  if (allowed === 'N' || allowed === 'NO') return false;
   return allowed === 'Y' || allowed === 'YES' || allowed === 'ACTIVE';
 }
 

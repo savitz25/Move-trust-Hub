@@ -7,6 +7,7 @@ import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges
 import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import {
   applyRegulatoryEvidenceToCompany,
+  coverageCopyForRegulatoryEvidence,
   decodeSafetyRating,
   inactiveUsdotRegistrationLabel,
   resolveRegulatoryEvidence,
@@ -14,6 +15,7 @@ import {
 } from '@/lib/fmcsa/regulatory-evidence';
 import { companyToMoverEmailData } from '@/lib/emails/mover-details';
 import { getLicenseDisplay } from '@/lib/trust/company-display-policy';
+import { resolveVerifyDotBannerState } from '@/lib/verify-dot/banner-state';
 
 function company(partial: Partial<Company>): Company {
   return {
@@ -690,4 +692,53 @@ test('cross-surface MC, role, and safety stay aligned for the named movers', () 
     assert.equal(compare.safety, resolver.safety, row.slug);
     assert.equal(email.safety, resolver.safety, row.slug);
   }
+});
+
+test('Verify DOT banner distinguishes inactive USDOT 3985620 from an active intrastate USDOT', () => {
+  const inactiveEvidence = resolveRegulatoryEvidenceFromCompany(inactiveUsdot);
+  const inactiveBanner = resolveVerifyDotBannerState({
+    usdotStatus: 'INACTIVE',
+    allowedToOperate: 'Y',
+    statusCode: 'I',
+    authorityStatus: inactiveEvidence.authorityStatusText,
+    entityType: inactiveEvidence.entityType,
+    interstateHhgAuthority: inactiveEvidence.interstateHhgAuthority,
+  });
+  assert.equal(inactiveBanner.kind, 'inactive_usdot');
+  assert.equal(inactiveBanner.forceLocalFromAuthority, false);
+  assert.doesNotMatch(
+    `${inactiveBanner.headline} ${inactiveBanner.detail}`,
+    /legitimate local movers|Local \/ in-state only/i,
+  );
+
+  const localBanner = resolveVerifyDotBannerState({
+    usdotStatus: 'ACTIVE',
+    allowedToOperate: 'Y',
+    statusCode: 'A',
+    authorityStatus: 'Common: None · Contract: None · Broker: None',
+    entityType: 'Carrier',
+    interstateHhgAuthority: 'intrastate',
+  });
+  assert.equal(localBanner.kind, 'local_only');
+  assert.equal(localBanner.forceLocalFromAuthority, true);
+});
+
+test('inactive USDOT service coverage does not claim interstate household-goods authority', () => {
+  const evidence = resolveRegulatoryEvidenceFromCompany(inactiveUsdot);
+  const coverage = coverageCopyForRegulatoryEvidence(
+    'Interstate household-goods authority — confirm origin and destination with this company',
+    evidence,
+  );
+  assert.match(coverage, /USDOT registration inactive/i);
+  assert.doesNotMatch(coverage, /Interstate household-goods authority/i);
+
+  const applied = applyRegulatoryEvidenceToCompany({
+    ...inactiveUsdot,
+    coverage:
+      'Interstate household-goods authority — confirm origin and destination with this company' as Company['coverage'],
+  });
+  assert.equal(
+    coverageCopyForRegulatoryEvidence(applied.coverage, resolveRegulatoryEvidenceFromCompany(applied)),
+    coverage,
+  );
 });

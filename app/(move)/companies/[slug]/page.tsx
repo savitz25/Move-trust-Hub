@@ -97,7 +97,10 @@ import {
   resolveGooglePlacesForCompany,
 } from '@/lib/verification/display-enrichment';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
-import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
+import {
+  coverageCopyForRegulatoryEvidence,
+  resolveRegulatoryEvidenceFromCompany,
+} from '@/lib/fmcsa/regulatory-evidence';
 
 
 /** Keep aligned with directory ISR + CDN s-maxage (tag revalidation on publish). */
@@ -658,7 +661,7 @@ export default async function CompanyProfilePage({ params }: Props) {
 
           <CoverageAreaCard
             companyName={company.name}
-            coverage={company.coverage}
+            coverage={coverageCopyForRegulatoryEvidence(company.coverage, profileEvidence)}
             headquarters={company.headquarters}
             assignmentStateSlugs={assignmentStateSlugs}
           />

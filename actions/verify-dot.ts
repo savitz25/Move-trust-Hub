@@ -195,6 +195,9 @@ export async function verifyCarrierNumber(
       authorityStatus: directory.preview.authorityStatus ?? preview.authorityStatus,
       safetyRating: directory.preview.safetyRating ?? preview.safetyRating,
       powerUnits: directory.preview.powerUnits ?? preview.powerUnits,
+      usdotStatus: directory.preview.usdotStatus ?? preview.usdotStatus,
+      allowedToOperate: directory.preview.allowedToOperate ?? preview.allowedToOperate,
+      outOfService: directory.preview.outOfService ?? preview.outOfService,
     };
   }
   logger.info('dot.verification_completed', {

@@ -70,7 +70,12 @@ export function resolveCompanyCoverageDisplay(input: {
 
   // Federal Wave 1 profiles store authority language, not a service-area list.
   // Do not paint headquarters or the continental US as served.
-  if (/interstate household-goods authority/i.test(coverageRaw)) {
+  if (
+    /interstate household-goods authority/i.test(coverageRaw) ||
+    /usdot registration inactive|usdot not authorized to operate|no active operating authority/i.test(
+      coverageRaw,
+    )
+  ) {
     return {
       coveredStateSlugs: new Set(),
       description: coverageRaw,

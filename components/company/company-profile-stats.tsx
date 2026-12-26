@@ -10,6 +10,10 @@ import {
 } from '@/lib/trust/profile-metrics';
 import { normalizeServiceTags } from '@/lib/data-quality/display-normalize';
 import { ShieldCheck } from 'lucide-react';
+import {
+  coverageCopyForRegulatoryEvidence,
+  resolveRegulatoryEvidenceFromCompany,
+} from '@/lib/fmcsa/regulatory-evidence';
 
 type CompanyProfileStatsProps = {
   company: Company;
@@ -27,6 +31,10 @@ type CompanyProfileStatsProps = {
 export function CompanyProfileStats({ company }: CompanyProfileStatsProps) {
   const complaintEvidence = getComplaintEvidence(company);
   const services = normalizeServiceTags(company.services as string[]);
+  const coverageLabel = coverageCopyForRegulatoryEvidence(
+    company.coverage,
+    resolveRegulatoryEvidenceFromCompany(company),
+  );
 
   return (
     <section
@@ -65,7 +73,7 @@ export function CompanyProfileStats({ company }: CompanyProfileStatsProps) {
 
       <Card className="p-4 flex flex-col gap-1">
         <MetricLabel label="Service coverage" tooltip={PROFILE_METRIC_TOOLTIPS.coverage} />
-        <p className="font-semibold mt-1 leading-snug">{company.coverage}</p>
+        <p className="font-semibold mt-1 leading-snug">{coverageLabel}</p>
         {services.length > 0 ? (
           <p className="text-[11px] text-emerald-700 flex items-start gap-1 leading-snug">
             <ShieldCheck className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />

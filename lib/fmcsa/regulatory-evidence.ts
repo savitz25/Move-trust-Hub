@@ -811,6 +811,18 @@ export function applyRegulatoryEvidenceToCompany<T extends Company>(company: T):
   };
 }
 
+/** Profile coverage copy. Inactive USDOT records must not claim interstate HHG authority. */
+export function coverageCopyForRegulatoryEvidence(
+  coverage: string | null | undefined,
+  evidence: Pick<RegulatoryEvidence, 'interstateHhgAuthority' | 'authorityStatusText'>,
+): string {
+  if (evidence.interstateHhgAuthority !== 'inactive') return (coverage ?? '').trim();
+  if (/not allowed to operate|not authorized/i.test(evidence.authorityStatusText)) {
+    return 'USDOT not authorized to operate — confirm current operating authority with FMCSA';
+  }
+  return 'USDOT registration inactive — confirm current operating authority with FMCSA';
+}
+
 /** Shared MC label for tables, emails, and copy summaries. */
 export function mcLabelForDisplay(input: RegulatoryEvidenceInput): string {
   const evidence = resolveRegulatoryEvidence(input);

@@ -95,6 +95,10 @@ export function deriveUsdotStatus(carrier: CarrierLike): UsdotStatusLabel {
     return 'OUT OF SERVICE';
   }
 
+  if (deriveUsdotRegistrationStatus(carrier) === 'INACTIVE') {
+    return 'INACTIVE';
+  }
+
   const allowed = String(carrier.allowedToOperate ?? carrier.allowToOperate ?? '')
     .trim()
     .toUpperCase();
