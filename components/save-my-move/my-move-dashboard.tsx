@@ -466,7 +466,7 @@ export function MyMoveDashboard({
       <div className="min-w-0">
         <p className="text-sm text-muted-foreground">
           Signed in as{' '}
-          <span className="font-medium text-foreground break-all">
+          <span className="ph-no-capture font-medium text-foreground break-all" data-ph-mask="">
             {user.email ?? shell.user.email ?? 'Account'}
           </span>
         </p>
@@ -594,11 +594,10 @@ export function MyMoveDashboard({
         return;
       }
 
-      const sentTo = user?.email ?? 'your inbox';
       toast.success('Inventory emailed', {
         description: payload?.pdfAttached
-          ? `Sent to ${sentTo} with PDF attached.`
-          : `Sent to ${sentTo}.`,
+          ? 'Sent to your email with PDF attached.'
+          : 'Sent to your email.',
       });
     } catch {
       toast.error('Could not send email. Check your connection and try again.');

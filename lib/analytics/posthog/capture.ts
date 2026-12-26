@@ -1,8 +1,8 @@
 'use client';
 
-import { analyticsEnvironment, shouldEnablePosthog } from './environment';
-import { getPosthogBrowser } from './posthog-browser';
-import { isOpaqueTrustHubId, sanitizeAnalyticsUrl, stripForbiddenProperties } from './privacy';
+import { analyticsEnvironment, isPosthogAdminPath, shouldEnablePosthog } from './environment';
+import { getPosthogBrowser, peekPosthogBrowser } from './posthog-browser';
+import { analyticsDistinctId, sanitizeAnalyticsUrl, stripForbiddenProperties } from './privacy';
 import { TRUSTHUB_HUB, type TrustHubEventName, type TrustHubEventProperties } from './events';
 
 export function commonTrustHubProperties(
@@ -28,6 +28,7 @@ export function captureTrustEvent(
 ): void {
   try {
     if (!shouldEnablePosthog()) return;
+    if (typeof window !== 'undefined' && isPosthogAdminPath(window.location.pathname)) return;
     const payload = commonTrustHubProperties(properties);
     void getPosthogBrowser()
       .then((posthog) => {
@@ -47,6 +48,7 @@ export function captureTrustEvent(
 export function captureSanitizedPageview(pathname: string, href?: string): void {
   try {
     const path = pathname.split('?')[0] || '/';
+    if (isPosthogAdminPath(path)) return;
     if (lastPageviewPath === path) return;
     lastPageviewPath = path;
     captureTrustEvent('$pageview', {
@@ -59,13 +61,42 @@ export function captureSanitizedPageview(pathname: string, href?: string): void 
   }
 }
 
+export type PosthogIdentityClient = {
+  identify: (distinctId: string, properties?: Record<string, string>) => void;
+  reset: () => void;
+  _isIdentified?: () => boolean;
+};
+
+/**
+ * Signed-in: identify the opaque account id and the hub only.
+ * Signed-out: reset only when PostHog still has an identified person, so a
+ * guest session is not rotated on every page load.
+ */
+export function syncPosthogIdentity(
+  client: PosthogIdentityClient | null,
+  distinctId: string | null | undefined,
+): 'identified' | 'reset' | 'skipped' {
+  if (!client) return 'skipped';
+  const accountId = analyticsDistinctId(distinctId);
+  if (accountId) {
+    client.identify(accountId, { hub: TRUSTHUB_HUB });
+    return 'identified';
+  }
+  if (client._isIdentified?.()) {
+    client.reset();
+    return 'reset';
+  }
+  return 'skipped';
+}
+
 export function identifyTrustHubUser(distinctId: string | null | undefined): void {
   try {
-    if (!distinctId || !isOpaqueTrustHubId(distinctId)) return;
+    if (!analyticsDistinctId(distinctId)) return;
     if (!shouldEnablePosthog()) return;
+    if (typeof window !== 'undefined' && isPosthogAdminPath(window.location.pathname)) return;
     void getPosthogBrowser()
       .then((posthog) => {
-        posthog?.identify(distinctId, { hub: TRUSTHUB_HUB });
+        syncPosthogIdentity(posthog, distinctId);
       })
       .catch(() => undefined);
   } catch {
@@ -75,6 +106,10 @@ export function identifyTrustHubUser(distinctId: string | null | undefined): voi
 
 export function resetTrustHubUser(): void {
   try {
+    if (typeof window !== 'undefined' && isPosthogAdminPath(window.location.pathname)) {
+      peekPosthogBrowser()?.reset();
+      return;
+    }
     void getPosthogBrowser()
       .then((posthog) => {
         posthog?.reset();

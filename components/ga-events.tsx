@@ -1,5 +1,8 @@
 'use client';
 
+import { captureTrustEvent } from '@/lib/analytics/posthog/capture';
+import { isMirroredProductEvent } from '@/lib/analytics/posthog/events';
+
 export {
   GA_CROSS_DOMAIN_LINKS,
   GA_CROSS_DOMAIN_LINKS_MOVE,
@@ -25,12 +28,16 @@ function sanitizeParams(params: GaEventParams): Record<string, string | number |
 }
 
 export function trackGaEvent(eventName: string, params: GaEventParams = {}) {
+  const cleaned = sanitizeParams(params);
+  if (isMirroredProductEvent(eventName)) {
+    captureTrustEvent(eventName, cleaned);
+  }
   if (typeof window === 'undefined') return;
 
   const gtag = window.gtag;
   if (typeof gtag !== 'function') return;
 
-  gtag('event', eventName, sanitizeParams(params));
+  gtag('event', eventName, cleaned);
 }
 
 export function trackCalculatorStart(params: {

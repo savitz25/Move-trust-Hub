@@ -65,6 +65,12 @@ export function isOpaqueTrustHubId(value: string): boolean {
   return UUID.test(value.trim());
 }
 
+/** Account id only. Email and other identifiers stay off the analytics response. */
+export function analyticsDistinctId(userId: string | null | undefined): string | null {
+  if (typeof userId !== 'string' || !isOpaqueTrustHubId(userId)) return null;
+  return userId;
+}
+
 /** SDK/ingest fields. Stripping `token` makes posthog-js drop the event. */
 export const POSTHOG_RESERVED_KEYS = [
   'token',

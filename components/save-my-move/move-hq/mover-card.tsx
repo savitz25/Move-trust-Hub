@@ -138,7 +138,8 @@ export function MoverCard({
           </button>
           {notesOpen && (
             <Input
-              className="mt-2 text-sm"
+              className="ph-no-capture mt-2 text-sm"
+              data-ph-mask=""
               placeholder="Only you can see these notes"
               defaultValue={notes ?? ''}
               disabled={demo}
