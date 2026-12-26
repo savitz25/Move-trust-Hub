@@ -25,6 +25,44 @@ describe('Move PostHog instrumentation surfaces', () => {
     assert.match(src, /captureSearchResultsReturned/);
   });
 
+  it('init collects clicks and masked session recordings without a popup', () => {
+    const src = readFileSync(join(root, 'lib/analytics/posthog/posthog-browser.ts'), 'utf8');
+    assert.match(src, /autocapture: true/);
+    assert.match(src, /capture_pageview: false/);
+    assert.match(src, /disable_session_recording: false/);
+    assert.match(src, /disable_surveys: true/);
+    assert.match(src, /maskAllInputs: true/);
+    assert.match(src, /password: true/);
+    assert.match(src, /email: true/);
+    assert.match(src, /text: true/);
+    assert.match(src, /tel: true/);
+    assert.match(src, /input\[type="password"\]/);
+    assert.doesNotMatch(src, /opt_out_capturing_by_default/);
+  });
+
+  it('privacy policy names PostHog as analytics and session recording', () => {
+    const src = readFileSync(join(root, 'app/(move)/(marketing)/privacy-policy/page.tsx'), 'utf8');
+    assert.match(src, /PostHog/);
+    assert.match(src, /session recording/);
+    assert.match(src, /do not show a separate analytics popup/i);
+    assert.match(src, /password fields is masked/);
+  });
+
+  it('page views follow App Router navigations without a consent popup', () => {
+    const src = readFileSync(join(root, 'components/analytics/posthog-root.tsx'), 'utf8');
+    assert.match(src, /usePathname/);
+    assert.match(src, /captureSanitizedPageview/);
+    assert.match(src, /syncPosthogIdentity/);
+    assert.doesNotMatch(src, /consent/i);
+    assert.doesNotMatch(src, /opt_out_capturing_by_default/);
+  });
+
+  it('quote check and compare events are mirrored into PostHog', () => {
+    const src = readFileSync(join(root, 'components/ga-events.tsx'), 'utf8');
+    assert.match(src, /isMirroredProductEvent/);
+    assert.match(src, /captureTrustEvent/);
+  });
+
   it('does not emit Ask specialist_handoff_started on Move', () => {
     const src = readFileSync(join(root, 'lib/analytics/posthog/events.ts'), 'utf8');
     assert.doesNotMatch(src, /SPECIALIST_HANDOFF_STARTED/);
@@ -45,7 +83,7 @@ describe('Move PostHog instrumentation surfaces', () => {
     assert.match(beacons, /failureReason: 'unable' \| 'handoff_unavailable'/);
     assert.doesNotMatch(beacons, /companySlug|companyName|usdot|accountId|email/);
     assert.match(button, /captureMyTrustHubSaveIntent\(\)/);
-    assert.match(button, /result\.outcome === 'confirmed'[\s\S]*captureMyTrustHubSaveConfirmed\(\)/);
+    assert.match(button, /copy === 'account_saved'[\s\S]*captureMyTrustHubSaveConfirmed\(\)/);
     assert.match(button, /captureMyTrustHubSaveFailed\('unable'\)/);
   });
 });

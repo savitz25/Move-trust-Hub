@@ -38,6 +38,7 @@ import {
   trackSaveMyMoveComparison,
   trackSaveMyMoveInventory,
 } from '@/components/ga-events';
+import { identifyTrustHubUser, resetTrustHubUser } from '@/lib/analytics/posthog/capture';
 import { emailMoverDetailsClient } from '@/lib/save-my-move/email-mover-client';
 import { toast } from 'sonner';
 
@@ -205,7 +206,10 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
       });
     };
     const onStorage = (event: StorageEvent) => {
-      if (applyExternalAuthStorageEvent(event.key, event.newValue)) setUser(null);
+      if (applyExternalAuthStorageEvent(event.key, event.newValue)) {
+        setUser(null);
+        resetTrustHubUser();
+      }
     };
     const onVisible = () => {
       if (document.visibilityState === 'visible') recheckSignedInAccount();
@@ -230,11 +234,15 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
       const nextUser = session?.user ?? null;
       if (event === 'SIGNED_OUT') {
         handleMoveAuthIdentity(null);
+        resetTrustHubUser();
       } else if (
         nextUser &&
         (event === 'SIGNED_IN' || event === 'USER_UPDATED' || event === 'TOKEN_REFRESHED')
       ) {
         handleMoveAuthIdentity(nextUser.id);
+        identifyTrustHubUser(nextUser.id);
+      } else if (event === 'INITIAL_SESSION') {
+        identifyTrustHubUser(nextUser?.id);
       }
       setUser(nextUser);
       if (nextUser && (event === 'SIGNED_IN' || event === 'INITIAL_SESSION')) {

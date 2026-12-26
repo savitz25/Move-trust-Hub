@@ -7,7 +7,7 @@ export const metadata = buildResourceMetadata(
   'How Move Trust Hub collects, uses, stores, and protects personal information from contact forms, reviews, and site usage. Learn how to request data deletion.'
 );
 
-const LAST_UPDATED = 'July 12, 2026';
+const LAST_UPDATED = 'December 26, 2026';
 
 const sections = [
   {
@@ -27,7 +27,7 @@ const sections = [
       'Contact form: name, email, subject, and message content.',
       'Save My Move (optional accounts): email address only, saved moving inventories, saved mover shortlists with private notes, saved comparisons, and email preference settings. Accounts are passwordless (Google sign-in or one-time email link).',
       'DOT verification searches: carrier number searched, timestamp, source page, and anonymized IP address for abuse prevention.',
-      'Technical data: browser type, pages visited, and referral source via standard analytics (when enabled).',
+      'Technical data, when analytics is turned on: browser type, pages visited, clicks, referral source, and a session recording. We use PostHog for analytics and session recording. We do not show a separate analytics popup. Text typed into name, email, phone, street address, and password fields is masked and is not included in the recording.',
     ],
   },
   {
@@ -51,7 +51,7 @@ const sections = [
       'We do not sell your personal information or share it with moving companies for lead generation. We may share data with:',
     ],
     list: [
-      'Service providers: Supabase (database hosting), Resend (transactional email), Vercel (hosting), and Brevo (optional CRM sync) — only as needed to operate the service.',
+      'Service providers: Supabase (database hosting), Resend (transactional email), Vercel (hosting), Brevo (optional CRM sync), and PostHog (analytics and session recording, only when analytics is turned on) — only as needed to operate the service.',
       'Legal requirements: when required by law, court order, or to protect rights and safety.',
     ],
   },

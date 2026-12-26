@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
-import { captureSanitizedPageview, identifyTrustHubUser, resetTrustHubUser } from '@/lib/analytics/posthog/capture';
+import { captureSanitizedPageview, syncPosthogIdentity } from '@/lib/analytics/posthog/capture';
 import { getPosthogBrowser } from '@/lib/analytics/posthog/posthog-browser';
 import { shouldEnablePosthog } from '@/lib/analytics/posthog/environment';
 
@@ -28,27 +28,28 @@ function PosthogPageviews() {
 }
 
 function PosthogIdentity() {
-  const identified = useRef(false);
   useEffect(() => {
     if (!shouldEnablePosthog()) return;
     let cancelled = false;
-    void fetch('/api/analytics/identity', { credentials: 'same-origin' })
-      .then((res) => (res.ok ? res.json() : { distinctId: null }))
-      .then((body: { distinctId?: string | null }) => {
-        if (cancelled) return;
-        if (body.distinctId) {
-          identified.current = true;
-          identifyTrustHubUser(body.distinctId);
-          return;
-        }
-        if (identified.current) {
-          identified.current = false;
-          resetTrustHubUser();
-        }
-      })
-      .catch(() => undefined);
+    const pull = () => {
+      void fetch('/api/analytics/identity', { credentials: 'same-origin' })
+        .then((res) => (res.ok ? res.json() : { distinctId: null }))
+        .then((body: { distinctId?: string | null }) => {
+          if (cancelled) return;
+          return getPosthogBrowser().then((client) => {
+            if (cancelled) return;
+            syncPosthogIdentity(client, body.distinctId ?? null);
+          });
+        })
+        .catch(() => undefined);
+    };
+    pull();
+    window.addEventListener('focus', pull);
+    window.addEventListener('pageshow', pull);
     return () => {
       cancelled = true;
+      window.removeEventListener('focus', pull);
+      window.removeEventListener('pageshow', pull);
     };
   }, []);
   return null;
