@@ -7,6 +7,7 @@ import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges
 import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import {
   applyRegulatoryEvidenceToCompany,
+  decodeSafetyRating,
   resolveRegulatoryEvidence,
   resolveRegulatoryEvidenceFromCompany,
 } from '@/lib/fmcsa/regulatory-evidence';
@@ -479,6 +480,102 @@ test('inactive USDOT 3985620 overrides stale active interstate flags', () => {
   assert.equal(allowedNo.authorityActive, false);
   assert.equal(allowedNo.interstateHhgAuthority, 'inactive');
   assert.match(allowedNo.authorityStatusText, /not allowed to operate/i);
+});
+
+test('Unsatisfactory and U never decode as Satisfactory', () => {
+  assert.equal(decodeSafetyRating('Unsatisfactory'), 'Unsatisfactory');
+  assert.equal(decodeSafetyRating('U'), 'Unsatisfactory');
+  assert.equal(decodeSafetyRating('Satisfactory'), 'Satisfactory');
+  assert.equal(decodeSafetyRating('S'), 'Satisfactory');
+
+  const stored = resolveRegulatoryEvidence({
+    usdotNumber: '5550099',
+    fmcsaSafetyRating: 'Unsatisfactory',
+  });
+  assert.equal(stored.safetyRating, 'Unsatisfactory');
+
+  const fromRaw = resolveRegulatoryEvidence({
+    usdotNumber: '5550099',
+    fmcsaSafetyRating: 'Not Rated',
+    fmcsaRaw: { dotNumber: 5550099, safetyRating: 'U' },
+  });
+  assert.equal(fromRaw.safetyRating, 'Unsatisfactory');
+});
+
+test('QCMobile content.carrier belonging to another USDOT is rejected', () => {
+  const evidence = resolveRegulatoryEvidence({
+    usdotNumber: '1111111',
+    mcNumber: '222222',
+    fmcsaLegalName: 'PROFILE LEGAL NAME LLC',
+    entityType: 'Carrier',
+    serviceScope: 'interstate',
+    authorityActive: true,
+    fmcsaSafetyRating: 'Not Rated',
+    powerUnits: 4,
+    fmcsaRaw: {
+      content: {
+        carrier: {
+          dotNumber: 9999999,
+          legalName: 'WRONG CARRIER INC',
+          docketNumber: '888888',
+          commonAuthorityStatus: 'A',
+          brokerAuthorityStatus: 'A',
+          safetyRating: 'S',
+          bipdInsuranceOnFile: '750',
+          totalPowerUnits: 99,
+        },
+      },
+    },
+  });
+  assert.equal(evidence.source, 'stored_columns');
+  assert.equal(evidence.legalName, 'PROFILE LEGAL NAME LLC');
+  assert.equal(evidence.mcDigits, '222222');
+  assert.equal(evidence.role, 'Carrier');
+  assert.equal(evidence.safetyRating, 'Not Rated');
+  assert.equal(evidence.insuranceLabel, 'Needs confirmation');
+  assert.equal(evidence.powerUnits, 4);
+  assert.doesNotMatch(`${evidence.legalName} ${evidence.mcDigits}`, /WRONG CARRIER|888888/);
+});
+
+test('snapshot-backed out-of-service mover is never a current household-goods record', () => {
+  const row = company({
+    ...americanVanLines,
+    outOfService: true,
+  });
+  const evidence = resolveRegulatoryEvidenceFromCompany(row);
+  assert.equal(evidence.citeSnapshot, true);
+  assert.equal(evidence.authorityActive, false);
+  assert.equal(evidence.interstateHhgAuthority, 'inactive');
+  assert.notEqual(evidence.interstateHhgAuthorityLabel, 'Current record');
+  const book = buildBeforeYouBook(row);
+  assert.notEqual(book.rows.find((item) => item.id === 'hhg-authority')?.value, 'Current record');
+  assert.equal(book.rows.find((item) => item.id === 'hhg-authority')?.value, 'Inactive');
+});
+
+test('intrastate-only carrier with inactive interstate codes gets a Local badge', () => {
+  const row = company({
+    id: 'local-carrier',
+    slug: 'local-only-carrier',
+    name: 'Local Only Carrier',
+    usdotNumber: '5550002',
+    entityType: 'Carrier',
+    serviceScope: 'intrastate',
+    authorityActive: false,
+    fmcsaRaw: {
+      dotNumber: 5550002,
+      legalName: 'LOCAL ONLY MOVER LLC',
+      commonAuthorityStatus: 'N',
+      contractAuthorityStatus: 'N',
+      brokerAuthorityStatus: 'N',
+      carrierOperation: { carrierOperationDesc: 'Intrastate' },
+    },
+  });
+  const evidence = resolveRegulatoryEvidenceFromCompany(row);
+  assert.equal(evidence.serviceScope, 'intrastate');
+  assert.notEqual(evidence.interstateHhgAuthority, 'current');
+  const badges = resolveCompanyTypeBadgesFromCompany(row).map((badge) => badge.label);
+  assert.ok(badges.includes('Local / Intrastate'));
+  assert.equal(badges.includes('Interstate Carrier'), false);
 });
 
 test('mismatched fmcsa_raw is ignored rather than applied to the wrong USDOT', () => {

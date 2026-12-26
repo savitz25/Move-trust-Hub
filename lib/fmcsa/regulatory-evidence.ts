@@ -164,13 +164,32 @@ export function unwrapFmcsaCarrier(raw: unknown): CarrierLike | null {
   return root;
 }
 
+function digitsFromUnknown(value: unknown): string {
+  return String(value ?? '').replace(/\D/g, '').replace(/^0+/, '');
+}
+
+function usdotFromCarrierLike(carrier: CarrierLike | null): string {
+  if (!carrier) return '';
+  return (
+    digitsFromUnknown(carrier.dotNumber) ||
+    digitsFromUnknown(carrier.dot_number) ||
+    digitsFromUnknown(carrier.usdot)
+  );
+}
+
 function matchedRaw(
   raw: unknown,
   usdot: string | null | undefined,
 ): CarrierLike | null {
   if (!raw || typeof raw !== 'object') return null;
   if (!fmcsaRawBelongsToCanonicalUsdot(raw, usdot)) return null;
-  return unwrapFmcsaCarrier(raw);
+  const carrier = unwrapFmcsaCarrier(raw);
+  const canonical = usdotDigits(usdot);
+  const nestedDot = usdotFromCarrierLike(carrier);
+  if (canonical && canonical !== '0' && nestedDot && nestedDot !== canonical) {
+    return null;
+  }
+  return carrier;
 }
 
 function isActiveAuthorityCode(code: string | null | undefined): boolean {
@@ -221,9 +240,9 @@ export function decodeSafetyRating(
   const raw = (value ?? '').trim();
   if (!raw) return null;
   const upper = raw.toUpperCase();
-  if (upper === 'S' || /satisfactory/i.test(raw)) return 'Satisfactory';
-  if (upper === 'C' || /conditional/i.test(raw)) return 'Conditional';
-  if (upper === 'U' || /unsatisfactory/i.test(raw)) return 'Unsatisfactory';
+  if (upper === 'U' || /\bunsatisfactory\b/i.test(raw)) return 'Unsatisfactory';
+  if (upper === 'S' || /\bsatisfactory\b/i.test(raw)) return 'Satisfactory';
+  if (upper === 'C' || /\bconditional\b/i.test(raw)) return 'Conditional';
   if (
     upper === 'N' ||
     upper === 'NONE' ||
@@ -490,7 +509,10 @@ export function resolveRegulatoryEvidence(
     snapshotAsOfLabel = formatUtcDay(snapshot.asOf);
     authorityActive = input.outOfService ? false : true;
     operatingAuthorityText = rawAuthorityText;
-    if (snapshot.householdGoodsMotorCarrier) interstateHhg = 'current';
+    if (input.outOfService) {
+      interstateHhg = 'inactive';
+      authorityStatusText = 'Out-of-service order reported';
+    } else if (snapshot.householdGoodsMotorCarrier) interstateHhg = 'current';
     else if (snapshot.householdGoodsBroker) interstateHhg = 'broker_record';
     else interstateHhg = 'unknown';
   } else if (raw) {

@@ -235,11 +235,14 @@ export function resolveCompanyTypeBadges(input: TypeBadgeInput): CompanyTypeBadg
   const snapshot = findReviewedSaferSnapshot(input.usdotNumber);
   if (snapshot || evidence.source === 'fmcsa_raw') {
     const badges: CompanyTypeBadge[] = [];
-    if (evidence.role === 'Carrier / Broker') badges.push(CARRIER_BROKER_BADGE);
-    else if (evidence.role === 'Broker') badges.push(BROKER_BADGE);
-    else if (evidence.serviceScope === 'intrastate' && evidence.role !== 'Carrier') {
+    const interstateAuthorityActive =
+      evidence.interstateHhgAuthority === 'current' ||
+      (evidence.authorityActive === true && evidence.serviceScope !== 'intrastate');
+    if (evidence.serviceScope === 'intrastate' && !interstateAuthorityActive) {
       badges.push(LOCAL_MOVER_BADGE);
-    } else if (evidence.role === 'Carrier') badges.push(CARRIER_BADGE);
+    } else if (evidence.role === 'Carrier / Broker') badges.push(CARRIER_BROKER_BADGE);
+    else if (evidence.role === 'Broker') badges.push(BROKER_BADGE);
+    else if (evidence.role === 'Carrier') badges.push(CARRIER_BADGE);
     else if (snapshot) {
       if (snapshot.entityType === 'Carrier/Broker') badges.push(CARRIER_BROKER_BADGE);
       else if (snapshot.entityType === 'Broker') badges.push(BROKER_BADGE);
