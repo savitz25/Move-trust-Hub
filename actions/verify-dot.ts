@@ -184,6 +184,19 @@ export async function verifyCarrierNumber(
 
   const integrity=directory.preview?.identifierIntegrity;
   if(integrity && preview) preview={...preview,mcNumber:undefined,identifierIntegrity:integrity};
+  if (directory.preview && preview && !integrity) {
+    preview = {
+      ...preview,
+      legalName: directory.preview.legalName ?? preview.legalName,
+      dbaName: directory.preview.dbaName ?? preview.dbaName,
+      usdot: directory.preview.usdot ?? preview.usdot,
+      mcNumber: directory.preview.mcNumber ?? preview.mcNumber,
+      entityType: directory.preview.entityType ?? preview.entityType,
+      authorityStatus: directory.preview.authorityStatus ?? preview.authorityStatus,
+      safetyRating: directory.preview.safetyRating ?? preview.safetyRating,
+      powerUnits: directory.preview.powerUnits ?? preview.powerUnits,
+    };
+  }
   logger.info('dot.verification_completed', {
     numberType: carrier.type,
     logged,

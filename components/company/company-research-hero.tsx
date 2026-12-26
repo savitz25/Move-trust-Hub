@@ -12,10 +12,10 @@ import {
   evidenceSummary,
   formatObservedRefresh,
   namesDiffer,
-  researchRole,
   roleExplanation,
 } from '@/lib/company/research-profile';
 import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 import type { Company } from '@/types';
 
 export function CompanyResearchHero({
@@ -25,23 +25,26 @@ export function CompanyResearchHero({
   company: Company;
   duplicateNameCount?: number;
 }) {
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
   const shown = companyForRoleDisplay(company);
   const auth = authorityFieldsForDisplay(company);
   const legalDiffers = namesDiffer(shown);
-  const legal = shown.fmcsaLegalName?.trim() || null;
+  const legal = shown.fmcsaLegalName?.trim() || evidence.legalName || null;
   const usdot = company.usdotNumber?.trim() || '';
-  const mc = shown.mcNumber?.trim() || '';
-  const role = researchRole(shown);
-  const authority = auth.citeSnapshot ? auth.statusText : authorityLabel(company);
-  const refresh = auth.citeSnapshot
-    ? auth.refreshText
+  const mc = shown.mcNumber?.trim() || evidence.mcDigits || '';
+  const role = evidence.role;
+  const authority = evidence.citeSnapshot || evidence.source === 'fmcsa_raw'
+    ? evidence.authorityStatusText
+    : authorityLabel(company);
+  const refresh = evidence.evidenceAsOfLabel
+    ? evidence.refreshText
     : (formatObservedRefresh(company.fmcsaLastChecked) ?? 'FMCSA data not yet refreshed');
   const verifyHref = usdot
     ? buildVerifyDotHref(`DOT ${usdot}`, { type: 'DOT', value: usdot.replace(/\D/g, ''), display: `DOT ${usdot}` })
     : mc
       ? buildVerifyDotHref(`MC ${mc}`, { type: 'MC', value: mc.replace(/\D/g, ''), display: `MC ${mc}` })
       : '/verify-dot';
-  const evidence = evidenceSummary(company);
+  const evidenceRows = evidenceSummary(company);
 
   const actionClass =
     'inline-flex min-h-11 w-full items-center justify-center rounded-lg px-4 text-sm font-medium sm:w-auto';
@@ -304,7 +307,7 @@ export function CompanyResearchHero({
         <div>
           <h2 className="text-sm font-semibold text-[#0A2540]">What we know</h2>
           <ul className="mt-2 space-y-1 text-sm">
-            {evidence.map((row) => (
+            {evidenceRows.map((row) => (
               <li key={row.label}>
                 <span className="font-medium">{row.label}: </span>
                 {row.status}

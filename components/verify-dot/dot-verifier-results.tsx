@@ -83,10 +83,17 @@ export function DotVerifierResults({
     hasPreview && Boolean(preview) && isActiveBrokerInterstatePath(authorityRouting);
 
   /** USDOT active carrier without interstate OA → local only (not brokers) */
+  const directoryShowsInterstate =
+    inDirectory &&
+    Boolean(preview?.authorityStatus) &&
+    /common:\s*active|contract:\s*active|broker:\s*active|household goods|authorized for/i.test(
+      preview?.authorityStatus ?? '',
+    );
   const forceLocalFromAuthority =
     hasPreview &&
     Boolean(preview) &&
     !activeBrokerPath &&
+    !directoryShowsInterstate &&
     shouldForceIntrastateFromAuthority(authorityRouting);
 
   const statusBanner = inDirectory ? (

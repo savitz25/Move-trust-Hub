@@ -26,6 +26,8 @@ import {
 } from '@/lib/intelligence/home-classify';
 import { authorityLabel, researchRole } from '@/lib/company/research-profile';
 import { formatAuthorityStatus } from '@/lib/fmcsa/carrier-fields';
+import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
+import { fmcsaRawBelongsToCanonicalUsdot } from '@/lib/companies/public-display-name';
 
 const INTERNAL_PUBLICATION_STATES = 'REVIEW_REQUIRED,INACTIVE,INGESTED,CLASSIFIED';
 const VISIBLE_OR = `publication_state.is.null,publication_state.not.in.(${INTERNAL_PUBLICATION_STATES})`;
@@ -141,10 +143,13 @@ type CompanyRow = {
   fmcsa_complaints?: number | null;
   complaints_last_12m?: number | null;
   fmcsa_raw?: Record<string, unknown> | null;
+  service_scope?: string | null;
+  fmcsa_safety_rating?: string | null;
+  out_of_service?: boolean | null;
 };
 
 const COMPANY_COLS =
-  'id, name, slug, usdot_number, mc_number, entity_type, headquarters, authority_active, fmcsa_last_checked, publication_state, fmcsa_legal_name, data_hash';
+  'id, name, slug, usdot_number, mc_number, entity_type, headquarters, authority_active, fmcsa_last_checked, publication_state, fmcsa_legal_name, data_hash, fmcsa_raw, service_scope, fmcsa_safety_rating';
 
 function roleTypes(role?: string, includeDual = true): string[] {
   if (role === 'carrier_broker') return [...DIRECTORY_DUAL_ENTITY_TYPES];
@@ -175,30 +180,54 @@ function operatingAuthorityFromRow(row: CompanyRow): string | null {
 }
 
 
+function evidenceFromAskRow(row: CompanyRow) {
+  const rawMatches = fmcsaRawBelongsToCanonicalUsdot(row.fmcsa_raw, row.usdot_number);
+  return resolveRegulatoryEvidence({
+    id: row.id,
+    usdotNumber: row.usdot_number,
+    mcNumber: row.mc_number,
+    fmcsaLegalName: row.fmcsa_legal_name,
+    dbaName: row.sourceDba ?? null,
+    entityType: row.entity_type,
+    serviceScope:
+      row.service_scope === 'intrastate' || row.service_scope === 'interstate'
+        ? row.service_scope
+        : null,
+    authorityActive: row.authority_active,
+    outOfService: row.out_of_service ?? null,
+    fmcsaLastChecked: row.fmcsa_last_checked,
+    fmcsaSafetyRating: row.fmcsa_safety_rating,
+    fmcsaRaw: rawMatches ? row.fmcsa_raw ?? null : null,
+  });
+}
+
 function cardFromCompany(row: CompanyRow, why: string, extra?: Partial<AskCard>): AskCard {
   const integrity=associationIntegrity({id:row.id,usdot:row.usdot_number,mc:row.mc_number,checkedAt:row.fmcsa_last_checked,fingerprint:row.data_hash});
+  const evidence = evidenceFromAskRow(row);
   const company = {
-    entityType: row.entity_type ?? '',
+    entityType: evidence.entityType ?? row.entity_type ?? '',
     services: [] as import('@/types').ServiceType[],
-    authorityActive: row.authority_active,
+    authorityActive: evidence.authorityActive,
     name: row.name,
-    fmcsaLegalName: row.fmcsa_legal_name,
+    fmcsaLegalName: evidence.legalName ?? row.fmcsa_legal_name,
+    usdotNumber: row.usdot_number ?? '',
+    fmcsaRaw: row.fmcsa_raw ?? null,
   };
-  const role = researchRole(company);
+  const role = evidence.role === 'Unknown' ? researchRole(company) : evidence.role;
   const pub = (row.publication_state ?? 'PUBLISHABLE') as PublicationState;
   const indexable = !row.publication_state || isIndexablePublication(pub);
   return {
     entityId: row.id,
     displayName: row.name,
-    legalName: row.fmcsa_legal_name,
-    dba: row.sourceDba ?? null,
-    usdot: row.usdot_number,
-    mc: row.mc_number,
+    legalName: evidence.legalName ?? row.fmcsa_legal_name,
+    dba: evidence.dbaName ?? row.sourceDba ?? null,
+    usdot: evidence.usdot ?? row.usdot_number,
+    mc: integrity ? null : evidence.mcDigits || row.mc_number,
     role,
     fmcsaStatus: authorityLabel(company),
     headquarters: row.headquarters,
     floridaIm: null,
-    operatingAuthority: operatingAuthorityFromRow(row),
+    operatingAuthority: evidence.operatingAuthorityText ?? operatingAuthorityFromRow(row),
     href: indexable && row.slug ? `/companies/${row.slug}` : null,
     publicationNote: indexable
       ? null
@@ -206,7 +235,7 @@ function cardFromCompany(row: CompanyRow, why: string, extra?: Partial<AskCard>)
     whyMatched: why,
     complaintsNote: null,
     sourceLastChecked: row.fmcsa_last_checked ?? null,
-    officialAsOf: null,
+    officialAsOf: evidence.citeSnapshot ? evidence.evidenceAsOf : null,
     ...extra,
     ...(integrity ? {mc:null,identifierIntegrity:integrity,officialVerificationUrl:integrity.officialUrl??undefined} : {}),
   };

@@ -3,6 +3,7 @@ import { Building2, MapPin } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import { companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
 import type { Company } from '@/types';
 
@@ -18,7 +19,16 @@ export function CompanyProfileIdentity({
   presentation?: 'default' | 'florida-state-wave';
 }) {
   const stateOnly = presentation === 'florida-state-wave';
-  const company = stateOnly ? source : companyForRoleDisplay(source);
+  const evidence = resolveRegulatoryEvidenceFromCompany(source);
+  const company = stateOnly
+    ? source
+    : {
+        ...companyForRoleDisplay(source),
+        serviceScope: evidence.serviceScope ?? source.serviceScope,
+        entityType: evidence.entityType ?? source.entityType,
+        mcNumber: source.identifierIntegrity ? '' : evidence.mcDigits || source.mcNumber,
+        fmcsaLegalName: evidence.legalName ?? source.fmcsaLegalName,
+      };
   const hq = parseHeadquarters(company.headquarters);
   const legal =
     company.fmcsaLegalName?.trim() &&

@@ -22,6 +22,18 @@ export type ReviewedSaferSnapshot = {
   registrationNote: string | null;
 };
 
+function usdotKey(value: string | null | undefined): string {
+  return String(value ?? '').replace(/\D/g, '').replace(/^0+/, '');
+}
+
+export function findReviewedSaferSnapshot(
+  usdot: string | null | undefined,
+): ReviewedSaferSnapshot | null {
+  const key = usdotKey(usdot);
+  if (!key || key === '0') return null;
+  return reviewedSaferSnapshots.find((row) => usdotKey(row.usdot) === key) ?? null;
+}
+
 export const reviewedSaferSnapshots: readonly ReviewedSaferSnapshot[] = [
   {
     usdot: '614506',

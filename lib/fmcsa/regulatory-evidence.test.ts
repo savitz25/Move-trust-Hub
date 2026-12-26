@@ -1,0 +1,447 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import type { Company } from '@/types';
+import { buildBeforeYouBook } from '@/lib/company/before-you-book';
+import { researchRole } from '@/lib/company/research-profile';
+import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges';
+import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
+import {
+  applyRegulatoryEvidenceToCompany,
+  resolveRegulatoryEvidence,
+  resolveRegulatoryEvidenceFromCompany,
+} from '@/lib/fmcsa/regulatory-evidence';
+import { companyToMoverEmailData } from '@/lib/emails/mover-details';
+import { getLicenseDisplay } from '@/lib/trust/company-display-policy';
+
+function company(partial: Partial<Company>): Company {
+  return {
+    id: partial.id ?? 'c1',
+    slug: partial.slug ?? 'example-mover',
+    name: partial.name ?? 'Example Mover',
+    shortDescription: '',
+    description: '',
+    foundedYear: 0,
+    headquarters: '',
+    website: '',
+    usdotNumber: '',
+    mcNumber: '',
+    fmcsaSafetyRating: 'Not Rated',
+    fmcsaComplaints: 0,
+    fmcsaShipments: 0,
+    bbbRating: 'NR',
+    bbbAccredited: false,
+    overallRating: 0,
+    reviewCount: 0,
+    reputationScore: 0,
+    yearsInBusiness: 0,
+    avgPricePerMove: 0,
+    priceRange: '',
+    coverage: 'Continental US',
+    services: [],
+    specialties: [],
+    ratingBreakdown: { fiveStar: 0, fourStar: 0, threeStar: 0, twoStar: 0, oneStar: 0 },
+    isVerified: false,
+    lastUpdated: '',
+    ...partial,
+  };
+}
+
+const americanVanLines = company({
+  id: 'american-van-lines',
+  slug: 'american-van-lines',
+  name: 'American Van Lines',
+  usdotNumber: '614506',
+  mcNumber: '295026',
+  entityType: 'Carrier',
+  serviceScope: 'intrastate',
+  authorityActive: null,
+  fmcsaSafetyRating: 'Not Rated',
+  fmcsaLastChecked: '2026-11-25T06:01:27.096+00:00',
+  fmcsaComplaints: 51,
+  fmcsaRaw: {
+    dotNumber: 614506,
+    legalName: 'AMERICAN VAN LINES INC',
+    commonAuthorityStatus: 'A',
+    contractAuthorityStatus: 'A',
+    brokerAuthorityStatus: 'N',
+    safetyRating: 'S',
+    totalPowerUnits: 81,
+    bipdInsuranceOnFile: '1000',
+    cargoInsuranceOnFile: '0',
+    carrierOperation: { carrierOperationDesc: 'Interstate' },
+    allowedToOperate: 'Y',
+  },
+});
+
+const ameriSafe = company({
+  id: 'amerisafe',
+  slug: 'amerisafe-van-lines',
+  name: 'Amerisafe Van Lines',
+  usdotNumber: '3341650',
+  mcNumber: '1066696',
+  entityType: 'Carrier',
+  serviceScope: 'intrastate',
+  authorityActive: true,
+  fmcsaSafetyRating: 'Not Rated',
+  fmcsaLastChecked: '2026-11-25T06:01:27.567+00:00',
+  fmcsaComplaints: 47,
+  fmcsaRaw: {
+    dotNumber: 3341650,
+    legalName: 'AMS MOVING INC',
+    dbaName: 'AMERISAFE VANLINES',
+    commonAuthorityStatus: 'A',
+    contractAuthorityStatus: 'N',
+    brokerAuthorityStatus: 'A',
+    safetyRating: 'S',
+    totalPowerUnits: 6,
+    bipdInsuranceOnFile: '750',
+    carrierOperation: { carrierOperationDesc: 'Interstate' },
+    allowedToOperate: 'Y',
+  },
+});
+
+const gentleGiant = company({
+  id: 'gentle-giant',
+  slug: 'gentle-giant-moving',
+  name: 'Gentle Giant Moving Company',
+  usdotNumber: '373544',
+  mcNumber: '228137',
+  entityType: 'Carrier',
+  serviceScope: 'interstate',
+  fmcsaSafetyRating: 'Satisfactory',
+  fmcsaLastChecked: '2026-11-25T00:00:00.000Z',
+});
+
+const united = company({
+  id: 'united',
+  slug: 'united-van-lines',
+  name: 'United Van Lines',
+  usdotNumber: '77949',
+  mcNumber: '67234',
+  entityType: 'Carrier/Broker',
+  serviceScope: 'interstate',
+  fmcsaComplaints: 214,
+  fmcsaSafetyRating: 'Not Rated',
+  fmcsaLastChecked: '2026-11-25T00:00:00.000Z',
+  fmcsaRaw: {
+    dotNumber: 77949,
+    legalName: 'UNITED VAN LINES LLC',
+    dbaName: 'UNITED VAN LINES',
+    safetyRating: 'S',
+    totalPowerUnits: 4731,
+    bipdInsuranceOnFile: '5000',
+    commonAuthorityStatus: 'A',
+    brokerAuthorityStatus: 'A',
+    carrierOperation: { carrierOperationDesc: 'Interstate' },
+  },
+});
+
+const pureBroker = company({
+  id: 'broker-1',
+  slug: 'example-broker',
+  name: 'Example Broker',
+  usdotNumber: '5550001',
+  mcNumber: '111111',
+  entityType: 'Broker',
+  serviceScope: 'interstate',
+  authorityActive: true,
+  fmcsaRaw: {
+    dotNumber: 5550001,
+    legalName: 'EXAMPLE BROKER LLC',
+    commonAuthorityStatus: 'N',
+    contractAuthorityStatus: 'N',
+    brokerAuthorityStatus: 'A',
+    carrierOperation: { carrierOperationDesc: 'Interstate' },
+  },
+});
+
+const intrastateOnly = company({
+  id: 'local-1',
+  slug: 'local-only-mover',
+  name: 'Local Only Mover',
+  usdotNumber: '5550002',
+  mcNumber: '',
+  entityType: 'Carrier',
+  serviceScope: 'intrastate',
+  authorityActive: false,
+  fmcsaRaw: {
+    dotNumber: 5550002,
+    legalName: 'LOCAL ONLY MOVER LLC',
+    commonAuthorityStatus: 'N',
+    contractAuthorityStatus: 'N',
+    brokerAuthorityStatus: 'N',
+    carrierOperation: { carrierOperationDesc: 'Intrastate' },
+    totalPowerUnits: 3,
+  },
+});
+
+const sparse = company({
+  id: 'sparse-1',
+  slug: 'sparse-mover',
+  name: 'Sparse Mover',
+  usdotNumber: '5550003',
+  mcNumber: '',
+  entityType: null,
+  serviceScope: null,
+  authorityActive: null,
+  fmcsaSafetyRating: 'Not Rated',
+  fmcsaLastChecked: null,
+  fmcsaRaw: null,
+});
+
+type SurfaceFacts = {
+  mc: string;
+  role: string;
+  scope: string | null | undefined;
+  safety: string;
+  authority: string;
+  insurance: string;
+  fleet: number | null;
+  freshness: string | null;
+};
+
+function factsFromResolver(row: Company): SurfaceFacts {
+  const evidence = resolveRegulatoryEvidenceFromCompany(row);
+  return {
+    mc: evidence.mcDigits,
+    role: evidence.role,
+    scope: evidence.serviceScope,
+    safety: evidence.safetyRating,
+    authority: evidence.authorityStatusText,
+    insurance: evidence.insuranceLabel,
+    fleet: evidence.powerUnits,
+    freshness: evidence.evidenceAsOfLabel,
+  };
+}
+
+function factsFromProfile(row: Company): SurfaceFacts {
+  const shown = companyForRoleDisplay(row);
+  const auth = authorityFieldsForDisplay(row);
+  const book = buildBeforeYouBook(row);
+  return {
+    mc: (auth.mcNumber || shown.mcNumber || '').replace(/\D/g, '').replace(/^0+/, ''),
+    role: researchRole(shown.usdotNumber ? shown : row),
+    scope: shown.serviceScope,
+    safety: resolveRegulatoryEvidenceFromCompany(row).safetyRating,
+    authority: auth.statusText,
+    insurance: book.rows.find((item) => item.id === 'insurance')?.value ?? '',
+    fleet: resolveRegulatoryEvidenceFromCompany(row).powerUnits,
+    freshness: book.rows.find((item) => item.id === 'freshness')?.value ?? null,
+  };
+}
+
+function factsFromBeforeYouBook(row: Company): Pick<SurfaceFacts, 'role' | 'insurance' | 'fleet' | 'freshness'> & { authority: string } {
+  const book = buildBeforeYouBook(row);
+  const fleetDetail = book.rows.find((item) => item.id === 'complaints')?.detail ?? '';
+  const fleetMatch = fleetDetail.match(/([\d,]+) power units/);
+  return {
+    role: book.rows.find((item) => item.id === 'business-role')?.value ?? '',
+    insurance: book.rows.find((item) => item.id === 'insurance')?.value ?? '',
+    fleet: fleetMatch ? Number(fleetMatch[1]!.replace(/,/g, '')) : null,
+    freshness: book.rows.find((item) => item.id === 'freshness')?.value ?? null,
+    authority: book.rows.find((item) => item.id === 'hhg-authority')?.value ?? '',
+  };
+}
+
+function factsFromCompare(row: Company): Pick<SurfaceFacts, 'mc' | 'safety'> {
+  const license = getLicenseDisplay(row);
+  return {
+    mc: (license.mc ?? row.mcNumber ?? '').replace(/\D/g, '').replace(/^0+/, ''),
+    safety: resolveRegulatoryEvidenceFromCompany(row).safetyRating,
+  };
+}
+
+function factsFromEmail(row: Company): Pick<SurfaceFacts, 'mc' | 'safety'> {
+  const email = companyToMoverEmailData(row);
+  return {
+    mc: email.mcNumber.replace(/\D/g, '').replace(/^0+/, ''),
+    safety: email.fmcsaSafetyRating,
+  };
+}
+
+function factsFromAsk(row: Company): Pick<SurfaceFacts, 'mc' | 'role' | 'authority'> {
+  const evidence = resolveRegulatoryEvidence({
+    usdotNumber: row.usdotNumber,
+    mcNumber: row.mcNumber,
+    entityType: row.entityType,
+    serviceScope: row.serviceScope,
+    authorityActive: row.authorityActive,
+    fmcsaLastChecked: row.fmcsaLastChecked,
+    fmcsaRaw: row.fmcsaRaw ?? null,
+    fmcsaLegalName: row.fmcsaLegalName,
+  });
+  return {
+    mc: evidence.mcDigits,
+    role: evidence.role,
+    authority: evidence.operatingAuthorityText ?? evidence.authorityStatusText,
+  };
+}
+
+test('American Van Lines resolves interstate HHG authority, fleet, insurance, and safety from snapshot + raw', () => {
+  const evidence = resolveRegulatoryEvidenceFromCompany(americanVanLines);
+  assert.equal(evidence.mcDigits, '294798');
+  assert.equal(evidence.withheldStoredMc, '295026');
+  assert.equal(evidence.role, 'Carrier');
+  assert.equal(evidence.serviceScope, 'interstate');
+  assert.equal(evidence.safetyRating, 'Satisfactory');
+  assert.equal(evidence.powerUnits, 81);
+  assert.equal(evidence.insuranceLabel, 'On file');
+  assert.match(evidence.insuranceDetail, /BIPD/);
+  assert.equal(evidence.interstateHhgAuthority, 'current');
+  assert.equal(evidence.citeSnapshot, true);
+  assert.match(evidence.evidenceAsOfLabel ?? '', /Dec 20, 2026/);
+
+  const applied = applyRegulatoryEvidenceToCompany(americanVanLines);
+  assert.equal(applied.mcNumber, '294798');
+  assert.equal(applied.serviceScope, 'interstate');
+  assert.equal(applied.fmcsaSafetyRating, 'Satisfactory');
+  assert.equal(applied.powerUnits, 81);
+
+  const book = factsFromBeforeYouBook(americanVanLines);
+  assert.equal(book.role, 'Carrier');
+  assert.equal(book.authority, 'Current record');
+  assert.equal(book.insurance, 'On file');
+  assert.equal(book.fleet, 81);
+  assert.match(book.freshness ?? '', /Dec 20, 2026/);
+
+  const profile = factsFromProfile(americanVanLines);
+  const resolver = factsFromResolver(americanVanLines);
+  assert.equal(profile.mc, resolver.mc);
+  assert.equal(profile.role, resolver.role);
+  assert.equal(profile.scope, 'interstate');
+  assert.equal(factsFromCompare(americanVanLines).mc, '294798');
+  assert.equal(factsFromEmail(americanVanLines).mc, '294798');
+  assert.equal(factsFromAsk(americanVanLines).mc, '294798');
+  assert.doesNotMatch(
+    [
+      profile.mc,
+      factsFromCompare(americanVanLines).mc,
+      factsFromEmail(americanVanLines).mc,
+      buildBeforeYouBook(americanVanLines).rows.map((row) => row.value + row.detail).join(' '),
+    ].join(' '),
+    /295026/,
+  );
+});
+
+test('AmeriSafe Van Lines is Carrier / Broker with interstate scope from fmcsa_raw', () => {
+  const evidence = resolveRegulatoryEvidenceFromCompany(ameriSafe);
+  assert.equal(evidence.role, 'Carrier / Broker');
+  assert.equal(evidence.entityType, 'Carrier/Broker');
+  assert.equal(evidence.serviceScope, 'interstate');
+  assert.equal(evidence.legalName, 'AMS MOVING INC');
+  assert.equal(evidence.dbaName, 'AMERISAFE VANLINES');
+  assert.equal(evidence.safetyRating, 'Satisfactory');
+  assert.equal(evidence.powerUnits, 6);
+  assert.equal(evidence.insuranceLabel, 'On file');
+  assert.match(evidence.operatingAuthorityText ?? '', /Common: Active/);
+  assert.match(evidence.operatingAuthorityText ?? '', /Broker: Active/);
+  assert.equal(evidence.interstateHhgAuthority, 'current');
+
+  const book = factsFromBeforeYouBook(ameriSafe);
+  assert.equal(book.role, 'Carrier / Broker');
+  assert.equal(book.authority, 'Current record');
+  assert.equal(book.insurance, 'On file');
+  assert.equal(book.fleet, 6);
+
+  const badges = resolveCompanyTypeBadgesFromCompany(ameriSafe).map((badge) => badge.label);
+  assert.ok(badges.includes('Carrier + Broker'));
+  assert.equal(badges.includes('Local / Intrastate'), false);
+
+  const ask = factsFromAsk(ameriSafe);
+  assert.equal(ask.role, 'Carrier / Broker');
+  assert.match(ask.authority, /Broker: Active/);
+  assert.equal(researchRole(ameriSafe), 'Carrier / Broker');
+});
+
+test('Gentle Giant withheld stale MC-228137 on compare, email, and resolver', () => {
+  const evidence = resolveRegulatoryEvidenceFromCompany(gentleGiant);
+  assert.equal(evidence.mcDigits, '218762');
+  assert.equal(evidence.withheldStoredMc, '228137');
+  assert.equal(factsFromCompare(gentleGiant).mc, '218762');
+  assert.equal(factsFromEmail(gentleGiant).mc, '218762');
+  assert.equal(factsFromAsk(gentleGiant).mc, '218762');
+  assert.equal(companyForRoleDisplay(gentleGiant).mcNumber, '218762');
+  const summary = [
+    factsFromCompare(gentleGiant).mc,
+    factsFromEmail(gentleGiant).mc,
+    getLicenseDisplay(gentleGiant).mc ?? '',
+  ].join(' ');
+  assert.doesNotMatch(summary, /228137/);
+});
+
+test('United Van Lines shows fleet context next to complaint evidence', () => {
+  const evidence = resolveRegulatoryEvidenceFromCompany(united);
+  assert.equal(evidence.powerUnits, 4731);
+  assert.equal(evidence.safetyRating, 'Satisfactory');
+  assert.equal(evidence.role, 'Carrier / Broker');
+  const book = buildBeforeYouBook(united);
+  assert.equal(book.rows.find((row) => row.id === 'complaints')?.value, '214');
+  assert.match(book.rows.find((row) => row.id === 'complaints')?.detail ?? '', /4,731 power units/);
+});
+
+test('pure broker, intrastate-only, and sparse records stay honest', () => {
+  const broker = resolveRegulatoryEvidenceFromCompany(pureBroker);
+  assert.equal(broker.role, 'Broker');
+  assert.equal(broker.interstateHhgAuthority, 'broker_record');
+  assert.equal(buildBeforeYouBook(pureBroker).rows.find((row) => row.id === 'business-role')?.value, 'Broker');
+  assert.equal(buildBeforeYouBook(pureBroker).rows.find((row) => row.id === 'hhg-authority')?.value, 'Unknown');
+
+  const local = resolveRegulatoryEvidenceFromCompany(intrastateOnly);
+  assert.equal(local.serviceScope, 'intrastate');
+  assert.equal(local.interstateHhgAuthority, 'not_current');
+  assert.equal(local.powerUnits, 3);
+  assert.equal(local.insuranceLabel, 'Needs confirmation');
+
+  const empty = resolveRegulatoryEvidenceFromCompany(sparse);
+  assert.equal(empty.role, 'Unknown');
+  assert.equal(empty.insuranceLabel, 'Needs confirmation');
+  assert.equal(empty.powerUnits, null);
+  assert.equal(empty.safetyRating, 'Not Rated');
+  assert.equal(empty.authorityActive, null);
+  const book = buildBeforeYouBook(sparse);
+  assert.equal(book.rows.find((row) => row.id === 'insurance')?.value, 'Needs confirmation');
+  assert.equal(book.rows.find((row) => row.id === 'freshness')?.value, 'Refresh date unavailable');
+  assert.equal(book.rows.find((row) => row.id === 'business-role')?.value, 'Unknown');
+  assert.equal(book.rows.find((row) => row.id === 'hhg-authority')?.value, 'Unknown');
+});
+
+test('mismatched fmcsa_raw is ignored rather than applied to the wrong USDOT', () => {
+  const evidence = resolveRegulatoryEvidence({
+    usdotNumber: '1111111',
+    mcNumber: '222222',
+    entityType: 'Carrier',
+    serviceScope: 'interstate',
+    authorityActive: true,
+    fmcsaRaw: {
+      dotNumber: 9999999,
+      commonAuthorityStatus: 'A',
+      brokerAuthorityStatus: 'A',
+      totalPowerUnits: 99,
+      bipdInsuranceOnFile: '750',
+      safetyRating: 'S',
+    },
+  });
+  assert.equal(evidence.source, 'stored_columns');
+  assert.equal(evidence.role, 'Carrier');
+  assert.equal(evidence.powerUnits, null);
+  assert.equal(evidence.insuranceLabel, 'Needs confirmation');
+  assert.equal(evidence.safetyRating, 'Not Rated');
+});
+
+test('cross-surface MC, role, and safety stay aligned for the named movers', () => {
+  for (const row of [americanVanLines, ameriSafe, gentleGiant, united]) {
+    const resolver = factsFromResolver(row);
+    const profile = factsFromProfile(row);
+    const compare = factsFromCompare(row);
+    const email = factsFromEmail(row);
+    const ask = factsFromAsk(row);
+    assert.equal(profile.mc, resolver.mc, row.slug);
+    assert.equal(compare.mc, resolver.mc, row.slug);
+    assert.equal(email.mc, resolver.mc, row.slug);
+    assert.equal(ask.mc, resolver.mc, row.slug);
+    assert.equal(profile.role, resolver.role, row.slug);
+    assert.equal(ask.role, resolver.role, row.slug);
+    assert.equal(compare.safety, resolver.safety, row.slug);
+    assert.equal(email.safety, resolver.safety, row.slug);
+  }
+});

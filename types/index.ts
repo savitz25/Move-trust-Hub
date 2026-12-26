@@ -68,6 +68,13 @@ export interface Company {
    * Shown in Licensing & Compliance; directory cards use `name` (DBA-preferred).
    */
   fmcsaLegalName?: string | null;
+  /** FMCSA DBA from matched census / reviewed snapshot when distinct. */
+  dbaName?: string | null;
+  /**
+   * Matched FMCSA census payload. Used by the regulatory-evidence resolver.
+   * Directory client DTOs omit this blob.
+   */
+  fmcsaRaw?: Record<string, unknown> | null;
   fmcsaSafetyRating: 'Satisfactory' | 'Conditional' | 'Unsatisfactory' | 'Not Rated';
   fmcsaComplaints: number; // last 2 years reported
   fmcsaShipments: number; // approx reported

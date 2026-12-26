@@ -198,8 +198,8 @@ export default async function CompanyProfilePage({ params }: Props) {
   );
 
   const displayCompany = finalizeCompanyEnrichmentForDisplay(company);
-  const authority = authorityFieldsForDisplay(company);
-  const roleCompany = companyForRoleDisplay(company);
+  const authority = authorityFieldsForDisplay(displayCompany);
+  const roleCompany = companyForRoleDisplay(displayCompany);
   const verification = getCompanyVerificationStatus(displayCompany);
   const verifiedLabel = directoryVerifiedLabel(displayCompany);
   // Single source of truth: Places from googleData / verification_sources; BBB only when confirmed.
@@ -456,7 +456,7 @@ export default async function CompanyProfilePage({ params }: Props) {
             </CardHeader>
             <CardContent className="grid sm:grid-cols-2 gap-x-8 gap-y-4 text-sm">
               <div className="sm:col-span-2">
-                <FmcsaDotCompliance company={company} />
+                <FmcsaDotCompliance company={company} fmcsaRaw={company.fmcsaRaw ?? null} />
               </div>
               <div className="sm:col-span-2">
                 <MetricLabel

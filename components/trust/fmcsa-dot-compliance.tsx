@@ -6,6 +6,7 @@ import {
   resolveEntityTypeLabelForProfile,
 } from '@/lib/fmcsa/entity-type-display';
 import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
+import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 import {
   buildFmcsaSaferUrl,
   normalizeMc,
@@ -104,20 +105,23 @@ function hasFmcsaComplianceContext(
 }
 
 export function FmcsaDotCompliance({ company: source, fmcsaRaw, className = '' }: Props) {
-  const auth = authorityFieldsForDisplay(source);
-  const company = companyForRoleDisplay(source);
+  const sourceWithRaw = { ...source, fmcsaRaw: fmcsaRaw ?? (source as { fmcsaRaw?: Record<string, unknown> | null }).fmcsaRaw ?? null };
+  const auth = authorityFieldsForDisplay(sourceWithRaw);
+  const company = companyForRoleDisplay(sourceWithRaw);
   const usdotLabel = formatUsdot(company.usdotNumber);
   const mcLabel = auth.mcFormatted ?? formatMc(company.mcNumber);
   const hasFmcsaContext = hasFmcsaComplianceContext(company);
 
-  const entityTypeDisplay = resolveEntityTypeLabelForProfile(
-    {
-      entityType: company.entityType,
-      fmcsaRaw,
-      services: company.services,
-    },
-    hasFmcsaContext
-  );
+  const evidence = resolveRegulatoryEvidence(sourceWithRaw);
+  const entityTypeDisplay = evidence.entityType
+    ?? resolveEntityTypeLabelForProfile(
+      {
+        entityType: company.entityType,
+        fmcsaRaw,
+        services: company.services,
+      },
+      hasFmcsaContext
+    );
 
   const physicalAddress =
     company.physicalAddress?.trim() || company.headquarters?.trim() || null;
@@ -153,15 +157,19 @@ export function FmcsaDotCompliance({ company: source, fmcsaRaw, className = '' }
     { label: 'US DOT Status', value: formatUsdotStatus(company.usdotStatus) },
     {
       label: 'Authority Status',
-      value: auth.citeSnapshot ? auth.statusText : formatAuthorityStatus(company),
-      wide: auth.citeSnapshot,
+      value: auth.citeSnapshot || evidence.source === 'fmcsa_raw'
+        ? evidence.authorityStatusText
+        : formatAuthorityStatus(company),
+      wide: auth.citeSnapshot || evidence.source === 'fmcsa_raw',
     },
     {
       label: 'Power Units',
       value:
-        company.powerUnits !== null && company.powerUnits !== undefined
-          ? String(company.powerUnits)
-          : null,
+        evidence.powerUnits !== null && evidence.powerUnits !== undefined
+          ? String(evidence.powerUnits)
+          : company.powerUnits !== null && company.powerUnits !== undefined
+            ? String(company.powerUnits)
+            : null,
     },
     {
       label: 'Physical Address',

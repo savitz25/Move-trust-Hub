@@ -8,17 +8,22 @@ import { normalizeMc, normalizeUsdot } from '@/lib/trust/license-verification';
 import type { FmcsaPreview } from '@/lib/verify-dot/fmcsa';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
 import type { Company } from '@/types';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 
 function companyToPreview(company: Company): FmcsaPreview {
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
   return {
-    legalName: company.name,
-    dbaName: undefined,
+    legalName: evidence.legalName || company.name,
+    dbaName: evidence.dbaName ?? undefined,
     identifierIntegrity: company.identifierIntegrity,
     physicalAddress: company.headquarters || undefined,
-    safetyRating: company.fmcsaSafetyRating,
+    safetyRating: evidence.safetyRating,
     allowedToOperate: company.identifierIntegrity ? undefined : company.isVerified ? 'Y' : undefined,
-    usdot: normalizeUsdot(company.usdotNumber) || undefined,
-    mcNumber: normalizeMc(company.mcNumber) || undefined,
+    usdot: evidence.usdot || normalizeUsdot(company.usdotNumber) || undefined,
+    mcNumber: evidence.mcDigits ? normalizeMc(evidence.mcDigits) || undefined : undefined,
+    entityType: evidence.entityType ?? undefined,
+    authorityStatus: evidence.operatingAuthorityText ?? evidence.authorityStatusText,
+    powerUnits: evidence.powerUnits ?? undefined,
     source: 'directory',
   };
 }
