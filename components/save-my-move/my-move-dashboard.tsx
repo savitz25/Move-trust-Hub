@@ -466,7 +466,7 @@ export function MyMoveDashboard({
       <div className="min-w-0">
         <p className="text-sm text-muted-foreground">
           Signed in as{' '}
-          <span className="font-medium text-foreground break-all">
+          <span className="ph-no-capture font-medium text-foreground break-all" data-ph-mask="">
             {user.email ?? shell.user.email ?? 'Account'}
           </span>
         </p>

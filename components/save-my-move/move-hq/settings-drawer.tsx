@@ -89,7 +89,7 @@ export function SettingsDrawer({
 
             <div className="flex-1 overflow-y-auto px-5 py-5 space-y-6 text-sm">
               <p className="text-muted-foreground">
-                Signed in as <span className="font-medium text-foreground">{email}</span>
+                Signed in as <span className="ph-no-capture font-medium text-foreground" data-ph-mask="">{email}</span>
               </p>
 
               <section>

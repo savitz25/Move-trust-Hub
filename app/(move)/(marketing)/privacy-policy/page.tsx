@@ -28,6 +28,7 @@ const sections = [
       'Save My Move (optional accounts): email address only, saved moving inventories, saved mover shortlists with private notes, saved comparisons, and email preference settings. Accounts are passwordless (Google sign-in or one-time email link).',
       'DOT verification searches: carrier number searched, timestamp, source page, and anonymized IP address for abuse prevention.',
       'Technical data, when analytics is turned on: browser type, pages visited, clicks, referral source, and a session recording. We use PostHog for analytics and session recording. We do not show a separate analytics popup. Text typed into name, email, phone, street address, and password fields is masked and is not included in the recording.',
+      'Signed-in Move accounts are associated with an opaque account identifier, not an email or name, for analytics.',
     ],
   },
   {

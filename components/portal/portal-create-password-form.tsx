@@ -134,7 +134,7 @@ export function PortalCreatePasswordForm({ nextPath, email }: Props) {
                 <span className="flex h-7 w-7 items-center justify-center rounded-full bg-background border text-muted-foreground shrink-0">
                   <Mail className="h-3.5 w-3.5" aria-hidden />
                 </span>
-                <span className="text-muted-foreground truncate">
+                <span className="ph-no-capture text-muted-foreground truncate" data-ph-mask="">
                   Signed in as{' '}
                   <span className="font-medium text-foreground">{email}</span>
                 </span>

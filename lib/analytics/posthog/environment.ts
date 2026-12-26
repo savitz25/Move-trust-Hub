@@ -45,6 +45,13 @@ export function privacySignalBlocksPosthog(signal: BrowserPrivacySignals = readB
   return signal.gpc || signal.dnt === '1' || signal.dnt === 'yes';
 }
 
+/** Admin screens are never collected, including after a client-side navigation. */
+export function isPosthogAdminPath(pathname: string | null | undefined): boolean {
+  if (!pathname) return false;
+  const path = pathname.split('?')[0]?.split('#')[0] || '/';
+  return path === '/admin' || path.startsWith('/admin/');
+}
+
 export function shouldEnablePosthog(): boolean {
   if (analyticsEnvironment() !== 'production') return false;
   if (!posthogProjectToken() || !posthogHost()) return false;
@@ -52,7 +59,7 @@ export function shouldEnablePosthog(): boolean {
   if (typeof window !== 'undefined') {
     const host = window.location.hostname.replace(/^www\./, '').toLowerCase();
     if (host === 'localhost' || host === '127.0.0.1' || host.endsWith('.local')) return false;
-    if (navigator.webdriver) return false;
+    if (typeof navigator !== 'undefined' && navigator.webdriver) return false;
   }
   return true;
 }

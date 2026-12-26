@@ -73,7 +73,7 @@ export default async function PortalDashboardPage() {
         <Card className="p-6 space-y-4">
           <h2 className="text-lg font-semibold">No verified companies yet</h2>
           <p className="text-sm text-muted-foreground">
-            Signed in as <strong>{user.email}</strong>. Claim a directory profile, complete the
+            Signed in as <strong className="ph-no-capture" data-ph-mask="">{user.email}</strong>. Claim a directory profile, complete the
             magic-link step, and wait for ownership approval.
           </p>
           {claimsAfterLink.length > 0 ? (

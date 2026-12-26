@@ -1,7 +1,7 @@
 'use client';
 
-import { analyticsEnvironment, shouldEnablePosthog } from './environment';
-import { getPosthogBrowser } from './posthog-browser';
+import { analyticsEnvironment, isPosthogAdminPath, shouldEnablePosthog } from './environment';
+import { getPosthogBrowser, peekPosthogBrowser } from './posthog-browser';
 import { analyticsDistinctId, sanitizeAnalyticsUrl, stripForbiddenProperties } from './privacy';
 import { TRUSTHUB_HUB, type TrustHubEventName, type TrustHubEventProperties } from './events';
 
@@ -28,6 +28,7 @@ export function captureTrustEvent(
 ): void {
   try {
     if (!shouldEnablePosthog()) return;
+    if (typeof window !== 'undefined' && isPosthogAdminPath(window.location.pathname)) return;
     const payload = commonTrustHubProperties(properties);
     void getPosthogBrowser()
       .then((posthog) => {
@@ -47,6 +48,7 @@ export function captureTrustEvent(
 export function captureSanitizedPageview(pathname: string, href?: string): void {
   try {
     const path = pathname.split('?')[0] || '/';
+    if (isPosthogAdminPath(path)) return;
     if (lastPageviewPath === path) return;
     lastPageviewPath = path;
     captureTrustEvent('$pageview', {
@@ -91,6 +93,7 @@ export function identifyTrustHubUser(distinctId: string | null | undefined): voi
   try {
     if (!analyticsDistinctId(distinctId)) return;
     if (!shouldEnablePosthog()) return;
+    if (typeof window !== 'undefined' && isPosthogAdminPath(window.location.pathname)) return;
     void getPosthogBrowser()
       .then((posthog) => {
         syncPosthogIdentity(posthog, distinctId);
@@ -103,6 +106,10 @@ export function identifyTrustHubUser(distinctId: string | null | undefined): voi
 
 export function resetTrustHubUser(): void {
   try {
+    if (typeof window !== 'undefined' && isPosthogAdminPath(window.location.pathname)) {
+      peekPosthogBrowser()?.reset();
+      return;
+    }
     void getPosthogBrowser()
       .then((posthog) => {
         posthog?.reset();

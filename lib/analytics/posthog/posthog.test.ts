@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import {
   analyticsEnvironment,
+  isPosthogAdminPath,
   posthogHonorsPrivacySignals,
   posthogProjectToken,
   privacySignalBlocksPosthog,
@@ -14,7 +15,7 @@ import {
   stripForbiddenProperties,
 } from './privacy.ts';
 import { isMirroredProductEvent, TRUSTHUB_HUB } from './events.ts';
-import { captureTrustEvent, syncPosthogIdentity } from './capture.ts';
+import { captureSanitizedPageview, captureTrustEvent, syncPosthogIdentity } from './capture.ts';
 
 describe('Move PostHog contract', () => {
   it('uses hub = move', () => {
@@ -124,6 +125,19 @@ describe('Move PostHog contract', () => {
     assert.equal(analyticsDistinctId(accountId), accountId);
   });
 
+  it('admin paths are excluded and other paths are not', () => {
+    assert.equal(isPosthogAdminPath('/admin'), true);
+    assert.equal(isPosthogAdminPath('/admin/'), true);
+    assert.equal(isPosthogAdminPath('/admin/users'), true);
+    assert.equal(isPosthogAdminPath('/admin?tab=1'), true);
+    assert.equal(isPosthogAdminPath('/administrator'), false);
+    assert.equal(isPosthogAdminPath('/my-move'), false);
+    assert.equal(isPosthogAdminPath('/'), false);
+    assert.equal(isPosthogAdminPath(null), false);
+    assert.doesNotThrow(() => captureSanitizedPageview('/admin/users'));
+    assert.doesNotThrow(() => captureTrustEvent('search_submitted', { surface: 'ask_form' }));
+  });
+
   it('quote check and compare stay on the PostHog product list', () => {
     assert.equal(isMirroredProductEvent('move_quote_check_start'), true);
     assert.equal(isMirroredProductEvent('move_quote_check_compare_report'), true);
@@ -184,10 +198,12 @@ describe('Move PostHog contract', () => {
       await new Promise((r) => setTimeout(r, 20));
       return { id: 'sdk' };
     });
+    assert.equal(gate.peek(), null);
     const [a, b, c] = await Promise.all([gate.get(), gate.get(), gate.get()]);
     assert.equal(a, b);
     assert.equal(b, c);
     assert.equal(loads, 1);
+    assert.equal(gate.peek(), a);
   });
 
   it('analytics failure is non-fatal', () => {

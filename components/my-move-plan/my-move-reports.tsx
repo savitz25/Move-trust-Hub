@@ -580,7 +580,7 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
         <div className="flex flex-col gap-3 rounded-2xl border border-primary/15 bg-card px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-muted-foreground">
             Signed in as{' '}
-            <span className="font-medium text-foreground break-all">
+            <span className="ph-no-capture font-medium text-foreground break-all" data-ph-mask="">
               {user.email ?? 'Account'}
             </span>
           </p>

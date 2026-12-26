@@ -3,8 +3,8 @@
 import { useEffect, useRef } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
 import { captureSanitizedPageview, syncPosthogIdentity } from '@/lib/analytics/posthog/capture';
-import { getPosthogBrowser } from '@/lib/analytics/posthog/posthog-browser';
-import { shouldEnablePosthog } from '@/lib/analytics/posthog/environment';
+import { getPosthogBrowser, peekPosthogBrowser } from '@/lib/analytics/posthog/posthog-browser';
+import { isPosthogAdminPath, shouldEnablePosthog } from '@/lib/analytics/posthog/environment';
 
 function PosthogPageviews() {
   const pathname = usePathname();
@@ -14,6 +14,7 @@ function PosthogPageviews() {
   useEffect(() => {
     if (!shouldEnablePosthog()) return;
     const path = pathname || '/';
+    if (isPosthogAdminPath(path)) return;
     void getPosthogBrowser()
       .then((posthog) => {
         if (!posthog) return;
@@ -28,8 +29,10 @@ function PosthogPageviews() {
 }
 
 function PosthogIdentity() {
+  const pathname = usePathname();
+  const excluded = isPosthogAdminPath(pathname);
   useEffect(() => {
-    if (!shouldEnablePosthog()) return;
+    if (!shouldEnablePosthog() || excluded) return;
     let cancelled = false;
     const pull = () => {
       void fetch('/api/analytics/identity', { credentials: 'same-origin' })
@@ -51,16 +54,43 @@ function PosthogIdentity() {
       window.removeEventListener('focus', pull);
       window.removeEventListener('pageshow', pull);
     };
-  }, []);
+  }, [excluded]);
+  return null;
+}
+
+function PosthogAdminGuard() {
+  const pathname = usePathname();
+  const excluded = isPosthogAdminPath(pathname);
+
+  useEffect(() => {
+    if (!shouldEnablePosthog()) return;
+    if (excluded) {
+      peekPosthogBrowser()?.stopSessionRecording();
+      return;
+    }
+    let cancelled = false;
+    void getPosthogBrowser()
+      .then((client) => {
+        if (cancelled || !client) return;
+        if (isPosthogAdminPath(window.location.pathname)) {
+          client.stopSessionRecording();
+          return;
+        }
+        client.startSessionRecording();
+      })
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, [excluded]);
+
   return null;
 }
 
 export function PosthogRoot() {
-  useEffect(() => {
-    void getPosthogBrowser().catch(() => undefined);
-  }, []);
   return (
     <>
+      <PosthogAdminGuard />
       <PosthogPageviews />
       <PosthogIdentity />
     </>

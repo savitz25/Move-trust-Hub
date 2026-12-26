@@ -37,7 +37,46 @@ describe('Move PostHog instrumentation surfaces', () => {
     assert.match(src, /text: true/);
     assert.match(src, /tel: true/);
     assert.match(src, /input\[type="password"\]/);
+    assert.match(src, /\[data-ph-mask\]/);
+    assert.match(src, /\.ph-no-capture/);
+    assert.match(src, /isPosthogAdminPath\(window\.location\.pathname\)/);
     assert.doesNotMatch(src, /opt_out_capturing_by_default/);
+  });
+
+  it('admin screens do not initialize, capture, record, or identify', () => {
+    const rootSrc = readFileSync(join(root, 'components/analytics/posthog-root.tsx'), 'utf8');
+    const captureSrc = readFileSync(join(root, 'lib/analytics/posthog/capture.ts'), 'utf8');
+    const browserSrc = readFileSync(join(root, 'lib/analytics/posthog/posthog-browser.ts'), 'utf8');
+    assert.match(rootSrc, /isPosthogAdminPath/);
+    assert.match(rootSrc, /stopSessionRecording/);
+    assert.match(rootSrc, /startSessionRecording/);
+    assert.match(rootSrc, /peekPosthogBrowser/);
+    assert.match(captureSrc, /isPosthogAdminPath\(path\)/);
+    assert.match(captureSrc, /isPosthogAdminPath\(window\.location\.pathname\)/);
+    assert.match(browserSrc, /if \(isPosthogAdminPath\(window\.location\.pathname\)\) return null/);
+  });
+
+  it('displayed emails and private notes use the recording mask', () => {
+    const files = [
+      'components/save-my-move/my-move-dashboard.tsx',
+      'components/my-move-plan/my-move-reports.tsx',
+      'components/save-my-move/move-hq/settings-drawer.tsx',
+      'components/save-my-move/my-move-create-password-form.tsx',
+      'components/portal/portal-create-password-form.tsx',
+      'app/(move)/portal/page.tsx',
+      'app/(move)/portal/mfa/page.tsx',
+      'components/save-my-move/move-hq/mover-card.tsx',
+    ];
+    for (const file of files) {
+      const src = readFileSync(join(root, file), 'utf8');
+      assert.match(src, /ph-no-capture/);
+      assert.match(src, /data-ph-mask/);
+    }
+  });
+
+  it('identity responses are not stored', () => {
+    const src = readFileSync(join(root, 'app/api/analytics/identity/route.ts'), 'utf8');
+    assert.match(src, /Cache-Control': 'no-store'/);
   });
 
   it('privacy policy names PostHog as analytics and session recording', () => {
@@ -46,6 +85,7 @@ describe('Move PostHog instrumentation surfaces', () => {
     assert.match(src, /session recording/);
     assert.match(src, /do not show a separate analytics popup/i);
     assert.match(src, /password fields is masked/);
+    assert.match(src, /opaque account identifier, not an email or name, for analytics/);
   });
 
   it('page views follow App Router navigations without a consent popup', () => {
