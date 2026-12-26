@@ -56,6 +56,7 @@ export async function GET(request: Request) {
           const { coverageCounties: _c, ...rest } = finalized;
           return stripPublicReputationScore({
             ...rest,
+            reputationScore: 0,
             googleData: finalized.googleData ?? null,
             publicScrapeData: confirmedScrape,
             googleSummary: {

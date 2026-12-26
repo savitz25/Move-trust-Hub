@@ -2,6 +2,7 @@
 
 import {
   useEffect,
+  useLayoutEffect,
   useState,
   type ComponentType,
   type ReactNode,
@@ -9,6 +10,7 @@ import {
 import { usePathname } from 'next/navigation';
 import { useDeferredLoad } from '@/lib/hooks/use-deferred-load';
 import { Ctx, DEFERRED_FALLBACK, type SaveMyMoveContextValue } from '@/components/save-my-move/save-my-move-context';
+import { armIdentityCheckIfUnchecked } from '@/lib/my-move-plan/plan-owner';
 
 /**
  * Routes that need auth/session soon after load (not the anonymous homepage).
@@ -33,6 +35,12 @@ type ProviderComponent = ComponentType<{ onValue: (value: SaveMyMoveContextValue
  * Auth-heavy routes: still deferred slightly, but not gated on interaction only.
  */
 export function DeferredSaveMyMove({ children }: { children: ReactNode }) {
+  // Before children render. A parent useEffect runs after a child has already saved.
+  if (typeof window !== 'undefined') armIdentityCheckIfUnchecked();
+  useLayoutEffect(() => {
+    armIdentityCheckIfUnchecked();
+  }, []);
+
   const pathname = usePathname();
   const authRoute = needsAuthSoon(pathname);
 

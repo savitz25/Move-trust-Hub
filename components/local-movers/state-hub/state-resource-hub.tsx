@@ -26,6 +26,12 @@ import { cn } from '@/lib/utils';
 import { ContinueTrustJourney } from '@/components/network/continue-trust-journey';
 import { journeyGeoFromState } from '@/lib/network/journey-context';
 
+function evidenceLinkLabel(label: string): string {
+  return label
+    .replace(/how we score movers/gi, 'How we present mover evidence')
+    .replace(/paid placement for rankings/gi, 'paid placement');
+}
+
 type Props = {
   pack: StateResourceHubPack;
   /** Full state display name (e.g. "Texas") — required for UI labels. */
@@ -843,11 +849,11 @@ export function StateResourceHub({
               className="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-primary/40 hover:shadow-md"
             >
               <span className="flex items-center justify-between gap-2 text-sm font-semibold text-slate-900 group-hover:text-primary">
-                {tool.label}
+                {evidenceLinkLabel(tool.label)}
                 <ArrowRight className="h-4 w-4 shrink-0 opacity-40 group-hover:opacity-100" />
               </span>
               <span className="mt-1.5 block text-xs leading-relaxed text-slate-600">
-                {tool.description}
+                {evidenceLinkLabel(tool.description)}
               </span>
             </Link>
           ))}
@@ -896,10 +902,10 @@ export function StateResourceHub({
                           ? { target: '_blank', rel: 'noopener noreferrer' }
                           : {})}
                       >
-                        {s.label}
+                        {evidenceLinkLabel(s.label)}
                       </Link>
                     ) : (
-                      <span className="text-xs text-slate-600">{s.label}</span>
+                      <span className="text-xs text-slate-600">{evidenceLinkLabel(s.label)}</span>
                     )}
                   </li>
                 ))}

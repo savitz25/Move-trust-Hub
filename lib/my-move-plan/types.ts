@@ -35,6 +35,13 @@ export type MyMovePlanState = {
   /** Quote Check findings saved onto this plan. Absent on plans saved before this field. */
   quoteChecks?: PlanQuoteCheckSummary[];
   updatedAt: string;
+  /** Stable device id copied onto an account payload so sync does not insert twice. */
+  devicePlanId?: string;
+  /**
+   * Owner of this tab copy: "guest" or an account id.
+   * Absent means the owner is unknown. Stripped before an account upload.
+   */
+  planOwner?: 'guest' | string;
 };
 
 export const MY_MOVE_PLAN_STORAGE_KEY = 'mth-my-move-plan-v1';

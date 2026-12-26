@@ -34,6 +34,8 @@ const KEYS = [
   'ALLOW_NON_CANONICAL_SUPABASE',
   'ENFORCE_CANONICAL_SUPABASE',
   'CI',
+  'NEXT_PUBLIC_MOVE_QA_AUTH_APPROVED',
+  'NEXT_PUBLIC_MOVE_QA_AUTH_ORIGIN',
 ] as const;
 
 function jwt(ref: string, role: string): string {

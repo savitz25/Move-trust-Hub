@@ -1080,16 +1080,18 @@ export default async function LocalMoversCountyPage({ params }: Props) {
         />
 
         <section className="mb-10 rounded-2xl border bg-card p-6">
-          <h2 className="text-lg font-semibold mb-2">How this list is organized</h2>
+          <h2 className="text-lg font-semibold mb-2">How this list is ordered</h2>
           <ul className="text-sm text-muted-foreground space-y-2 leading-relaxed">
             <li>
               • Local and in-county carriers are grouped separately from regional and
-              national carriers. The groups are geographic, not a quality rank.
+              national carriers. The groups describe headquarters distance. They are
+              not a quality rank, a score, or a safer-choice list.
             </li>
             <li>• Names inside each group are alphabetical.</li>
             <li>
               • USDOT, MC, safety rating, BBB standing, and attributed reviews stay on
-              the card when we have them.
+              the card when a source reports them. Move Trust Hub does not calculate a
+              score or a rank.
             </li>
           </ul>
           <p className="text-xs text-muted-foreground mt-3 leading-relaxed">

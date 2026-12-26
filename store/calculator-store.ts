@@ -2,6 +2,14 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { furnitureItems } from '@/data/furniture';
 import {
+  CALCULATOR_SYNC_EVENT,
+  clearCalculatorChangedMark,
+  markCalculatorChangedByViewer,
+  subscribeCalculatorScreenRelease,
+  subscribeCalculatorSync,
+} from '@/lib/my-move-plan/storage';
+import { activeAccountPartition, isOpaqueAccountId } from '@/lib/save-my-move/device-partition';
+import {
   buildPresetInventory,
   type MovePresetId,
 } from '@/lib/moving-calculator/move-presets';
@@ -18,6 +26,8 @@ export interface InventoryItem {
 
 type UndoSnapshot = InventoryItem[];
 
+export type CalculatorListSource = { planId: string; owner: string | null } | null;
+
 interface CalculatorState {
   mode: InputMode;
   inventory: InventoryItem[];
@@ -25,6 +35,8 @@ interface CalculatorState {
   movePreset: MovePresetId | null;
   onboardingDismissed: boolean;
   undoStack: UndoSnapshot[];
+  /** Saved plan this list was loaded from. A list stored before this release has none. */
+  inventorySource: CalculatorListSource;
   /** Session-only route inputs. They are not written to localStorage. */
   pickupZip: string;
   deliveryZip: string;
@@ -56,6 +68,26 @@ const getVolume = (name: string) => furnitureItems.find((i) => i.name === name)?
 const pushUndo = (inventory: InventoryItem[]) =>
   JSON.parse(JSON.stringify(inventory)) as UndoSnapshot;
 
+function normalizeInventorySource(value: unknown): CalculatorListSource {
+  if (!value || typeof value !== 'object') return null;
+  const planId = (value as { planId?: unknown }).planId;
+  if (typeof planId !== 'string' || planId.length === 0) return null;
+  const owner = (value as { owner?: unknown }).owner;
+  return { planId, owner: typeof owner === 'string' && owner.length > 0 ? owner : null };
+}
+
+let suppressCalculatorPersist = false;
+
+function withoutCalculatorPersist(apply: () => void): void {
+  const previous = suppressCalculatorPersist;
+  suppressCalculatorPersist = true;
+  try {
+    apply();
+  } finally {
+    suppressCalculatorPersist = previous;
+  }
+}
+
 export const useCalculatorStore = create<CalculatorState>()(
   persist(
     (set, get) => ({
@@ -65,6 +97,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       movePreset: null,
       onboardingDismissed: false,
       undoStack: [],
+      inventorySource: null,
       pickupZip: '',
       deliveryZip: '',
 
@@ -86,6 +119,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       addItem: (name, room) => {
+        markCalculatorChangedByViewer();
         const itemDef = furnitureItems.find((i) => i.name === name);
         if (!itemDef) return;
 
@@ -118,6 +152,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       addCustomItem: (name, volume, room) => {
+        markCalculatorChangedByViewer();
         const { inventory, mode, undoStack } = get();
         const effectiveRoom = mode === 'room' ? room || get().selectedRoom || undefined : undefined;
 
@@ -136,6 +171,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       addSuggestedBoxes: (boxes) => {
+        markCalculatorChangedByViewer();
         const { inventory, undoStack } = get();
         set({ undoStack: [...undoStack.slice(-4), pushUndo(inventory)] });
 
@@ -166,6 +202,7 @@ export const useCalculatorStore = create<CalculatorState>()(
 
       updateQuantity: (id, newQuantity) => {
         if (newQuantity < 1) return;
+        markCalculatorChangedByViewer();
         const { inventory, undoStack } = get();
         set({
           undoStack: [...undoStack.slice(-4), pushUndo(inventory)],
@@ -177,6 +214,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       removeItem: (id) => {
+        markCalculatorChangedByViewer();
         const { inventory, undoStack } = get();
         set({
           undoStack: [...undoStack.slice(-4), pushUndo(inventory)],
@@ -186,6 +224,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       clearInventory: () => {
+        markCalculatorChangedByViewer();
         const { inventory, undoStack } = get();
         set({
           undoStack: [...undoStack.slice(-4), pushUndo(inventory)],
@@ -195,17 +234,19 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       loadPreset: (presetId) => {
+        clearCalculatorChangedMark();
         const { inventory, undoStack } = get();
         const safeInventory = Array.isArray(inventory) ? inventory : [];
         set({ undoStack: [...undoStack.slice(-4), pushUndo(safeInventory)] });
 
         if (presetId === 'scratch' || presetId === 'custom') {
-          set({ inventory: [], movePreset: presetId, selectedRoom: 'Living Room' });
+          set({ inventory: [], inventorySource: null, movePreset: presetId, selectedRoom: 'Living Room' });
         } else {
           try {
             const items = buildPresetInventory(presetId, getVolume);
             set({
               inventory: Array.isArray(items) ? items : [],
+              inventorySource: null,
               movePreset: presetId,
               selectedRoom: 'Living Room',
               mode: 'room',
@@ -213,6 +254,7 @@ export const useCalculatorStore = create<CalculatorState>()(
           } catch {
             set({
               inventory: [],
+              inventorySource: null,
               movePreset: presetId,
               selectedRoom: 'Living Room',
               mode: 'room',
@@ -223,6 +265,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       loadFromShare: (items, mode, preset) => {
+        clearCalculatorChangedMark();
         const list = Array.isArray(items) ? items : [];
         set({
           inventory: list.map((item) => ({
@@ -232,6 +275,8 @@ export const useCalculatorStore = create<CalculatorState>()(
             room: item?.room,
             id: generateId(),
           })),
+          inventorySource: null,
+          undoStack: [],
           mode: mode === 'quick' || mode === 'room' ? mode : 'room',
           movePreset: preset ?? null,
           onboardingDismissed: true,
@@ -239,8 +284,9 @@ export const useCalculatorStore = create<CalculatorState>()(
       },
 
       undo: () => {
-        const { undoStack, inventory } = get();
+        const { undoStack } = get();
         if (undoStack.length === 0) return;
+        markCalculatorChangedByViewer();
         const previous = undoStack[undoStack.length - 1];
         set({
           inventory: previous,
@@ -254,8 +300,22 @@ export const useCalculatorStore = create<CalculatorState>()(
     {
       name: 'move-calculator-inventory',
       version: 2,
+      storage: {
+        getItem: (name) => {
+          const raw = globalThis.localStorage?.getItem(name) ?? null;
+          return raw ? (JSON.parse(raw) as { state: unknown; version?: number }) : null;
+        },
+        setItem: (name, value) => {
+          if (suppressCalculatorPersist) return;
+          globalThis.localStorage?.setItem(name, JSON.stringify(value));
+        },
+        removeItem: (name) => {
+          globalThis.localStorage?.removeItem(name);
+        },
+      },
       partialize: (state) => ({
         inventory: state.inventory,
+        inventorySource: state.inventorySource,
         mode: state.mode,
         movePreset: state.movePreset,
         onboardingDismissed: state.onboardingDismissed,
@@ -276,6 +336,7 @@ export const useCalculatorStore = create<CalculatorState>()(
           ...current,
           ...p,
           inventory,
+          inventorySource: normalizeInventorySource(p.inventorySource),
           mode: p.mode === 'quick' || p.mode === 'room' ? p.mode : current.mode,
           undoStack: [],
           pickupZip: '',
@@ -285,3 +346,133 @@ export const useCalculatorStore = create<CalculatorState>()(
     }
   )
 );
+
+type SyncedCalculatorBlob = {
+  state?: {
+    inventory?: InventoryItem[];
+    undoStack?: UndoSnapshot[];
+    inventorySource?: unknown;
+  };
+};
+
+function applySyncedCalculatorList(): void {
+  let parsed: SyncedCalculatorBlob | null = null;
+  let missing = false;
+  try {
+    const raw = globalThis.localStorage?.getItem('move-calculator-inventory') ?? null;
+    if (!raw) {
+      missing = true;
+    } else {
+      parsed = JSON.parse(raw) as SyncedCalculatorBlob;
+    }
+  } catch {
+    missing = true;
+    parsed = null;
+  }
+  if (missing) {
+    withoutCalculatorPersist(() => {
+      useCalculatorStore.setState({
+        inventory: [],
+        inventorySource: null,
+        undoStack: [],
+        movePreset: null,
+      });
+    });
+    return;
+  }
+  const stored = parsed?.state;
+  const patch: Partial<CalculatorState> = {
+    inventorySource: normalizeInventorySource(stored?.inventorySource),
+  };
+  if (Array.isArray(stored?.inventory)) patch.inventory = stored.inventory;
+  if (Array.isArray(stored?.undoStack)) patch.undoStack = stored.undoStack;
+  useCalculatorStore.setState(patch);
+}
+
+function accountIdOwner(source: CalculatorListSource): string | null {
+  const owner = source?.owner;
+  return owner && owner !== 'guest' && isOpaqueAccountId(owner) ? owner : null;
+}
+
+function readLiveCalculator(): {
+  present: boolean;
+  inventory: InventoryItem[];
+  inventorySource: CalculatorListSource;
+  movePreset: MovePresetId | null;
+} {
+  const empty = {
+    present: false,
+    inventory: [] as InventoryItem[],
+    inventorySource: null as CalculatorListSource,
+    movePreset: null as MovePresetId | null,
+  };
+  try {
+    const raw = globalThis.localStorage?.getItem('move-calculator-inventory') ?? null;
+    if (!raw) return empty;
+    const parsed = JSON.parse(raw) as {
+      state?: { inventory?: unknown; inventorySource?: unknown; movePreset?: unknown };
+    };
+    const state = parsed && typeof parsed === 'object' ? parsed.state : undefined;
+    const preset = state?.movePreset;
+    return {
+      present: true,
+      inventory: Array.isArray(state?.inventory) ? (state.inventory as InventoryItem[]) : [],
+      inventorySource: normalizeInventorySource(state?.inventorySource),
+      movePreset: typeof preset === 'string' ? (preset as MovePresetId) : null,
+    };
+  } catch {
+    return empty;
+  }
+}
+
+/** An account-owned list on this screen follows storage. A same-account edit is left alone. */
+function adoptAccountOwnedScreen(currentAccountId: string | null): void {
+  const screenOwner = accountIdOwner(useCalculatorStore.getState().inventorySource);
+  if (!screenOwner) return;
+  const stored = readLiveCalculator();
+  const storedOwner = stored.present ? accountIdOwner(stored.inventorySource) : null;
+  if (storedOwner && storedOwner === screenOwner && storedOwner === currentAccountId) return;
+  withoutCalculatorPersist(() => {
+    useCalculatorStore.setState({
+      inventory: stored.inventory,
+      inventorySource: stored.inventorySource,
+      movePreset: stored.movePreset,
+      undoStack: [],
+    });
+  });
+  clearCalculatorChangedMark();
+}
+
+function releaseScreenForViewer(nextAccountId: string | null, previousAccountId: string | null): void {
+  adoptAccountOwnedScreen(isOpaqueAccountId(nextAccountId) ? nextAccountId : null);
+  if (isOpaqueAccountId(previousAccountId) && previousAccountId !== nextAccountId) {
+    withoutCalculatorPersist(() => {
+      useCalculatorStore.setState({ undoStack: [] });
+    });
+  }
+}
+
+function onCalculatorStorage(event: StorageEvent): void {
+  if (event.key !== null && event.key !== 'move-calculator-inventory') return;
+  const viewer = activeAccountPartition();
+  adoptAccountOwnedScreen(isOpaqueAccountId(viewer) ? viewer : null);
+}
+
+let listenedWindow: Window | null = null;
+
+/** Same-tab sign-out writes the list, then this tab's store reads that write. Other tabs use storage. */
+export function bindCalculatorInventoryGuard(): void {
+  if (typeof window === 'undefined' || listenedWindow === window) return;
+  if (listenedWindow) {
+    listenedWindow.removeEventListener(CALCULATOR_SYNC_EVENT, applySyncedCalculatorList);
+    listenedWindow.removeEventListener('storage', onCalculatorStorage);
+  }
+  listenedWindow = window;
+  window.addEventListener(CALCULATOR_SYNC_EVENT, applySyncedCalculatorList);
+  window.addEventListener('storage', onCalculatorStorage);
+}
+
+subscribeCalculatorSync(applySyncedCalculatorList);
+subscribeCalculatorScreenRelease(releaseScreenForViewer);
+
+if (typeof window !== 'undefined') bindCalculatorInventoryGuard();

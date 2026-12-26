@@ -3,6 +3,7 @@
 import { revalidatePath } from 'next/cache';
 import { createClient } from '@/lib/supabase/server';
 import {
+  enforceCustomerResearch,
   getAuthenticatedUser,
   requireAuthenticatedUser,
 } from '@/lib/save-my-move/auth';
@@ -14,6 +15,42 @@ import type {
 } from '@/lib/save-my-move/dashboard-types';
 import { logMyMoveActivity } from '@/lib/save-my-move/activity-log';
 import { inventoryToJson, type SavedInventoryPayload } from '@/lib/save-my-move/types';
+import type { MoveAccountCounts } from '@/lib/save-my-move/account-activity';
+import {
+  combineImportCandidates,
+  comparisonAttemptName,
+  IMPORT_LOOKUP_LIMIT,
+  inventoryAttemptName,
+  isImportAttemptId,
+  missingImportAttemptColumn,
+  planComparisonImport,
+  planInventoryImport,
+  recoverRacedImport,
+} from '@/lib/save-my-move/guest-import-plan';
+
+export type MergeLocalDataResult =
+  | {
+      ok: true;
+      inventoryId?: string;
+      comparisonId?: string;
+      reusedInventory?: boolean;
+      reusedComparison?: boolean;
+    }
+  | { ok: false; reason: 'import_attempt_conflict'; inventoryId?: string };
+
+const IMPORT_CONFLICT: MergeLocalDataResult = { ok: false, reason: 'import_attempt_conflict' };
+
+function importAttemptConflict(inventoryId?: string): MergeLocalDataResult {
+  if (inventoryId) return { ok: false, reason: 'import_attempt_conflict', inventoryId };
+  return IMPORT_CONFLICT;
+}
+
+async function refuseStaleSpecialistSession(user: { id: string; app_metadata?: unknown }): Promise<void> {
+  const decision = await enforceCustomerResearch(user);
+  if (!decision.ok) {
+    throw new Error('This Move session cannot change saved research.');
+  }
+}
 
 function inventoryTotals(inventory: InventoryItem[]) {
   const totalVolume = inventory.reduce((s, i) => s + i.volume * i.quantity, 0);
@@ -27,8 +64,10 @@ export async function saveInventoryAction(input: {
   mode?: string;
   movePreset?: string | null;
   id?: string;
+  importAttemptId?: string | null;
 }) {
   const user = await requireAuthenticatedUser();
+  await refuseStaleSpecialistSession(user);
   const supabase = await createClient();
   const { totalVolume, totalItems } = inventoryTotals(input.inventory);
   const name = input.name?.trim() || 'My Move';
@@ -64,6 +103,7 @@ export async function saveInventoryAction(input: {
       move_preset: input.movePreset ?? null,
       total_volume: totalVolume,
       total_items: totalItems,
+      ...(input.importAttemptId ? { import_attempt_id: input.importAttemptId } : {}),
     })
     .select('id')
     .single();
@@ -75,6 +115,7 @@ export async function saveInventoryAction(input: {
 
 export async function deleteInventoryAction(id: string) {
   const user = await requireAuthenticatedUser();
+  await refuseStaleSpecialistSession(user);
   const supabase = await createClient();
   const { error } = await supabase
     .from('saved_inventories')
@@ -115,6 +156,14 @@ export async function saveMoverAction(input: {
       ok: false,
       error: 'Not signed in on server (session cookie missing)',
       code: 'NO_SESSION',
+      allowLocal: true,
+    };
+  }
+  if (!(await enforceCustomerResearch(user)).ok) {
+    return {
+      ok: false,
+      error: 'This Move session cannot change saved research.',
+      code: 'GENERATION_REFUSED',
       allowLocal: true,
     };
   }
@@ -175,29 +224,43 @@ export async function saveMoverAction(input: {
   }
 }
 
-/** Soft: empty array if not signed in or table error (never throws). */
-export async function getSavedMoverSlugsAction(): Promise<string[]> {
+export type SavedMoverSlugRead = { ok: true; slugs: string[] } | { ok: false };
+
+const MOVER_SLUG_PAGE = 1000;
+const MOVER_SLUG_MAX = 20000;
+
+/**
+ * Owner-scoped slug list. A failed or truncated read is `ok: false` so the
+ * caller does not treat a partial or missing list as an empty account.
+ */
+export async function getSavedMoverSlugsAction(): Promise<SavedMoverSlugRead> {
   const user = await getAuthenticatedUser();
-  if (!user) return [];
+  if (!user) return { ok: true, slugs: [] };
   try {
     const supabase = await createClient();
-    const { data, error } = await supabase
-      .from('saved_movers')
-      .select('company_slug')
-      .eq('user_id', user.id);
-    if (error) {
-      console.error('[getSavedMoverSlugsAction]', {
-        code: error.code,
-        message: error.message,
-        details: error.details,
-        hint: error.hint,
-      });
-      return [];
+    const slugs: string[] = [];
+    for (let from = 0; from <= MOVER_SLUG_MAX; from += MOVER_SLUG_PAGE) {
+      const { data, error } = await supabase
+        .from('saved_movers')
+        .select('company_slug')
+        .eq('user_id', user.id)
+        .order('company_slug', { ascending: true })
+        .range(from, from + MOVER_SLUG_PAGE - 1);
+      if (error) {
+        console.error('[getSavedMoverSlugsAction]', {
+          code: error.code,
+          message: error.message,
+        });
+        return { ok: false };
+      }
+      const rows = data ?? [];
+      for (const row of rows) slugs.push(row.company_slug);
+      if (rows.length < MOVER_SLUG_PAGE) return { ok: true, slugs };
     }
-    return (data ?? []).map((row) => row.company_slug);
+    return { ok: false };
   } catch (e) {
     console.error('[getSavedMoverSlugsAction] fatal', e);
-    return [];
+    return { ok: false };
   }
 }
 
@@ -211,6 +274,9 @@ export async function removeSavedMoverAction(id: string) {
   if (!user) {
     revalidatePath('/my-move');
     return { ok: false as const, error: 'NO_SESSION' };
+  }
+  if (!(await enforceCustomerResearch(user)).ok) {
+    return { ok: false as const, error: 'GENERATION_REFUSED' };
   }
   const supabase = await createClient();
   const { error } = await supabase
@@ -240,6 +306,9 @@ export async function removeSavedMoverBySlugAction(companySlug: string) {
   if (!slug) return { ok: false as const, error: 'BAD_INPUT' };
   const user = await getAuthenticatedUser();
   if (!user) return { ok: true as const, cloud: false };
+  if (!(await enforceCustomerResearch(user)).ok) {
+    return { ok: false as const, error: 'GENERATION_REFUSED' };
+  }
   try {
     const supabase = await createClient();
     const { error } = await supabase
@@ -261,6 +330,7 @@ export async function removeSavedMoverBySlugAction(companySlug: string) {
 
 export async function updateMoverNotesAction(id: string, notes: string) {
   const user = await requireAuthenticatedUser();
+  await refuseStaleSpecialistSession(user);
   const supabase = await createClient();
   const { error } = await supabase
     .from('saved_movers')
@@ -275,8 +345,10 @@ export async function saveComparisonAction(input: {
   companySlugs: string[];
   name?: string;
   id?: string;
+  importAttemptId?: string | null;
 }) {
   const user = await requireAuthenticatedUser();
+  await refuseStaleSpecialistSession(user);
   const supabase = await createClient();
   const name = input.name?.trim() || `Comparison (${input.companySlugs.length} movers)`;
 
@@ -303,6 +375,7 @@ export async function saveComparisonAction(input: {
       user_id: user.id,
       company_slugs: input.companySlugs,
       name,
+      ...(input.importAttemptId ? { import_attempt_id: input.importAttemptId } : {}),
     })
     .select('id')
     .single();
@@ -317,6 +390,7 @@ export async function saveComparisonAction(input: {
 
 export async function deleteComparisonAction(id: string) {
   const user = await requireAuthenticatedUser();
+  await refuseStaleSpecialistSession(user);
   const supabase = await createClient();
   const { error } = await supabase
     .from('saved_comparisons')
@@ -330,29 +404,274 @@ export async function deleteComparisonAction(id: string) {
 export async function mergeLocalDataAction(input: {
   inventory?: SavedInventoryPayload | null;
   compareSlugs?: string[];
-}) {
+  attemptId?: string | null;
+}): Promise<MergeLocalDataResult> {
+  if (!input.attemptId || !isImportAttemptId(input.attemptId)) {
+    throw new Error('A valid import attempt is required before any device research is copied.');
+  }
   const user = await requireAuthenticatedUser();
-  const results: { inventoryId?: string; comparisonId?: string } = {};
+  await refuseStaleSpecialistSession(user);
+  const supabase = await createClient();
+  const results: { inventoryId?: string; comparisonId?: string; reusedInventory?: boolean; reusedComparison?: boolean } = {};
+  const missingAttemptColumn = missingImportAttemptColumn;
+  let attemptColumnReady = true;
 
   if (input.inventory && input.inventory.inventory.length > 0) {
-    const saved = await saveInventoryAction({
-      name: 'Imported from this device',
+    const payload = {
       inventory: input.inventory.inventory,
-      mode: input.inventory.mode,
-      movePreset: input.inventory.movePreset,
+      mode: input.inventory.mode ?? null,
+      movePreset: input.inventory.movePreset ?? null,
+    };
+    const name = inventoryAttemptName(input.attemptId);
+    const inventoryRows = await loadInventoryImportRows(supabase, user.id, input.attemptId, name, (ready) => {
+      attemptColumnReady = ready;
     });
-    results.inventoryId = saved.id;
+    const decision = planInventoryImport(
+      inventoryRows.map(toInventoryImportRow),
+      payload,
+      input.attemptId,
+    );
+    if (decision.action === 'rejected' || decision.action === 'conflict' || decision.action === 'incomplete') {
+      return IMPORT_CONFLICT;
+    }
+    if (decision.action === 'reuse') {
+      results.inventoryId = decision.rowId;
+      results.reusedInventory = true;
+    } else {
+      try {
+        const saved = await saveInventoryAction({
+          name: decision.name,
+          inventory: input.inventory.inventory,
+          mode: input.inventory.mode,
+          movePreset: input.inventory.movePreset,
+          importAttemptId: attemptColumnReady ? input.attemptId : undefined,
+        });
+        results.inventoryId = saved.id;
+        results.reusedInventory = false;
+      } catch (error) {
+        if (missingAttemptColumn(error)) {
+          const saved = await saveInventoryAction({
+            name: decision.name,
+            inventory: input.inventory.inventory,
+            mode: input.inventory.mode,
+            movePreset: input.inventory.movePreset,
+          });
+          results.inventoryId = saved.id;
+          results.reusedInventory = false;
+        } else if (!isUniqueViolation(error)) {
+          throw error;
+        } else {
+          const raced = await loadInventoryImportRows(supabase, user.id, input.attemptId, name, (ready) => {
+            attemptColumnReady = ready;
+          });
+          const recovered = recoverRacedImport(planInventoryImport(raced.map(toInventoryImportRow), payload, input.attemptId));
+          if (recovered.outcome === 'unexplained') throw error;
+          if (recovered.outcome === 'conflict') return IMPORT_CONFLICT;
+          results.inventoryId = recovered.rowId;
+          results.reusedInventory = true;
+        }
+      }
+    }
   }
 
   if (input.compareSlugs && input.compareSlugs.length > 0) {
-    const saved = await saveComparisonAction({
-      companySlugs: input.compareSlugs,
-      name: 'Imported comparison',
+    const name = comparisonAttemptName(input.attemptId);
+    const comparisonRows = await loadComparisonImportRows(supabase, user.id, input.attemptId, name, (ready) => {
+      attemptColumnReady = ready;
     });
-    results.comparisonId = saved.id;
+    const decision = planComparisonImport(
+      comparisonRows.map(toComparisonImportRow),
+      input.compareSlugs,
+      input.attemptId,
+    );
+    if (decision.action === 'rejected' || decision.action === 'conflict' || decision.action === 'incomplete') {
+      return importAttemptConflict(results.inventoryId);
+    }
+    if (decision.action === 'reuse') {
+      results.comparisonId = decision.rowId;
+      results.reusedComparison = true;
+    } else {
+      try {
+        const saved = await saveComparisonAction({
+          companySlugs: input.compareSlugs,
+          name: decision.name,
+          importAttemptId: attemptColumnReady ? input.attemptId : undefined,
+        });
+        results.comparisonId = saved.id;
+        results.reusedComparison = false;
+      } catch (error) {
+        if (missingAttemptColumn(error)) {
+          const saved = await saveComparisonAction({
+            companySlugs: input.compareSlugs,
+            name: decision.name,
+          });
+          results.comparisonId = saved.id;
+          results.reusedComparison = false;
+        } else if (!isUniqueViolation(error)) {
+          throw error;
+        } else {
+          const raced = await loadComparisonImportRows(supabase, user.id, input.attemptId, name, (ready) => {
+            attemptColumnReady = ready;
+          });
+          const recovered = recoverRacedImport(planComparisonImport(raced.map(toComparisonImportRow), input.compareSlugs, input.attemptId));
+          if (recovered.outcome === 'unexplained') throw error;
+          if (recovered.outcome === 'conflict') return importAttemptConflict(results.inventoryId);
+          results.comparisonId = recovered.rowId;
+          results.reusedComparison = true;
+        }
+      }
+    }
   }
 
-  return results;
+  return { ok: true, ...results };
+}
+
+type InventoryImportLookupRow = {
+  id: string;
+  name: string;
+  inventory: unknown;
+  mode: string | null;
+  move_preset: string | null;
+  import_attempt_id?: string | null;
+};
+
+type ComparisonImportLookupRow = {
+  id: string;
+  name: string | null;
+  company_slugs: string[];
+  import_attempt_id?: string | null;
+};
+
+function toInventoryImportRow(row: InventoryImportLookupRow) {
+  return {
+    id: row.id,
+    name: row.name,
+    inventory: row.inventory,
+    mode: row.mode,
+    movePreset: row.move_preset,
+    attemptId: row.import_attempt_id ?? null,
+  };
+}
+
+function toComparisonImportRow(row: ComparisonImportLookupRow) {
+  return {
+    id: row.id,
+    name: row.name ?? '',
+    companySlugs: row.company_slugs ?? [],
+    attemptId: row.import_attempt_id ?? null,
+  };
+}
+
+/**
+ * Owner-scoped rows for this attempt, including historical rows whose
+ * import_attempt_id is null and whose name is the generated attempt name.
+ * A missing column uses the name lookup only. Rows are not updated.
+ */
+async function loadInventoryImportRows(
+  supabase: Awaited<ReturnType<typeof createClient>>,
+  userId: string,
+  attemptId: string,
+  name: string,
+  setColumnReady: (ready: boolean) => void,
+): Promise<InventoryImportLookupRow[]> {
+  const byAttempt = await supabase
+    .from('saved_inventories')
+    .select('id,name,inventory,mode,move_preset,import_attempt_id')
+    .eq('user_id', userId)
+    .eq('import_attempt_id', attemptId)
+    .limit(IMPORT_LOOKUP_LIMIT);
+  if (missingImportAttemptColumn(byAttempt.error)) {
+    setColumnReady(false);
+    const legacy = await supabase
+      .from('saved_inventories')
+      .select('id,name,inventory,mode,move_preset')
+      .eq('user_id', userId)
+      .eq('name', name)
+      .limit(IMPORT_LOOKUP_LIMIT);
+    if (legacy.error) throw new Error(legacy.error.message);
+    return legacy.data ?? [];
+  }
+  if (byAttempt.error) throw new Error(byAttempt.error.message);
+  const historical = await supabase
+    .from('saved_inventories')
+    .select('id,name,inventory,mode,move_preset,import_attempt_id')
+    .eq('user_id', userId)
+    .is('import_attempt_id', null)
+    .eq('name', name)
+    .limit(IMPORT_LOOKUP_LIMIT);
+  if (historical.error) throw new Error(historical.error.message);
+  return combineImportCandidates(byAttempt.data ?? [], historical.data ?? []);
+}
+
+/** Same owner scope and historical-null rule as the inventory lookup. */
+async function loadComparisonImportRows(
+  supabase: Awaited<ReturnType<typeof createClient>>,
+  userId: string,
+  attemptId: string,
+  name: string,
+  setColumnReady: (ready: boolean) => void,
+): Promise<ComparisonImportLookupRow[]> {
+  const byAttempt = await supabase
+    .from('saved_comparisons')
+    .select('id,name,company_slugs,import_attempt_id')
+    .eq('user_id', userId)
+    .eq('import_attempt_id', attemptId)
+    .limit(IMPORT_LOOKUP_LIMIT);
+  if (missingImportAttemptColumn(byAttempt.error)) {
+    setColumnReady(false);
+    const legacy = await supabase
+      .from('saved_comparisons')
+      .select('id,name,company_slugs')
+      .eq('user_id', userId)
+      .eq('name', name)
+      .limit(IMPORT_LOOKUP_LIMIT);
+    if (legacy.error) throw new Error(legacy.error.message);
+    return legacy.data ?? [];
+  }
+  if (byAttempt.error) throw new Error(byAttempt.error.message);
+  const historical = await supabase
+    .from('saved_comparisons')
+    .select('id,name,company_slugs,import_attempt_id')
+    .eq('user_id', userId)
+    .is('import_attempt_id', null)
+    .eq('name', name)
+    .limit(IMPORT_LOOKUP_LIMIT);
+  if (historical.error) throw new Error(historical.error.message);
+  return combineImportCandidates(byAttempt.data ?? [], historical.data ?? []);
+}
+
+function isUniqueViolation(error: unknown): boolean {
+  const message = error instanceof Error ? error.message : '';
+  return /duplicate key|unique constraint|23505/i.test(message);
+}
+
+async function exactOwnerCount(
+  run: () => PromiseLike<{ count: number | null; error: { message: string } | null }>,
+): Promise<number | null> {
+  try {
+    const result = await run();
+    if (result.error || result.count == null || result.count < 0) return null;
+    return result.count;
+  } catch {
+    return null;
+  }
+}
+
+/** Owner-scoped counts. A null field means that read failed and must not be shown as zero. */
+export async function getMoveAccountActivity(): Promise<MoveAccountCounts | null> {
+  const user = await getAuthenticatedUser();
+  if (!user) return null;
+  const supabase = await createClient();
+  const owned = () => supabase;
+  const [movers, notes, inventories, comparisons, plans, reports] = await Promise.all([
+    exactOwnerCount(() => owned().from('saved_movers').select('id', { count: 'exact', head: true }).eq('user_id', user.id)),
+    exactOwnerCount(() => owned().from('saved_movers').select('id', { count: 'exact', head: true }).eq('user_id', user.id).not('notes', 'is', null).neq('notes', '')),
+    exactOwnerCount(() => owned().from('saved_inventories').select('id', { count: 'exact', head: true }).eq('user_id', user.id)),
+    exactOwnerCount(() => owned().from('saved_comparisons').select('id', { count: 'exact', head: true }).eq('user_id', user.id)),
+    exactOwnerCount(() => owned().from('saved_move_plans').select('id', { count: 'exact', head: true }).eq('user_id', user.id).is('archived_at', null)),
+    exactOwnerCount(() => owned().from('saved_move_plans').select('id', { count: 'exact', head: true }).eq('user_id', user.id).is('archived_at', null).eq('payload->>step', 'report')),
+  ]);
+  return { movers, notes, inventories, comparisons, plans, reports };
 }
 
 export async function getSavedInventoryAction(id: string) {
@@ -531,6 +850,8 @@ export async function getMyMoveDashboardData(): Promise<MyMoveDashboardPayload |
     const inventories = inventoriesRes.data ?? [];
     const movers = moversRes.data ?? [];
     const comparisons = comparisonsRes.data ?? [];
+    const listCapped =
+      inventories.length >= 1000 || movers.length >= 1000 || comparisons.length >= 1000;
 
     const moverSlugs = movers.map((m) => m.company_slug);
     const comparisonSlugs = comparisons.flatMap((c) => c.company_slugs ?? []);
@@ -561,7 +882,9 @@ export async function getMyMoveDashboardData(): Promise<MyMoveDashboardPayload |
       cloudSyncWarning:
         warnings.length > 0
           ? 'Cloud plans unavailable. Tools on this device still work.'
-          : undefined,
+          : listCapped
+            ? 'This page loaded only part of the account list. Device research is not labeled as removed from the account.'
+            : undefined,
     };
   } catch (e) {
     console.error('[getMyMoveDashboardData] fatal', e);

@@ -29,11 +29,17 @@ export function useReturnToMyMovePlan() {
       return;
     }
 
-    pushCalculatorInventoryIntoPlan({
+    const saved = pushCalculatorInventoryIntoPlan({
       inventory,
       movePreset,
       step: target === 'report' ? 'report' : 'inventory',
     });
+    if (!saved) {
+      toast.error('Could not save this inventory', {
+        description: 'Nothing was saved. Stay on this page.',
+      });
+      return;
+    }
 
     toast.success(
       target === 'report' ? 'Inventory saved to your Move Plan' : 'Inventory updated'

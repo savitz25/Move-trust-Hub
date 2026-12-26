@@ -15,7 +15,7 @@ import {
   planHasSavedWork,
   workspaceProgress,
 } from '@/lib/my-move-plan/connect';
-import { MY_MOVE_PLAN_EVENT } from '@/lib/my-move-plan/storage';
+import { MOVE_VIEWER_EVENT, MY_MOVE_PLAN_EVENT } from '@/lib/my-move-plan/storage';
 import type { MyMovePlanState, MyMovePlanStep } from '@/lib/my-move-plan/types';
 
 type Props = {
@@ -64,10 +64,21 @@ export function ConnectedMoveWorkspace({ initialFrom = '', initialTo = '' }: Pro
     const onUpdate = () => {
       reload();
     };
+    const onViewer = () => {
+      const active = reload();
+      if (!planHasSavedWork(active)) {
+        setShowWizard(false);
+        setWizardFrom('');
+        setWizardTo('');
+        setWizardKey((key) => key + 1);
+      }
+    };
     window.addEventListener(MY_MOVE_PLAN_EVENT, onUpdate);
+    window.addEventListener(MOVE_VIEWER_EVENT, onViewer);
     window.addEventListener('focus', onUpdate);
     return () => {
       window.removeEventListener(MY_MOVE_PLAN_EVENT, onUpdate);
+      window.removeEventListener(MOVE_VIEWER_EVENT, onViewer);
       window.removeEventListener('focus', onUpdate);
     };
   }, [initialFrom, initialTo, reload]);

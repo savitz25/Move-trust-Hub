@@ -174,7 +174,7 @@ export const floridaClusterContent: FloridaClusterContent = {
   resourceLinks: [
     {
       title: 'Browse Miami-Dade County local movers',
-      description: 'Vetted companies with high-rise, luxury, and urban move experience.',
+      description: 'Listed companies with high-rise, luxury, and urban move experience.',
       href: '/local-movers/florida/miami-dade',
     },
     {
@@ -184,7 +184,7 @@ export const floridaClusterContent: FloridaClusterContent = {
     },
     {
       title: 'Browse Palm Beach County local movers',
-      description: '10+ vetted companies with ratings, services, and luxury-move experience.',
+      description: 'Listed companies with ratings, services, and luxury-move experience.',
       href: '/local-movers/florida/palm-beach',
     },
     {

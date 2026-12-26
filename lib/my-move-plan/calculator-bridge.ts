@@ -5,7 +5,16 @@
 import type { InventoryItem } from '@/store/calculator-store';
 import type { MovePresetId } from '@/lib/moving-calculator/move-presets';
 import { saveActiveGuestPlan, saveInventoryOntoActivePlan } from '@/lib/my-move-plan/active-plan';
-import { loadMyMovePlan } from '@/lib/my-move-plan/storage';
+import { getActivePlanId, listLocalPlans } from '@/lib/my-move-plan/plan-library';
+import {
+  accountOwnedListBlockedWhilePending,
+  calculatorAutomaticSaveAllowed,
+  clearMyMovePlan,
+  loadMyMovePlan,
+  noteCalculatorListSource,
+  readCalculatorListSource,
+} from '@/lib/my-move-plan/storage';
+import { isOpaqueAccountId } from '@/lib/save-my-move/device-partition';
 import type { PlanInventoryItem } from '@/lib/my-move-plan/types';
 
 /** Query flag: calculator was opened from the My Move Plan wizard. */
@@ -53,24 +62,49 @@ export function seedCalculatorFromPlan(opts: {
 }): boolean {
   const plan = loadMyMovePlan();
   if (!plan?.inventory?.length) return false;
+  const owner = typeof plan.planOwner === 'string' ? plan.planOwner : null;
+  if (isOpaqueAccountId(owner)) {
+    const sourceMatches = readCalculatorListSource()?.owner === owner;
+    const activeId = getActivePlanId();
+    const savedRow = activeId
+      ? listLocalPlans({ includeArchived: true }).find((row) => row.id === activeId)
+      : undefined;
+    if (!sourceMatches && savedRow?.owner !== owner) {
+      clearMyMovePlan();
+      return false;
+    }
+  }
   opts.loadFromShare(
     planItemsToCalculator(plan.inventory),
     'room',
     plan.preset ?? null
   );
+  const planId = getActivePlanId();
+  if (planId) noteCalculatorListSource(planId, owner);
   return true;
 }
 
 /**
- * Write calculator inventory into the active device plan.
- * Route, shortlist, and Quote Check findings already on the plan stay.
- * Creates a plan when the visitor has not started one.
+ * The calculator's own timer. A leftover list is not written.
+ * A list the person changed this visit still is.
  */
+export function commitAutomaticCalculatorInventory(opts: {
+  inventory: InventoryItem[];
+  movePreset?: MovePresetId | null;
+  step?: 'inventory' | 'report';
+}): boolean {
+  if (!opts.inventory?.length) return false;
+  if (!calculatorAutomaticSaveAllowed()) return false;
+  return pushCalculatorInventoryIntoPlan(opts);
+}
+
 export function pushCalculatorInventoryIntoPlan(opts: {
   inventory: InventoryItem[];
   movePreset?: MovePresetId | null;
   step?: 'inventory' | 'report';
-}): void {
+}): boolean {
+  if (!opts.inventory?.length) return false;
+  if (accountOwnedListBlockedWhilePending()) return false;
   const saved = saveInventoryOntoActivePlan(
     calculatorItemsToPlan(opts.inventory),
     opts.movePreset
@@ -78,6 +112,8 @@ export function pushCalculatorInventoryIntoPlan(opts: {
   if (opts.step && saved.fromPlace && saved.step !== opts.step) {
     saveActiveGuestPlan({ ...saved, step: opts.step });
   }
+  const written = new Set((loadMyMovePlan()?.inventory ?? []).map((item) => item.name));
+  return opts.inventory.every((item) => written.has(item.name));
 }
 
 /** Finished calculator work opens the My Move workspace. */

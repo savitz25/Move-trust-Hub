@@ -35,6 +35,12 @@ const STEPS = [
     body: 'Build one inventory and a shortlist. Movers get it only if you send it.',
     href: '/my-move',
   },
+  {
+    n: '06',
+    title: 'Examine the estimate',
+    body: 'After inventory, shortlist, and Verify DOT, review a written estimate or normalize two quotes. You decide.',
+    href: '/tools/move-quote-check',
+  },
 ] as const;
 
 export function HomePlaybook() {
@@ -47,7 +53,7 @@ export function HomePlaybook() {
         <h2 id="playbook-heading" className="mt-2 text-3xl font-semibold tracking-tight text-[#0A2540] sm:text-4xl">
           Understand. Research. Plan. You decide.
         </h2>
-        <ol className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+        <ol className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {STEPS.map((step) => (
             <li key={step.n}>
               <p className="font-mono text-sm text-primary">STEP {step.n}</p>
