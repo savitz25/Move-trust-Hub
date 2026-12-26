@@ -10,9 +10,13 @@ import type {
 } from '@/lib/move-quote-check/types';
 import {
   compareInventoryToEstimate,
+  defaultInventoryConfirmation,
   inventoryComparisonFindings,
+  type InventoryConfirmation,
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
+import { formatUsd } from '@/lib/move-quote-check/format-money';
+import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import { LBS_PER_CU_FT } from '@/lib/moving-calculator/estimates';
 
 function parseMoney(raw: string): number | null {
@@ -45,6 +49,10 @@ function finding(f: QuoteCheckFinding): QuoteCheckFinding {
 export type EvaluateQuoteCheckOptions = {
   userInventory?: UserInventoryTotals | null;
   useUserInventory?: boolean;
+  /** Required before a saved list can raise a volume or weight finding. */
+  inventoryConfirmation?: InventoryConfirmation;
+  /** Role from the matched directory profile. Wins over estimate wording. */
+  directoryRole?: QuoteCheckDirectoryRole | null;
 };
 
 /**
@@ -60,11 +68,13 @@ export function evaluateQuoteCheck(
   const usdot = digitsOnly(answers.usdot);
 
   // —— Phase 3 inventory comparison (before summary counts) ——
+  const inventory = options?.userInventory ?? null;
   const inventoryComparison = compareInventoryToEstimate({
     estimateCubicFeet: answers.estimateCubicFeet,
     estimateWeightLbs: answers.estimateWeightLbs,
-    userInventory: options?.userInventory ?? null,
+    userInventory: inventory,
     useUserInventory: options?.useUserInventory !== false,
+    confirmation: options?.inventoryConfirmation ?? defaultInventoryConfirmation(inventory),
   });
   findings.push(...inventoryComparisonFindings(inventoryComparison));
 
@@ -203,21 +213,19 @@ export function evaluateQuoteCheck(
     exposureNote = {
       estimatedTotal: total,
       educationalMaxAtDelivery: cap,
-      explanation:
-        'For educational context only: federal consumer materials for interstate household goods moves discuss a common protection pattern around non-binding estimates and amounts demanded before delivery is completed. This calculator multiplies your entered estimate by 110% so you can discuss delivery payment terms with the company. It is not legal advice and does not decide your specific shipment.',
+      explanation: `This is a non-binding estimate. Under federal rules for interstate moves (49 CFR 375.405), the mover can't require more than 110% of the estimate (${formatUsd(cap)}) at delivery. Limited extra charges for "impracticable operations" can add up to 15% of other charges due at delivery. Anything above that is billed later. Get the mover's delivery payment terms in writing.`,
     };
     findings.push(
       finding({
         id: 'est-110-context',
         family: 'estimate_type',
         severity: 'info',
-        status: 'needs_review',
-        title: 'Educational delivery-payment context (110% figure)',
-        explanation: `Based on your entered estimate of $${total.toLocaleString('en-US')}, a commonly discussed educational figure is about $${cap.toLocaleString('en-US')} (110%). Confirm the company’s written delivery collection policy.`,
+        status: 'present',
+        title: `Most you can be required to pay at delivery: ${formatUsd(cap)}`,
+        explanation: `This is a non-binding estimate. Under federal rules for interstate moves (49 CFR 375.405), the mover can't require more than 110% of the estimate (${formatUsd(cap)}) at delivery. Limited extra charges for "impracticable operations" can add up to 15% of other charges due at delivery. Anything above that is billed later. Get the mover's delivery payment terms in writing.`,
         action:
-          'Ask in writing how much must be paid before unloading and what happens if the final charges exceed the estimate.',
-        citation:
-          'FMCSA household goods consumer-protection materials on non-binding estimates — educational framing only.',
+          'Ask the mover for the written delivery payment terms, including any impracticable-operations charges.',
+        citation: '49 CFR 375.405 — educational summary, not legal advice.',
       })
     );
   }
@@ -254,7 +262,50 @@ export function evaluateQuoteCheck(
     );
   }
 
-  if (answers.companyRole === 'broker') {
+  const directoryRole = options?.directoryRole ?? null;
+  const wordingPhrase = answers.brokerWordingPhrase?.trim() ?? '';
+  if (directoryRole === 'broker') {
+    findings.push(
+      finding({
+        id: 'id-fmcsa-broker',
+        family: 'identity',
+        severity: 'high',
+        status: 'needs_review',
+        title: 'FMCSA lists this company as a broker',
+        explanation:
+          "A broker books your move and hires a separate company to haul it. Before you pay, ask for the carrier's name, USDOT and MC, and whether that carrier agreed in writing to honor this estimate.",
+        action:
+          "Ask for the hauling carrier's name, USDOT and MC, and written confirmation that the carrier will honor this estimate.",
+        citation: 'FMCSA broker authority on the matched directory profile — educational only, not a verdict.',
+      })
+    );
+  } else if (directoryRole === 'both') {
+    findings.push(
+      finding({
+        id: 'id-fmcsa-both',
+        family: 'identity',
+        severity: 'review',
+        status: 'needs_review',
+        title: 'This company holds both carrier and broker authority',
+        explanation: 'Ask which one applies to your move and who will haul your goods.',
+        action: 'Ask whether this move is under the carrier authority or the broker authority, and who will haul the load.',
+        citation: 'FMCSA carrier and broker authority on the matched directory profile — educational only.',
+      })
+    );
+  } else if (directoryRole === 'carrier') {
+    findings.push(
+      finding({
+        id: 'id-fmcsa-carrier',
+        family: 'identity',
+        severity: 'info',
+        status: 'present',
+        title: 'FMCSA lists this company as a carrier',
+        explanation: 'Confirm in writing that it will haul your load with its own crew.',
+        action: 'Ask the company to confirm in writing that its own crew will haul this shipment.',
+        citation: 'FMCSA carrier authority on the matched directory profile — educational only.',
+      })
+    );
+  } else if (answers.companyRole === 'broker') {
     findings.push(
       finding({
         id: 'id-broker',
@@ -267,6 +318,19 @@ export function evaluateQuoteCheck(
         action:
           'Ask for the transporting carrier’s legal name and USDOT in writing before load day, and verify that carrier separately.',
         citation: 'FMCSA broker vs carrier roles — educational only.',
+      })
+    );
+  } else if (wordingPhrase) {
+    findings.push(
+      finding({
+        id: 'id-broker-wording',
+        family: 'identity',
+        severity: 'review',
+        status: 'needs_review',
+        title: 'Wording suggests a broker arranges this move',
+        explanation: `Phrases like "${wordingPhrase}" usually mean a broker will hand your move to another company. Ask who will haul your load, and get that carrier's USDOT before you pay.`,
+        action: "Ask who will haul your load, and get that carrier's name, USDOT, and MC before you pay.",
+        citation: 'Common broker wording on household-goods estimates — a question, not a verdict.',
       })
     );
   } else if (answers.companyRole === 'unclear') {
@@ -407,8 +471,8 @@ export function evaluateQuoteCheck(
   if (deposit != null && total != null && total > 0) {
     const ratio = deposit / total;
     const pct = Math.round(ratio * 100);
-    const amountLabel = `$${deposit.toLocaleString('en-US')}`;
-    const totalLabel = `$${total.toLocaleString('en-US')}`;
+    const amountLabel = formatUsd(deposit);
+    const totalLabel = formatUsd(total);
     if (ratio > 0.3) {
       findings.push(
         finding({
@@ -690,8 +754,12 @@ function buildQuestions(
   const ids = new Set(findings.map((f) => f.id));
 
   if (
+    inventoryStatus === 'below' ||
+    inventoryStatus === 'above' ||
     inventoryStatus === 'material_mismatch' ||
     inventoryStatus === 'moderate_mismatch' ||
+    ids.has('inventory_below') ||
+    ids.has('inventory_above') ||
     ids.has('inventory_material_mismatch') ||
     ids.has('inventory_moderate_mismatch')
   ) {
@@ -717,7 +785,17 @@ function buildQuestions(
         : 'What is the USDOT (and MC, if any) of the company that will transport my household goods?'
     );
   }
-  if (ids.has('id-broker') || ids.has('id-role-unclear')) {
+  if (
+    ids.has('id-fmcsa-broker') ||
+    ids.has('id-fmcsa-both') ||
+    ids.has('id-broker') ||
+    ids.has('id-broker-wording')
+  ) {
+    qs.unshift(
+      'What is the name, USDOT and MC of the carrier that will haul my goods, and when will I know?',
+      'Has that carrier agreed in writing to honor this estimate?'
+    );
+  } else if (ids.has('id-role-unclear')) {
     qs.push(
       'Are you the motor carrier or a broker? If a broker, what is the name and USDOT of the transporting carrier?'
     );

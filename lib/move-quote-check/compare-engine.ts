@@ -4,9 +4,12 @@
  */
 
 import type { QuoteCheckAnswers } from '@/lib/move-quote-check/types';
+import { formatUsd } from '@/lib/move-quote-check/format-money';
 import {
   compareInventoryToEstimate,
+  defaultInventoryConfirmation,
   type InventoryComparison,
+  type InventoryConfirmation,
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
 
@@ -84,7 +87,7 @@ function labelDeposit(a: QuoteCheckAnswers): string {
   const method =
     a.paymentMethod === 'not_sure' ? '' : ` · ${a.paymentMethod.replace('_', ' ')}`;
   if (d == null) return a.depositTiming === 'none' ? 'None' : `Timing: ${a.depositTiming}${method}`;
-  return `$${d.toLocaleString('en-US')}${method}`;
+  return `${formatUsd(d)}${method}`;
 }
 
 export type CompareMatrixRow = {
@@ -166,6 +169,7 @@ export function compareTwoEstimates(
   opts?: {
     userInventory?: UserInventoryTotals | null;
     useUserInventory?: boolean;
+    inventoryConfirmation?: InventoryConfirmation;
   }
 ): TwoEstimateCompareReport {
   const sideA = sideSummary('A', a);
@@ -185,8 +189,8 @@ export function compareTwoEstimates(
   const snapshotLine =
     priceA != null && priceB != null
       ? lowerSticker === 'tie'
-        ? `Sticker prices are the same ($${priceA.toLocaleString('en-US')}). Assumptions may still differ.`
-        : `Estimate ${lowerSticker} is lower on sticker price by $${absDiff!.toLocaleString('en-US')} (A $${priceA.toLocaleString('en-US')} vs B $${priceB.toLocaleString('en-US')}). Sticker price alone is not the full comparison.`
+        ? `Sticker prices are the same (${formatUsd(priceA)}). Assumptions may still differ.`
+        : `Estimate ${lowerSticker} is lower on sticker price by ${formatUsd(absDiff!)} (A ${formatUsd(priceA)} vs B ${formatUsd(priceB)}). Sticker price alone is not the full comparison.`
       : 'Enter totals for both estimates to compare sticker prices.';
 
   const matrix: CompareMatrixRow[] = [];
@@ -233,8 +237,8 @@ export function compareTwoEstimates(
   push(
     'price',
     'Sticker total',
-    priceA != null ? `$${priceA.toLocaleString('en-US')}` : '—',
-    priceB != null ? `$${priceB.toLocaleString('en-US')}` : '—',
+    priceA != null ? formatUsd(priceA) : '—',
+    priceB != null ? formatUsd(priceB) : '—',
     { material: false }
   );
   push(
@@ -339,16 +343,16 @@ export function compareTwoEstimates(
     callouts.push({
       id: 'a-110',
       severity: 'info',
-      title: 'Estimate A non-binding — educational delivery context',
-      body: `Educational 110% figure for A’s entered total: $${sideA.educational110.toLocaleString('en-US')}. Confirm written delivery collection terms. Not legal advice.`,
+      title: `Most you can be required to pay at delivery for A: ${formatUsd(sideA.educational110)}`,
+      body: `Estimate A is non-binding. Under federal rules for interstate moves (49 CFR 375.405), the mover can't require more than 110% of the estimate (${formatUsd(sideA.educational110)}) at delivery. Limited extra charges for "impracticable operations" can add up to 15% of other charges due at delivery. Anything above that is billed later.`,
     });
   }
   if (b.estimateType === 'non_binding' && sideB.educational110 != null) {
     callouts.push({
       id: 'b-110',
       severity: 'info',
-      title: 'Estimate B non-binding — educational delivery context',
-      body: `Educational 110% figure for B’s entered total: $${sideB.educational110.toLocaleString('en-US')}. Confirm written delivery collection terms. Not legal advice.`,
+      title: `Most you can be required to pay at delivery for B: ${formatUsd(sideB.educational110)}`,
+      body: `Estimate B is non-binding. Under federal rules for interstate moves (49 CFR 375.405), the mover can't require more than 110% of the estimate (${formatUsd(sideB.educational110)}) at delivery. Limited extra charges for "impracticable operations" can add up to 15% of other charges due at delivery. Anything above that is billed later.`,
     });
   }
 
@@ -394,56 +398,56 @@ export function compareTwoEstimates(
   // Inventory baseline
   const useInv = opts?.useUserInventory !== false;
   const userInv = opts?.userInventory ?? null;
-  const againstA =
+  const confirmation =
+    opts?.inventoryConfirmation ?? defaultInventoryConfirmation(useInv ? userInv : null);
+  const compareSide = (answers: QuoteCheckAnswers) =>
     useInv && userInv
       ? compareInventoryToEstimate({
-          estimateCubicFeet: a.estimateCubicFeet,
-          estimateWeightLbs: a.estimateWeightLbs,
+          estimateCubicFeet: answers.estimateCubicFeet,
+          estimateWeightLbs: answers.estimateWeightLbs,
           userInventory: userInv,
           useUserInventory: true,
+          confirmation,
         })
       : null;
-  const againstB =
-    useInv && userInv
-      ? compareInventoryToEstimate({
-          estimateCubicFeet: b.estimateCubicFeet,
-          estimateWeightLbs: b.estimateWeightLbs,
-          userInventory: userInv,
-          useUserInventory: true,
-        })
-      : null;
+  const againstA = compareSide(a);
+  const againstB = compareSide(b);
 
   let fartherFromInventory: 'A' | 'B' | 'tie' | 'unknown' = 'unknown';
   let inventoryLine: string | null = null;
   if (againstA && againstB && userInv) {
-    const score = (c: InventoryComparison): number | null => {
-      if (c.status === 'unavailable') return null;
-      if (c.pctDiffCuFt != null) return c.pctDiffCuFt;
-      if (c.pctDiffLbs != null) return c.pctDiffLbs;
-      return null;
-    };
-    const sa = score(againstA);
-    const sb = score(againstB);
-    if (sa != null && sb != null) {
-      if (sa > sb + 2) fartherFromInventory = 'A';
-      else if (sb > sa + 2) fartherFromInventory = 'B';
-      else fartherFromInventory = 'tie';
-      inventoryLine = `Your inventory baseline is ~${Math.round(userInv.cubicFeet).toLocaleString('en-US')} cu. ft. Estimate A is ${againstA.status.replace(/_/g, ' ')}; B is ${againstB.status.replace(/_/g, ' ')}.${
-        fartherFromInventory === 'A' || fartherFromInventory === 'B'
-          ? ` Estimate ${fartherFromInventory} is farther from your inventory baseline.`
-          : ' Both are similarly close (or similarly far) from your inventory.'
-      }`;
-      if (fartherFromInventory === 'A' || fartherFromInventory === 'B') {
-        callouts.push({
-          id: 'inv-farther',
-          severity: 'review',
-          title: `Estimate ${fartherFromInventory} is farther from your MoveTrustHub inventory`,
-          body: inventoryLine,
-        });
-      }
+    if (confirmation !== 'yes') {
+      const caution = againstA.looksIncompleteOrOld ? ' This inventory looks incomplete or old.' : '';
+      inventoryLine = `${againstA.prompt ?? againstA.headline}${caution}`;
     } else {
-      inventoryLine =
-        'Enter cubic feet or weight on both estimates to compare each against your saved inventory.';
+      const score = (c: InventoryComparison): number | null => {
+        if (c.pctDiffCuFt != null) return Math.abs(c.pctDiffCuFt);
+        if (c.pctDiffLbs != null) return Math.abs(c.pctDiffLbs);
+        return null;
+      };
+      const sa = score(againstA);
+      const sb = score(againstB);
+      if (sa != null && sb != null) {
+        if (sa > sb + 2) fartherFromInventory = 'A';
+        else if (sb > sa + 2) fartherFromInventory = 'B';
+        else fartherFromInventory = 'tie';
+        inventoryLine = `Your inventory baseline is ~${Math.round(userInv.cubicFeet).toLocaleString('en-US')} cu. ft. Estimate A is ${againstA.status.replace(/_/g, ' ')}; B is ${againstB.status.replace(/_/g, ' ')}.${
+          fartherFromInventory === 'A' || fartherFromInventory === 'B'
+            ? ` Estimate ${fartherFromInventory} is farther from your inventory baseline.`
+            : ' Both are similarly close (or similarly far) from your inventory.'
+        }`;
+        if (fartherFromInventory === 'A' || fartherFromInventory === 'B') {
+          callouts.push({
+            id: 'inv-farther',
+            severity: 'review',
+            title: `Estimate ${fartherFromInventory} is farther from your MoveTrustHub inventory`,
+            body: inventoryLine,
+          });
+        }
+      } else {
+        inventoryLine =
+          'Enter cubic feet or weight on both estimates to compare each against your saved inventory.';
+      }
     }
   } else if (userInv) {
     inventoryLine = `Inventory on this device: ~${Math.round(userInv.cubicFeet).toLocaleString('en-US')} cu. ft. Add estimate volume/weight on A and B to compare each against this baseline.`;

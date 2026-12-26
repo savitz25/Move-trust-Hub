@@ -11,6 +11,7 @@ import type {
   ValuationType,
   YesNoUnsure,
 } from '@/lib/move-quote-check/types';
+import { detectBrokerLanguage } from '@/lib/move-quote-check/broker-language';
 
 export type PasteSuggestion = {
   field: keyof QuoteCheckAnswers;
@@ -104,20 +105,26 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     notices.push(`MC-${mcMatch[1]}`);
   }
 
-  // Broker language — carriers that haul stay on the carrier branch below.
-  if (
-    /\bbroker\b|\bnetwork\s+of\s+carriers\b|\bwe\s+(?:will\s+|'ll\s+)?arrange\b|\barrange(?:s|d)?\s+(?:for\s+)?(?:transportation|shipment|your\s+move|the\s+move|a\s+carrier|carriers)\b/i.test(
-      text
-    )
-  ) {
+  // Broker language. The word "broker" is explicit. Suggestive phrases are not a verdict.
+  // Negations ("we are not a broker", "our own crews") do not set a broker signal.
+  const brokerHit = detectBrokerLanguage(text);
+  if (brokerHit.kind === 'explicit') {
     suggestions.push({
       field: 'companyRole',
       value: 'broker' satisfies CompanyRole,
-      note: 'Broker / arrange-transport language found',
+      note: 'Estimate describes the company as a broker',
+      confidence: 'high',
+    });
+    notices.push('Broker self-description');
+  } else if (brokerHit.kind === 'wording') {
+    suggestions.push({
+      field: 'brokerWordingPhrase',
+      value: brokerHit.phrase,
+      note: `Wording suggests a broker: “${brokerHit.phrase}”`,
       confidence: 'medium',
     });
-    notices.push('Possible broker language');
-  } else if (/\bmotor\s+carrier\b|\bhousehold\s+goods\s+carrier\b/i.test(text)) {
+    notices.push('Wording suggests a broker arranges this move');
+  } else if (/\bmotor\s+carrier\b|\bhousehold\s+goods\s+carrier\b|\bour own crews\b/i.test(text)) {
     suggestions.push({
       field: 'companyRole',
       value: 'carrier' satisfies CompanyRole,

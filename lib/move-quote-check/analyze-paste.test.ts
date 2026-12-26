@@ -20,7 +20,8 @@ test('Analyze reads pasted text without a separate scan', () => {
   assert.equal(resolved.consumedPaste, true);
   assert.equal(resolved.answers.depositAmount, '2400');
   assert.equal(resolved.answers.estimatedTotal, '6000');
-  assert.equal(resolved.answers.companyRole, 'broker');
+  assert.equal(resolved.answers.companyRole, 'unclear');
+  assert.match(resolved.answers.brokerWordingPhrase, /network of carriers/i);
   assert.equal(resolved.answers.paymentMethod, 'zelle');
   assert.equal(resolved.answers.usdot, '');
   assert.equal(resolved.answers.estimateCubicFeet, '1200');
@@ -29,7 +30,9 @@ test('Analyze reads pasted text without a separate scan', () => {
   const report = evaluateQuoteCheck(resolved.answers, { useUserInventory: false });
   const ids = new Set(report.findings.map((finding) => finding.id));
   assert.ok(ids.has('id-missing-usdot'));
-  assert.ok(ids.has('id-broker'));
+  assert.ok(ids.has('id-broker-wording'));
+  assert.equal(ids.has('id-broker'), false);
+  assert.equal(ids.has('id-role-unclear'), false);
   assert.ok(ids.has('dep-large-pct'));
   assert.ok(ids.has('pay-pressure'));
   assert.ok(ids.has('vol-weight-inconsistent'));

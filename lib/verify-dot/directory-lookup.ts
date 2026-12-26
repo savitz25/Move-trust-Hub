@@ -8,6 +8,7 @@ import { normalizeMc, normalizeUsdot } from '@/lib/trust/license-verification';
 import type { FmcsaPreview } from '@/lib/verify-dot/fmcsa';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
 import type { Company } from '@/types';
+import { quoteCheckRoleFromCompany, type QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 
 function companyToPreview(company: Company): FmcsaPreview {
   return {
@@ -56,6 +57,7 @@ export async function findCompanyByCarrierNumber(
   preview: FmcsaPreview | null;
   slug?: string;
   name?: string;
+  directoryRole?: QuoteCheckDirectoryRole | null;
 }> {
   const fromDb = await getCompanyByCarrierFromDb(parsed, legalNameHint);
   if (fromDb) {
@@ -63,6 +65,7 @@ export async function findCompanyByCarrierNumber(
       slug: fromDb.slug,
       name: fromDb.name,
       preview: companyToPreview(fromDb),
+      directoryRole: quoteCheckRoleFromCompany(fromDb),
     };
   }
 
@@ -75,5 +78,6 @@ export async function findCompanyByCarrierNumber(
     slug: fromList.slug,
     name: fromList.name,
     preview: companyToPreview(fromList),
+    directoryRole: quoteCheckRoleFromCompany(fromList),
   };
 }

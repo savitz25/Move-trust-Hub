@@ -44,7 +44,7 @@ export default function CompareTwoEstimatesPage() {
         </nav>
         <div className="mb-8 max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-wider text-primary">
-            Decision tool · Phase 4
+            Decision tool
           </p>
           <h1 className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">
             Compare two estimates

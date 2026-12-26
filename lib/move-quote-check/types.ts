@@ -52,6 +52,8 @@ export type QuoteCheckAnswers = {
   usdot: string;
   mcNumber: string;
   companyRole: CompanyRole;
+  /** Phrase from the estimate that suggests a broker arranges the move. Empty if none. */
+  brokerWordingPhrase: string;
   surveyBasis: SurveyBasis;
   inventoryDetail: InventoryDetail;
   estimatedTotal: string;
@@ -106,7 +108,7 @@ export type QuoteCheckReport = {
   highCount: number;
   infoCount: number;
   findings: QuoteCheckFinding[];
-  /** Educational 110% figure when non-binding + total provided */
+  /** Educational delivery cap when non-binding + total provided (110% of the estimate) */
   exposureNote: {
     estimatedTotal: number;
     educationalMaxAtDelivery: number;
@@ -121,8 +123,12 @@ export type QuoteCheckReport = {
 /** Phase 3 comparison payload (also defined behaviorally in inventory-compare.ts) */
 export type InventoryComparisonStatus =
   | 'aligned'
+  | 'below'
+  | 'above'
   | 'moderate_mismatch'
   | 'material_mismatch'
+  | 'awaiting_confirmation'
+  | 'declined'
   | 'unavailable';
 
 export type InventoryComparisonResult = {
@@ -140,6 +146,8 @@ export type InventoryComparisonResult = {
   headline: string;
   body: string;
   prompt?: string;
+  /** True when the saved list is short, small, or older than 60 days. */
+  looksIncompleteOrOld?: boolean;
 };
 
 export const DEFAULT_ANSWERS: QuoteCheckAnswers = {
@@ -148,6 +156,7 @@ export const DEFAULT_ANSWERS: QuoteCheckAnswers = {
   usdot: '',
   mcNumber: '',
   companyRole: 'unclear',
+  brokerWordingPhrase: '',
   surveyBasis: 'not_sure',
   inventoryDetail: 'not_sure',
   estimatedTotal: '',

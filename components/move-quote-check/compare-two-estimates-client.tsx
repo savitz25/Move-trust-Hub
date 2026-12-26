@@ -23,7 +23,14 @@ import {
   parseEstimatePasteText,
   type PasteSuggestion,
 } from '@/lib/move-quote-check/paste-parse';
-import { loadUserInventoryTotals } from '@/lib/move-quote-check/inventory-compare';
+import {
+  defaultInventoryConfirmation,
+  inventoryConfirmPrompt,
+  inventoryLooksIncompleteOrOld,
+  loadUserInventoryTotals,
+  type InventoryConfirmation,
+  type UserInventoryTotals,
+} from '@/lib/move-quote-check/inventory-compare';
 import {
   compareTwoEstimates,
   loadCompareHandoffA,
@@ -52,7 +59,7 @@ type Phase = 'a' | 'b' | 'report';
 type MobileTab = 'A' | 'B' | 'diff';
 
 /**
- * Phase 4 — Compare two estimates (assumptions + price, not a winner).
+ * Compare two estimates (assumptions and price, not a winner).
  */
 export function CompareTwoEstimatesClient() {
   const [phase, setPhase] = useState<Phase>('a');
@@ -66,7 +73,8 @@ export function CompareTwoEstimatesClient() {
   const [mobileTab, setMobileTab] = useState<MobileTab>('diff');
   const [copied, setCopied] = useState(false);
   const [saveMsg, setSaveMsg] = useState<string | null>(null);
-  const [useInventory, setUseInventory] = useState(true);
+  const [userInventory, setUserInventory] = useState<UserInventoryTotals | null>(null);
+  const [inventoryConfirmation, setInventoryConfirmation] = useState<InventoryConfirmation>('pending');
 
   useEffect(() => {
     trackCompareStart();
@@ -74,7 +82,9 @@ export function CompareTwoEstimatesClient() {
     if (handoff) {
       setAnswersA({ ...DEFAULT_ANSWERS, ...handoff });
     }
-    setUseInventory(Boolean(loadUserInventoryTotals()));
+    const inv = loadUserInventoryTotals();
+    setUserInventory(inv);
+    setInventoryConfirmation(defaultInventoryConfirmation(inv));
   }, []);
 
   const patchA = useCallback((p: Partial<QuoteCheckAnswers>) => {
@@ -108,11 +118,24 @@ export function CompareTwoEstimatesClient() {
     applySuggestionsToSide(side, result.suggestions);
   }
 
-  async function generate() {
+  function buildComparison(confirmation: InventoryConfirmation) {
     const inv = loadUserInventoryTotals();
+    setUserInventory(inv);
+    return compareTwoEstimates(answersA, answersB, {
+      userInventory: inv,
+      useUserInventory: Boolean(inv),
+      inventoryConfirmation: confirmation,
+    });
+  }
+
+  async function generate(confirmation = inventoryConfirmation) {
+    const inv = loadUserInventoryTotals();
+    const choice = inv ? confirmation : 'pending';
+    if (inv) setInventoryConfirmation(choice);
     const r = compareTwoEstimates(answersA, answersB, {
       userInventory: inv,
-      useUserInventory: useInventory && Boolean(inv),
+      useUserInventory: Boolean(inv),
+      inventoryConfirmation: choice,
     });
     setReport(r);
     setPhase('report');
@@ -120,16 +143,18 @@ export function CompareTwoEstimatesClient() {
     trackCompareReport({
       has_price_both: r.price.priceA != null && r.price.priceB != null,
       material_rows: r.matrix.filter((m) => m.material).length,
-      has_inventory: Boolean(inv && useInventory),
+      has_inventory: Boolean(inv && choice === 'yes'),
     });
 
     const [ma, mb] = await Promise.all([
       matchQuoteCheckDirectory({
         usdot: answersA.usdot,
+        mcNumber: answersA.mcNumber,
         companyName: answersA.companyName,
       }).catch(() => null),
       matchQuoteCheckDirectory({
         usdot: answersB.usdot,
+        mcNumber: answersB.mcNumber,
         companyName: answersB.companyName,
       }).catch(() => null),
     ]);
@@ -242,18 +267,34 @@ export function CompareTwoEstimatesClient() {
           onUpload={(r) => onUploadSide('B', r)}
           footer={
             <div className="mt-6 space-y-3">
-              {loadUserInventoryTotals() || useInventory ? (
-                <label className="flex items-start gap-2 text-sm cursor-pointer">
-                  <input
-                    type="checkbox"
-                    className="mt-1"
-                    checked={useInventory}
-                    onChange={(e) => setUseInventory(e.target.checked)}
-                  />
-                  <span>
-                    Compare both estimates against my MoveTrustHub inventory baseline (this device)
-                  </span>
-                </label>
+              {userInventory ? (
+                <div className="rounded-xl border border-border bg-muted/30 px-3 py-3 text-sm">
+                  <p>{inventoryConfirmPrompt(userInventory)}</p>
+                  {inventoryLooksIncompleteOrOld(userInventory) ? (
+                    <p className="mt-2 font-medium">This inventory looks incomplete or old.</p>
+                  ) : null}
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant={inventoryConfirmation === 'yes' ? 'default' : 'outline'}
+                      onClick={() => setInventoryConfirmation('yes')}
+                    >
+                      Yes, compare
+                    </Button>
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant={inventoryConfirmation === 'no' ? 'default' : 'outline'}
+                      onClick={() => setInventoryConfirmation('no')}
+                    >
+                      No, don't compare
+                    </Button>
+                    <Button type="button" size="sm" variant="outline" asChild>
+                      <Link href="/moving-calculator">Update inventory</Link>
+                    </Button>
+                  </div>
+                </div>
               ) : null}
               <div className="flex flex-wrap gap-3">
                 <Button type="button" variant="outline" onClick={() => setPhase('a')}>
@@ -387,32 +428,48 @@ export function CompareTwoEstimatesClient() {
           ) : null}
 
           {/* Inventory */}
-          {report.inventory.inventoryLine ? (
+          {userInventory ? (
+            <div className="rounded-2xl border border-primary/20 bg-primary/5 p-5" data-inventory-confirm={inventoryConfirmation}>
+              <h3 className="text-sm font-semibold">Inventory baseline</h3>
+              <p className="mt-2 text-sm leading-relaxed">{inventoryConfirmPrompt(userInventory)}</p>
+              {inventoryLooksIncompleteOrOld(userInventory) ? (
+                <p className="mt-2 text-sm font-medium">This inventory looks incomplete or old.</p>
+              ) : null}
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Button
+                  type="button"
+                  size="sm"
+                  variant={inventoryConfirmation === 'yes' ? 'default' : 'outline'}
+                  onClick={() => {
+                    setInventoryConfirmation('yes');
+                    setReport(buildComparison('yes'));
+                  }}
+                >
+                  Yes, compare
+                </Button>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant={inventoryConfirmation === 'no' ? 'default' : 'outline'}
+                  onClick={() => {
+                    setInventoryConfirmation('no');
+                    setReport(buildComparison('no'));
+                  }}
+                >
+                  No, don't compare
+                </Button>
+                <Button type="button" size="sm" variant="outline" asChild>
+                  <Link href="/moving-calculator">Update inventory</Link>
+                </Button>
+              </div>
+              {report.inventory.inventoryLine ? (
+                <p className="mt-3 text-sm leading-relaxed">{report.inventory.inventoryLine}</p>
+              ) : null}
+            </div>
+          ) : report.inventory.inventoryLine ? (
             <div className="rounded-2xl border border-primary/20 bg-primary/5 p-5">
               <h3 className="text-sm font-semibold">Inventory baseline</h3>
               <p className="mt-2 text-sm leading-relaxed">{report.inventory.inventoryLine}</p>
-              {report.inventory.againstA && report.inventory.againstB ? (
-                <dl className="mt-3 grid gap-2 sm:grid-cols-2 text-xs">
-                  <div className="rounded-lg border bg-background px-3 py-2">
-                    <dt className="font-semibold">A vs inventory</dt>
-                    <dd className="mt-1 text-muted-foreground">
-                      {report.inventory.againstA.headline}
-                    </dd>
-                  </div>
-                  <div className="rounded-lg border bg-background px-3 py-2">
-                    <dt className="font-semibold">B vs inventory</dt>
-                    <dd className="mt-1 text-muted-foreground">
-                      {report.inventory.againstB.headline}
-                    </dd>
-                  </div>
-                </dl>
-              ) : null}
-              <Link
-                href="/moving-calculator"
-                className="mt-3 inline-block text-sm font-semibold text-primary hover:underline"
-              >
-                Review inventory
-              </Link>
             </div>
           ) : null}
 

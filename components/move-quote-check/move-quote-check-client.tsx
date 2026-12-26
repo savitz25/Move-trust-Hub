@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import {
   ArrowLeft,
@@ -31,9 +31,15 @@ import {
 import { saveQuoteCheckSummary } from '@/lib/move-quote-check/local-report-store';
 import { attachQuoteCheckToActivePlan } from '@/lib/my-move-plan/active-plan';
 import {
+  defaultInventoryConfirmation,
+  inventoryConfirmPrompt,
+  inventoryLooksIncompleteOrOld,
   loadUserInventoryTotals,
+  type InventoryConfirmation,
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
+import { formatUsd } from '@/lib/move-quote-check/format-money';
+import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import { saveCompareHandoffA } from '@/lib/move-quote-check/compare-engine';
 import {
   matchQuoteCheckDirectory,
@@ -141,14 +147,17 @@ export function MoveQuoteCheckClient() {
   const [matchLoading, setMatchLoading] = useState(false);
   const [saveMsg, setSaveMsg] = useState<string | null>(null);
   const [userInventory, setUserInventory] = useState<UserInventoryTotals | null>(null);
-  const [useUserInventory, setUseUserInventory] = useState(true);
+  const [inventoryConfirmation, setInventoryConfirmation] = useState<InventoryConfirmation>('pending');
   const [uploadSourceLabel, setUploadSourceLabel] = useState<string | null>(null);
+  const scoredAnswersRef = useRef<QuoteCheckAnswers | null>(null);
+  const directoryRoleRef = useRef<QuoteCheckDirectoryRole | null>(null);
+  const inventoryConfirmationRef = useRef<InventoryConfirmation>('pending');
 
   useEffect(() => {
     trackQuoteCheckStart();
     const inv = loadUserInventoryTotals();
     setUserInventory(inv);
-    setUseUserInventory(Boolean(inv));
+    setInventoryConfirmation(defaultInventoryConfirmation(inv));
   }, []);
 
   const patch = useCallback((partial: Partial<QuoteCheckAnswers>) => {
@@ -210,6 +219,20 @@ export function MoveQuoteCheckClient() {
     applySuggestions(result.suggestions, result.notices, 'upload');
   }
 
+  function scoreReport(
+    working: QuoteCheckAnswers,
+    inv: UserInventoryTotals | null,
+    confirmation: InventoryConfirmation,
+    directoryRole: QuoteCheckDirectoryRole | null
+  ) {
+    return evaluateQuoteCheck(working, {
+      userInventory: inv,
+      useUserInventory: Boolean(inv),
+      inventoryConfirmation: confirmation,
+      directoryRole,
+    });
+  }
+
   async function goReport() {
     const resolved =
       step === 'paste' ? resolveAnswersForAnalysis(answers, pasteText) : null;
@@ -220,13 +243,14 @@ export function MoveQuoteCheckClient() {
       setPasteNotices(resolved.notices);
       setFieldSources((prev) => ({ ...prev, ...resolved.sources }));
     }
-    // Refresh inventory at report time (user may have updated calculator)
     const inv = loadUserInventoryTotals();
+    const confirmation = defaultInventoryConfirmation(inv);
     setUserInventory(inv);
-    const r = evaluateQuoteCheck(working, {
-      userInventory: inv,
-      useUserInventory: useUserInventory && Boolean(inv),
-    });
+    setInventoryConfirmation(confirmation);
+    inventoryConfirmationRef.current = confirmation;
+    scoredAnswersRef.current = working;
+    directoryRoleRef.current = null;
+    const r = scoreReport(working, inv, confirmation, null);
     setReport(r);
     setStep('report');
     setSaveMsg(null);
@@ -241,7 +265,7 @@ export function MoveQuoteCheckClient() {
         status: r.inventoryComparison.status,
         basis: r.inventoryComparison.basis,
       });
-      if (r.inventoryComparison.status === 'material_mismatch') {
+      if (r.inventoryComparison.status === 'below' || r.inventoryComparison.status === 'material_mismatch') {
         trackQuoteCheckInventoryMismatchMaterial();
       }
     }
@@ -250,17 +274,38 @@ export function MoveQuoteCheckClient() {
     try {
       const match = await matchQuoteCheckDirectory({
         usdot: working.usdot,
+        mcNumber: working.mcNumber,
         companyName: working.companyName,
       });
       setDirectoryMatch(match);
+      const role = match.directoryRole ?? null;
+      directoryRoleRef.current = role;
+      if (role) {
+        setReport(
+          scoreReport(working, inv, inventoryConfirmationRef.current, role)
+        );
+      }
     } catch {
       setDirectoryMatch({
         matched: false,
+        directoryRole: null,
         note: 'Directory lookup unavailable right now. You can still use Verify DOT.',
         verifyDotHref: r.verifyDotHref ?? undefined,
       });
     } finally {
       setMatchLoading(false);
+    }
+  }
+
+  function chooseInventory(nextChoice: InventoryConfirmation) {
+    setInventoryConfirmation(nextChoice);
+    inventoryConfirmationRef.current = nextChoice;
+    const working = scoredAnswersRef.current;
+    if (!working || !report) return;
+    const next = scoreReport(working, userInventory, nextChoice, directoryRoleRef.current);
+    setReport(next);
+    if (next.inventoryComparison?.status === 'below') {
+      trackQuoteCheckInventoryMismatchMaterial();
     }
   }
 
@@ -620,26 +665,11 @@ export function MoveQuoteCheckClient() {
             </label>
           </div>
           {userInventory ? (
-            <div className="mt-4 rounded-xl border border-primary/20 bg-primary/5 px-3 py-3 text-sm">
-              <label className="flex items-start gap-2 cursor-pointer">
-                <input
-                  type="checkbox"
-                  className="mt-1"
-                  checked={useUserInventory}
-                  onChange={(e) => setUseUserInventory(e.target.checked)}
-                />
-                <span>
-                  <span className="font-semibold text-foreground">
-                    Use my MoveTrustHub inventory for comparison
-                  </span>
-                  <span className="mt-0.5 block text-xs text-muted-foreground leading-relaxed">
-                    Found on this device: ~{Math.round(userInventory.cubicFeet).toLocaleString('en-US')}{' '}
-                    cu. ft. · ~{userInventory.weightLbs.toLocaleString('en-US')} lbs ·{' '}
-                    {userInventory.itemCount} items (Moving Calculator). No account required.
-                  </span>
-                </span>
-              </label>
-            </div>
+            <p className="mt-4 text-xs text-muted-foreground leading-relaxed">
+              An inventory is saved on this device (~{Math.round(userInventory.cubicFeet).toLocaleString('en-US')}{' '}
+              cu. ft., {userInventory.itemCount} items). The report will ask whether it is for this move
+              before comparing.
+            </p>
           ) : (
             <p className="mt-4 text-xs text-muted-foreground leading-relaxed">
               No inventory on this device yet.{' '}
@@ -879,19 +909,46 @@ export function MoveQuoteCheckClient() {
 
           {report.exposureNote ? (
             <div className="rounded-2xl border border-sky-200 bg-sky-50/80 p-5">
-              <h3 className="text-sm font-semibold text-sky-950">Educational delivery-payment context</h3>
+              <h3 className="text-sm font-semibold text-sky-950">
+                Most you can be required to pay at delivery:{' '}
+                {formatUsd(report.exposureNote.educationalMaxAtDelivery)}
+              </h3>
               <p className="mt-2 text-sm text-sky-950/90 leading-relaxed">
-                Entered estimate:{' '}
-                <strong>${report.exposureNote.estimatedTotal.toLocaleString('en-US')}</strong>
-                {' · '}
-                Educational 110% figure:{' '}
-                <strong>
-                  ${report.exposureNote.educationalMaxAtDelivery.toLocaleString('en-US')}
-                </strong>
-              </p>
-              <p className="mt-2 text-xs leading-relaxed text-sky-900/80">
                 {report.exposureNote.explanation}
               </p>
+            </div>
+          ) : null}
+
+          {userInventory ? (
+            <div
+              className="rounded-2xl border border-border bg-card p-5 shadow-sm"
+              data-inventory-confirm={inventoryConfirmation}
+            >
+              <p className="text-sm leading-relaxed">{inventoryConfirmPrompt(userInventory)}</p>
+              {inventoryLooksIncompleteOrOld(userInventory) ? (
+                <p className="mt-2 text-sm font-medium">This inventory looks incomplete or old.</p>
+              ) : null}
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Button
+                  type="button"
+                  size="sm"
+                  variant={inventoryConfirmation === 'yes' ? 'default' : 'outline'}
+                  onClick={() => chooseInventory('yes')}
+                >
+                  Yes, compare
+                </Button>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant={inventoryConfirmation === 'no' ? 'default' : 'outline'}
+                  onClick={() => chooseInventory('no')}
+                >
+                  No, don't compare
+                </Button>
+                <Button type="button" size="sm" variant="outline" asChild>
+                  <Link href="/moving-calculator">Update inventory</Link>
+                </Button>
+              </div>
             </div>
           ) : null}
 
@@ -900,9 +957,11 @@ export function MoveQuoteCheckClient() {
             <div
               className={cn(
                 'rounded-2xl border p-5 shadow-sm',
+                report.inventoryComparison.status === 'below' ||
                 report.inventoryComparison.status === 'material_mismatch'
                   ? 'border-amber-300 bg-amber-50/90'
-                  : report.inventoryComparison.status === 'moderate_mismatch'
+                  : report.inventoryComparison.status === 'above' ||
+                      report.inventoryComparison.status === 'moderate_mismatch'
                     ? 'border-sky-200 bg-sky-50/80'
                     : report.inventoryComparison.status === 'aligned'
                       ? 'border-emerald-200 bg-emerald-50/70'
@@ -964,11 +1023,19 @@ export function MoveQuoteCheckClient() {
                 Status:{' '}
                 {report.inventoryComparison.status === 'aligned'
                   ? 'Aligned'
-                  : report.inventoryComparison.status === 'moderate_mismatch'
-                    ? 'Review recommended'
-                    : report.inventoryComparison.status === 'material_mismatch'
-                      ? 'Material difference'
-                      : 'Comparison unavailable'}
+                  : report.inventoryComparison.status === 'below'
+                    ? 'Estimate is below your inventory'
+                    : report.inventoryComparison.status === 'above'
+                      ? 'Estimate is above your inventory'
+                      : report.inventoryComparison.status === 'moderate_mismatch'
+                        ? 'Review recommended'
+                        : report.inventoryComparison.status === 'material_mismatch'
+                          ? 'Material difference'
+                          : report.inventoryComparison.status === 'declined'
+                            ? 'Not compared'
+                            : report.inventoryComparison.status === 'awaiting_confirmation'
+                              ? 'Waiting for your answer'
+                              : 'Comparison unavailable'}
               </p>
               <ul className="mt-3 space-y-1.5 text-sm">
                 <li>
