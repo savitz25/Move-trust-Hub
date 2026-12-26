@@ -253,7 +253,12 @@ export const metadata = buildResourceMetadata(
   DESCRIPTION
 );
 
-export default function CarrierVsBrokerPage() {
+export default async function CarrierVsBrokerPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ check?: string }>;
+}) {
+  const check = (await searchParams)?.check;
   return (
     <>
       <ArticleSchema
@@ -319,6 +324,16 @@ export default function CarrierVsBrokerPage() {
               , our independent directory helps you research carriers and brokers using
               FMCSA records and attributable reviews — with no score and no paid placements.
             </p>
+            {check === 'one' ? (
+              <div className="mt-6 rounded-lg border border-primary/30 bg-primary/5 px-4 py-3 text-sm leading-relaxed text-foreground">
+                This explains the difference. It does not look up one company, and it is not a list of brokers.
+                To see whether a specific mover is a carrier or a broker, enter the USDOT, MC, or company name on{' '}
+                <Link href="/verify-dot" className="text-primary underline underline-offset-2">
+                  Verify DOT
+                </Link>
+                .
+              </div>
+            ) : null}
           </div>
         </section>
 
