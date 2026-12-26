@@ -91,6 +91,13 @@ export interface Company {
   usdotStatus?: 'ACTIVE' | 'OUT OF SERVICE' | 'INACTIVE' | null;
   /** Fleet size from FMCSA census */
   powerUnits?: number | null;
+  /**
+   * FMCSA cargo-carried list names Household Goods. true = listed, false = a
+   * cargo list was captured without it, null/undefined = no cargo list captured.
+   */
+  householdGoodsCargoListed?: boolean | null;
+  /** false when the stored record had no coverage value and `coverage` is a display default. */
+  coverageListed?: boolean;
   bbbRating: 'A+' | 'A' | 'A-' | 'B+' | 'B' | 'B-' | 'C+' | 'C' | 'C-' | 'D+' | 'D' | 'D-' | 'F' | 'NR';
   bbbAccredited: boolean;
   /** BBB automated refresh fields */

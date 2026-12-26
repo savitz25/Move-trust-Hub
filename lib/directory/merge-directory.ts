@@ -211,6 +211,11 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
     dbaName: directory.dbaName ?? merged.dbaName ?? catalog.dbaName ?? null,
     usdotStatus: directory.usdotStatus ?? merged.usdotStatus ?? catalog.usdotStatus,
     outOfService: directory.outOfService ?? merged.outOfService ?? catalog.outOfService,
+    // FMCSA cargo-carried comes only from the live row's fmcsa_raw.
+    householdGoodsCargoListed:
+      directory.householdGoodsCargoListed ??
+      catalog.householdGoodsCargoListed ??
+      merged.householdGoodsCargoListed,
     publicationState:
       directory.publicationState ?? catalog.publicationState ?? merged.publicationState,
     indexable: directory.indexable ?? catalog.indexable ?? merged.indexable,

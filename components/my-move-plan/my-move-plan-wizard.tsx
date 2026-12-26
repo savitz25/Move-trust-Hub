@@ -35,6 +35,18 @@ import {
 import type { HomeRouteMover, HomeRouteResult } from '@/lib/home/resolve-route-from-zip';
 import { shortlistAreaState } from '@/lib/home/shortlist-empty';
 import {
+  applyShortlistFilters,
+  COMPLAINT_OPTIONS,
+  countActiveShortlistFilters,
+  DEFAULT_SHORTLIST_FILTERS,
+  formatPickupMiles,
+  hasDisplayableStarRating,
+  YEARS_ON_FILE_OPTIONS,
+  type ComplaintFilter,
+  type ShortlistFilters,
+  type YearsOnFileThreshold,
+} from '@/lib/home/shortlist-filters';
+import {
   MOVE_PRESETS,
   type MovePresetId,
 } from '@/lib/moving-calculator/move-presets';
@@ -178,6 +190,8 @@ export function MyMovePlanWizard({
   const [route, setRoute] = useState<RouteResponse | null>(null);
   const [drivingMiles, setDrivingMiles] = useState<number | null>(null);
   const [shortlist, setShortlist] = useState<HomeRouteMover[]>([]);
+  const [shortlistFilters, setShortlistFilters] =
+    useState<ShortlistFilters>(DEFAULT_SHORTLIST_FILTERS);
   const [preset, setPreset] = useState<MovePresetId | null>(null);
   const [inventory, setInventory] = useState<PlanInventoryItem[]>([]);
   const [quoteChecks, setQuoteChecks] = useState<PlanQuoteCheckSummary[]>([]);
@@ -469,6 +483,16 @@ export function MyMovePlanWizard({
     fromPlace && toPlace && fromPlace.stateCode !== toPlace.stateCode
   );
   const stateOnlyPickup = Boolean(fromPlace && !String(fromPlace.city || '').trim());
+  const routeMovers = route?.topMovers?.length ? route.topMovers : null;
+  const destinationStateCode = toPlace?.stateCode || '';
+  // A destination filter means nothing without a destination.
+  const effectiveFilters: ShortlistFilters = {
+    ...shortlistFilters,
+    servesDestination: shortlistFilters.servesDestination && Boolean(destinationStateCode),
+  };
+  const activeFilterCount = countActiveShortlistFilters(effectiveFilters);
+  // Filters hide route cards only. Picks already on the shortlist stay picked.
+  const listedMovers = routeMovers ? applyShortlistFilters(routeMovers, effectiveFilters) : movers;
   const readiness = computeMoveReadiness(planSnapshot);
   const activePhase = stepToPhase(step);
   const barPct = phaseProgress(step);
@@ -1229,9 +1253,101 @@ export function MyMovePlanWizard({
                   ? 'Pickup-state movers with interstate authority first, then national carriers, in name order. Order is not a ranking.'
                   : 'Pickup-state movers first, then national carriers, in name order. Order is not a ranking.'
                 : interstatePlan
-                  ? 'Closest to the pickup area first. Interstate routes list movers with interstate authority. Order is not a ranking.'
-                  : 'Closest to the pickup area first. Order is not a ranking.'}
+                  ? 'Closest to the pickup ZIP first, by headquarters distance. Interstate routes list only movers with FMCSA household-goods evidence. Order is not a ranking.'
+                  : 'Closest to the pickup ZIP first, by headquarters distance. Order is not a ranking.'}
             </p>
+
+            {routeMovers ? (
+              <fieldset
+                className="rounded-2xl border border-border bg-white/80 px-4 py-3"
+                data-shortlist-filters
+              >
+                <legend className="px-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                  Filter by facts on file
+                </legend>
+                <div className="flex flex-col gap-3 text-sm sm:flex-row sm:flex-wrap sm:items-end sm:gap-5">
+                  <label
+                    className={cn(
+                      'flex items-center gap-2',
+                      !destinationStateCode && 'cursor-not-allowed opacity-60'
+                    )}
+                  >
+                    <input
+                      type="checkbox"
+                      className="h-4 w-4 accent-violet-600"
+                      data-filter="serves-destination"
+                      disabled={!destinationStateCode}
+                      checked={effectiveFilters.servesDestination}
+                      onChange={(event) =>
+                        setShortlistFilters((prev) => ({
+                          ...prev,
+                          servesDestination: event.target.checked,
+                        }))
+                      }
+                    />
+                    <span>
+                      Serves my destination state
+                      {destinationStateCode ? ` (${destinationStateCode})` : ''}
+                    </span>
+                  </label>
+                  <label className="flex flex-col gap-1">
+                    <span className="text-xs text-muted-foreground">Years in business on file</span>
+                    <select
+                      className="h-9 rounded-md border border-input bg-background px-2 text-sm"
+                      data-filter="years-on-file"
+                      value={shortlistFilters.minYearsOnFile}
+                      onChange={(event) =>
+                        setShortlistFilters((prev) => ({
+                          ...prev,
+                          minYearsOnFile: event.target.value as YearsOnFileThreshold,
+                        }))
+                      }
+                    >
+                      {YEARS_ON_FILE_OPTIONS.map((option) => (
+                        <option key={option.value} value={option.value}>
+                          {option.label}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <label className="flex flex-col gap-1">
+                    <span className="text-xs text-muted-foreground">
+                      FMCSA complaints (last 2 years)
+                    </span>
+                    <select
+                      className="h-9 rounded-md border border-input bg-background px-2 text-sm"
+                      data-filter="fmcsa-complaints"
+                      value={shortlistFilters.complaints}
+                      onChange={(event) =>
+                        setShortlistFilters((prev) => ({
+                          ...prev,
+                          complaints: event.target.value as ComplaintFilter,
+                        }))
+                      }
+                    >
+                      {COMPLAINT_OPTIONS.map((option) => (
+                        <option key={option.value} value={option.value}>
+                          {option.label}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  {activeFilterCount > 0 ? (
+                    <Button
+                      type="button"
+                      variant="ghost"
+                      size="sm"
+                      onClick={() => setShortlistFilters(DEFAULT_SHORTLIST_FILTERS)}
+                    >
+                      Clear filters
+                    </Button>
+                  ) : null}
+                </div>
+                <p className="mt-2 text-xs text-muted-foreground">
+                  Filters hide movers without that fact on file. They do not score or reorder.
+                </p>
+              </fieldset>
+            ) : null}
 
             {areaState === 'loading' ? (
               <p className="text-sm text-muted-foreground">Loading movers for this route…</p>
@@ -1246,6 +1362,17 @@ export function MyMovePlanWizard({
                   browse the directory
                 </Link>{' '}
                 or continue and add movers later.
+              </p>
+            ) : routeMovers && listedMovers.length === 0 ? (
+              <p className="text-sm text-muted-foreground" data-shortlist-filtered-empty>
+                No listed movers match these filters.{' '}
+                <button
+                  type="button"
+                  className="font-medium text-primary hover:underline"
+                  onClick={() => setShortlistFilters(DEFAULT_SHORTLIST_FILTERS)}
+                >
+                  Clear filters
+                </button>
               </p>
             ) : (
               <div className="max-h-[28rem] space-y-4 overflow-y-auto pr-0.5 sm:max-h-none">
@@ -1262,7 +1389,7 @@ export function MyMovePlanWizard({
                     { tier: 'national' as const, label: 'National carriers' },
                   ] as const
                 ).map((group) => {
-                  const groupMovers = movers
+                  const groupMovers = listedMovers
                     .filter((m) => (m.coverageTier ?? 'national') === group.tier)
                     .slice(0, 10);
                   if (!groupMovers.length) return null;
@@ -1283,6 +1410,7 @@ export function MyMovePlanWizard({
                               type="button"
                               data-shortlist-mover={m.slug}
                               data-coverage-tier={m.coverageTier ?? 'national'}
+                              data-hhg-evidence={m.householdGoodsEvidence ?? undefined}
                               onClick={() => toggleMover(m)}
                               className={cn(
                                 'rounded-2xl border p-3 text-left transition-all',
@@ -1316,13 +1444,28 @@ export function MyMovePlanWizard({
                               </div>
                               <div className="mt-1 text-xs text-muted-foreground">
                                 {m.headquarters}
+                                {formatPickupMiles(m.pickupMiles) ? (
+                                  <span data-pickup-miles>
+                                    {' · '}
+                                    {formatPickupMiles(m.pickupMiles)}
+                                  </span>
+                                ) : null}
                               </div>
-                              <div className="mt-2 flex items-center gap-2">
-                                <StarRating rating={m.overallRating} size="sm" />
-                                <span className="text-xs text-muted-foreground">
-                                  <EditorialReviewVolume count={m.reviewCount} />
-                                </span>
-                              </div>
+                              {hasDisplayableStarRating(m) ? (
+                                <div className="mt-2 flex items-center gap-2">
+                                  <StarRating rating={m.overallRating} size="sm" />
+                                  <span className="text-xs text-muted-foreground">
+                                    <EditorialReviewVolume count={m.reviewCount} />
+                                  </span>
+                                </div>
+                              ) : (
+                                <div
+                                  className="mt-2 text-xs text-muted-foreground"
+                                  data-no-reviews
+                                >
+                                  No reviews on file
+                                </div>
+                              )}
 
                             </button>
                           );
@@ -1606,12 +1749,18 @@ export function MyMovePlanWizard({
               >
                 <div className="mb-1 font-semibold group-hover:text-primary">{m.name}</div>
                 <div className="text-xs text-muted-foreground">{m.headquarters}</div>
-                <div className="mt-2 flex items-center gap-2">
-                  <StarRating rating={m.overallRating} size="sm" />
-                  <span className="text-xs text-muted-foreground">
-                    <EditorialReviewVolume count={m.reviewCount} />
-                  </span>
-                </div>
+                {hasDisplayableStarRating(m) ? (
+                  <div className="mt-2 flex items-center gap-2">
+                    <StarRating rating={m.overallRating} size="sm" />
+                    <span className="text-xs text-muted-foreground">
+                      <EditorialReviewVolume count={m.reviewCount} />
+                    </span>
+                  </div>
+                ) : (
+                  <div className="mt-2 text-xs text-muted-foreground" data-no-reviews>
+                    No reviews on file
+                  </div>
+                )}
               </Link>
             ))}
           </div>

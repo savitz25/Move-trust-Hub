@@ -86,6 +86,7 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           authorityActive: c.authorityActive,
           outOfService: c.outOfService,
           usdotStatus: c.usdotStatus,
+          householdGoodsCargoListed: c.householdGoodsCargoListed ?? null,
           entityType: c.entityType ?? null,
           /** Required for Local Mover vs Carrier type badges on directory cards */
           serviceScope: c.serviceScope ?? null,
@@ -108,6 +109,7 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           avgPricePerMove: c.avgPricePerMove,
           priceRange: c.priceRange,
           coverage: c.coverage,
+          ...(c.coverageListed === false ? { coverageListed: false } : {}),
           services: c.services,
           specialties: (c.specialties ?? []).slice(0, 3),
           ratingBreakdown: EMPTY_RATING_BREAKDOWN,

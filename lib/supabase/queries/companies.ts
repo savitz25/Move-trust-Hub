@@ -28,6 +28,7 @@ import {
   applyRegulatoryEvidenceToCompany,
   decodeSafetyRating,
 } from '@/lib/fmcsa/regulatory-evidence';
+import { householdGoodsCargoListedFromRaw } from '@/lib/fmcsa/household-goods-cargo';
 import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
 import {
   fmcsaRawBelongsToCanonicalUsdot,
@@ -382,6 +383,8 @@ export function mapCompanyRow(
     avgPricePerMove: (row.avg_price_per_move as number) || 0,
     priceRange: (row.price_range as string) || '',
     coverage: (row.coverage as Company['coverage']) || 'Continental US',
+    coverageListed: typeof row.coverage === 'string' && row.coverage.trim().length > 0,
+    householdGoodsCargoListed: householdGoodsCargoListedFromRaw(rowForFmcsa.fmcsa_raw),
     services: fmcsaFields.services,
     entityType: fmcsaFields.entityType,
     usdotStatus: fmcsaFields.usdotStatus,
