@@ -328,7 +328,24 @@ function insuranceAmountOnFile(value: unknown): string | null {
   ) {
     return null;
   }
-  return text;
+  return formatQcMobileInsuranceDollars(text);
+}
+
+/**
+ * FMCSA QCMobile reports insurance on file in thousands of dollars
+ * (`750` = $750,000). Values already at or above 100,000 are treated as
+ * full dollars so a preformatted amount is not multiplied again.
+ */
+export function formatQcMobileInsuranceDollars(value: string): string {
+  const compact = value.replace(/[$,\s]/g, '');
+  const amount = Number(compact);
+  if (!Number.isFinite(amount) || amount <= 0) return value;
+  const dollars = amount < 100_000 ? amount * 1000 : amount;
+  return dollars.toLocaleString('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    maximumFractionDigits: 0,
+  });
 }
 
 function insuranceFromRaw(carrier: CarrierLike | null): InsuranceFiling[] {
@@ -628,10 +645,11 @@ export function resolveRegulatoryEvidence(
   const asOfLabel = snapshot
     ? formatUtcDay(snapshot.asOf)
     : formatObservedDay(input.fmcsaLastChecked);
+  const insuranceClockLabel = formatObservedDay(input.fmcsaLastChecked);
   const insuranceStatus = filings.length ? 'on_file' : 'needs_confirmation';
   const insuranceLabel = filings.length ? 'On file' : 'Needs confirmation';
   const insuranceDetail = filings.length
-    ? `${filings.map((filing) => `${filing.label} insurance on file: ${filing.onFile}`).join('. ')}. Stored FMCSA census filing${asOfLabel ? ` as of ${asOfLabel}` : ''}. Confirm the current official record before booking.`
+    ? `${filings.map((filing) => `${filing.label} insurance on file: ${filing.onFile}`).join('. ')}. Stored FMCSA census filing${insuranceClockLabel ? ` as of ${insuranceClockLabel}` : '; refresh date not recorded'}. Confirm the current official record before booking.`
     : 'An insurance filing is not stored on this profile. Confirm it on the official record.';
 
   const powerUnits =

@@ -322,7 +322,9 @@ test('American Van Lines resolves interstate HHG authority, fleet, insurance, an
   assert.equal(evidence.safetyRating, 'Satisfactory');
   assert.equal(evidence.powerUnits, 81);
   assert.equal(evidence.insuranceLabel, 'On file');
-  assert.match(evidence.insuranceDetail, /BIPD/);
+  assert.match(evidence.insuranceDetail, /BIPD insurance on file: \$1,000,000/);
+  assert.match(evidence.insuranceDetail, /Nov 25, 2026/);
+  assert.doesNotMatch(evidence.insuranceDetail, /Dec 20, 2026/);
   assert.equal(evidence.interstateHhgAuthority, 'current');
   assert.equal(evidence.citeSnapshot, true);
   assert.match(evidence.evidenceAsOfLabel ?? '', /Dec 20, 2026/);
@@ -599,6 +601,43 @@ test('mismatched fmcsa_raw is ignored rather than applied to the wrong USDOT', (
   assert.equal(evidence.powerUnits, null);
   assert.equal(evidence.insuranceLabel, 'Needs confirmation');
   assert.equal(evidence.safetyRating, 'Not Rated');
+});
+
+test('QCMobile insurance amounts render as dollars, not raw thousands', () => {
+  const evidence = resolveRegulatoryEvidence({
+    usdotNumber: '5550100',
+    fmcsaLastChecked: '2026-11-25T00:00:00.000Z',
+    fmcsaRaw: {
+      dotNumber: 5550100,
+      bipdInsuranceOnFile: 750,
+      cargoInsuranceOnFile: 5,
+      bondInsuranceOnFile: 75,
+    },
+  });
+  assert.equal(evidence.insuranceLabel, 'On file');
+  assert.match(evidence.insuranceDetail, /BIPD insurance on file: \$750,000/);
+  assert.match(evidence.insuranceDetail, /Cargo insurance on file: \$5,000/);
+  assert.match(evidence.insuranceDetail, /Bond insurance on file: \$75,000/);
+
+  const million = resolveRegulatoryEvidence({
+    usdotNumber: '5550101',
+    fmcsaRaw: { dotNumber: 5550101, bipdInsuranceOnFile: 1000 },
+  });
+  assert.match(million.insuranceDetail, /BIPD insurance on file: \$1,000,000/);
+  assert.match(million.insuranceDetail, /refresh date not recorded/);
+});
+
+test('snapshot-backed insurance cites the fmcsa_raw census clock, not snapshot.asOf', () => {
+  const evidence = resolveRegulatoryEvidenceFromCompany(americanVanLines);
+  assert.equal(evidence.citeSnapshot, true);
+  assert.match(evidence.evidenceAsOfLabel ?? '', /Dec 20, 2026/);
+  assert.match(evidence.insuranceDetail, /as of Nov 25, 2026/);
+  assert.doesNotMatch(evidence.insuranceDetail, /Dec 20, 2026/);
+
+  const book = buildBeforeYouBook(americanVanLines);
+  const insurance = book.rows.find((row) => row.id === 'insurance');
+  assert.match(insurance?.detail ?? '', /as of Nov 25, 2026/);
+  assert.doesNotMatch(insurance?.detail ?? '', /Dec 20, 2026/);
 });
 
 test('cross-surface MC, role, and safety stay aligned for the named movers', () => {
