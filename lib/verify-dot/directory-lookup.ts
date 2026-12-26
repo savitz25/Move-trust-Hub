@@ -8,17 +8,38 @@ import { normalizeMc, normalizeUsdot } from '@/lib/trust/license-verification';
 import type { FmcsaPreview } from '@/lib/verify-dot/fmcsa';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
 import type { Company } from '@/types';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
+
+function censusText(raw: Record<string, unknown> | null | undefined, keys: string[]): string | undefined {
+  if (!raw) return undefined;
+  for (const key of keys) {
+    const value = raw[key];
+    if (value == null) continue;
+    const text = String(value).trim();
+    if (text) return text;
+  }
+  return undefined;
+}
 
 function companyToPreview(company: Company): FmcsaPreview {
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
+  const raw = company.fmcsaRaw ?? null;
+  const inactive = evidence.interstateHhgAuthority === 'inactive';
+  const allowedToOperate = censusText(raw, ['allowedToOperate', 'allowToOperate']);
   return {
-    legalName: company.name,
-    dbaName: undefined,
+    legalName: evidence.legalName || company.name,
+    dbaName: evidence.dbaName ?? undefined,
     identifierIntegrity: company.identifierIntegrity,
     physicalAddress: company.headquarters || undefined,
-    safetyRating: company.fmcsaSafetyRating,
-    allowedToOperate: company.identifierIntegrity ? undefined : company.isVerified ? 'Y' : undefined,
-    usdot: normalizeUsdot(company.usdotNumber) || undefined,
-    mcNumber: normalizeMc(company.mcNumber) || undefined,
+    safetyRating: evidence.safetyRating,
+    allowedToOperate: company.identifierIntegrity ? undefined : allowedToOperate,
+    usdotStatus: inactive ? 'INACTIVE' : company.usdotStatus ?? undefined,
+    usdot: evidence.usdot || normalizeUsdot(company.usdotNumber) || undefined,
+    mcNumber: evidence.mcDigits ? normalizeMc(evidence.mcDigits) || undefined : undefined,
+    entityType: evidence.entityType ?? undefined,
+    authorityStatus: evidence.operatingAuthorityText ?? evidence.authorityStatusText,
+    powerUnits: evidence.powerUnits ?? undefined,
+    outOfService: company.outOfService ? 'Yes' : undefined,
     source: 'directory',
   };
 }

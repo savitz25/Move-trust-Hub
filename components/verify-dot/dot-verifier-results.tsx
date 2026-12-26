@@ -18,11 +18,8 @@ import { FmcsaStructuredPreview } from '@/components/suggestions/fmcsa-structure
 import { SuggestCompanyCta } from '@/components/suggestions/suggest-company-cta';
 import { DotVerifierNotListedCta } from '@/components/verify-dot/dot-verifier-not-listed-cta';
 import { fmcsaPreviewFromVerifyResult } from '@/lib/suggestions/from-verify';
-import {
-  activeBrokerInterstateUserMessage,
-  isActiveBrokerInterstatePath,
-  shouldForceIntrastateFromAuthority,
-} from '@/lib/fmcsa/authority-routing';
+import { activeBrokerInterstateUserMessage } from '@/lib/fmcsa/authority-routing';
+import { resolveVerifyDotBannerState } from '@/lib/verify-dot/banner-state';
 import { parseCarrierNumber } from '@/lib/verify-dot/schema';
 import { buildReviewPageUrl } from '@/lib/reviews/review-url';
 import { slugFromCarrier } from '@/lib/reviews/schema';
@@ -71,23 +68,32 @@ export function DotVerifierResults({
     preview?.addressState?.trim().toUpperCase().slice(0, 2) ||
     '';
 
-  const authorityRouting = {
+  const banner = resolveVerifyDotBannerState({
     usdotStatus: preview?.usdotStatus ?? null,
     allowedToOperate: preview?.allowedToOperate ?? null,
     authorityStatus: preview?.authorityStatus ?? null,
     entityType: preview?.entityType ?? null,
-  };
+    outOfService: preview?.outOfService ?? null,
+  });
 
   /** ACTIVE pure broker → interstate (ignore OA Not Authorized) */
-  const activeBrokerPath =
-    hasPreview && Boolean(preview) && isActiveBrokerInterstatePath(authorityRouting);
+  const activeBrokerPath = hasPreview && Boolean(preview) && banner.kind === 'active_broker';
 
   /** USDOT active carrier without interstate OA → local only (not brokers) */
+  const directoryShowsInterstate =
+    inDirectory &&
+    Boolean(preview?.authorityStatus) &&
+    /common:\s*active|contract:\s*active|broker:\s*active|household goods|authorized for/i.test(
+      preview?.authorityStatus ?? '',
+    );
+  const inactiveUsdotWarning = hasPreview && Boolean(preview) && banner.inactiveWarning;
   const forceLocalFromAuthority =
     hasPreview &&
     Boolean(preview) &&
     !activeBrokerPath &&
-    shouldForceIntrastateFromAuthority(authorityRouting);
+    !directoryShowsInterstate &&
+    !inactiveUsdotWarning &&
+    banner.forceLocalFromAuthority;
 
   const statusBanner = inDirectory ? (
     <div
@@ -176,6 +182,36 @@ export function DotVerifierResults({
               </p>
             ) : preview?.authorityStatus ? (
               <p className="text-xs font-mono text-sky-900/70 dark:text-sky-100/70">
+                Authority: {preview.authorityStatus}
+              </p>
+            ) : null}
+          </div>
+        </div>
+      ) : null}
+
+      {inactiveUsdotWarning ? (
+        <div
+          className="flex items-start gap-3 rounded-lg border border-destructive/40 bg-destructive/5 p-4"
+          role="status"
+        >
+          <AlertTriangle
+            className="h-5 w-5 shrink-0 text-destructive mt-0.5"
+            aria-hidden="true"
+          />
+          <div className="space-y-1.5 min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="font-medium text-foreground">
+                {banner.headline}
+              </p>
+              {banner.badge ? (
+                <Badge variant="outline">{banner.badge}</Badge>
+              ) : null}
+            </div>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              {banner.detail}
+            </p>
+            {preview?.authorityStatus ? (
+              <p className="text-xs font-mono text-muted-foreground">
                 Authority: {preview.authorityStatus}
               </p>
             ) : null}

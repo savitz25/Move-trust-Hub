@@ -1,4 +1,5 @@
 import type { Company } from '@/types';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 
 export type ResearchRole = 'Carrier' | 'Broker' | 'Carrier / Broker' | 'Unknown';
 export type AuthorityLabel =
@@ -13,7 +14,13 @@ export function namesDiffer(company: Pick<Company, 'name' | 'fmcsaLegalName'>): 
   return display.toLowerCase() !== legal.toLowerCase();
 }
 
-export function researchRole(company: Pick<Company, 'entityType' | 'services'>): ResearchRole {
+export function researchRole(
+  company: Pick<Company, 'entityType' | 'services'> &
+    Partial<Pick<Company, 'usdotNumber' | 'fmcsaRaw' | 'mcNumber' | 'serviceScope' | 'authorityActive'>>,
+): ResearchRole {
+  if (company.usdotNumber || company.fmcsaRaw) {
+    return resolveRegulatoryEvidenceFromCompany(company).role;
+  }
   const entity = (company.entityType ?? '').trim();
   if (/carrier\s*\/\s*broker/i.test(entity) || entity.toLowerCase() === 'carrier/broker') {
     return 'Carrier / Broker';
@@ -41,7 +48,16 @@ export function roleExplanation(role: ResearchRole): string {
   }
 }
 
-export function authorityLabel(company: Pick<Company, 'authorityActive'>): AuthorityLabel {
+export function authorityLabel(
+  company: Pick<Company, 'authorityActive'> &
+    Partial<Pick<Company, 'usdotNumber' | 'fmcsaRaw' | 'outOfService' | 'fmcsaLastChecked'>>,
+): AuthorityLabel {
+  if (company.usdotNumber || company.fmcsaRaw) {
+    const evidence = resolveRegulatoryEvidenceFromCompany(company);
+    if (evidence.authorityActive === true) return 'Current authority recorded';
+    if (evidence.authorityActive === false) return 'Authority not current in stored evidence';
+    return 'Authority status unknown';
+  }
   if (company.authorityActive === true) return 'Current authority recorded';
   if (company.authorityActive === false) return 'Authority not current in stored evidence';
   return 'Authority status unknown';

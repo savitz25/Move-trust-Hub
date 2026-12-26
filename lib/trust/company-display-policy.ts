@@ -5,6 +5,7 @@ import {
   isMarketplaceListing,
 } from '@/lib/trust/license-verification';
 import { hasActiveDotLicense } from '@/lib/trust/verification-status';
+import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 
 export const LICENSE_PENDING_MESSAGE = 'Licensing details pending verification';
 
@@ -56,9 +57,18 @@ export function isPubliclyDisplayableCompany(
 }
 
 export function getLicenseDisplay(
-  company: Pick<Company, 'usdotNumber' | 'mcNumber'>
+  company: {
+    usdotNumber?: string | null;
+    mcNumber?: string | null;
+    fmcsaRaw?: Record<string, unknown> | null;
+    identifierIntegrity?: Company['identifierIntegrity'];
+    fmcsaLastChecked?: string | null;
+    entityType?: string | null;
+    serviceScope?: Company['serviceScope'];
+    authorityActive?: boolean | null;
+  }
 ): LicenseDisplay {
-  if (isMarketplaceListing(company.usdotNumber, company.mcNumber)) {
+  if (isMarketplaceListing(company.usdotNumber ?? undefined, company.mcNumber ?? undefined)) {
     return {
       status: 'marketplace',
       marketplaceNote:
@@ -66,12 +76,14 @@ export function getLicenseDisplay(
     };
   }
 
-  const license = assessLicense(company.usdotNumber, company.mcNumber);
+  const evidence = resolveRegulatoryEvidence(company);
+  const mc = company.identifierIntegrity ? '' : evidence.mcDigits || company.mcNumber;
+  const license = assessLicense(company.usdotNumber ?? undefined, mc ?? undefined);
   if (license.isDisplayable) {
     return {
       status: 'verified',
-      usdot: company.usdotNumber,
-      mc: company.mcNumber,
+      usdot: company.usdotNumber ?? undefined,
+      mc: mc || undefined,
       fmcsaUrl: buildFmcsaSaferUrl(company.usdotNumber!),
     };
   }

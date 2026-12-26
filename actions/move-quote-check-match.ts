@@ -46,6 +46,12 @@ export async function matchQuoteCheckDirectory(input: {
       input.companyName?.trim() || undefined
     );
     if (hit.slug && hit.name) {
+      const preview = hit.preview;
+      const role = preview?.entityType ? ` Role on the stored record: ${preview.entityType}.` : '';
+      const authority = preview?.authorityStatus
+        ? ` Authority evidence: ${preview.authorityStatus}.`
+        : '';
+      const mc = preview?.mcNumber ? ` MC ${preview.mcNumber}.` : '';
       return {
         matched: true,
         slug: hit.slug,
@@ -53,7 +59,7 @@ export async function matchQuoteCheckDirectory(input: {
         usdot: parsed.value,
         profileHref: `/companies/${hit.slug}`,
         verifyDotHref: `/verify-dot?q=${encodeURIComponent(parsed.value)}`,
-        note: `Directory profile matched on USDOT ${parsed.value}. Confirm the legal name matches your estimate.`,
+        note: `Directory profile matched on USDOT ${parsed.value}.${mc}${role}${authority} Confirm the legal name matches your estimate.`,
       };
     }
   } catch {
