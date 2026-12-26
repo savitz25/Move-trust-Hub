@@ -1,0 +1,281 @@
+-- =============================================================================
+-- mth-gate3-linked-deletion-NOT-APPLIED.sql
+-- Pre-Linking Gate 3: tombstone-preserving deletion for linked consumer accounts.
+-- STATUS: NOT APPLIED. Do not execute against production or any shared database.
+-- Requires the identity draft mth-unified-move-007-identity-rls-v2-NOT-APPLIED.sql
+-- to be applied first, by an explicit Founder GO. This file does not apply it.
+-- =============================================================================
+--
+-- Security invariants:
+--   * consumer_identity_links(move_user_id) -> auth.users(id) stays ON DELETE RESTRICT.
+--     This draft does not drop that foreign key and does not use ON DELETE CASCADE.
+--   * The account-deletion tombstone stores former_move_user_id as an audit copy
+--     with no foreign key to auth.users, so the auth user can be deleted after the
+--     link row is removed without losing the revocation record.
+--   * Assertion jtis are copied onto the tombstone before consumed_assertions and
+--     the link row are deleted. A later insert of the same jti or ask_sub is refused.
+--   * service_role only. FORCE ROW LEVEL SECURITY. No anon or authenticated grant.
+-- =============================================================================
+
+BEGIN;
+
+SET LOCAL lock_timeout = '5s';
+SET LOCAL statement_timeout = '60s';
+
+-- Refuse to continue unless the specialist-identity foreign key is still RESTRICT.
+-- Postgres confdeltype 'r' is ON DELETE RESTRICT. 'c' is CASCADE and is rejected.
+DO $gate3_fk_restrict$
+DECLARE
+  v_action "char";
+BEGIN
+  SELECT c.confdeltype INTO v_action
+  FROM pg_constraint c
+  JOIN pg_class rel ON rel.oid = c.conrelid
+  JOIN pg_namespace nsp ON nsp.oid = rel.relnamespace
+  WHERE nsp.nspname = 'public'
+    AND rel.relname = 'consumer_identity_links'
+    AND c.contype = 'f'
+    AND c.conname = 'consumer_identity_links_move_user_id_fkey';
+  IF v_action IS DISTINCT FROM 'r' THEN
+    RAISE EXCEPTION 'identity_fk_restrict_required';
+  END IF;
+END
+$gate3_fk_restrict$;
+
+CREATE TABLE IF NOT EXISTS public.consumer_identity_tombstones (
+  ask_sub text NOT NULL,
+  former_move_user_id uuid NOT NULL,
+  method text NOT NULL,
+  linked_at timestamptz NOT NULL,
+  revoked_at timestamptz NOT NULL,
+  deleted_at timestamptz NOT NULL,
+  session_generation bigint NOT NULL,
+  reason text NOT NULL,
+  assertion_jtis text[] NOT NULL DEFAULT '{}',
+  CONSTRAINT consumer_identity_tombstones_pkey PRIMARY KEY (ask_sub),
+  CONSTRAINT consumer_identity_tombstones_former_user_key UNIQUE (former_move_user_id),
+  CONSTRAINT consumer_identity_tombstones_method_check CHECK (
+    method IN ('verified_ownership', 'new_specialist_account')
+  ),
+  CONSTRAINT consumer_identity_tombstones_reason_check CHECK (reason = 'account_deleted'),
+  CONSTRAINT consumer_identity_tombstones_ask_sub_check CHECK (
+    char_length(ask_sub) BETWEEN 1 AND 200
+    AND position('@' IN ask_sub) = 0
+    AND position(' ' IN ask_sub) = 0
+  ),
+  CONSTRAINT consumer_identity_tombstones_revoked_check CHECK (revoked_at >= linked_at),
+  CONSTRAINT consumer_identity_tombstones_generation_check CHECK (session_generation >= 0)
+);
+
+CREATE TABLE IF NOT EXISTS public.consumer_identity_tombstone_assertions (
+  jti text NOT NULL,
+  ask_sub text NOT NULL,
+  CONSTRAINT consumer_identity_tombstone_assertions_pkey PRIMARY KEY (jti),
+  CONSTRAINT consumer_identity_tombstone_assertions_ask_sub_fkey
+    FOREIGN KEY (ask_sub) REFERENCES public.consumer_identity_tombstones (ask_sub) ON DELETE RESTRICT,
+  CONSTRAINT consumer_identity_tombstone_assertions_jti_check CHECK (
+    char_length(jti) BETWEEN 1 AND 200
+    AND position('@' IN jti) = 0
+  )
+);
+
+ALTER TABLE public.consumer_identity_tombstones ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.consumer_identity_tombstones FORCE ROW LEVEL SECURITY;
+ALTER TABLE public.consumer_identity_tombstone_assertions ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.consumer_identity_tombstone_assertions FORCE ROW LEVEL SECURITY;
+
+REVOKE ALL ON TABLE public.consumer_identity_tombstones FROM PUBLIC, anon, authenticated;
+REVOKE ALL ON TABLE public.consumer_identity_tombstone_assertions FROM PUBLIC, anon, authenticated;
+
+CREATE OR REPLACE FUNCTION public.mth_refuse_tombstoned_assertion()
+RETURNS trigger
+LANGUAGE plpgsql
+SET search_path = pg_catalog, public
+AS $gate3_refuse_assertion$
+BEGIN
+  IF EXISTS (
+    SELECT 1 FROM public.consumer_identity_tombstones existing
+    WHERE existing.ask_sub = NEW.ask_sub
+  ) OR EXISTS (
+    SELECT 1 FROM public.consumer_identity_tombstone_assertions existing
+    WHERE existing.jti = NEW.jti
+  ) THEN
+    RAISE EXCEPTION 'identity_replay_refused';
+  END IF;
+  RETURN NEW;
+END
+$gate3_refuse_assertion$;
+
+REVOKE ALL ON FUNCTION public.mth_refuse_tombstoned_assertion() FROM PUBLIC, anon, authenticated;
+
+DROP TRIGGER IF EXISTS consumed_assertions_refuse_tombstone ON public.consumed_assertions;
+CREATE TRIGGER consumed_assertions_refuse_tombstone
+  BEFORE INSERT ON public.consumed_assertions
+  FOR EACH ROW
+  EXECUTE FUNCTION public.mth_refuse_tombstoned_assertion();
+
+CREATE OR REPLACE FUNCTION public.mth_refuse_tombstoned_relink()
+RETURNS trigger
+LANGUAGE plpgsql
+SET search_path = pg_catalog, public
+AS $gate3_refuse_relink$
+BEGIN
+  IF EXISTS (
+    SELECT 1 FROM public.consumer_identity_tombstones existing
+    WHERE existing.ask_sub = NEW.ask_sub
+  ) THEN
+    RAISE EXCEPTION 'LINK_REVOKED';
+  END IF;
+  RETURN NEW;
+END
+$gate3_refuse_relink$;
+
+REVOKE ALL ON FUNCTION public.mth_refuse_tombstoned_relink() FROM PUBLIC, anon, authenticated;
+
+DROP TRIGGER IF EXISTS consumer_identity_links_refuse_tombstone ON public.consumer_identity_links;
+CREATE TRIGGER consumer_identity_links_refuse_tombstone
+  BEFORE INSERT ON public.consumer_identity_links
+  FOR EACH ROW
+  EXECUTE FUNCTION public.mth_refuse_tombstoned_relink();
+
+-- Same helper as the identity draft, plus a tombstone refusal. ON DELETE RESTRICT
+-- on consumer_identity_links is unchanged.
+CREATE OR REPLACE FUNCTION public.mth_link_new_specialist_account(
+  p_ask_sub text,
+  p_move_user_id uuid,
+  p_now timestamptz
+) RETURNS uuid
+LANGUAGE plpgsql
+SET search_path = pg_catalog, public
+AS $gate3_link$
+DECLARE
+  v_canonical uuid;
+BEGIN
+  IF p_move_user_id IS NULL THEN
+    RAISE EXCEPTION 'move_user_missing';
+  END IF;
+  IF NOT EXISTS (
+    SELECT 1 FROM auth.users u
+    WHERE u.id = p_move_user_id AND u.deleted_at IS NULL
+  ) THEN
+    RAISE EXCEPTION 'move_user_not_found';
+  END IF;
+  IF EXISTS (
+    SELECT 1 FROM public.consumer_identity_tombstones tombstone
+    WHERE tombstone.ask_sub = p_ask_sub
+  ) THEN
+    RAISE EXCEPTION 'LINK_REVOKED';
+  END IF;
+  IF EXISTS (
+    SELECT 1 FROM public.consumer_identity_links existing
+    WHERE existing.ask_sub = p_ask_sub AND existing.revoked_at IS NOT NULL
+  ) THEN
+    RAISE EXCEPTION 'LINK_REVOKED';
+  END IF;
+  INSERT INTO public.consumer_identity_links (
+    ask_sub, move_user_id, method, linked_at, session_generation
+  ) VALUES (
+    p_ask_sub, p_move_user_id, 'new_specialist_account', p_now, 0
+  )
+  ON CONFLICT (ask_sub) DO NOTHING;
+  SELECT existing.move_user_id INTO v_canonical
+  FROM public.consumer_identity_links existing
+  WHERE existing.ask_sub = p_ask_sub;
+  RETURN v_canonical;
+END
+$gate3_link$;
+
+REVOKE ALL ON FUNCTION public.mth_link_new_specialist_account(text, uuid, timestamptz) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.mth_link_new_specialist_account(text, uuid, timestamptz) TO service_role;
+
+-- One transaction: prove RESTRICT, copy the link and jtis, delete assertions, delete the link.
+-- Does not delete auth.users. The application calls auth.admin.deleteUser only after this returns.
+CREATE OR REPLACE FUNCTION public.mth_tombstone_linked_identity(
+  p_move_user_id uuid,
+  p_now timestamptz
+) RETURNS text
+LANGUAGE plpgsql
+SET search_path = pg_catalog, public
+AS $gate3_tombstone$
+DECLARE
+  v_action "char";
+  v_ask_sub text;
+  v_method text;
+  v_linked_at timestamptz;
+  v_revoked_at timestamptz;
+  v_generation bigint;
+  v_jtis text[];
+  v_former uuid;
+BEGIN
+  IF p_move_user_id IS NULL OR p_now IS NULL THEN
+    RAISE EXCEPTION 'identity_link_delete_failed';
+  END IF;
+  SELECT c.confdeltype INTO v_action
+  FROM pg_constraint c
+  JOIN pg_class rel ON rel.oid = c.conrelid
+  JOIN pg_namespace nsp ON nsp.oid = rel.relnamespace
+  WHERE nsp.nspname = 'public'
+    AND rel.relname = 'consumer_identity_links'
+    AND c.contype = 'f'
+    AND c.conname = 'consumer_identity_links_move_user_id_fkey';
+  IF v_action IS DISTINCT FROM 'r' THEN
+    RAISE EXCEPTION 'identity_fk_restrict_required';
+  END IF;
+
+  SELECT link.ask_sub, link.method, link.linked_at, link.revoked_at, link.session_generation
+  INTO v_ask_sub, v_method, v_linked_at, v_revoked_at, v_generation
+  FROM public.consumer_identity_links link
+  WHERE link.move_user_id = p_move_user_id
+  FOR UPDATE;
+
+  IF NOT FOUND THEN
+    RETURN NULL;
+  END IF;
+
+  SELECT coalesce(array_agg(assertion.jti ORDER BY assertion.jti), '{}'::text[])
+  INTO v_jtis
+  FROM public.consumed_assertions assertion
+  WHERE assertion.ask_sub = v_ask_sub;
+
+  INSERT INTO public.consumer_identity_tombstones (
+    ask_sub, former_move_user_id, method, linked_at, revoked_at, deleted_at,
+    session_generation, reason, assertion_jtis
+  ) VALUES (
+    v_ask_sub, p_move_user_id, v_method, v_linked_at, coalesce(v_revoked_at, p_now), p_now,
+    v_generation, 'account_deleted', v_jtis
+  )
+  ON CONFLICT (ask_sub) DO NOTHING;
+
+  SELECT tombstone.former_move_user_id INTO v_former
+  FROM public.consumer_identity_tombstones tombstone
+  WHERE tombstone.ask_sub = v_ask_sub;
+  IF v_former IS DISTINCT FROM p_move_user_id THEN
+    RAISE EXCEPTION 'identity_tombstone_conflict';
+  END IF;
+
+  INSERT INTO public.consumer_identity_tombstone_assertions (jti, ask_sub)
+  SELECT assertion.jti, assertion.ask_sub
+  FROM public.consumed_assertions assertion
+  WHERE assertion.ask_sub = v_ask_sub
+  ON CONFLICT (jti) DO NOTHING;
+
+  IF EXISTS (
+    SELECT 1
+    FROM public.consumer_identity_tombstone_assertions copied
+    JOIN public.consumed_assertions assertion ON assertion.jti = copied.jti
+    WHERE assertion.ask_sub = v_ask_sub
+      AND copied.ask_sub IS DISTINCT FROM v_ask_sub
+  ) THEN
+    RAISE EXCEPTION 'identity_tombstone_conflict';
+  END IF;
+
+  DELETE FROM public.consumed_assertions WHERE ask_sub = v_ask_sub;
+  DELETE FROM public.consumer_identity_links WHERE move_user_id = p_move_user_id;
+  RETURN v_ask_sub;
+END
+$gate3_tombstone$;
+
+REVOKE ALL ON FUNCTION public.mth_tombstone_linked_identity(uuid, timestamptz) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.mth_tombstone_linked_identity(uuid, timestamptz) TO service_role;
+
+COMMIT;

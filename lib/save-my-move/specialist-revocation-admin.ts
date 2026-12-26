@@ -6,6 +6,7 @@ import {
   type RevocationPorts,
   type SpecialistLinkRecord,
 } from "@/lib/save-my-move/specialist-revocation";
+import { tombstoneConsumeDecision } from "@/lib/save-my-move/linked-account-deletion";
 
 const PRODUCTION_MOVE_AUDIENCE = "https://www.movetrusthub.com";
 
@@ -47,6 +48,24 @@ export function productionRevocationPorts(): RevocationPorts {
   const admin = createAdminClient() as unknown as Admin;
   return {
     async consumeAssertion(input) {
+      const subject = await admin.from("consumer_identity_tombstones")
+        .select("ask_sub")
+        .eq("ask_sub", input.askSub)
+        .maybeSingle();
+      const jtiHit = subject.error || subject.data
+        ? { data: null, error: null }
+        : await admin.from("consumer_identity_tombstone_assertions")
+          .select("jti")
+          .eq("jti", input.jti)
+          .maybeSingle();
+      const decision = tombstoneConsumeDecision({
+        subjectError: subject.error,
+        subjectRow: subject.data,
+        jtiError: jtiHit.error,
+        jtiRow: jtiHit.data,
+      });
+      if (decision === "error") throw subject.error ?? jtiHit.error ?? new Error("assertion_consume_failed");
+      if (decision === "replay") return "replay";
       const { data, error } = await admin.from("consumed_assertions").insert({
         jti: input.jti,
         ask_sub: input.askSub,
