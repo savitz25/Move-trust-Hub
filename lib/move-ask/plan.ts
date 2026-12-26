@@ -4,6 +4,7 @@ import { directoryStateName, parseDirectoryResearchQuery } from '../directory/pa
 import { MOVE_SPECIALIST_EXECUTION_CONTRACT } from '../specialist-execution/contract';
 import { completeJourney, journeyConsent, parseJourney, resolveMovePlace } from './journey';
 import { parseMoveIdentifiers } from './identifier';
+import { classifyAskLocality } from '@/lib/geo/ask-locality';
 
 export type MoveRequestInput = { q?: unknown; page?: unknown; role?: unknown; state?: unknown; authority?: unknown; company?: unknown; originState?: unknown; destinationState?: unknown; location?: unknown; mover?: unknown; research?: unknown; consent?: unknown };
 export class MoveRequestError extends Error {}
@@ -36,13 +37,17 @@ export function inputFromSearchParams(params: URLSearchParams): MoveRequestInput
 /** The only selection policy for homepage submissions, native /ask and /api/ask. */
 export function planMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
   const input = validateMoveRequest(raw);
-  const j = parseJourney(input.q);
   const choices: Record<string, string | undefined> = {};
   for (const key of ['originState', 'destinationState', 'location', 'mover', 'research', 'consent'] as const) {
     const value = raw[key];
     if (value === undefined || value === '') continue;
     if (typeof value !== 'string' || value.length > 80 || /[\x00-\x1f\x7f<>]/.test(value)) throw new MoveRequestError('Choose a valid, bounded journey refinement.');
     choices[key] = value.trim();
+  }
+  const askPlace = classifyAskLocality(input.q);
+  const j = parseJourney(input.q);
+  if (askPlace.kind === 'place' && j?.task === 'UNSUPPORTED_LOCALITY' && !Object.keys(choices).length) {
+    return planLegacyMoveRequest(raw);
   }
   if (!j) {
     if (Object.keys(choices).length) throw new MoveRequestError('Journey choices do not apply to this question. Submit the edited question again.');
@@ -131,6 +136,16 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
   const input = validateMoveRequest(raw);
   const parsed = interpretMoveAskQuery(input.q, input.page);
   const q = parsed.query;
+  const askPlace = classifyAskLocality(input.q);
+  if (askPlace.kind === 'place') {
+    q.nameQuery = undefined;
+    q.nameRequest = undefined;
+    q.evidenceFamily = undefined;
+    q.mode = 'entity';
+    q.failReason = undefined;
+    q.role = undefined;
+    parsed.interpretation = parsed.interpretation.filter((line) => !['Company name', 'Research task', 'Match policy', 'Name research'].includes(line.label));
+  }
   q.executor = 'records';
   const constraints: MoveConstraint[] = [];
   q.constraints = constraints;
@@ -147,6 +162,19 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
     return parsed;
   }
   const directory = parseDirectoryResearchQuery(input.q);
+  if (askPlace.kind === 'place') {
+    directory.researchMode = true;
+    directory.entityClass = directory.entityClass ?? 'mover';
+    directory.locationIntent = 'RECORDED_HQ';
+    directory.geography = {
+      stateCode: askPlace.hit.stateCode,
+      stateName: askPlace.hit.stateName,
+      city: askPlace.hit.city,
+      interpretation: 'recorded headquarters',
+    };
+    directory.coverageIntent = 'local';
+    directory.routeStates = [askPlace.hit.stateCode];
+  }
   if (/^[\d\s.,+-]+$/.test(input.q) && !q.identifier) {
     q.mode = 'fail_closed'; q.failReason = 'Numbers without a label are ambiguous. Specify USDOT or MC before searching.';
   }
@@ -165,6 +193,7 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
   // Generic "mover" discovery has no implicit carrier-only requirement.
   if (directory.researchMode && !explicitRole && q.mode === 'entity') q.role = undefined;
   if (!q.jurisdiction && directory.geography && !q.identifier) q.jurisdiction = { state: directory.geography.stateCode, meaning: 'recorded_headquarters_state' };
+  if (askPlace.kind === 'place' && !q.identifier) q.jurisdiction = { state: askPlace.hit.stateCode, meaning: 'recorded_headquarters_state' };
 
   const stop = (reason: string, field: string, value: string, outcome: MoveConstraint['outcome']) => {
     constraints.push({ field, value, outcome, detail: reason });
@@ -208,7 +237,12 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
     for (const id of q.identifiers ?? []) constraints.push({ field: id.type, value: id.value, outcome: 'APPLIED', detail: 'Exact stored identifier equality; no prefix or approximate fallback.' });
   }
   if (q.role) constraints.push({ field: 'role', value: q.role, outcome: q.identifier ? 'NEEDS_CLARIFICATION' : 'APPLIED', detail: q.identifier ? 'Compared with returned identity evidence; identity resolution does not establish role eligibility.' : 'Applied to source role classes; dual-role treatment is explicit.' });
-  if (q.jurisdiction) constraints.push({ field: 'recorded headquarters state', value: q.jurisdiction.state, outcome: q.identifier ? 'NEEDS_CLARIFICATION' : 'APPLIED', detail: 'Recorded address only; does not establish service territory or NJ state licensing.' });
+  if (q.jurisdiction) {
+    const licensing = q.jurisdiction.state === 'NJ'
+      ? ' Recorded address only; does not establish service territory or NJ state licensing.'
+      : ' Recorded address only; does not establish service territory.';
+    constraints.push({ field: 'recorded headquarters state', value: q.jurisdiction.state, outcome: q.identifier ? 'NEEDS_CLARIFICATION' : 'APPLIED', detail: licensing.trim() });
+  }
   if (q.authorityCurrent !== undefined && q.authorityCurrent !== 'any') constraints.push({ field: 'authority', value: q.authorityCurrent === true ? 'current' : 'not_current', outcome: q.identifier ? 'NEEDS_CLARIFICATION' : 'APPLIED', detail: 'Source authority_active must equal the requested boolean; unknown is excluded.' });
   if (q.mode === 'count') constraints.push({ field: 'operation', value: 'count', outcome: 'APPLIED', detail: 'Count the published role-specific cohort; do not return a general directory instead.' });
 
@@ -224,6 +258,9 @@ function planLegacyMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
   if (directory.entityClass === 'auto_transport' && (q.mode === 'count' || q.authorityCurrent === true || q.authorityCurrent === 'not_current')) stop('This auto-transport operation is not available with all requested filters. No household-goods cohort was substituted.', 'entity class', 'auto_transport', 'UNSUPPORTED');
   parsed.interpretation = parsed.interpretation.filter((line) => !['Entity', 'State', 'Status'].includes(line.label));
   for (const constraint of constraints) parsed.interpretation.push({ label: constraint.field, value: `${constraint.value} — ${constraint.outcome.replaceAll('_', ' ').toLowerCase()}` });
-  if (q.executor === 'directory') parsed.interpretation.push({ label: 'Discovery', value: 'Published identities by recorded headquarters/address. Includes available directory and regulatory identities; not an NJ licensing roster.' });
+  if (q.executor === 'directory') {
+    const roster = q.jurisdiction?.state === 'NJ' ? ' Not an NJ licensing roster.' : '';
+    parsed.interpretation.push({ label: 'Discovery', value: `Published identities by recorded headquarters/address. Includes available directory and regulatory identities.${roster}` });
+  }
   return parsed;
 }
