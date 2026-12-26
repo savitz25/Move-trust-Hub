@@ -136,12 +136,17 @@ export function isHouseholdGoodsShortlistEntity(company: Company): boolean {
  * The fact that puts a company on a shortlist as a household-goods mover.
  * fmcsa_cargo: the FMCSA cargo-carried list names Household Goods.
  * reviewed_safer: a reviewed SAFER snapshot shows household-goods carrier authority.
+ * active_operating_authority: TEMPORARY fallback while live fmcsa_raw cargo-carried
+ *   is unpopulated. No cargo list on file, interstate authority on file, and the
+ *   USDOT is not inactive, out of service, or authority-off. Remove once the SAFER
+ *   HHG backfill lands, to tighten to strict SAFER/cargo HHG only.
  * state_listed_local: an in-state (intrastate) mover record. Same-state routes only.
  * county_assignment: listed for the pickup county. Same-state routes only.
  */
 export type HouseholdGoodsEvidence =
   | 'fmcsa_cargo'
   | 'reviewed_safer'
+  | 'active_operating_authority'
   | 'state_listed_local'
   | 'county_assignment';
 
@@ -179,9 +184,14 @@ export function isOutOfServiceOrInactive(company: Company): boolean {
 }
 
 /**
- * Confirmed household-goods mover eligibility for the Move Plan shortlist.
- * A USDOT or MC number, a stored interstate label, or a default service tag is
- * not proof. Returns null when nothing on file confirms household goods.
+ * Household-goods mover eligibility for the Move Plan shortlist.
+ * 1. Inactive or out-of-service USDOT, or a non-mover business: never listed.
+ * 2. Reviewed SAFER HHG snapshot: listed.
+ * 3. A non-empty FMCSA cargo-carried list: listed only when it names Household Goods.
+ * 4. No cargo list on file: falls back to active interstate operating authority
+ *    (temporary, see active_operating_authority).
+ * 5. Same-state routes also keep pickup-county assignments and in-state mover records.
+ * Returns null when nothing on file supports household goods.
  */
 export function householdGoodsEvidence(
   company: Company,
@@ -191,15 +201,23 @@ export function householdGoodsEvidence(
   if (!isHouseholdGoodsShortlistEntity(company)) return null;
 
   const federalAuthorityOff = company.authorityActive === false;
-  if (!federalAuthorityOff) {
-    if (company.householdGoodsCargoListed === true) return 'fmcsa_cargo';
-    if (hasReviewedSaferHouseholdGoodsAuthority(company)) return 'reviewed_safer';
+  if (!federalAuthorityOff && hasReviewedSaferHouseholdGoodsAuthority(company)) {
+    return 'reviewed_safer';
   }
 
-  if (options?.interstate) return null;
+  // A captured cargo list without Household Goods is a confirmed non-HHG carrier.
+  if (company.householdGoodsCargoListed === false) return null;
 
-  if (options?.localSlugs?.has(company.slug)) return 'county_assignment';
-  if (isStateListedLocalMover(company)) return 'state_listed_local';
+  if (!federalAuthorityOff && company.householdGoodsCargoListed === true) return 'fmcsa_cargo';
+
+  if (!options?.interstate) {
+    if (options?.localSlugs?.has(company.slug)) return 'county_assignment';
+    if (isStateListedLocalMover(company)) return 'state_listed_local';
+  }
+
+  if (!federalAuthorityOff && !isStateListedLocalMover(company) && hasInterstateAuthority(company)) {
+    return 'active_operating_authority';
+  }
   return null;
 }
 

@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
+import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
 import { householdGoodsCargoListedFromRaw } from '@/lib/fmcsa/household-goods-cargo';
+import { applyRegulatoryEvidenceToCompany } from '@/lib/fmcsa/regulatory-evidence';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import type { HomeRouteMover } from '@/lib/home/resolve-route-from-zip';
 import type { Company } from '@/types';
@@ -65,40 +67,130 @@ const miami: UsZipPlace = {
 // 1. Non-HHG / unauthorized exclusion
 // ---------------------------------------------------------------------------
 
-test('FL to NJ: a USDOT-only company with no household-goods evidence is not listed', () => {
-  const checks = company({
-    id: '52',
-    slug: '52-checks-investments',
-    name: '52 Checks & Investments LLC',
-    headquarters: 'Miami, FL',
-    serviceScope: 'interstate',
-    usdotNumber: '5200001',
-    mcNumber: '520001',
-    authorityActive: true,
-    usdotStatus: 'ACTIVE',
-    householdGoodsCargoListed: null,
-    coverageListed: false,
+// USDOT 3985620 as stored: stale ACTIVE columns, census statusCode I, empty cargo list.
+const fiftyTwoChecksRow = company({
+  id: 'checks-investments',
+  slug: '52-checks-investments-llc',
+  name: '52 Checks & Investments LLC',
+  headquarters: 'Lutz, FL',
+  usdotNumber: '3985620',
+  entityType: 'Carrier',
+  serviceScope: 'interstate',
+  authorityActive: true,
+  usdotStatus: 'ACTIVE',
+  fmcsaLastChecked: '2026-11-25T00:00:00.000Z',
+  fmcsaRaw: {
+    dotNumber: 3985620,
+    legalName: '52 CHECKS & INVESTMENTS LLC',
+    statusCode: 'I',
+    cargoCarried: [],
+    allowedToOperate: 'Y',
+    carrierOperation: { carrierOperationDesc: 'Interstate' },
+  },
+});
+
+test('(c) FL to NJ: inactive USDOT 3985620 "52 Checks & Investments LLC" is excluded', () => {
+  // Same path as the directory: regulatory evidence, then the client payload.
+  const applied = applyRegulatoryEvidenceToCompany({
+    ...fiftyTwoChecksRow,
+    householdGoodsCargoListed: householdGoodsCargoListedFromRaw(fiftyTwoChecksRow.fmcsaRaw),
   });
+  assert.equal(applied.householdGoodsCargoListed, null);
+  assert.equal(applied.usdotStatus, 'INACTIVE');
+  assert.equal(applied.authorityActive, false);
+  const [payload] = prepareCompaniesForDirectoryClient([applied]);
+  assert.ok(payload);
+  assert.equal(householdGoodsEvidence(payload, { interstate: true }), null);
+  assert.equal(householdGoodsEvidence(payload, { interstate: false }), null);
+
   const mover = company({
     id: 'm',
-    slug: 'miami-household-movers',
-    name: 'Miami Household Movers',
-    headquarters: 'Miami, FL',
+    slug: 'tampa-household-movers',
+    name: 'Tampa Household Movers',
+    headquarters: 'Tampa, FL',
     serviceScope: 'interstate',
     usdotNumber: '5200002',
     authorityActive: true,
     usdotStatus: 'ACTIVE',
-    householdGoodsCargoListed: true,
   });
-
-  assert.equal(householdGoodsEvidence(checks, { interstate: true }), null);
-  const ranked = rankMoversForPickup([checks, mover], miami, null, { interstate: true });
-  assert.deepEqual(
-    ranked.map((m) => m.slug),
-    ['miami-household-movers']
-  );
-  assert.equal(ranked[0]?.householdGoodsEvidence, 'fmcsa_cargo');
+  const tampa: UsZipPlace = { ...miami, zip: '33602', city: 'Tampa', lat: 27.9506, lng: -82.4572 };
+  const ranked = rankMoversForPickup([payload, mover], tampa, null, { interstate: true });
+  assert.deepEqual(ranked.map((m) => m.slug), ['tampa-household-movers']);
   assert.ok(!ranked.some((m) => /52 Checks/.test(m.name)));
+});
+
+test('(b) missing or empty cargo list with active interstate authority is kept', () => {
+  const missing = company({
+    id: 'missing',
+    slug: 'missing-cargo',
+    name: 'Missing Cargo Moving',
+    headquarters: 'Miami, FL',
+    serviceScope: 'interstate',
+    usdotNumber: '5200003',
+    authorityActive: true,
+    usdotStatus: 'ACTIVE',
+    householdGoodsCargoListed: null,
+  });
+  const emptyList = company({
+    ...missing,
+    id: 'empty',
+    slug: 'empty-cargo',
+    name: 'Empty Cargo Moving',
+    usdotNumber: '5200004',
+    householdGoodsCargoListed: householdGoodsCargoListedFromRaw({ cargoCarried: [] }),
+  });
+  const unknownFlag = company({
+    ...missing,
+    id: 'unknown',
+    slug: 'unknown-authority-flag',
+    name: 'Unknown Flag Moving',
+    usdotNumber: '5200005',
+    authorityActive: null,
+    householdGoodsCargoListed: undefined,
+  });
+  assert.equal(emptyList.householdGoodsCargoListed, null);
+  for (const c of [missing, emptyList, unknownFlag]) {
+    assert.equal(householdGoodsEvidence(c, { interstate: true }), 'active_operating_authority', c.slug);
+    assert.equal(householdGoodsEvidence(c, { interstate: false }), 'active_operating_authority', c.slug);
+  }
+  const ranked = rankMoversForPickup([missing, emptyList, unknownFlag], miami, null, { interstate: true });
+  assert.equal(ranked.length, 3);
+
+  // Authority off, or no interstate authority on file, is not a fallback.
+  const authorityOff = { ...missing, slug: 'authority-off', authorityActive: false };
+  assert.equal(householdGoodsEvidence(authorityOff, { interstate: true }), null);
+  const intrastateOnly = { ...missing, slug: 'intrastate-only', serviceScope: 'intrastate' as const };
+  assert.equal(householdGoodsEvidence(intrastateOnly, { interstate: true }), null);
+  assert.equal(householdGoodsEvidence(intrastateOnly, { interstate: false }), 'state_listed_local');
+});
+
+test('(a) a non-empty cargo list without household goods is excluded on every route', () => {
+  const freight = company({
+    id: 'freight',
+    slug: 'freight-moving',
+    name: 'Freight Moving Co',
+    headquarters: 'Miami, FL',
+    serviceScope: 'interstate',
+    usdotNumber: '5200006',
+    authorityActive: true,
+    usdotStatus: 'ACTIVE',
+    householdGoodsCargoListed: householdGoodsCargoListedFromRaw({
+      _supplemental: { cargoCarried: [{ cargoClassDesc: 'General Freight' }, { cargoClassDesc: 'Motor Vehicles' }] },
+    }),
+  });
+  assert.equal(freight.householdGoodsCargoListed, false);
+  assert.equal(householdGoodsEvidence(freight, { interstate: true }), null);
+  assert.equal(householdGoodsEvidence(freight, { interstate: false }), null);
+  assert.equal(
+    householdGoodsEvidence(freight, { interstate: false, localSlugs: new Set(['freight-moving']) }),
+    null
+  );
+  const hhg = { ...freight, slug: 'hhg-moving', householdGoodsCargoListed: true };
+  assert.equal(householdGoodsEvidence(hhg, { interstate: true }), 'fmcsa_cargo');
+  assert.deepEqual(
+    rankMoversForPickup([freight, hhg], miami, null, { interstate: true }).map((m) => m.slug),
+    ['hhg-moving']
+  );
 });
 
 test('FMCSA cargo without household goods, out of service, inactive, or authority off are excluded', () => {
@@ -163,6 +255,8 @@ test('same-state routes keep state-listed local movers and county assignments, n
     headquarters: 'Miami, FL',
     serviceScope: 'interstate',
     usdotNumber: '8000800',
+    // A captured non-HHG cargo list: confirmed not a household-goods mover.
+    householdGoodsCargoListed: false,
   });
   const localSlugs = new Set(['county-assigned']);
 
@@ -176,7 +270,11 @@ test('same-state routes keep state-listed local movers and county assignments, n
   assert.equal(householdGoodsEvidence(tagged, { interstate: false }), 'state_listed_local');
   // Interstate needs federal household-goods evidence; state listings are not enough.
   assert.equal(householdGoodsEvidence(local, { interstate: true }), null);
-  assert.equal(householdGoodsEvidence(assigned, { interstate: true, localSlugs }), null);
+  // The county-assigned record has no cargo list but interstate authority: temporary fallback.
+  assert.equal(
+    householdGoodsEvidence(assigned, { interstate: true, localSlugs }),
+    'active_operating_authority'
+  );
 
   const ranked = rankMoversForPickup([bare, local, assigned], miami, null, {
     interstate: false,

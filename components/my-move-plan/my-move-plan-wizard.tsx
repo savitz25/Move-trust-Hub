@@ -1253,7 +1253,7 @@ export function MyMovePlanWizard({
                   ? 'Pickup-state movers with interstate authority first, then national carriers, in name order. Order is not a ranking.'
                   : 'Pickup-state movers first, then national carriers, in name order. Order is not a ranking.'
                 : interstatePlan
-                  ? 'Closest to the pickup ZIP first, by headquarters distance. Interstate routes list only movers with FMCSA household-goods evidence. Order is not a ranking.'
+                  ? 'Closest to the pickup ZIP first, by headquarters distance. Interstate routes leave out inactive, out-of-service, and confirmed non-household-goods carriers. Order is not a ranking.'
                   : 'Closest to the pickup ZIP first, by headquarters distance. Order is not a ranking.'}
             </p>
 
