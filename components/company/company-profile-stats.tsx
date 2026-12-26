@@ -14,6 +14,7 @@ import {
   coverageCopyForRegulatoryEvidence,
   resolveRegulatoryEvidenceFromCompany,
 } from '@/lib/fmcsa/regulatory-evidence';
+import { resolveCompanyCoverageDisplay } from '@/lib/map/resolve-company-coverage-display';
 
 type CompanyProfileStatsProps = {
   company: Company;
@@ -31,10 +32,15 @@ type CompanyProfileStatsProps = {
 export function CompanyProfileStats({ company }: CompanyProfileStatsProps) {
   const complaintEvidence = getComplaintEvidence(company);
   const services = normalizeServiceTags(company.services as string[]);
-  const coverageLabel = coverageCopyForRegulatoryEvidence(
-    company.coverage,
-    resolveRegulatoryEvidenceFromCompany(company),
-  );
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
+  const coverageLabel =
+    resolveCompanyCoverageDisplay({
+      coverage: coverageCopyForRegulatoryEvidence(company.coverage, evidence),
+      headquarters: company.headquarters,
+      entityType: evidence.entityType,
+      role: evidence.role,
+      interstateHhgAuthority: evidence.interstateHhgAuthority,
+    }).description || '—';
 
   return (
     <section

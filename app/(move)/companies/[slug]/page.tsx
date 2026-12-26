@@ -661,7 +661,7 @@ export default async function CompanyProfilePage({ params }: Props) {
 
           <CoverageAreaCard
             companyName={company.name}
-            coverage={coverageCopyForRegulatoryEvidence(company.coverage, profileEvidence)}
+            coverage={coverageCopyForRegulatoryEvidence(displayCompany.coverage, profileEvidence)}
             headquarters={company.headquarters}
             assignmentStateSlugs={assignmentStateSlugs}
           />

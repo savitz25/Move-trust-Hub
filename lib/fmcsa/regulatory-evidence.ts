@@ -806,21 +806,40 @@ export function applyRegulatoryEvidenceToCompany<T extends Company>(company: T):
         : company.authorityActive,
     usdotStatus:
       evidence.interstateHhgAuthority === 'inactive' ? 'INACTIVE' : company.usdotStatus,
+    coverage: coverageCopyForRegulatoryEvidence(company.coverage, evidence) as T['coverage'],
     powerUnits: evidence.powerUnits ?? company.powerUnits ?? null,
     services,
   };
 }
 
-/** Profile coverage copy. Inactive USDOT records must not claim interstate HHG authority. */
+const INTERSTATE_HHG_COVERAGE_PLACEHOLDER =
+  /interstate household-goods authority/i;
+
+export const BROKER_ONLY_COVERAGE_COPY =
+  'Broker authority only — arranges moves; does not operate trucks directly';
+
+/** Profile/compare coverage copy. Inactive and broker-only records must not claim interstate HHG carrier authority. */
 export function coverageCopyForRegulatoryEvidence(
   coverage: string | null | undefined,
-  evidence: Pick<RegulatoryEvidence, 'interstateHhgAuthority' | 'authorityStatusText'>,
+  evidence: Pick<
+    RegulatoryEvidence,
+    'interstateHhgAuthority' | 'authorityStatusText' | 'role'
+  >,
 ): string {
-  if (evidence.interstateHhgAuthority !== 'inactive') return (coverage ?? '').trim();
-  if (/not allowed to operate|not authorized/i.test(evidence.authorityStatusText)) {
-    return 'USDOT not authorized to operate — confirm current operating authority with FMCSA';
+  const raw = (coverage ?? '').trim();
+  if (evidence.interstateHhgAuthority === 'inactive') {
+    if (/not allowed to operate|not authorized/i.test(evidence.authorityStatusText)) {
+      return 'USDOT not authorized to operate — confirm current operating authority with FMCSA';
+    }
+    return 'USDOT registration inactive — confirm current operating authority with FMCSA';
   }
-  return 'USDOT registration inactive — confirm current operating authority with FMCSA';
+  if (
+    (evidence.role === 'Broker' || evidence.interstateHhgAuthority === 'broker_record') &&
+    (!raw || INTERSTATE_HHG_COVERAGE_PLACEHOLDER.test(raw))
+  ) {
+    return BROKER_ONLY_COVERAGE_COPY;
+  }
+  return raw;
 }
 
 /** Shared MC label for tables, emails, and copy summaries. */

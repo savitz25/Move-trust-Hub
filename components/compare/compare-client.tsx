@@ -19,7 +19,11 @@ import Link from 'next/link';
 import { X } from 'lucide-react';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import { getLicenseDisplay, LICENSE_PENDING_MESSAGE } from '@/lib/trust/company-display-policy';
-import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
+import {
+  coverageCopyForRegulatoryEvidence,
+  resolveRegulatoryEvidenceFromCompany,
+} from '@/lib/fmcsa/regulatory-evidence';
+import { resolveCompanyCoverageDisplay } from '@/lib/map/resolve-company-coverage-display';
 import { SaveComparisonButton } from '@/components/save-my-move/save-comparison-button';
 import { resolveYearsInBusiness } from '@/lib/directory/normalize-company';
 import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
@@ -311,7 +315,22 @@ export function CompareClient({ allCompanies }: Props) {
         return `${grade}${c.bbbAccredited ? ' (Accredited)' : ''}`;
       },
     },
-    { label: 'Coverage', get: (c) => String(c.coverage || '—') },
+    {
+      label: 'Coverage',
+      get: (c) => {
+        const evidence = resolveRegulatoryEvidenceFromCompany(c);
+        const coverage = coverageCopyForRegulatoryEvidence(c.coverage, evidence);
+        return (
+          resolveCompanyCoverageDisplay({
+            coverage,
+            headquarters: c.headquarters,
+            entityType: evidence.entityType,
+            role: evidence.role,
+            interstateHhgAuthority: evidence.interstateHhgAuthority,
+          }).description || '—'
+        );
+      },
+    },
     { label: 'Services', get: (c) => safeJoin(c.services, ', ') },
     { label: 'Specialties', get: (c) => safeJoin(c.specialties, ' • ') },
     {

@@ -7,6 +7,7 @@ import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges
 import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import {
   applyRegulatoryEvidenceToCompany,
+  BROKER_ONLY_COVERAGE_COPY,
   coverageCopyForRegulatoryEvidence,
   decodeSafetyRating,
   inactiveUsdotRegistrationLabel,
@@ -16,6 +17,7 @@ import {
 import { companyToMoverEmailData } from '@/lib/emails/mover-details';
 import { getLicenseDisplay } from '@/lib/trust/company-display-policy';
 import { resolveVerifyDotBannerState } from '@/lib/verify-dot/banner-state';
+import { resolveCompanyCoverageDisplay } from '@/lib/map/resolve-company-coverage-display';
 
 function company(partial: Partial<Company>): Company {
   return {
@@ -737,8 +739,46 @@ test('inactive USDOT service coverage does not claim interstate household-goods 
     coverage:
       'Interstate household-goods authority — confirm origin and destination with this company' as Company['coverage'],
   });
-  assert.equal(
-    coverageCopyForRegulatoryEvidence(applied.coverage, resolveRegulatoryEvidenceFromCompany(applied)),
-    coverage,
-  );
+  assert.equal(applied.coverage, coverage);
+  assert.doesNotMatch(String(applied.coverage), /Interstate household-goods authority/i);
+  assert.equal(resolveCompanyTypeBadgesFromCompany(applied).length, 0);
+});
+
+test('broker-only USDOT 4094266 coverage does not claim interstate household-goods carrier authority', () => {
+  const broker = company({
+    id: 'ab-moving',
+    slug: 'ab-moving-services',
+    name: 'Ab Moving Services',
+    usdotNumber: '4094266',
+    entityType: 'Broker',
+    serviceScope: 'interstate',
+    authorityActive: true,
+    coverage:
+      'Interstate household-goods authority — confirm origin and destination with this company' as Company['coverage'],
+    fmcsaRaw: {
+      dotNumber: 4094266,
+      legalName: 'AB MOVING SERVICES',
+      statusCode: 'A',
+      allowedToOperate: 'Y',
+      commonAuthorityStatus: 'N',
+      contractAuthorityStatus: 'N',
+      brokerAuthorityStatus: 'A',
+      carrierOperation: { carrierOperationDesc: 'Interstate' },
+    },
+  });
+  const evidence = resolveRegulatoryEvidenceFromCompany(broker);
+  assert.equal(evidence.role, 'Broker');
+  const applied = applyRegulatoryEvidenceToCompany(broker);
+  assert.equal(applied.coverage, BROKER_ONLY_COVERAGE_COPY);
+  assert.doesNotMatch(String(applied.coverage), /Interstate household-goods authority/i);
+
+  const display = resolveCompanyCoverageDisplay({
+    coverage: broker.coverage,
+    headquarters: 'Miami, FL',
+    entityType: evidence.entityType,
+    role: evidence.role,
+    interstateHhgAuthority: evidence.interstateHhgAuthority,
+  });
+  assert.equal(display.description, BROKER_ONLY_COVERAGE_COPY);
+  assert.doesNotMatch(display.description, /Interstate household-goods authority/i);
 });
