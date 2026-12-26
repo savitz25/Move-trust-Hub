@@ -145,10 +145,21 @@ test('homepage section order puts the four doors after the hero, then the playbo
   assert.match(evidence, /robots: \{ index: true, follow: true \}/);
   assert.match(evidence, /\/evidence/);
   const playbook = read('components/home/home-playbook.tsx');
-  for (const title of ['Understand your move', 'Research movers', 'Verify official records', 'Compare evidence', 'Plan and save']) {
-    assert.match(playbook, new RegExp(title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+  const playbookTitles = [
+    'Understand your move',
+    'Research movers',
+    'Verify official records',
+    'Compare evidence',
+    'Plan and save',
+    'Examine the estimate',
+  ];
+  let playbookCursor = -1;
+  for (const title of playbookTitles) {
+    const at = playbook.indexOf(`title: '${title}'`);
+    assert.ok(at > playbookCursor, title);
+    playbookCursor = at;
   }
-  assert.equal((playbook.match(/title: '/g) ?? []).length, 5);
+  assert.equal((playbook.match(/title: '/g) ?? []).length, playbookTitles.length);
 });
 
 test('upper homepage features public state-authority rosters instead of recency', () => {
