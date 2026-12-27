@@ -4,7 +4,7 @@ import { AskMoveResultView, type AskLocalityContext } from '@/components/ask-mov
 import { AskClarificationBeacon } from '@/components/analytics/ask-clarification-beacon';
 import { SearchAnalytics } from '@/components/specialist-search/SearchAnalytics';
 import { SpecialistSearchShell } from '@/components/specialist-search/SpecialistSearchShell';
-import { classifyAskLocality, type AskLocality } from '@/lib/geo/ask-locality';
+import { classifyAskLocality, rewriteAskZipQuery, type AskLocality } from '@/lib/geo/ask-locality';
 import { lookupUsZip } from '@/lib/geo/lookup-us-zip';
 import { executeMoveRequest } from '@/lib/move-ask/execute';
 import { pickCompanyProfileHref, routeConsumerIntent } from '@/lib/search/consumer-intent';
@@ -35,7 +35,7 @@ function localityContext(found: AskLocality, zipNote: string | null): AskLocalit
   };
 }
 
-export default async function AskPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string; role?: string; state?: string; authority?: string; company?: string }> }) {
+export default async function AskPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string; role?: string; state?: string; authority?: string; company?: string; research?: string; consent?: string }> }) {
   const params = await searchParams;
   const baseQuery = typeof params.q === 'string' ? params.q : '';
   const intent = routeConsumerIntent(baseQuery);
@@ -61,7 +61,7 @@ export default async function AskPage({ searchParams }: { searchParams: Promise<
     try {
       const place = await lookupUsZip(classified.zip);
       if (place?.city && place.stateCode) {
-        executeQuery = `movers in ${place.city}, ${place.stateCode}`;
+        executeQuery = rewriteAskZipQuery(baseQuery, classified.zip, place.city, place.stateCode);
         zipNote = `${classified.zip} is in ${place.city}, ${place.stateCode}. Showing recorded headquarters there.`;
       } else unresolvedZip = true;
     } catch {

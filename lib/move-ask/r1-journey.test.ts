@@ -172,20 +172,21 @@ test("locality and near me retain conditions and require explicit query-bound br
   assert.equal(austin.query.directoryRequest?.geography?.city, "Austin");
   assert.equal(austin.query.directoryRequest?.geography?.stateCode, "TX");
   assert.equal(austin.query.directoryRequest?.geography?.intent, "RECORDED_HQ");
-  assert.throws(() =>
-    planMoveRequest({
-      q,
-      research: "recorded_state",
-      consent: journeyConsent(q),
-    }),
-  );
-  assert.throws(() =>
-    planMoveRequest({
-      q: "movers in Dallas Texas",
-      research: "recorded_state",
-      consent: journeyConsent(q),
-    }),
-  );
+  const austinStatewide = planMoveRequest({
+    q,
+    research: "recorded_state",
+    consent: journeyConsent(q),
+  });
+  assert.equal(austinStatewide.query.jurisdiction?.state, "TX");
+  assert.equal(austinStatewide.query.recordedCity, undefined);
+  assert.equal(austinStatewide.query.directoryRequest?.geography?.city, undefined);
+  const dallasStatewide = planMoveRequest({
+    q: "movers in Dallas Texas",
+    research: "recorded_state",
+    consent: journeyConsent("movers in Dallas Texas"),
+  });
+  assert.equal(dallasStatewide.query.jurisdiction?.state, "TX");
+  assert.equal(dallasStatewide.query.recordedCity, undefined);
   assert.equal(austin.query.journey?.executionGeography, undefined);
   assert.equal(
     planMoveRequest({ q: "movers near me", location: "Austin TX" }).query
@@ -208,6 +209,11 @@ test("role, auto transport, filters and pagination cannot lose scope", async () 
   assert.equal(a.query.journey!.moveType, "auto_transport");
   assert.match(a.query.journey!.checklist[1]!, /vehicle/);
   const q = "brokers in Austin Texas";
+  const directBrokers = planMoveRequest({ q });
+  assert.equal(directBrokers.query.journey, undefined);
+  assert.equal(directBrokers.query.role, "broker");
+  assert.equal(directBrokers.query.directoryRequest?.geography?.city, "Austin");
+  assert.equal(directBrokers.query.directoryRequest?.geography?.stateCode, "TX");
   const p = planMoveRequest({
     q,
     page: 2,
@@ -219,7 +225,10 @@ test("role, auto transport, filters and pagination cannot lose scope", async () 
   assert.equal(p.query.authorityCurrent, true);
   assert.equal(p.query.journey!.locality?.city, "Austin");
   assert.equal(p.query.jurisdiction?.state, "TX");
+  assert.equal(p.query.recordedCity, undefined);
   assert.equal(p.query.page, 2);
+  assert.doesNotMatch(JSON.stringify(p.interpretation), /UNSUPPORTED LOCALITY/);
+  assert.match(JSON.stringify(p.interpretation), /Texas recorded headquarters/);
   assert.throws(() =>
     planMoveRequest({ q: "broker from Florida to Texas", role: "carrier" }),
   );
@@ -358,7 +367,8 @@ test('legal-name signals are not converted to locality requests',()=>{
 
 test('natural-language authority and unsupported route counts stay visible through broadening',()=>{
  const q='current carriers in Austin Texas';
- const p=planMoveRequest({q,research:'recorded_state',consent:journeyConsent(q)});assert.equal(p.query.authorityCurrent,true);assert.equal(p.query.role,'carrier');assert.equal(p.query.jurisdiction?.state,'TX');
+ const direct=planMoveRequest({q});assert.equal(direct.query.journey,undefined);assert.equal(direct.query.role,'carrier');assert.equal(direct.query.authorityCurrent,true);assert.equal(direct.query.recordedCity,'Austin');assert.equal(direct.query.jurisdiction?.state,'TX');
+ const p=planMoveRequest({q,research:'recorded_state',consent:journeyConsent(q)});assert.equal(p.query.authorityCurrent,true);assert.equal(p.query.role,'carrier');assert.equal(p.query.jurisdiction?.state,'TX');assert.equal(p.query.recordedCity,undefined);assert.doesNotMatch(JSON.stringify(p.interpretation),/UNSUPPORTED LOCALITY|unresolved/);
  const conflict = planMoveRequest({q,authority:'not_current'});
  assert.equal(conflict.query.mode,'fail_closed');
  assert.match(conflict.query.failReason??'',/authority filter conflicts/);

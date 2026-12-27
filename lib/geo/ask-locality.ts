@@ -45,11 +45,19 @@ const STATE_TOKENS = new Set(
   ]),
 );
 
-const FORWARD =
-  /^(?:(?:find|show|research|i need|local)\s+)*(?:movers?|moving companies)\s+(?:in|near|around|within)\s+(.+)$/i;
-const NEAR_ME =
-  /^(?:(?:find|show|research|i need|local)\s+)*(?:movers?|moving companies)\s+(?:near|around|by)\s+me$/i;
-const REVERSED = /^(.+?)\s+(?:movers?|moving companies)$/i;
+const ROLE =
+  '(?:movers?|moving companies|carriers?|brokers?|household[- ]goods carriers?)';
+const PREFIX =
+  '(?:(?:find|show|research|i need|local|current|active|household[- ]goods)\\s+)*';
+const FORWARD = new RegExp(
+  `^${PREFIX}${ROLE}\\s+(?:in|near|around|within)\\s+(.+)$`,
+  'i',
+);
+const NEAR_ME = new RegExp(
+  `^${PREFIX}${ROLE}\\s+(?:near|around|by)\\s+me$`,
+  'i',
+);
+const REVERSED = new RegExp(`^(.+?)\\s+${ROLE}$`, 'i');
 
 function tidy(value: string): string {
   return value
@@ -73,17 +81,35 @@ function isStateOnly(place: string): boolean {
   return !parsed.cityPart && Boolean(parsed.stateCode);
 }
 
-function askHref(label: string): string {
-  return `/ask?q=${encodeURIComponent(`movers in ${label}`)}`;
+function localitySearchPhrase(original: string): string {
+  const current = /\b(?:current|active)\b/i.test(original);
+  const broker = /\bbrokers?\b/i.test(original);
+  const carrier = /\bcarriers?\b/i.test(original);
+  const role = broker && carrier ? 'carriers and brokers' : broker ? 'brokers' : carrier ? 'carriers' : 'movers';
+  return current ? `current ${role}` : role;
 }
 
-function toChoice(hit: PlaceSearchHit): AskLocalityChoice {
+function askHref(label: string, original = ''): string {
+  return `/ask?q=${encodeURIComponent(`${localitySearchPhrase(original)} in ${label}`)}`;
+}
+
+function toChoice(hit: PlaceSearchHit, original = ''): AskLocalityChoice {
   return {
     label: hit.label,
-    href: askHref(hit.label),
+    href: askHref(hit.label, original),
     city: hit.city,
     stateCode: hit.stateCode,
   };
+}
+
+/** Keep carrier/broker/current wording when a ZIP is rewritten to its city. */
+export function rewriteAskZipQuery(
+  raw: string,
+  zip: string,
+  city: string,
+  stateCode: string,
+): string {
+  return raw.replace(new RegExp(`\\b${zip}\\b`), `${city}, ${stateCode}`);
 }
 
 function countyHrefFor(hit: PlaceSearchHit): string {
@@ -123,11 +149,11 @@ function resolvePlaceText(
     : undefined;
 
   if (exact.length > 1 && !assumedHit) {
-    return { kind: 'choose', placeText: place, options: exact.map(toChoice) };
+    return { kind: 'choose', placeText: place, options: exact.map((hit) => toChoice(hit, original)) };
   }
 
   const hit = assumedHit ?? exact[0]!;
-  const also = exact.filter((row) => row !== hit).map(toChoice);
+  const also = exact.filter((row) => row !== hit).map((row) => toChoice(row, original));
   const phrase = tidy(original);
   return {
     kind: 'place',
