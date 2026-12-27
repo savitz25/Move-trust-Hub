@@ -48,7 +48,11 @@ export async function logDotVerification(params: {
       const supabase: SupabaseClient<Database> = await createClient();
       const { error } = await supabase.from('dot_verifications').insert(row);
       if (!error) {
-        logger.info('dot.verification_logged', { path: 'anon', ...row });
+        logger.info('dot.verification_logged', {
+          numberType: params.numberType,
+          source: row.source_page,
+          path: 'anon',
+        });
         return { logged: true };
       }
       logger.warn('dot.verification_log_failed', { message: error.message });
