@@ -13,24 +13,7 @@ export type SavedCompareSummary = {
   toolPath: string;
 };
 
-const KEY = 'mth-quote-check-compare-summaries-v1';
-const MAX = 8;
-
-function read(): SavedCompareSummary[] {
-  if (typeof window === 'undefined') return [];
-  try {
-    const raw = localStorage.getItem(KEY);
-    if (!raw) return [];
-    const p = JSON.parse(raw) as unknown;
-    if (!Array.isArray(p)) return [];
-    return p.filter(
-      (r): r is SavedCompareSummary =>
-        Boolean(r && typeof r === 'object' && typeof (r as SavedCompareSummary).id === 'string')
-    );
-  } catch {
-    return [];
-  }
-}
+export const QUOTE_CHECK_COMPARE_SUMMARIES_KEY = 'mth-quote-check-compare-summaries-v1';
 
 export function saveCompareSummary(
   input: Omit<SavedCompareSummary, 'id' | 'savedAt' | 'toolPath'>
@@ -41,10 +24,12 @@ export function saveCompareSummary(
     savedAt: new Date().toISOString(),
     toolPath: '/tools/move-quote-check/compare',
   };
-  try {
-    localStorage.setItem(KEY, JSON.stringify([row, ...read()].slice(0, MAX)));
-  } catch {
-    /* ignore */
+  if (typeof localStorage !== 'undefined') {
+    try {
+      localStorage.removeItem(QUOTE_CHECK_COMPARE_SUMMARIES_KEY);
+    } catch {
+      /* ignore */
+    }
   }
   return row;
 }

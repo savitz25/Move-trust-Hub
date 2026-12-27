@@ -215,6 +215,17 @@ function writeLibrary(records: MovePlanRecord[]): void {
   }
 }
 
+function quoteCheckOnlyPlan(plan: MyMovePlanState): boolean {
+  const checks = normalizeQuoteChecks(plan.quoteChecks);
+  if (checks.length === 0) return false;
+  const shortlist = Array.isArray(plan.shortlist) ? plan.shortlist.filter(Boolean) : [];
+  const inventory = Array.isArray(plan.inventory) ? plan.inventory : [];
+  return !plan.fromPlace?.label?.trim()
+    && !plan.toPlace?.label?.trim()
+    && shortlist.length === 0
+    && inventory.length === 0;
+}
+
 function rowVisibleTo(accountId: string | null, id: string): boolean {
   if (readPlanKey(PLAN_LIBRARY_KEY).some((plan) => plan.id === id && !plan.cloudId)) return true;
   if (!isOpaqueAccountId(accountId)) return false;
@@ -420,6 +431,9 @@ export function upsertActivePlanFromState(
   }
 
   const createdOwner = ownerForCreatedPlan(state, plan, priorTab, opts);
+  // A quote-check-only row still waiting for the sign-in check is not a guest plan.
+  // Publishing it would leave it visible to the next account if this tab closes.
+  if (createdOwner.defer && quoteCheckOnlyPlan(plan)) return null;
   const owner = createdOwner.owner;
   const created: MovePlanRecord = {
     id: newId(),

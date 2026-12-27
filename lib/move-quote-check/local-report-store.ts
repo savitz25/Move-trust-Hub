@@ -1,7 +1,10 @@
 /**
- * Phase 2 — compact quote-check summary in device storage (guest-friendly).
+ * Phase 2 — compact quote-check summary returned to the plan save.
+ * The old unlabelled localStorage copy is no longer written.
  * Does not store raw pasted estimate text.
  */
+
+import { QUOTE_CHECK_COMPARE_SUMMARIES_KEY } from '@/lib/move-quote-check/compare-save';
 
 export type QuoteCheckSavedSummary = {
   id: string;
@@ -20,7 +23,6 @@ export type QuoteCheckSavedSummary = {
 };
 
 const KEY = 'mth-quote-check-summaries-v1';
-const MAX = 12;
 
 function read(): QuoteCheckSavedSummary[] {
   if (typeof window === 'undefined') return [];
@@ -38,10 +40,12 @@ function read(): QuoteCheckSavedSummary[] {
   }
 }
 
-function write(rows: QuoteCheckSavedSummary[]) {
-  if (typeof window === 'undefined') return;
+/** These copies have no account label. Nothing reads them. Drop leftovers and do not write new ones. */
+export function removeUnusedQuoteCheckCopies(): void {
+  if (typeof localStorage === 'undefined') return;
   try {
-    localStorage.setItem(KEY, JSON.stringify(rows.slice(0, MAX)));
+    localStorage.removeItem(KEY);
+    localStorage.removeItem(QUOTE_CHECK_COMPARE_SUMMARIES_KEY);
   } catch {
     /* private mode */
   }
@@ -62,8 +66,7 @@ export function saveQuoteCheckSummary(
     savedAt: new Date().toISOString(),
     toolPath: input.toolPath ?? '/tools/move-quote-check',
   };
-  const next = [row, ...read().filter((r) => r.id !== row.id)];
-  write(next);
+  removeUnusedQuoteCheckCopies();
   return row;
 }
 
