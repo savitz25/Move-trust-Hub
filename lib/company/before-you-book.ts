@@ -107,12 +107,15 @@ function complaintsRow(company: Company): BeforeYouBookRow {
     typeof regulatory.powerUnits === 'number' && regulatory.powerUnits > 0
       ? ` Fleet size on the stored census: ${regulatory.powerUnits.toLocaleString()} power units. Not a rate.`
       : ' Fleet size is not on this record.';
-  if (evidence.status === 'no_record') {
+  if (evidence.status === 'no_record' || evidence.status === 'not_available') {
     return {
       id: 'complaints',
       label: 'Complaints (24-month or available period)',
-      value: 'Unknown',
-      detail: 'No FMCSA complaint count is stored for an available period. Unknown is not zero.',
+      value: evidence.status === 'not_available' ? 'Not available' : 'Unknown',
+      detail:
+        evidence.status === 'not_available'
+          ? 'A complaint count is not in the stored record. Not available is not zero.'
+          : 'No FMCSA complaint count is stored for an available period. Unknown is not zero.',
       href,
       hrefLabel: href ? 'Official record' : null,
     };
@@ -130,15 +133,19 @@ function complaintsRow(company: Company): BeforeYouBookRow {
 function freshnessRow(company: Company): BeforeYouBookRow {
   const evidence = resolveRegulatoryEvidenceFromCompany(company);
   const refresh = evidence.evidenceAsOfLabel;
+  const censusGap =
+    Boolean(normalizeUsdot(company.usdotNumber)) && evidence.censusOnFile === false
+      ? ' Not in the stored record — check the official record.'
+      : '';
   return {
     id: 'freshness',
     label: 'Data freshness',
     value: refresh ?? 'Refresh date unavailable',
     detail: refresh
       ? evidence.citeSnapshot
-        ? `SAFER snapshot as of ${refresh}. This is an evidence date, not a quality finding.`
-        : 'This is the latest FMCSA refresh observed by Move Trust Hub. It is not a quality finding.'
-      : 'No FMCSA refresh date is stored on this profile.',
+        ? `SAFER snapshot as of ${refresh}. This is an evidence date, not a quality finding.${censusGap}`
+        : `This is the latest FMCSA refresh observed by Move Trust Hub. It is not a quality finding.${censusGap}`
+      : `No FMCSA refresh date is stored on this profile.${censusGap}`,
     href: null,
     hrefLabel: null,
   };

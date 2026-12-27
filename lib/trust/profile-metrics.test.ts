@@ -24,6 +24,18 @@ test('getComplaintEvidence: the ticket\'s own example (187 complaints) renders c
   assert.equal(formatComplaintEvidenceLabel(e), '187 complaints recorded');
 });
 
+test('getComplaintEvidence: a stored zero beside a census row with no complaint field is not a zero', () => {
+  const e = getComplaintEvidence({
+    fmcsaComplaints: 0,
+    fmcsaComplaintsRecorded: true,
+    usdotNumber: '70851',
+    fmcsaLastChecked: '2026-11-26',
+    fmcsaRaw: { dotNumber: 70851, totalPowerUnits: 1333, statusCode: 'A' },
+  });
+  assert.equal(e.status, 'not_available');
+  assert.equal(formatComplaintEvidenceLabel(e), 'Not available');
+});
+
 test('getComplaintEvidence: a genuine zero-complaint record (fmcsaLastChecked present, no usdot) still shows evidence', () => {
   const e = getComplaintEvidence({ fmcsaComplaints: 0, usdotNumber: '', fmcsaLastChecked: '2026-01-01' });
   assert.deepEqual(e, { status: 'recorded', complaints: 0 });

@@ -1,10 +1,9 @@
 import Link from 'next/link';
-import { ASK_TRUST_HUB } from '@/lib/network/ask-trust-hub';
 
 const DOORS = [
   {
     title: 'Research movers',
-    body: 'Read a published profile. Order is not a ranking.',
+    body: 'See who is a carrier and who is a broker, then open the official record.',
     href: '/companies',
   },
   {
@@ -14,12 +13,12 @@ const DOORS = [
   },
   {
     title: 'Quote Check',
-    body: 'Check an estimate for missing identity and document gaps. Not a price score.',
+    body: 'Check an estimate for missing identity, deposits, and payment terms.',
     href: '/tools/move-quote-check',
   },
   {
     title: 'Move Plan',
-    body: 'Build one inventory and a shortlist. Movers get it only if you send it.',
+    body: 'Build one inventory and a shortlist. You send it. We don’t.',
     href: '/my-move',
   },
 ] as const;
@@ -27,11 +26,11 @@ const DOORS = [
 export function HomeFrontDoors() {
   return (
     <section aria-labelledby="home-doors-heading" className="border-b border-border/60 bg-white">
-      <div className="move-section-inner py-8 sm:py-10">
+      <div className="move-section-inner py-4 sm:py-10">
         <h2 id="home-doors-heading" className="sr-only">
           Start here
         </h2>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
           {DOORS.map((door) => (
             <li key={door.href}>
               <Link
@@ -44,11 +43,8 @@ export function HomeFrontDoors() {
             </li>
           ))}
         </ul>
-        <p className="mt-6 max-w-3xl text-sm leading-relaxed text-[#1E293B]">
-          Core research is free. We do not sell placement, ranking, or leads. A Move Plan email goes only to you.{' '}
-          <a href={ASK_TRUST_HUB.revenueUrl} className="font-medium text-primary underline-offset-4 hover:underline">
-            How we make money
-          </a>
+        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[#1E293B]">
+          You decide. Order is not a ranking, and a quote check is not a price score.
         </p>
       </div>
     </section>

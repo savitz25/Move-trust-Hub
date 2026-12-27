@@ -46,7 +46,7 @@ test('cache policy is /florida-scoped and does not retune homepage TTL', () => {
 });
 
 test('national homepage lock remains', () => {
-  assert.equal(MOVE_HOME_H1, 'Understand the moving market before you book.');
+  assert.equal(MOVE_HOME_H1, 'Check your mover before you pay a deposit.');
   assert.equal(MOVE_HOME_INTEL_VERSION, 'move-home-intel-v1');
   const home = read('components/home-page.tsx');
   assert.doesNotMatch(home, /HomeBelowFoldReviews/);

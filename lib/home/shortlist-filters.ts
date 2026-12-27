@@ -5,7 +5,7 @@ import type { HomeRouteMover } from '@/lib/home/resolve-route-from-zip';
  * they never reorder, score, or rank. A mover with no fact on file for an active
  * filter is hidden by that filter, because the fact cannot be confirmed.
  */
-export type YearsOnFileThreshold = 'any' | '2' | '5' | '10';
+export type YearsOnFileThreshold = 'any' | '2' | '3' | '5' | '10';
 export type ComplaintFilter = 'any' | 'none';
 
 export type ShortlistFilters = {
@@ -13,36 +13,54 @@ export type ShortlistFilters = {
   servesDestination: boolean;
   minYearsOnFile: YearsOnFileThreshold;
   complaints: ComplaintFilter;
+  /** Carrier or carrier/broker. Broker-only records drop out. Off by default. */
+  carriersOnly?: boolean;
+  /** Federal household-goods authority on file (cargo list or reviewed SAFER). Off by default. */
+  householdGoodsAuthority?: boolean;
+  /** A review count and a rating above zero. Off by default. */
+  hasReviews?: boolean;
 };
 
 export const DEFAULT_SHORTLIST_FILTERS: ShortlistFilters = {
   servesDestination: false,
   minYearsOnFile: 'any',
   complaints: 'any',
+  carriersOnly: false,
+  householdGoodsAuthority: false,
+  hasReviews: false,
 };
 
 export const YEARS_ON_FILE_OPTIONS: ReadonlyArray<{ value: YearsOnFileThreshold; label: string }> = [
   { value: 'any', label: 'Any' },
-  { value: '2', label: '2+ years' },
-  { value: '5', label: '5+ years' },
+  { value: '3', label: '3+ years' },
   { value: '10', label: '10+ years' },
 ];
 
 export const COMPLAINT_OPTIONS: ReadonlyArray<{ value: ComplaintFilter; label: string }> = [
   { value: 'any', label: 'Any' },
-  { value: 'none', label: '0 reported' },
+  { value: 'none', label: 'No complaints' },
 ];
 
 type FilterFacts = Pick<
   HomeRouteMover,
-  'servesDestinationState' | 'yearsOnFile' | 'fmcsaComplaints'
+  | 'servesDestinationState'
+  | 'yearsOnFile'
+  | 'fmcsaComplaints'
+  | 'entityType'
+  | 'services'
+  | 'householdGoodsEvidence'
+  | 'overallRating'
+  | 'reviewCount'
 >;
 
 export function countActiveShortlistFilters(filters: ShortlistFilters): number {
   return (
     (filters.servesDestination ? 1 : 0) +
     (filters.minYearsOnFile !== 'any' ? 1 : 0) +
-    (filters.complaints !== 'any' ? 1 : 0)
+    (filters.complaints !== 'any' ? 1 : 0) +
+    (filters.carriersOnly ? 1 : 0) +
+    (filters.householdGoodsAuthority ? 1 : 0) +
+    (filters.hasReviews ? 1 : 0)
   );
 }
 
@@ -60,6 +78,28 @@ export function passesShortlistFilters(mover: FilterFacts, filters: ShortlistFil
     if (typeof complaints !== 'number' || !Number.isFinite(complaints) || complaints !== 0) {
       return false;
     }
+  }
+
+  if (filters.carriersOnly) {
+    const entity = String(mover.entityType || '');
+    const services = (mover.services ?? []).map((service) => String(service));
+    const brokerOnly =
+      /^broker$/i.test(entity) ||
+      (services.some((service) => /^broker$/i.test(service)) &&
+        !services.some((service) => /carrier/i.test(service)) &&
+        !/carrier/i.test(entity));
+    if (brokerOnly) return false;
+  }
+
+  if (filters.householdGoodsAuthority) {
+    const evidence = mover.householdGoodsEvidence;
+    if (evidence !== 'fmcsa_cargo' && evidence !== 'reviewed_safer') return false;
+  }
+
+  if (filters.hasReviews) {
+    const rating = Number(mover.overallRating);
+    const count = Number(mover.reviewCount);
+    if (!(rating > 0 && count > 0)) return false;
   }
 
   return true;

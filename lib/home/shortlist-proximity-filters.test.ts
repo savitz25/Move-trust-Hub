@@ -8,6 +8,7 @@ import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import type { HomeRouteMover } from '@/lib/home/resolve-route-from-zip';
 import type { Company } from '@/types';
 import {
+  collectShortlist,
   fmcsaComplaintsOnFile,
   householdGoodsEvidence,
   pickupDistance,
@@ -112,11 +113,59 @@ test('(c) FL to NJ: inactive USDOT 3985620 "52 Checks & Investments LLC" is excl
     usdotNumber: '5200002',
     authorityActive: true,
     usdotStatus: 'ACTIVE',
+    householdGoodsCargoListed: true,
   });
   const tampa: UsZipPlace = { ...miami, zip: '33602', city: 'Tampa', lat: 27.9506, lng: -82.4572 };
   const ranked = rankMoversForPickup([payload, mover], tampa, null, { interstate: true });
   assert.deepEqual(ranked.map((m) => m.slug), ['tampa-household-movers']);
   assert.ok(!ranked.some((m) => /52 Checks/.test(m.name)));
+});
+
+test('52 Checks and City Wide Self-storage stay behind show-all', () => {
+  const checks = company({
+    id: 'checks',
+    slug: '52-checks-investments-llc',
+    name: '52 Checks & Investments LLC',
+    headquarters: 'Lutz, FL',
+    serviceScope: 'interstate',
+    usdotNumber: '3985620',
+    authorityActive: true,
+    usdotStatus: 'ACTIVE',
+    householdGoodsCargoListed: null,
+  });
+  const storage = company({
+    id: 'storage',
+    slug: 'city-wide-self-storage-llc',
+    name: 'CITY WIDE SELF-STORAGE LLC',
+    headquarters: 'Saint Petersburg, FL',
+    serviceScope: 'intrastate',
+    entityType: 'Moving Company',
+    authorityActive: true,
+  });
+  const mover = company({
+    id: 'mover',
+    slug: 'tampa-household-movers',
+    name: 'Tampa Household Movers',
+    headquarters: 'Tampa, FL',
+    serviceScope: 'interstate',
+    usdotNumber: '5200002',
+    authorityActive: true,
+    usdotStatus: 'ACTIVE',
+    householdGoodsCargoListed: true,
+  });
+  const florida = statePlaceForRoute('FL');
+  assert.ok(florida);
+  assert.ok(Number.isFinite(florida.lat));
+  const ranked = rankMoversForPickup([checks, storage, mover], florida, null, {
+    interstate: true,
+    limit: 20,
+  });
+  assert.deepEqual(ranked.map((row) => row.slug), ['tampa-household-movers']);
+  const interstatePools = collectShortlist([checks, mover], florida, null, { interstate: true, limit: 20 });
+  assert.ok(interstatePools.hidden.some((row) => row.slug === '52-checks-investments-llc'));
+  const sameState = collectShortlist([storage, mover], florida, null, { interstate: false, limit: 20 });
+  assert.ok(!sameState.confirmed.some((row) => row.slug === 'city-wide-self-storage-llc'));
+  assert.ok(sameState.hidden.some((row) => row.slug === 'city-wide-self-storage-llc'));
 });
 
 test('(b) missing or empty cargo list with active interstate authority is kept', () => {
@@ -154,7 +203,12 @@ test('(b) missing or empty cargo list with active interstate authority is kept',
     assert.equal(householdGoodsEvidence(c, { interstate: false }), 'active_operating_authority', c.slug);
   }
   const ranked = rankMoversForPickup([missing, emptyList, unknownFlag], miami, null, { interstate: true });
-  assert.equal(ranked.length, 3);
+  assert.equal(ranked.length, 0);
+  const included = rankMoversForPickup([missing, emptyList, unknownFlag], miami, null, {
+    interstate: true,
+    includeUnconfirmed: true,
+  });
+  assert.equal(included.length, 3);
 
   // Authority off, or no interstate authority on file, is not a fallback.
   const authorityOff = { ...missing, slug: 'authority-off', authorityActive: false };
@@ -377,7 +431,7 @@ test('the order is stable for the same input in any input order', () => {
   assert.deepEqual(forward, ['k', 't1', 't2', 'u']);
 });
 
-test('a state-only pickup with no coordinates falls back to name order', () => {
+test('a state-only pickup sorts by distance from the state center, then name', () => {
   const fl = statePlaceForRoute('FL')!;
   const movers = [
     hhg('c-ftl', 'C Broward Movers', 'Fort Lauderdale, FL'),
@@ -387,9 +441,11 @@ test('a state-only pickup with no coordinates falls back to name order', () => {
   const ranked = rankMoversForPickup(movers, fl, null, { interstate: true, order: 'proximity' });
   assert.deepEqual(
     ranked.map((m) => m.slug),
-    ['a-tallahassee', 'b-orlando', 'c-ftl']
+    ['b-orlando', 'c-ftl', 'a-tallahassee']
   );
-  assert.ok(ranked.every((m) => m.pickupMiles === null));
+  assert.ok(ranked.every((m) => typeof m.pickupMiles === 'number'));
+  const named = rankMoversForPickup(movers, fl, null, { interstate: true, order: 'name' });
+  assert.deepEqual(named.map((m) => m.slug), ['a-tallahassee', 'b-orlando', 'c-ftl']);
 });
 
 test('only city-level distances are shown as text', () => {
@@ -545,5 +601,5 @@ test('every wizard star rating is behind the zero-review guard with a plain-text
   const guards = wizard.match(/hasDisplayableStarRating\(m\) \?/g) ?? [];
   assert.ok(stars.length >= 2);
   assert.equal(guards.length, stars.length);
-  assert.equal((wizard.match(/No reviews on file/g) ?? []).length, stars.length);
+  assert.equal((wizard.match(/No reviews yet/g) ?? []).length, stars.length);
 });

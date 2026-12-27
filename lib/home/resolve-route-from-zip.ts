@@ -38,6 +38,7 @@ export type HomeRouteMover = {
   isVerified: boolean;
   usdotNumber: string;
   mcNumber: string;
+  entityType?: string | null;
   shortDescription: string;
   services: string[];
   /** local (county) → state → national for shortlist ranking UI */
@@ -68,6 +69,10 @@ export type HomeRouteResult = {
   calculatorHref: string;
   localAreaLabel: string;
   topMovers: HomeRouteMover[];
+  /** Companies on file that are not confirmed household-goods movers. */
+  extraMovers: HomeRouteMover[];
+  /** How many of those companies are on file for this pickup. */
+  hiddenOnFile: number;
   /** How the county page was chosen (analytics / debugging). */
   countyMatchMethod?: CountyMatchMethod;
 };
@@ -86,6 +91,7 @@ export function toHomeRouteMover(
     isVerified: company.isVerified,
     usdotNumber: company.usdotNumber,
     mcNumber: company.mcNumber,
+    entityType: company.entityType ?? null,
     shortDescription: company.shortDescription,
     services: (company.services || []).slice(0, 2),
     coverageTier,
@@ -121,15 +127,15 @@ export async function buildStateRouteResult(
   to: UsZipPlace | null
 ): Promise<HomeRouteResult> {
   const all = prepareCompaniesForDirectoryClient(await getUnifiedDirectoryCompanies());
-  const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
+  const { collectShortlist } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
-  const ranked = rankMoversForPickup(all, from, null, {
+  const pools = collectShortlist(all, from, null, {
     limit: ROUTE_MOVER_POOL,
     interstate,
-    order: 'name',
   });
   const year = new Date().getFullYear();
-  const topMovers = ranked.map((c) => toRouteShortlistMover(c, to, year));
+  const topMovers = pools.confirmed.map((c) => toRouteShortlistMover(c, to, year));
+  const extraMovers = pools.hidden.slice(0, 80).map((c) => toRouteShortlistMover(c, to, year));
 
   return {
     from,
@@ -139,6 +145,8 @@ export async function buildStateRouteResult(
     calculatorHref: '/moving-calculator',
     localAreaLabel: from.stateName,
     topMovers,
+    extraMovers,
+    hiddenOnFile: pools.hidden.length,
   };
 }
 
@@ -191,17 +199,17 @@ export async function buildHomeRouteResult(
     }
   }
 
-  const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
+  const { collectShortlist } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
-  const ranked = rankMoversForPickup(all, from, local.county, {
+  const pools = collectShortlist(all, from, local.county, {
     limit: ROUTE_MOVER_POOL,
     localSlugs,
     interstate,
-    order: 'proximity',
   });
 
   const year = new Date().getFullYear();
-  const topMovers = ranked.map((c) => toRouteShortlistMover(c, to, year));
+  const topMovers = pools.confirmed.map((c) => toRouteShortlistMover(c, to, year));
+  const extraMovers = pools.hidden.slice(0, 80).map((c) => toRouteShortlistMover(c, to, year));
 
   return {
     from,
@@ -211,6 +219,8 @@ export async function buildHomeRouteResult(
     calculatorHref,
     localAreaLabel: local.label,
     topMovers,
+    extraMovers,
+    hiddenOnFile: pools.hidden.length,
     countyMatchMethod: local.method,
   };
 }

@@ -30,7 +30,7 @@ export function getCompanyAttributableReviewCount(companyId: string): number {
 }
 
 export function formatEditorialReviewVolume(count: number): string {
-  if (count <= 0) return 'Not reported';
+  if (count <= 0) return 'No reviews yet';
   return `${count.toLocaleString()} industry-reported`;
 }
 

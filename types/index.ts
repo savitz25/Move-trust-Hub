@@ -76,7 +76,9 @@ export interface Company {
    */
   fmcsaRaw?: Record<string, unknown> | null;
   fmcsaSafetyRating: 'Satisfactory' | 'Conditional' | 'Unsatisfactory' | 'Not Rated';
-  fmcsaComplaints: number; // last 2 years reported
+  fmcsaComplaints: number; // last 2 years reported. 0 is a stored zero, not a missing count.
+  /** False when the complaints column is null. Missing is not zero. */
+  fmcsaComplaintsRecorded?: boolean;
   fmcsaShipments: number; // approx reported
   /** FMCSA automated refresh fields */
   fmcsaLastChecked?: string | null;

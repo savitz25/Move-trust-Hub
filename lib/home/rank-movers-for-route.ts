@@ -107,9 +107,9 @@ export function isNationalCarrier(company: Company): boolean {
 }
 
 const MOVER_WORDS =
-  /\b(movers?|moving|van\s+lines|relocation|relocators?|hauling|household\s+goods|storage)\b/i;
+  /\b(movers?|moving|van\s+lines|relocation|relocators?|hauling|household\s+goods)\b/i;
 const NOT_HOUSEHOLD_GOODS =
-  /\b(caf[eé]s?|coffee\s+shop|coffeehouse|restaurants?|baker(?:y|ies)|bistros?|pizzerias?|pizza|salons?|boutiques?|galleries|gallery|fine\s+arts|furniture|dentists?|dental|realty|real\s+estate|law\s+firm|attorneys?)\b/i;
+  /\b(caf[eé]s?|coffee\s+shop|coffeehouse|restaurants?|baker(?:y|ies)|bistros?|pizzerias?|pizza|salons?|boutiques?|galleries|gallery|fine\s+arts|furniture|dentists?|dental|realty|real\s+estate|law\s+firm|attorneys?|self[-\s]?storage|mini[-\s]?storage|investments?)\b/i;
 
 function companySignals(company: Company): string {
   return [company.name, ...(company.services ?? []), ...(company.specialties ?? [])].join(' ');
@@ -275,17 +275,20 @@ export type PickupDistance = { miles: number; basis: PickupDistanceBasis };
 
 /** Distance from the pickup point to the headquarters, with its basis. Null when unknown. */
 export function pickupDistance(company: Company, place: UsZipPlace): PickupDistance | null {
-  if (!Number.isFinite(place.lat) || !Number.isFinite(place.lng) || !place.city?.trim()) return null;
+  if (!Number.isFinite(place.lat) || !Number.isFinite(place.lng)) return null;
   const parsed = parseHeadquarters(company.headquarters || '');
   if (!parsed) return null;
   if (
+    place.city?.trim() &&
     normalizeCity(parsed.city) === normalizeCity(place.city) &&
     parsed.stateCode === place.stateCode.toUpperCase()
   ) {
     return { miles: 0, basis: 'city' };
   }
   const market = marketPoint(parsed.city, parsed.stateCode);
-  if (market) return { miles: haversineMiles(place, market), basis: 'city' };
+  if (market) {
+    return { miles: haversineMiles(place, market), basis: place.city?.trim() ? 'city' : 'county' };
+  }
   const county = countyForCity(parsed.city, parsed.stateCode);
   const centroid = county ? countyCentroid(parsed.stateCode, county) : null;
   if (centroid) return { miles: haversineMiles(place, centroid), basis: 'county' };
@@ -321,8 +324,7 @@ export function servesPickupShortlist(
  * ZIP and city routes: local, then statewide, then national, and closest to
  * the pickup point first inside each group. Movers whose headquarters has no
  * known point follow the ones that do, in name order.
- * State-only routes (no pickup coordinates): pickup-state movers, then
- * national carriers, by name inside each group.
+ * State-only routes use the state center the same way. Name A–Z is opt-in.
  * Ties and unknowns always fall back to name, then id, so the order is stable.
  * Returns up to `limit` unique household-goods movers.
  */
@@ -336,54 +338,99 @@ export function rankMoversForPickup(
     localSlugs?: ReadonlySet<string>;
     /** Origin state differs from destination state. */
     interstate?: boolean;
-    /** proximity for ZIP/city. name for a state-only pickup. */
+    /** proximity when the pickup has coordinates. name for an explicit A–Z list. */
     order?: 'proximity' | 'name';
+    /** Include companies that are on file but are not confirmed household-goods movers. */
+    includeUnconfirmed?: boolean;
   }
 ): RankedCompany[] {
-  const limit = options?.limit ?? 10;
+  return collectShortlist(companies, place, county, options).confirmed;
+}
+
+export type ShortlistPools = {
+  confirmed: RankedCompany[];
+  /** On file for this pickup, not a confirmed household-goods mover. */
+  hidden: RankedCompany[];
+};
+
+/**
+ * Confirmed household-goods movers, plus everyone else on file for this pickup.
+ * Hidden companies are not a ranking. They stay behind "Show all companies on file".
+ */
+export function collectShortlist(
+  companies: Company[],
+  place: UsZipPlace,
+  county: LocalCounty | null,
+  options?: {
+    limit?: number;
+    localSlugs?: ReadonlySet<string>;
+    interstate?: boolean;
+    order?: 'proximity' | 'name';
+    includeUnconfirmed?: boolean;
+  }
+): ShortlistPools {
   const localSlugs = options?.localSlugs;
   const interstate = options?.interstate === true;
   const hasPickupPoint =
-    Boolean(place.city?.trim()) && Number.isFinite(place.lat) && Number.isFinite(place.lng);
+    Boolean(place.city?.trim() || place.stateCode?.trim()) &&
+    Number.isFinite(place.lat) &&
+    Number.isFinite(place.lng);
   const byProximity = hasPickupPoint && options?.order !== 'name';
 
-  const ranked: RankedCompany[] = [];
+  const confirmed: RankedCompany[] = [];
+  const hidden: RankedCompany[] = [];
   for (const c of companies) {
     if (!servesPickupShortlist(c, place, interstate)) continue;
+    if (isOutOfServiceOrInactive(c)) continue;
     const evidence = householdGoodsEvidence(c, { interstate, localSlugs });
-    if (!evidence) continue;
+    const confirmedMover = Boolean(evidence) && evidence !== 'active_operating_authority';
     const distance = hasPickupPoint ? pickupDistance(c, place) : null;
-    ranked.push({
+    const row: RankedCompany = {
       ...c,
       coverageTier: classifyMoverCoverage(c, place, county, localSlugs),
-      householdGoodsEvidence: evidence,
+      householdGoodsEvidence: evidence ?? 'active_operating_authority',
       pickupMiles: distance?.miles ?? null,
       pickupDistanceBasis: distance?.basis ?? null,
+    };
+    if (confirmedMover) confirmed.push(row);
+    else hidden.push(row);
+  }
+
+  const sortRows = (rows: RankedCompany[]) => {
+    rows.sort((a, b) => {
+      const tierDiff = TIER_ORDER[a.coverageTier] - TIER_ORDER[b.coverageTier];
+      if (tierDiff !== 0) return tierDiff;
+      if (byProximity) {
+        const left = a.pickupMiles;
+        const right = b.pickupMiles;
+        if (left != null && right != null && Math.abs(left - right) > 0.05) return left - right;
+        if (left != null && right == null) return -1;
+        if (left == null && right != null) return 1;
+      }
+      return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
     });
-  }
+  };
+  sortRows(confirmed);
+  sortRows(hidden);
 
-  ranked.sort((a, b) => {
-    const tierDiff = TIER_ORDER[a.coverageTier] - TIER_ORDER[b.coverageTier];
-    if (tierDiff !== 0) return tierDiff;
-    if (byProximity) {
-      const left = a.pickupMiles;
-      const right = b.pickupMiles;
-      if (left != null && right != null && Math.abs(left - right) > 0.05) return left - right;
-      if (left != null && right == null) return -1;
-      if (left == null && right != null) return 1;
+  const unique = (rows: RankedCompany[], limit: number) => {
+    const seen = new Set<string>();
+    const out: RankedCompany[] = [];
+    for (const c of rows) {
+      if (seen.has(c.slug)) continue;
+      seen.add(c.slug);
+      out.push(c);
+      if (out.length >= limit) break;
     }
-    return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
-  });
+    return out;
+  };
 
-  const seen = new Set<string>();
-  const out: RankedCompany[] = [];
-  for (const c of ranked) {
-    if (seen.has(c.slug)) continue;
-    seen.add(c.slug);
-    out.push(c);
-    if (out.length >= limit) break;
-  }
-  return out;
+  const listed = options?.includeUnconfirmed ? [...confirmed, ...hidden] : confirmed;
+  if (options?.includeUnconfirmed) sortRows(listed);
+  return {
+    confirmed: unique(listed, options?.limit ?? 10),
+    hidden: unique(hidden, Number.POSITIVE_INFINITY),
+  };
 }
 
 /**
@@ -424,11 +471,22 @@ export function yearsOnFile(company: Company, currentYear: number): number | nul
   return null;
 }
 
-/** FMCSA complaint count on file. Null when FMCSA data was never checked for this record. */
+/** FMCSA complaint count on file. Null when the census never recorded a complaint count. */
 export function fmcsaComplaintsOnFile(company: Company): number | null {
-  if (!company.fmcsaLastChecked) return null;
+  if (company.fmcsaComplaintsRecorded === false) return null;
+  if (!company.fmcsaLastChecked && company.fmcsaComplaintsRecorded !== true) return null;
   const count = Number(company.fmcsaComplaints);
-  return Number.isFinite(count) && count >= 0 ? count : null;
+  if (!Number.isFinite(count) || count < 0) return null;
+  if (count === 0 && company.fmcsaRaw && typeof company.fmcsaRaw === 'object') {
+    const raw = company.fmcsaRaw as Record<string, unknown>;
+    const recorded = ['complaintCount', 'complaints', 'totalComplaints', 'hhgComplaints'].some((key) => {
+      const value = Number(raw[key]);
+      return raw[key] != null && raw[key] !== '' && Number.isFinite(value) && value >= 0;
+    });
+    if (!recorded) return null;
+  }
+  if (!company.fmcsaLastChecked) return null;
+  return count;
 }
 
 export function tierLabel(

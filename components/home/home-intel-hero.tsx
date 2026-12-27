@@ -1,4 +1,3 @@
-import { TrustMark } from '@/components/network/trust-mark';
 import { HomeMoverSearch } from '@/components/home/home-mover-search';
 import { MOVE_HOME_H1 } from '@/lib/intelligence/home-types';
 
@@ -14,53 +13,22 @@ export function HomeIntelHero({ profileCount = null }: { profileCount?: number |
         aria-hidden
       />
 
-      <div className="move-section-inner relative py-10 sm:py-12 md:py-16">
+      <div className="move-section-inner relative py-5 sm:py-8">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">
           Move Trust Hub · Independent moving research
         </p>
-        <div className="mt-2.5">
-          <TrustMark />
-        </div>
         <h1
           id="move-intel-hero-heading"
-          className="mt-4 max-w-3xl text-balance font-semibold leading-[1.08] tracking-tighter text-[#0A2540] text-3xl sm:text-4xl md:text-5xl lg:text-[3.15rem]"
+          className="mt-2 max-w-3xl text-balance font-semibold leading-[1.08] tracking-tighter text-[#0A2540] text-[1.65rem] sm:text-4xl md:text-5xl"
         >
           {MOVE_HOME_H1}
         </h1>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#1E293B] sm:text-lg">
-          Look up who is a carrier and who is a broker, then open the official USDOT or MC record. You compare. You decide. We do not rank movers, and we do not sell your request.
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#1E293B] sm:mt-3 sm:text-lg">
+          Look up a mover's federal license, check your estimate for red flags, and plan your move. Free. No lead forms. No paid rankings.
         </p>
 
-        <div className="mt-7">
+        <div className="mt-4">
           <HomeMoverSearch compact profileCount={profileCount} />
-        </div>
-
-        <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-          <a
-            href="/moving-calculator"
-            className="move-cta inline-flex h-11 min-w-[12rem] items-center justify-center rounded-xl px-5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-          >
-            Moving Calculator
-          </a>
-          <a
-            href="/auto-transport"
-            className="inline-flex h-11 items-center justify-center rounded-xl border border-border bg-white px-5 text-sm font-semibold text-[#0A2540] hover:border-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-          >
-            Auto Transport Calculator
-          </a>
-          <a
-            href="#plan-your-move"
-            className="inline-flex h-11 items-center justify-center rounded-xl border border-border bg-white px-5 text-sm font-semibold text-[#0A2540] hover:border-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-            data-intel-event="move_intel_plan_continue"
-          >
-            Plan your move
-          </a>
-          <a
-            href="/ask"
-            className="inline-flex h-11 items-center justify-center rounded-xl border border-border bg-white px-5 text-sm font-semibold text-[#0A2540] hover:border-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-          >
-            Ask MoveTrustHub
-          </a>
         </div>
       </div>
     </section>

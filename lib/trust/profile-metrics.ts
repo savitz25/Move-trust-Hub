@@ -56,6 +56,7 @@ export const PROFILE_METRIC_TOOLTIPS = {
  */
 export type ComplaintEvidence =
   | { status: 'no_record' }
+  | { status: 'not_available' }
   | { status: 'recorded'; complaints: number };
 
 export const NORMALIZED_COMPLAINT_RATE_UNAVAILABLE_NOTE =
@@ -68,16 +69,33 @@ function hasFmcsaRecord(
   return Boolean(company.usdotNumber?.trim()) || Boolean(company.fmcsaLastChecked);
 }
 
+/** QCMobile census rows in this project do not carry an FMCSA complaint count. */
+function censusHasComplaintCount(raw: unknown): boolean {
+  if (!raw || typeof raw !== 'object') return false;
+  const record = raw as Record<string, unknown>;
+  return ['complaintCount', 'complaints', 'totalComplaints', 'hhgComplaints'].some((key) => {
+    const value = Number(record[key]);
+    return Number.isFinite(value) && value >= 0 && record[key] != null && record[key] !== '';
+  });
+}
+
 /** Real complaint evidence only — never a rate derived from the synthetic shipment estimate. */
 export function getComplaintEvidence(
-  company: Pick<Company, 'fmcsaComplaints' | 'usdotNumber' | 'fmcsaLastChecked'>
+  company: Pick<Company, 'fmcsaComplaints' | 'usdotNumber' | 'fmcsaLastChecked' | 'fmcsaComplaintsRecorded' | 'fmcsaRaw'>
 ): ComplaintEvidence {
   if (!hasFmcsaRecord(company)) return { status: 'no_record' };
-  return { status: 'recorded', complaints: company.fmcsaComplaints ?? 0 };
+  if (company.fmcsaComplaintsRecorded === false) return { status: 'not_available' };
+  const count = company.fmcsaComplaints ?? 0;
+  // A stored 0 next to a census row that has no complaint field is a column default, not a count.
+  if (count === 0 && company.fmcsaRaw && typeof company.fmcsaRaw === 'object' && !censusHasComplaintCount(company.fmcsaRaw)) {
+    return { status: 'not_available' };
+  }
+  return { status: 'recorded', complaints: count };
 }
 
 export function formatComplaintEvidenceLabel(evidence: ComplaintEvidence): string {
   if (evidence.status === 'no_record') return 'No FMCSA complaint record on file';
+  if (evidence.status === 'not_available') return 'Not available';
   const word = evidence.complaints === 1 ? 'complaint' : 'complaints';
   return `${evidence.complaints.toLocaleString()} ${word} recorded`;
 }
