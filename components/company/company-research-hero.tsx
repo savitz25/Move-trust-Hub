@@ -16,6 +16,8 @@ import {
 } from '@/lib/company/research-profile';
 import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
+import { displayUsdotNumber } from '@/lib/trust/license-verification';
+import { shopperBrandFor } from '@/lib/companies/shopper-brand';
 import type { Company } from '@/types';
 
 export function CompanyResearchHero({
@@ -30,7 +32,8 @@ export function CompanyResearchHero({
   const auth = authorityFieldsForDisplay(company);
   const legalDiffers = namesDiffer(shown);
   const legal = shown.fmcsaLegalName?.trim() || evidence.legalName || null;
-  const usdot = company.usdotNumber?.trim() || '';
+  const alsoKnownAs = shopperBrandFor(company)?.alsoKnownAs?.trim() || '';
+  const usdot = displayUsdotNumber(company.usdotNumber);
   const mc = shown.mcNumber?.trim() || evidence.mcDigits || '';
   const role = evidence.role;
   const authority = evidence.citeSnapshot || evidence.source === 'fmcsa_raw'
@@ -60,6 +63,12 @@ export function CompanyResearchHero({
       <h1 className="mt-2 break-words text-2xl font-semibold tracking-tight text-[#0A2540] sm:text-3xl md:text-4xl">
         {company.name}
       </h1>
+      {alsoKnownAs && alsoKnownAs.toLowerCase() !== company.name.trim().toLowerCase() ? (
+        <p className="mt-2 break-words text-base leading-relaxed text-[#1E293B]">
+          <span className="text-sm font-medium text-muted-foreground">Legal name: </span>
+          {alsoKnownAs}
+        </p>
+      ) : null}
       <p className="mt-2 break-words text-base leading-relaxed text-[#1E293B]">
         <span className="text-sm font-medium text-muted-foreground">FMCSA legal entity: </span>
         {legal || 'Not recorded separately from the public name'}

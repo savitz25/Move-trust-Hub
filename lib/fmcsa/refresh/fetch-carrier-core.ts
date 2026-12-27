@@ -4,6 +4,12 @@ import {
   type DotLookupResult,
 } from '@/lib/fmcsa/refresh/inactive-dot';
 import { isFetchAbortError } from '@/lib/fmcsa/refresh/budget';
+import {
+  mergeComplaintEvidence,
+  unavailableComplaintEvidence,
+  verifiedComplaintEvidence,
+  type FmcsaComplaintEvidence,
+} from '@/lib/fmcsa/complaint-evidence';
 import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 import { FMCSA_REFRESH_CONFIG, sleep } from '@/lib/fmcsa/refresh/rate-limit';
 
@@ -183,6 +189,43 @@ async function fetchSupplementalCarrierData(
   };
 }
 
+type ComplaintsApiPayload = {
+  content?: { complaints?: Array<{ complaintCount?: unknown; total?: unknown } | null> };
+  complaintCount?: unknown;
+};
+
+function nonNegativeCount(value: unknown): number | null {
+  if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) return null;
+  return value;
+}
+
+function complaintRowCount(row: { complaintCount?: unknown; total?: unknown } | null): number | null {
+  if (!row || typeof row !== 'object') return null;
+  if (row.complaintCount != null && row.complaintCount !== '') return nonNegativeCount(row.complaintCount);
+  if (row.total != null && row.total !== '') return nonNegativeCount(row.total);
+  return null;
+}
+
+/**
+ * Explicit zero is a count. A missing or invalid count on any array entry
+ * makes the whole lookup unavailable. A top-level count is used as-is.
+ */
+export function complaintCountFromApiPayload(json: ComplaintsApiPayload | null | undefined): number | null {
+  if (!json || typeof json !== 'object') return null;
+  if (json.complaintCount != null && json.complaintCount !== '') {
+    return nonNegativeCount(json.complaintCount);
+  }
+  const complaints = json.content?.complaints;
+  if (!Array.isArray(complaints) || complaints.length === 0) return null;
+  let sum = 0;
+  for (const row of complaints) {
+    const count = complaintRowCount(row);
+    if (count == null) return null;
+    sum += count;
+  }
+  return sum;
+}
+
 async function fetchComplaintsByDot(
   dot: string,
   webKey: string,
@@ -190,33 +233,21 @@ async function fetchComplaintsByDot(
 ): Promise<number | null> {
   const base = 'https://mobile.fmcsa.dot.gov/qc/services/carriers';
   const url = `${base}/${encodeURIComponent(dot)}/complaints?webKey=${encodeURIComponent(webKey)}`;
-  const json = await fetchJson<{
-    content?: { complaints?: { complaintCount?: number; total?: number }[] };
-    complaintCount?: number;
-  }>(url, signal);
-
-  if (typeof json?.complaintCount === 'number') return json.complaintCount;
-
-  const complaints = json?.content?.complaints;
-  if (Array.isArray(complaints) && complaints.length) {
-    const sum = complaints.reduce(
-      (acc, row) => acc + (row.complaintCount ?? row.total ?? 0),
-      0
-    );
-    return sum;
-  }
-  return null;
+  const json = await fetchJson<ComplaintsApiPayload>(url, signal);
+  return complaintCountFromApiPayload(json);
 }
 
 function snapshotFromCarrier(
   carrier: FmcsaApiCarrier,
   dot: string,
   mcNumber: string | undefined,
-  complaints: number
+  complaints: number | null,
+  complaintEvidence: FmcsaComplaintEvidence
 ): FmcsaCarrierSnapshot {
-  const allowed = (carrier.allowedToOperate ?? '').trim().toUpperCase() === 'Y';
+  const allowedRaw = (carrier.allowedToOperate ?? '').trim().toUpperCase();
+  const allowed = allowedRaw === 'Y' ? true : allowedRaw === 'N' ? false : null;
   const authorityActive =
-    allowed &&
+    allowed === true &&
     (isAuthorityActive(carrier.commonAuthorityStatus) ||
       isAuthorityActive(carrier.contractAuthorityStatus) ||
       isAuthorityActive(carrier.brokerAuthorityStatus));
@@ -237,11 +268,12 @@ function snapshotFromCarrier(
     outOfService: Boolean(carrier.oosDate),
     safetyRating: normalizeSafetyRating(carrier.safetyRating),
     complaintsLast12m: complaints,
+    complaintEvidence,
     shipments,
     revocationDate: parseRevocationDate(carrier),
     commonAuthorityStatus: carrier.commonAuthorityStatus,
     brokerAuthorityStatus: carrier.brokerAuthorityStatus,
-    raw: carrier as Record<string, unknown>,
+    raw: mergeComplaintEvidence(carrier as Record<string, unknown>, complaintEvidence),
   };
 }
 
@@ -252,11 +284,15 @@ export async function snapshotFromResolvedCarrier(params: {
   webKey: string;
   signal?: AbortSignal;
 }): Promise<FmcsaCarrierSnapshot | null> {
-  let complaints = params.carrier.totalComplaints ?? params.carrier.complaintCount ?? 0;
+  const retrievedAt = new Date().toISOString();
   const complaintFetch = await fetchComplaintsByDot(params.dot, params.webKey, params.signal);
-  if (complaintFetch !== null) {
-    complaints = complaintFetch;
-  }
+  // A missing or failed complaints-API lookup is not a zero. Census complaint
+  // fields are not copied in as a fallback.
+  const complaintEvidence =
+    complaintFetch !== null && Number.isFinite(complaintFetch) && complaintFetch >= 0
+      ? verifiedComplaintEvidence(complaintFetch, retrievedAt)
+      : unavailableComplaintEvidence(retrievedAt);
+  const complaints = complaintEvidence.status === 'verified' ? complaintEvidence.count : null;
 
   const supplemental = await fetchSupplementalCarrierData(params.dot, params.webKey, params.signal);
   await sleep(FMCSA_REFRESH_CONFIG.requestDelayMs);
@@ -270,7 +306,8 @@ export async function snapshotFromResolvedCarrier(params: {
     enrichedCarrier,
     params.dot,
     params.mcNumber,
-    complaints
+    complaints,
+    complaintEvidence
   );
 }
 

@@ -62,7 +62,7 @@ export function pickCanonicalEntity<
     usdotNumber?: string | null;
     isVerified?: boolean;
     reputationScore?: number;
-    reviewCount?: number;
+    reviewCount?: number | null;
   },
 >(a: T, b: T): T {
   const score = (c: T) => {
@@ -104,7 +104,7 @@ export function dedupeEntitiesByIdentity<
     headquarters?: string;
     isVerified?: boolean;
     reputationScore?: number;
-    reviewCount?: number;
+    reviewCount?: number | null;
   },
 >(items: T[]): { unique: T[]; suppressed: T[] } {
   const byKey = new Map<string, T>();

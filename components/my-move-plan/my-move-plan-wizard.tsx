@@ -16,7 +16,6 @@ import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { StarRating } from '@/components/ui/star-rating';
-import { EditorialReviewVolume } from '@/components/trust/editorial-review-volume';
 import {
   LocationPlaceInput,
   type ConfirmedPlace,
@@ -32,6 +31,7 @@ import {
   buildCompanyProfileHref,
   storeCompanyReturnPath,
 } from '@/lib/directory/profile-back-link';
+import { HHG_AUTHORITY_SAFER_RETRIEVED_AT } from '@/lib/fmcsa/hhg-authority-retrieved-at';
 import type { HomeRouteMover, HomeRouteResult } from '@/lib/home/resolve-route-from-zip';
 import { shortlistAreaState } from '@/lib/home/shortlist-empty';
 import {
@@ -40,7 +40,9 @@ import {
   countActiveShortlistFilters,
   DEFAULT_SHORTLIST_FILTERS,
   formatPickupMiles,
+  formatSourcedRating,
   hasDisplayableStarRating,
+  shortlistRatingLabel,
   YEARS_ON_FILE_OPTIONS,
   type ComplaintFilter,
   type ShortlistFilters,
@@ -192,6 +194,8 @@ export function MyMovePlanWizard({
   const [shortlist, setShortlist] = useState<HomeRouteMover[]>([]);
   const [shortlistFilters, setShortlistFilters] =
     useState<ShortlistFilters>(DEFAULT_SHORTLIST_FILTERS);
+  const [shortlistNameOrder, setShortlistNameOrder] = useState(false);
+  const [showAllCompanies, setShowAllCompanies] = useState(false);
   const [preset, setPreset] = useState<MovePresetId | null>(null);
   const [inventory, setInventory] = useState<PlanInventoryItem[]>([]);
   const [quoteChecks, setQuoteChecks] = useState<PlanQuoteCheckSummary[]>([]);
@@ -479,10 +483,6 @@ export function MyMovePlanWizard({
     routeLoading,
     restored: restoredPlan,
   });
-  const interstatePlan = Boolean(
-    fromPlace && toPlace && fromPlace.stateCode !== toPlace.stateCode
-  );
-  const stateOnlyPickup = Boolean(fromPlace && !String(fromPlace.city || '').trim());
   const routeMovers = route?.topMovers?.length ? route.topMovers : null;
   const destinationStateCode = toPlace?.stateCode || '';
   // A destination filter means nothing without a destination.
@@ -491,8 +491,15 @@ export function MyMovePlanWizard({
     servesDestination: shortlistFilters.servesDestination && Boolean(destinationStateCode),
   };
   const activeFilterCount = countActiveShortlistFilters(effectiveFilters);
-  // Filters hide route cards only. Picks already on the shortlist stay picked.
-  const listedMovers = routeMovers ? applyShortlistFilters(routeMovers, effectiveFilters) : movers;
+  const confirmedMovers = routeMovers ? applyShortlistFilters(routeMovers, effectiveFilters) : movers;
+  const extraMovers = route?.extraMovers?.length
+    ? applyShortlistFilters(route.extraMovers, effectiveFilters)
+    : [];
+  const listedMovers = showAllCompanies ? [...confirmedMovers, ...extraMovers] : confirmedMovers;
+  const orderedMovers = useMemo(() => {
+    if (!shortlistNameOrder) return listedMovers;
+    return [...listedMovers].sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug));
+  }, [listedMovers, shortlistNameOrder]);
   const readiness = computeMoveReadiness(planSnapshot);
   const activePhase = stepToPhase(step);
   const barPct = phaseProgress(step);
@@ -1248,14 +1255,43 @@ export function MyMovePlanWizard({
             </div>
 
             <p className="text-xs text-muted-foreground" data-shortlist-order="not-a-ranking">
-              {stateOnlyPickup
-                ? interstatePlan
-                  ? 'Pickup-state movers with interstate authority first, then national carriers, in name order. Order is not a ranking.'
-                  : 'Pickup-state movers first, then national carriers, in name order. Order is not a ranking.'
-                : interstatePlan
-                  ? 'Closest to the pickup ZIP first, by headquarters distance. Interstate routes leave out inactive, out-of-service, and confirmed non-household-goods carriers. Order is not a ranking.'
-                  : 'Closest to the pickup ZIP first, by headquarters distance. Order is not a ranking.'}
+              {shortlistNameOrder
+                ? 'Name A–Z. Order is not a ranking.'
+                : 'Grouped local, then statewide, then national, then out of state. Local, statewide, and out-of-state movers are sorted by distance, then name. National carriers are listed by name. Not a ranking.'}
             </p>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                className={cn(
+                  'rounded-full border px-3 py-1 text-xs',
+                  !shortlistNameOrder ? 'border-violet-500 bg-violet-50' : 'border-border'
+                )}
+                onClick={() => setShortlistNameOrder(false)}
+              >
+                Distance
+              </button>
+              <button
+                type="button"
+                className={cn(
+                  'rounded-full border px-3 py-1 text-xs',
+                  shortlistNameOrder ? 'border-violet-500 bg-violet-50' : 'border-border'
+                )}
+                onClick={() => setShortlistNameOrder(true)}
+              >
+                Name A–Z
+              </button>
+              {(route?.hiddenOnFile ?? 0) > 0 ? (
+                <button
+                  type="button"
+                  className="rounded-full border border-border px-3 py-1 text-xs text-muted-foreground"
+                  onClick={() => setShowAllCompanies((value) => !value)}
+                >
+                  {showAllCompanies
+                    ? 'Showing companies on file'
+                    : `Show all companies on file (${route?.hiddenOnFile ?? 0} more)`}
+                </button>
+              ) : null}
+            </div>
 
             {routeMovers ? (
               <fieldset
@@ -1346,6 +1382,34 @@ export function MyMovePlanWizard({
                 <p className="mt-2 text-xs text-muted-foreground">
                   Filters hide movers without that fact on file. They do not score or reorder.
                 </p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {(
+                    [
+                      ['carriersOnly', 'Carriers only'],
+                      [
+                        'householdGoodsAuthority',
+                        `Has household-goods authority · SAFER ${HHG_AUTHORITY_SAFER_RETRIEVED_AT}`,
+                      ],
+                      ['hasReviews', 'Has reviews'],
+                    ] as const
+                  ).map(([key, label]) => (
+                    <button
+                      key={key}
+                      type="button"
+                      data-filter={key}
+                      aria-pressed={Boolean(shortlistFilters[key])}
+                      className={cn(
+                        'rounded-full border px-3 py-1 text-xs',
+                        shortlistFilters[key] ? 'border-violet-500 bg-violet-50' : 'border-border text-muted-foreground'
+                      )}
+                      onClick={() =>
+                        setShortlistFilters((prev) => ({ ...prev, [key]: !prev[key] }))
+                      }
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
               </fieldset>
             ) : null}
 
@@ -1377,21 +1441,36 @@ export function MyMovePlanWizard({
             ) : (
               <div className="max-h-[28rem] space-y-4 overflow-y-auto pr-0.5 sm:max-h-none">
                 {(
-                  [
-                    {
-                      tier: 'local' as const,
-                      label: `Local · ${route?.localAreaLabel || fromPlace?.label || 'your area'}`,
-                    },
-                    {
-                      tier: 'state' as const,
-                      label: `Statewide · ${fromPlace?.stateCode || 'your state'}`,
-                    },
-                    { tier: 'national' as const, label: 'National carriers' },
-                  ] as const
+                  shortlistNameOrder
+                    ? ([{ tier: 'all' as const, label: 'Name A–Z', note: 'Order is not a ranking.' }] as const)
+                    : ([
+                        {
+                          tier: 'local' as const,
+                          label: `Local · ${route?.localAreaLabel || fromPlace?.label || 'your area'}`,
+                          note: 'Same city or county as the pickup, then sorted by distance and name. Not a ranking.',
+                        },
+                        {
+                          tier: 'state' as const,
+                          label: `Statewide · ${fromPlace?.stateCode || 'your state'}`,
+                          note: 'Other pickup-state movers, sorted by distance, then name. Not a ranking.',
+                        },
+                        {
+                          tier: 'national' as const,
+                          label: 'National carriers',
+                          note: 'Reviewed van lines outside the pickup state, listed by name. Not a ranking.',
+                        },
+                        {
+                          tier: 'outside' as const,
+                          label: `Other companies outside ${route?.from?.stateName || 'the pickup state'}`,
+                          note: 'Other companies outside the pickup state, sorted by distance, then name. Not a ranking.',
+                        },
+                      ] as const)
                 ).map((group) => {
-                  const groupMovers = listedMovers
-                    .filter((m) => (m.coverageTier ?? 'national') === group.tier)
-                    .slice(0, 10);
+                  const groupMovers = (
+                    group.tier === 'all'
+                      ? orderedMovers
+                      : orderedMovers.filter((m) => (m.coverageTier ?? 'national') === group.tier)
+                  ).slice(0, showAllCompanies ? 80 : group.tier === 'all' ? 40 : 10);
                   if (!groupMovers.length) return null;
                   return (
                     <div key={group.tier}>
@@ -1401,6 +1480,9 @@ export function MyMovePlanWizard({
                         </span>
                         <span className="h-px flex-1 bg-border" aria-hidden />
                       </div>
+                      {group.note ? (
+                        <p className="mb-2 text-xs text-muted-foreground">{group.note}</p>
+                      ) : null}
                       <div className="grid gap-2 sm:grid-cols-2">
                         {groupMovers.map((m) => {
                           const selected = shortlist.some((s) => s.slug === m.slug);
@@ -1428,7 +1510,7 @@ export function MyMovePlanWizard({
                                     variant="outline"
                                     className="mt-1 border-violet-200 bg-background px-1.5 py-0 text-[10px] font-medium capitalize text-violet-800"
                                   >
-                                    {group.tier}
+                                    {group.tier === 'all' ? 'On file' : group.tier}
                                   </Badge>
                                 </div>
                                 <span
@@ -1449,13 +1531,15 @@ export function MyMovePlanWizard({
                                     {' · '}
                                     {formatPickupMiles(m.pickupMiles)}
                                   </span>
-                                ) : null}
+                                ) : (
+                                  <span data-miles-not-shown>{' · Miles not shown'}</span>
+                                )}
                               </div>
                               {hasDisplayableStarRating(m) ? (
                                 <div className="mt-2 flex items-center gap-2">
                                   <StarRating rating={m.overallRating} size="sm" />
                                   <span className="text-xs text-muted-foreground">
-                                    <EditorialReviewVolume count={m.reviewCount} />
+                                    {formatSourcedRating(m)}
                                   </span>
                                 </div>
                               ) : (
@@ -1463,7 +1547,7 @@ export function MyMovePlanWizard({
                                   className="mt-2 text-xs text-muted-foreground"
                                   data-no-reviews
                                 >
-                                  No reviews on file
+                                  {shortlistRatingLabel(m)}
                                 </div>
                               )}
 
@@ -1753,12 +1837,12 @@ export function MyMovePlanWizard({
                   <div className="mt-2 flex items-center gap-2">
                     <StarRating rating={m.overallRating} size="sm" />
                     <span className="text-xs text-muted-foreground">
-                      <EditorialReviewVolume count={m.reviewCount} />
+                      {formatSourcedRating(m)}
                     </span>
                   </div>
                 ) : (
                   <div className="mt-2 text-xs text-muted-foreground" data-no-reviews>
-                    No reviews on file
+                    {shortlistRatingLabel(m)}
                   </div>
                 )}
               </Link>

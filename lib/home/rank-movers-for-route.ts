@@ -6,20 +6,24 @@ import { reviewedSaferSnapshots } from '@/lib/fmcsa/reviewed-safer-snapshots';
 import { countyCentroid } from '@/lib/geo/county-centroids';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import { getUsPlaceIndex, normalizePlaceQuery } from '@/lib/geo/us-place-index';
+import { localStates } from '@/lib/local-movers/states';
 import type { LocalCounty } from '@/lib/local-movers/types';
 import {
   ALL_US_STATE_SLUGS,
   CONTINENTAL_US_STATE_SLUGS,
   REGION_STATE_SLUGS,
 } from '@/lib/map/coverage-regions';
+import { getComplaintEvidence } from '@/lib/trust/profile-metrics';
+import { isReviewedNationalVanLine } from '@/lib/home/national-van-lines';
 import type { Company } from '@/types';
 
-export type MoverCoverageTier = 'local' | 'state' | 'national';
+export type MoverCoverageTier = 'local' | 'state' | 'national' | 'outside';
 
 const TIER_ORDER: Record<MoverCoverageTier, number> = {
   local: 0,
   state: 1,
   national: 2,
+  outside: 3,
 };
 
 const NATIONAL_COVERAGE = new Set([
@@ -48,8 +52,12 @@ function hqInState(hq: string, place: UsZipPlace): boolean {
 }
 
 /**
- * Classify a directory company relative to the pickup place/county.
- * Local = same county (or city seat in that county); state = same state; else national.
+ * Local = headquarters city, or the city's own county, in the pickup state.
+ * A county name inside another city ("Orange" inside "Orange Park") is not a match.
+ * Statewide = every other pickup-state company, including in-state van lines.
+ * National = the reviewed nationwide van-line list only, and only when the
+ * headquarters is outside the pickup state. Every other out-of-state company
+ * is "outside" and is sorted by miles, not treated as a national network.
  */
 export function classifyMoverCoverage(
   company: Company,
@@ -57,32 +65,36 @@ export function classifyMoverCoverage(
   county: LocalCounty | null,
   localSlugs?: ReadonlySet<string>
 ): MoverCoverageTier {
-  if (localSlugs?.has(company.slug)) return 'local';
-
   const hq = company.headquarters || '';
-  const hqNorm = normalize(hq);
-  const city = normalize(place.city);
+  const parsed = resolveHeadquarters(company, place);
+  const inState = parsed
+    ? parsed.stateCode === place.stateCode.toUpperCase()
+    : hqInState(hq, place);
+  const hqCounty =
+    parsed && inState ? countyForCity(parsed.city, parsed.stateCode) : null;
+  const sameCity = Boolean(
+    parsed &&
+      place.city?.trim() &&
+      parsed.stateCode === place.stateCode.toUpperCase() &&
+      normalize(parsed.city) === normalize(place.city)
+  );
+  const sameCounty = Boolean(
+    county &&
+      hqCounty &&
+      normalize(hqCounty) === normalize(county.name.replace(/ county$/i, ''))
+  );
 
-  // County and seat names repeat across states (Essex is NJ, MA, and VT).
-  // A local match has to be in the pickup state.
-  if (county && hqInState(hq, place)) {
-    const countyBase = normalize(county.name.replace(/ county$/i, ''));
-    const seat = county.seat ? normalize(county.seat) : '';
-    if (countyBase && hqNorm.includes(countyBase)) return 'local';
-    if (seat && hqNorm.includes(seat)) return 'local';
-  }
-
-  // City in HQ + same state → treat as local to the metro/county market
-  if (city && hqNorm.includes(city) && hqInState(hq, place)) {
+  if (localSlugs?.has(company.slug) && (!hqCounty || !county || sameCounty || sameCity)) {
     return 'local';
   }
 
-  if (hqInState(hq, place)) return 'state';
+  if (inState) {
+    if (sameCity || sameCounty) return 'local';
+    return 'state';
+  }
 
-  const coverage = String(company.coverage || '');
-  if (NATIONAL_COVERAGE.has(coverage)) return 'national';
-
-  return 'national';
+  if (isReviewedNationalVanLine(company)) return 'national';
+  return 'outside';
 }
 
 export type RankedCompany = Company & {
@@ -107,9 +119,9 @@ export function isNationalCarrier(company: Company): boolean {
 }
 
 const MOVER_WORDS =
-  /\b(movers?|moving|van\s+lines|relocation|relocators?|hauling|household\s+goods|storage)\b/i;
+  /\b(movers?|moving|van\s+lines|relocation|relocators?|hauling|household\s+goods)\b/i;
 const NOT_HOUSEHOLD_GOODS =
-  /\b(caf[eé]s?|coffee\s+shop|coffeehouse|restaurants?|baker(?:y|ies)|bistros?|pizzerias?|pizza|salons?|boutiques?|galleries|gallery|fine\s+arts|furniture|dentists?|dental|realty|real\s+estate|law\s+firm|attorneys?)\b/i;
+  /\b(caf[eé]s?|coffee\s+shop|coffeehouse|restaurants?|baker(?:y|ies)|bistros?|pizzerias?|pizza|salons?|boutiques?|galleries|gallery|fine\s+arts|furniture|dentists?|dental|realty|real\s+estate|law\s+firm|attorneys?|self[-\s]?storage|mini[-\s]?storage|investments?)\b/i;
 
 function companySignals(company: Company): string {
   return [company.name, ...(company.services ?? []), ...(company.specialties ?? [])].join(' ');
@@ -136,10 +148,9 @@ export function isHouseholdGoodsShortlistEntity(company: Company): boolean {
  * The fact that puts a company on a shortlist as a household-goods mover.
  * fmcsa_cargo: the FMCSA cargo-carried list names Household Goods.
  * reviewed_safer: a reviewed SAFER snapshot shows household-goods carrier authority.
- * active_operating_authority: TEMPORARY fallback while live fmcsa_raw cargo-carried
- *   is unpopulated. No cargo list on file, interstate authority on file, and the
- *   USDOT is not inactive, out of service, or authority-off. Remove once the SAFER
- *   HHG backfill lands, to tighten to strict SAFER/cargo HHG only.
+ * active_operating_authority: active interstate authority is on file, but household-goods
+ *   authority is not. The interstate default can still list a Carrier or
+ *   Carrier/Broker with that flag. It is not household-goods authority.
  * state_listed_local: an in-state (intrastate) mover record. Same-state routes only.
  * county_assignment: listed for the pickup county. Same-state routes only.
  */
@@ -177,7 +188,30 @@ function isStateListedLocalMover(company: Company): boolean {
   return (company.services ?? []).some((service) => /^local\s*mover$/i.test(String(service).trim()));
 }
 
-/** Out of service or inactive USDOT never lists, whatever else is on file. */
+/** Carrier or carrier/broker. Broker-only records are not the interstate default. */
+function isCarrierOrCarrierBroker(company: Company): boolean {
+  const entity = String(company.entityType || '').trim();
+  if (/carrier\s*\/\s*broker/i.test(entity) || /^carrier$/i.test(entity)) return true;
+  const services = (company.services ?? []).map((service) => String(service).trim());
+  if (services.some((service) => /carrier\s*\/\s*broker/i.test(service))) return true;
+  if (services.some((service) => /^carrier$/i.test(service))) return true;
+  return false;
+}
+
+/**
+ * Interstate default, and the same-state add-on: active USDOT, the stored
+ * operating-authority flag, and entity type Carrier or Carrier/Broker.
+ * A cargo list that names something other than household goods stays off.
+ * This is not a ranking and not household-goods authority.
+ */
+export function isDefaultActiveAuthorityCarrier(company: Company): boolean {
+  if (company.authorityActive !== true) return false;
+  if (!normalizeUsdot(company.usdotNumber)) return false;
+  if (isOutOfServiceOrInactive(company)) return false;
+  if (!isHouseholdGoodsShortlistEntity(company)) return false;
+  if (company.householdGoodsCargoListed === false) return false;
+  return isCarrierOrCarrierBroker(company);
+}
 export function isOutOfServiceOrInactive(company: Company): boolean {
   if (company.outOfService === true) return true;
   return company.usdotStatus === 'OUT OF SERVICE' || company.usdotStatus === 'INACTIVE';
@@ -229,10 +263,80 @@ function normalizeCity(value: string): string {
     .trim();
 }
 
+const STATE_CODE_BY_NAME = new Map(
+  localStates.map((state) => [state.name.toLowerCase(), state.code])
+);
+const STATE_CODES = new Set(localStates.map((state) => state.code));
+const STATE_NAMES_LONGEST_FIRST = [...localStates]
+  .map((state) => state.name)
+  .sort((left, right) => right.length - left.length);
+
+/** A written state abbreviation or full state name. Unknown tokens are not a state. */
+function stateCodeFromSegment(segment: string): string | null {
+  const withoutCountry = segment
+    .trim()
+    .replace(/\s*,?\s*(usa|u\.s\.a\.|united states)$/i, '')
+    .trim();
+  const token = withoutCountry.replace(/\./g, '').replace(/\s+/g, ' ').trim();
+  if (!token) return null;
+  if (/^[A-Za-z]{2}$/.test(token)) {
+    const code = token.toUpperCase();
+    return STATE_CODES.has(code) ? code : null;
+  }
+  return STATE_CODE_BY_NAME.get(token.toLowerCase()) ?? null;
+}
+
+function parseTrailingState(text: string): { city: string; stateCode: string } | null {
+  const lower = text.toLowerCase();
+  for (const name of STATE_NAMES_LONGEST_FIRST) {
+    const needle = name.toLowerCase();
+    if (!lower.endsWith(needle)) continue;
+    const city = text.slice(0, text.length - name.length).replace(/[,\s]+$/, '').trim();
+    const code = STATE_CODE_BY_NAME.get(needle);
+    if (city && code) return { city, stateCode: code };
+  }
+  const codeMatch = text.match(/^(.*?)[,\s]+([A-Za-z]{2})\.?$/);
+  if (!codeMatch) return null;
+  const code = stateCodeFromSegment(codeMatch[2] ?? '');
+  const city = (codeMatch[1] ?? '').replace(/[,\s]+$/, '').trim();
+  if (!code || !city) return null;
+  return { city, stateCode: code };
+}
+
+/**
+ * Written city and state. Full state names and abbreviations both count.
+ * A missing or unknown state is not filled in from the pickup or from a
+ * city name that exists in more than one state.
+ */
 function parseHeadquarters(headquarters: string): { city: string; stateCode: string } | null {
-  const match = headquarters.trim().match(/^(.+?),\s*([A-Za-z]{2})(?:\s+\d{5}(?:-\d{4})?)?$/);
-  if (!match) return null;
-  return { city: match[1].trim(), stateCode: match[2].toUpperCase() };
+  let text = headquarters.trim().replace(/\s+/g, ' ');
+  if (!text) return null;
+  text = text.replace(/,?\s+\d{5}(?:-\d{4})?\s*$/, '').trim().replace(/[,\s]+$/, '');
+  if (!text) return null;
+  const parts = text.split(',').map((part) => part.trim()).filter(Boolean);
+  if (parts.length >= 2) {
+    for (let index = parts.length - 1; index >= 1; index -= 1) {
+      const code = stateCodeFromSegment(parts[index] ?? '');
+      if (!code) continue;
+      const city = (parts[index - 1] ?? '').trim();
+      if (!city || stateCodeFromSegment(city)) continue;
+      return { city, stateCode: code };
+    }
+  }
+  return parseTrailingState(text);
+}
+
+/**
+ * City and state for distance and section placement.
+ * The written state wins in every address format. The pickup state is not
+ * used when the headquarters leaves the state out.
+ */
+export function resolveHeadquarters(
+  company: Company,
+  place: UsZipPlace
+): { city: string; stateCode: string } | null {
+  void place;
+  return parseHeadquarters(company.headquarters || '');
 }
 
 let cityPoints: Map<string, { lat: number; lng: number }> | null = null;
@@ -275,17 +379,20 @@ export type PickupDistance = { miles: number; basis: PickupDistanceBasis };
 
 /** Distance from the pickup point to the headquarters, with its basis. Null when unknown. */
 export function pickupDistance(company: Company, place: UsZipPlace): PickupDistance | null {
-  if (!Number.isFinite(place.lat) || !Number.isFinite(place.lng) || !place.city?.trim()) return null;
-  const parsed = parseHeadquarters(company.headquarters || '');
+  if (!Number.isFinite(place.lat) || !Number.isFinite(place.lng)) return null;
+  const parsed = resolveHeadquarters(company, place);
   if (!parsed) return null;
   if (
+    place.city?.trim() &&
     normalizeCity(parsed.city) === normalizeCity(place.city) &&
     parsed.stateCode === place.stateCode.toUpperCase()
   ) {
     return { miles: 0, basis: 'city' };
   }
   const market = marketPoint(parsed.city, parsed.stateCode);
-  if (market) return { miles: haversineMiles(place, market), basis: 'city' };
+  if (market) {
+    return { miles: haversineMiles(place, market), basis: place.city?.trim() ? 'city' : 'county' };
+  }
   const county = countyForCity(parsed.city, parsed.stateCode);
   const centroid = county ? countyCentroid(parsed.stateCode, county) : null;
   if (centroid) return { miles: haversineMiles(place, centroid), basis: 'county' };
@@ -308,8 +415,11 @@ export function servesPickupShortlist(
   place: UsZipPlace,
   interstate: boolean
 ): boolean {
-  const inPickup = hqInState(company.headquarters || '', place);
-  const national = isNationalCarrier(company);
+  const resolved = resolveHeadquarters(company, place);
+  const inPickup = resolved
+    ? resolved.stateCode === place.stateCode.toUpperCase()
+    : hqInState(company.headquarters || '', place);
+  const national = isNationalCarrier(company) || isReviewedNationalVanLine(company);
   if (!inPickup && !national) return false;
   if (!interstate) return true;
   return hasInterstateAuthority(company);
@@ -321,8 +431,7 @@ export function servesPickupShortlist(
  * ZIP and city routes: local, then statewide, then national, and closest to
  * the pickup point first inside each group. Movers whose headquarters has no
  * known point follow the ones that do, in name order.
- * State-only routes (no pickup coordinates): pickup-state movers, then
- * national carriers, by name inside each group.
+ * State-only routes use the state center the same way. Name A–Z is opt-in.
  * Ties and unknowns always fall back to name, then id, so the order is stable.
  * Returns up to `limit` unique household-goods movers.
  */
@@ -336,54 +445,126 @@ export function rankMoversForPickup(
     localSlugs?: ReadonlySet<string>;
     /** Origin state differs from destination state. */
     interstate?: boolean;
-    /** proximity for ZIP/city. name for a state-only pickup. */
+    /** proximity when the pickup has coordinates. name for an explicit A–Z list. */
     order?: 'proximity' | 'name';
+    /** Include companies that are on file but are not confirmed household-goods movers. */
+    includeUnconfirmed?: boolean;
+    perTierLimit?: number;
   }
 ): RankedCompany[] {
-  const limit = options?.limit ?? 10;
+  return collectShortlist(companies, place, county, options).confirmed;
+}
+
+export type ShortlistPools = {
+  confirmed: RankedCompany[];
+  /** On file for this pickup, not a confirmed household-goods mover. */
+  hidden: RankedCompany[];
+};
+
+/**
+ * Confirmed household-goods movers, plus everyone else on file for this pickup.
+ * Hidden companies are not a ranking. They stay behind "Show all companies on file".
+ */
+export function collectShortlist(
+  companies: Company[],
+  place: UsZipPlace,
+  county: LocalCounty | null,
+  options?: {
+    limit?: number;
+    localSlugs?: ReadonlySet<string>;
+    interstate?: boolean;
+    order?: 'proximity' | 'name';
+    includeUnconfirmed?: boolean;
+    /** Keep this many movers in each coverage tier instead of one global limit. */
+    perTierLimit?: number;
+  }
+): ShortlistPools {
   const localSlugs = options?.localSlugs;
   const interstate = options?.interstate === true;
   const hasPickupPoint =
-    Boolean(place.city?.trim()) && Number.isFinite(place.lat) && Number.isFinite(place.lng);
+    Boolean(place.city?.trim() || place.stateCode?.trim()) &&
+    Number.isFinite(place.lat) &&
+    Number.isFinite(place.lng);
   const byProximity = hasPickupPoint && options?.order !== 'name';
 
-  const ranked: RankedCompany[] = [];
+  const confirmed: RankedCompany[] = [];
+  const hidden: RankedCompany[] = [];
   for (const c of companies) {
     if (!servesPickupShortlist(c, place, interstate)) continue;
+    if (isOutOfServiceOrInactive(c)) continue;
     const evidence = householdGoodsEvidence(c, { interstate, localSlugs });
-    if (!evidence) continue;
+    const proven =
+      evidence === 'fmcsa_cargo' ||
+      evidence === 'reviewed_safer' ||
+      evidence === 'state_listed_local' ||
+      evidence === 'county_assignment';
+    const confirmedMover = proven || isDefaultActiveAuthorityCarrier(c);
     const distance = hasPickupPoint ? pickupDistance(c, place) : null;
-    ranked.push({
+    const row: RankedCompany = {
       ...c,
       coverageTier: classifyMoverCoverage(c, place, county, localSlugs),
-      householdGoodsEvidence: evidence,
+      householdGoodsEvidence: evidence ?? 'active_operating_authority',
       pickupMiles: distance?.miles ?? null,
       pickupDistanceBasis: distance?.basis ?? null,
+    };
+    if (confirmedMover) confirmed.push(row);
+    else hidden.push(row);
+  }
+
+  const sortRows = (rows: RankedCompany[]) => {
+    rows.sort((a, b) => {
+      const tierDiff = TIER_ORDER[a.coverageTier] - TIER_ORDER[b.coverageTier];
+      if (tierDiff !== 0) return tierDiff;
+      // National van lines are a list, not a nearest-first ranking.
+      if (a.coverageTier === 'national') {
+        return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
+      }
+      if (byProximity) {
+        const left = a.pickupMiles;
+        const right = b.pickupMiles;
+        if (left != null && right != null && Math.abs(left - right) > 0.05) return left - right;
+        if (left != null && right == null) return -1;
+        if (left == null && right != null) return 1;
+      }
+      return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
     });
-  }
+  };
+  sortRows(confirmed);
+  sortRows(hidden);
 
-  ranked.sort((a, b) => {
-    const tierDiff = TIER_ORDER[a.coverageTier] - TIER_ORDER[b.coverageTier];
-    if (tierDiff !== 0) return tierDiff;
-    if (byProximity) {
-      const left = a.pickupMiles;
-      const right = b.pickupMiles;
-      if (left != null && right != null && Math.abs(left - right) > 0.05) return left - right;
-      if (left != null && right == null) return -1;
-      if (left == null && right != null) return 1;
+  const unique = (rows: RankedCompany[], limit: number) => {
+    const seen = new Set<string>();
+    const out: RankedCompany[] = [];
+    for (const c of rows) {
+      if (seen.has(c.slug)) continue;
+      seen.add(c.slug);
+      out.push(c);
+      if (out.length >= limit) break;
     }
-    return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
-  });
+    return out;
+  };
 
-  const seen = new Set<string>();
-  const out: RankedCompany[] = [];
-  for (const c of ranked) {
-    if (seen.has(c.slug)) continue;
-    seen.add(c.slug);
-    out.push(c);
-    if (out.length >= limit) break;
-  }
-  return out;
+  const listed = options?.includeUnconfirmed ? [...confirmed, ...hidden] : confirmed;
+  if (options?.includeUnconfirmed) sortRows(listed);
+  const perTier = options?.perTierLimit;
+  const takeConfirmed = () => {
+    if (!perTier || perTier <= 0) return unique(listed, options?.limit ?? 10);
+    const counts: Record<MoverCoverageTier, number> = { local: 0, state: 0, national: 0, outside: 0 };
+    const seen = new Set<string>();
+    const out: RankedCompany[] = [];
+    for (const row of listed) {
+      if (seen.has(row.slug)) continue;
+      if (counts[row.coverageTier] >= perTier) continue;
+      seen.add(row.slug);
+      counts[row.coverageTier] += 1;
+      out.push(row);
+    }
+    return out;
+  };
+  return {
+    confirmed: takeConfirmed(),
+    hidden: unique(hidden, Number.POSITIVE_INFINITY),
+  };
 }
 
 /**
@@ -424,11 +605,16 @@ export function yearsOnFile(company: Company, currentYear: number): number | nul
   return null;
 }
 
-/** FMCSA complaint count on file. Null when FMCSA data was never checked for this record. */
+/**
+ * Verified FMCSA complaints-API count confirmed by the latest lookup.
+ * Null when the count is missing, unverified, or the latest check failed.
+ * A failed check keeps the previous count for display and stays out of the
+ * "No complaints" filter until a later lookup confirms zero.
+ */
 export function fmcsaComplaintsOnFile(company: Company): number | null {
-  if (!company.fmcsaLastChecked) return null;
-  const count = Number(company.fmcsaComplaints);
-  return Number.isFinite(count) && count >= 0 ? count : null;
+  const evidence = getComplaintEvidence(company);
+  if (evidence.status !== 'recorded' || evidence.latestCheckFailed) return null;
+  return evidence.complaints;
 }
 
 export function tierLabel(
@@ -445,5 +631,7 @@ export function tierLabel(
       return `Statewide · ${place.stateName}`;
     case 'national':
       return 'National carriers';
+    case 'outside':
+      return `Other companies outside ${place.stateName}`;
   }
 }

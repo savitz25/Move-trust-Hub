@@ -21,6 +21,10 @@ import { mergeEnrichmentOntoProfile } from '@/lib/directory/merge-directory';
 import { applyAutoTransportGoogleEnrichment } from '@/lib/auto-transport/apply-google-enrichment';
 import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
+import { displayUsdotNumber } from '@/lib/trust/license-verification';
+import { applyShopperBrand } from '@/lib/companies/shopper-brand';
+import { omitUnsourcedSeedFields } from '@/lib/companies/omit-unsourced-seed';
+import { normalizeCompanyUsdot } from '@/lib/utils/company-slug';
 import type { Company, Review } from '@/types';
 
 /** Server Component / Route Handler entry point — React cache() dedupes per request. */
@@ -32,7 +36,21 @@ export { getIndexableCompanySitemapEntries };
  * live Google Places / BBB from Supabase on googleData + publicScrapeData.
  * Falls back to committed auto-transport Places JSON when DB has no displayable snapshot.
  */
-/** Pin route/DB identity so seed/catalog never wipe slug (alias redirect safety). */
+/** Seed copy has no source. A live row keeps its own text and leaves the rest blank. */
+function withoutSeedMarketing(company: Company, live: Company): Company {
+  return {
+    ...company,
+    description: (live.description || '').trim(),
+    shortDescription: (live.shortDescription || '').trim(),
+    avgPricePerMove: live.avgPricePerMove || 0,
+    priceRange: live.priceRange || '',
+    yearsInBusiness: live.yearsInBusiness || 0,
+    foundedYear: live.foundedYear || 0,
+    reputationScore: 0,
+    specialties: live.specialties ?? [],
+    fmcsaLegalName: live.fmcsaLegalName || company.fmcsaLegalName,
+  };
+}
 function pinCompanyIdentity(company: Company, requestedSlug: string, db?: Company): Company {
   const requested = (requestedSlug || '').trim();
   const preferredSlug =
@@ -43,9 +61,36 @@ function pinCompanyIdentity(company: Company, requestedSlug: string, db?: Compan
     ...company,
     id: (db?.id || company.id || preferredSlug).trim(),
     slug: preferredSlug,
-    usdotNumber: (db?.usdotNumber || company.usdotNumber || '').trim(),
+    usdotNumber:
+      displayUsdotNumber(db?.usdotNumber || company.usdotNumber) ||
+      (db?.usdotNumber || company.usdotNumber || '').trim(),
     mcNumber: (db?.mcNumber || company.mcNumber || '').trim(),
   };
+}
+
+async function attachStoredCensus(company: Company, requestedSlug: string): Promise<Company> {
+  if (company.fmcsaRaw) return company;
+  const dot = normalizeCompanyUsdot(company.usdotNumber);
+  if (!dot) return company;
+  const fromDb = await getCompanyBySlugOrUsdotFromDb(dot);
+  if (!fromDb || (!fromDb.fmcsaRaw && fromDb.powerUnits == null)) return company;
+  const merged = mergeEnrichmentOntoProfile(company, fromDb);
+  const pinned = pinCompanyIdentity(
+    {
+      ...merged,
+      fmcsaRaw: fromDb.fmcsaRaw ?? merged.fmcsaRaw ?? null,
+      fmcsaComplaints: fromDb.fmcsaComplaintsRecorded === true ? fromDb.fmcsaComplaints : 0,
+      fmcsaComplaintsRecorded: fromDb.fmcsaComplaintsRecorded === true,
+      powerUnits: fromDb.powerUnits ?? merged.powerUnits ?? null,
+      fmcsaLastChecked: fromDb.fmcsaLastChecked ?? merged.fmcsaLastChecked ?? null,
+      authorityActive: fromDb.authorityActive ?? merged.authorityActive,
+      entityType: fromDb.entityType ?? merged.entityType,
+      usdotNumber: fromDb.usdotNumber || merged.usdotNumber,
+    },
+    requestedSlug,
+    fromDb
+  );
+  return withoutSeedMarketing(pinned, fromDb);
 }
 
 function mergeDbWithSeedCatalog(db: Company, slug: string): Company {
@@ -59,7 +104,8 @@ function mergeDbWithSeedCatalog(db: Company, slug: string): Company {
     );
   }
   // Seed is the editorial base (industry ratings, long description); DB carries Places/BBB.
-  const merged = mergeEnrichmentOntoProfile(seed, db);
+  // Editorial numbers and copy with no source do not survive onto the live row.
+  const merged = withoutSeedMarketing(mergeEnrichmentOntoProfile(seed, db), db);
   return finalizeCompanyEnrichmentForDisplay(
     applyAutoTransportGoogleEnrichment(pinCompanyIdentity(merged, slug, db))
   );
@@ -81,20 +127,24 @@ export const getCompanyBySlugAsync = cache(async function getCompanyBySlugAsync(
   if (fromDb) {
     const merged = mergeDbWithSeedCatalog(fromDb, requested);
     // Phase 2: if USDOT maps to a stronger canonical slug, prefer that identity for redirects.
-    return preferCanonicalSlugIdentity(merged, requested);
+    return preferCanonicalSlugIdentity(await attachStoredCensus(merged, requested), requested);
   }
 
   const companies = await getUnifiedDirectoryCompanies();
   const resolved = await resolveCompanyBySlug(requested, companies);
   if (!resolved) return undefined;
-  return finalizeCompanyEnrichmentForDisplay(
-    preferCanonicalSlugIdentity(pinCompanyIdentity(resolved, requested), requested)
+  return preferCanonicalSlugIdentity(
+    await attachStoredCensus(
+      finalizeCompanyEnrichmentForDisplay(pinCompanyIdentity(resolved, requested)),
+      requested
+    ),
+    requested
   );
 });
 
 /** Identity pin after DB/seed merge — keep resolved slug for alias redirects. */
 function preferCanonicalSlugIdentity(company: Company, _requestedSlug: string): Company {
-  return company;
+  return omitUnsourcedSeedFields(applyShopperBrand(company));
 }
 
 export const getReviews = cache(async (companyId: string, limit = 12): Promise<Review[]> => {

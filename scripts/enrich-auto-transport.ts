@@ -977,7 +977,7 @@ async function main() {
         if (!(Number(db?.overall_rating) > 0) && seed.overallRating > 0) {
           patch.overall_rating = seed.overallRating;
         }
-        if (!(Number(db?.review_count) > 0) && seed.reviewCount > 0) {
+        if (!(Number(db?.review_count) > 0) && (seed.reviewCount ?? 0) > 0) {
           patch.review_count = seed.reviewCount;
         }
 

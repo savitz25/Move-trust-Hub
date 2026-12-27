@@ -39,6 +39,7 @@ function companyToPreview(company: Company): FmcsaPreview {
     mcNumber: evidence.mcDigits ? normalizeMc(evidence.mcDigits) || undefined : undefined,
     entityType: evidence.entityType ?? undefined,
     authorityStatus: evidence.operatingAuthorityText ?? evidence.authorityStatusText,
+    storedAuthorityAsOf: company.fmcsaLastChecked ?? undefined,
     powerUnits: evidence.powerUnits ?? undefined,
     outOfService: company.outOfService ? 'Yes' : undefined,
     source: 'directory',

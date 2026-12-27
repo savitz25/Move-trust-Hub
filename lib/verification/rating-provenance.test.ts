@@ -736,7 +736,7 @@ describe('identity boundaries', () => {
       editorialReviewCount: revived.reviewCount,
       editorialRating: revived.overallRating,
     });
-    assert.equal(meta.headline, 'Not reported');
+    assert.equal(meta.headline, 'No reviews yet');
     assert.equal(`${meta.headline} ${meta.detail}`.includes('4.9'), false);
     assert.equal(`${meta.headline} ${meta.detail}`.includes('verified Google'), false);
   });

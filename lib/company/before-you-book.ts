@@ -1,5 +1,5 @@
 import type { Company } from '@/types';
-import { getComplaintEvidence } from '@/lib/trust/profile-metrics';
+import { formatComplaintEvidenceLabel, getComplaintEvidence } from '@/lib/trust/profile-metrics';
 import { assessLicense, buildFmcsaSaferUrl, normalizeUsdot } from '@/lib/trust/license-verification';
 import { buildVerifyDotHref } from '@/lib/directory/verify-dot-link';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
@@ -99,20 +99,25 @@ function insuranceRow(company: Company): BeforeYouBookRow {
   };
 }
 
+function fleetSentence(powerUnits: number | null): string {
+  if (typeof powerUnits !== 'number' || powerUnits <= 0) return '';
+  return ` Fleet size on the stored census: ${powerUnits.toLocaleString()} power units. Not a rate.`;
+}
+
 function complaintsRow(company: Company): BeforeYouBookRow {
   const evidence = getComplaintEvidence(company);
   const regulatory = resolveRegulatoryEvidenceFromCompany(company);
   const href = officialRecordUrl(company);
-  const fleet =
-    typeof regulatory.powerUnits === 'number' && regulatory.powerUnits > 0
-      ? ` Fleet size on the stored census: ${regulatory.powerUnits.toLocaleString()} power units. Not a rate.`
-      : ' Fleet size is not on this record.';
-  if (evidence.status === 'no_record') {
+  const fleet = fleetSentence(regulatory.powerUnits);
+  if (evidence.status === 'no_record' || evidence.status === 'not_available') {
     return {
       id: 'complaints',
       label: 'Complaints (24-month or available period)',
-      value: 'Unknown',
-      detail: 'No FMCSA complaint count is stored for an available period. Unknown is not zero.',
+      value: evidence.status === 'not_available' ? 'Not available' : 'Unknown',
+      detail:
+        evidence.status === 'not_available'
+          ? `A verified FMCSA complaint count is not available. Not available is not zero.${fleet}`
+          : 'No FMCSA complaint count is stored for an available period. Unknown is not zero.',
       href,
       hrefLabel: href ? 'Official record' : null,
     };
@@ -121,7 +126,7 @@ function complaintsRow(company: Company): BeforeYouBookRow {
     id: 'complaints',
     label: 'Complaints (24-month or available period)',
     value: String(evidence.complaints),
-    detail: `Available period: ${regulatory.complaintPeriodLabel}.${fleet}`,
+    detail: `${formatComplaintEvidenceLabel(evidence)} Available period: ${regulatory.complaintPeriodLabel}.${fleet || ' Fleet size is not on this record.'}`,
     href,
     hrefLabel: href ? 'Official record' : null,
   };
@@ -130,15 +135,19 @@ function complaintsRow(company: Company): BeforeYouBookRow {
 function freshnessRow(company: Company): BeforeYouBookRow {
   const evidence = resolveRegulatoryEvidenceFromCompany(company);
   const refresh = evidence.evidenceAsOfLabel;
+  const censusGap =
+    Boolean(normalizeUsdot(company.usdotNumber)) && evidence.censusOnFile === false
+      ? ' Not in the stored record — check the official record.'
+      : '';
   return {
     id: 'freshness',
     label: 'Data freshness',
     value: refresh ?? 'Refresh date unavailable',
     detail: refresh
       ? evidence.citeSnapshot
-        ? `SAFER snapshot as of ${refresh}. This is an evidence date, not a quality finding.`
-        : 'This is the latest FMCSA refresh observed by Move Trust Hub. It is not a quality finding.'
-      : 'No FMCSA refresh date is stored on this profile.',
+        ? `SAFER snapshot as of ${refresh}. This is an evidence date, not a quality finding.${censusGap}`
+        : `This is the latest FMCSA refresh observed by Move Trust Hub. It is not a quality finding.${censusGap}`
+      : `No FMCSA refresh date is stored on this profile.${censusGap}`,
     href: null,
     hrefLabel: null,
   };

@@ -3,6 +3,7 @@ import {
   normalizePlaceQuery,
   type IndexedPlace,
 } from '@/lib/geo/us-place-index';
+import { normalizeRecordedCity } from '@/lib/geo/place-spelling';
 import type { PlaceSearchHit } from '@/lib/geo/us-place-types';
 import { localStates } from '@/lib/local-movers/states';
 
@@ -75,7 +76,9 @@ function resolveStateToken(token: string): string | null {
 
 function scoreMatch(cityNorm: string, query: string): number {
   if (!query) return 0;
-  if (cityNorm === query) return 100;
+  const foldedCity = normalizeRecordedCity(cityNorm);
+  const foldedQuery = normalizeRecordedCity(query);
+  if (cityNorm === query || (foldedCity && foldedCity === foldedQuery)) return 100;
   if (cityNorm.startsWith(query)) return 85;
   if (cityNorm.includes(` ${query}`) || cityNorm.includes(query)) return 70;
 

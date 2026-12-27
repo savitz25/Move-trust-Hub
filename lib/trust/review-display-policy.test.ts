@@ -46,6 +46,6 @@ test('companyProfileReviewMeta: zero on-site reviews still produces honest, non-
     editorialReviewCount: 0,
     editorialRating: 0,
   });
-  assert.equal(meta.headline, 'Not reported');
+  assert.equal(meta.headline, 'No reviews yet');
   assert.ok(meta.detail.length > 0);
 });

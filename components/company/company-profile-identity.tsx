@@ -6,6 +6,8 @@ import { companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
+import { displayUsdotNumber } from '@/lib/trust/license-verification';
+import { shopperBrandFor } from '@/lib/companies/shopper-brand';
 import type { Company } from '@/types';
 
 /**
@@ -37,12 +39,24 @@ export function CompanyProfileIdentity({
     company.fmcsaLegalName.trim().toLowerCase() !== company.name.trim().toLowerCase()
       ? company.fmcsaLegalName.trim()
       : null;
+  const alsoKnownAs = shopperBrandFor(source)?.alsoKnownAs?.trim() || '';
 
   const rows: Array<{ label: string; value: string }> = [];
-  if (legal) rows.push({ label: stateOnly ? 'Legal name' : 'Legal name (FMCSA)', value: legal });
+  if (
+    alsoKnownAs &&
+    alsoKnownAs.toLowerCase() !== company.name.trim().toLowerCase()
+  ) {
+    rows.push({ label: 'Legal name', value: alsoKnownAs });
+  }
+  if (legal) {
+    rows.push({
+      label: stateOnly && !alsoKnownAs ? 'Legal name' : 'Legal name (FMCSA)',
+      value: legal,
+    });
+  }
   rows.push({ label: 'Display name', value: company.name });
-  if (company.usdotNumber?.trim()) {
-    rows.push({ label: 'USDOT', value: company.usdotNumber.trim() });
+  if (displayUsdotNumber(company.usdotNumber)) {
+    rows.push({ label: 'USDOT', value: displayUsdotNumber(company.usdotNumber) });
   }
   if (company.mcNumber?.trim()) {
     rows.push({ label: 'MC', value: company.mcNumber.trim() });

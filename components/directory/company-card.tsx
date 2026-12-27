@@ -143,9 +143,11 @@ export function CompanyCard({ company: rawCompany, compareStore, profileReturnPa
           )}
         </div>
 
-        <div className="mt-2 text-sm line-clamp-2 text-muted-foreground">
-          {company.shortDescription}
-        </div>
+        {company.shortDescription?.trim() ? (
+          <div className="mt-2 text-sm line-clamp-2 text-muted-foreground">
+            {company.shortDescription}
+          </div>
+        ) : null}
 
         {(services.length > 0 || specialties.length > 0 || autoTransportEvidence) && (
           <div className="mt-4 flex flex-wrap gap-1.5">

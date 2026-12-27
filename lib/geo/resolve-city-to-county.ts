@@ -9,6 +9,7 @@ import { getUsPlaceIndex, normalizePlaceQuery } from '@/lib/geo/us-place-index';
 import type { PlaceResolveResult } from '@/lib/geo/us-place-types';
 import { getCountyPath, getStatePath } from '@/lib/local-movers/paths';
 import { getCountiesForState } from '@/lib/local-movers/geography/index';
+import { pickRepresentativeCityZip } from '@/lib/geo/city-zip';
 
 type ZippopotamCityResponse = {
   places?: Array<{
@@ -47,15 +48,24 @@ export async function lookupZipForCity(
       return null;
     }
     const data = (await res.json()) as ZippopotamCityResponse;
-    const place = data.places?.[0];
-    if (!place?.['post code'] || !place.latitude || !place.longitude) {
+    const picked = pickRepresentativeCityZip(
+      city,
+      stateCode,
+      (data.places ?? []).map((place) => ({
+        name: place['place name'],
+        zip: place['post code'],
+        lat: place.latitude,
+        lng: place.longitude,
+      })),
+    );
+    if (!picked?.zip || !picked.lat || !picked.lng) {
       zipByCityCache.set(key, null);
       return null;
     }
     const hit = {
-      zip: place['post code'],
-      lat: Number(place.latitude),
-      lng: Number(place.longitude),
+      zip: picked.zip,
+      lat: Number(picked.lat),
+      lng: Number(picked.lng),
     };
     zipByCityCache.set(key, hit);
     return hit;

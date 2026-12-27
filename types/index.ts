@@ -75,8 +75,15 @@ export interface Company {
    * Directory client DTOs omit this blob.
    */
   fmcsaRaw?: Record<string, unknown> | null;
+  /**
+   * Complaints-API fact for directory and shortlist payloads.
+   * Count, source, retrieval time, and failed-check status. Not fmcsa_raw.
+   */
+  complaintEvidence?: import('@/lib/fmcsa/complaint-evidence').DirectoryComplaintEvidence | null;
   fmcsaSafetyRating: 'Satisfactory' | 'Conditional' | 'Unsatisfactory' | 'Not Rated';
-  fmcsaComplaints: number; // last 2 years reported
+  fmcsaComplaints: number; // last 2 years reported. 0 is a stored zero, not a missing count.
+  /** False when the complaints column is null. Missing is not zero. */
+  fmcsaComplaintsRecorded?: boolean;
   fmcsaShipments: number; // approx reported
   /** FMCSA automated refresh fields */
   fmcsaLastChecked?: string | null;
@@ -110,7 +117,8 @@ export interface Company {
 
   // Reputation
   overallRating: number; // 0-5
-  reviewCount: number;
+  /** Null when the database has no review count. An explicit zero stays zero. */
+  reviewCount: number | null;
   /**
    * Stored editorial composite. Consumer surfaces must not display or sort by it.
    * Public payloads set this to 0.

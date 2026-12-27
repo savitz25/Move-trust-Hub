@@ -50,6 +50,8 @@ const ALIASES: Record<string, string> = {
   "north miami|fl": "miami-dade",
   "orlando|fl": "orange",
   "winter park|fl": "orange",
+  "orange park|fl": "clay",
+  "port orange|fl": "volusia",
   "kissimmee|fl": "osceola",
   "tampa|fl": "hillsborough",
   "st petersburg|fl": "pinellas",
@@ -150,6 +152,8 @@ const ALIASES: Record<string, string> = {
   "nashville|tn": "davidson",
   "memphis|tn": "shelby",
   "knoxville|tn": "knox",
+  // New Jersey — city is not the county name
+  "hoboken|nj": "hudson",
 };
 
 export function lookupCityCountyAlias(

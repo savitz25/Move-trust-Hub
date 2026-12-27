@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Building2, ExternalLink, Loader2, Search, ShieldCheck } from 'lucide-react';
 import {
   searchCarriersByNameState,
@@ -19,6 +19,8 @@ import {
   type NoMatchContext,
 } from '@/components/verify-dot/dot-verifier-no-match';
 import { US_STATES } from '@/lib/verify-dot/us-states';
+import { licenseQueryFromSearch } from '@/lib/verify-dot/license-prefill';
+import { captureTrustEvent } from '@/lib/analytics/posthog/capture';
 import { cn } from '@/lib/utils';
 
 type SearchMode = 'license' | 'name';
@@ -31,7 +33,8 @@ type Props = {
 const SAFER_SNAPSHOT_URL = 'https://safer.fmcsa.dot.gov/CompanySnapshot.aspx';
 
 function hasFmcsaMatch(res: VerifyDotResult): boolean {
-  return Boolean(res.preview?.legalName || res.directorySlug);
+  if (res.preview?.legalName || res.directorySlug || res.storedAuthority) return true;
+  return res.authorityLookup?.status === 'missing' && res.authorityLookup.reason !== 'no_carrier';
 }
 
 export function DotVerifier({ sourcePage = '/verify-dot' }: Props) {
@@ -52,19 +55,47 @@ export function DotVerifier({ sourcePage = '/verify-dot' }: Props) {
   const [noMatch, setNoMatch] = useState<NoMatchContext | null>(null);
 
   // Prefill from ?q= or ?carrier= without useSearchParams (avoids Suspense empty shell).
+  // A license number auto-runs the same lookup as pressing Verify Now.
+  const autoRan = useRef(false);
+  const autoRunMounted = useRef(false);
   useEffect(() => {
+    autoRunMounted.current = true;
+    if (autoRan.current) return;
+    autoRan.current = true;
+    let search = '';
     try {
-      const params = new URLSearchParams(window.location.search);
-      const prefill = params.get('q') || params.get('carrier') || '';
-      if (params.get('mode') === 'name' && prefill) {
-        setMode('name');
-        setCompanyName(prefill);
-      } else if (prefill) {
-        setQuery(prefill);
-      }
+      search = window.location.search;
     } catch {
-      /* ignore */
+      return;
     }
+    const params = new URLSearchParams(search);
+    const prefill = params.get('q') || params.get('carrier') || '';
+    if (params.get('mode') === 'name' && prefill) {
+      setMode('name');
+      setCompanyName(prefill);
+      return;
+    }
+    if (prefill) setQuery(prefill);
+    const auto = licenseQueryFromSearch(search);
+    if (!auto) return;
+    setLoading(true);
+    void (async () => {
+      try {
+        await runVerification(auto);
+      } catch (err) {
+        console.error('[DOT Verify]', err);
+        if (autoRunMounted.current) {
+          setError('Something went wrong. Use the official SAFER link below, or try again.');
+        }
+      } finally {
+        if (autoRunMounted.current) setLoading(false);
+      }
+    })();
+    return () => {
+      autoRunMounted.current = false;
+    };
+    // Mount-only: same path as a typed Verify Now for this URL.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const resetResults = useCallback(() => {
@@ -112,6 +143,13 @@ export function DotVerifier({ sourcePage = '/verify-dot' }: Props) {
     setResult(res);
     setNameCandidates(null);
     setNoMatch(null);
+    if (res.authorityLookup?.status === 'missing') {
+      captureTrustEvent('verify_dot_authority_lookup_failed', {
+        surface: 'verify_dot',
+        reason: res.authorityLookup.reason,
+        success: false,
+      });
+    }
     return true;
   }
 

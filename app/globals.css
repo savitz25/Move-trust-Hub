@@ -466,15 +466,17 @@
 
 .th-header-inner {
   display: grid;
-  grid-template-columns: max-content minmax(max-content, 1fr) max-content;
+  grid-template-columns: minmax(0, 1fr) max-content;
   align-items: center;
   height: 100%;
   column-gap: 12px;
-  overflow: visible;
+  overflow: hidden;
 }
 @media (min-width: 1280px) {
   .th-header-inner {
-    column-gap: 16px;
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    column-gap: 12px;
+    overflow: visible;
   }
 }
 @media (min-width: 1440px) {
@@ -485,7 +487,8 @@
 
 .th-logo-lockup {
   display: flex;
-  flex-shrink: 0;
+  min-width: 0;
+  flex-shrink: 1;
   align-items: center;
   gap: 10px;
   height: var(--th-logo-mobile);

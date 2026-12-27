@@ -2,7 +2,7 @@ import { slugifyCompanyName } from '@/lib/utils/slugify';
 
 export function normalizeCompanyUsdot(value: string | null | undefined): string | null {
   if (!value) return null;
-  const digits = value.replace(/\D/g, '');
+  const digits = value.replace(/\D/g, '').replace(/^0+/, '');
   return digits.length >= 3 ? digits : null;
 }
 

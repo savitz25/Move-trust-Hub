@@ -24,7 +24,7 @@ import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
 import { useSaveMyMove } from '@/components/save-my-move/save-my-move-provider';
 import { createBrowserSupabaseClient } from '@/lib/supabase/client';
-import { handleMoveAuthIdentity } from '@/lib/my-move-plan/account-tab';
+import { clearQuoteCheckOnAccountExit, handleMoveAuthIdentity } from '@/lib/my-move-plan/account-tab';
 import { cloudListMatchesTab, uploadStopped } from '@/lib/my-move-plan/account-upload';
 import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
@@ -552,6 +552,7 @@ export function MyMoveReports({ compact = false, onPlanCount }: Props) {
   }
 
   async function handleReportsSignOut() {
+    clearQuoteCheckOnAccountExit();
     handleMoveAuthIdentity(null);
     try {
       const supabase = createBrowserSupabaseClient();

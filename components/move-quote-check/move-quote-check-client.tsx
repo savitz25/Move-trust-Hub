@@ -31,6 +31,7 @@ import {
   type PasteSuggestion,
 } from '@/lib/move-quote-check/paste-parse';
 import {
+  QUOTE_CHECK_DRAFT_CLEARED_EVENT,
   loadQuoteCheckDraft,
   saveQuoteCheckDraft,
   saveQuoteCheckSummary,
@@ -193,6 +194,24 @@ export function MoveQuoteCheckClient() {
     if (!hydrated) return;
     saveQuoteCheckDraft({ step, answers });
   }, [hydrated, step, answers]);
+
+  useEffect(() => {
+    const clearDisplayedDraft = () => {
+      setStep('start');
+      setAnswers({ ...DEFAULT_ANSWERS });
+      setReport(null);
+      setPasteText('');
+      setPasteNotices([]);
+      setFieldSources({});
+      setDirectoryMatch(null);
+      setSaveMsg(null);
+      scoredAnswersRef.current = null;
+      directoryRoleRef.current = null;
+      directoryRecordRef.current = null;
+    };
+    window.addEventListener(QUOTE_CHECK_DRAFT_CLEARED_EVENT, clearDisplayedDraft);
+    return () => window.removeEventListener(QUOTE_CHECK_DRAFT_CLEARED_EVENT, clearDisplayedDraft);
+  }, []);
 
   const patch = useCallback((partial: Partial<QuoteCheckAnswers>) => {
     setAnswers((a) => ({ ...a, ...partial }));
