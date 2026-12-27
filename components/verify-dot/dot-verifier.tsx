@@ -57,7 +57,9 @@ export function DotVerifier({ sourcePage = '/verify-dot' }: Props) {
   // Prefill from ?q= or ?carrier= without useSearchParams (avoids Suspense empty shell).
   // A license number auto-runs the same lookup as pressing Verify Now.
   const autoRan = useRef(false);
+  const autoRunMounted = useRef(false);
   useEffect(() => {
+    autoRunMounted.current = true;
     if (autoRan.current) return;
     autoRan.current = true;
     let search = '';
@@ -76,20 +78,21 @@ export function DotVerifier({ sourcePage = '/verify-dot' }: Props) {
     if (prefill) setQuery(prefill);
     const auto = licenseQueryFromSearch(search);
     if (!auto) return;
-    let cancelled = false;
     setLoading(true);
     void (async () => {
       try {
         await runVerification(auto);
       } catch (err) {
         console.error('[DOT Verify]', err);
-        if (!cancelled) setError('Something went wrong. Use the official SAFER link below, or try again.');
+        if (autoRunMounted.current) {
+          setError('Something went wrong. Use the official SAFER link below, or try again.');
+        }
       } finally {
-        if (!cancelled) setLoading(false);
+        if (autoRunMounted.current) setLoading(false);
       }
     })();
     return () => {
-      cancelled = true;
+      autoRunMounted.current = false;
     };
     // Mount-only: same path as a typed Verify Now for this URL.
     // eslint-disable-next-line react-hooks/exhaustive-deps

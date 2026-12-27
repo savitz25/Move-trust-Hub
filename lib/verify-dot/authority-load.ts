@@ -101,8 +101,7 @@ export function describeAuthorityLoad(input: {
     !missing &&
     !explicitNotAuthorized &&
     (hasActiveInterstateOperatingAuthority(preview) ||
-      isActiveBrokerInterstatePath(preview) ||
-      Boolean(norm(preview.authorityStatus)));
+      isActiveBrokerInterstatePath(preview));
 
   const censusInactive = isInactiveOrUnauthorizedUsdot(preview);
 

@@ -52,7 +52,7 @@ test('76235 with the live lookup missing authority uses the stored snapshot, not
 test('614506 with the lookup failing uses the American Van Lines stored snapshot', () => {
   const decision = describeAuthorityLoad({
     usdot: '614506',
-    preview: { allowedToOperate: 'Y', safetyRating: 'S' },
+    preview: { allowedToOperate: 'Y' },
     safetyRating: 'S',
     lookupReason: 'missing_web_key',
   });
@@ -81,6 +81,24 @@ test('an explicit FMCSA Not Authorized record still uses the local-only warning'
   assert.equal(decision.banner.forceLocalFromAuthority, true);
   assert.match(decision.banner.detail ?? '', /local \/ in-state only/i);
   assert.equal(decision.storedAuthority, null);
+});
+
+test('unknown authority codes are unavailable, not authorized', () => {
+  const decision = describeAuthorityLoad({
+    usdot: '5550003',
+    preview: {
+      usdotStatus: 'ACTIVE',
+      allowedToOperate: 'Y',
+      commonAuthorityStatus: 'X',
+      contractAuthorityStatus: 'X',
+      brokerAuthorityStatus: 'X',
+      authorityStatus: 'Common: Unknown · Contract: Unknown · Broker: Unknown',
+    },
+    lookupReason: 'ok',
+  });
+  assert.equal(decision.status, 'missing');
+  assert.equal(decision.banner.kind, 'authority_unavailable');
+  assert.doesNotMatch(decision.banner.detail ?? '', /local \/ in-state only/i);
 });
 
 test('an inactive USDOT is not treated as a missing authority record', () => {

@@ -11,6 +11,9 @@ export type FmcsaPreview = FmcsaEnrichedFields & {
   usdot?: string;
   mcNumber?: string;
   authorityStatus?: string;
+  commonAuthorityStatus?: string;
+  contractAuthorityStatus?: string;
+  brokerAuthorityStatus?: string;
   allowedToOperate?: string;
   safetyRating?: string;
   outOfService?: string;
@@ -59,11 +62,23 @@ type FmcsaApiCarrier = {
   brokerAuthorityStatus?: string;
 };
 
+function decodeAuthorityCode(value: string | undefined): string | undefined {
+  const code = value?.trim().toUpperCase();
+  if (!code) return undefined;
+  if (code === 'A') return 'Active';
+  if (code === 'N') return 'None';
+  if (code === 'I') return 'Inactive';
+  return 'Unknown';
+}
+
 function authorityFromCarrier(carrier: FmcsaApiCarrier): string | undefined {
   const parts: string[] = [];
-  if (carrier.commonAuthorityStatus?.trim()) parts.push(`Common: ${carrier.commonAuthorityStatus.trim()}`);
-  if (carrier.contractAuthorityStatus?.trim()) parts.push(`Contract: ${carrier.contractAuthorityStatus.trim()}`);
-  if (carrier.brokerAuthorityStatus?.trim()) parts.push(`Broker: ${carrier.brokerAuthorityStatus.trim()}`);
+  const common = decodeAuthorityCode(carrier.commonAuthorityStatus);
+  const contract = decodeAuthorityCode(carrier.contractAuthorityStatus);
+  const broker = decodeAuthorityCode(carrier.brokerAuthorityStatus);
+  if (common) parts.push(`Common: ${common}`);
+  if (contract) parts.push(`Contract: ${contract}`);
+  if (broker) parts.push(`Broker: ${broker}`);
   return parts.length ? parts.join(' · ') : undefined;
 }
 
@@ -106,6 +121,9 @@ async function fetchFmcsaApi(
         allowedToOperate: c.allowedToOperate,
         safetyRating: c.safetyRating,
         authorityStatus,
+        commonAuthorityStatus: c.commonAuthorityStatus,
+        contractAuthorityStatus: c.contractAuthorityStatus,
+        brokerAuthorityStatus: c.brokerAuthorityStatus,
         outOfService: c.oosDate ? 'Yes' : undefined,
         source: 'fmcsa_api',
       },
@@ -127,7 +145,14 @@ export async function resolveCarrierPreview(
 
   const api = await fetchFmcsaApi(parsed);
   if (api.preview && api.lookup.reason === 'ok') {
-    return { saferUrl, preview: api.preview, lookup: api.lookup };
+    return {
+      saferUrl,
+      preview: {
+        ...api.preview,
+        outOfService: api.preview.outOfService ?? directoryPreview?.outOfService,
+      },
+      lookup: api.lookup,
+    };
   }
 
   if (directoryPreview?.authorityStatus?.trim()) {
@@ -141,6 +166,8 @@ export async function resolveCarrierPreview(
             physicalAddress: directoryPreview.physicalAddress ?? api.preview.physicalAddress,
             safetyRating: directoryPreview.safetyRating ?? api.preview.safetyRating,
             allowedToOperate: directoryPreview.allowedToOperate ?? api.preview.allowedToOperate,
+            outOfService:
+              directoryPreview.outOfService?.trim() || api.preview.outOfService,
           }
         : directoryPreview,
       lookup: api.lookup,

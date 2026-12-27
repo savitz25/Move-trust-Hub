@@ -153,11 +153,15 @@ export async function verifyCarrierNumber(
   );
 
   let preview: FmcsaPreview | null = basePreview;
+  const preservedOutOfService = basePreview?.outOfService;
 
   if (!directory.slug) {
     const fmcsa = await lookupFmcsaForSuggestion(parsedInput.data.query);
     if (fmcsa?.fmcsaPreview?.legalName) {
-      preview = fmcsa.fmcsaPreview;
+      preview = {
+        ...fmcsa.fmcsaPreview,
+        outOfService: fmcsa.fmcsaPreview.outOfService ?? preservedOutOfService,
+      };
     } else if (fmcsa?.legalName) {
       preview = {
         legalName: fmcsa.legalName,
@@ -169,6 +173,7 @@ export async function verifyCarrierNumber(
         authorityStatus: fmcsa.authorityStatus ?? undefined,
         allowedToOperate: fmcsa.allowedToOperate ?? undefined,
         safetyRating: fmcsa.safetyRating ?? undefined,
+        outOfService: preservedOutOfService,
         source: 'fmcsa_api',
       };
     } else if (!preview?.legalName && basePreview?.legalName) {
