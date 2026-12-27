@@ -1,5 +1,8 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import path from 'node:path';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
 import { readFmcsaComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { planActiveContactRaw } from './backfill-active-fmcsa-contact.mjs';
 
@@ -10,6 +13,10 @@ const stored = {
   commonAuthorityStatus: 'A',
   oosDate: '2019-04-01',
   censusNote: 'kept',
+  _supplemental: {
+    cargoCarried: [{ cargoClassDesc: 'Household Goods' }],
+    authority: [{ authority: 'Common' }],
+  },
   _safer_hhg_audit: { householdGoods: true },
   _fmcsaComplaintEvidence: {
     status: 'verified',
@@ -34,6 +41,7 @@ test('a fresh contact backfill replaces omitted carrier fields and keeps same-US
   assert.equal(Object.hasOwn(raw, 'commonAuthorityStatus'), false);
   assert.equal(Object.hasOwn(raw, 'oosDate'), false);
   assert.equal(Object.hasOwn(raw, 'censusNote'), false);
+  assert.deepEqual(raw._supplemental, stored._supplemental);
   assert.deepEqual(raw._safer_hhg_audit, { householdGoods: true });
   assert.equal(readFmcsaComplaintEvidence(raw)?.count, 0);
   assert.equal(planned.complaintCount, 0);
@@ -46,6 +54,23 @@ test('a dry run or stored fallback does not replace the stored FMCSA object', ()
   assert.equal(planned.fmcsa_raw, stored);
   assert.equal((planned.fmcsa_raw as Record<string, unknown>).commonAuthorityStatus, 'A');
   assert.equal((planned.fmcsa_raw as Record<string, unknown>).oosDate, '2019-04-01');
+});
+
+test('plain node can import the contact backfill module without running it', () => {
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const result = spawnSync(
+    process.execPath,
+    [
+      '--experimental-strip-types',
+      '--input-type=module',
+      '-e',
+      "const mod = await import('./scripts/backfill-active-fmcsa-contact.mjs'); if (typeof mod.planActiveContactRaw !== 'function') throw new Error('planActiveContactRaw was not exported');",
+    ],
+    { cwd: root, encoding: 'utf8' }
+  );
+  assert.equal(result.status, 0, `${result.stderr ?? ''}\n${result.stdout ?? ''}`);
+  assert.equal(result.stdout ?? '', '');
+  assert.doesNotMatch(result.stderr ?? '', /ERR_MODULE_NOT_FOUND/);
 });
 
 test('a fetched carrier for a different USDOT is not written', () => {

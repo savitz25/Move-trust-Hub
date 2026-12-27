@@ -10,10 +10,21 @@ import {
   verifiedComplaintEvidence,
   type FmcsaComplaintEvidence,
 } from '@/lib/fmcsa/complaint-evidence';
+import {
+  FMCSA_SUPPLEMENTAL_LIST_KEYS,
+  type FmcsaSupplemental,
+  type FmcsaSupplementalListKey,
+} from '../supplemental-retain.ts';
 import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 import { FMCSA_REFRESH_CONFIG, sleep } from '@/lib/fmcsa/refresh/rate-limit';
 
 export type { DotLookupResult } from '@/lib/fmcsa/refresh/inactive-dot';
+export {
+  FMCSA_SUPPLEMENTAL_LIST_KEYS,
+  retainFetchedSupplemental,
+  type FmcsaSupplemental,
+  type FmcsaSupplementalListKey,
+} from '../supplemental-retain.ts';
 
 type FmcsaApiCarrier = {
   dotNumber?: number | string;
@@ -44,12 +55,7 @@ type FmcsaApiCarrier = {
   annualMileage?: number | string;
   censusTypeId?: { censusType?: string; censusTypeDesc?: string };
   carrierOperation?: { carrierOperationDesc?: string; carrierOperationCode?: string };
-  _supplemental?: {
-    cargoCarried?: unknown[];
-    operationClassification?: unknown[];
-    authority?: unknown[];
-    oos?: unknown[];
-  };
+  _supplemental?: FmcsaSupplemental;
 };
 
 export function formatFmcsaPhysicalAddress(carrier: FmcsaApiCarrier): string | null {
@@ -141,8 +147,7 @@ async function fetchCarrierByMc(
   return json?.content?.carrier ?? null;
 }
 
-function extractContentArray(json: Record<string, unknown> | null, keys: string[]): unknown[] {
-  if (!json) return [];
+function extractContentArray(json: Record<string, unknown>, keys: readonly string[]): unknown[] {
   const content = json.content;
   if (!content || typeof content !== 'object') return [];
   const record = content as Record<string, unknown>;
@@ -154,11 +159,44 @@ function extractContentArray(json: Record<string, unknown> | null, keys: string[
   return [];
 }
 
+const SUPPLEMENTAL_CONTENT_KEYS: Record<FmcsaSupplementalListKey, readonly string[]> = {
+  cargoCarried: ['cargoCarried', 'cargoClasses', 'cargoClass'],
+  operationClassification: [
+    'operationClassifications',
+    'operationClassification',
+    'operationClasses',
+    'operationClass',
+  ],
+  authority: ['carrierAuthority', 'authority', 'authorities'],
+  oos: ['oos', 'oosList', 'outOfService'],
+};
+
+/**
+ * `null` is a failed request. A JSON object is a successful response, and
+ * missing or empty content is an empty list. Those two results stay distinct.
+ */
+export function supplementalFromEndpointPayloads(
+  payloads: Record<FmcsaSupplementalListKey, Record<string, unknown> | null>
+): FmcsaSupplemental {
+  const supplemental: FmcsaSupplemental = {};
+  const failedRequests: Partial<Record<FmcsaSupplementalListKey, true>> = {};
+  for (const key of FMCSA_SUPPLEMENTAL_LIST_KEYS) {
+    const json = payloads[key];
+    if (json == null) {
+      failedRequests[key] = true;
+      continue;
+    }
+    supplemental[key] = extractContentArray(json, SUPPLEMENTAL_CONTENT_KEYS[key]);
+  }
+  if (Object.keys(failedRequests).length > 0) supplemental.failedRequests = failedRequests;
+  return supplemental;
+}
+
 async function fetchSupplementalCarrierData(
   dot: string,
   webKey: string,
   signal?: AbortSignal
-): Promise<FmcsaApiCarrier['_supplemental']> {
+): Promise<FmcsaSupplemental> {
   const base = 'https://mobile.fmcsa.dot.gov/qc/services/carriers';
   const key = `webKey=${encodeURIComponent(webKey)}`;
 
@@ -172,21 +210,12 @@ async function fetchSupplementalCarrierData(
     fetchJson<Record<string, unknown>>(`${base}/${encodeURIComponent(dot)}/oos?${key}`, signal),
   ]);
 
-  return {
-    cargoCarried: extractContentArray(cargoJson, [
-      'cargoCarried',
-      'cargoClasses',
-      'cargoClass',
-    ]),
-    operationClassification: extractContentArray(opJson, [
-      'operationClassifications',
-      'operationClassification',
-      'operationClasses',
-      'operationClass',
-    ]),
-    authority: extractContentArray(authorityJson, ['carrierAuthority', 'authority', 'authorities']),
-    oos: extractContentArray(oosJson, ['oos', 'oosList', 'outOfService']),
-  };
+  return supplementalFromEndpointPayloads({
+    cargoCarried: cargoJson,
+    operationClassification: opJson,
+    authority: authorityJson,
+    oos: oosJson,
+  });
 }
 
 type ComplaintsApiPayload = {

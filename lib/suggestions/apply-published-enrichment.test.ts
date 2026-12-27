@@ -79,6 +79,10 @@ test('a found company still receives a same-USDOT partial overlay', async () => 
         legalName: 'Harbor',
         allowedToOperate: 'Y',
         censusNote: 'kept',
+        _supplemental: {
+          cargoCarried: [{ cargoClassDesc: 'Household Goods' }],
+          authority: [{ authority: 'Common' }],
+        },
         _safer_hhg_audit: { householdGoods: true },
       },
     },
@@ -93,6 +97,57 @@ test('a found company still receives a same-USDOT partial overlay', async () => 
   assert.equal(admin.updates.length, 1);
   const patch = admin.updates[0] as { fmcsa_raw: Record<string, unknown> };
   assert.equal(patch.fmcsa_raw.censusNote, 'kept');
+  assert.deepEqual(patch.fmcsa_raw._supplemental, {
+    cargoCarried: [{ cargoClassDesc: 'Household Goods' }],
+    authority: [{ authority: 'Common' }],
+  });
   assert.deepEqual(patch.fmcsa_raw._safer_hhg_audit, { householdGoods: true });
   assert.equal(patch.fmcsa_raw.totalPowerUnits, 8);
+});
+
+test('a published full census keeps same-USDOT supplemental and drops omitted census fields', async () => {
+  const storedSupplemental = {
+    cargoCarried: [{ cargoClassDesc: 'Household Goods' }],
+    authority: [{ authority: 'Common' }],
+  };
+  const admin = fakeAdmin({
+    data: {
+      id: 'harbor-movers',
+      slug: 'harbor-movers',
+      usdot_number: '9001001',
+      fmcsa_raw: {
+        dotNumber: '9001001',
+        legalName: 'Harbor',
+        allowedToOperate: 'Y',
+        commonAuthorityStatus: 'A',
+        oosDate: '2019-04-01',
+        censusNote: 'kept',
+        _supplemental: storedSupplemental,
+        _safer_hhg_audit: { householdGoods: true },
+      },
+    },
+    error: null,
+  });
+  const log = await applyPublishedEnrichment(
+    admin.client,
+    'harbor-movers',
+    enrichment({
+      dotNumber: '9001001',
+      legalName: 'Harbor Movers',
+      allowedToOperate: 'Y',
+      phyStreet: '9 Dock Street',
+      totalPowerUnits: 8,
+    })
+  );
+  assert.equal(log.storageMode, 'verification_sources');
+  assert.equal(admin.updates.length, 1);
+  const patch = admin.updates[0] as { fmcsa_raw: Record<string, unknown> };
+  assert.equal(patch.fmcsa_raw.legalName, 'Harbor Movers');
+  assert.equal(patch.fmcsa_raw.phyStreet, '9 Dock Street');
+  assert.equal(patch.fmcsa_raw.totalPowerUnits, 8);
+  assert.equal(Object.hasOwn(patch.fmcsa_raw, 'commonAuthorityStatus'), false);
+  assert.equal(Object.hasOwn(patch.fmcsa_raw, 'oosDate'), false);
+  assert.equal(Object.hasOwn(patch.fmcsa_raw, 'censusNote'), false);
+  assert.deepEqual(patch.fmcsa_raw._supplemental, storedSupplemental);
+  assert.deepEqual(patch.fmcsa_raw._safer_hhg_audit, { householdGoods: true });
 });
