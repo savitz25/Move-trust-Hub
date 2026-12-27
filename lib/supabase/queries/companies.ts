@@ -28,7 +28,10 @@ import {
   applyRegulatoryEvidenceToCompany,
   decodeSafetyRating,
 } from '@/lib/fmcsa/regulatory-evidence';
-import { householdGoodsCargoListedFromRaw } from '@/lib/fmcsa/household-goods-cargo';
+import {
+  householdGoodsCargoListedFromRaw,
+  saferHhgAuditFromRaw,
+} from '@/lib/fmcsa/household-goods-cargo';
 import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
 import {
   fmcsaRawBelongsToCanonicalUsdot,
@@ -385,6 +388,8 @@ export function mapCompanyRow(
     coverage: (row.coverage as Company['coverage']) || 'Continental US',
     coverageListed: typeof row.coverage === 'string' && row.coverage.trim().length > 0,
     householdGoodsCargoListed: householdGoodsCargoListedFromRaw(rowForFmcsa.fmcsa_raw),
+    saferHhgAuditCategory: saferHhgAuditFromRaw(rowForFmcsa.fmcsa_raw)?.category ?? null,
+    saferHhgAuditOutOfService: saferHhgAuditFromRaw(rowForFmcsa.fmcsa_raw)?.outOfService === true,
     services: fmcsaFields.services,
     entityType: fmcsaFields.entityType,
     usdotStatus: fmcsaFields.usdotStatus,

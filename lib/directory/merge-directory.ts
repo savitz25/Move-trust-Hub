@@ -216,6 +216,14 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
       directory.householdGoodsCargoListed ??
       catalog.householdGoodsCargoListed ??
       merged.householdGoodsCargoListed,
+    saferHhgAuditCategory:
+      directory.saferHhgAuditCategory ??
+      catalog.saferHhgAuditCategory ??
+      merged.saferHhgAuditCategory,
+    saferHhgAuditOutOfService:
+      directory.saferHhgAuditOutOfService ??
+      catalog.saferHhgAuditOutOfService ??
+      merged.saferHhgAuditOutOfService,
     publicationState:
       directory.publicationState ?? catalog.publicationState ?? merged.publicationState,
     indexable: directory.indexable ?? catalog.indexable ?? merged.indexable,

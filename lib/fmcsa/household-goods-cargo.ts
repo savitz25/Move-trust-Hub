@@ -19,3 +19,60 @@ export function householdGoodsCargoListedFromRaw(raw: unknown): boolean | null {
   }
   return null;
 }
+
+/** Dec 23 2026 SAFER HHG audit categories, as written by the Step 2 backfill draft. */
+export const SAFER_HHG_AUDIT_CATEGORIES = [
+  'authorized_hhg_mover',
+  'general_freight_only',
+  'broker_hhg_only',
+  'not_authorized_or_oos',
+  'hhg_freight_forwarder',
+  'unknown_inactive_record',
+  'unclassified',
+] as const;
+
+export type SaferHhgAuditCategory = (typeof SAFER_HHG_AUDIT_CATEGORIES)[number];
+
+/** Top-level fmcsa_raw key the backfill writes. Separate from every QCMobile key. */
+export const SAFER_HHG_AUDIT_KEY = '_safer_hhg_audit';
+
+/**
+ * Reads fmcsa_raw._safer_hhg_audit.category.
+ * null = no audit on file (backfill not applied to this row). Callers keep the
+ * pre-backfill fallback.
+ * When an audit object is on file but its category is missing or unrecognised,
+ * returns 'unclassified', so it never counts as an authorized HHG mover.
+ */
+export function saferHhgAuditCategoryFromRaw(raw: unknown): SaferHhgAuditCategory | null {
+  return saferHhgAuditFromRaw(raw)?.category ?? null;
+}
+
+/** SAFER categories that confirm the USDOT is not a household-goods motor carrier. */
+export const SAFER_HHG_CONFIRMED_NON_MOVER: readonly SaferHhgAuditCategory[] = [
+  'general_freight_only',
+  'broker_hhg_only',
+  'hhg_freight_forwarder',
+];
+
+/**
+ * Reads fmcsa_raw._safer_hhg_audit. null = no audit on file.
+ * outOfService is true only when the audit's SAFER usdot_status is OUT-OF-SERVICE.
+ */
+export function saferHhgAuditFromRaw(
+  raw: unknown
+): { category: SaferHhgAuditCategory; outOfService: boolean } | null {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const audit = (raw as Record<string, unknown>)[SAFER_HHG_AUDIT_KEY];
+  if (audit === undefined || audit === null) return null;
+  if (typeof audit !== 'object' || Array.isArray(audit)) {
+    return { category: 'unclassified', outOfService: false };
+  }
+  const record = audit as Record<string, unknown>;
+  const status = typeof record.usdot_status === 'string' ? record.usdot_status : '';
+  const outOfService = /^out[\s-]*of[\s-]*service$/i.test(status.trim());
+  const normalized = typeof record.category === 'string' ? record.category.trim().toLowerCase() : '';
+  const category = (SAFER_HHG_AUDIT_CATEGORIES as readonly string[]).includes(normalized)
+    ? (normalized as SaferHhgAuditCategory)
+    : 'unclassified';
+  return { category, outOfService };
+}
