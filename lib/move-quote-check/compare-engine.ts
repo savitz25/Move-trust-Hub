@@ -1,12 +1,16 @@
 /**
- * Phase 4 — deterministic side-by-side comparison of two estimates.
+ * Side-by-side comparison of two estimates.
  * No winner verdict. Normalize assumptions, not just sticker price.
  */
 
+import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import type { QuoteCheckAnswers } from '@/lib/move-quote-check/types';
+import { formatUsd } from '@/lib/move-quote-check/format-money';
 import {
   compareInventoryToEstimate,
+  defaultInventoryConfirmation,
   type InventoryComparison,
+  type InventoryConfirmation,
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
 
@@ -39,6 +43,32 @@ function labelRole(r: QuoteCheckAnswers['companyRole']): string {
   if (r === 'carrier') return 'Carrier / mover';
   if (r === 'broker') return 'Broker';
   return 'Unclear';
+}
+
+type StatedRole = QuoteCheckDirectoryRole | 'unclear';
+
+/** FMCSA directory role wins over the role written on the estimate. */
+function effectiveCompanyRole(
+  wording: QuoteCheckAnswers['companyRole'],
+  directory: QuoteCheckDirectoryRole | null | undefined
+): StatedRole {
+  if (directory === 'broker' || directory === 'carrier' || directory === 'both') return directory;
+  if (wording === 'broker' || wording === 'carrier') return wording;
+  return 'unclear';
+}
+
+function labelStatedRole(role: StatedRole): string {
+  if (role === 'carrier') return 'Carrier / mover';
+  if (role === 'broker') return 'Broker';
+  if (role === 'both') return 'Carrier and broker';
+  return labelRole('unclear');
+}
+
+function roleSentence(label: 'A' | 'B', role: StatedRole): string {
+  if (role === 'unclear') return `${label}'s role is not stated.`;
+  if (role === 'broker') return `${label} is described as a broker.`;
+  if (role === 'carrier') return `${label} is described as a carrier / mover.`;
+  return `${label} holds both carrier and broker authority.`;
 }
 
 function labelYesNo(v: QuoteCheckAnswers['packingIncluded']): string {
@@ -84,7 +114,7 @@ function labelDeposit(a: QuoteCheckAnswers): string {
   const method =
     a.paymentMethod === 'not_sure' ? '' : ` · ${a.paymentMethod.replace('_', ' ')}`;
   if (d == null) return a.depositTiming === 'none' ? 'None' : `Timing: ${a.depositTiming}${method}`;
-  return `$${d.toLocaleString('en-US')}${method}`;
+  return `${formatUsd(d)}${method}`;
 }
 
 export type CompareMatrixRow = {
@@ -135,13 +165,60 @@ export type TwoEstimateCompareReport = {
   };
   questions: string[];
   educationalDisclaimer: string;
+  /** Template paragraph. No model call. */
+  tradeoffSummary: string;
 };
 
 function educational110(answers: QuoteCheckAnswers): number | null {
   if (answers.estimateType !== 'non_binding') return null;
+  if (answers.moveScope !== 'interstate') return null;
   const t = parseMoney(answers.estimatedTotal);
   if (t == null || t <= 0) return null;
   return Math.round(t * 1.1 * 100) / 100;
+}
+
+function perCubicFootLabel(price: number | null, cuFt: number | null): string {
+  if (price == null || cuFt == null || cuFt <= 0) return '—';
+  return `${formatUsd(price / cuFt)} / cu ft`;
+}
+
+function depositParts(answers: QuoteCheckAnswers): {
+  dollars: number | null;
+  pct: number | null;
+  label: string;
+} {
+  const dollars = parseMoney(answers.depositAmount);
+  const total = parseMoney(answers.estimatedTotal);
+  const pct =
+    dollars != null && total != null && total > 0 ? Math.round((dollars / total) * 100) : null;
+  const pctText = pct != null ? `${pct}%` : 'percent not stated';
+  const dollarText = dollars != null ? formatUsd(dollars) : 'amount not stated';
+  return { dollars, pct, label: `${pctText} (${dollarText})` };
+}
+
+function paymentRiskLabel(method: QuoteCheckAnswers['paymentMethod']): string {
+  if (method === 'cash' || method === 'wire' || method === 'zelle') {
+    return 'Cash, wire, or instant transfer — harder to dispute';
+  }
+  if (method === 'card') return 'Card — more room to dispute the charge';
+  if (method === 'check') return 'Check — confirm it clears before load day';
+  if (method === 'other') return 'Other payment method';
+  return 'Payment method not stated';
+}
+
+function mostDueLabel(answers: QuoteCheckAnswers): string {
+  const total = parseMoney(answers.estimatedTotal);
+  if (answers.estimateType === 'non_binding' && answers.moveScope === 'interstate' && total != null && total > 0) {
+    return `${formatUsd(Math.round(total * 1.1 * 100) / 100)} (110% interstate)`;
+  }
+  if (answers.estimateType === 'non_binding' && answers.moveScope === 'intrastate') {
+    return 'State tariff/rules apply';
+  }
+  if (answers.estimateType === 'non_binding') {
+    return 'Federal 110% not applied (interstate only)';
+  }
+  if (total != null && total > 0) return `${formatUsd(total)} written total`;
+  return '—';
 }
 
 function sideSummary(label: 'A' | 'B', a: QuoteCheckAnswers): EstimateSideSummary {
@@ -166,8 +243,14 @@ export function compareTwoEstimates(
   opts?: {
     userInventory?: UserInventoryTotals | null;
     useUserInventory?: boolean;
+    inventoryConfirmation?: InventoryConfirmation;
+    /** Exact USDOT/MC directory role. Wins over estimate wording. */
+    directoryRoleA?: QuoteCheckDirectoryRole | null;
+    directoryRoleB?: QuoteCheckDirectoryRole | null;
   }
 ): TwoEstimateCompareReport {
+  const roleA = effectiveCompanyRole(a.companyRole, opts?.directoryRoleA);
+  const roleB = effectiveCompanyRole(b.companyRole, opts?.directoryRoleB);
   const sideA = sideSummary('A', a);
   const sideB = sideSummary('B', b);
   const priceA = sideA.price;
@@ -185,8 +268,8 @@ export function compareTwoEstimates(
   const snapshotLine =
     priceA != null && priceB != null
       ? lowerSticker === 'tie'
-        ? `Sticker prices are the same ($${priceA.toLocaleString('en-US')}). Assumptions may still differ.`
-        : `Estimate ${lowerSticker} is lower on sticker price by $${absDiff!.toLocaleString('en-US')} (A $${priceA.toLocaleString('en-US')} vs B $${priceB.toLocaleString('en-US')}). Sticker price alone is not the full comparison.`
+        ? `Sticker prices are the same (${formatUsd(priceA)}). Assumptions may still differ.`
+        : `Estimate ${lowerSticker} is lower on sticker price by ${formatUsd(absDiff!)} (A ${formatUsd(priceA)} vs B ${formatUsd(priceB)}). Sticker price alone is not the full comparison.`
       : 'Enter totals for both estimates to compare sticker prices.';
 
   const matrix: CompareMatrixRow[] = [];
@@ -223,8 +306,10 @@ export function compareTwoEstimates(
           : undefined,
     }
   );
-  push('role', 'Company type', labelRole(a.companyRole), labelRole(b.companyRole), {
-    material: a.companyRole !== b.companyRole && (a.companyRole === 'broker' || b.companyRole === 'broker'),
+  push('role', 'Company type', labelStatedRole(roleA), labelStatedRole(roleB), {
+    material:
+      roleA !== roleB &&
+      (roleA === 'broker' || roleB === 'broker' || roleA === 'both' || roleB === 'both'),
   });
   push('est_type', 'Estimate type', labelEstimateType(a.estimateType), labelEstimateType(b.estimateType), {
     material: a.estimateType !== b.estimateType,
@@ -233,8 +318,8 @@ export function compareTwoEstimates(
   push(
     'price',
     'Sticker total',
-    priceA != null ? `$${priceA.toLocaleString('en-US')}` : '—',
-    priceB != null ? `$${priceB.toLocaleString('en-US')}` : '—',
+    priceA != null ? formatUsd(priceA) : '—',
+    priceB != null ? formatUsd(priceB) : '—',
     { material: false }
   );
   push(
@@ -296,6 +381,50 @@ export function compareTwoEstimates(
     material: a.valuation !== b.valuation,
   });
   push('deposit', 'Deposit / payment', labelDeposit(a), labelDeposit(b));
+  const rateA = sideA.price != null && sideA.cuFt != null ? sideA.price / sideA.cuFt : null;
+  const rateB = sideB.price != null && sideB.cuFt != null ? sideB.price / sideB.cuFt : null;
+  push(
+    'price_per_cuft',
+    'Price per cubic foot',
+    perCubicFootLabel(sideA.price, sideA.cuFt),
+    perCubicFootLabel(sideB.price, sideB.cuFt),
+    {
+      material: Boolean(
+        rateA != null && rateB != null && Math.abs(rateA - rateB) / Math.max(rateA, rateB, 1) >= 0.08
+      ),
+      note: 'Dollars on the estimate divided by the cubic feet on that estimate.',
+    }
+  );
+  const depositA = depositParts(a);
+  const depositB = depositParts(b);
+  const upfrontGap =
+    depositA.dollars != null && depositB.dollars != null
+      ? Math.round(Math.abs(depositA.dollars - depositB.dollars) * 100) / 100
+      : null;
+  push('deposit_gap', 'Deposit % and upfront dollars', depositA.label, depositB.label, {
+    material: Boolean(
+      (depositA.pct != null && depositA.pct >= 30) ||
+        (depositB.pct != null && depositB.pct >= 30) ||
+        (upfrontGap != null && upfrontGap >= 200)
+    ),
+    note: upfrontGap != null ? `Upfront dollar gap: ${formatUsd(upfrontGap)}.` : undefined,
+  });
+  push(
+    'payment_risk',
+    'Payment method risk',
+    paymentRiskLabel(a.paymentMethod),
+    paymentRiskLabel(b.paymentMethod),
+    {
+      material:
+        (a.paymentMethod === 'cash' || a.paymentMethod === 'wire' || a.paymentMethod === 'zelle') !==
+        (b.paymentMethod === 'cash' || b.paymentMethod === 'wire' || b.paymentMethod === 'zelle'),
+      note: 'Upfront risk and payment-dispute leverage. Not a federal cap.',
+    }
+  );
+  push('most_due', 'Most due at delivery', mostDueLabel(a), mostDueLabel(b), {
+    material: mostDueLabel(a) !== mostDueLabel(b),
+    note: 'The federal 110% rule (49 CFR Part 375) is applied only to an interstate non-binding estimate. A same-state move follows state tariff or rules.',
+  });
 
   const callouts: CompareCallout[] = [];
 
@@ -339,16 +468,32 @@ export function compareTwoEstimates(
     callouts.push({
       id: 'a-110',
       severity: 'info',
-      title: 'Estimate A non-binding — educational delivery context',
-      body: `Educational 110% figure for A’s entered total: $${sideA.educational110.toLocaleString('en-US')}. Confirm written delivery collection terms. Not legal advice.`,
+      title: `Most you can be required to pay at delivery for A: ${formatUsd(sideA.educational110)}`,
+      body: `Estimate A is non-binding. Under federal rules for interstate moves (49 CFR 375.405), the mover can't require more than 110% of the estimate (${formatUsd(sideA.educational110)}) at delivery. Limited extra charges for "impracticable operations" can add up to 15% of other charges due at delivery. Anything above that is billed later.`,
     });
   }
   if (b.estimateType === 'non_binding' && sideB.educational110 != null) {
     callouts.push({
       id: 'b-110',
       severity: 'info',
-      title: 'Estimate B non-binding — educational delivery context',
-      body: `Educational 110% figure for B’s entered total: $${sideB.educational110.toLocaleString('en-US')}. Confirm written delivery collection terms. Not legal advice.`,
+      title: `Most you can be required to pay at delivery for B: ${formatUsd(sideB.educational110)}`,
+      body: `Estimate B is non-binding. Under federal rules for interstate moves (49 CFR 375.405), the mover can't require more than 110% of the estimate (${formatUsd(sideB.educational110)}) at delivery. Limited extra charges for "impracticable operations" can add up to 15% of other charges due at delivery. Anything above that is billed later.`,
+    });
+  }
+  if (a.estimateType === 'non_binding' && a.moveScope === 'intrastate') {
+    callouts.push({
+      id: 'a-state-rules',
+      severity: 'info',
+      title: 'Estimate A is a same-state move',
+      body: 'The federal 110% rule in 49 CFR Part 375 applies to interstate non-binding moves. State tariff or rules apply to Estimate A instead.',
+    });
+  }
+  if (b.estimateType === 'non_binding' && b.moveScope === 'intrastate') {
+    callouts.push({
+      id: 'b-state-rules',
+      severity: 'info',
+      title: 'Estimate B is a same-state move',
+      body: 'The federal 110% rule in 49 CFR Part 375 applies to interstate non-binding moves. State tariff or rules apply to Estimate B instead.',
     });
   }
 
@@ -391,59 +536,62 @@ export function compareTwoEstimates(
     });
   }
 
+  pushDirectoryRoleCallout(callouts, 'A', opts?.directoryRoleA);
+  pushDirectoryRoleCallout(callouts, 'B', opts?.directoryRoleB);
+
   // Inventory baseline
   const useInv = opts?.useUserInventory !== false;
   const userInv = opts?.userInventory ?? null;
-  const againstA =
+  const confirmation =
+    opts?.inventoryConfirmation ?? defaultInventoryConfirmation(useInv ? userInv : null);
+  const compareSide = (answers: QuoteCheckAnswers) =>
     useInv && userInv
       ? compareInventoryToEstimate({
-          estimateCubicFeet: a.estimateCubicFeet,
-          estimateWeightLbs: a.estimateWeightLbs,
+          estimateCubicFeet: answers.estimateCubicFeet,
+          estimateWeightLbs: answers.estimateWeightLbs,
           userInventory: userInv,
           useUserInventory: true,
+          confirmation,
         })
       : null;
-  const againstB =
-    useInv && userInv
-      ? compareInventoryToEstimate({
-          estimateCubicFeet: b.estimateCubicFeet,
-          estimateWeightLbs: b.estimateWeightLbs,
-          userInventory: userInv,
-          useUserInventory: true,
-        })
-      : null;
+  const againstA = compareSide(a);
+  const againstB = compareSide(b);
 
   let fartherFromInventory: 'A' | 'B' | 'tie' | 'unknown' = 'unknown';
   let inventoryLine: string | null = null;
   if (againstA && againstB && userInv) {
-    const score = (c: InventoryComparison): number | null => {
-      if (c.status === 'unavailable') return null;
-      if (c.pctDiffCuFt != null) return c.pctDiffCuFt;
-      if (c.pctDiffLbs != null) return c.pctDiffLbs;
-      return null;
-    };
-    const sa = score(againstA);
-    const sb = score(againstB);
-    if (sa != null && sb != null) {
-      if (sa > sb + 2) fartherFromInventory = 'A';
-      else if (sb > sa + 2) fartherFromInventory = 'B';
-      else fartherFromInventory = 'tie';
-      inventoryLine = `Your inventory baseline is ~${Math.round(userInv.cubicFeet).toLocaleString('en-US')} cu. ft. Estimate A is ${againstA.status.replace(/_/g, ' ')}; B is ${againstB.status.replace(/_/g, ' ')}.${
-        fartherFromInventory === 'A' || fartherFromInventory === 'B'
-          ? ` Estimate ${fartherFromInventory} is farther from your inventory baseline.`
-          : ' Both are similarly close (or similarly far) from your inventory.'
-      }`;
-      if (fartherFromInventory === 'A' || fartherFromInventory === 'B') {
-        callouts.push({
-          id: 'inv-farther',
-          severity: 'review',
-          title: `Estimate ${fartherFromInventory} is farther from your MoveTrustHub inventory`,
-          body: inventoryLine,
-        });
-      }
+    if (confirmation !== 'yes') {
+      const caution = againstA.looksIncompleteOrOld ? ' This inventory looks incomplete or old.' : '';
+      inventoryLine = `${againstA.prompt ?? againstA.headline}${caution}`;
     } else {
-      inventoryLine =
-        'Enter cubic feet or weight on both estimates to compare each against your saved inventory.';
+      const score = (c: InventoryComparison): number | null => {
+        if (c.pctDiffCuFt != null) return Math.abs(c.pctDiffCuFt);
+        if (c.pctDiffLbs != null) return Math.abs(c.pctDiffLbs);
+        return null;
+      };
+      const sa = score(againstA);
+      const sb = score(againstB);
+      if (sa != null && sb != null) {
+        if (sa > sb + 2) fartherFromInventory = 'A';
+        else if (sb > sa + 2) fartherFromInventory = 'B';
+        else fartherFromInventory = 'tie';
+        inventoryLine = `Your inventory baseline is ~${Math.round(userInv.cubicFeet).toLocaleString('en-US')} cu. ft. Estimate A is ${againstA.status.replace(/_/g, ' ')}; B is ${againstB.status.replace(/_/g, ' ')}.${
+          fartherFromInventory === 'A' || fartherFromInventory === 'B'
+            ? ` Estimate ${fartherFromInventory} is farther from your inventory baseline.`
+            : ' Both are similarly close (or similarly far) from your inventory.'
+        }`;
+        if (fartherFromInventory === 'A' || fartherFromInventory === 'B') {
+          callouts.push({
+            id: 'inv-farther',
+            severity: 'review',
+            title: `Estimate ${fartherFromInventory} is farther from your MoveTrustHub inventory`,
+            body: inventoryLine,
+          });
+        }
+      } else {
+        inventoryLine =
+          'Enter cubic feet or weight on both estimates to compare each against your saved inventory.';
+      }
     }
   } else if (userInv) {
     inventoryLine = `Inventory on this device: ~${Math.round(userInv.cubicFeet).toLocaleString('en-US')} cu. ft. Add estimate volume/weight on A and B to compare each against this baseline.`;
@@ -461,6 +609,10 @@ export function compareTwoEstimates(
   }
 
   const questions = buildCompareQuestions(a, b, matrix, fartherFromInventory);
+  const tradeoffSummary = buildCompareTradeoffParagraph(a, b, {
+    directoryRoleA: opts?.directoryRoleA,
+    directoryRoleB: opts?.directoryRoleB,
+  });
 
   return {
     sideA,
@@ -482,8 +634,117 @@ export function compareTwoEstimates(
     },
     questions,
     educationalDisclaimer:
-      'Research comparison only — not an endorsement, not legal advice, and not a SAFE/SCAM verdict. We surface differences; you decide what to verify.',
+      'Research comparison only — not an endorsement and not legal advice. The rows are estimate math and public-record facts. You decide what to verify.',
+    tradeoffSummary,
   };
+}
+
+function paymentWords(method: QuoteCheckAnswers['paymentMethod']): string {
+  if (method === 'cash' || method === 'wire' || method === 'zelle') return 'cash, wire, or instant transfer';
+  if (method === 'card') return 'a card';
+  if (method === 'check') return 'a check';
+  return 'a payment method that was not stated';
+}
+
+function capSentence(answers: QuoteCheckAnswers, label: 'A' | 'B'): string {
+  const total = parseMoney(answers.estimatedTotal);
+  if (answers.estimateType === 'non_binding' && answers.moveScope === 'interstate' && total != null && total > 0) {
+    const cap = Math.round(total * 1.1 * 100) / 100;
+    return `${label} is a non-binding interstate estimate. Under 49 CFR 375.405, the mover cannot require more than 110% of the estimate (${formatUsd(cap)}) at delivery.`;
+  }
+  if (answers.estimateType === 'non_binding' && answers.moveScope === 'intrastate') {
+    return `${label} is a non-binding same-state estimate. The federal 110% rule is not applied. State tariff or rules apply instead.`;
+  }
+  if (answers.estimateType === 'non_binding') {
+    return `${label} is non-binding, and the move was not identified as interstate, so the federal 110% figure is not applied.`;
+  }
+  if (answers.estimateType === 'binding' || answers.estimateType === 'binding_nte') {
+    return `${label} is ${labelEstimateType(answers.estimateType).toLowerCase()}, so the federal 110% delivery figure is not applied.`;
+  }
+  return `${label} does not state an estimate type, so a federal 110% figure is not applied.`;
+}
+
+function pushDirectoryRoleCallout(
+  callouts: CompareCallout[],
+  label: 'A' | 'B',
+  directory: QuoteCheckDirectoryRole | null | undefined
+) {
+  if (directory === 'broker') {
+    callouts.push({
+      id: `${label.toLowerCase()}-fmcsa-broker`,
+      severity: 'review',
+      title: `FMCSA lists Estimate ${label} as a broker`,
+      body: "A broker books the move and hires a separate company to haul it. Ask for the carrier's name, USDOT and MC, and whether that carrier agreed in writing to honor this estimate.",
+    });
+  } else if (directory === 'both') {
+    callouts.push({
+      id: `${label.toLowerCase()}-fmcsa-both`,
+      severity: 'review',
+      title: `Estimate ${label} holds both carrier and broker authority`,
+      body: 'Ask which authority applies to this move and who will haul the goods.',
+    });
+  } else if (directory === 'carrier') {
+    callouts.push({
+      id: `${label.toLowerCase()}-fmcsa-carrier`,
+      severity: 'info',
+      title: `FMCSA lists Estimate ${label} as a carrier`,
+      body: 'Confirm in writing that this company will haul the load with its own crew.',
+    });
+  }
+}
+
+export function buildCompareTradeoffParagraph(
+  a: QuoteCheckAnswers,
+  b: QuoteCheckAnswers,
+  roles?: {
+    directoryRoleA?: QuoteCheckDirectoryRole | null;
+    directoryRoleB?: QuoteCheckDirectoryRole | null;
+  }
+): string {
+  const sentences: string[] = [];
+  const priceA = parseMoney(a.estimatedTotal);
+  const priceB = parseMoney(b.estimatedTotal);
+  const cuA = parsePositive(a.estimateCubicFeet);
+  const cuB = parsePositive(b.estimateCubicFeet);
+  const rateA = priceA != null && cuA != null ? priceA / cuA : null;
+  const rateB = priceB != null && cuB != null ? priceB / cuB : null;
+
+  if (rateA != null && priceA != null && cuA != null) {
+    sentences.push(
+      `Estimate A is ${formatUsd(rateA)} per cubic foot (${formatUsd(priceA)} for ${Math.round(cuA).toLocaleString('en-US')} cu ft).`
+    );
+  }
+  if (rateB != null && priceB != null && cuB != null) {
+    sentences.push(
+      `Estimate B is ${formatUsd(rateB)} per cubic foot (${formatUsd(priceB)} for ${Math.round(cuB).toLocaleString('en-US')} cu ft).`
+    );
+  }
+  if (rateA != null && rateB != null && cuA != null && cuB != null) {
+    const larger = Math.max(cuA, cuB);
+    sentences.push(
+      `At the larger volume of ${Math.round(larger).toLocaleString('en-US')} cu ft, A's rate implies ${formatUsd(rateA * larger)} and B's rate implies ${formatUsd(rateB * larger)} before other charges.`
+    );
+  }
+
+  const depA = depositParts(a);
+  const depB = depositParts(b);
+  if (depA.dollars != null && depB.dollars != null) {
+    sentences.push(
+      `A asks for ${formatUsd(depA.dollars)} up front${depA.pct != null ? ` (${depA.pct}%)` : ''}. B asks for ${formatUsd(depB.dollars)} up front${depB.pct != null ? ` (${depB.pct}%)` : ''}.`
+    );
+  }
+  sentences.push(
+    `A collects that deposit by ${paymentWords(a.paymentMethod)}. B collects that deposit by ${paymentWords(b.paymentMethod)}. Cash, wire, or instant transfer is paid before the move and is harder to dispute. A card charge leaves more payment-dispute leverage with the card issuer. That difference is upfront risk and dispute leverage. It is not a federal payment cap.`
+  );
+  sentences.push(
+    roleSentence('A', effectiveCompanyRole(a.companyRole, roles?.directoryRoleA))
+  );
+  sentences.push(
+    roleSentence('B', effectiveCompanyRole(b.companyRole, roles?.directoryRoleB))
+  );
+  sentences.push(capSentence(a, 'A'));
+  sentences.push(capSentence(b, 'B'));
+  return sentences.join(' ');
 }
 
 function buildCompareQuestions(
@@ -568,5 +829,43 @@ export function clearCompareHandoffA(): void {
     sessionStorage.removeItem(COMPARE_HANDOFF_KEY);
   } catch {
     /* ignore */
+  }
+}
+
+const COMPARE_DRAFT_KEY = 'mth-quote-check-compare-draft-v1';
+
+export type CompareDraft = {
+  phase: 'a' | 'b' | 'report';
+  answersA: QuoteCheckAnswers;
+  answersB: QuoteCheckAnswers;
+};
+
+/** This tab only. Answers, not the raw paste. Restores Back and refresh. */
+export function saveCompareDraft(draft: CompareDraft): void {
+  if (typeof window === 'undefined') return;
+  try {
+    sessionStorage.setItem(COMPARE_DRAFT_KEY, JSON.stringify(draft));
+  } catch {
+    /* ignore */
+  }
+}
+
+export function loadCompareDraft(): CompareDraft | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const raw = sessionStorage.getItem(COMPARE_DRAFT_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<CompareDraft>;
+    if (!parsed || (parsed.phase !== 'a' && parsed.phase !== 'b' && parsed.phase !== 'report')) {
+      return null;
+    }
+    if (!parsed.answersA || !parsed.answersB) return null;
+    return {
+      phase: parsed.phase,
+      answersA: parsed.answersA,
+      answersB: parsed.answersB,
+    };
+  } catch {
+    return null;
   }
 }

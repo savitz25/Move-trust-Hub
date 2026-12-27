@@ -12,7 +12,7 @@ const sitemapSource = readFileSync(join(process.cwd(), 'app/sitemap.ts'), 'utf8'
 
 test('consumer sitemap lastmod is a content day, not generation time', () => {
   assert.equal(consumerSitemapLastModified(''), '2026-12-22');
-  assert.equal(consumerSitemapLastModified('/moving-calculator'), '2026-12-23');
+  assert.equal(consumerSitemapLastModified('/moving-calculator'), '2026-12-26');
   assert.equal(consumerSitemapLastModified('/resources/scams'), '2026-12-26');
   assert.equal(consumerSitemapLastModified('/resources/interstate-moving-damage-claims'), '2026-07-26');
   assert.equal(consumerSitemapLastModified('/florida'), '2026-11-10');

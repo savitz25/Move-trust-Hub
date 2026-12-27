@@ -42,8 +42,8 @@ export const CONSUMER_SITEMAP_LASTMOD: Record<string, string> = {
   '/mississippi': '2026-11-10',
   '/missouri': '2026-11-10',
   '/montana': '2026-10-14',
-  // Footer copy on the calculator changed this day. The page file itself is 2026-12-22.
-  '/moving-calculator': '2026-12-23',
+  // Calculator gained links to Quote Check on this day.
+  '/moving-calculator': '2026-12-26',
   '/moving-to': '2026-12-22',
   '/moving-to/alabama': '2026-07-18',
   '/moving-to/alaska': '2026-07-18',
