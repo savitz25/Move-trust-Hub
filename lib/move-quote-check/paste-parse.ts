@@ -100,21 +100,97 @@ function stateInSegment(segment: string): string | null {
   return null;
 }
 
-/**
- * Next labeled field. Longer labels come first so "Delivery window:" is not read
- * as a destination. A label needs a colon or hyphen, so prose like "deposit is"
- * stays inside the sentence.
- */
-const NEXT_FIELD_LABEL =
-  /\b(?:pickup\s+window|delivery\s+window|pickup|origin|loading|destination|unloading|delivery|deposit|usdot|dot|mc|valuation|estimate|company|shipper|move\s+date)\s*[:\-]/i;
-
 const ORIGIN_LABEL = '(?:pickup|origin|loading)';
-const DESTINATION_LABEL = '(?:destination|unloading|delivery(?!\\s+window))';
+// "Delivery:" is a destination. "Delivery window:" and "Delivery spread:" are not.
+const DESTINATION_LABEL = '(?:destination|unloading|delivery(?!\\s+(?:window|spread)))';
+
+const MAX_LABEL_WORDS = 2;
+
+const STREET_OR_UNIT =
+  /^(?:street|st|avenue|ave|road|rd|drive|dr|lane|ln|boulevard|blvd|court|ct|place|pl|way|circle|cir|terrace|ter|parkway|pkwy|highway|hwy|apt|apartment|suite|unit|ste|floor|bldg|building)$/i;
+
+const STATE_NAME_SET = new Set(STATE_NAMES.map(([name]) => name));
+
+function isStateCodeWord(word: string): boolean {
+  return new RegExp(`^(?:${STATE_CODE})$`, 'i').test(word);
+}
+
+/** True when this word still belongs to the address, not the next label. */
+function endsAddress(words: string[], index: number): boolean {
+  const word = words[index];
+  if (/\d/.test(word)) return true;
+  if (STREET_OR_UNIT.test(word)) return true;
+  if (isStateCodeWord(word)) return true;
+  const lower = word.toLowerCase();
+  if (STATE_NAME_SET.has(lower)) return true;
+  const prev = index > 0 ? words[index - 1].toLowerCase() : '';
+  if (prev && STATE_NAME_SET.has(`${prev} ${lower}`)) return true;
+  const prev2 = index > 1 ? words[index - 2].toLowerCase() : '';
+  if (prev && prev2 && STATE_NAME_SET.has(`${prev2} ${prev} ${lower}`)) return true;
+  return false;
+}
+
+/**
+ * Any "Label:" field, including labels this parser does not score.
+ * A colon is required so "non-refundable" and "deposit is" stay in the sentence.
+ * The label is only the words touching the colon, so "Florida Delivery:" stays a
+ * destination label and the city stays in the address.
+ * Returns the index of the label word, or -1.
+ */
+function indexOfFieldLabel(segment: string): number {
+  const colonRe = /:/g;
+  let colon: RegExpExecArray | null;
+  while ((colon = colonRe.exec(segment)) !== null) {
+    const before = segment.slice(0, colon.index);
+    const tail = before.match(
+      /[A-Za-z][A-Za-z0-9.&'/-]*(?:\s+[A-Za-z][A-Za-z0-9.&'/-]*){0,5}\s*$/
+    );
+    if (!tail || tail.index === undefined) continue;
+    const words = tail[0].trim().split(/\s+/);
+    const kept: string[] = [];
+    for (let i = words.length - 1; i >= 0 && kept.length < MAX_LABEL_WORDS; i--) {
+      if (endsAddress(words, i)) break;
+      kept.push(words[i]);
+    }
+    if (kept.length === 0) continue;
+    kept.reverse();
+    const label = kept.join(' ');
+    if (/^https?$/i.test(label)) continue;
+    if (!label.includes(' ') && label.length < 2) continue;
+    const rel = tail[0].trimEnd().lastIndexOf(label);
+    if (rel < 0) continue;
+    return tail.index + rel;
+  }
+  return -1;
+}
+
+function hasCityAndState(segment: string): boolean {
+  const codeZip = segment.match(
+    new RegExp(`\\b(?:${STATE_CODE})\\s+\\d{5}(?:-\\d{4})?\\b`, 'i')
+  );
+  if (codeZip && codeZip.index !== undefined) {
+    return /[A-Za-z]{2,}/.test(segment.slice(0, codeZip.index));
+  }
+  const comma = segment.match(new RegExp(`,\\s*(?:${STATE_CODE})\\b`, 'i'));
+  if (comma && comma.index !== undefined) {
+    return /[A-Za-z]{2,}/.test(segment.slice(0, comma.index));
+  }
+  const lower = segment.toLowerCase();
+  for (const [name] of STATE_NAMES) {
+    const at = lower.lastIndexOf(name);
+    if (at <= 0) continue;
+    const after = lower.slice(at + name.length).trim();
+    if (after && !/^\d{5}(?:-\d{4})?$/.test(after)) continue;
+    const before = lower.slice(0, at).replace(/[^a-z]+/g, ' ').trim();
+    if (before) return true;
+  }
+  return false;
+}
 
 function isAddressContinuation(line: string): boolean {
   const t = line.trim();
   if (!t || t.length > 80 || /[.!?]/.test(t)) return false;
-  if (t.search(NEXT_FIELD_LABEL) === 0) return false;
+  if (indexOfFieldLabel(t) === 0) return false;
   if (new RegExp(`,\\s*(?:${STATE_CODE})\\b`, 'i').test(t)) return true;
   if (new RegExp(`\\b(?:${STATE_CODE})\\s+\\d{5}(?:-\\d{4})?\\b`, 'i').test(t)) return true;
   const lower = t.toLowerCase();
@@ -142,23 +218,24 @@ function labeledSegment(text: string, label: string): string | null {
   if (nl >= 0) end = Math.min(end, nl);
   if (dot >= 0) end = Math.min(end, dot);
   const first = rest.slice(0, end);
-  const labelAt = first.search(NEXT_FIELD_LABEL);
+  const labelAt = indexOfFieldLabel(first);
   const stoppedByLabel = labelAt >= 0;
   const segment = (stoppedByLabel ? first.slice(0, labelAt) : first).trim();
   if (!segment) return null;
   const stoppedByPeriod = dot >= 0 && (nl < 0 || dot <= nl);
-  if (stoppedByLabel || nl < 0 || stoppedByPeriod) return segment;
+  if (stoppedByLabel || nl < 0 || stoppedByPeriod || hasCityAndState(segment)) return segment;
 
   let combined = segment;
   const lines = rest.slice(end + 1).split('\n');
   for (let i = 0; i < lines.length && i < 3; i++) {
+    if (hasCityAndState(combined)) break;
     const raw = lines[i].trim();
     if (!raw) break;
-    const cut = raw.search(NEXT_FIELD_LABEL);
+    const cut = indexOfFieldLabel(raw);
     const piece = (cut > 0 ? raw.slice(0, cut) : cut === 0 ? '' : raw).trim();
     if (!piece || !isAddressContinuation(piece)) break;
     combined = `${combined} ${piece}`.trim();
-    if (cut >= 0) break;
+    if (cut >= 0 || hasCityAndState(combined)) break;
   }
   return combined;
 }
@@ -168,11 +245,11 @@ function nonRefundableWindowDays(text: string): string | null {
   const after = /\bnon-?refundable\b([^.\n]{0,80}?)(\d{1,3})\s+days\b/gi;
   let match: RegExpExecArray | null;
   while ((match = after.exec(text)) !== null) {
-    if (match[1].search(NEXT_FIELD_LABEL) === -1) return String(Number(match[2]));
+    if (indexOfFieldLabel(match[1]) === -1) return String(Number(match[2]));
   }
   const before = /\bwithin\s+(\d{1,3})\s+days\b([^.\n]{0,80}?)\bnon-?refundable\b/gi;
   while ((match = before.exec(text)) !== null) {
-    if (match[2].search(NEXT_FIELD_LABEL) === -1) return String(Number(match[1]));
+    if (indexOfFieldLabel(match[2]) === -1) return String(Number(match[1]));
   }
   return null;
 }
@@ -611,7 +688,7 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     );
     const head = opener?.[0].length ?? 0;
     const rest = serviceWindow[0].slice(head);
-    const cut = rest.search(NEXT_FIELD_LABEL);
+    const cut = indexOfFieldLabel(rest);
     const phrase = `${serviceWindow[0].slice(0, head)}${cut >= 0 ? rest.slice(0, cut) : rest}`
       .replace(/\s+/g, ' ')
       .trim();
