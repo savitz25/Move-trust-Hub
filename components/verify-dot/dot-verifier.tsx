@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Building2, ExternalLink, Loader2, Search, ShieldCheck } from 'lucide-react';
 import {
   searchCarriersByNameState,
@@ -19,6 +19,7 @@ import {
   type NoMatchContext,
 } from '@/components/verify-dot/dot-verifier-no-match';
 import { US_STATES } from '@/lib/verify-dot/us-states';
+import { parseCarrierNumber } from '@/lib/verify-dot/schema';
 import { cn } from '@/lib/utils';
 
 type SearchMode = 'license' | 'name';
@@ -50,6 +51,7 @@ export function DotVerifier({ sourcePage = '/verify-dot' }: Props) {
   );
   const [selectingDot, setSelectingDot] = useState<string | null>(null);
   const [noMatch, setNoMatch] = useState<NoMatchContext | null>(null);
+  const pendingLicense = useRef<string | null>(null);
 
   // Prefill from ?q= or ?carrier= without useSearchParams (avoids Suspense empty shell).
   useEffect(() => {
@@ -61,6 +63,7 @@ export function DotVerifier({ sourcePage = '/verify-dot' }: Props) {
         setCompanyName(prefill);
       } else if (prefill) {
         setQuery(prefill);
+        if (parseCarrierNumber(prefill)) pendingLicense.current = prefill;
       }
     } catch {
       /* ignore */
@@ -114,6 +117,20 @@ export function DotVerifier({ sourcePage = '/verify-dot' }: Props) {
     setNoMatch(null);
     return true;
   }
+
+  useEffect(() => {
+    const text = pendingLicense.current;
+    if (!text) return;
+    pendingLicense.current = null;
+    setLoading(true);
+    resetResults();
+    void runVerification(text)
+      .catch((err) => {
+        console.error('[DOT Verify]', err);
+        setError('Something went wrong. Use the official SAFER link below, or try again.');
+      })
+      .finally(() => setLoading(false));
+  }, [resetResults]);
 
   async function handleLicenseSubmit(e: React.FormEvent) {
     e.preventDefault();
