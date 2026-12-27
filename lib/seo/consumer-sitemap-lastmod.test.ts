@@ -22,8 +22,8 @@ test('consumer sitemap lastmod is a content day, not generation time', () => {
   assert.equal(consumerSitemapLastModified('/washington'), '2026-12-21');
   assert.equal(consumerSitemapLastModified('/new-york'), '2026-12-21');
   assert.equal(consumerSitemapLastModified('/local-movers'), '2026-12-27');
-  assert.equal(consumerSitemapLastModified('/tools/move-quote-check'), '2026-12-23');
-  assert.equal(consumerSitemapLastModified('/tools/move-quote-check/compare'), '2026-12-23');
+  assert.equal(consumerSitemapLastModified('/tools/move-quote-check'), '2026-12-27');
+  assert.equal(consumerSitemapLastModified('/tools/move-quote-check/compare'), '2026-12-27');
   assert.equal(consumerSitemapLastModified('/privacy-policy'), '2026-12-26');
   assert.equal(consumerSitemapLastModified('/moving-to/florida'), '2026-07-18');
   assert.equal(consumerSitemapLastModified('/moving-to/delaware'), '2026-10-12');

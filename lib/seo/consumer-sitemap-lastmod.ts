@@ -3,7 +3,7 @@
  * Each date is the commit that last changed that page's copy on main,
  * including shared copy the page renders. State pages that show
  * StateCountyLinks use 2026-11-10 unless that state changed later.
- * Quote Check stays on the 2026-12-23 main change until PR #293 is released.
+ * Quote Check and Compare are 2026-12-27, the day PR #293 was released on main.
  * /local-movers uses the day the server-rendered state links on this branch go live.
  * A route with no known content day is omitted. Not the sitemap generation time.
  */
@@ -183,9 +183,9 @@ export const CONSUMER_SITEMAP_LASTMOD: Record<string, string> = {
   '/tennessee': '2026-11-10',
   '/terms-of-service': '2026-08-24',
   '/texas': '2026-11-10',
-  // Last Quote Check component change on main. Update both when PR #293 is released.
-  '/tools/move-quote-check': '2026-12-23',
-  '/tools/move-quote-check/compare': '2026-12-23',
+  // PR #293 was released on main on this day.
+  '/tools/move-quote-check': '2026-12-27',
+  '/tools/move-quote-check/compare': '2026-12-27',
   '/utah': '2026-11-10',
   '/verify-dot': '2026-12-22',
   '/vermont': '2026-10-14',
