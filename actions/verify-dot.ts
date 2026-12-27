@@ -12,6 +12,7 @@ import { buildSaferLookupUrl, resolveCarrierPreview, type FmcsaPreview } from '@
 import { findCompanyByCarrierNumber } from '@/lib/verify-dot/directory-lookup';
 import { lookupFmcsaForSuggestion } from '@/lib/suggestions/fmcsa-lookup';
 import { logDotVerification } from '@/lib/verify-dot/log';
+import { describeAuthorityLoad, type StoredAuthorityRecord } from '@/lib/verify-dot/authority-load';
 import { logger } from '@/lib/logging/logger';
 
 export type VerifyDotNameCandidate = {
@@ -36,6 +37,11 @@ export type VerifyDotResult = {
   directorySlug?: string;
   directoryName?: string;
   logged?: boolean;
+  authorityLookup?: {
+    status: 'live' | 'missing' | 'not_authorized';
+    reason?: string;
+  };
+  storedAuthority?: StoredAuthorityRecord | null;
 };
 
 export type NameStateSearchResult = {
@@ -141,7 +147,7 @@ export async function verifyCarrierNumber(
     const integrity=directory.preview.identifierIntegrity;
     return {success:true,displayNumber:carrier.display,numberType:carrier.type,preview:{legalName:directory.name,usdot:integrity.corroboratedUsdot??undefined,source:'directory',identifierIntegrity:integrity},directorySlug:directory.slug,directoryName:directory.name,identifierIntegrity:integrity,saferUrl:integrity.officialUrl??undefined,submittedIdentifierUrl:buildSaferLookupUrl(carrier),logged};
   }
-  const { saferUrl, preview: basePreview } = await resolveCarrierPreview(
+  const { saferUrl, preview: basePreview, lookup } = await resolveCarrierPreview(
     carrier,
     directory.preview
   );
@@ -200,11 +206,28 @@ export async function verifyCarrierNumber(
       outOfService: directory.preview.outOfService ?? preview.outOfService,
     };
   }
+
+  const authority = describeAuthorityLoad({
+    usdot: carrier.type === 'DOT' ? carrier.value : preview?.usdot ?? directory.preview?.usdot ?? null,
+    preview,
+    safetyRating: preview?.safetyRating ?? null,
+    lookupReason: lookup.reason === 'ok' ? 'no_authority_fields' : lookup.reason,
+  });
+  const apiLookupFailed = lookup.reason !== 'ok' && lookup.reason !== 'no_authority_fields';
+  if (authority.status === 'missing' || apiLookupFailed) {
+    logger.warn('dot.fmcsa_authority_lookup_failed', {
+      numberType: carrier.type,
+      reason: authority.status === 'missing' ? authority.reason ?? lookup.reason : lookup.reason,
+      httpStatus: lookup.httpStatus,
+    });
+  }
+
   logger.info('dot.verification_completed', {
     numberType: carrier.type,
     logged,
     hasPreview: Boolean(preview),
     inDirectory: Boolean(directory.slug),
+    authorityStatus: authority.status,
   });
 
   return {
@@ -218,5 +241,10 @@ export async function verifyCarrierNumber(
     directorySlug: directory.slug,
     directoryName: directory.name,
     logged,
+    authorityLookup: {
+      status: authority.status,
+      reason: authority.reason,
+    },
+    storedAuthority: authority.storedAuthority,
   };
 }

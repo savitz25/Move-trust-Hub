@@ -5,17 +5,28 @@
  */
 
 import {
+  hasNotAuthorizedAuthoritySignal,
   isActiveBrokerInterstatePath,
-  shouldForceIntrastateFromAuthority,
+  isFmcsaUsdotActive,
   type AuthorityRoutingInput,
 } from '@/lib/fmcsa/authority-routing';
 
-export type VerifyDotBannerKind = 'inactive_usdot' | 'local_only' | 'active_broker' | 'none';
+export type VerifyDotBannerKind =
+  | 'inactive_usdot'
+  | 'local_only'
+  | 'active_broker'
+  | 'authority_unavailable'
+  | 'none';
 
 export type VerifyDotBannerInput = AuthorityRoutingInput & {
   outOfService?: boolean | string | null;
   interstateHhgAuthority?: string | null;
   statusCode?: string | null;
+  /**
+   * Live FMCSA operating-authority fields were not loaded.
+   * Absence is not a Not Authorized finding.
+   */
+  authorityRecordMissing?: boolean | null;
 };
 
 export type VerifyDotBannerState = {
@@ -108,6 +119,26 @@ function inactiveBannerCopy(input: VerifyDotBannerInput): {
   };
 }
 
+function authorityFieldsAreMissing(input: AuthorityRoutingInput): boolean {
+  const codes = [
+    input.commonAuthorityStatus,
+    input.contractAuthorityStatus,
+    input.brokerAuthorityStatus,
+  ].some((value) => (value ?? '').trim().length > 0);
+  if (codes) return false;
+  const label = (input.authorityStatus ?? '').trim();
+  if (!label) return true;
+  return /^authority status unknown$/i.test(label);
+}
+
+function explicitNotAuthorized(input: AuthorityRoutingInput): boolean {
+  if (authorityFieldsAreMissing(input)) return false;
+  return hasNotAuthorizedAuthoritySignal(input);
+}
+
+const AUTHORITY_UNAVAILABLE_DETAIL =
+  "We couldn't load the current FMCSA authority record right now. This is not a finding about the company. Open the official FMCSA SAFER record.";
+
 export function resolveVerifyDotBannerState(
   input: VerifyDotBannerInput,
 ): VerifyDotBannerState {
@@ -123,6 +154,17 @@ export function resolveVerifyDotBannerState(
     };
   }
 
+  if (input.authorityRecordMissing || authorityFieldsAreMissing(input)) {
+    return {
+      kind: 'authority_unavailable',
+      forceLocalFromAuthority: false,
+      inactiveWarning: false,
+      headline: "We couldn't load the current FMCSA authority record right now.",
+      badge: null,
+      detail: AUTHORITY_UNAVAILABLE_DETAIL,
+    };
+  }
+
   if (isActiveBrokerInterstatePath(input)) {
     return {
       kind: 'active_broker',
@@ -134,7 +176,10 @@ export function resolveVerifyDotBannerState(
     };
   }
 
-  if (shouldForceIntrastateFromAuthority(input)) {
+  if (
+    explicitNotAuthorized(input) &&
+    (isFmcsaUsdotActive(input) || input.authorityActive === false)
+  ) {
     return {
       kind: 'local_only',
       forceLocalFromAuthority: true,

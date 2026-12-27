@@ -21,6 +21,7 @@ import { fmcsaPreviewFromVerifyResult } from '@/lib/suggestions/from-verify';
 import { activeBrokerInterstateUserMessage } from '@/lib/fmcsa/authority-routing';
 import { resolveVerifyDotBannerState } from '@/lib/verify-dot/banner-state';
 import { parseCarrierNumber } from '@/lib/verify-dot/schema';
+import { safetyRatingLabel } from '@/lib/verify-dot/authority-load';
 import { buildReviewPageUrl } from '@/lib/reviews/review-url';
 import { slugFromCarrier } from '@/lib/reviews/schema';
 
@@ -74,7 +75,10 @@ export function DotVerifierResults({
     authorityStatus: preview?.authorityStatus ?? null,
     entityType: preview?.entityType ?? null,
     outOfService: preview?.outOfService ?? null,
+    authorityRecordMissing: result.authorityLookup?.status === 'missing',
   });
+  const authorityUnavailable = banner.kind === 'authority_unavailable';
+  const safetyLabel = safetyRatingLabel(preview?.safetyRating);
 
   /** ACTIVE pure broker → interstate (ignore OA Not Authorized) */
   const activeBrokerPath = hasPreview && Boolean(preview) && banner.kind === 'active_broker';
@@ -95,7 +99,7 @@ export function DotVerifierResults({
     !inactiveUsdotWarning &&
     banner.forceLocalFromAuthority;
 
-  const statusBanner = inDirectory ? (
+  const statusBanner = authorityUnavailable ? null : inDirectory ? (
     <div
       className="flex items-start gap-3 rounded-lg border border-primary/25 bg-primary/10 p-4"
       role="status"
@@ -213,6 +217,41 @@ export function DotVerifierResults({
             {preview?.authorityStatus ? (
               <p className="text-xs font-mono text-muted-foreground">
                 Authority: {preview.authorityStatus}
+              </p>
+            ) : null}
+          </div>
+        </div>
+      ) : null}
+
+      {authorityUnavailable ? (
+        <div
+          className="flex items-start gap-3 rounded-lg border border-sky-300/90 bg-sky-50 p-4 dark:border-sky-800/60 dark:bg-sky-950/40"
+          role="status"
+        >
+          <SearchX
+            className="h-5 w-5 shrink-0 text-sky-800 dark:text-sky-300 mt-0.5"
+            aria-hidden="true"
+          />
+          <div className="space-y-2 min-w-0">
+            <p className="text-sm text-sky-950 dark:text-sky-50 leading-relaxed">
+              We couldn't load the current FMCSA authority record right now. This is not a finding about the company.{' '}
+              {saferUrl ? (
+                <a
+                  href={saferUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold underline underline-offset-2"
+                >
+                  Open the official FMCSA SAFER record.
+                </a>
+              ) : (
+                'Open the official FMCSA SAFER record.'
+              )}
+            </p>
+            {result.storedAuthority ? (
+              <p className="text-sm text-sky-950/90 dark:text-sky-50/90 leading-relaxed">
+                <span className="font-semibold">Stored record as of {result.storedAuthority.asOfLabel}.</span>{' '}
+                {result.storedAuthority.text}
               </p>
             ) : null}
           </div>

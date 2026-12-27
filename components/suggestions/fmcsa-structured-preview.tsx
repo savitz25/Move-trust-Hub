@@ -6,6 +6,7 @@ import {
   preferPublicCompanyName,
 } from '@/lib/companies/public-display-name';
 import type { FmcsaPreview } from '@/lib/verify-dot/fmcsa';
+import { safetyRatingLabel } from '@/lib/verify-dot/authority-load';
 
 type Props = {
   preview: FmcsaPreview;
@@ -21,6 +22,8 @@ export function FmcsaStructuredPreview({ preview, displayNumber, inDirectory = f
   const legalDisplay = preview.legalName
     ? formatFmcsaDisplayName(preview.legalName)
     : null;
+  const safetyLabel = safetyRatingLabel(preview.safetyRating);
+  const previewForGrid = safetyLabel ? { ...preview, safetyRating: safetyLabel } : preview;
   const showLegalSecondary =
     Boolean(preview.dbaName) &&
     Boolean(legalDisplay) &&
@@ -53,18 +56,18 @@ export function FmcsaStructuredPreview({ preview, displayNumber, inDirectory = f
           >
             {preview.usdotStatus}
           </Badge>
-        ) : preview.safetyRating ? (
+        ) : safetyLabel ? (
           <Badge
-            variant={preview.safetyRating === 'Satisfactory' ? 'default' : 'outline'}
+            variant={safetyLabel === 'Satisfactory' ? 'default' : 'outline'}
             className="shrink-0"
           >
-            FMCSA: {preview.safetyRating}
+            Safety rating: {safetyLabel}
           </Badge>
         ) : null}
       </div>
 
       <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
-        <FmcsaFieldGrid source={preview} skipIdentity />
+        <FmcsaFieldGrid source={previewForGrid} skipIdentity />
       </dl>
 
       <p className="mt-4 text-xs text-muted-foreground">

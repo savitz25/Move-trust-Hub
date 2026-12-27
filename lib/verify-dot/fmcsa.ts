@@ -17,6 +17,19 @@ export type FmcsaPreview = FmcsaEnrichedFields & {
   source: 'fmcsa_api' | 'directory' | 'none';
 };
 
+export type FmcsaLookupReason =
+  | 'ok'
+  | 'missing_web_key'
+  | 'http_error'
+  | 'network_error'
+  | 'no_carrier'
+  | 'no_authority_fields';
+
+export type FmcsaLookupMeta = {
+  reason: FmcsaLookupReason;
+  httpStatus?: number;
+};
+
 /** Official FMCSA SAFER Company Snapshot — opens with number pre-filled */
 export function buildSaferLookupUrl(parsed: ParsedCarrierNumber): string {
   const param = parsed.type === 'MC' ? 'MC_MX' : 'USDOT';
@@ -41,13 +54,24 @@ type FmcsaApiCarrier = {
   safetyRating?: string;
   oosDate?: string;
   carrierOperation?: { carrierOperationDesc?: string };
+  commonAuthorityStatus?: string;
+  contractAuthorityStatus?: string;
+  brokerAuthorityStatus?: string;
 };
+
+function authorityFromCarrier(carrier: FmcsaApiCarrier): string | undefined {
+  const parts: string[] = [];
+  if (carrier.commonAuthorityStatus?.trim()) parts.push(`Common: ${carrier.commonAuthorityStatus.trim()}`);
+  if (carrier.contractAuthorityStatus?.trim()) parts.push(`Contract: ${carrier.contractAuthorityStatus.trim()}`);
+  if (carrier.brokerAuthorityStatus?.trim()) parts.push(`Broker: ${carrier.brokerAuthorityStatus.trim()}`);
+  return parts.length ? parts.join(' · ') : undefined;
+}
 
 async function fetchFmcsaApi(
   parsed: ParsedCarrierNumber
-): Promise<FmcsaPreview | null> {
+): Promise<{ preview: FmcsaPreview | null; lookup: FmcsaLookupMeta }> {
   const webKey = process.env.FMCSA_WEB_KEY?.trim();
-  if (!webKey) return null;
+  if (!webKey) return { preview: null, lookup: { reason: 'missing_web_key' } };
 
   const base = 'https://mobile.fmcsa.dot.gov/qc/services/carriers';
   const path =
@@ -60,30 +84,37 @@ async function fetchFmcsaApi(
       next: { revalidate: 3600 },
       headers: { Accept: 'application/json' },
     });
-    if (!res.ok) return null;
+    if (!res.ok) return { preview: null, lookup: { reason: 'http_error', httpStatus: res.status } };
 
     const json = (await res.json()) as {
       content?: { carrier?: FmcsaApiCarrier };
     };
     const c = json?.content?.carrier;
-    if (!c?.legalName) return null;
+    if (!c?.legalName) return { preview: null, lookup: { reason: 'no_carrier' } };
 
     const address = [c.phyStreet, c.phyCity, c.phyState, c.phyZipcode]
       .filter(Boolean)
       .join(', ');
+    const authorityStatus = authorityFromCarrier(c);
 
     return {
-      legalName: c.legalName,
-      dbaName: c.dbaName,
-      physicalAddress: address || undefined,
-      phone: c.telephone,
-      allowedToOperate: c.allowedToOperate,
-      safetyRating: c.safetyRating,
-      outOfService: c.oosDate ? 'Yes' : undefined,
-      source: 'fmcsa_api',
+      preview: {
+        legalName: c.legalName,
+        dbaName: c.dbaName,
+        physicalAddress: address || undefined,
+        phone: c.telephone,
+        allowedToOperate: c.allowedToOperate,
+        safetyRating: c.safetyRating,
+        authorityStatus,
+        outOfService: c.oosDate ? 'Yes' : undefined,
+        source: 'fmcsa_api',
+      },
+      // This census call often returns a safety letter and allowedToOperate
+      // without operating-authority fields. That is a missing record, not Not Authorized.
+      lookup: { reason: authorityStatus ? 'ok' : 'no_authority_fields' },
     };
   } catch {
-    return null;
+    return { preview: null, lookup: { reason: 'network_error' } };
   }
 }
 
@@ -91,19 +122,40 @@ async function fetchFmcsaApi(
 export async function resolveCarrierPreview(
   parsed: ParsedCarrierNumber,
   directoryPreview?: FmcsaPreview | null
-): Promise<{ saferUrl: string; preview: FmcsaPreview | null }> {
+): Promise<{ saferUrl: string; preview: FmcsaPreview | null; lookup: FmcsaLookupMeta }> {
   const saferUrl = buildSaferLookupUrl(parsed);
 
-  const apiPreview = await fetchFmcsaApi(parsed);
-  if (apiPreview) {
-    return { saferUrl, preview: apiPreview };
+  const api = await fetchFmcsaApi(parsed);
+  if (api.preview && api.lookup.reason === 'ok') {
+    return { saferUrl, preview: api.preview, lookup: api.lookup };
+  }
+
+  if (directoryPreview?.authorityStatus?.trim()) {
+    return {
+      saferUrl,
+      preview: api.preview
+        ? {
+            ...api.preview,
+            ...directoryPreview,
+            legalName: directoryPreview.legalName ?? api.preview.legalName,
+            physicalAddress: directoryPreview.physicalAddress ?? api.preview.physicalAddress,
+            safetyRating: directoryPreview.safetyRating ?? api.preview.safetyRating,
+            allowedToOperate: directoryPreview.allowedToOperate ?? api.preview.allowedToOperate,
+          }
+        : directoryPreview,
+      lookup: api.lookup,
+    };
+  }
+
+  if (api.preview) {
+    return { saferUrl, preview: api.preview, lookup: api.lookup };
   }
 
   if (directoryPreview) {
-    return { saferUrl, preview: directoryPreview };
+    return { saferUrl, preview: directoryPreview, lookup: api.lookup };
   }
 
-  return { saferUrl, preview: null };
+  return { saferUrl, preview: null, lookup: api.lookup };
 }
 
 export function carrierTypeLabel(type: CarrierNumberType): string {
