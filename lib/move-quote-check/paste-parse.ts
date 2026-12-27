@@ -6,11 +6,13 @@
 import type {
   CompanyRole,
   EstimateType,
+  MoveScope,
   PaymentMethod,
   QuoteCheckAnswers,
   ValuationType,
   YesNoUnsure,
 } from '@/lib/move-quote-check/types';
+import { detectBrokerLanguage } from '@/lib/move-quote-check/broker-language';
 
 export type PasteSuggestion = {
   field: keyof QuoteCheckAnswers;
@@ -24,6 +26,399 @@ export type PasteParseResult = {
   /** Short list of what was noticed (for UI) */
   notices: string[];
 };
+
+const STATE_CODE =
+  'AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC';
+
+const STATE_NAMES: [string, string][] = [
+  ['new hampshire', 'NH'],
+  ['new jersey', 'NJ'],
+  ['new mexico', 'NM'],
+  ['new york', 'NY'],
+  ['north carolina', 'NC'],
+  ['north dakota', 'ND'],
+  ['rhode island', 'RI'],
+  ['south carolina', 'SC'],
+  ['south dakota', 'SD'],
+  ['west virginia', 'WV'],
+  ['district of columbia', 'DC'],
+  ['alabama', 'AL'],
+  ['alaska', 'AK'],
+  ['arizona', 'AZ'],
+  ['arkansas', 'AR'],
+  ['california', 'CA'],
+  ['colorado', 'CO'],
+  ['connecticut', 'CT'],
+  ['delaware', 'DE'],
+  ['florida', 'FL'],
+  ['georgia', 'GA'],
+  ['hawaii', 'HI'],
+  ['idaho', 'ID'],
+  ['illinois', 'IL'],
+  ['indiana', 'IN'],
+  ['iowa', 'IA'],
+  ['kansas', 'KS'],
+  ['kentucky', 'KY'],
+  ['louisiana', 'LA'],
+  ['maine', 'ME'],
+  ['maryland', 'MD'],
+  ['massachusetts', 'MA'],
+  ['michigan', 'MI'],
+  ['minnesota', 'MN'],
+  ['mississippi', 'MS'],
+  ['missouri', 'MO'],
+  ['montana', 'MT'],
+  ['nebraska', 'NE'],
+  ['nevada', 'NV'],
+  ['ohio', 'OH'],
+  ['oklahoma', 'OK'],
+  ['oregon', 'OR'],
+  ['pennsylvania', 'PA'],
+  ['tennessee', 'TN'],
+  ['texas', 'TX'],
+  ['utah', 'UT'],
+  ['vermont', 'VT'],
+  ['virginia', 'VA'],
+  ['washington', 'WA'],
+  ['wisconsin', 'WI'],
+  ['wyoming', 'WY'],
+];
+
+function stateInSegment(segment: string): string | null {
+  const comma = segment.match(new RegExp(`,\\s*(${STATE_CODE})\\b`, 'i'));
+  if (comma?.[1]) return comma[1].toUpperCase();
+  // "Hoboken NJ 07030" has no comma. Check the code before a full state name so
+  // "Washington NJ 07882" stays New Jersey instead of matching the city name.
+  const codeZip = segment.match(
+    new RegExp(`\\b(${STATE_CODE})\\s+\\d{5}(?:-\\d{4})?\\b`, 'i')
+  );
+  if (codeZip?.[1]) return codeZip[1].toUpperCase();
+  const lower = segment.toLowerCase();
+  for (const [name, code] of STATE_NAMES) {
+    if (lower.includes(name)) return code;
+  }
+  return null;
+}
+
+const ORIGIN_LABEL = '(?:pickup|origin|loading)';
+// "Delivery:" is a destination. "Delivery window:" and "Delivery spread:" are not.
+const DESTINATION_LABEL = '(?:destination|unloading|delivery(?!\\s+(?:window|spread)))';
+
+const MAX_LABEL_WORDS = 2;
+
+/** Words that describe the deposit, so they stay out of the next field label. */
+const DEPOSIT_TERM =
+  /^(?:non-?refundable|refundable|within|days?)$/i;
+
+function isDepositTermWord(word: string): boolean {
+  return DEPOSIT_TERM.test(word);
+}
+
+/** A decimal in $300.00 is not the end of a sentence. */
+function isDecimalPoint(text: string, index: number): boolean {
+  return (
+    text[index] === '.' &&
+    index > 0 &&
+    index + 1 < text.length &&
+    /\d/.test(text[index - 1]) &&
+    /\d/.test(text[index + 1])
+  );
+}
+
+function indexOfSentenceDot(text: string): number {
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] === '.' && !isDecimalPoint(text, i)) return i;
+  }
+  return -1;
+}
+
+function lastIndexOfSentenceDot(text: string): number {
+  for (let i = text.length - 1; i >= 0; i--) {
+    if (text[i] === '.' && !isDecimalPoint(text, i)) return i;
+  }
+  return -1;
+}
+
+const STREET_OR_UNIT =
+  /^(?:street|st|avenue|ave|road|rd|drive|dr|lane|ln|boulevard|blvd|court|ct|place|pl|way|circle|cir|terrace|ter|parkway|pkwy|highway|hwy|apt|apartment|suite|unit|ste|floor|bldg|building)$/i;
+
+const STATE_NAME_SET = new Set(STATE_NAMES.map(([name]) => name));
+
+function isStateCodeWord(word: string): boolean {
+  return new RegExp(`^(?:${STATE_CODE})$`, 'i').test(word);
+}
+
+/** True when this word still belongs to the address, not the next label. */
+function endsAddress(words: string[], index: number): boolean {
+  const word = words[index];
+  if (/\d/.test(word)) return true;
+  if (STREET_OR_UNIT.test(word)) return true;
+  if (isStateCodeWord(word)) return true;
+  const lower = word.toLowerCase();
+  if (STATE_NAME_SET.has(lower)) return true;
+  const prev = index > 0 ? words[index - 1].toLowerCase() : '';
+  if (prev && STATE_NAME_SET.has(`${prev} ${lower}`)) return true;
+  const prev2 = index > 1 ? words[index - 2].toLowerCase() : '';
+  if (prev && prev2 && STATE_NAME_SET.has(`${prev2} ${prev} ${lower}`)) return true;
+  return false;
+}
+
+/**
+ * Any "Label:" field, including labels this parser does not score.
+ * A colon is required so "non-refundable" and "deposit is" stay in the sentence.
+ * The token touching the colon is always part of the label, even when it is a
+ * state code ("Customer ID:") or a number ("Address 2:"). Earlier words still
+ * stop at the street, the city, or a deposit term, so "Florida Delivery:" stays
+ * "Delivery:" and "non-refundable Total:" stays "Total:".
+ * Returns the index of the label word, or -1.
+ */
+function indexOfFieldLabel(segment: string): number {
+  const colonRe = /:/g;
+  let colon: RegExpExecArray | null;
+  const token = "(?:[A-Za-z][A-Za-z0-9.&'/-]*|\\d{1,6})";
+  while ((colon = colonRe.exec(segment)) !== null) {
+    const before = segment.slice(0, colon.index);
+    const tail = before.match(new RegExp(`${token}(?:\\s+${token}){0,5}\\s*$`));
+    if (!tail || tail.index === undefined) continue;
+    const words = tail[0].trim().split(/\s+/);
+    const kept: string[] = [];
+    for (let i = words.length - 1; i >= 0 && kept.length < MAX_LABEL_WORDS; i--) {
+      if (kept.length > 0 && (endsAddress(words, i) || isDepositTermWord(words[i]))) break;
+      kept.push(words[i]);
+    }
+    if (kept.length === 0) continue;
+    kept.reverse();
+    const label = kept.join(' ');
+    if (/^https?$/i.test(label)) continue;
+    if (!kept.some((word) => /[A-Za-z]{2,}/.test(word))) continue;
+    const rel = tail[0].trimEnd().lastIndexOf(label);
+    if (rel < 0) continue;
+    return tail.index + rel;
+  }
+  return -1;
+}
+
+function hasCityAndState(segment: string): boolean {
+  const codeZip = segment.match(
+    new RegExp(`\\b(?:${STATE_CODE})\\s+\\d{5}(?:-\\d{4})?\\b`, 'i')
+  );
+  if (codeZip && codeZip.index !== undefined) {
+    return /[A-Za-z]{2,}/.test(segment.slice(0, codeZip.index));
+  }
+  const comma = segment.match(new RegExp(`,\\s*(?:${STATE_CODE})\\b`, 'i'));
+  if (comma && comma.index !== undefined) {
+    return /[A-Za-z]{2,}/.test(segment.slice(0, comma.index));
+  }
+  const lower = segment.toLowerCase();
+  for (const [name] of STATE_NAMES) {
+    const at = lower.lastIndexOf(name);
+    if (at <= 0) continue;
+    const after = lower.slice(at + name.length).trim();
+    if (after && !/^\d{5}(?:-\d{4})?$/.test(after)) continue;
+    const before = lower.slice(0, at).replace(/[^a-z]+/g, ' ').trim();
+    if (before) return true;
+  }
+  return false;
+}
+
+function isAddressContinuation(line: string): boolean {
+  const t = line.trim();
+  if (!t || t.length > 80 || /[.!?]/.test(t)) return false;
+  if (indexOfFieldLabel(t) === 0) return false;
+  if (new RegExp(`,\\s*(?:${STATE_CODE})\\b`, 'i').test(t)) return true;
+  if (new RegExp(`\\b(?:${STATE_CODE})\\s+\\d{5}(?:-\\d{4})?\\b`, 'i').test(t)) return true;
+  const lower = t.toLowerCase();
+  for (const [name] of STATE_NAMES) {
+    const at = lower.lastIndexOf(name);
+    if (at < 0) continue;
+    const after = lower.slice(at + name.length).trim();
+    if (after && !/^\d{5}(?:-\d{4})?$/.test(after)) continue;
+    const before = lower.slice(0, at).trim();
+    const words = before ? before.split(/\s+/) : [];
+    if (words.length >= 1 && words.length <= 4) return true;
+  }
+  return /^(?:\d{1,6}\s+\S|apt\.?\b|suite\b|unit\b|ste\.?\b|#\s*\w)/i.test(t);
+}
+
+function labeledSegment(text: string, label: string): string | null {
+  const opener = new RegExp(`${label}\\s*[:\\-]\\s*`, 'i');
+  const found = opener.exec(text);
+  if (!found || found.index === undefined) return null;
+  const valueStart = found.index + found[0].length;
+  const rest = text.slice(valueStart);
+  let end = rest.length;
+  const nl = rest.indexOf('\n');
+  const dot = rest.indexOf('.');
+  if (nl >= 0) end = Math.min(end, nl);
+  if (dot >= 0) end = Math.min(end, dot);
+  const first = rest.slice(0, end);
+  const labelAt = indexOfFieldLabel(first);
+  const stoppedByLabel = labelAt >= 0;
+  const segment = (stoppedByLabel ? first.slice(0, labelAt) : first).trim();
+  if (!segment) return null;
+  const stoppedByPeriod = dot >= 0 && (nl < 0 || dot <= nl);
+  if (stoppedByLabel || nl < 0 || stoppedByPeriod || hasCityAndState(segment)) return segment;
+
+  let combined = segment;
+  const lines = rest.slice(end + 1).split('\n');
+  for (let i = 0; i < lines.length && i < 3; i++) {
+    if (hasCityAndState(combined)) break;
+    const raw = lines[i].trim();
+    if (!raw) break;
+    const cut = indexOfFieldLabel(raw);
+    const piece = (cut > 0 ? raw.slice(0, cut) : cut === 0 ? '' : raw).trim();
+    if (!piece || !isAddressContinuation(piece)) break;
+    combined = `${combined} ${piece}`.trim();
+    if (cut >= 0 || hasCityAndState(combined)) break;
+  }
+  return combined;
+}
+
+const FEE_WORD = String.raw`fees?|charges?|penalt(?:y|ies)|surcharges?`;
+const SUBJECT_GLUE =
+  /^(?:and|or|no|not|nor|a|an|the|is|are|was|were|be|been|being|within|of|to|for|with|plus|also|but|if|when|that|this|any|all|our|your|applies|apply|required|due|amount|payment|balance|which|it|portion|sum)$/i;
+
+/**
+ * Start of a different fee or service. The index is the first word of that
+ * phrase, so deposit words before it ("non-refundable", "7 days", "no") stay.
+ */
+function otherMoneySubject(segment: string): number {
+  const feeRe = new RegExp(`\\b(?:${FEE_WORD})\\b`, 'gi');
+  let match: RegExpExecArray | null;
+  while ((match = feeRe.exec(segment)) !== null) {
+    const before = segment.slice(0, match.index);
+    const words = [...before.matchAll(/[A-Za-z][A-Za-z0-9.&'/-]*/g)];
+    let nameAt: number | null = null;
+    let depositFee = false;
+    for (let i = words.length - 1; i >= 0 && words.length - 1 - i < 3; i--) {
+      const word = words[i][0];
+      const at = words[i].index ?? 0;
+      const after = before.slice(at + word.length, nameAt ?? before.length);
+      if (!/^\s*$/.test(after)) break;
+      if (SUBJECT_GLUE.test(word) || isDepositTermWord(word)) break;
+      if (/^deposit$/i.test(word)) {
+        depositFee = true;
+        break;
+      }
+      nameAt = at;
+    }
+    if (depositFee && nameAt == null) continue;
+    return nameAt ?? match.index;
+  }
+
+  const serviceRe = new RegExp(
+    `\\b([A-Za-z][A-Za-z0-9.&'/-]*)\\s+(?:is|are)\\s+non-?refundable\\b`,
+    'gi'
+  );
+  while ((match = serviceRe.exec(segment)) !== null) {
+    const word = match[1];
+    if (/^deposit$/i.test(word) || SUBJECT_GLUE.test(word) || isDepositTermWord(word)) continue;
+    if (new RegExp(`^(?:${FEE_WORD})$`, 'i').test(word)) continue;
+    return match.index;
+  }
+  return -1;
+}
+
+/** Text around one "deposit", stopped at the next label, sentence, or other fee. */
+function depositClauses(text: string): string[] {
+  const clauses: string[] = [];
+  const re = /\bdeposit\b/gi;
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(text)) !== null) {
+    const before = text.slice(0, match.index);
+    let start = 0;
+    const nl = before.lastIndexOf('\n');
+    const dot = lastIndexOfSentenceDot(before);
+    if (nl >= 0) start = nl + 1;
+    if (dot >= 0) start = Math.max(start, dot + 1);
+    const look = before.slice(start);
+    if (indexOfFieldLabel(look) >= 0 || otherMoneySubject(look) >= 0) start = match.index;
+
+    const rest = text.slice(match.index + match[0].length);
+    let end = rest.length;
+    const restNl = rest.indexOf('\n');
+    const restDot = indexOfSentenceDot(rest);
+    if (restNl >= 0) end = Math.min(end, restNl);
+    if (restDot >= 0) end = Math.min(end, restDot);
+    const window = rest.slice(0, end);
+    const labelAt = indexOfFieldLabel(window);
+    if (labelAt >= 0) end = Math.min(end, labelAt);
+    const subjectAt = otherMoneySubject(rest.slice(0, end));
+    if (subjectAt >= 0) end = Math.min(end, subjectAt);
+    clauses.push(text.slice(start, match.index + match[0].length + end));
+  }
+  return clauses;
+}
+
+/** Gap that may contain $300.00 and must not treat that decimal as a period. */
+const CLAUSE_GAP = String.raw`(?:[^\n.]|\.(?=\d))`;
+
+function clauseSaysDepositNonRefundable(clause: string): boolean {
+  if (
+    new RegExp(
+      String.raw`\bnon-?refundable(?:\s+(?:initial|required|upfront|booking|the|a|an|\$?\d[\d,]*(?:\.\d{2})?)){0,4}\s+deposit\b`,
+      'i'
+    ).test(clause)
+  ) {
+    return true;
+  }
+  const re = new RegExp(String.raw`\bdeposit\b(${CLAUSE_GAP}{0,80}?)\bnon-?refundable\b`, 'gi');
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(clause)) !== null) {
+    if (indexOfFieldLabel(match[1]) !== -1) continue;
+    if (otherMoneySubject(match[1]) !== -1) continue;
+    if (/\brefundable\b/i.test(match[1].replace(/non-?refundable/gi, ''))) continue;
+    return true;
+  }
+  return false;
+}
+
+/** Days tied to a non-refundable deposit, on the deposit's own clause only. */
+function nonRefundableWindowDays(text: string): string | null {
+  for (const clause of depositClauses(text)) {
+    if (!clauseSaysDepositNonRefundable(clause)) continue;
+    const after = new RegExp(
+      String.raw`\bnon-?refundable\b(${CLAUSE_GAP}{0,80}?)(\d{1,3})\s+days\b`,
+      'gi'
+    );
+    let match: RegExpExecArray | null;
+    while ((match = after.exec(clause)) !== null) {
+      if (indexOfFieldLabel(match[1]) !== -1) continue;
+      if (otherMoneySubject(match[1]) !== -1) continue;
+      return String(Number(match[2]));
+    }
+    const before = new RegExp(
+      String.raw`\bwithin\s+(\d{1,3})\s+days\b(${CLAUSE_GAP}{0,80}?)\bnon-?refundable\b`,
+      'gi'
+    );
+    while ((match = before.exec(clause)) !== null) {
+      if (indexOfFieldLabel(match[2]) !== -1) continue;
+      if (otherMoneySubject(match[2]) !== -1) continue;
+      if (!/\bdeposit\b/i.test(match[2])) continue;
+      return String(Number(match[1]));
+    }
+  }
+  return null;
+}
+
+function depositMarkedNonRefundable(text: string): boolean {
+  return depositClauses(text).some(clauseSaysDepositNonRefundable);
+}
+
+/** Interstate when labeled origin and destination states differ. */
+export function parseMoveScope(raw: string): MoveScope {
+  const text = raw.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+  const origin = labeledSegment(text, ORIGIN_LABEL);
+  const destination = labeledSegment(text, DESTINATION_LABEL);
+  const originState = origin ? stateInSegment(origin) : null;
+  const destinationState = destination ? stateInSegment(destination) : null;
+  if (originState && destinationState) {
+    return originState === destinationState ? 'intrastate' : 'interstate';
+  }
+  if (/\bintrastate\b/i.test(text) && !/\binterstate\b/i.test(text)) return 'intrastate';
+  if (/\binterstate\b/i.test(text)) return 'interstate';
+  return 'unknown';
+}
 
 function moneyCandidates(text: string): number[] {
   const out: number[] = [];
@@ -104,20 +499,26 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     notices.push(`MC-${mcMatch[1]}`);
   }
 
-  // Broker language — carriers that haul stay on the carrier branch below.
-  if (
-    /\bbroker\b|\bnetwork\s+of\s+carriers\b|\bwe\s+(?:will\s+|'ll\s+)?arrange\b|\barrange(?:s|d)?\s+(?:for\s+)?(?:transportation|shipment|your\s+move|the\s+move|a\s+carrier|carriers)\b/i.test(
-      text
-    )
-  ) {
+  // Broker language. The word "broker" is explicit. Suggestive phrases are not a verdict.
+  // Negations ("we are not a broker", "our own crews") do not set a broker signal.
+  const brokerHit = detectBrokerLanguage(text);
+  if (brokerHit.kind === 'explicit') {
     suggestions.push({
       field: 'companyRole',
       value: 'broker' satisfies CompanyRole,
-      note: 'Broker / arrange-transport language found',
+      note: 'Estimate describes the company as a broker',
+      confidence: 'high',
+    });
+    notices.push('Broker self-description');
+  } else if (brokerHit.kind === 'wording') {
+    suggestions.push({
+      field: 'brokerWordingPhrase',
+      value: brokerHit.phrase,
+      note: `Wording suggests a broker: “${brokerHit.phrase}”`,
       confidence: 'medium',
     });
-    notices.push('Possible broker language');
-  } else if (/\bmotor\s+carrier\b|\bhousehold\s+goods\s+carrier\b/i.test(text)) {
+    notices.push('Wording suggests a broker arranges this move');
+  } else if (/\bmotor\s+carrier\b|\bhousehold\s+goods\s+carrier\b|\bour own crews\b/i.test(text)) {
     suggestions.push({
       field: 'companyRole',
       value: 'carrier' satisfies CompanyRole,
@@ -354,6 +755,109 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     notices.push(`Possible deposit $${depositAmount.toLocaleString('en-US')}`);
   }
 
+  const moveScope = parseMoveScope(text);
+  if (moveScope !== 'unknown') {
+    suggestions.push({
+      field: 'moveScope',
+      value: moveScope,
+      note:
+        moveScope === 'interstate'
+          ? 'Origin and destination are in different states'
+          : 'Origin and destination are in the same state',
+      confidence: 'high',
+    });
+  }
+
+  if (/\bwaiv(?:e|es|ed|ing)\b[^.]{0,80}\bsurvey\b/i.test(text)) {
+    suggestions.push({
+      field: 'surveyWaived',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'Shipper waives a physical survey',
+      confidence: 'high',
+    });
+    notices.push('Physical survey waiver');
+  }
+
+  if (
+    /\bno itemized inventory\b/i.test(text) ||
+    /\bitemized inventory is not attached\b/i.test(text) ||
+    /\bwithout an itemized inventory\b/i.test(text)
+  ) {
+    suggestions.push({
+      field: 'itemizedInventoryMissing',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'No itemized inventory is attached',
+      confidence: 'high',
+    });
+    suggestions.push({
+      field: 'inventoryDetail',
+      value: 'little_or_none',
+      note: 'No itemized inventory is attached',
+      confidence: 'high',
+    });
+    notices.push('Itemized inventory is not attached');
+  }
+
+  const nonRefundableDays = nonRefundableWindowDays(text);
+  if (nonRefundableDays) {
+    suggestions.push({
+      field: 'depositNonRefundableWithinDays',
+      value: nonRefundableDays,
+      note: `Deposit is non-refundable within ${nonRefundableDays} days of the move date`,
+      confidence: 'high',
+    });
+    suggestions.push({
+      field: 'depositNonRefundable',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'Deposit is non-refundable',
+      confidence: 'high',
+    });
+    notices.push(`Non-refundable within ${nonRefundableDays} days`);
+  } else if (depositMarkedNonRefundable(text)) {
+    suggestions.push({
+      field: 'depositNonRefundable',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'Deposit is non-refundable',
+      confidence: 'high',
+    });
+    notices.push('Deposit is non-refundable');
+  }
+
+  const serviceWindow = text.match(
+    /(?:delivery|pickup)\s+(?:window|spread)\s*[:\-]?\s*[^.\n]{0,48}/i
+  );
+  if (serviceWindow) {
+    const opener = serviceWindow[0].match(
+      /^(?:delivery|pickup)\s+(?:window|spread)\s*[:\-]?\s*/i
+    );
+    const head = opener?.[0].length ?? 0;
+    const rest = serviceWindow[0].slice(head);
+    const cut = indexOfFieldLabel(rest);
+    const phrase = `${serviceWindow[0].slice(0, head)}${cut >= 0 ? rest.slice(0, cut) : rest}`
+      .replace(/\s+/g, ' ')
+      .trim();
+    suggestions.push({
+      field: 'serviceWindowPhrase',
+      value: phrase,
+      note: 'Pickup or delivery window found',
+      confidence: 'medium',
+    });
+  }
+
+  if (
+    /\b(?:long carry|stairs|shuttle|packing materials)\b[^.]{0,60}\b(?:extra|may apply|billed)\b/i.test(
+      text
+    ) ||
+    /\b(?:extra|additional)\s+(?:charges|fees)\b/i.test(text)
+  ) {
+    suggestions.push({
+      field: 'extraFeesNoted',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'Extra fees are named on the estimate',
+      confidence: 'medium',
+    });
+  }
+
   // Company name — first line-ish with Moving/Movers/Van
   const companyLine = text.match(
     /(?:^|\n)\s*([A-Z][A-Za-z0-9&.'\-\s]{2,60}(?:Moving|Movers|Van\s+Lines|Relocation|Transport)[A-Za-z0-9&.'\-\s]{0,40})/
@@ -410,7 +914,8 @@ export function applyPasteSuggestions(
     const isDefaultEnum =
       current === 'not_sure' ||
       current === 'unclear' ||
-      current === 'none';
+      current === 'none' ||
+      current === 'unknown';
     if (!force && !isEmptyString && !isDefaultEnum) continue;
 
     Object.assign(next, { [s.field]: s.value });

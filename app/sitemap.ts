@@ -96,6 +96,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/moving-calculator',
     '/tools/move-quote-check',
     '/tools/move-quote-check/compare',
+    // Quote Check results stay in the browser. Do not add a dynamic report path here.
     '/verify-dot',
     '/review',
     '/compare',
@@ -106,7 +107,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...resourceRoutes,
   ];
 
-  const staticPages = coreStaticRoutes.map((route) => {
+  const indexableCoreRoutes = coreStaticRoutes.filter((route) => {
+    if (!route.startsWith('/tools/move-quote-check')) return true;
+    return route === '/tools/move-quote-check' || route === '/tools/move-quote-check/compare';
+  });
+
+  const staticPages = indexableCoreRoutes.map((route) => {
     const isCluster = route.startsWith('/moving-to/') && route !== '/moving-to';
     const isResource =
       route.startsWith('/resources') || route === '/moving-calculator';
