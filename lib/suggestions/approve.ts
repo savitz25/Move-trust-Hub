@@ -2,7 +2,12 @@ import 'server-only';
 
 import { computeReputationScore } from '@/data/seed-companies';
 import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
-import { planFmcsaRawWrite, readFmcsaComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
+import {
+  normalizeFmcsaUsdot,
+  planFmcsaRawWrite,
+  readFmcsaComplaintEvidence,
+  usdotOnFmcsaRaw,
+} from '@/lib/fmcsa/complaint-evidence';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import { fetchFmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/fetch-carrier';
 import { logger } from '@/lib/logging/logger';
@@ -60,6 +65,37 @@ export type CompanySuggestionRow = {
   selected_counties?: Json | null;
 };
 
+/**
+ * Stops an approval whose FMCSA data names a carrier other than the suggested one. That
+ * carrier's name, phone and address would otherwise be published under this suggestion.
+ * Uses the suggestion's own USDOT in every scope: an intrastate approval drops the USDOT
+ * from the listing but still takes contact details from the stored record.
+ */
+function assertSuggestionUsdotMatchesFmcsa(
+  suggestion: CompanySuggestionRow,
+  liveSnapshot: { dotNumber?: string | null; raw?: unknown } | null
+): void {
+  const expected = normalizeFmcsaUsdot(suggestion.usdot);
+  if (!expected) return;
+  const named = [
+    { source: 'live FMCSA lookup', usdot: normalizeFmcsaUsdot(liveSnapshot?.dotNumber) },
+    { source: 'live FMCSA record', usdot: usdotOnFmcsaRaw(liveSnapshot?.raw) },
+    { source: 'stored FMCSA record', usdot: usdotOnFmcsaRaw(suggestion.fmcsa_raw) },
+  ];
+  const mismatch = named.find(({ usdot }) => usdot !== null && usdot !== expected);
+  if (!mismatch) return;
+  logger.error('approve.blocked_usdot_mismatch', {
+    suggestionId: suggestion.id,
+    usdot: expected,
+    otherUsdot: mismatch.usdot,
+    source: mismatch.source,
+  });
+  throw new Error(
+    `USDOT mismatch: this suggestion is for USDOT ${expected}, but the ${mismatch.source} is for ` +
+      `USDOT ${mismatch.usdot}. Nothing was published. Correct the USDOT or the FMCSA data, then approve again.`
+  );
+}
+
 export async function approveSuggestionToCompany(
   suggestion: CompanySuggestionRow
 ): Promise<{ companyId: string; slug: string } | null> {
@@ -82,6 +118,9 @@ export async function approveSuggestionToCompany(
       });
     }
   }
+
+  // Outside the lookup's try/catch, and before the intrastate reroute clears the USDOT.
+  assertSuggestionUsdotMatchesFmcsa(suggestion, liveSnapshot);
 
   let snapshot =
     serviceScope === 'intrastate'
