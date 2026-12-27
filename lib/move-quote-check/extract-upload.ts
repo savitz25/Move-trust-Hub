@@ -95,7 +95,15 @@ export function extractTextFromPdfBinary(buf: ArrayBuffer): string {
     if (out[out.length - 1] === c) continue;
     out.push(c);
   }
-  return out.join(' ').replace(/\s+/g, ' ').trim();
+  return collapseExtractedLines(out.join(' '));
+}
+
+/**
+ * PDF text harvest and image OCR both flatten lines into one string.
+ * Field boundaries are then the next label inside paste-parse.
+ */
+export function collapseExtractedLines(text: string): string {
+  return text.replace(/\s+/g, ' ').trim();
 }
 
 function qualityFromText(text: string, suggestionCount: number): UploadExtractQuality {
@@ -124,7 +132,7 @@ async function extractFromImage(file: File): Promise<{ text: string; method: 'im
     )) as TesseractMod | { default: TesseractMod };
     const Tesseract = 'recognize' in mod ? mod : (mod as { default: TesseractMod }).default;
     const result = await Tesseract.recognize(file, 'eng');
-    const text = (result?.data?.text ?? '').replace(/\s+/g, ' ').trim();
+    const text = collapseExtractedLines(result?.data?.text ?? '');
     if (text.length >= 20) return { text, method: 'image_ocr' };
   } catch {
     /* CDN blocked or OCR failed */

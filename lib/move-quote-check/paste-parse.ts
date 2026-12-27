@@ -100,17 +100,80 @@ function stateInSegment(segment: string): string | null {
   return null;
 }
 
-function labeledSegment(text: string, label: string): string | null {
-  const match = text.match(new RegExp(`${label}\\s*[:\\-]\\s*([^\\n.]{0,120})`, 'i'));
-  return match?.[1]?.trim() ?? null;
+/**
+ * Next labeled field. Longer labels come first so "Delivery window:" is not read
+ * as a destination. A label needs a colon or hyphen, so prose like "deposit is"
+ * stays inside the sentence.
+ */
+const NEXT_FIELD_LABEL =
+  /\b(?:pickup\s+window|delivery\s+window|pickup|origin|loading|destination|unloading|delivery|deposit|usdot|dot|mc|valuation|estimate|company|shipper|move\s+date)\s*[:\-]/i;
+
+const ORIGIN_LABEL = '(?:pickup|origin|loading)';
+const DESTINATION_LABEL = '(?:destination|unloading|delivery(?!\\s+window))';
+
+function isAddressContinuation(line: string): boolean {
+  const t = line.trim();
+  if (!t || t.length > 80 || /[.!?]/.test(t)) return false;
+  if (t.search(NEXT_FIELD_LABEL) === 0) return false;
+  if (new RegExp(`,\\s*(?:${STATE_CODE})\\b`, 'i').test(t)) return true;
+  if (new RegExp(`\\b(?:${STATE_CODE})\\s+\\d{5}(?:-\\d{4})?\\b`, 'i').test(t)) return true;
+  const lower = t.toLowerCase();
+  for (const [name] of STATE_NAMES) {
+    const at = lower.lastIndexOf(name);
+    if (at < 0) continue;
+    const after = lower.slice(at + name.length).trim();
+    if (after && !/^\d{5}(?:-\d{4})?$/.test(after)) continue;
+    const before = lower.slice(0, at).trim();
+    const words = before ? before.split(/\s+/) : [];
+    if (words.length >= 1 && words.length <= 4) return true;
+  }
+  return /^(?:\d{1,6}\s+\S|apt\.?\b|suite\b|unit\b|ste\.?\b|#\s*\w)/i.test(t);
 }
 
-/** Days tied to a non-refundable deposit, on the same line only. */
+function labeledSegment(text: string, label: string): string | null {
+  const opener = new RegExp(`${label}\\s*[:\\-]\\s*`, 'i');
+  const found = opener.exec(text);
+  if (!found || found.index === undefined) return null;
+  const valueStart = found.index + found[0].length;
+  const rest = text.slice(valueStart);
+  let end = rest.length;
+  const nl = rest.indexOf('\n');
+  const dot = rest.indexOf('.');
+  if (nl >= 0) end = Math.min(end, nl);
+  if (dot >= 0) end = Math.min(end, dot);
+  const first = rest.slice(0, end);
+  const labelAt = first.search(NEXT_FIELD_LABEL);
+  const stoppedByLabel = labelAt >= 0;
+  const segment = (stoppedByLabel ? first.slice(0, labelAt) : first).trim();
+  if (!segment) return null;
+  const stoppedByPeriod = dot >= 0 && (nl < 0 || dot <= nl);
+  if (stoppedByLabel || nl < 0 || stoppedByPeriod) return segment;
+
+  let combined = segment;
+  const lines = rest.slice(end + 1).split('\n');
+  for (let i = 0; i < lines.length && i < 3; i++) {
+    const raw = lines[i].trim();
+    if (!raw) break;
+    const cut = raw.search(NEXT_FIELD_LABEL);
+    const piece = (cut > 0 ? raw.slice(0, cut) : cut === 0 ? '' : raw).trim();
+    if (!piece || !isAddressContinuation(piece)) break;
+    combined = `${combined} ${piece}`.trim();
+    if (cut >= 0) break;
+  }
+  return combined;
+}
+
+/** Days tied to a non-refundable deposit, on the same clause only. */
 function nonRefundableWindowDays(text: string): string | null {
-  const after = text.match(/\bnon-?refundable\b[^.\n]{0,80}?(\d{1,3})\s+days\b/i);
-  if (after?.[1]) return String(Number(after[1]));
-  const before = text.match(/\bwithin\s+(\d{1,3})\s+days\b[^.\n]{0,80}?\bnon-?refundable\b/i);
-  if (before?.[1]) return String(Number(before[1]));
+  const after = /\bnon-?refundable\b([^.\n]{0,80}?)(\d{1,3})\s+days\b/gi;
+  let match: RegExpExecArray | null;
+  while ((match = after.exec(text)) !== null) {
+    if (match[1].search(NEXT_FIELD_LABEL) === -1) return String(Number(match[2]));
+  }
+  const before = /\bwithin\s+(\d{1,3})\s+days\b([^.\n]{0,80}?)\bnon-?refundable\b/gi;
+  while ((match = before.exec(text)) !== null) {
+    if (match[2].search(NEXT_FIELD_LABEL) === -1) return String(Number(match[1]));
+  }
   return null;
 }
 
@@ -124,8 +187,8 @@ function depositMarkedNonRefundable(text: string): boolean {
 /** Interstate when labeled origin and destination states differ. */
 export function parseMoveScope(raw: string): MoveScope {
   const text = raw.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
-  const origin = labeledSegment(text, '(?:pickup|origin|loading)');
-  const destination = labeledSegment(text, '(?:delivery|destination|unloading)');
+  const origin = labeledSegment(text, ORIGIN_LABEL);
+  const destination = labeledSegment(text, DESTINATION_LABEL);
   const originState = origin ? stateInSegment(origin) : null;
   const destinationState = destination ? stateInSegment(destination) : null;
   if (originState && destinationState) {
@@ -543,9 +606,18 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     /(?:delivery|pickup)\s+(?:window|spread)\s*[:\-]?\s*[^.\n]{0,48}/i
   );
   if (serviceWindow) {
+    const opener = serviceWindow[0].match(
+      /^(?:delivery|pickup)\s+(?:window|spread)\s*[:\-]?\s*/i
+    );
+    const head = opener?.[0].length ?? 0;
+    const rest = serviceWindow[0].slice(head);
+    const cut = rest.search(NEXT_FIELD_LABEL);
+    const phrase = `${serviceWindow[0].slice(0, head)}${cut >= 0 ? rest.slice(0, cut) : rest}`
+      .replace(/\s+/g, ' ')
+      .trim();
     suggestions.push({
       field: 'serviceWindowPhrase',
-      value: serviceWindow[0].replace(/\s+/g, ' ').trim(),
+      value: phrase,
       note: 'Pickup or delivery window found',
       confidence: 'medium',
     });
