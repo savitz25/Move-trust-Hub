@@ -110,6 +110,106 @@ test('full verification action preserves a directory out-of-service warning over
   assert.equal(result.preview?.outOfService, 'Yes');
 });
 
+test('full verification action keeps missing authority unavailable in both snapshot fallback shapes', async () => {
+  process.env.FMCSA_WEB_KEY = 'test-key';
+  carrierPayload = { legalName: 'Missing Authority Carrier', allowedToOperate: 'Y' };
+  directoryResult = { preview: null };
+
+  suggestionResult = {
+    fmcsaPreview: {
+      legalName: 'Missing Authority Carrier',
+      authorityStatus: 'Registered',
+      source: 'fmcsa_api',
+    },
+  };
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const first = await verifyCarrierNumber({ query: '76235' });
+  assert.equal(first.authorityLookup?.status, 'missing');
+  assert.equal(first.preview?.authorityStatus, undefined);
+  assert.doesNotMatch(first.preview?.authorityStatus ?? '', /registered|inactive/i);
+
+  suggestionResult = {
+    legalName: 'Missing Authority Carrier',
+    authorityStatus: 'Inactive',
+    fmcsaPreview: null,
+  };
+  const second = await verifyCarrierNumber({ query: '76235' });
+  assert.equal(second.authorityLookup?.status, 'missing');
+  assert.equal(second.preview?.authorityStatus, undefined);
+});
+
+test('full verification action preserves explicit active fallback authority', async () => {
+  process.env.FMCSA_WEB_KEY = 'test-key';
+  carrierPayload = { legalName: 'Active Fallback Carrier', allowedToOperate: 'Y' };
+  directoryResult = { preview: null };
+  suggestionResult = {
+    fmcsaPreview: {
+      legalName: 'Active Fallback Carrier',
+      authorityStatus: 'Common: Active',
+      commonAuthorityStatus: 'A',
+      source: 'fmcsa_api',
+    },
+  };
+
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+
+  assert.equal(result.authorityLookup?.status, 'live');
+  assert.equal(result.preview?.authorityStatus, 'Common: Active');
+});
+
+test('full verification action preserves explicit no-authority fallback data', async () => {
+  process.env.FMCSA_WEB_KEY = 'test-key';
+  carrierPayload = { legalName: 'Local Fallback Carrier', allowedToOperate: 'Y' };
+  directoryResult = { preview: null };
+  suggestionResult = {
+    fmcsaPreview: {
+      legalName: 'Local Fallback Carrier',
+      authorityStatus: 'Common: None · Contract: None · Broker: None',
+      commonAuthorityStatus: 'N',
+      contractAuthorityStatus: 'N',
+      brokerAuthorityStatus: 'N',
+      allowedToOperate: 'Y',
+      usdotStatus: 'ACTIVE',
+      source: 'fmcsa_api',
+    },
+  };
+
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+
+  assert.equal(result.authorityLookup?.status, 'not_authorized');
+  assert.match(result.preview?.authorityStatus ?? '', /Common: None/);
+});
+
+test('full verification action keeps live no-authority text when directory authority conflicts', async () => {
+  process.env.FMCSA_WEB_KEY = 'test-key';
+  carrierPayload = {
+    legalName: 'Conflicted Directory Carrier',
+    allowedToOperate: 'Y',
+    commonAuthorityStatus: 'N',
+    contractAuthorityStatus: 'N',
+    brokerAuthorityStatus: 'N',
+  };
+  directoryResult = {
+    slug: 'conflicted-directory-carrier',
+    name: 'Conflicted Directory Carrier',
+    preview: {
+      legalName: 'Conflicted Directory Carrier',
+      authorityStatus: 'Common: Active',
+      source: 'directory',
+    },
+  };
+  suggestionResult = null;
+
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+
+  assert.equal(result.authorityLookup?.status, 'not_authorized');
+  assert.match(result.preview?.authorityStatus ?? '', /Common: None/);
+  assert.doesNotMatch(result.preview?.authorityStatus ?? '', /Common: Active/);
+});
+
 test.after(() => {
   globalThis.fetch = originalFetch;
 });

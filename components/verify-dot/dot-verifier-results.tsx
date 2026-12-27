@@ -1,5 +1,6 @@
 'use client';
 
+import React from 'react';
 import Link from 'next/link';
 import { AssociationDisclosure } from '@/components/company/association-disclosure';
 import {
@@ -72,6 +73,9 @@ export function DotVerifierResults({
   const banner = resolveVerifyDotBannerState({
     usdotStatus: preview?.usdotStatus ?? null,
     allowedToOperate: preview?.allowedToOperate ?? null,
+    commonAuthorityStatus: preview?.commonAuthorityStatus ?? null,
+    contractAuthorityStatus: preview?.contractAuthorityStatus ?? null,
+    brokerAuthorityStatus: preview?.brokerAuthorityStatus ?? null,
     authorityStatus: preview?.authorityStatus ?? null,
     entityType: preview?.entityType ?? null,
     outOfService: preview?.outOfService ?? null,

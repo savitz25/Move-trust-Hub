@@ -156,6 +156,17 @@ export async function resolveCarrierPreview(
   }
 
   if (directoryPreview?.authorityStatus?.trim()) {
+    if (api.preview && api.lookup.reason === 'no_authority_fields') {
+      return {
+        saferUrl,
+        preview: {
+          ...api.preview,
+          outOfService: api.preview.outOfService ?? directoryPreview.outOfService,
+        },
+        lookup: api.lookup,
+      };
+    }
+
     return {
       saferUrl,
       preview: api.preview

@@ -60,6 +60,58 @@ function clientIpFromHeaders(headerStore: Headers): string | null {
   );
 }
 
+function hasText(value: unknown): boolean {
+  return typeof value === 'string' && value.trim().length > 0;
+}
+
+function fallbackAuthorityStatus(data: {
+  authorityStatus?: string | null;
+  fmcsaPreview?: (FmcsaPreview & {
+    commonAuthorityStatus?: string | null;
+    contractAuthorityStatus?: string | null;
+    brokerAuthorityStatus?: string | null;
+  }) | null;
+  fmcsaRaw?: Record<string, unknown> | null;
+}): string | undefined {
+  const preview = data.fmcsaPreview;
+  const raw = data.fmcsaRaw;
+  const status = data.authorityStatus ?? preview?.authorityStatus;
+  if (typeof status !== 'string' || !status.trim()) return undefined;
+
+  const explicitCodes = [
+    preview?.commonAuthorityStatus,
+    preview?.contractAuthorityStatus,
+    preview?.brokerAuthorityStatus,
+    raw?.commonAuthorityStatus,
+    raw?.contractAuthorityStatus,
+    raw?.brokerAuthorityStatus,
+  ].some(hasText);
+  const supplemental = raw?._supplemental;
+  const explicitRows =
+    supplemental && typeof supplemental === 'object'
+      ? Array.isArray((supplemental as { authority?: unknown }).authority) &&
+        (supplemental as { authority: unknown[] }).authority.length > 0
+      : false;
+  const normalized = status.trim().toLowerCase();
+
+  // fmcsaPreviewFromSnapshot derives these census labels when no OA fields exist.
+  if (!explicitCodes && !explicitRows && /^(active|inactive|registered)$/i.test(normalized)) {
+    return undefined;
+  }
+
+  // Labeled authority text is explicit even when the source did not expose raw codes.
+  if (
+    explicitCodes ||
+    explicitRows ||
+    /(?:common|contract|broker)\s*:/i.test(status) ||
+    /not authorized|no authority|authorized|none/i.test(status)
+  ) {
+    return status.trim();
+  }
+
+  return undefined;
+}
+
 export async function searchCarriersByNameState(
   raw: unknown
 ): Promise<NameStateSearchResult> {
@@ -160,6 +212,7 @@ export async function verifyCarrierNumber(
     if (fmcsa?.fmcsaPreview?.legalName) {
       preview = {
         ...fmcsa.fmcsaPreview,
+        authorityStatus: fallbackAuthorityStatus(fmcsa),
         outOfService: fmcsa.fmcsaPreview.outOfService ?? preservedOutOfService,
       };
     } else if (fmcsa?.legalName) {
@@ -170,7 +223,7 @@ export async function verifyCarrierNumber(
         phone: fmcsa.phone ?? undefined,
         usdot: fmcsa.usdot ?? (carrier.type === 'DOT' ? carrier.value : undefined),
         mcNumber: fmcsa.mcNumber ?? (carrier.type === 'MC' ? carrier.value : undefined),
-        authorityStatus: fmcsa.authorityStatus ?? undefined,
+        authorityStatus: fallbackAuthorityStatus(fmcsa),
         allowedToOperate: fmcsa.allowedToOperate ?? undefined,
         safetyRating: fmcsa.safetyRating ?? undefined,
         outOfService: preservedOutOfService,
@@ -203,11 +256,17 @@ export async function verifyCarrierNumber(
       usdot: directory.preview.usdot ?? preview.usdot,
       mcNumber: directory.preview.mcNumber ?? preview.mcNumber,
       entityType: directory.preview.entityType ?? preview.entityType,
-      authorityStatus: directory.preview.authorityStatus ?? preview.authorityStatus,
+      authorityStatus:
+        lookup.reason === 'ok' || lookup.reason === 'no_authority_fields'
+          ? preview.authorityStatus
+          : directory.preview.authorityStatus ?? preview.authorityStatus,
       safetyRating: directory.preview.safetyRating ?? preview.safetyRating,
       powerUnits: directory.preview.powerUnits ?? preview.powerUnits,
       usdotStatus: directory.preview.usdotStatus ?? preview.usdotStatus,
-      allowedToOperate: directory.preview.allowedToOperate ?? preview.allowedToOperate,
+      allowedToOperate:
+        lookup.reason === 'ok' || lookup.reason === 'no_authority_fields'
+          ? preview.allowedToOperate
+          : directory.preview.allowedToOperate ?? preview.allowedToOperate,
       outOfService: directory.preview.outOfService ?? preview.outOfService,
     };
   }

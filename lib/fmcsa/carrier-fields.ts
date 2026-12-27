@@ -12,6 +12,9 @@ export type FmcsaBuiltPreview = FmcsaEnrichedFields & {
   usdot?: string;
   mcNumber?: string;
   authorityStatus?: string;
+  commonAuthorityStatus?: string;
+  contractAuthorityStatus?: string;
+  brokerAuthorityStatus?: string;
   allowedToOperate?: string;
   safetyRating?: string;
   outOfService?: string;
@@ -309,6 +312,9 @@ export function fmcsaPreviewFromSnapshot(snapshot: FmcsaCarrierSnapshot): FmcsaB
     cargoCarried: extractCargoCarried(carrier) ?? undefined,
     mcs150Mileage: extractMcs150Mileage(carrier) ?? undefined,
     authorityStatus: buildDerivedAuthorityStatus(snapshot, carrier) ?? undefined,
+    commonAuthorityStatus: stringOrNull(carrier.commonAuthorityStatus) ?? undefined,
+    contractAuthorityStatus: stringOrNull(carrier.contractAuthorityStatus) ?? undefined,
+    brokerAuthorityStatus: stringOrNull(carrier.brokerAuthorityStatus) ?? undefined,
     allowedToOperate: snapshot.allowedToOperate ? 'Y' : 'N',
     safetyRating: snapshot.safetyRating,
     outOfService: snapshot.outOfService ? 'Yes' : undefined,

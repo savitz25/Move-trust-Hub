@@ -1,3 +1,5 @@
+import React from 'react';
+
 type FieldSource = {
   entityType?: string | null;
   usdotStatus?: string | null;
