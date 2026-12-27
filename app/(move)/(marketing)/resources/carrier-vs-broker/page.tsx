@@ -14,6 +14,7 @@ import {
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { ArticleSchema } from '@/components/resources/article-schema';
+import { CarrierCheckForm } from '@/components/resources/carrier-check-form';
 import { GuideFooter } from '@/components/resources/guide-footer';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
@@ -307,6 +308,11 @@ export default async function CarrierVsBrokerPage({
             <p className="mt-2 text-lg text-muted-foreground font-medium">
               Key differences for interstate moves
             </p>
+            {check === 'one' ? (
+              <div className="mt-6">
+                <CarrierCheckForm />
+              </div>
+            ) : null}
 
             <p className="mt-5 text-lg text-muted-foreground leading-relaxed max-w-2xl">
               Planning an interstate move often brings excitement mixed with significant stress —
@@ -324,16 +330,6 @@ export default async function CarrierVsBrokerPage({
               , our independent directory helps you research carriers and brokers using
               FMCSA records and attributable reviews — with no score and no paid placements.
             </p>
-            {check === 'one' ? (
-              <div className="mt-6 rounded-lg border border-primary/30 bg-primary/5 px-4 py-3 text-sm leading-relaxed text-foreground">
-                This explains the difference. It does not look up one company, and it is not a list of brokers.
-                To see whether a specific mover is a carrier or a broker, enter the USDOT, MC, or company name on{' '}
-                <Link href="/verify-dot" className="text-primary underline underline-offset-2">
-                  Verify DOT
-                </Link>
-                .
-              </div>
-            ) : null}
           </div>
         </section>
 

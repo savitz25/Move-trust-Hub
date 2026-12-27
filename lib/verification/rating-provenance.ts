@@ -134,6 +134,7 @@ export function withheldRatingLabel(provenance: {
   withheldReason?: string | null;
   observedAt?: string | null;
 }): string {
+  if (provenance.withheldReason === 'unsourced_seed') return 'Rating not available';
   const reason = provenance.withheldReason ?? '';
   const fetched = googleFetchLabel(provenance.observedAt);
   return fetched ? `Rating withheld · ${reason} · ${fetched}` : `Rating withheld · ${reason}`;
@@ -727,6 +728,12 @@ export function applyRatingProvenance(
   }
 ): Company {
   const holderContext = company.placeAssociationContext;
+  const explicitStoredCount =
+    typeof input?.storedReviewCount === 'number' &&
+    Number.isFinite(input.storedReviewCount) &&
+    input.storedReviewCount >= 0
+      ? input.storedReviewCount
+      : null;
   const selected = selectRatingProvenance({
     provider: {
       id: company.id,
@@ -789,7 +796,12 @@ export function applyRatingProvenance(
   return {
     ...company,
     overallRating: selected.provenance.rating ?? 0,
-    reviewCount: selected.provenance.reviewCount ?? 0,
+    reviewCount:
+      selected.provenance.reviewCount != null
+        ? selected.provenance.reviewCount
+        : selected.provenance.source === 'google_places_api'
+          ? null
+          : explicitStoredCount,
     googleData: selected.displayGoogle,
     ratingProvenance: selected.provenance,
   };

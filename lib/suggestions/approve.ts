@@ -2,6 +2,7 @@ import 'server-only';
 
 import { computeReputationScore } from '@/data/seed-companies';
 import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
+import { planFmcsaRawWrite, readFmcsaComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import { fetchFmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/fetch-carrier';
 import { logger } from '@/lib/logging/logger';
@@ -318,6 +319,16 @@ export async function approveSuggestionToCompany(
     publicScrape,
   });
 
+  const publishedRawPlan = planFmcsaRawWrite(
+    suggestion.fmcsa_raw,
+    snapshot?.raw ?? null,
+    snapshot?.complaintEvidence ?? readFmcsaComplaintEvidence(snapshot?.raw),
+    { currentUsdot: suggestion.usdot, resultingUsdot: usdot }
+  );
+  const publishedFmcsaRaw = (
+    publishedRawPlan.writeRaw ? publishedRawPlan.raw : null
+  ) as Json | null;
+
   const enrichmentInput = {
     googleData,
     publicScrape,
@@ -328,7 +339,7 @@ export async function approveSuggestionToCompany(
     bbbAccredited: Boolean(publicScrape?.bbb_accredited),
     reputationScore,
     coverage: coverageLabel,
-    fmcsaRaw: (snapshot?.raw ?? suggestion.fmcsa_raw) as Json | null,
+    fmcsaRaw: publishedFmcsaRaw,
     fmcsaLastChecked: snapshot ? new Date().toISOString() : null,
     fmcsaLegalName: snapshot?.legalName ?? legalNameForStorage,
     fmcsaSafetyRating: snapshot?.safetyRating ?? 'Not Rated',
@@ -360,17 +371,27 @@ export async function approveSuggestionToCompany(
     website: websiteUrl,
     usdot_number: usdot ? usdot : null,
     mc_number: suggestion.mc_number || snapshot?.mcNumber || null,
-    fmcsa_safety_rating: snapshot?.safetyRating ?? 'Not Rated',
-    fmcsa_complaints: snapshot?.complaintsLast12m ?? 0,
-    fmcsa_shipments: snapshot?.shipments ?? 1000,
-    authority_active: snapshot?.authorityActive ?? null,
-    out_of_service: snapshot?.outOfService ?? false,
-    complaints_last_12m: snapshot?.complaintsLast12m ?? 0,
+    fmcsa_safety_rating: publishedRawPlan.writeRaw ? snapshot?.safetyRating ?? 'Not Rated' : 'Not Rated',
+    fmcsa_complaints: !publishedRawPlan.writeRaw
+      ? null
+      : publishedRawPlan.setComplaintColumns
+        ? publishedRawPlan.complaintCount
+        : snapshot?.complaintsLast12m ?? 0,
+    fmcsa_shipments: publishedRawPlan.writeRaw ? snapshot?.shipments ?? 1000 : 1000,
+    authority_active: publishedRawPlan.writeRaw ? snapshot?.authorityActive ?? null : null,
+    out_of_service: publishedRawPlan.writeRaw ? snapshot?.outOfService ?? false : false,
+    complaints_last_12m: !publishedRawPlan.writeRaw
+      ? null
+      : publishedRawPlan.setComplaintColumns
+        ? publishedRawPlan.complaintCount
+        : snapshot?.complaintsLast12m ?? 0,
     revocation_date: snapshot?.revocationDate ?? null,
     data_hash: dataHash,
     fmcsa_last_checked: snapshot ? new Date().toISOString() : null,
-    fmcsa_legal_name: snapshot?.legalName ?? legalNameForStorage,
-    fmcsa_raw: snapshot?.raw ?? suggestion.fmcsa_raw,
+    fmcsa_legal_name: publishedRawPlan.writeRaw
+      ? snapshot?.legalName ?? legalNameForStorage
+      : legalNameForStorage,
+    fmcsa_raw: publishedFmcsaRaw,
     bbb_rating: bbbRating,
     bbb_accredited: Boolean(publicScrape?.bbb_accredited),
     // Prefer resolved enrichment objects (not only raw suggestion columns).

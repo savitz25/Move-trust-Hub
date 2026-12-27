@@ -114,7 +114,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
         case 'rating':
           return b.overallRating - a.overallRating;
         case 'reviews':
-          return b.reviewCount - a.reviewCount;
+          return (b.reviewCount ?? 0) - (a.reviewCount ?? 0);
         case 'price-low':
           return a.avgPricePerMove - b.avgPricePerMove;
         case 'price-high':

@@ -25,7 +25,6 @@ import {
 } from '@/lib/fmcsa/regulatory-evidence';
 import { resolveCompanyCoverageDisplay } from '@/lib/map/resolve-company-coverage-display';
 import { SaveComparisonButton } from '@/components/save-my-move/save-comparison-button';
-import { resolveYearsInBusiness } from '@/lib/directory/normalize-company';
 import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
 import { BeforeYouReachOut } from '@/components/research/before-you-reach-out';
 
@@ -48,12 +47,6 @@ function safeLocale(n: unknown): string {
   const v = typeof n === 'number' ? n : Number(n);
   if (!Number.isFinite(v)) return '—';
   return v.toLocaleString();
-}
-
-function safeMoney(n: unknown): string {
-  const v = typeof n === 'number' ? n : Number(n);
-  if (!Number.isFinite(v) || v <= 0) return '—';
-  return `$${v.toLocaleString()}`;
 }
 
 export function CompareClient({ allCompanies }: Props) {
@@ -264,19 +257,15 @@ export function CompareClient({ allCompanies }: Props) {
           g?.status === 'ok' &&
           g.review_count != null &&
           g.review_count > 0;
-        const n = googleOk
-          ? Number(g!.review_count)
-          : Number(c.reviewCount) > 0
-            ? Number(c.reviewCount)
-            : 0;
+        const n = googleOk ? Number(g!.review_count) : 0;
         return n > 0 ? n.toLocaleString() : '—';
       },
     },
-    { label: 'Avg. Price', get: (c) => safeMoney(c.avgPricePerMove) },
-    { label: 'Price Tier', get: (c) => c.priceRange || '—' },
+    { label: 'Avg. Price', get: () => '—' },
+    { label: 'Price Tier', get: () => '—' },
     {
       label: 'Years in Business',
-      get: (c) => resolveYearsInBusiness(c.yearsInBusiness, c.foundedYear) ?? '—',
+      get: () => '—',
     },
     {
       label: 'FMCSA Safety',
@@ -290,18 +279,14 @@ export function CompareClient({ allCompanies }: Props) {
     {
       label: 'Complaints (2yr)',
       get: (c) => {
+        if (c.fmcsaComplaintsRecorded !== true) return 'Not available';
         const n = Number(c.fmcsaComplaints);
-        const shipments = Number(c.fmcsaShipments);
-        if (!Number.isFinite(shipments) || shipments <= 0) return '—';
-        return Number.isFinite(n) ? String(n) : '—';
+        return Number.isFinite(n) ? String(n) : 'Not available';
       },
     },
     {
       label: 'Shipments Reported',
-      get: (c) => {
-        const n = Number(c.fmcsaShipments);
-        return Number.isFinite(n) && n > 0 ? n.toLocaleString() : '—';
-      },
+      get: () => '—',
     },
     {
       label: 'BBB Rating',

@@ -5,12 +5,12 @@ import { MOVE_ASK_MAX_QUERY } from '@/lib/move-ask/contract';
 import { captureSearchSubmitted } from '@/components/analytics/posthog-beacons';
 
 export const MOVE_SEARCH_EXAMPLES = [
-  'current interstate movers headquartered in Florida',
-  'moving brokers in Florida',
-  'who is the carrier on this estimate',
-  'Florida intrastate movers',
-  'carrier vs broker',
-];
+  { label: 'is my mover licensed?', href: '/verify-dot' },
+  { label: 'check my moving estimate', href: '/tools/move-quote-check' },
+  { label: 'movers in Orlando', href: '/local-movers/florida/orange' },
+  { label: 'moving from Florida to New Jersey', href: '/my-move?from=Florida&to=New%20Jersey' },
+  { label: 'is my mover a broker?', href: '/resources/carrier-vs-broker?check=one' },
+] as const;
 
 export function SpecialistSearchShell({ query = '', compact = false, filters = {} }: { query?: string; compact?: boolean; filters?: { role?: string; state?: string; authority?: string } }) {
   return (
@@ -31,7 +31,7 @@ export function SpecialistSearchShell({ query = '', compact = false, filters = {
           <p id="move-query-limit" className="mt-2 text-xs text-[#475569]">Maximum {MOVE_ASK_MAX_QUERY} characters. Longer requests are rejected without shortening the identifier.</p>
         )}
         <ul className="mt-3 flex flex-wrap gap-2" aria-label="Example mover research questions">
-          {MOVE_SEARCH_EXAMPLES.map((example) => <li key={example}><Link href={`/ask?q=${encodeURIComponent(example)}`} className="inline-flex min-h-11 items-center rounded-full border border-[#E2E8F0] px-3 text-sm text-[#0A2540] hover:border-[#FF5A1F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A1F]">{example}</Link></li>)}
+          {MOVE_SEARCH_EXAMPLES.map((example) => <li key={example.href}><Link href={example.href} className="inline-flex min-h-11 items-center rounded-full border border-[#E2E8F0] px-3 text-sm text-[#0A2540] hover:border-[#FF5A1F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5A1F]">{example.label}</Link></li>)}
         </ul>
         <details className="mt-4 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3">
           <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-[#0A2540]">Advanced filters</summary>

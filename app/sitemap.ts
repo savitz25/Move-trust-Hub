@@ -13,9 +13,8 @@ import { routeGuides } from '@/lib/resources/routes';
 import { getExtendedRouteSlugs } from '@/lib/resources/routes/content';
 import {
   CITY_HUBS_CONTENT_UPDATED,
-  DESTINATION_CLUSTERS_CONTENT_UPDATED,
-  RESOURCES_CONTENT_UPDATED,
 } from '@/lib/seo/content-dates';
+import { consumerSitemapLastModified } from '@/lib/seo/consumer-sitemap-lastmod';
 import { getMovingCompanySlugsForSitemap } from '@/lib/reviews/bridge';
 import {
   getCityHubSitemapPriority,
@@ -96,28 +95,29 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/moving-calculator',
     '/tools/move-quote-check',
     '/tools/move-quote-check/compare',
+    // Quote Check results stay in the browser. Do not add a dynamic report path here.
     '/verify-dot',
     '/review',
     '/compare',
     '/about',
+    '/about/methodology',
+    '/for-movers',
     '/contact',
     '/privacy-policy',
     '/terms-of-service',
     ...resourceRoutes,
   ];
 
-  const staticPages = coreStaticRoutes.map((route) => {
-    const isCluster = route.startsWith('/moving-to/') && route !== '/moving-to';
-    const isResource =
-      route.startsWith('/resources') || route === '/moving-calculator';
+  // Only the two Quote Check tools are indexable. A pasted report is not a URL.
+  const indexableCoreRoutes = coreStaticRoutes.filter((route) => {
+    if (!route.startsWith('/tools/move-quote-check')) return true;
+    return route === '/tools/move-quote-check' || route === '/tools/move-quote-check/compare';
+  });
 
-    return {
+  const staticPages = indexableCoreRoutes.map((route) => {
+    const lastModified = consumerSitemapLastModified(route);
+    const page = {
       url: `${SITE}${route}`,
-      lastModified: isCluster
-        ? DESTINATION_CLUSTERS_CONTENT_UPDATED
-        : isResource
-          ? RESOURCES_CONTENT_UPDATED
-          : new Date(),
       changeFrequency: 'weekly' as const,
       priority:
         route === ''
@@ -140,10 +140,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
                   ? 0.9
                   : route === '/moving-calculator'
                     ? 0.87
-                  : isCluster
+                  : route.startsWith('/moving-to/') && route !== '/moving-to'
                     ? 0.88
                     : 0.8,
     };
+    if (!lastModified) return page;
+    return { ...page, lastModified };
   });
 
   const companyPages = companySitemap

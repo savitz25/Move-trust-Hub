@@ -9,6 +9,7 @@ import type { FmcsaPreview } from '@/lib/verify-dot/fmcsa';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
 import type { Company } from '@/types';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
+import { quoteCheckRoleFromCompany, type QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 
 function censusText(raw: Record<string, unknown> | null | undefined, keys: string[]): string | undefined {
   if (!raw) return undefined;
@@ -38,6 +39,7 @@ function companyToPreview(company: Company): FmcsaPreview {
     mcNumber: evidence.mcDigits ? normalizeMc(evidence.mcDigits) || undefined : undefined,
     entityType: evidence.entityType ?? undefined,
     authorityStatus: evidence.operatingAuthorityText ?? evidence.authorityStatusText,
+    storedAuthorityAsOf: company.fmcsaLastChecked ?? undefined,
     powerUnits: evidence.powerUnits ?? undefined,
     outOfService: company.outOfService ? 'Yes' : undefined,
     source: 'directory',
@@ -77,13 +79,22 @@ export async function findCompanyByCarrierNumber(
   preview: FmcsaPreview | null;
   slug?: string;
   name?: string;
+  directoryRole?: QuoteCheckDirectoryRole | null;
+  complaintsLast12m?: number | null;
+  complaintsLast36m?: number | null;
+  authorityStatus?: string;
 }> {
   const fromDb = await getCompanyByCarrierFromDb(parsed, legalNameHint);
   if (fromDb) {
+    const preview = companyToPreview(fromDb);
     return {
       slug: fromDb.slug,
       name: fromDb.name,
-      preview: companyToPreview(fromDb),
+      preview,
+      directoryRole: quoteCheckRoleFromCompany(fromDb),
+      complaintsLast12m: fromDb.complaintsLast12m ?? null,
+      complaintsLast36m: fromDb.complaintsLast36m ?? null,
+      authorityStatus: preview.authorityStatus,
     };
   }
 
@@ -92,9 +103,14 @@ export async function findCompanyByCarrierNumber(
     : companyFromListMatch(seedCompanies, parsed);
   if (!fromList) return { preview: null };
 
+  const preview = companyToPreview(fromList);
   return {
     slug: fromList.slug,
     name: fromList.name,
-    preview: companyToPreview(fromList),
+    preview,
+    directoryRole: quoteCheckRoleFromCompany(fromList),
+    complaintsLast12m: fromList.complaintsLast12m ?? null,
+    complaintsLast36m: fromList.complaintsLast36m ?? null,
+    authorityStatus: preview.authorityStatus,
   };
 }

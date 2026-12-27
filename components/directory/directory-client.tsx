@@ -33,16 +33,11 @@ import { PlaceCoverageBanner } from '@/components/directory/place-coverage-banne
 import { resolveDirectoryPlaceQuery } from '@/lib/directory/resolve-place-query';
 import { CompanyProfileLink } from '@/components/directory/company-profile-link';
 import {
-  formatAvgPricePerMove,
   formatCompanyHeadquarters,
   normalizeCompaniesForDisplay,
-  resolveYearsInBusiness,
 } from '@/lib/directory/normalize-company';
 import { parseCarrierNumber } from '@/lib/verify-dot/schema';
-import {
-  shouldShowAvgPrice,
-  shouldShowComplaintRatio,
-} from '@/lib/data-quality/metrics';
+import { shouldShowComplaintRatio } from '@/lib/data-quality/metrics';
 import { getAutoTransportEvidence } from '@/lib/directory/auto-transport-evidence';
 import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
 import { parseDirectoryResearchQuery, queryPlanServices } from '@/lib/directory/parse-directory-research-query';
@@ -763,10 +758,12 @@ export function DirectoryClient({
               </thead>
               <tbody>
                 {companies.map((c) => {
-                  const showComplaints = shouldShowComplaintRatio({
-                    complaints: Number(c.fmcsaComplaints) || 0,
-                    shipments: Number(c.fmcsaShipments) || 0,
-                  });
+                  const showComplaints =
+                    c.fmcsaComplaintsRecorded === true &&
+                    shouldShowComplaintRatio({
+                      complaints: Number(c.fmcsaComplaints) || 0,
+                      shipments: Number(c.fmcsaShipments) || 0,
+                    });
                   const shipments = Math.max(Number(c.fmcsaShipments) || 0, 1);
                   const ratio = showComplaints
                     ? (
@@ -833,12 +830,10 @@ export function DirectoryClient({
                         )}
                       </td>
                       <td className="text-center tabular-nums">
-                        {shouldShowAvgPrice(c.avgPricePerMove)
-                          ? formatAvgPricePerMove(c.avgPricePerMove)
-                          : '—'}
+                        —
                       </td>
                       <td className="text-center">
-                        {resolveYearsInBusiness(c.yearsInBusiness, c.foundedYear) ?? '—'}
+                        —
                       </td>
                       <td className="text-center text-xs">{ratio ?? '—'}</td>
                       <td className="text-right pr-4">

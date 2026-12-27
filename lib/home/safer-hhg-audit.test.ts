@@ -11,7 +11,12 @@ import {
 import { applyRegulatoryEvidenceToCompany } from '@/lib/fmcsa/regulatory-evidence';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import type { Company } from '@/types';
-import { householdGoodsEvidence, rankMoversForPickup } from './rank-movers-for-route';
+import {
+  collectShortlist,
+  householdGoodsEvidence,
+  isDefaultActiveAuthorityCarrier,
+  rankMoversForPickup,
+} from './rank-movers-for-route';
 
 const SOURCE_SHA256 = 'f536c55911c662a034ad7f5c97605d8d390f033e29155f1c11131eb02cb766d9';
 const APPLY_SQL = 'supabase/drafts/mth-safer-hhg-backfill-20261223-NOT-APPLIED.sql';
@@ -281,6 +286,25 @@ test('interstate ranking keeps authorized and no-audit movers, drops the rest', 
   const byslug = Object.fromEntries(ranked.map((m) => [m.slug, m.householdGoodsEvidence]));
   assert.equal(byslug['authorized_hhg_mover'], 'safer_hhg_audit');
   assert.equal(byslug['no-audit'], 'active_operating_authority');
+});
+
+test('the audit decides every section: default list, per-tier list, and all companies on file', () => {
+  const rows = SAFER_HHG_AUDIT_CATEGORIES.map((category, i) =>
+    fromRaw({ ...interstate, id: category, slug: category, name: category, usdotNumber: `53001${i}0` }, audit(category))
+  );
+  for (const row of rows) {
+    assert.equal(isDefaultActiveAuthorityCarrier(row), row.slug === 'authorized_hhg_mover', row.slug);
+  }
+  // On file with no audit and no active authority: still behind "Show all companies on file".
+  const unconfirmed = company({ ...interstate, id: 'u', slug: 'unconfirmed', name: 'Unconfirmed', authorityActive: false });
+  for (const isInterstate of [true, false]) {
+    for (const extra of [{ limit: 50 }, { perTierLimit: 40 }, { perTierLimit: 40, includeUnconfirmed: true }]) {
+      const pools = collectShortlist([...rows, unconfirmed], miami, null, { interstate: isInterstate, ...extra });
+      const slugs = [...pools.confirmed, ...pools.hidden].map((m) => m.slug);
+      assert.deepEqual([...new Set(slugs)].sort(), ['authorized_hhg_mover', 'unconfirmed']);
+      assert.deepEqual(pools.hidden.map((m) => m.slug), ['unconfirmed']);
+    }
+  }
 });
 
 test('the audit key does not change regulatory evidence (PR #283 resolver)', () => {

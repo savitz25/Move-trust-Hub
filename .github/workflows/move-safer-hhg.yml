@@ -20,5 +20,5 @@ jobs:
         run: npx --yes tsx --test lib/home/safer-hhg-audit.test.ts
       - name: Shortlist and homepage suite (includes safer-hhg-audit)
         run: npm run test:move-home-intel
-      - name: fmcsa_raw writers go through the guarded helper; refresh keeps the audit
+      - name: fmcsa_raw writers go through the guarded helper; refresh and publish keep stored data
         run: npm run test:fmcsa-raw-write

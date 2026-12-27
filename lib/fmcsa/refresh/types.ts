@@ -11,11 +11,13 @@ export type FmcsaCarrierSnapshot = {
   mcNumber?: string;
   legalName?: string;
   dbaName?: string;
-  allowedToOperate: boolean;
+  allowedToOperate: boolean | null;
   authorityActive: boolean;
   outOfService: boolean;
   safetyRating: 'Satisfactory' | 'Conditional' | 'Unsatisfactory' | 'Not Rated';
-  complaintsLast12m: number;
+  /** Verified complaints-API count. Null when the lookup failed or was not run. */
+  complaintsLast12m: number | null;
+  complaintEvidence?: import('@/lib/fmcsa/complaint-evidence').FmcsaComplaintEvidence;
   shipments: number;
   revocationDate?: string | null;
   commonAuthorityStatus?: string;

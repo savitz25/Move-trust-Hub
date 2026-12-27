@@ -17,11 +17,19 @@ const HELPER = 'lib/fmcsa/fmcsa-raw-write.mjs';
 
 /** Reviewed sites that do not overwrite an existing companies.fmcsa_raw. */
 const NOT_AN_OVERWRITE: Record<string, string> = {
+  'lib/fmcsa/complaint-evidence.ts|fmcsa_raw: plan.raw':
+    'builds the unchanged-hash patch; runner.ts moves fmcsa_raw into nextRaw for the guarded writer',
+  'scripts/backfill-active-fmcsa-contact.mjs|fmcsa_raw: storedRaw ?? null':
+    'planActiveContactRaw return value (nothing to replace); not a column patch',
+  'scripts/backfill-active-fmcsa-contact.mjs|fmcsa_raw: plan.raw':
+    'planActiveContactRaw return value; writeGuarded passes it as nextRaw to the guarded writer',
+  'scripts/directory-corrections.ts|fmcsa_raw: rawPlan.raw':
+    'buildJkMovingFmcsaUpdate return value; the caller moves fmcsa_raw into nextRaw for the guarded writer',
   'lib/move-ask/r1-fixtures.ts|fmcsa_raw: null': 'test fixture object',
   'lib/suggestions/apply-published-enrichment.ts|fmcsa_raw: false': 'copy-log boolean, not a column',
-  'lib/suggestions/apply-published-enrichment.ts|log.copied.fmcsa_raw = input.fmcsaRaw != null':
+  'lib/suggestions/apply-published-enrichment.ts|log.copied.fmcsa_raw = writesFmcsa':
     'copy-log boolean, not a column',
-  'lib/suggestions/approve.ts|fmcsa_raw: snapshot?.raw ?? suggestion.fmcsa_raw':
+  'lib/suggestions/approve.ts|fmcsa_raw: publishedFmcsaRaw':
     'INSERT of a new company via insertCompanyWithFallback; an existing company (23505) goes through applyPublishedEnrichment, which is guarded',
   'lib/suggestions/insert-company.ts|next.fmcsa_raw = next.fmcsa_raw as Json':
     'type cast inside the INSERT sanitizer; mth_publish_directory_company writes fmcsa_raw only on the row it just inserted',

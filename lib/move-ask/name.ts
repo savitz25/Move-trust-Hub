@@ -18,10 +18,15 @@ export function parseNameRequest(raw: string): NameRequest | null {
   const authority = text.match(/^(?:check|verify)(?: the)? (?:authority|licen[cs]e|status) (?:for|of) (.+)$/i);
   if (authority) { text = authority[1]!; task = 'authority'; explicit = true; }
   else if (/^(?:find|check|verify|research|company named|who is)\s+/i.test(text)) { text = text.replace(/^(?:find|check|verify|research|company named|who is)\s+/i, ''); explicit = true; }
-  const classification = text.match(/^(?:is\s+)?(.+?)\s+(?:a\s+)?(?:carrier or broker|broker or carrier)$/i);
+  const classification = text.match(/^(?:is\s+)?(.+?)\s+(?:a\s+)?(?:carrier or broker|broker or carrier)$/i)
+    ?? text.match(/^is\s+(.+?)\s+(?:a\s+)?(?:moving\s+)?(?:broker|carrier)$/i);
   const license = text.match(/^(?:is\s+)?(.+?)\s+(?:licen[cs]ed|registered|authorized)(.*)$/i);
-  if (classification) { text = classification[1]!; task = 'classification'; explicit = true; }
-  else if (license) { text = license[1]!; task = 'authority'; condition = license[2]?.trim() || undefined; explicit = true; }
+  if (classification) {
+    const extracted = classification[1]!.trim();
+    const unnamed = /^(?:(?:a|an|the|this|that|my|your|our)\s+)*(?:mover|moving company|company|carrier|broker)?$/i.test(extracted)
+      || /^(?:my|this|our|your)\s+(?:mover|moving company|company)\b/i.test(extracted);
+    if (!unnamed && extracted) { text = extracted; task = 'classification'; explicit = true; }
+  } else if (license) { text = license[1]!; task = 'authority'; condition = license[2]?.trim() || undefined; explicit = true; }
   const quoted = text.match(/^["\u201c]([^"\u201d]+)["\u201d](.*)$/);
   if (quoted) { text = quoted[1]!; condition = [quoted[2]?.trim(), condition].filter(Boolean).join(' ') || undefined; explicit = true; }
   // A trailing relational clause is a condition, not part of the name. Quoting disambiguates names containing one.

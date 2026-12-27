@@ -6,7 +6,7 @@ import {
 import { methodologyHref } from '@/lib/trust/methodology-paths';
 
 type Props = {
-  count: number;
+  count: number | null;
   className?: string;
   showNote?: boolean;
   linkToMethodology?: boolean;

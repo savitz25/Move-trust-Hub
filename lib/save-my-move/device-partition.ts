@@ -11,8 +11,6 @@ export const HIDDEN_UNKNOWN_OWNER_KEY = "mth-hidden-unknown-owner-v1";
 export const GUEST_PARTITION = "guest";
 
 export const CLASS_G_STORAGE_KEYS = [
-  "mth-quote-check-compare-summaries-v1",
-  "mth-quote-check-summaries-v1",
   "ath:research-session:v1",
   "move-calculator-inventory",
   "im-compare-storage",

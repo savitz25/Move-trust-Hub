@@ -57,12 +57,31 @@ export default async function HowWeScoreMoversPage() {
       <JsonLd
         data={{
           '@context': 'https://schema.org',
-          '@type': 'WebPage',
-          name: 'Move Trust Hub methodology',
-          url: `${SITE_URL}${METHODOLOGY_PAGE_PATH}`,
-          description:
-            'Move Trust Hub methodology under The Ask Trust Hub Standard: the evidence we show, review policy, FMCSA data use, independence, and corrections. No Trust Score.',
-          isPartOf: { '@type': 'WebSite', name: 'Move Trust Hub', url: SITE_URL },
+          '@graph': [
+            {
+              '@type': 'WebPage',
+              '@id': `${SITE_URL}${METHODOLOGY_PAGE_PATH}#page`,
+              name: 'Move Trust Hub methodology',
+              url: `${SITE_URL}${METHODOLOGY_PAGE_PATH}`,
+              description:
+                'Move Trust Hub methodology under The Ask Trust Hub Standard: the evidence we show, review policy, FMCSA data use, independence, and corrections. No Trust Score.',
+              isPartOf: { '@id': `${SITE_URL}/#website` },
+            },
+            {
+              '@type': 'BreadcrumbList',
+              '@id': `${SITE_URL}${METHODOLOGY_PAGE_PATH}#breadcrumb`,
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+                { '@type': 'ListItem', position: 2, name: 'About', item: `${SITE_URL}/about` },
+                {
+                  '@type': 'ListItem',
+                  position: 3,
+                  name: 'Methodology',
+                  item: `${SITE_URL}${METHODOLOGY_PAGE_PATH}`,
+                },
+              ],
+            },
+          ],
         }}
       />
 

@@ -8,6 +8,7 @@ import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import type { HomeRouteMover } from '@/lib/home/resolve-route-from-zip';
 import type { Company } from '@/types';
 import {
+  collectShortlist,
   fmcsaComplaintsOnFile,
   householdGoodsEvidence,
   pickupDistance,
@@ -15,12 +16,16 @@ import {
   servesStateOnFile,
   yearsOnFile,
 } from './rank-movers-for-route';
+import { HHG_AUTHORITY_SAFER_RETRIEVED_AT } from '@/lib/fmcsa/hhg-authority-retrieved-at';
+import { verifiedComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import {
   applyShortlistFilters,
   countActiveShortlistFilters,
   DEFAULT_SHORTLIST_FILTERS,
   formatPickupMiles,
+  formatSourcedRating,
   hasDisplayableStarRating,
+  shortlistRatingLabel,
 } from './shortlist-filters';
 import { statePlaceForRoute } from './state-route-place';
 
@@ -112,11 +117,59 @@ test('(c) FL to NJ: inactive USDOT 3985620 "52 Checks & Investments LLC" is excl
     usdotNumber: '5200002',
     authorityActive: true,
     usdotStatus: 'ACTIVE',
+    householdGoodsCargoListed: true,
   });
   const tampa: UsZipPlace = { ...miami, zip: '33602', city: 'Tampa', lat: 27.9506, lng: -82.4572 };
   const ranked = rankMoversForPickup([payload, mover], tampa, null, { interstate: true });
   assert.deepEqual(ranked.map((m) => m.slug), ['tampa-household-movers']);
   assert.ok(!ranked.some((m) => /52 Checks/.test(m.name)));
+});
+
+test('52 Checks and City Wide Self-storage stay behind show-all', () => {
+  const checks = company({
+    id: 'checks',
+    slug: '52-checks-investments-llc',
+    name: '52 Checks & Investments LLC',
+    headquarters: 'Lutz, FL',
+    serviceScope: 'interstate',
+    usdotNumber: '3985620',
+    authorityActive: true,
+    usdotStatus: 'ACTIVE',
+    householdGoodsCargoListed: null,
+  });
+  const storage = company({
+    id: 'storage',
+    slug: 'city-wide-self-storage-llc',
+    name: 'CITY WIDE SELF-STORAGE LLC',
+    headquarters: 'Saint Petersburg, FL',
+    serviceScope: 'intrastate',
+    entityType: 'Moving Company',
+    authorityActive: true,
+  });
+  const mover = company({
+    id: 'mover',
+    slug: 'tampa-household-movers',
+    name: 'Tampa Household Movers',
+    headquarters: 'Tampa, FL',
+    serviceScope: 'interstate',
+    usdotNumber: '5200002',
+    authorityActive: true,
+    usdotStatus: 'ACTIVE',
+    householdGoodsCargoListed: true,
+  });
+  const florida = statePlaceForRoute('FL');
+  assert.ok(florida);
+  assert.ok(Number.isFinite(florida.lat));
+  const ranked = rankMoversForPickup([checks, storage, mover], florida, null, {
+    interstate: true,
+    limit: 20,
+  });
+  assert.deepEqual(ranked.map((row) => row.slug), ['tampa-household-movers']);
+  const interstatePools = collectShortlist([checks, mover], florida, null, { interstate: true, limit: 20 });
+  assert.ok(interstatePools.hidden.some((row) => row.slug === '52-checks-investments-llc'));
+  const sameState = collectShortlist([storage, mover], florida, null, { interstate: false, limit: 20 });
+  assert.ok(!sameState.confirmed.some((row) => row.slug === 'city-wide-self-storage-llc'));
+  assert.ok(sameState.hidden.some((row) => row.slug === 'city-wide-self-storage-llc'));
 });
 
 test('(b) missing or empty cargo list with active interstate authority is kept', () => {
@@ -129,6 +182,8 @@ test('(b) missing or empty cargo list with active interstate authority is kept',
     usdotNumber: '5200003',
     authorityActive: true,
     usdotStatus: 'ACTIVE',
+    entityType: 'Carrier',
+    services: ['Carrier'],
     householdGoodsCargoListed: null,
   });
   const emptyList = company({
@@ -154,7 +209,12 @@ test('(b) missing or empty cargo list with active interstate authority is kept',
     assert.equal(householdGoodsEvidence(c, { interstate: false }), 'active_operating_authority', c.slug);
   }
   const ranked = rankMoversForPickup([missing, emptyList, unknownFlag], miami, null, { interstate: true });
-  assert.equal(ranked.length, 3);
+  assert.deepEqual(ranked.map((row) => row.slug), ['empty-cargo', 'missing-cargo']);
+  const included = rankMoversForPickup([missing, emptyList, unknownFlag], miami, null, {
+    interstate: true,
+    includeUnconfirmed: true,
+  });
+  assert.equal(included.length, 3);
 
   // Authority off, or no interstate authority on file, is not a fallback.
   const authorityOff = { ...missing, slug: 'authority-off', authorityActive: false };
@@ -377,7 +437,7 @@ test('the order is stable for the same input in any input order', () => {
   assert.deepEqual(forward, ['k', 't1', 't2', 'u']);
 });
 
-test('a state-only pickup with no coordinates falls back to name order', () => {
+test('a state-only pickup sorts by distance from the state center, then name', () => {
   const fl = statePlaceForRoute('FL')!;
   const movers = [
     hhg('c-ftl', 'C Broward Movers', 'Fort Lauderdale, FL'),
@@ -387,12 +447,14 @@ test('a state-only pickup with no coordinates falls back to name order', () => {
   const ranked = rankMoversForPickup(movers, fl, null, { interstate: true, order: 'proximity' });
   assert.deepEqual(
     ranked.map((m) => m.slug),
-    ['a-tallahassee', 'b-orlando', 'c-ftl']
+    ['b-orlando', 'c-ftl', 'a-tallahassee']
   );
-  assert.ok(ranked.every((m) => m.pickupMiles === null));
+  assert.ok(ranked.every((m) => typeof m.pickupMiles === 'number'));
+  const named = rankMoversForPickup(movers, fl, null, { interstate: true, order: 'name' });
+  assert.deepEqual(named.map((m) => m.slug), ['a-tallahassee', 'b-orlando', 'c-ftl']);
 });
 
-test('only city-level distances are shown as text', () => {
+test('miles show when the city resolves, including a county centroid', () => {
   assert.equal(formatPickupMiles(0), 'Same city as pickup');
   assert.equal(formatPickupMiles(0.4), 'Under 1 mi from pickup');
   assert.equal(formatPickupMiles(24.02), 'About 24 mi from pickup');
@@ -400,8 +462,19 @@ test('only city-level distances are shown as text', () => {
   assert.equal(formatPickupMiles(undefined), null);
   assert.equal(formatPickupMiles(Number.NaN), null);
 
+  const tampa = pickupDistance(hhg('tampa', 'Tampa Movers', 'Tampa, FL'), miami);
+  assert.equal(tampa?.basis, 'county');
+  assert.ok(tampa && tampa.miles > 0);
+
+  const bartow = pickupDistance(hhg('bartow', 'Bartow Movers', 'Bartow, FL'), miami);
+  assert.equal(bartow?.basis, 'county');
+  assert.ok(bartow && bartow.miles > 0);
+
   const route = readFileSync('lib/home/resolve-route-from-zip.ts', 'utf8');
-  assert.match(route, /pickupDistanceBasis === 'city'/);
+  assert.match(route, /Number\.isFinite\(company\.pickupMiles\)/);
+  assert.doesNotMatch(route, /pickupDistanceBasis === 'city'/);
+  const wizard = readFileSync('components/my-move-plan/my-move-plan-wizard.tsx', 'utf8');
+  assert.match(wizard, /Miles not shown/);
 });
 
 // ---------------------------------------------------------------------------
@@ -448,11 +521,41 @@ test('years on file and FMCSA complaints on file are null when not on file', () 
   assert.equal(fmcsaComplaintsOnFile(hhg('e', 'E', 'Miami, FL', { fmcsaComplaints: 0 })), null);
   assert.equal(
     fmcsaComplaintsOnFile(hhg('f', 'F', 'Miami, FL', { fmcsaComplaints: 0, fmcsaLastChecked: '2026-12-01' })),
-    0
+    null
   );
   assert.equal(
     fmcsaComplaintsOnFile(hhg('g', 'G', 'Miami, FL', { fmcsaComplaints: 3, fmcsaLastChecked: '2026-12-01' })),
-    3
+    null
+  );
+  assert.equal(
+    fmcsaComplaintsOnFile(
+      hhg('h', 'H', 'Miami, FL', { fmcsaComplaints: 3, fmcsaComplaintsRecorded: true, usdotNumber: '1' })
+    ),
+    null
+  );
+  const retrievedAt = '2026-12-27T15:00:00.000Z';
+  assert.equal(
+    fmcsaComplaintsOnFile(
+      hhg('i', 'I', 'Miami, FL', {
+        usdotNumber: '77949',
+        fmcsaComplaints: 214,
+        fmcsaRaw: {
+          totalComplaints: 214,
+          _fmcsaComplaintEvidence: verifiedComplaintEvidence(4, retrievedAt),
+        },
+      })
+    ),
+    4
+  );
+  assert.equal(
+    fmcsaComplaintsOnFile(
+      hhg('j', 'J', 'Miami, FL', {
+        usdotNumber: '70851',
+        fmcsaComplaints: 0,
+        fmcsaRaw: { _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, retrievedAt) },
+      })
+    ),
+    0
   );
 });
 
@@ -523,7 +626,10 @@ test('the wizard offers the three factual filters and no score or ranking contro
   assert.match(wizard, /data-filter="years-on-file"/);
   assert.match(wizard, /data-filter="fmcsa-complaints"/);
   assert.match(wizard, /They do not score or reorder/);
+  assert.match(wizard, /Grouped local, then statewide, then national, then out of state/);
+  assert.match(wizard, /National carriers are listed by name/);
   assert.match(wizard, /Order is not a ranking/);
+  assert.doesNotMatch(wizard, /Active USDOT and operating authority on file/);
   assert.doesNotMatch(wizard, /sort by (score|rating|rank)/i);
 });
 
@@ -536,14 +642,52 @@ test('zero-review companies do not get a star block', () => {
   assert.equal(hasDisplayableStarRating({ overallRating: 4.6, reviewCount: 0 }), false);
   assert.equal(hasDisplayableStarRating({ overallRating: 0, reviewCount: 12 }), false);
   assert.equal(hasDisplayableStarRating({ overallRating: null, reviewCount: null }), false);
-  assert.equal(hasDisplayableStarRating({ overallRating: 4.6, reviewCount: 12 }), true);
+  assert.equal(hasDisplayableStarRating({ overallRating: 4.3, reviewCount: 6510 }), false);
+  const sourced = {
+    overallRating: 4.6,
+    reviewCount: 12,
+    ratingProvenance: {
+      applicable: true,
+      source: 'google_places_api',
+      sourceLabel: 'Google Places',
+      observedAt: '2026-11-02T00:00:00.000Z',
+      withheldReason: null,
+    },
+  };
+  assert.equal(hasDisplayableStarRating(sourced), true);
+  assert.equal(formatSourcedRating(sourced), '4.6 on Google Places, Nov 2, 2026');
+  assert.equal(shortlistRatingLabel({ overallRating: 0, reviewCount: 0 }), 'No reviews yet');
+  assert.equal(shortlistRatingLabel({ overallRating: 4.3, reviewCount: 6510 }), 'Rating not available');
+  assert.equal(shortlistRatingLabel({ overallRating: null, reviewCount: null }), 'Rating not available');
+  assert.equal(
+    shortlistRatingLabel({
+      overallRating: 0,
+      reviewCount: 0,
+      ratingProvenance: { withheldReason: 'unsourced_seed', applicable: false },
+    }),
+    'Rating not available'
+  );
 });
 
 test('every wizard star rating is behind the zero-review guard with a plain-text fallback', () => {
   const wizard = readFileSync('components/my-move-plan/my-move-plan-wizard.tsx', 'utf8');
   const stars = wizard.match(/<StarRating\b/g) ?? [];
   const guards = wizard.match(/hasDisplayableStarRating\(m\) \?/g) ?? [];
+  const labels = wizard.match(/shortlistRatingLabel\(m\)/g) ?? [];
   assert.ok(stars.length >= 2);
   assert.equal(guards.length, stars.length);
-  assert.equal((wizard.match(/No reviews on file/g) ?? []).length, stars.length);
+  assert.equal(labels.length, stars.length);
+  assert.equal(wizard.includes('No reviews yet'), false);
+});
+
+test('the household-goods chip shows the SAFER retrieval date and stays off', () => {
+  const json = JSON.parse(readFileSync('data/fmcsa/fl-nj-hhg-authority.json', 'utf8')) as {
+    retrievedAt?: string;
+  };
+  assert.equal(HHG_AUTHORITY_SAFER_RETRIEVED_AT, json.retrievedAt);
+  assert.equal(DEFAULT_SHORTLIST_FILTERS.householdGoodsAuthority, false);
+  const wizard = readFileSync('components/my-move-plan/my-move-plan-wizard.tsx', 'utf8');
+  assert.match(wizard, /HHG_AUTHORITY_SAFER_RETRIEVED_AT/);
+  assert.match(wizard, /Has household-goods authority/);
+  assert.equal(wizard.includes('fl-nj-hhg-authority.json'), false);
 });

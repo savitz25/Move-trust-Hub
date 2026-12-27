@@ -12,7 +12,7 @@ export declare function isPlainJsonObject(value: unknown): value is Record<strin
 export declare function carryForwardPreservedFmcsaRaw<T>(
   previousRaw: unknown,
   nextRaw: T,
-  usdots: { previousUsdot: unknown; nextUsdot: unknown }
+  usdots: { previousUsdot: unknown; nextUsdot: unknown; storedCarrierDropped?: boolean }
 ): T | Record<string, unknown> | null;
 
 /** Minimal supabase-js filter surface the guard uses. */
@@ -37,6 +37,8 @@ export interface BuiltFmcsaPatch {
   nextRaw?: unknown;
   /** USDOT that nextRaw describes, when it can differ from the stored one. */
   nextUsdot?: string | null;
+  /** The stored fmcsa_raw was for another USDOT (FmcsaRawWritePlan.droppedStoredCarrier). */
+  storedCarrierDropped?: boolean;
 }
 
 export interface GuardedFmcsaWriteResult {

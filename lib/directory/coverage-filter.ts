@@ -4,7 +4,10 @@
  */
 
 import { companyResolvesAsLocalMover } from '@/lib/companies/is-local-mover';
+import { normalizeRecordedCity, recordedCitiesMatch } from '@/lib/geo/place-spelling';
 import type { Company, DirectoryCoverageFilter, Region } from '@/types';
+
+export { normalizeRecordedCity, recordedCitiesMatch };
 
 export const NATIONAL_COVERAGE_LABELS = new Set([
   'All 50 States',

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { notFound, redirect } from 'next/navigation';
+import { notFound, permanentRedirect, redirect } from 'next/navigation';
 import { getCompanyBySlugAsync, getReviews } from '@/lib/data-server';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildCompanyDirectorySchemaGraph } from '@/lib/seo/build-company-directory-schema';
@@ -17,6 +17,7 @@ import {
   ResearchNextSteps,
   profileResearchLinks,
 } from '@/components/research/research-next-steps';
+import { shopperBrandFor } from '@/lib/companies/shopper-brand';
 import { assessProfileQuality } from '@/lib/directory/profile-quality';
 import { getCompanyAttributableReviewCount } from '@/lib/trust/review-display-policy';
 import { countAttributedReviewsForCompany } from '@/lib/trust/attributed-review-count';
@@ -176,6 +177,8 @@ export default async function CompanyProfilePage({ params }: Props) {
   if (canonical && canonical.toLowerCase() !== slug.toLowerCase()) {
     const target = buildCompanyProfileHref(canonical);
     if (isValidCompanyProfileHref(target)) {
+      // Brand URLs are canonical. Next.js permanentRedirect is HTTP 308.
+      if (shopperBrandFor(resolved)?.slug === canonical) permanentRedirect(target);
       redirect(target);
     }
   }
@@ -413,7 +416,7 @@ export default async function CompanyProfilePage({ params }: Props) {
               <CardTitle>Overview</CardTitle>
             </CardHeader>
             <CardContent className="prose prose-sm max-w-none text-foreground">
-              <p>{company.description}</p>
+              {company.description?.trim() ? <p>{company.description}</p> : null}
               <div className="mt-4 flex flex-wrap gap-2">
                 {trustSignals.map((t, i) => (
                   <Badge key={i} variant="success" className="text-xs">{t}</Badge>

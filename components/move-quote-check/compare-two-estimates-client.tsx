@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
   ArrowLeft,
@@ -23,12 +23,23 @@ import {
   parseEstimatePasteText,
   type PasteSuggestion,
 } from '@/lib/move-quote-check/paste-parse';
-import { loadUserInventoryTotals } from '@/lib/move-quote-check/inventory-compare';
 import {
+  defaultInventoryConfirmation,
+  inventoryConfirmPrompt,
+  inventoryLooksIncompleteOrOld,
+  loadUserInventoryTotals,
+  type InventoryConfirmation,
+  type UserInventoryTotals,
+} from '@/lib/move-quote-check/inventory-compare';
+import {
+  COMPARE_DRAFT_CLEARED_EVENT,
   compareTwoEstimates,
+  loadCompareDraft,
   loadCompareHandoffA,
+  saveCompareDraft,
   type TwoEstimateCompareReport,
 } from '@/lib/move-quote-check/compare-engine';
+import { fmcsaProfileHref, MOVE_PLAN_HREF } from '@/lib/move-quote-check/fmcsa-profile';
 import {
   trackCompareReport,
   trackCompareSaveSummary,
@@ -41,6 +52,7 @@ import {
   matchQuoteCheckDirectory,
   type QuoteCheckDirectoryMatch,
 } from '@/actions/move-quote-check-match';
+import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import { EstimateUploadAssist } from '@/components/move-quote-check/estimate-upload-assist';
 import {
   trackQuoteCheckPasteUsed,
@@ -51,8 +63,30 @@ import {
 type Phase = 'a' | 'b' | 'report';
 type MobileTab = 'A' | 'B' | 'diff';
 
+function hasCarrierId(answers: QuoteCheckAnswers): boolean {
+  return Boolean(answers.usdot.replace(/\D/g, '') || answers.mcNumber.replace(/\D/g, ''));
+}
+
+function pendingDirectoryMatch(answers: QuoteCheckAnswers): QuoteCheckDirectoryMatch {
+  return {
+    matched: false,
+    directoryRole: null,
+    note: hasCarrierId(answers)
+      ? 'Checking the saved USDOT or MC against the public FMCSA record.'
+      : 'Add a USDOT or MC to search the public FMCSA record. A company name alone is not a match.',
+  };
+}
+
+function unavailableDirectoryMatch(): QuoteCheckDirectoryMatch {
+  return {
+    matched: false,
+    directoryRole: null,
+    note: 'Directory lookup unavailable right now. You can still use Verify DOT.',
+  };
+}
+
 /**
- * Phase 4 — Compare two estimates (assumptions + price, not a winner).
+ * Compare two estimates (assumptions and price, not a winner).
  */
 export function CompareTwoEstimatesClient() {
   const [phase, setPhase] = useState<Phase>('a');
@@ -66,15 +100,62 @@ export function CompareTwoEstimatesClient() {
   const [mobileTab, setMobileTab] = useState<MobileTab>('diff');
   const [copied, setCopied] = useState(false);
   const [saveMsg, setSaveMsg] = useState<string | null>(null);
-  const [useInventory, setUseInventory] = useState(true);
+  const [userInventory, setUserInventory] = useState<UserInventoryTotals | null>(null);
+  const [inventoryConfirmation, setInventoryConfirmation] = useState<InventoryConfirmation>('pending');
+  const [hydrated, setHydrated] = useState(false);
+  const directoryRoleARef = useRef<QuoteCheckDirectoryRole | null>(null);
+  const directoryRoleBRef = useRef<QuoteCheckDirectoryRole | null>(null);
+  const inventoryConfirmationRef = useRef<InventoryConfirmation>('pending');
 
   useEffect(() => {
     trackCompareStart();
+    const inv = loadUserInventoryTotals();
+    setUserInventory(inv);
+    const confirmation = defaultInventoryConfirmation(inv);
+    setInventoryConfirmation(confirmation);
+    inventoryConfirmationRef.current = confirmation;
+    const draft = loadCompareDraft();
     const handoff = loadCompareHandoffA();
-    if (handoff) {
-      setAnswersA({ ...DEFAULT_ANSWERS, ...handoff });
+    const nextA = { ...DEFAULT_ANSWERS, ...(draft?.answersA ?? handoff ?? {}) };
+    const nextB = { ...DEFAULT_ANSWERS, ...(draft?.answersB ?? {}) };
+    setAnswersA(nextA);
+    setAnswersB(nextB);
+    const nextPhase = draft?.phase ?? 'a';
+    setPhase(nextPhase);
+    if (nextPhase === 'report') {
+      setReport(
+        compareTwoEstimates(nextA, nextB, {
+          userInventory: inv,
+          useUserInventory: Boolean(inv),
+          inventoryConfirmation: confirmation,
+        })
+      );
+      void restoreSavedCompareMatch(nextA, nextB, inv, confirmation);
     }
-    setUseInventory(Boolean(loadUserInventoryTotals()));
+    setHydrated(true);
+  }, []);
+
+  useEffect(() => {
+    if (!hydrated) return;
+    saveCompareDraft({ phase, answersA, answersB });
+  }, [hydrated, phase, answersA, answersB]);
+
+  useEffect(() => {
+    const clearDisplayedComparison = () => {
+      setPhase('a');
+      setAnswersA({ ...DEFAULT_ANSWERS });
+      setAnswersB({ ...DEFAULT_ANSWERS });
+      setPasteA('');
+      setPasteB('');
+      setReport(null);
+      setMatchA(null);
+      setMatchB(null);
+      setSaveMsg(null);
+      directoryRoleARef.current = null;
+      directoryRoleBRef.current = null;
+    };
+    window.addEventListener(COMPARE_DRAFT_CLEARED_EVENT, clearDisplayedComparison);
+    return () => window.removeEventListener(COMPARE_DRAFT_CLEARED_EVENT, clearDisplayedComparison);
   }, []);
 
   const patchA = useCallback((p: Partial<QuoteCheckAnswers>) => {
@@ -108,11 +189,64 @@ export function CompareTwoEstimatesClient() {
     applySuggestionsToSide(side, result.suggestions);
   }
 
-  async function generate() {
+  function buildComparison(confirmation: InventoryConfirmation) {
     const inv = loadUserInventoryTotals();
+    setUserInventory(inv);
+    return compareTwoEstimates(answersA, answersB, {
+      userInventory: inv,
+      useUserInventory: Boolean(inv),
+      inventoryConfirmation: confirmation,
+      directoryRoleA: directoryRoleARef.current,
+      directoryRoleB: directoryRoleBRef.current,
+    });
+  }
+
+  async function restoreSavedCompareMatch(
+    a: QuoteCheckAnswers,
+    b: QuoteCheckAnswers,
+    inv: UserInventoryTotals | null,
+    confirmation: InventoryConfirmation
+  ) {
+    setMatchA(pendingDirectoryMatch(a));
+    setMatchB(pendingDirectoryMatch(b));
+    const [ma, mb] = await Promise.all([
+      matchQuoteCheckDirectory({
+        usdot: a.usdot,
+        mcNumber: a.mcNumber,
+      }).catch(() => null),
+      matchQuoteCheckDirectory({
+        usdot: b.usdot,
+        mcNumber: b.mcNumber,
+      }).catch(() => null),
+    ]);
+    const resolvedA = ma ?? unavailableDirectoryMatch();
+    const resolvedB = mb ?? unavailableDirectoryMatch();
+    directoryRoleARef.current = resolvedA.directoryRole ?? null;
+    directoryRoleBRef.current = resolvedB.directoryRole ?? null;
+    setMatchA(resolvedA);
+    setMatchB(resolvedB);
+    setReport(
+      compareTwoEstimates(a, b, {
+        userInventory: inv,
+        useUserInventory: Boolean(inv),
+        inventoryConfirmation: inventoryConfirmationRef.current || confirmation,
+        directoryRoleA: resolvedA.directoryRole ?? null,
+        directoryRoleB: resolvedB.directoryRole ?? null,
+      })
+    );
+  }
+
+  async function generate(confirmation = inventoryConfirmation) {
+    const inv = loadUserInventoryTotals();
+    const choice = inv ? confirmation : 'pending';
+    if (inv) setInventoryConfirmation(choice);
+    inventoryConfirmationRef.current = choice;
+    directoryRoleARef.current = null;
+    directoryRoleBRef.current = null;
     const r = compareTwoEstimates(answersA, answersB, {
       userInventory: inv,
-      useUserInventory: useInventory && Boolean(inv),
+      useUserInventory: Boolean(inv),
+      inventoryConfirmation: choice,
     });
     setReport(r);
     setPhase('report');
@@ -120,21 +254,9 @@ export function CompareTwoEstimatesClient() {
     trackCompareReport({
       has_price_both: r.price.priceA != null && r.price.priceB != null,
       material_rows: r.matrix.filter((m) => m.material).length,
-      has_inventory: Boolean(inv && useInventory),
+      has_inventory: Boolean(inv && choice === 'yes'),
     });
-
-    const [ma, mb] = await Promise.all([
-      matchQuoteCheckDirectory({
-        usdot: answersA.usdot,
-        companyName: answersA.companyName,
-      }).catch(() => null),
-      matchQuoteCheckDirectory({
-        usdot: answersB.usdot,
-        companyName: answersB.companyName,
-      }).catch(() => null),
-    ]);
-    setMatchA(ma);
-    setMatchB(mb);
+    await restoreSavedCompareMatch(answersA, answersB, inv, choice);
   }
 
   async function copyQuestions() {
@@ -180,7 +302,7 @@ export function CompareTwoEstimatesClient() {
   }
 
   return (
-    <div className="mx-auto max-w-4xl" data-tool="move-quote-check-compare">
+    <div className="mx-auto min-w-0 max-w-4xl overflow-x-hidden" data-tool="move-quote-check-compare">
       {phase !== 'report' ? (
         <div className="mb-6 flex flex-wrap gap-2 text-xs font-semibold">
           <span
@@ -242,18 +364,34 @@ export function CompareTwoEstimatesClient() {
           onUpload={(r) => onUploadSide('B', r)}
           footer={
             <div className="mt-6 space-y-3">
-              {loadUserInventoryTotals() || useInventory ? (
-                <label className="flex items-start gap-2 text-sm cursor-pointer">
-                  <input
-                    type="checkbox"
-                    className="mt-1"
-                    checked={useInventory}
-                    onChange={(e) => setUseInventory(e.target.checked)}
-                  />
-                  <span>
-                    Compare both estimates against my MoveTrustHub inventory baseline (this device)
-                  </span>
-                </label>
+              {userInventory ? (
+                <div className="rounded-xl border border-border bg-muted/30 px-3 py-3 text-sm">
+                  <p>{inventoryConfirmPrompt(userInventory)}</p>
+                  {inventoryLooksIncompleteOrOld(userInventory) ? (
+                    <p className="mt-2 font-medium">This inventory looks incomplete or old.</p>
+                  ) : null}
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant={inventoryConfirmation === 'yes' ? 'default' : 'outline'}
+                      onClick={() => setInventoryConfirmation('yes')}
+                    >
+                      Yes, compare
+                    </Button>
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant={inventoryConfirmation === 'no' ? 'default' : 'outline'}
+                      onClick={() => setInventoryConfirmation('no')}
+                    >
+                      No, don't compare
+                    </Button>
+                    <Button type="button" size="sm" variant="outline" asChild>
+                      <Link href="/moving-calculator">Update inventory</Link>
+                    </Button>
+                  </div>
+                </div>
               ) : null}
               <div className="flex flex-wrap gap-3">
                 <Button type="button" variant="outline" onClick={() => setPhase('a')}>
@@ -283,6 +421,7 @@ export function CompareTwoEstimatesClient() {
               {report.price.snapshotLine}
             </p>
             <p className="mt-2 text-xs text-muted-foreground">{report.educationalDisclaimer}</p>
+            <p className="mt-3 text-sm leading-relaxed">{report.tradeoffSummary}</p>
           </div>
 
           {/* Callouts */}
@@ -324,10 +463,10 @@ export function CompareTwoEstimatesClient() {
             ))}
           </div>
 
-          {/* Matrix desktop */}
-          <div className={cn('rounded-2xl border overflow-hidden', mobileTab !== 'diff' && 'hidden sm:block')}>
-            <div className="overflow-x-auto">
-              <table className="w-full min-w-[520px] text-sm">
+          {/* Matrix desktop. Mobile uses the stacked list below so 390px does not scroll sideways. */}
+          <div className={cn('hidden overflow-hidden rounded-2xl border sm:block')}>
+            <div className="min-w-0">
+              <table className="w-full text-sm">
                 <thead className="bg-muted/50 text-left text-xs uppercase tracking-wide text-muted-foreground">
                   <tr>
                     <th className="sticky left-0 bg-muted/80 px-3 py-2.5 font-semibold">Metric</th>
@@ -356,8 +495,8 @@ export function CompareTwoEstimatesClient() {
                           </span>
                         ) : null}
                       </th>
-                      <td className="px-3 py-2.5">{row.valueA}</td>
-                      <td className="px-3 py-2.5">{row.valueB}</td>
+                      <td className="break-words px-3 py-2.5">{row.valueA}</td>
+                      <td className="break-words px-3 py-2.5">{row.valueB}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -368,6 +507,30 @@ export function CompareTwoEstimatesClient() {
             </p>
           </div>
 
+          <ul className={cn('min-w-0 space-y-3 sm:hidden', mobileTab !== 'diff' && 'hidden')}>
+            {report.matrix.map((row) => (
+              <li key={row.id} className="min-w-0 rounded-xl border p-3">
+                <p className="text-xs font-semibold">
+                  {row.label}
+                  {row.material ? (
+                    <span className="ml-1 text-[10px] font-bold uppercase text-amber-800">key gap</span>
+                  ) : null}
+                </p>
+                {row.note ? <p className="mt-1 text-[11px] text-muted-foreground">{row.note}</p> : null}
+                <dl className="mt-2 space-y-2">
+                  <div className="min-w-0">
+                    <dt className="text-[11px] text-muted-foreground">Estimate A</dt>
+                    <dd className="break-words font-medium">{row.valueA}</dd>
+                  </div>
+                  <div className="min-w-0 border-t pt-2">
+                    <dt className="text-[11px] text-muted-foreground">Estimate B</dt>
+                    <dd className="break-words font-medium">{row.valueB}</dd>
+                  </div>
+                </dl>
+              </li>
+            ))}
+          </ul>
+
           {/* Mobile single-side summary */}
           {mobileTab === 'A' || mobileTab === 'B' ? (
             <div className="sm:hidden rounded-xl border p-4 text-sm space-y-2">
@@ -376,43 +539,61 @@ export function CompareTwoEstimatesClient() {
                 {mobileTab === 'A' ? report.sideA.companyName : report.sideB.companyName}
               </p>
               {report.matrix.map((row) => (
-                <div key={row.id} className="flex justify-between gap-2 border-t pt-2">
-                  <span className="text-muted-foreground">{row.label}</span>
-                  <span className="font-medium text-right">
+                <div key={row.id} className="min-w-0 border-t pt-2">
+                  <p className="text-muted-foreground">{row.label}</p>
+                  <p className="break-words font-medium">
                     {mobileTab === 'A' ? row.valueA : row.valueB}
-                  </span>
+                  </p>
                 </div>
               ))}
             </div>
           ) : null}
 
           {/* Inventory */}
-          {report.inventory.inventoryLine ? (
+          {userInventory ? (
+            <div className="rounded-2xl border border-primary/20 bg-primary/5 p-5" data-inventory-confirm={inventoryConfirmation}>
+              <h3 className="text-sm font-semibold">Inventory baseline</h3>
+              <p className="mt-2 text-sm leading-relaxed">{inventoryConfirmPrompt(userInventory)}</p>
+              {inventoryLooksIncompleteOrOld(userInventory) ? (
+                <p className="mt-2 text-sm font-medium">This inventory looks incomplete or old.</p>
+              ) : null}
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Button
+                  type="button"
+                  size="sm"
+                  variant={inventoryConfirmation === 'yes' ? 'default' : 'outline'}
+                  onClick={() => {
+                    inventoryConfirmationRef.current = 'yes';
+                    setInventoryConfirmation('yes');
+                    setReport(buildComparison('yes'));
+                  }}
+                >
+                  Yes, compare
+                </Button>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant={inventoryConfirmation === 'no' ? 'default' : 'outline'}
+                  onClick={() => {
+                    inventoryConfirmationRef.current = 'no';
+                    setInventoryConfirmation('no');
+                    setReport(buildComparison('no'));
+                  }}
+                >
+                  No, don't compare
+                </Button>
+                <Button type="button" size="sm" variant="outline" asChild>
+                  <Link href="/moving-calculator">Update inventory</Link>
+                </Button>
+              </div>
+              {report.inventory.inventoryLine ? (
+                <p className="mt-3 text-sm leading-relaxed">{report.inventory.inventoryLine}</p>
+              ) : null}
+            </div>
+          ) : report.inventory.inventoryLine ? (
             <div className="rounded-2xl border border-primary/20 bg-primary/5 p-5">
               <h3 className="text-sm font-semibold">Inventory baseline</h3>
               <p className="mt-2 text-sm leading-relaxed">{report.inventory.inventoryLine}</p>
-              {report.inventory.againstA && report.inventory.againstB ? (
-                <dl className="mt-3 grid gap-2 sm:grid-cols-2 text-xs">
-                  <div className="rounded-lg border bg-background px-3 py-2">
-                    <dt className="font-semibold">A vs inventory</dt>
-                    <dd className="mt-1 text-muted-foreground">
-                      {report.inventory.againstA.headline}
-                    </dd>
-                  </div>
-                  <div className="rounded-lg border bg-background px-3 py-2">
-                    <dt className="font-semibold">B vs inventory</dt>
-                    <dd className="mt-1 text-muted-foreground">
-                      {report.inventory.againstB.headline}
-                    </dd>
-                  </div>
-                </dl>
-              ) : null}
-              <Link
-                href="/moving-calculator"
-                className="mt-3 inline-block text-sm font-semibold text-primary hover:underline"
-              >
-                Review inventory
-              </Link>
             </div>
           ) : null}
 
@@ -474,8 +655,8 @@ export function CompareTwoEstimatesClient() {
                 </Link>
               </li>
               <li>
-                <Link href="/my-move" className="font-semibold text-primary hover:underline">
-                  Open My Move
+                <Link href={MOVE_PLAN_HREF} className="font-semibold text-primary hover:underline">
+                  Move Plan
                 </Link>
               </li>
             </ul>
@@ -529,6 +710,17 @@ function CompanyMatchBlock({
             <ExternalLink className="h-3 w-3" aria-hidden />
           </Link>
         ) : null}
+        {fmcsaProfileHref(usdot) ? (
+          <a
+            href={fmcsaProfileHref(usdot) ?? undefined}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline"
+          >
+            FMCSA profile
+            <ExternalLink className="h-3 w-3" aria-hidden />
+          </a>
+        ) : null}
         <Link
           href={verify}
           className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline"
@@ -536,6 +728,9 @@ function CompanyMatchBlock({
         >
           Verify DOT{usdot ? ` · ${usdot}` : ''}
           <ExternalLink className="h-3 w-3" aria-hidden />
+        </Link>
+        <Link href={MOVE_PLAN_HREF} className="text-xs font-semibold text-primary hover:underline">
+          Move Plan
         </Link>
       </div>
     </div>

@@ -95,7 +95,26 @@ export function extractTextFromPdfBinary(buf: ArrayBuffer): string {
     if (out[out.length - 1] === c) continue;
     out.push(c);
   }
-  return out.join(' ').replace(/\s+/g, ' ').trim();
+  // Separate text operators stay on one line when the PDF has no newline.
+  // Escaped newlines inside a string are kept for the label parser.
+  return preserveExtractedLineBreaks(out.join(' '));
+}
+
+/** Keep line breaks. Collapse spaces and tabs on each line. */
+export function preserveExtractedLineBreaks(text: string): string {
+  return text
+    .replace(/\r\n/g, '\n')
+    .replace(/\r/g, '\n')
+    .split('\n')
+    .map((line) => line.replace(/[^\S\n]+/g, ' ').trim())
+    .join('\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
+/** Flatten extraction when a caller already has one line, or a test compares that form. */
+export function collapseExtractedLines(text: string): string {
+  return text.replace(/\s+/g, ' ').trim();
 }
 
 function qualityFromText(text: string, suggestionCount: number): UploadExtractQuality {
@@ -124,7 +143,7 @@ async function extractFromImage(file: File): Promise<{ text: string; method: 'im
     )) as TesseractMod | { default: TesseractMod };
     const Tesseract = 'recognize' in mod ? mod : (mod as { default: TesseractMod }).default;
     const result = await Tesseract.recognize(file, 'eng');
-    const text = (result?.data?.text ?? '').replace(/\s+/g, ' ').trim();
+    const text = preserveExtractedLineBreaks(result?.data?.text ?? '');
     if (text.length >= 20) return { text, method: 'image_ocr' };
   } catch {
     /* CDN blocked or OCR failed */

@@ -32,6 +32,7 @@ import {
   householdGoodsCargoListedFromRaw,
   saferHhgAuditFromRaw,
 } from '@/lib/fmcsa/household-goods-cargo';
+import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
 import {
   fmcsaRawBelongsToCanonicalUsdot,
@@ -74,9 +75,10 @@ function createAnonSupabaseClient() {
 
 function parseUsdotFromSlugInput(input: string): string | null {
   const dotPrefix = input.match(/^dot-(\d{3,8})$/i);
-  if (dotPrefix) return dotPrefix[1]!;
-  if (/^\d{3,8}$/.test(input)) return input;
-  return null;
+  const digits = dotPrefix?.[1] ?? (/^\d{3,8}$/.test(input) ? input : null);
+  if (!digits) return null;
+  const stripped = digits.replace(/^0+/, '');
+  return stripped.length >= 3 ? stripped : null;
 }
 
 const EMPTY_RATING_BREAKDOWN: Company['ratingBreakdown'] = {
@@ -300,7 +302,12 @@ export function mapCompanyRow(
   const googleData = resolveGoogleDataFromRow(row);
   const publicScrapeData = resolvePublicScrapeFromRow(row);
   const dbRating = Number(row.overall_rating) || 0;
-  const dbReviews = Number(row.review_count) || 0;
+  const dbReviews =
+    row.review_count == null || row.review_count === ''
+      ? null
+      : Number.isFinite(Number(row.review_count)) && Number(row.review_count) >= 0
+        ? Number(row.review_count)
+        : null;
   const googleOk =
     (googleData?.status === 'ok' || googleData?.status == null) &&
     googleData != null &&
@@ -346,6 +353,8 @@ export function mapCompanyRow(
     fmcsaAddr ||
     null;
 
+  const complaintEvidence = directoryComplaintEvidence(matchedRaw);
+  const verifiedComplaints = complaintEvidence?.count ?? null;
   const mapped = normalizeCompanyForDisplay({
     id: row.id as string,
     slug: row.slug as string,
@@ -375,8 +384,10 @@ export function mapCompanyRow(
     identifierIntegrity: associationIntegrity({id:String(row.id),usdot:row.usdot_number as string,mc:row.mc_number as string,checkedAt:row.fmcsa_last_checked as string,fingerprint:row.data_hash as string}),
     fmcsaLegalName: publicNames.legalName,
     fmcsaRaw: matchedRaw,
+    complaintEvidence,
     fmcsaSafetyRating,
-    fmcsaComplaints: (row.fmcsa_complaints as number) || 0,
+    fmcsaComplaints: verifiedComplaints ?? 0,
+    fmcsaComplaintsRecorded: verifiedComplaints != null,
     fmcsaShipments: (row.fmcsa_shipments as number) || 0,
     fmcsaLastChecked: (row.fmcsa_last_checked as string) || null,
     authorityActive: row.authority_active as boolean | null | undefined,

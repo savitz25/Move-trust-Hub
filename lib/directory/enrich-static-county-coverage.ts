@@ -22,6 +22,8 @@ const CANONICAL_COUNTY_ALIASES: Record<string, readonly string[]> = {
   'north-american': [
     'directory-north-american-moving-storage',
     'north-american-moving-storage',
+    'directory-north-american-van-lines',
+    'north-american-van-lines',
   ],
   graebel: ['directory-graebel-van-lines', 'graebel-van-lines'],
 };

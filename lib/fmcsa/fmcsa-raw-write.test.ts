@@ -298,14 +298,81 @@ test('single-company refresh: no race → audit carried forward in one write', a
   assert.equal(table.stats.updates, 1);
 });
 
-test('single-company refresh: DOT corrected by FMCSA → audit for the old DOT dropped', async () => {
-  const table = makeTable([
-    companyRow({ fmcsa_raw: { dotNumber: 3624, [SAFER_HHG_AUDIT_KEY]: audit() } }),
-  ]);
+test('single-company refresh: a lookup that returns another USDOT is rejected, audit and carrier kept', async () => {
+  const stored = { dotNumber: 3624, legalName: 'ACME MOVING LLC', [SAFER_HHG_AUDIT_KEY]: audit() };
+  const table = makeTable([companyRow({ fmcsa_raw: stored })]);
   const result = await refresh(table, () => undefined, '4000001');
+  assert.equal(result.success, false);
+  assert.match(result.error ?? '', /returned USDOT 4000001/);
+  const row = table.rows[0];
+  assert.equal(row.usdot_number, '3624');
+  assert.equal(row.data_hash, 'old');
+  const raw = row.fmcsa_raw as Row;
+  assert.equal(raw.dotNumber, 3624);
+  assert.deepEqual(raw[SAFER_HHG_AUDIT_KEY], audit());
+  assert.equal((raw[FMCSA_COMPLAINT_EVIDENCE_KEY] as Row).status, 'unavailable');
+});
+
+test('single-company refresh: same-USDOT supplemental lists survive, omitted census fields do not', async () => {
+  const supplemental = { cargoCarried: [{ cargoClassDesc: 'Household Goods' }] };
+  const table = makeTable([
+    companyRow({
+      fmcsa_raw: { dotNumber: 3624, oosDate: '2019-01-01', _supplemental: supplemental, [SAFER_HHG_AUDIT_KEY]: audit() },
+    }),
+  ]);
+  const result = await refresh(table, () => undefined);
   assert.equal(result.success, true, result.error);
-  assert.equal(table.rows[0].usdot_number, '4000001');
-  assert.equal(SAFER_HHG_AUDIT_KEY in (table.rows[0].fmcsa_raw as Row), false);
+  const raw = table.rows[0].fmcsa_raw as Row;
+  assert.deepEqual(raw._supplemental, supplemental);
+  assert.equal('oosDate' in raw, false);
+  assert.deepEqual(raw[SAFER_HHG_AUDIT_KEY], audit());
+});
+
+test('single-company refresh: a retry replans from the fresh row, not the first read', async () => {
+  const fresh = { cargoCarried: [{ cargoClassDesc: 'Household Goods' }] };
+  const evidence = { status: 'verified', count: 2, source: 'fmcsa_complaints_api', retrievedAt: '2026-12-27T11:30:00.000Z' };
+  const table = makeTable([companyRow()]);
+  const result = await refresh(table, () =>
+    table.externalUpdate('co-1', (row) => {
+      row.fmcsa_raw = { ...(row.fmcsa_raw as Row), _supplemental: fresh, [FMCSA_COMPLAINT_EVIDENCE_KEY]: evidence };
+    })
+  );
+  assert.equal(result.success, true, result.error);
+  assert.equal(table.stats.updates, 2);
+  const raw = table.rows[0].fmcsa_raw as Row;
+  assert.deepEqual(raw._supplemental, fresh);
+  assert.deepEqual(raw[FMCSA_COMPLAINT_EVIDENCE_KEY], evidence);
+  assert.equal(table.rows[0].fmcsa_complaints, 2);
+});
+
+test('single-company refresh: a failed lookup racing the backfill keeps the audit', async () => {
+  const table = makeTable([companyRow()]);
+  const result = await refreshSingleCompanyFmcsa('co-1', { force: true }, {
+    supabase: table.client as never,
+    fetchCarrier: async () => {
+      table.externalUpdate('co-1', (row) => {
+        row.fmcsa_raw = { ...(row.fmcsa_raw as Row), [SAFER_HHG_AUDIT_KEY]: audit() };
+      });
+      return { lookupMethod: 'dot', snapshot: null, error: 'timeout' } as never;
+    },
+    revalidate: () => undefined,
+  });
+  assert.equal(result.success, false);
+  const raw = table.rows[0].fmcsa_raw as Row;
+  assert.deepEqual(raw[SAFER_HHG_AUDIT_KEY], audit());
+  assert.equal(raw.legalName, 'ACME MOVING LLC');
+  assert.equal((raw[FMCSA_COMPLAINT_EVIDENCE_KEY] as Row).status, 'unavailable');
+});
+
+test('carry-forward: when the stored carrier was another USDOT, only an audit naming this USDOT is kept', () => {
+  const dots = { previousUsdot: '3624', nextUsdot: '3624', storedCarrierDropped: true };
+  const next = { dotNumber: 3624 };
+  assert.deepEqual(carryForwardPreservedFmcsaRaw({ dotNumber: 1, [SAFER_HHG_AUDIT_KEY]: audit() }, next, dots), {
+    ...next,
+    [SAFER_HHG_AUDIT_KEY]: audit(),
+  });
+  const { usdot: _drop, ...unnamed } = audit();
+  assert.deepEqual(carryForwardPreservedFmcsaRaw({ dotNumber: 1, [SAFER_HHG_AUDIT_KEY]: unnamed }, next, dots), next);
 });
 
 test('single-company refresh: USDOT changed by someone else between read and write → nothing written', async () => {

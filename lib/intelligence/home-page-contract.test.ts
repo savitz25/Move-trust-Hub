@@ -19,8 +19,9 @@ test('homepage uses a single intelligence H1 and keeps planner as H2/H3', () => 
   const hero = read('components/home/home-intel-hero.tsx');
   assert.match(home, /HomeIntelHero/);
   assert.match(hero, /MOVE_HOME_H1/);
-  assert.equal(MOVE_HOME_H1, 'Research the mover. Verify the authority. Understand the evidence.');
-  assert.match(hero, /Look up who is a carrier and who is a broker, then open the official USDOT or MC record\. You compare\. You decide\. We do not rank movers, and we do not sell your request\./);
+  assert.equal(MOVE_HOME_H1, 'Check your mover before you pay a deposit.');
+  assert.match(hero, /Look up a mover/);
+  assert.match(hero, /No paid rankings/);
   assert.doesNotMatch(hero, /Explore Moving Intelligence/);
   assert.equal((hero.match(/<h1\b/g) ?? []).length, 1);
   assert.doesNotMatch(hero, /Where are you going\?/);
@@ -41,7 +42,7 @@ test('homepage SEO does not claim safety census or rankings', () => {
   assert.doesNotMatch(HOMEPAGE_SEO_TITLE, /best/i);
   assert.doesNotMatch(HOMEPAGE_SEO_DESCRIPTION, /reputation/i);
   assert.doesNotMatch(HOMEPAGE_SEO_DESCRIPTION, /national safety/i);
-  assert.match(HOMEPAGE_SEO_DESCRIPTION, /FMCSA/i);
+  assert.match(HOMEPAGE_SEO_DESCRIPTION, /No lead forms, no paid rankings/);
 });
 
 test('intelligence homepage source does not import reputation_score', () => {
@@ -127,17 +128,19 @@ test('homepage section order puts the four doors after the hero, then the playbo
   assert.equal(home.indexOf('HomeBelowFoldReviews'), -1);
   const doors = read('components/home/home-front-doors.tsx');
   assert.match(doors, /Research movers/);
-  assert.match(doors, /Read a published profile\. Order is not a ranking\./);
+  assert.match(doors, /See who is a carrier and who is a broker, then open the official record\./);
   assert.match(doors, /href: '\/companies'/);
   assert.match(doors, /Verify a USDOT/);
   assert.match(doors, /Look up a number and open the official FMCSA record\./);
   assert.match(doors, /href: '\/verify-dot'/);
   assert.match(doors, /Quote Check/);
-  assert.match(doors, /Check an estimate for missing identity and document gaps\. Not a price score\./);
+  assert.match(doors, /Check an estimate for missing identity, deposits, and payment terms\./);
   assert.match(doors, /href: '\/tools\/move-quote-check'/);
   assert.match(doors, /Move Plan/);
-  assert.match(doors, /Build one inventory and a shortlist\. Movers get it only if you send it\./);
+  assert.match(doors, /Build one inventory and a shortlist\. You send it\. We don’t\./);
   assert.match(doors, /href: '\/my-move'/);
+  assert.match(doors, /You decide\. Order is not a ranking, and a quote check is not a price score\./);
+  assert.equal((doors.match(/Order is not a ranking/g) ?? []).length, 1);
   const evidence = read('app/(move)/evidence/page.tsx');
   assert.match(evidence, /MoveEvidenceShowcase/);
   assert.match(evidence, /MoveNationalIntelligence/);

@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { furnitureItems } from '@/data/furniture';
+import { findFurnitureItem } from '@/data/furniture';
 import {
   CALCULATOR_SYNC_EVENT,
   clearCalculatorChangedMark,
@@ -37,6 +37,8 @@ interface CalculatorState {
   undoStack: UndoSnapshot[];
   /** Saved plan this list was loaded from. A list stored before this release has none. */
   inventorySource: CalculatorListSource;
+  /** When this list was last changed on the device. Absent on older saves. */
+  inventorySavedAt: string | null;
   /** Session-only route inputs. They are not written to localStorage. */
   pickupZip: string;
   deliveryZip: string;
@@ -63,7 +65,7 @@ const sessionZip = (raw: string) => String(raw ?? '').replace(/\D/g, '').slice(0
 
 const generateId = () => `${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
 
-const getVolume = (name: string) => furnitureItems.find((i) => i.name === name)?.volume;
+const getVolume = (name: string) => findFurnitureItem(name)?.volume;
 
 const pushUndo = (inventory: InventoryItem[]) =>
   JSON.parse(JSON.stringify(inventory)) as UndoSnapshot;
@@ -77,6 +79,7 @@ function normalizeInventorySource(value: unknown): CalculatorListSource {
 }
 
 let suppressCalculatorPersist = false;
+let externalInventoryWrite = false;
 
 function withoutCalculatorPersist(apply: () => void): void {
   const previous = suppressCalculatorPersist;
@@ -85,6 +88,17 @@ function withoutCalculatorPersist(apply: () => void): void {
     apply();
   } finally {
     suppressCalculatorPersist = previous;
+  }
+}
+
+/** Sync and account handoff rewrite the list. Those writes are not a new inventory save. */
+function withoutInventoryStamp(apply: () => void): void {
+  const previous = externalInventoryWrite;
+  externalInventoryWrite = true;
+  try {
+    apply();
+  } finally {
+    externalInventoryWrite = previous;
   }
 }
 
@@ -98,6 +112,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       onboardingDismissed: false,
       undoStack: [],
       inventorySource: null,
+      inventorySavedAt: null,
       pickupZip: '',
       deliveryZip: '',
 
@@ -120,7 +135,7 @@ export const useCalculatorStore = create<CalculatorState>()(
 
       addItem: (name, room) => {
         markCalculatorChangedByViewer();
-        const itemDef = furnitureItems.find((i) => i.name === name);
+        const itemDef = findFurnitureItem(name);
         if (!itemDef) return;
 
         const { inventory, mode, undoStack } = get();
@@ -316,6 +331,7 @@ export const useCalculatorStore = create<CalculatorState>()(
       partialize: (state) => ({
         inventory: state.inventory,
         inventorySource: state.inventorySource,
+        inventorySavedAt: state.inventorySavedAt,
         mode: state.mode,
         movePreset: state.movePreset,
         onboardingDismissed: state.onboardingDismissed,
@@ -337,6 +353,7 @@ export const useCalculatorStore = create<CalculatorState>()(
           ...p,
           inventory,
           inventorySource: normalizeInventorySource(p.inventorySource),
+          inventorySavedAt: typeof p.inventorySavedAt === 'string' ? p.inventorySavedAt : null,
           mode: p.mode === 'quick' || p.mode === 'room' ? p.mode : current.mode,
           undoStack: [],
           pickupZip: '',
@@ -352,6 +369,7 @@ type SyncedCalculatorBlob = {
     inventory?: InventoryItem[];
     undoStack?: UndoSnapshot[];
     inventorySource?: unknown;
+    inventorySavedAt?: unknown;
   };
 };
 
@@ -370,12 +388,14 @@ function applySyncedCalculatorList(): void {
     parsed = null;
   }
   if (missing) {
-    withoutCalculatorPersist(() => {
-      useCalculatorStore.setState({
-        inventory: [],
-        inventorySource: null,
-        undoStack: [],
-        movePreset: null,
+    withoutInventoryStamp(() => {
+      withoutCalculatorPersist(() => {
+        useCalculatorStore.setState({
+          inventory: [],
+          inventorySource: null,
+          undoStack: [],
+          movePreset: null,
+        });
       });
     });
     return;
@@ -383,10 +403,13 @@ function applySyncedCalculatorList(): void {
   const stored = parsed?.state;
   const patch: Partial<CalculatorState> = {
     inventorySource: normalizeInventorySource(stored?.inventorySource),
+    inventorySavedAt: typeof stored?.inventorySavedAt === 'string' ? stored.inventorySavedAt : null,
   };
   if (Array.isArray(stored?.inventory)) patch.inventory = stored.inventory;
   if (Array.isArray(stored?.undoStack)) patch.undoStack = stored.undoStack;
-  useCalculatorStore.setState(patch);
+  withoutInventoryStamp(() => {
+    useCalculatorStore.setState(patch);
+  });
 }
 
 function accountIdOwner(source: CalculatorListSource): string | null {
@@ -432,12 +455,14 @@ function adoptAccountOwnedScreen(currentAccountId: string | null): void {
   const stored = readLiveCalculator();
   const storedOwner = stored.present ? accountIdOwner(stored.inventorySource) : null;
   if (storedOwner && storedOwner === screenOwner && storedOwner === currentAccountId) return;
-  withoutCalculatorPersist(() => {
-    useCalculatorStore.setState({
-      inventory: stored.inventory,
-      inventorySource: stored.inventorySource,
-      movePreset: stored.movePreset,
-      undoStack: [],
+  withoutInventoryStamp(() => {
+    withoutCalculatorPersist(() => {
+      useCalculatorStore.setState({
+        inventory: stored.inventory,
+        inventorySource: stored.inventorySource,
+        movePreset: stored.movePreset,
+        undoStack: [],
+      });
     });
   });
   clearCalculatorChangedMark();
@@ -476,3 +501,33 @@ subscribeCalculatorSync(applySyncedCalculatorList);
 subscribeCalculatorScreenRelease(releaseScreenForViewer);
 
 if (typeof window !== 'undefined') bindCalculatorInventoryGuard();
+
+function readActivePlanId(): string | null {
+  try {
+    const id = globalThis.localStorage?.getItem('mth-my-move-plan-active-id') ?? null;
+    return id && id.length > 0 ? id : null;
+  } catch {
+    return null;
+  }
+}
+
+let inventoryMetaReady = false;
+if (useCalculatorStore.persist.hasHydrated()) inventoryMetaReady = true;
+useCalculatorStore.persist.onFinishHydration(() => {
+  inventoryMetaReady = true;
+});
+
+/** New inventory saves record the time and the active plan id when one exists. */
+useCalculatorStore.subscribe((state, prev) => {
+  if (!inventoryMetaReady || externalInventoryWrite || state.inventory === prev.inventory) return;
+  const planId = state.inventorySource?.planId || readActivePlanId();
+  const inventorySource = state.inventorySource?.planId
+    ? state.inventorySource
+    : planId
+      ? { planId, owner: state.inventorySource?.owner ?? null }
+      : state.inventorySource;
+  useCalculatorStore.setState({
+    inventorySavedAt: new Date().toISOString(),
+    inventorySource,
+  });
+});

@@ -9,13 +9,18 @@ import {
   publicScrapeFromVerificationSources,
   type VerificationSources,
 } from '@/lib/verification/backfill-helpers';
+import { planFmcsaRawWrite, readFmcsaComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { toJsonbColumn } from '@/lib/suggestions/jsonb-payload';
 import { logger } from '@/lib/logging/logger';
 import type { Database } from '@/types/supabase';
 import type { Json } from '@/types/supabase';
 import { mergeGoogleSnapshots } from '@/lib/verification/google-places';
 import type { GooglePlacesData, PublicScrapeData } from '@/lib/verification/types';
-import { guardedCompanyFmcsaUpdate } from '@/lib/fmcsa/fmcsa-raw-write.mjs';
+import {
+  guardedCompanyFmcsaUpdate,
+  isPlainJsonObject,
+  withoutPreservedFmcsaRawKeys,
+} from '@/lib/fmcsa/fmcsa-raw-write.mjs';
 
 export type PublishedEnrichmentInput = {
   googleData: GooglePlacesData | null;
@@ -128,6 +133,48 @@ function ratingsFromGoogle(
 }
 
 /**
+ * FMCSA columns for one write, planned against the stored row.
+ * No new FMCSA data means no carrier object, or no check time (nothing was looked up):
+ * publishing or approving then leaves every stored FMCSA column alone. A carrier for a
+ * different USDOT is not written either.
+ */
+function planPublishedFmcsa(
+  storedRow: { usdot_number?: unknown; fmcsa_raw?: unknown },
+  input: PublishedEnrichmentInput
+): { columns: Record<string, unknown>; raw: Record<string, unknown>; droppedStoredCarrier: boolean } | null {
+  if (!hasNewFmcsaData(input)) return null;
+  const usdot = typeof storedRow.usdot_number === 'string' ? storedRow.usdot_number : null;
+  const plan = planFmcsaRawWrite(
+    storedRow.fmcsa_raw,
+    input.fmcsaRaw,
+    readFmcsaComplaintEvidence(input.fmcsaRaw),
+    { currentUsdot: usdot, resultingUsdot: usdot }
+  );
+  if (!plan.writeRaw || !plan.raw) return null;
+  return {
+    raw: plan.raw,
+    droppedStoredCarrier: plan.droppedStoredCarrier,
+    columns: {
+      fmcsa_last_checked: input.fmcsaLastChecked,
+      fmcsa_legal_name: input.fmcsaLegalName,
+      fmcsa_safety_rating: input.fmcsaSafetyRating,
+      authority_active: input.authorityActive,
+      out_of_service: input.outOfService,
+      complaints_last_12m: plan.droppedStoredCarrier ? plan.complaintCount : input.complaintsLast12m,
+      ...(plan.setComplaintColumns ? { fmcsa_complaints: plan.complaintCount } : {}),
+      revocation_date: input.revocationDate,
+      data_hash: input.dataHash,
+    },
+  };
+}
+
+function hasNewFmcsaData(input: PublishedEnrichmentInput): boolean {
+  if (!input.fmcsaLastChecked) return false;
+  const carrier = withoutPreservedFmcsaRawKeys(input.fmcsaRaw);
+  return isPlainJsonObject(carrier) && Object.keys(carrier).length > 0;
+}
+
+/**
  * Explicitly copy suggestion enrichment onto a published company row.
  * Uses verification_sources when legacy google_data/public_scrape_data columns are absent.
  */
@@ -154,11 +201,26 @@ export async function applyPublishedEnrichment(
     storageMode: 'failed',
   };
 
-  const { data: existingRow } = await admin
+  const { data: existingRow, error: readError } = await admin
     .from('companies')
     .select('*')
     .or(`id.eq.${companyKey},slug.eq.${companyKey}`)
     .maybeSingle();
+
+  if (readError) {
+    log.error = `Could not read company ${companyKey}: ${readError.message}`;
+    logger.error('approve.enrichment_read_failed', {
+      companyKey,
+      message: readError.message,
+    });
+    return log;
+  }
+
+  if (!existingRow) {
+    log.error = `No company found for ${companyKey}`;
+    logger.error('approve.enrichment_company_missing', { companyKey });
+    return log;
+  }
 
   const existing = readExistingEnrichment(
     (existingRow as Record<string, unknown> | null) ?? null
@@ -173,6 +235,12 @@ export async function applyPublishedEnrichment(
     input.reviewCount
   );
 
+  const existingRecord = existingRow as Record<string, unknown>;
+  const publishesFmcsa = planPublishedFmcsa(existingRecord, input) !== null;
+  if (!publishesFmcsa) {
+    const storedFmcsaSource = parseVerificationSources(existingRecord.verification_sources).fmcsa;
+    if (storedFmcsaSource) sources.fmcsa = storedFmcsaSource;
+  }
   const verificationSourcesJson = toJsonbColumn(sources, { label: 'verification_sources' });
 
   const verificationSourcesPatch: Record<string, unknown> = {
@@ -184,14 +252,6 @@ export async function applyPublishedEnrichment(
     bbb_accredited: scrape?.bbb_accredited ?? input.bbbAccredited,
     reputation_score: input.reputationScore,
     coverage: input.coverage,
-    fmcsa_last_checked: input.fmcsaLastChecked,
-    fmcsa_legal_name: input.fmcsaLegalName,
-    fmcsa_safety_rating: input.fmcsaSafetyRating,
-    authority_active: input.authorityActive,
-    out_of_service: input.outOfService,
-    complaints_last_12m: input.complaintsLast12m,
-    revocation_date: input.revocationDate,
-    data_hash: input.dataHash,
     last_updated: new Date().toISOString().slice(0, 10),
   };
 
@@ -205,7 +265,7 @@ export async function applyPublishedEnrichment(
     label: string;
     patch: Record<string, unknown>;
     mode: EnrichmentCopyLog['storageMode'];
-    /** fmcsa_raw is written by the guarded writer, never in the patch itself. */
+    /** Adds the planned FMCSA columns. fmcsa_raw itself goes through the guarded writer. */
     writesFmcsaRaw?: boolean;
   }> = [
     { label: 'verification_sources_bundle', patch: verificationSourcesPatch, mode: 'verification_sources', writesFmcsaRaw: true },
@@ -216,14 +276,6 @@ export async function applyPublishedEnrichment(
       patch: stripKeys(verificationSourcesPatch, [
         'verification_sources',
         'verification_last_synced_at',
-        'fmcsa_last_checked',
-        'fmcsa_legal_name',
-        'data_hash',
-        'authority_active',
-        'out_of_service',
-        'complaints_last_12m',
-        'revocation_date',
-        'fmcsa_safety_rating',
       ]),
       mode: 'ratings_only',
     },
@@ -235,31 +287,35 @@ export async function applyPublishedEnrichment(
     if (!Object.keys(attempt.patch).length) continue;
 
     let error: { message: string; code?: string } | null = null;
-    const existingId = typeof existingRow?.id === 'string' ? existingRow.id : null;
-    if (attempt.writesFmcsaRaw && input.fmcsaRaw !== undefined && existingId) {
-      // Existing company: fmcsa_raw is replaced through the shared guarded writer, so
-      // saved metadata (_safer_hhg_audit) is carried forward when the USDOT is unchanged
-      // and the write is compare-and-set against the row read above.
-      const existingRecord = existingRow as Record<string, unknown>;
+    const writesFmcsa = attempt.writesFmcsaRaw === true && publishesFmcsa;
+    if (writesFmcsa) {
+      // fmcsa_raw is replaced through the shared guarded writer: replanned from the row it
+      // replaces, audit carried forward, and compare-and-set against the row read above.
       const write = await guardedCompanyFmcsaUpdate({
         client: admin,
-        companyId: existingId,
+        companyId: String(existingRecord.id),
         initialRow: {
           ...existingRecord,
           usdot_number: (existingRecord.usdot_number as string | null | undefined) ?? null,
           fmcsa_raw: existingRecord.fmcsa_raw ?? null,
           updated_at: (existingRecord.updated_at as string | null | undefined) ?? null,
         },
-        buildPatch: () => ({ patch: attempt.patch, nextRaw: input.fmcsaRaw ?? null }),
+        buildPatch: (current) => {
+          const planned = planPublishedFmcsa(current, input);
+          if (!planned) return null;
+          return {
+            patch: { ...attempt.patch, ...planned.columns },
+            nextRaw: planned.raw,
+            storedCarrierDropped: planned.droppedStoredCarrier,
+          };
+        },
       });
-      if (!write.ok) {
+      if (!write.ok || write.status === 'skipped') {
         error = {
           message: write.error ?? `fmcsa_raw write ${write.status}`,
           code: write.status === 'error' ? undefined : `guarded_${write.status}`,
         };
       }
-    } else if (attempt.writesFmcsaRaw && input.fmcsaRaw !== undefined && !existingId) {
-      error = { message: `company ${companyKey} not found for enrichment`, code: 'guarded_missing' };
     } else {
       const result = await admin
         .from('companies')
@@ -275,7 +331,7 @@ export async function applyPublishedEnrichment(
       log.copied.verification_sources = 'verification_sources' in attempt.patch;
       log.copied.google_data = Boolean(google);
       log.copied.public_scrape_data = Boolean(scrape);
-      log.copied.fmcsa_raw = input.fmcsaRaw != null;
+      log.copied.fmcsa_raw = writesFmcsa;
       log.copied.overall_rating = overallRating > 0;
       log.copied.review_count = reviewCount > 0;
       log.copied.bbb_rating = Boolean(scrape?.bbb_rating && scrape.bbb_rating !== 'NR');
