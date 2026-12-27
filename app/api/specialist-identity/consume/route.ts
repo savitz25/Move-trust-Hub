@@ -6,11 +6,22 @@ export const dynamic = 'force-dynamic';
 const NO_STORE = { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' };
 
 export async function POST(request: Request) {
-  if (process.env.VERCEL_ENV === 'production' || process.env.MTH_SPECIALIST_IDENTITY_SYNTHETIC !== 'local-test') {
-    return NextResponse.json({ ok: false, reason: 'synthetic_disabled' }, { status: 404, headers: NO_STORE });
-  }
   const body = await request.json().catch(() => null);
-  const { postSpecialistConsume } = await import('@/lib/save-my-move/specialist-identity-endpoint');
-  const result = postSpecialistConsume(body, process.env);
-  return NextResponse.json(result.body, { status: result.status, headers: NO_STORE });
+  if (process.env.VERCEL_ENV !== 'production' && process.env.MTH_SPECIALIST_IDENTITY_SYNTHETIC === 'local-test') {
+    const { postSpecialistConsume } = await import('@/lib/save-my-move/specialist-identity-endpoint');
+    const result = postSpecialistConsume(body, process.env);
+    return NextResponse.json(result.body, { status: result.status, headers: NO_STORE });
+  }
+  const { productionLinkingStatus, redeemProductionSpecialistAssertion } = await import('@/lib/save-my-move/specialist-identity-production');
+  const gate = productionLinkingStatus(process.env);
+  if (!gate.ok) {
+    return NextResponse.json({ ok: false, reason: gate.reason }, { status: gate.status, headers: NO_STORE });
+  }
+  try {
+    const { productionConsumePorts } = await import('@/lib/save-my-move/specialist-revocation-admin');
+    const result = await redeemProductionSpecialistAssertion(body, process.env, productionConsumePorts());
+    return NextResponse.json(result.body, { status: result.status, headers: NO_STORE });
+  } catch {
+    return NextResponse.json({ ok: false, reason: 'identity_store_unavailable' }, { status: 503, headers: NO_STORE });
+  }
 }

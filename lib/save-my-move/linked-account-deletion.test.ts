@@ -181,6 +181,20 @@ test("identity drafts keep ON DELETE RESTRICT and the gate 3 tombstone has no au
   assert.match(tombstoneTable, /former_move_user_id uuid NOT NULL/);
   assert.doesNotMatch(tombstoneTable, /references\s+auth\.users/i);
   assert.match(readRepo("supabase/drafts/mth-gate3-linked-deletion-NOT-APPLIED.sql"), /STATUS: NOT APPLIED/);
+  assert.match(gate, /mth_internal\.auth_user_exists/);
+  assert.match(gate, /REVOKE ALL ON FUNCTION mth_internal\.auth_user_exists\(uuid\) FROM PUBLIC, anon, authenticated/);
+  assert.match(gate, /GRANT EXECUTE ON FUNCTION mth_internal\.auth_user_exists\(uuid\) TO service_role/);
+  assert.doesNotMatch(gate, /GRANT\s+SELECT\b/i);
+  assert.doesNotMatch(gate, /GRANT\s+ALL\s+ON\s+TABLE\s+auth\.users/i);
+  const linkFn = gate.slice(
+    gate.indexOf("CREATE OR REPLACE FUNCTION public.mth_link_new_specialist_account"),
+    gate.indexOf("CREATE OR REPLACE FUNCTION public.mth_tombstone_linked_identity"),
+  );
+  assert.match(linkFn, /mth_internal\.auth_user_exists\(p_move_user_id\)/);
+  assert.match(linkFn, /foreign_key_violation/);
+  assert.match(linkFn, /move_user_not_found/);
+  assert.match(linkFn, /move_user_already_linked/);
+  assert.doesNotMatch(linkFn, /FROM auth\.users/);
 });
 
 test("legacy identity undo aborts when any live or revoked identity row exists", () => {

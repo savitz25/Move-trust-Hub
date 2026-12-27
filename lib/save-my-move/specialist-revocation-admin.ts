@@ -8,10 +8,12 @@ import {
 } from "@/lib/save-my-move/specialist-revocation";
 import {
   identityIlikeExact,
+  isMissingDbRelation,
   isMissingIdentityColumn,
   normalizeIdentityToken,
   tombstoneConsumeDecision,
 } from "@/lib/save-my-move/linked-account-deletion";
+import type { ProductionConsumePorts } from "@/lib/save-my-move/specialist-identity-production";
 
 const PRODUCTION_MOVE_AUDIENCE = "https://www.movetrusthub.com";
 
@@ -153,6 +155,55 @@ export function productionRevocationPorts(): RevocationPorts {
         .select("id");
       if (error) throw error;
       return Array.isArray(data) ? data.length : 0;
+    },
+  };
+}
+
+/**
+ * Production continuation redeem ports. A missing identity table fails closed.
+ * This does not delete saved research and does not grant table access.
+ */
+export function productionConsumePorts(): ProductionConsumePorts {
+  const admin = createAdminClient() as unknown as Admin;
+  return {
+    async tombstoneDecision(askSub, jti) {
+      const subject = await lookupNormalized(admin, "consumer_identity_tombstones", "ask_sub_key", "ask_sub", askSub);
+      const jtiHit = await lookupNormalized(admin, "consumer_identity_tombstone_assertions", "jti_key", "jti", jti);
+      const decision = tombstoneConsumeDecision({
+        askSub,
+        jti,
+        subjectError: subject.error,
+        subjectRow: subject.data,
+        jtiError: jtiHit.error,
+        jtiRow: jtiHit.data,
+      });
+      if (decision === "replay") return "replay";
+      if (decision === "clear") return "clear";
+      return "error";
+    },
+    async linkRevocation(askSub) {
+      const found = await admin.from("consumer_identity_links")
+        .select("ask_sub, revoked_at")
+        .ilike("ask_sub", identityIlikeExact(askSub))
+        .maybeSingle();
+      if (found.error) {
+        if (isMissingDbRelation(found.error, "consumer_identity_links")) return "error";
+        return "error";
+      }
+      if (!found.data || typeof found.data !== "object") return "clear";
+      const revokedAt = (found.data as Record<string, unknown>).revoked_at;
+      return typeof revokedAt === "string" && revokedAt.length > 0 ? "revoked" : "clear";
+    },
+    async consumeJti(askSub, jti, expiresAt) {
+      const { data, error } = await admin.from("consumed_assertions").insert({
+        jti,
+        ask_sub: askSub,
+        audience: PRODUCTION_MOVE_AUDIENCE,
+        expires_at: expiresAt,
+      }).select("jti");
+      if (error?.code === "23505") return "replay";
+      if (error || !Array.isArray(data) || data.length !== 1) return "error";
+      return "new";
     },
   };
 }

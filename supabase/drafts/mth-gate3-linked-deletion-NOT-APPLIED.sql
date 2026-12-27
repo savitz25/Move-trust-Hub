@@ -17,6 +17,22 @@
 --     ask_sub is refused. Comparison is lower(btrim(...)), so case or surrounding
 --     whitespace cannot bypass the tombstone.
 --   * service_role only. FORCE ROW LEVEL SECURITY. No anon or authenticated grant.
+--
+-- G3-6 (SQLSTATE 42501): public.mth_link_new_specialist_account must not SELECT
+-- auth.users. service_role has no table privilege there, and this draft does
+-- not GRANT SELECT on auth.users to service_role or anyone else.
+-- The ON DELETE RESTRICT foreign key consumer_identity_links_move_user_id_fkey
+-- proves a hard-missing id at INSERT time with SQLSTATE 23503. It does not see
+-- auth.users.deleted_at, so a soft-deleted row still satisfies the FK. The
+-- existence check also runs before tombstone refusal, so a missing user stays
+-- move_user_not_found instead of LINK_REVOKED. That pre-check is
+-- mth_internal.auth_user_exists, a SECURITY DEFINER function that returns only
+-- boolean. Schema mth_internal is not a PostgREST exposed schema. Do not add it
+-- to pgrst.db_schemas or db-extra-search-path.
+-- Duplicate ask_sub is not an error: ON CONFLICT (ask_sub) DO NOTHING returns
+-- the existing move_user_id. A second ask_sub for the same move user raises
+-- unique_violation (23505) as move_user_already_linked. A user who disappears
+-- between the helper and the insert is remapped from 23503 to move_user_not_found.
 -- =============================================================================
 
 BEGIN;
@@ -152,6 +168,30 @@ CREATE TRIGGER consumer_identity_links_refuse_tombstone
 
 -- Same helper as the identity draft, plus a tombstone refusal. ON DELETE RESTRICT
 -- on consumer_identity_links is unchanged.
+-- G3-6. Identity draft already creates mth_internal. This block does not grant
+-- authenticated or anon any privilege on auth.users or on this helper.
+CREATE SCHEMA IF NOT EXISTS mth_internal;
+REVOKE ALL ON SCHEMA mth_internal FROM PUBLIC;
+GRANT USAGE ON SCHEMA mth_internal TO service_role;
+
+CREATE OR REPLACE FUNCTION mth_internal.auth_user_exists(p_user_id uuid)
+RETURNS boolean
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path = pg_catalog, auth
+AS $gate3_auth_user_exists$
+  SELECT EXISTS (
+    SELECT 1
+    FROM auth.users AS u
+    WHERE u.id = p_user_id
+      AND u.deleted_at IS NULL
+  );
+$gate3_auth_user_exists$;
+
+REVOKE ALL ON FUNCTION mth_internal.auth_user_exists(uuid) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION mth_internal.auth_user_exists(uuid) TO service_role;
+
 CREATE OR REPLACE FUNCTION public.mth_link_new_specialist_account(
   p_ask_sub text,
   p_move_user_id uuid,
@@ -166,10 +206,7 @@ BEGIN
   IF p_move_user_id IS NULL THEN
     RAISE EXCEPTION 'move_user_missing';
   END IF;
-  IF NOT EXISTS (
-    SELECT 1 FROM auth.users u
-    WHERE u.id = p_move_user_id AND u.deleted_at IS NULL
-  ) THEN
+  IF NOT mth_internal.auth_user_exists(p_move_user_id) THEN
     RAISE EXCEPTION 'move_user_not_found';
   END IF;
   IF EXISTS (
@@ -185,12 +222,21 @@ BEGIN
   ) THEN
     RAISE EXCEPTION 'LINK_REVOKED';
   END IF;
-  INSERT INTO public.consumer_identity_links (
-    ask_sub, move_user_id, method, linked_at, session_generation
-  ) VALUES (
-    p_ask_sub, p_move_user_id, 'new_specialist_account', p_now, 0
-  )
-  ON CONFLICT (ask_sub) DO NOTHING;
+  BEGIN
+    INSERT INTO public.consumer_identity_links (
+      ask_sub, move_user_id, method, linked_at, session_generation
+    ) VALUES (
+      p_ask_sub, p_move_user_id, 'new_specialist_account', p_now, 0
+    )
+    ON CONFLICT (ask_sub) DO NOTHING;
+  EXCEPTION
+    WHEN foreign_key_violation THEN
+      RAISE EXCEPTION 'move_user_not_found'
+        USING ERRCODE = '23503';
+    WHEN unique_violation THEN
+      RAISE EXCEPTION 'move_user_already_linked'
+        USING ERRCODE = '23505';
+  END;
   SELECT existing.move_user_id INTO v_canonical
   FROM public.consumer_identity_links existing
   WHERE existing.ask_sub = p_ask_sub;
