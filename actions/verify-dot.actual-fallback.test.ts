@@ -160,6 +160,142 @@ test('actual directory conflict renders live no-authority and preserves live all
   assert.doesNotMatch(html, /Authority: Common: Active/);
 });
 
+test('live inactive registration wins for an unlisted carrier', async () => {
+  carrierPayload = { legalName: 'Inactive Live Carrier', statusCode: 'I', allowedToOperate: 'Y' };
+  directoryResult = { preview: null };
+  snapshot = null;
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+  const html = await rendered(result);
+  assert.equal(result.preview?.usdotStatus, 'INACTIVE');
+  assert.match(html, /USDOT registration inactive/);
+  assert.doesNotMatch(html, /Local \/ in-state only/);
+});
+
+test('live inactive registration wins over stored active directory status', async () => {
+  carrierPayload = {
+    legalName: 'Inactive Live Carrier', statusCode: 'I', allowedToOperate: 'Y',
+    commonAuthorityStatus: 'N', contractAuthorityStatus: 'N', brokerAuthorityStatus: 'N',
+  };
+  directoryResult = {
+    slug: 'inactive-live-carrier', name: 'Inactive Live Carrier',
+    preview: { legalName: 'Inactive Live Carrier', usdotStatus: 'ACTIVE', authorityStatus: 'Common: Active', entityType: 'CARRIER', source: 'directory' },
+  };
+  snapshot = null;
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+  const html = await rendered(result);
+  assert.equal(result.preview?.usdotStatus, 'INACTIVE');
+  assert.match(html, /USDOT registration inactive/);
+  assert.doesNotMatch(html, /Local \/ in-state only/);
+});
+
+test('stored broker is unavailable when live authority is missing', async () => {
+  carrierPayload = { legalName: 'Stored Broker', statusCode: 'A', allowedToOperate: 'Y' };
+  directoryResult = {
+    slug: 'stored-broker', name: 'Stored Broker',
+    preview: { legalName: 'Stored Broker', entityType: 'BROKER', authorityStatus: 'Broker: Active', usdotStatus: 'ACTIVE', source: 'directory' },
+  };
+  snapshot = null;
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+  const html = await rendered(result);
+  assert.equal(result.authorityLookup?.status, 'missing');
+  assert.doesNotMatch(html, /Active FMCSA broker/);
+  assert.match(html, /couldn&#x27;t load the current FMCSA authority record/i);
+});
+
+test('stored broker uses explicit negative live authority', async () => {
+  carrierPayload = {
+    legalName: 'Stored Broker', statusCode: 'A', allowedToOperate: 'Y',
+    commonAuthorityStatus: 'N', contractAuthorityStatus: 'N', brokerAuthorityStatus: 'N',
+  };
+  directoryResult = {
+    slug: 'stored-broker', name: 'Stored Broker',
+    preview: { legalName: 'Stored Broker', entityType: 'BROKER', authorityStatus: 'Broker: Active', source: 'directory' },
+  };
+  snapshot = null;
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+  const html = await rendered(result);
+  assert.equal(result.authorityLookup?.status, 'not_authorized');
+  assert.match(html, /Local \/ in-state only/);
+  assert.doesNotMatch(html, /Active FMCSA broker/);
+});
+
+test('live broker authority is required for the active broker banner', async () => {
+  carrierPayload = {
+    legalName: 'Live Broker', statusCode: 'A', allowedToOperate: 'Y',
+    commonAuthorityStatus: 'N', contractAuthorityStatus: 'N', brokerAuthorityStatus: 'A',
+  };
+  directoryResult = {
+    slug: 'live-broker', name: 'Live Broker',
+    preview: { legalName: 'Live Broker', entityType: 'BROKER', authorityStatus: 'Broker: None', source: 'directory' },
+  };
+  snapshot = null;
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+  const html = await rendered(result);
+  assert.equal(result.authorityLookup?.status, 'live');
+  assert.match(html, /Active FMCSA broker/);
+});
+
+test('partial negative authority is incomplete, not local-only', async () => {
+  carrierPayload = { legalName: 'Partial Authority Carrier', statusCode: 'A', allowedToOperate: 'Y', commonAuthorityStatus: 'N' };
+  directoryResult = { preview: null };
+  snapshot = null;
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+  const html = await rendered(result);
+  assert.equal(result.authorityLookup?.status, 'missing');
+  assert.match(html, /couldn&#x27;t load the current FMCSA authority record/i);
+  assert.doesNotMatch(html, /Local \/ in-state only/);
+});
+
+test('missing allowed-to-operate remains unknown', async () => {
+  carrierPayload = { legalName: 'Sparse FMCSA Carrier', statusCode: 'A' };
+  directoryResult = { preview: null };
+  snapshot = null;
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+  const html = await rendered(result);
+  assert.equal(result.preview?.allowedToOperate, undefined);
+  assert.doesNotMatch(html, /not authorized to operate/i);
+  assert.match(html, /couldn&#x27;t load the current FMCSA authority record/i);
+});
+
+test('supplemental authority is shared by the action and rendered banner', async () => {
+  carrierPayload = {};
+  directoryResult = { preview: null };
+  snapshot = baseSnapshot({
+    statusCode: 'A', allowedToOperate: 'Y', censusTypeId: { censusTypeDesc: 'BROKER' },
+    _supplemental: { authority: [{ carrierAuthority: { prefix: 'MC', docketNumber: '123', authority: 'AUTHORIZED', authorityType: 'BROKER' } }] },
+  });
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+  const html = await rendered(result);
+  assert.equal(result.authorityLookup?.status, 'live');
+  assert.match(result.preview?.authorityStatus ?? '', /MC123: AUTHORIZED/);
+  assert.match(html, /Active FMCSA broker/);
+  assert.doesNotMatch(html, /couldn&#x27;t load the current FMCSA authority record/i);
+});
+
+test('FMCSA outage labels retained directory authority as stored', async () => {
+  carrierPayload = {};
+  directoryResult = {
+    slug: 'outage-carrier', name: 'Outage Carrier',
+    preview: { legalName: 'Outage Carrier', authorityStatus: 'Common: Active', usdotStatus: 'ACTIVE', storedAuthorityAsOf: '2026-12-01', source: 'directory' },
+  };
+  snapshot = null;
+  const { verifyCarrierNumber } = await actionModulePromise;
+  const result = await verifyCarrierNumber({ query: '76235' });
+  const html = await rendered(result);
+  assert.equal(result.authorityLookup?.status, 'missing');
+  assert.match(html, /couldn&#x27;t load the current FMCSA authority record/i);
+  assert.match(html, /Stored authority/);
+  assert.match(html, /Common: Active/);
+});
+
 test.after(() => {
   globalThis.fetch = originalFetch;
 });

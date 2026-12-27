@@ -144,8 +144,9 @@ test('a missing FMCSA web key keeps directory authority and records the failure 
       safetyRating: result.preview?.safetyRating,
       lookupReason: result.lookup.reason,
     });
-    assert.equal(decision.status, 'live');
-    assert.equal(decision.banner.kind, 'none');
+    assert.equal(decision.status, 'missing');
+    assert.equal(decision.banner.kind, 'authority_unavailable');
+    assert.match(decision.banner.detail ?? '', /couldn't load the current FMCSA authority record/i);
     assert.equal(decision.banner.forceLocalFromAuthority, false);
   } finally {
     if (previous === undefined) delete process.env.FMCSA_WEB_KEY;

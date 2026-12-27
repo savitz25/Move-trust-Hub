@@ -5,6 +5,7 @@
  */
 
 import {
+  hasActiveInterstateOperatingAuthority,
   hasNotAuthorizedAuthoritySignal,
   isActiveBrokerInterstatePath,
   isFmcsaUsdotActive,
@@ -124,8 +125,11 @@ function authorityFieldsAreMissing(input: AuthorityRoutingInput): boolean {
     input.commonAuthorityStatus,
     input.contractAuthorityStatus,
     input.brokerAuthorityStatus,
-  ].some((value) => (value ?? '').trim().length > 0);
-  if (codes) return false;
+  ].filter((value) => (value ?? '').trim().length > 0);
+  if (codes.length > 0 && codes.length < 3) {
+    return !hasActiveInterstateOperatingAuthority(input);
+  }
+  if (codes.length === 3) return false;
   const label = (input.authorityStatus ?? '').trim();
   if (!label) return true;
   return /^authority status unknown$/i.test(label);
@@ -165,7 +169,7 @@ export function resolveVerifyDotBannerState(
     };
   }
 
-  if (isActiveBrokerInterstatePath(input)) {
+  if (isActiveBrokerInterstatePath(input, { requireCurrentAuthority: true })) {
     return {
       kind: 'active_broker',
       forceLocalFromAuthority: false,

@@ -72,11 +72,14 @@ export function DotVerifierResults({
 
   const banner = resolveVerifyDotBannerState({
     usdotStatus: preview?.usdotStatus ?? null,
+    statusCode: preview?.statusCode ?? null,
     allowedToOperate: preview?.allowedToOperate ?? null,
     commonAuthorityStatus: preview?.commonAuthorityStatus ?? null,
     contractAuthorityStatus: preview?.contractAuthorityStatus ?? null,
     brokerAuthorityStatus: preview?.brokerAuthorityStatus ?? null,
     authorityStatus: preview?.authorityStatus ?? null,
+    supplementalAuthorityStatus: preview?.supplementalAuthorityStatus ?? null,
+    supplementalAuthorityType: preview?.supplementalAuthorityType ?? null,
     entityType: preview?.entityType ?? null,
     outOfService: preview?.outOfService ?? null,
     authorityRecordMissing: result.authorityLookup?.status === 'missing',

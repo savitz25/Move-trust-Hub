@@ -214,9 +214,10 @@ function snapshotFromCarrier(
   mcNumber: string | undefined,
   complaints: number
 ): FmcsaCarrierSnapshot {
-  const allowed = (carrier.allowedToOperate ?? '').trim().toUpperCase() === 'Y';
+  const allowedRaw = (carrier.allowedToOperate ?? '').trim().toUpperCase();
+  const allowed = allowedRaw === 'Y' ? true : allowedRaw === 'N' ? false : null;
   const authorityActive =
-    allowed &&
+    allowed === true &&
     (isAuthorityActive(carrier.commonAuthorityStatus) ||
       isAuthorityActive(carrier.contractAuthorityStatus) ||
       isAuthorityActive(carrier.brokerAuthorityStatus));

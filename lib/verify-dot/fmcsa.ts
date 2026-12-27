@@ -11,6 +11,14 @@ export type FmcsaPreview = FmcsaEnrichedFields & {
   usdot?: string;
   mcNumber?: string;
   authorityStatus?: string;
+  statusCode?: string;
+  storedAuthorityStatus?: string;
+  storedAuthorityAsOf?: string;
+  storedUsdotStatus?: string;
+  storedAllowedToOperate?: string;
+  storedOutOfService?: string;
+  supplementalAuthorityStatus?: string;
+  supplementalAuthorityType?: 'carrier' | 'broker' | 'unknown';
   commonAuthorityStatus?: string;
   contractAuthorityStatus?: string;
   brokerAuthorityStatus?: string;
@@ -60,6 +68,7 @@ type FmcsaApiCarrier = {
   commonAuthorityStatus?: string;
   contractAuthorityStatus?: string;
   brokerAuthorityStatus?: string;
+  statusCode?: string;
 };
 
 function decodeAuthorityCode(value: string | undefined): string | undefined {
@@ -119,6 +128,15 @@ async function fetchFmcsaApi(
         physicalAddress: address || undefined,
         phone: c.telephone,
         allowedToOperate: c.allowedToOperate,
+        statusCode: c.statusCode,
+        usdotStatus:
+          c.statusCode?.trim().toUpperCase() === 'I' ||
+          c.statusCode?.trim().toUpperCase() === 'INACTIVE'
+            ? 'INACTIVE'
+            : c.statusCode?.trim().toUpperCase() === 'A' ||
+                c.statusCode?.trim().toUpperCase() === 'ACTIVE'
+              ? 'ACTIVE'
+              : undefined,
         safetyRating: c.safetyRating,
         authorityStatus,
         commonAuthorityStatus: c.commonAuthorityStatus,

@@ -203,6 +203,7 @@ export async function verifyCarrierNumber(
     carrier,
     directory.preview
   );
+  let effectiveLookupReason = lookup.reason;
 
   let preview: FmcsaPreview | null = basePreview;
   const preservedOutOfService = basePreview?.outOfService;
@@ -210,12 +211,15 @@ export async function verifyCarrierNumber(
   if (!directory.slug) {
     const fmcsa = await lookupFmcsaForSuggestion(parsedInput.data.query);
     if (fmcsa?.fmcsaPreview?.legalName) {
+      const authorityStatus = fallbackAuthorityStatus(fmcsa);
       preview = {
         ...fmcsa.fmcsaPreview,
-        authorityStatus: fallbackAuthorityStatus(fmcsa),
+        authorityStatus,
         outOfService: fmcsa.fmcsaPreview.outOfService ?? preservedOutOfService,
       };
+      if (authorityStatus) effectiveLookupReason = 'ok';
     } else if (fmcsa?.legalName) {
+      const authorityStatus = fallbackAuthorityStatus(fmcsa);
       preview = {
         legalName: fmcsa.legalName,
         dbaName: fmcsa.dbaName ?? undefined,
@@ -223,12 +227,13 @@ export async function verifyCarrierNumber(
         phone: fmcsa.phone ?? undefined,
         usdot: fmcsa.usdot ?? (carrier.type === 'DOT' ? carrier.value : undefined),
         mcNumber: fmcsa.mcNumber ?? (carrier.type === 'MC' ? carrier.value : undefined),
-        authorityStatus: fallbackAuthorityStatus(fmcsa),
+        authorityStatus,
         allowedToOperate: fmcsa.allowedToOperate ?? undefined,
         safetyRating: fmcsa.safetyRating ?? undefined,
         outOfService: preservedOutOfService,
         source: 'fmcsa_api',
       };
+      if (authorityStatus) effectiveLookupReason = 'ok';
     } else if (!preview?.legalName && basePreview?.legalName) {
       preview = basePreview;
     }
@@ -249,6 +254,8 @@ export async function verifyCarrierNumber(
   const integrity=directory.preview?.identifierIntegrity;
   if(integrity && preview) preview={...preview,mcNumber:undefined,identifierIntegrity:integrity};
   if (directory.preview && preview && !integrity) {
+    const liveEvidence =
+      effectiveLookupReason === 'ok' || effectiveLookupReason === 'no_authority_fields';
     preview = {
       ...preview,
       legalName: directory.preview.legalName ?? preview.legalName,
@@ -256,18 +263,33 @@ export async function verifyCarrierNumber(
       usdot: directory.preview.usdot ?? preview.usdot,
       mcNumber: directory.preview.mcNumber ?? preview.mcNumber,
       entityType: directory.preview.entityType ?? preview.entityType,
-      authorityStatus:
-        lookup.reason === 'ok' || lookup.reason === 'no_authority_fields'
-          ? preview.authorityStatus
-          : directory.preview.authorityStatus ?? preview.authorityStatus,
+      authorityStatus: liveEvidence ? preview.authorityStatus : undefined,
+      commonAuthorityStatus: liveEvidence ? preview.commonAuthorityStatus : undefined,
+      contractAuthorityStatus: liveEvidence ? preview.contractAuthorityStatus : undefined,
+      brokerAuthorityStatus: liveEvidence ? preview.brokerAuthorityStatus : undefined,
+      supplementalAuthorityStatus: liveEvidence ? preview.supplementalAuthorityStatus : undefined,
+      supplementalAuthorityType: liveEvidence ? preview.supplementalAuthorityType : undefined,
+      storedAuthorityStatus: liveEvidence
+        ? preview.storedAuthorityStatus
+        : directory.preview.authorityStatus ?? preview.authorityStatus,
+      storedAuthorityAsOf: liveEvidence
+        ? preview.storedAuthorityAsOf
+        : directory.preview.storedAuthorityAsOf,
       safetyRating: directory.preview.safetyRating ?? preview.safetyRating,
       powerUnits: directory.preview.powerUnits ?? preview.powerUnits,
-      usdotStatus: directory.preview.usdotStatus ?? preview.usdotStatus,
-      allowedToOperate:
-        lookup.reason === 'ok' || lookup.reason === 'no_authority_fields'
-          ? preview.allowedToOperate
-          : directory.preview.allowedToOperate ?? preview.allowedToOperate,
-      outOfService: directory.preview.outOfService ?? preview.outOfService,
+      usdotStatus: liveEvidence ? preview.usdotStatus : undefined,
+      statusCode: liveEvidence ? preview.statusCode : undefined,
+      storedUsdotStatus: liveEvidence
+        ? preview.storedUsdotStatus
+        : directory.preview.usdotStatus ?? preview.usdotStatus,
+      allowedToOperate: liveEvidence ? preview.allowedToOperate : undefined,
+      storedAllowedToOperate: liveEvidence
+        ? preview.storedAllowedToOperate
+        : directory.preview.allowedToOperate ?? preview.allowedToOperate,
+      outOfService: liveEvidence ? preview.outOfService : undefined,
+      storedOutOfService: liveEvidence
+        ? preview.storedOutOfService
+        : directory.preview.outOfService ?? preview.outOfService,
     };
   }
 
@@ -275,13 +297,30 @@ export async function verifyCarrierNumber(
     usdot: carrier.type === 'DOT' ? carrier.value : preview?.usdot ?? directory.preview?.usdot ?? null,
     preview,
     safetyRating: preview?.safetyRating ?? null,
-    lookupReason: lookup.reason === 'ok' ? 'no_authority_fields' : lookup.reason,
+    lookupReason:
+      effectiveLookupReason === 'ok' ? 'no_authority_fields' : effectiveLookupReason,
+    storedAuthority:
+      preview?.storedAuthorityStatus
+        ? {
+            text: preview.storedAuthorityStatus,
+            asOfLabel: preview.storedAuthorityAsOf
+              ? new Date(preview.storedAuthorityAsOf).toLocaleDateString('en-US', {
+                  month: 'short',
+                  day: 'numeric',
+                  year: 'numeric',
+                  timeZone: 'UTC',
+                })
+              : 'date unavailable',
+          }
+        : null,
   });
-  const apiLookupFailed = lookup.reason !== 'ok' && lookup.reason !== 'no_authority_fields';
+  const apiLookupFailed =
+    effectiveLookupReason !== 'ok' && effectiveLookupReason !== 'no_authority_fields';
   if (authority.status === 'missing' || apiLookupFailed) {
     logger.warn('dot.fmcsa_authority_lookup_failed', {
       numberType: carrier.type,
-      reason: authority.status === 'missing' ? authority.reason ?? lookup.reason : lookup.reason,
+      reason:
+        authority.status === 'missing' ? authority.reason ?? effectiveLookupReason : effectiveLookupReason,
       httpStatus: lookup.httpStatus,
     });
   }

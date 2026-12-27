@@ -40,6 +40,14 @@ function norm(value: string | null | undefined): string {
   return (value ?? '').trim();
 }
 
+function authorityFieldsAreComplete(input: AuthorityRoutingInput): boolean {
+  return [
+    input.commonAuthorityStatus,
+    input.contractAuthorityStatus,
+    input.brokerAuthorityStatus,
+  ].every((value) => norm(value).length > 0);
+}
+
 /** True when no operating-authority field was loaded. Empty is not "None." */
 export function authorityFieldsAreMissing(input: AuthorityRoutingInput | null | undefined): boolean {
   if (!input) return true;
@@ -48,7 +56,10 @@ export function authorityFieldsAreMissing(input: AuthorityRoutingInput | null | 
     input.contractAuthorityStatus,
     input.brokerAuthorityStatus,
   ].some((value) => norm(value).length > 0);
-  if (codes) return false;
+  if (codes && (hasActiveInterstateOperatingAuthority(input) || authorityFieldsAreComplete(input))) {
+    return false;
+  }
+  if (codes) return true;
   const label = norm(input.authorityStatus);
   if (!label) return true;
   return /^authority status unknown$/i.test(label);
@@ -93,6 +104,7 @@ export function describeAuthorityLoad(input: {
   preview?: VerifyDotBannerInput | null;
   safetyRating?: string | null;
   lookupReason?: FmcsaLookupReason | null;
+  storedAuthority?: StoredAuthorityRecord | null;
 }): AuthorityLoadDecision {
   const preview = input.preview ?? {};
   const missing = authorityFieldsAreMissing(preview);
@@ -101,12 +113,18 @@ export function describeAuthorityLoad(input: {
     !missing &&
     !explicitNotAuthorized &&
     (hasActiveInterstateOperatingAuthority(preview) ||
-      isActiveBrokerInterstatePath(preview));
+      isActiveBrokerInterstatePath(preview, { requireCurrentAuthority: true }));
 
   const censusInactive = isInactiveOrUnauthorizedUsdot(preview);
+  const liveCheckFailed =
+    Boolean(input.lookupReason) &&
+    input.lookupReason !== 'ok' &&
+    input.lookupReason !== 'no_authority_fields';
 
   let status: AuthorityLoadStatus = 'live';
-  if (
+  if (liveCheckFailed) {
+    status = 'missing';
+  } else if (
     !censusInactive &&
     explicitNotAuthorized &&
     (isFmcsaUsdotActive(preview) || preview.authorityActive === false)
@@ -116,7 +134,10 @@ export function describeAuthorityLoad(input: {
     status = 'missing';
   }
 
-  const storedAuthority = status === 'missing' ? storedAuthorityForUsdot(input.usdot) : null;
+  const storedAuthority =
+    status === 'missing'
+      ? input.storedAuthority ?? storedAuthorityForUsdot(input.usdot)
+      : null;
   const banner = resolveVerifyDotBannerState({
     ...preview,
     authorityRecordMissing: status === 'missing',
