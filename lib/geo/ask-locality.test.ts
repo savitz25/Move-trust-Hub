@@ -125,6 +125,16 @@ test('place questions plan a recorded-headquarters city search', () => {
   assert.equal(route?.kind, 'move_plan');
   assert.equal(planMoveRequest({ q: 'movers in tampa' }).query.directoryRequest?.geography?.city, 'Tampa');
   assert.equal(planMoveRequest({ q: 'movers in boca raton' }).query.directoryRequest?.geography?.city, 'Boca Raton');
+
+  const carriers = planMoveRequest({ q: 'carriers in Austin Texas' });
+  assert.equal(carriers.query.role, 'carrier');
+  assert.equal(carriers.query.directoryRequest?.geography?.city, 'Austin');
+  assert.equal(carriers.query.directoryRequest?.role, 'Carrier');
+  const brokers = planMoveRequest({ q: 'brokers in jersey city' });
+  assert.equal(brokers.query.role, 'broker');
+  assert.equal(brokers.query.directoryRequest?.geography?.city, 'Jersey City');
+  assert.equal(classifyAskLocality('carriers in 78701').kind, 'zip');
+  assert.equal(classifyAskLocality('carriers serving Austin Texas').kind, 'none');
 });
 
 test('state licensing wording names New Jersey only for New Jersey', () => {

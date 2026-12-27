@@ -12,7 +12,8 @@ import { planMoveRequest, MoveRequestError, type MoveRequestInput } from './plan
 import { identifierVariants, normalizeStoredIdentifier } from './identifier';
 import { officialMcDigits, searchedMcAcceptsCompany, usdotsForOfficialMc } from '@/lib/fmcsa/mc-identity';
 import { buildSaferLookupUrl } from '../verify-dot/fmcsa';
-import { extractStateCodeFromHeadquarters } from '../directory/coverage-filter';
+import { extractCityFromHeadquarters, extractStateCodeFromHeadquarters } from '../directory/coverage-filter';
+import { recordedCitiesMatch } from '../geo/place-spelling';
 import {
   getServiceRoleSupabaseTarget,
   isSupabaseAdminConfigured,
@@ -135,6 +136,7 @@ type CompanyRow = {
   entity_type: string | null;
   headquarters: string | null;
   authority_active: boolean | null;
+  out_of_service?: boolean | null;
   fmcsa_last_checked: string | null;
   publication_state: string | null;
   fmcsa_legal_name: string | null;
@@ -145,11 +147,10 @@ type CompanyRow = {
   fmcsa_raw?: Record<string, unknown> | null;
   service_scope?: string | null;
   fmcsa_safety_rating?: string | null;
-  out_of_service?: boolean | null;
 };
 
 const COMPANY_COLS =
-  'id, name, slug, usdot_number, mc_number, entity_type, headquarters, authority_active, fmcsa_last_checked, publication_state, fmcsa_legal_name, data_hash, fmcsa_raw, service_scope, fmcsa_safety_rating';
+  'id, name, slug, usdot_number, mc_number, entity_type, headquarters, authority_active, out_of_service, fmcsa_last_checked, publication_state, fmcsa_legal_name, data_hash, fmcsa_raw, service_scope, fmcsa_safety_rating';
 
 function roleTypes(role?: string, includeDual = true): string[] {
   if (role === 'carrier_broker') return [...DIRECTORY_DUAL_ENTITY_TYPES];
@@ -179,6 +180,17 @@ function operatingAuthorityFromRow(row: CompanyRow): string | null {
   return null;
 }
 
+
+function resolvedAuthorityActive(row: CompanyRow): boolean | null {
+  return evidenceFromAskRow(row).authorityActive;
+}
+
+function matchesResolvedAuthority(row: CompanyRow, current: ParsedMoveAsk['query']['authorityCurrent']): boolean {
+  if (current !== true && current !== 'not_current') return true;
+  const resolved = resolvedAuthorityActive(row);
+  if (resolved !== true && resolved !== false) return false;
+  return current === true ? resolved === true : resolved === false;
+}
 
 function evidenceFromAskRow(row: CompanyRow) {
   const rawMatches = fmcsaRawBelongsToCanonicalUsdot(row.fmcsa_raw, row.usdot_number);
@@ -472,13 +484,17 @@ async function countIm(): Promise<number> {
 }
 
 async function countTypes(types: string[], state?: string, current?: boolean): Promise<number> {
-  let query = db().from('companies').select(state ? 'id, headquarters' : 'id', { count: 'exact', head: !state }).or(VISIBLE_OR).in('entity_type', types);
-  if (state) query = query.ilike('headquarters', hqPattern(state)).order('id', { ascending: true }).limit(1000);
-  if (current !== undefined) query = query.eq('authority_active', current);
+  const resolveCurrent = current !== undefined;
+  let query = db().from('companies').select(resolveCurrent || state ? COMPANY_COLS : 'id', { count: 'exact', head: !state && !resolveCurrent }).or(VISIBLE_OR).in('entity_type', types);
+  if (state || resolveCurrent) query = query.order('id', { ascending: true }).limit(1000);
+  if (state) query = query.ilike('headquarters', hqPattern(state));
   const { data, count } = await query;
-  if (!state) return count ?? 0;
+  if (!state && !resolveCurrent) return count ?? 0;
   const rows = await collectHeadquartersRows(query, data, count);
-  return new Set(rows.filter((row) => extractStateCodeFromHeadquarters(row.headquarters ?? '') === state).map((row) => row.id)).size;
+  return new Set(rows.filter((row) =>
+    (!state || extractStateCodeFromHeadquarters(row.headquarters ?? '') === state) &&
+    (current === undefined || matchesResolvedAuthority(row, current ? true : 'not_current'))
+  ).map((row) => row.id)).size;
 }
 
 /** Supabase caps one response at 1,000 rows. Preserve larger supported state
@@ -504,6 +520,7 @@ async function listCompanies(parsed: ParsedMoveAsk, started: number): Promise<Mo
   const from = (page - 1) * MOVE_ASK_PAGE_SIZE;
   const to = from + MOVE_ASK_PAGE_SIZE - 1;
   const types = roleTypes(q.role, q.includeDualRole);
+  const clientFilter = Boolean(q.jurisdiction?.state || q.recordedCity || q.authorityCurrent === true || q.authorityCurrent === 'not_current');
   let query = db()
     .from('companies')
     .select(COMPANY_COLS, { count: 'exact' })
@@ -511,18 +528,22 @@ async function listCompanies(parsed: ParsedMoveAsk, started: number): Promise<Mo
     .order('name', { ascending: true })
     .order('usdot_number', { ascending: true })
     .order('id', { ascending: true })
-    .range(from, to);
+    .range(clientFilter ? 0 : from, clientFilter ? 999 : to);
   if (q.role) query = query.in('entity_type', types);
-  if (q.jurisdiction?.state) query = query.ilike('headquarters', hqPattern(q.jurisdiction.state)).range(0, 999);
-  if (q.authorityCurrent === true) query = query.eq('authority_active', true);
-  if (q.authorityCurrent === 'not_current') query = query.eq('authority_active', false);
+  if (q.jurisdiction?.state) query = query.ilike('headquarters', hqPattern(q.jurisdiction.state));
   const { data, count } = await query;
-  const sourceRows = q.jurisdiction?.state ? await collectHeadquartersRows(query, data, count) : (data ?? []) as CompanyRow[];
-  const candidates = sourceRows.filter((row) => !q.jurisdiction?.state || extractStateCodeFromHeadquarters(row.headquarters ?? '') === q.jurisdiction.state);
-  const rows = q.jurisdiction?.state ? candidates.slice(from, to + 1) : candidates;
-  const geo = q.jurisdiction
-    ? `lists ${q.jurisdiction.state} as its recorded company address / headquarters state (not service territory)`
-    : 'is in the current indexed FMCSA directory extract';
+  const sourceRows = clientFilter ? await collectHeadquartersRows(query, data, count) : (data ?? []) as CompanyRow[];
+  const candidates = sourceRows.filter((row) =>
+    (!q.jurisdiction?.state || extractStateCodeFromHeadquarters(row.headquarters ?? '') === q.jurisdiction.state) &&
+    (!q.recordedCity || recordedCitiesMatch(q.recordedCity, extractCityFromHeadquarters(row.headquarters ?? ''))) &&
+    matchesResolvedAuthority(row, q.authorityCurrent)
+  );
+  const rows = clientFilter ? candidates.slice(from, to + 1) : candidates;
+  const geo = q.recordedCity && q.jurisdiction?.state
+    ? `records ${q.recordedCity}, ${q.jurisdiction.state} as its company address / headquarters (not service territory)`
+    : q.jurisdiction
+      ? `lists ${q.jurisdiction.state} as its recorded company address / headquarters state (not service territory)`
+      : 'is in the current indexed FMCSA directory extract';
   const results = rows.map((row) => {
     const role = researchRole({ entityType: row.entity_type, services: [] });
     return cardFromCompany(
@@ -533,11 +554,13 @@ async function listCompanies(parsed: ParsedMoveAsk, started: number): Promise<Mo
   return finish(
     parsed,
     results,
-    q.jurisdiction?.state ? candidates.length : count ?? results.length,
+    clientFilter ? candidates.length : count ?? results.length,
     started,
-    q.jurisdiction
-      ? `recorded headquarters state = ${q.jurisdiction.state}`
-      : 'FMCSA directory profiles',
+    q.recordedCity && q.jurisdiction?.state
+      ? `recorded headquarters city = ${q.recordedCity}, ${q.jurisdiction.state}`
+      : q.jurisdiction
+        ? `recorded headquarters state = ${q.jurisdiction.state}`
+        : 'FMCSA directory profiles',
   );
 }
 
@@ -715,6 +738,7 @@ export function publicAskPayload(result: MoveAskResult) {
       executor: result.parsed.query.executor,
       identifier: result.parsed.query.identifier,
       jurisdiction: result.parsed.query.jurisdiction,
+      recordedCity: result.parsed.query.recordedCity,
       failReason: associationFailure ? 'The stored MC association is under review. No company association is confirmed for the submitted MC or pair. Continue on MoveTrustHub to inspect the stored candidate and corroborated USDOT.' : result.parsed.query.failReason,
       alternatives: result.parsed.query.alternatives,
       definitionId: result.parsed.query.definitionId,

@@ -4,6 +4,8 @@ import { CarrierCheckForm } from './resources/carrier-check-form';
 import Link from 'next/link';
 import { ASK_DEFINITIONS, MOVE_ASK_PAGE_SIZE } from '@/lib/move-ask/contract';
 import type { MoveAskResult } from '@/lib/move-ask/execute';
+import { journeyConsent, journeyHref } from '@/lib/move-ask/journey';
+import { directoryStateName } from '@/lib/directory/parse-directory-research-query';
 
 export type AskLocalityContext = {
   city: string;
@@ -29,7 +31,7 @@ function href(q: string, page?: number, overrides?: Record<string, string | unde
 export function AskMoveResultView({ result, locality }: { result: MoveAskResult; locality?: AskLocalityContext | null }) {
   const q = result.parsed.query;
   const def = q.definitionId ? ASK_DEFINITIONS[q.definitionId] : undefined;
-  const cityResults = Boolean(locality && q.executor === 'directory' && q.directoryRequest?.geography?.city);
+  const cityResults = Boolean(locality && (q.directoryRequest?.geography?.city || q.recordedCity));
 
   return (
     <div className="min-w-0 space-y-8 break-words">
@@ -86,7 +88,21 @@ export function AskMoveResultView({ result, locality }: { result: MoveAskResult;
               </ul>
             </div>
           ) : null}
-          <p className="mt-3 text-sm text-[#475569]">Order is not a ranking. Names stay in name order. You decide.</p>
+          <p className="mt-3 text-sm text-[#475569]">Order is not a ranking. Names stay in name order. You decide. A recorded city address is not a service area.</p>
+          {locality.stateCode ? (
+            <p className="mt-3 text-sm">
+              <Link
+                href={journeyHref(result.queryText, {
+                  ...q.overrides,
+                  research: 'recorded_state',
+                  consent: journeyConsent(result.queryText),
+                })}
+                className="font-semibold text-[#C2410C] underline-offset-2 hover:underline"
+              >
+                Optional: search {directoryStateName(locality.stateCode) ?? locality.stateCode} recorded identities instead
+              </Link>
+            </p>
+          ) : null}
           <div className="mt-3 flex flex-wrap gap-2" aria-label="Role">
             <Link href={href(result.queryText)} className="inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold">All</Link>
             <Link href={href(result.queryText, undefined, { role: 'carrier' })} className="inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold">Carriers</Link>

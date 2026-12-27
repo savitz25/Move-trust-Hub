@@ -36,7 +36,10 @@ test('Tennessee cities are geography only', () => {
     assert.match(query.failReason ?? '', new RegExp(`${city} is geography only; MoveTrustHub has no city intelligence page`), q);
   }
   const locality = plan('movers in Nashville TN');
-  assert.match(locality.failReason ?? '', /requested locality is retained/);
+  assert.equal(locality.mode, 'entity');
+  assert.equal(locality.directoryRequest?.geography?.city, 'Nashville');
+  assert.equal(locality.directoryRequest?.geography?.stateCode, 'TN');
+  assert.equal(locality.journey, undefined);
 });
 
 test('interstate moves, headquarters questions and federal identifiers stay federal', () => {
