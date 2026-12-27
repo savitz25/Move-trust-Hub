@@ -16,6 +16,7 @@ import {
 } from '@/lib/company/research-profile';
 import { authorityFieldsForDisplay, companyForRoleDisplay } from '@/lib/fmcsa/authority-display';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
+import { displayUsdotNumber } from '@/lib/trust/license-verification';
 import type { Company } from '@/types';
 
 export function CompanyResearchHero({
@@ -30,7 +31,7 @@ export function CompanyResearchHero({
   const auth = authorityFieldsForDisplay(company);
   const legalDiffers = namesDiffer(shown);
   const legal = shown.fmcsaLegalName?.trim() || evidence.legalName || null;
-  const usdot = company.usdotNumber?.trim() || '';
+  const usdot = displayUsdotNumber(company.usdotNumber);
   const mc = shown.mcNumber?.trim() || evidence.mcDigits || '';
   const role = evidence.role;
   const authority = evidence.citeSnapshot || evidence.source === 'fmcsa_raw'

@@ -16,7 +16,6 @@ import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { StarRating } from '@/components/ui/star-rating';
-import { EditorialReviewVolume } from '@/components/trust/editorial-review-volume';
 import {
   LocationPlaceInput,
   type ConfirmedPlace,
@@ -40,6 +39,7 @@ import {
   countActiveShortlistFilters,
   DEFAULT_SHORTLIST_FILTERS,
   formatPickupMiles,
+  formatSourcedRating,
   hasDisplayableStarRating,
   YEARS_ON_FILE_OPTIONS,
   type ComplaintFilter,
@@ -1259,9 +1259,11 @@ export function MyMovePlanWizard({
             <p className="text-xs text-muted-foreground" data-shortlist-order="not-a-ranking">
               {shortlistNameOrder
                 ? 'Name A–Z. Order is not a ranking.'
-                : stateOnlyPickup
-                  ? 'Sorted by distance from your pickup state. Not a ranking.'
-                  : 'Sorted by distance from your pickup ZIP. Not a ranking.'}
+                : interstatePlan
+                  ? 'Active USDOT and operating authority on file. Not a ranking.'
+                  : stateOnlyPickup
+                    ? 'Sorted by distance from your pickup state. Not a ranking.'
+                    : 'Sorted by distance from your pickup ZIP. Not a ranking.'}
             </p>
             <div className="flex flex-wrap gap-2">
               <button
@@ -1524,7 +1526,7 @@ export function MyMovePlanWizard({
                                 <div className="mt-2 flex items-center gap-2">
                                   <StarRating rating={m.overallRating} size="sm" />
                                   <span className="text-xs text-muted-foreground">
-                                    <EditorialReviewVolume count={m.reviewCount} />
+                                    {formatSourcedRating(m)}
                                   </span>
                                 </div>
                               ) : (
@@ -1822,7 +1824,7 @@ export function MyMovePlanWizard({
                   <div className="mt-2 flex items-center gap-2">
                     <StarRating rating={m.overallRating} size="sm" />
                     <span className="text-xs text-muted-foreground">
-                      <EditorialReviewVolume count={m.reviewCount} />
+                      {formatSourcedRating(m)}
                     </span>
                   </div>
                 ) : (

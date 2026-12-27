@@ -12,6 +12,7 @@ import {
   resolveLocalMoversHref,
   type CountyMatchMethod,
 } from '@/lib/home/resolve-local-movers-href';
+import { hasBackfilledHouseholdGoodsMotorCarrier } from '@/lib/fmcsa/hhg-authority-backfill';
 import {
   fmcsaComplaintsOnFile,
   servesStateOnFile,
@@ -21,6 +22,7 @@ import {
   type RankedCompany,
 } from '@/lib/home/rank-movers-for-route';
 import type { Company } from '@/types';
+import type { RatingProvenance } from '@/lib/verification/rating-provenance';
 
 export type { CountyMatchMethod };
 export {
@@ -45,6 +47,10 @@ export type HomeRouteMover = {
   coverageTier?: MoverCoverageTier;
   /** Fact that confirmed household-goods eligibility for this shortlist. */
   householdGoodsEvidence?: HouseholdGoodsEvidence;
+  /** Cargo, reviewed SAFER, or the FL/NJ SAFER licensing backfill. Not the default gate. */
+  householdGoodsAuthorityOnFile?: boolean;
+  /** Named review source. A catalog rating without this stays off the card. */
+  ratingProvenance?: RatingProvenance | null;
   /**
    * Miles from the pickup point to the headquarters city, for display. Null when
    * unknown or only county-level (the list is still ordered by the county estimate).
@@ -95,6 +101,7 @@ export function toHomeRouteMover(
     shortDescription: company.shortDescription,
     services: (company.services || []).slice(0, 2),
     coverageTier,
+    ratingProvenance: company.ratingProvenance ?? null,
   };
 }
 
@@ -107,6 +114,10 @@ export function toRouteShortlistMover(
   return {
     ...toHomeRouteMover(company, company.coverageTier),
     householdGoodsEvidence: company.householdGoodsEvidence,
+    householdGoodsAuthorityOnFile:
+      company.householdGoodsEvidence === 'fmcsa_cargo' ||
+      company.householdGoodsEvidence === 'reviewed_safer' ||
+      hasBackfilledHouseholdGoodsMotorCarrier(company.usdotNumber),
     pickupMiles:
       company.pickupDistanceBasis === 'city' && typeof company.pickupMiles === 'number'
         ? Math.round(company.pickupMiles * 10) / 10
@@ -130,7 +141,7 @@ export async function buildStateRouteResult(
   const { collectShortlist } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
   const pools = collectShortlist(all, from, null, {
-    limit: ROUTE_MOVER_POOL,
+    perTierLimit: 40,
     interstate,
   });
   const year = new Date().getFullYear();
@@ -202,7 +213,7 @@ export async function buildHomeRouteResult(
   const { collectShortlist } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
   const pools = collectShortlist(all, from, local.county, {
-    limit: ROUTE_MOVER_POOL,
+    perTierLimit: 40,
     localSlugs,
     interstate,
   });

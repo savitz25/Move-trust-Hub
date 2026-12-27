@@ -81,6 +81,7 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           identifierIntegrity: c.identifierIntegrity,
           fmcsaSafetyRating: c.fmcsaSafetyRating,
           fmcsaComplaints: c.fmcsaComplaints,
+          fmcsaComplaintsRecorded: c.fmcsaComplaintsRecorded === true,
           fmcsaShipments: c.fmcsaShipments,
           fmcsaLastChecked: c.fmcsaLastChecked ?? null,
           authorityActive: c.authorityActive,

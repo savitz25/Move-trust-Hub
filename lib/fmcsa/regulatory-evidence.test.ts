@@ -419,7 +419,7 @@ test('United Van Lines shows fleet context next to complaint evidence', () => {
   assert.equal(evidence.safetyRating, 'Satisfactory');
   assert.equal(evidence.role, 'Carrier / Broker');
   const book = buildBeforeYouBook(united);
-  assert.equal(book.rows.find((row) => row.id === 'complaints')?.value, '214');
+  assert.equal(book.rows.find((row) => row.id === 'complaints')?.value, 'Not available');
   assert.match(book.rows.find((row) => row.id === 'complaints')?.detail ?? '', /4,731 power units/);
 });
 

@@ -21,6 +21,8 @@ import { mergeEnrichmentOntoProfile } from '@/lib/directory/merge-directory';
 import { applyAutoTransportGoogleEnrichment } from '@/lib/auto-transport/apply-google-enrichment';
 import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
+import { displayUsdotNumber } from '@/lib/trust/license-verification';
+import { normalizeCompanyUsdot } from '@/lib/utils/company-slug';
 import type { Company, Review } from '@/types';
 
 /** Server Component / Route Handler entry point — React cache() dedupes per request. */
@@ -43,9 +45,35 @@ function pinCompanyIdentity(company: Company, requestedSlug: string, db?: Compan
     ...company,
     id: (db?.id || company.id || preferredSlug).trim(),
     slug: preferredSlug,
-    usdotNumber: (db?.usdotNumber || company.usdotNumber || '').trim(),
+    usdotNumber:
+      displayUsdotNumber(db?.usdotNumber || company.usdotNumber) ||
+      (db?.usdotNumber || company.usdotNumber || '').trim(),
     mcNumber: (db?.mcNumber || company.mcNumber || '').trim(),
   };
+}
+
+async function attachStoredCensus(company: Company, requestedSlug: string): Promise<Company> {
+  if (company.fmcsaRaw) return company;
+  const dot = normalizeCompanyUsdot(company.usdotNumber);
+  if (!dot) return company;
+  const fromDb = await getCompanyBySlugOrUsdotFromDb(dot);
+  if (!fromDb || (!fromDb.fmcsaRaw && fromDb.powerUnits == null)) return company;
+  const merged = mergeEnrichmentOntoProfile(company, fromDb);
+  return pinCompanyIdentity(
+    {
+      ...merged,
+      fmcsaRaw: fromDb.fmcsaRaw ?? merged.fmcsaRaw ?? null,
+      fmcsaComplaints: fromDb.fmcsaComplaintsRecorded === true ? fromDb.fmcsaComplaints : 0,
+      fmcsaComplaintsRecorded: fromDb.fmcsaComplaintsRecorded === true,
+      powerUnits: fromDb.powerUnits ?? merged.powerUnits ?? null,
+      fmcsaLastChecked: fromDb.fmcsaLastChecked ?? merged.fmcsaLastChecked ?? null,
+      authorityActive: fromDb.authorityActive ?? merged.authorityActive,
+      entityType: fromDb.entityType ?? merged.entityType,
+      usdotNumber: fromDb.usdotNumber || merged.usdotNumber,
+    },
+    requestedSlug,
+    fromDb
+  );
 }
 
 function mergeDbWithSeedCatalog(db: Company, slug: string): Company {
@@ -81,14 +109,17 @@ export const getCompanyBySlugAsync = cache(async function getCompanyBySlugAsync(
   if (fromDb) {
     const merged = mergeDbWithSeedCatalog(fromDb, requested);
     // Phase 2: if USDOT maps to a stronger canonical slug, prefer that identity for redirects.
-    return preferCanonicalSlugIdentity(merged, requested);
+    return preferCanonicalSlugIdentity(await attachStoredCensus(merged, requested), requested);
   }
 
   const companies = await getUnifiedDirectoryCompanies();
   const resolved = await resolveCompanyBySlug(requested, companies);
   if (!resolved) return undefined;
-  return finalizeCompanyEnrichmentForDisplay(
-    preferCanonicalSlugIdentity(pinCompanyIdentity(resolved, requested), requested)
+  return attachStoredCensus(
+    finalizeCompanyEnrichmentForDisplay(
+      preferCanonicalSlugIdentity(pinCompanyIdentity(resolved, requested), requested)
+    ),
+    requested
   );
 });
 

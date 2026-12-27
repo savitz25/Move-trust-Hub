@@ -49,6 +49,7 @@ type FilterFacts = Pick<
   | 'entityType'
   | 'services'
   | 'householdGoodsEvidence'
+  | 'householdGoodsAuthorityOnFile'
   | 'overallRating'
   | 'reviewCount'
 >;
@@ -93,7 +94,8 @@ export function passesShortlistFilters(mover: FilterFacts, filters: ShortlistFil
 
   if (filters.householdGoodsAuthority) {
     const evidence = mover.householdGoodsEvidence;
-    if (evidence !== 'fmcsa_cargo' && evidence !== 'reviewed_safer') return false;
+    const fromEvidence = evidence === 'fmcsa_cargo' || evidence === 'reviewed_safer';
+    if (mover.householdGoodsAuthorityOnFile !== true && !fromEvidence) return false;
   }
 
   if (filters.hasReviews) {
@@ -114,17 +116,50 @@ export function applyShortlistFilters<T extends FilterFacts>(
   return movers.filter((mover) => passesShortlistFilters(mover, filters));
 }
 
+type NamedRatingSource = {
+  applicable?: boolean;
+  source?: string;
+  sourceLabel?: string;
+  observedAt?: string | null;
+  withheldReason?: string | null;
+};
+
 /**
- * Star ratings show only when the company has at least one review and a rating.
- * A zero-review company shows plain text instead of an empty 0.0 star block.
+ * A star rating shows only with a named source and an observation date.
+ * Catalog numbers such as 4.3 / 6,510 have no review platform, so they stay hidden.
  */
 export function hasDisplayableStarRating(mover: {
   overallRating?: number | null;
   reviewCount?: number | null;
+  ratingProvenance?: NamedRatingSource | null;
 }): boolean {
   const rating = Number(mover.overallRating);
   const count = Number(mover.reviewCount);
-  return Number.isFinite(rating) && rating > 0 && Number.isFinite(count) && count > 0;
+  if (!(Number.isFinite(rating) && rating > 0 && Number.isFinite(count) && count > 0)) return false;
+  const source = mover.ratingProvenance;
+  if (!source?.applicable || source.withheldReason) return false;
+  if (!source.source || source.source === 'none' || source.source === 'stored_column') return false;
+  if (!source.sourceLabel?.trim() || !source.observedAt) return false;
+  return true;
+}
+
+/** "4.3 on Google Places, Nov 2, 2026". Null when the rating is not displayable. */
+export function formatSourcedRating(mover: {
+  overallRating?: number | null;
+  reviewCount?: number | null;
+  ratingProvenance?: NamedRatingSource | null;
+}): string | null {
+  if (!hasDisplayableStarRating(mover) || !mover.ratingProvenance?.observedAt) return null;
+  const parsed = new Date(mover.ratingProvenance.observedAt);
+  const date = Number.isNaN(parsed.getTime())
+    ? mover.ratingProvenance.observedAt.slice(0, 10)
+    : parsed.toLocaleDateString('en-US', {
+        month: 'short',
+        day: 'numeric',
+        year: 'numeric',
+        timeZone: 'UTC',
+      });
+  return `${Number(mover.overallRating).toFixed(1)} on ${mover.ratingProvenance.sourceLabel}, ${date}`;
 }
 
 /** Plain-text distance for a shortlist card. Null when unknown. */

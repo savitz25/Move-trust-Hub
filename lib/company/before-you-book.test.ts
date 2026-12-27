@@ -58,8 +58,8 @@ test('matched interstate carrier shows the checklist without a rating', () => {
   assert.equal(model.rows.find((row) => row.id === 'hhg-authority')?.value, 'Current record');
   assert.equal(model.rows.find((row) => row.id === 'business-role')?.value, 'Carrier');
   assert.equal(model.rows.find((row) => row.id === 'insurance')?.value, 'Needs confirmation');
-  assert.equal(model.rows.find((row) => row.id === 'complaints')?.value, '4');
-  assert.match(model.rows.find((row) => row.id === 'complaints')?.detail ?? '', /12-month/);
+  assert.equal(model.rows.find((row) => row.id === 'complaints')?.value, 'Not available');
+  assert.match(model.rows.find((row) => row.id === 'complaints')?.detail ?? '', /not zero/i);
   assert.match(model.rows.find((row) => row.id === 'complaints')?.detail ?? '', /40 power units/);
   assert.match(model.rows.find((row) => row.id === 'freshness')?.value ?? '', /2026/);
   for (const row of model.rows) {

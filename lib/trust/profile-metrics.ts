@@ -69,14 +69,16 @@ function hasFmcsaRecord(
   return Boolean(company.usdotNumber?.trim()) || Boolean(company.fmcsaLastChecked);
 }
 
-/** QCMobile census rows in this project do not carry an FMCSA complaint count. */
-function censusHasComplaintCount(raw: unknown): boolean {
-  if (!raw || typeof raw !== 'object') return false;
+/** QCMobile census rows in this project do not carry an FMCSA complaint count unless one of these fields is present. */
+export function censusComplaintCount(raw: unknown): number | null {
+  if (!raw || typeof raw !== 'object') return null;
   const record = raw as Record<string, unknown>;
-  return ['complaintCount', 'complaints', 'totalComplaints', 'hhgComplaints'].some((key) => {
+  for (const key of ['complaintCount', 'complaints', 'totalComplaints', 'hhgComplaints']) {
+    if (record[key] == null || record[key] === '') continue;
     const value = Number(record[key]);
-    return Number.isFinite(value) && value >= 0 && record[key] != null && record[key] !== '';
-  });
+    if (Number.isFinite(value) && value >= 0) return value;
+  }
+  return null;
 }
 
 /** Real complaint evidence only — never a rate derived from the synthetic shipment estimate. */
@@ -84,13 +86,12 @@ export function getComplaintEvidence(
   company: Pick<Company, 'fmcsaComplaints' | 'usdotNumber' | 'fmcsaLastChecked' | 'fmcsaComplaintsRecorded' | 'fmcsaRaw'>
 ): ComplaintEvidence {
   if (!hasFmcsaRecord(company)) return { status: 'no_record' };
-  if (company.fmcsaComplaintsRecorded === false) return { status: 'not_available' };
-  const count = company.fmcsaComplaints ?? 0;
-  // A stored 0 next to a census row that has no complaint field is a column default, not a count.
-  if (count === 0 && company.fmcsaRaw && typeof company.fmcsaRaw === 'object' && !censusHasComplaintCount(company.fmcsaRaw)) {
-    return { status: 'not_available' };
-  }
-  return { status: 'recorded', complaints: count };
+  const fromCensus = censusComplaintCount(company.fmcsaRaw);
+  if (fromCensus != null) return { status: 'recorded', complaints: fromCensus };
+  // Reviewed SAFER snapshots in this repo do not store a complaint count.
+  // A column value — including a stored 0 and catalog numbers such as 51, 121, or 214 —
+  // is not an FMCSA complaint count unless the census payload has the field.
+  return { status: 'not_available' };
 }
 
 export function formatComplaintEvidenceLabel(evidence: ComplaintEvidence): string {

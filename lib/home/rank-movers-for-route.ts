@@ -12,6 +12,7 @@ import {
   CONTINENTAL_US_STATE_SLUGS,
   REGION_STATE_SLUGS,
 } from '@/lib/map/coverage-regions';
+import { censusComplaintCount } from '@/lib/trust/profile-metrics';
 import type { Company } from '@/types';
 
 export type MoverCoverageTier = 'local' | 'state' | 'national';
@@ -136,10 +137,9 @@ export function isHouseholdGoodsShortlistEntity(company: Company): boolean {
  * The fact that puts a company on a shortlist as a household-goods mover.
  * fmcsa_cargo: the FMCSA cargo-carried list names Household Goods.
  * reviewed_safer: a reviewed SAFER snapshot shows household-goods carrier authority.
- * active_operating_authority: TEMPORARY fallback while live fmcsa_raw cargo-carried
- *   is unpopulated. No cargo list on file, interstate authority on file, and the
- *   USDOT is not inactive, out of service, or authority-off. Remove once the SAFER
- *   HHG backfill lands, to tighten to strict SAFER/cargo HHG only.
+ * active_operating_authority: active interstate authority is on file, but household-goods
+ *   authority is not. The interstate default can still list a Carrier or
+ *   Carrier/Broker with that flag. It is not household-goods authority.
  * state_listed_local: an in-state (intrastate) mover record. Same-state routes only.
  * county_assignment: listed for the pickup county. Same-state routes only.
  */
@@ -177,7 +177,30 @@ function isStateListedLocalMover(company: Company): boolean {
   return (company.services ?? []).some((service) => /^local\s*mover$/i.test(String(service).trim()));
 }
 
-/** Out of service or inactive USDOT never lists, whatever else is on file. */
+/** Carrier or carrier/broker. Broker-only records are not the interstate default. */
+function isCarrierOrCarrierBroker(company: Company): boolean {
+  const entity = String(company.entityType || '').trim();
+  if (/carrier\s*\/\s*broker/i.test(entity) || /^carrier$/i.test(entity)) return true;
+  const services = (company.services ?? []).map((service) => String(service).trim());
+  if (services.some((service) => /carrier\s*\/\s*broker/i.test(service))) return true;
+  if (services.some((service) => /^carrier$/i.test(service))) return true;
+  return false;
+}
+
+/**
+ * Interstate default, and the same-state add-on: active USDOT, the stored
+ * operating-authority flag, and entity type Carrier or Carrier/Broker.
+ * A cargo list that names something other than household goods stays off.
+ * This is not a ranking and not household-goods authority.
+ */
+export function isDefaultActiveAuthorityCarrier(company: Company): boolean {
+  if (company.authorityActive !== true) return false;
+  if (!normalizeUsdot(company.usdotNumber)) return false;
+  if (isOutOfServiceOrInactive(company)) return false;
+  if (!isHouseholdGoodsShortlistEntity(company)) return false;
+  if (company.householdGoodsCargoListed === false) return false;
+  return isCarrierOrCarrierBroker(company);
+}
 export function isOutOfServiceOrInactive(company: Company): boolean {
   if (company.outOfService === true) return true;
   return company.usdotStatus === 'OUT OF SERVICE' || company.usdotStatus === 'INACTIVE';
@@ -342,6 +365,7 @@ export function rankMoversForPickup(
     order?: 'proximity' | 'name';
     /** Include companies that are on file but are not confirmed household-goods movers. */
     includeUnconfirmed?: boolean;
+    perTierLimit?: number;
   }
 ): RankedCompany[] {
   return collectShortlist(companies, place, county, options).confirmed;
@@ -367,6 +391,8 @@ export function collectShortlist(
     interstate?: boolean;
     order?: 'proximity' | 'name';
     includeUnconfirmed?: boolean;
+    /** Keep this many movers in each coverage tier instead of one global limit. */
+    perTierLimit?: number;
   }
 ): ShortlistPools {
   const localSlugs = options?.localSlugs;
@@ -383,7 +409,12 @@ export function collectShortlist(
     if (!servesPickupShortlist(c, place, interstate)) continue;
     if (isOutOfServiceOrInactive(c)) continue;
     const evidence = householdGoodsEvidence(c, { interstate, localSlugs });
-    const confirmedMover = Boolean(evidence) && evidence !== 'active_operating_authority';
+    const proven =
+      evidence === 'fmcsa_cargo' ||
+      evidence === 'reviewed_safer' ||
+      evidence === 'state_listed_local' ||
+      evidence === 'county_assignment';
+    const confirmedMover = proven || isDefaultActiveAuthorityCarrier(c);
     const distance = hasPickupPoint ? pickupDistance(c, place) : null;
     const row: RankedCompany = {
       ...c,
@@ -427,8 +458,23 @@ export function collectShortlist(
 
   const listed = options?.includeUnconfirmed ? [...confirmed, ...hidden] : confirmed;
   if (options?.includeUnconfirmed) sortRows(listed);
+  const perTier = options?.perTierLimit;
+  const takeConfirmed = () => {
+    if (!perTier || perTier <= 0) return unique(listed, options?.limit ?? 10);
+    const counts: Record<MoverCoverageTier, number> = { local: 0, state: 0, national: 0 };
+    const seen = new Set<string>();
+    const out: RankedCompany[] = [];
+    for (const row of listed) {
+      if (seen.has(row.slug)) continue;
+      if (counts[row.coverageTier] >= perTier) continue;
+      seen.add(row.slug);
+      counts[row.coverageTier] += 1;
+      out.push(row);
+    }
+    return out;
+  };
   return {
-    confirmed: unique(listed, options?.limit ?? 10),
+    confirmed: takeConfirmed(),
     hidden: unique(hidden, Number.POSITIVE_INFINITY),
   };
 }
@@ -471,21 +517,14 @@ export function yearsOnFile(company: Company, currentYear: number): number | nul
   return null;
 }
 
-/** FMCSA complaint count on file. Null when the census never recorded a complaint count. */
+/** FMCSA complaint count on file. Null unless the census payload has a complaint field. */
 export function fmcsaComplaintsOnFile(company: Company): number | null {
-  if (company.fmcsaComplaintsRecorded === false) return null;
-  if (!company.fmcsaLastChecked && company.fmcsaComplaintsRecorded !== true) return null;
+  if (company.fmcsaRaw && typeof company.fmcsaRaw === 'object') {
+    return censusComplaintCount(company.fmcsaRaw);
+  }
+  if (company.fmcsaComplaintsRecorded !== true) return null;
   const count = Number(company.fmcsaComplaints);
   if (!Number.isFinite(count) || count < 0) return null;
-  if (count === 0 && company.fmcsaRaw && typeof company.fmcsaRaw === 'object') {
-    const raw = company.fmcsaRaw as Record<string, unknown>;
-    const recorded = ['complaintCount', 'complaints', 'totalComplaints', 'hhgComplaints'].some((key) => {
-      const value = Number(raw[key]);
-      return raw[key] != null && raw[key] !== '' && Number.isFinite(value) && value >= 0;
-    });
-    if (!recorded) return null;
-  }
-  if (!company.fmcsaLastChecked) return null;
   return count;
 }
 

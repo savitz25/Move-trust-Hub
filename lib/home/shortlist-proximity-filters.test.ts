@@ -21,6 +21,7 @@ import {
   countActiveShortlistFilters,
   DEFAULT_SHORTLIST_FILTERS,
   formatPickupMiles,
+  formatSourcedRating,
   hasDisplayableStarRating,
 } from './shortlist-filters';
 import { statePlaceForRoute } from './state-route-place';
@@ -178,6 +179,8 @@ test('(b) missing or empty cargo list with active interstate authority is kept',
     usdotNumber: '5200003',
     authorityActive: true,
     usdotStatus: 'ACTIVE',
+    entityType: 'Carrier',
+    services: ['Carrier'],
     householdGoodsCargoListed: null,
   });
   const emptyList = company({
@@ -203,7 +206,7 @@ test('(b) missing or empty cargo list with active interstate authority is kept',
     assert.equal(householdGoodsEvidence(c, { interstate: false }), 'active_operating_authority', c.slug);
   }
   const ranked = rankMoversForPickup([missing, emptyList, unknownFlag], miami, null, { interstate: true });
-  assert.equal(ranked.length, 0);
+  assert.deepEqual(ranked.map((row) => row.slug), ['empty-cargo', 'missing-cargo']);
   const included = rankMoversForPickup([missing, emptyList, unknownFlag], miami, null, {
     interstate: true,
     includeUnconfirmed: true,
@@ -504,10 +507,16 @@ test('years on file and FMCSA complaints on file are null when not on file', () 
   assert.equal(fmcsaComplaintsOnFile(hhg('e', 'E', 'Miami, FL', { fmcsaComplaints: 0 })), null);
   assert.equal(
     fmcsaComplaintsOnFile(hhg('f', 'F', 'Miami, FL', { fmcsaComplaints: 0, fmcsaLastChecked: '2026-12-01' })),
-    0
+    null
   );
   assert.equal(
     fmcsaComplaintsOnFile(hhg('g', 'G', 'Miami, FL', { fmcsaComplaints: 3, fmcsaLastChecked: '2026-12-01' })),
+    null
+  );
+  assert.equal(
+    fmcsaComplaintsOnFile(
+      hhg('h', 'H', 'Miami, FL', { fmcsaComplaints: 3, fmcsaComplaintsRecorded: true })
+    ),
     3
   );
 });
@@ -579,6 +588,7 @@ test('the wizard offers the three factual filters and no score or ranking contro
   assert.match(wizard, /data-filter="years-on-file"/);
   assert.match(wizard, /data-filter="fmcsa-complaints"/);
   assert.match(wizard, /They do not score or reorder/);
+  assert.match(wizard, /Active USDOT and operating authority on file/);
   assert.match(wizard, /Order is not a ranking/);
   assert.doesNotMatch(wizard, /sort by (score|rating|rank)/i);
 });
@@ -592,7 +602,20 @@ test('zero-review companies do not get a star block', () => {
   assert.equal(hasDisplayableStarRating({ overallRating: 4.6, reviewCount: 0 }), false);
   assert.equal(hasDisplayableStarRating({ overallRating: 0, reviewCount: 12 }), false);
   assert.equal(hasDisplayableStarRating({ overallRating: null, reviewCount: null }), false);
-  assert.equal(hasDisplayableStarRating({ overallRating: 4.6, reviewCount: 12 }), true);
+  assert.equal(hasDisplayableStarRating({ overallRating: 4.3, reviewCount: 6510 }), false);
+  const sourced = {
+    overallRating: 4.6,
+    reviewCount: 12,
+    ratingProvenance: {
+      applicable: true,
+      source: 'google_places_api',
+      sourceLabel: 'Google Places',
+      observedAt: '2026-11-02T00:00:00.000Z',
+      withheldReason: null,
+    },
+  };
+  assert.equal(hasDisplayableStarRating(sourced), true);
+  assert.equal(formatSourcedRating(sourced), '4.6 on Google Places, Nov 2, 2026');
 });
 
 test('every wizard star rating is behind the zero-review guard with a plain-text fallback', () => {

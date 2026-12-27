@@ -99,14 +99,16 @@ function insuranceRow(company: Company): BeforeYouBookRow {
   };
 }
 
+function fleetSentence(powerUnits: number | null): string {
+  if (typeof powerUnits !== 'number' || powerUnits <= 0) return '';
+  return ` Fleet size on the stored census: ${powerUnits.toLocaleString()} power units. Not a rate.`;
+}
+
 function complaintsRow(company: Company): BeforeYouBookRow {
   const evidence = getComplaintEvidence(company);
   const regulatory = resolveRegulatoryEvidenceFromCompany(company);
   const href = officialRecordUrl(company);
-  const fleet =
-    typeof regulatory.powerUnits === 'number' && regulatory.powerUnits > 0
-      ? ` Fleet size on the stored census: ${regulatory.powerUnits.toLocaleString()} power units. Not a rate.`
-      : ' Fleet size is not on this record.';
+  const fleet = fleetSentence(regulatory.powerUnits);
   if (evidence.status === 'no_record' || evidence.status === 'not_available') {
     return {
       id: 'complaints',
@@ -114,7 +116,7 @@ function complaintsRow(company: Company): BeforeYouBookRow {
       value: evidence.status === 'not_available' ? 'Not available' : 'Unknown',
       detail:
         evidence.status === 'not_available'
-          ? 'A complaint count is not in the stored record. Not available is not zero.'
+          ? `A complaint count is not in the stored record. Not available is not zero.${fleet}`
           : 'No FMCSA complaint count is stored for an available period. Unknown is not zero.',
       href,
       hrefLabel: href ? 'Official record' : null,
@@ -124,7 +126,7 @@ function complaintsRow(company: Company): BeforeYouBookRow {
     id: 'complaints',
     label: 'Complaints (24-month or available period)',
     value: String(evidence.complaints),
-    detail: `Available period: ${regulatory.complaintPeriodLabel}.${fleet}`,
+    detail: `Available period: ${regulatory.complaintPeriodLabel}.${fleet || ' Fleet size is not on this record.'}`,
     href,
     hrefLabel: href ? 'Official record' : null,
   };

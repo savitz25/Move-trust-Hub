@@ -12,34 +12,50 @@ test('getComplaintEvidence: no FMCSA identity -> no_record, never a fabricated 0
   assert.equal(formatComplaintEvidenceLabel(e), 'No FMCSA complaint record on file');
 });
 
-test('getComplaintEvidence: real USDOT identity -> shows the real complaint count, singular', () => {
-  const e = getComplaintEvidence({ fmcsaComplaints: 1, usdotNumber: '123456', fmcsaLastChecked: null });
-  assert.deepEqual(e, { status: 'recorded', complaints: 1 });
-  assert.equal(formatComplaintEvidenceLabel(e), '1 complaint recorded');
+test('getComplaintEvidence: a census complaint field shows the count', () => {
+  const one = getComplaintEvidence({
+    fmcsaComplaints: 1,
+    usdotNumber: '123456',
+    fmcsaLastChecked: null,
+    fmcsaRaw: { complaintCount: 1 },
+  });
+  assert.deepEqual(one, { status: 'recorded', complaints: 1 });
+  assert.equal(formatComplaintEvidenceLabel(one), '1 complaint recorded');
+
+  const many = getComplaintEvidence({
+    fmcsaComplaints: 187,
+    usdotNumber: '76235',
+    fmcsaLastChecked: '2026-07-21',
+    fmcsaRaw: { totalComplaints: 187 },
+  });
+  assert.deepEqual(many, { status: 'recorded', complaints: 187 });
+  assert.equal(formatComplaintEvidenceLabel(many), '187 complaints recorded');
 });
 
-test('getComplaintEvidence: the ticket\'s own example (187 complaints) renders correctly', () => {
-  const e = getComplaintEvidence({ fmcsaComplaints: 187, usdotNumber: '76235', fmcsaLastChecked: '2026-07-21' });
-  assert.deepEqual(e, { status: 'recorded', complaints: 187 });
-  assert.equal(formatComplaintEvidenceLabel(e), '187 complaints recorded');
-});
-
-test('getComplaintEvidence: a stored zero beside a census row with no complaint field is not a zero', () => {
-  const e = getComplaintEvidence({
+test('getComplaintEvidence: catalog or column numbers without a complaint field are not a count', () => {
+  for (const complaints of [0, 51, 121, 214, 163]) {
+    const evidence = getComplaintEvidence({
+      fmcsaComplaints: complaints,
+      fmcsaComplaintsRecorded: complaints !== 0,
+      usdotNumber: '70851',
+      fmcsaLastChecked: '2026-11-26',
+      fmcsaRaw: { dotNumber: 70851, totalPowerUnits: 1333, statusCode: 'A' },
+    });
+    assert.equal(evidence.status, 'not_available', String(complaints));
+  }
+  const noRaw = getComplaintEvidence({
     fmcsaComplaints: 0,
-    fmcsaComplaintsRecorded: true,
+    usdotNumber: '',
+    fmcsaLastChecked: '2026-01-01',
+  });
+  assert.equal(noRaw.status, 'not_available');
+  const verifiedZero = getComplaintEvidence({
+    fmcsaComplaints: 0,
     usdotNumber: '70851',
     fmcsaLastChecked: '2026-11-26',
-    fmcsaRaw: { dotNumber: 70851, totalPowerUnits: 1333, statusCode: 'A' },
+    fmcsaRaw: { complaintCount: 0 },
   });
-  assert.equal(e.status, 'not_available');
-  assert.equal(formatComplaintEvidenceLabel(e), 'Not available');
-});
-
-test('getComplaintEvidence: a genuine zero-complaint record (fmcsaLastChecked present, no usdot) still shows evidence', () => {
-  const e = getComplaintEvidence({ fmcsaComplaints: 0, usdotNumber: '', fmcsaLastChecked: '2026-01-01' });
-  assert.deepEqual(e, { status: 'recorded', complaints: 0 });
-  assert.equal(formatComplaintEvidenceLabel(e), '0 complaints recorded');
+  assert.deepEqual(verifiedZero, { status: 'recorded', complaints: 0 });
 });
 
 test('MOVE-PROFILE-V3-001D: no code path derives a normalized rate from fmcsaShipments any more', () => {

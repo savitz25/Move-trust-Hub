@@ -4,6 +4,12 @@ export function normalizeUsdot(value: string | undefined): string {
   return value.replace(/\D/g, '').replace(/^0+/, '') || '0';
 }
 
+/** Public USDOT. Leading zeros are not part of the number (070851 is 70851). */
+export function displayUsdotNumber(value: string | null | undefined): string {
+  const digits = normalizeUsdot(value ?? undefined);
+  return digits && digits !== '0' ? digits : '';
+}
+
 /** Normalize MC number to digits-only (strips MC-/MX- prefix). */
 export function normalizeMc(value: string | undefined): string {
   if (!value) return '';
