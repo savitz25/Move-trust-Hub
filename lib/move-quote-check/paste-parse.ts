@@ -106,6 +106,39 @@ const DESTINATION_LABEL = '(?:destination|unloading|delivery(?!\\s+(?:window|spr
 
 const MAX_LABEL_WORDS = 2;
 
+/** Words that describe the deposit, so they stay out of the next field label. */
+const DEPOSIT_TERM =
+  /^(?:non-?refundable|refundable|within|days?)$/i;
+
+function isDepositTermWord(word: string): boolean {
+  return DEPOSIT_TERM.test(word);
+}
+
+/** A decimal in $300.00 is not the end of a sentence. */
+function isDecimalPoint(text: string, index: number): boolean {
+  return (
+    text[index] === '.' &&
+    index > 0 &&
+    index + 1 < text.length &&
+    /\d/.test(text[index - 1]) &&
+    /\d/.test(text[index + 1])
+  );
+}
+
+function indexOfSentenceDot(text: string): number {
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] === '.' && !isDecimalPoint(text, i)) return i;
+  }
+  return -1;
+}
+
+function lastIndexOfSentenceDot(text: string): number {
+  for (let i = text.length - 1; i >= 0; i--) {
+    if (text[i] === '.' && !isDecimalPoint(text, i)) return i;
+  }
+  return -1;
+}
+
 const STREET_OR_UNIT =
   /^(?:street|st|avenue|ave|road|rd|drive|dr|lane|ln|boulevard|blvd|court|ct|place|pl|way|circle|cir|terrace|ter|parkway|pkwy|highway|hwy|apt|apartment|suite|unit|ste|floor|bldg|building)$/i;
 
@@ -135,7 +168,8 @@ function endsAddress(words: string[], index: number): boolean {
  * A colon is required so "non-refundable" and "deposit is" stay in the sentence.
  * The token touching the colon is always part of the label, even when it is a
  * state code ("Customer ID:") or a number ("Address 2:"). Earlier words still
- * stop at the street or the city, so "Florida Delivery:" stays "Delivery:".
+ * stop at the street, the city, or a deposit term, so "Florida Delivery:" stays
+ * "Delivery:" and "non-refundable Total:" stays "Total:".
  * Returns the index of the label word, or -1.
  */
 function indexOfFieldLabel(segment: string): number {
@@ -149,7 +183,7 @@ function indexOfFieldLabel(segment: string): number {
     const words = tail[0].trim().split(/\s+/);
     const kept: string[] = [];
     for (let i = words.length - 1; i >= 0 && kept.length < MAX_LABEL_WORDS; i--) {
-      if (kept.length > 0 && endsAddress(words, i)) break;
+      if (kept.length > 0 && (endsAddress(words, i) || isDepositTermWord(words[i]))) break;
       kept.push(words[i]);
     }
     if (kept.length === 0) continue;
@@ -240,13 +274,46 @@ function labeledSegment(text: string, label: string): string | null {
   return combined;
 }
 
-/** A fee or charge named separately from the deposit. Index in the segment, or -1. */
+const FEE_WORD = String.raw`fees?|charges?|penalt(?:y|ies)|surcharges?`;
+const SUBJECT_GLUE =
+  /^(?:and|or|no|not|nor|a|an|the|is|are|was|were|be|been|being|within|of|to|for|with|plus|also|but|if|when|that|this|any|all|our|your|applies|apply|required|due|amount|payment|balance|which|it|portion|sum)$/i;
+
+/**
+ * Start of a different fee or service. The index is the first word of that
+ * phrase, so deposit words before it ("non-refundable", "7 days", "no") stay.
+ */
 function otherMoneySubject(segment: string): number {
-  const re =
-    /\b([A-Za-z][A-Za-z0-9.&'/-]*)(?:\s+[A-Za-z][A-Za-z0-9.&'/-]*){0,3}\s+(?:fee|charge|penalty|surcharge)\b/gi;
+  const feeRe = new RegExp(`\\b(?:${FEE_WORD})\\b`, 'gi');
   let match: RegExpExecArray | null;
-  while ((match = re.exec(segment)) !== null) {
-    if (/^deposit\s+(?:fee|charge|penalty|surcharge)$/i.test(match[0])) continue;
+  while ((match = feeRe.exec(segment)) !== null) {
+    const before = segment.slice(0, match.index);
+    const words = [...before.matchAll(/[A-Za-z][A-Za-z0-9.&'/-]*/g)];
+    let nameAt: number | null = null;
+    let depositFee = false;
+    for (let i = words.length - 1; i >= 0 && words.length - 1 - i < 3; i--) {
+      const word = words[i][0];
+      const at = words[i].index ?? 0;
+      const after = before.slice(at + word.length, nameAt ?? before.length);
+      if (!/^\s*$/.test(after)) break;
+      if (SUBJECT_GLUE.test(word) || isDepositTermWord(word)) break;
+      if (/^deposit$/i.test(word)) {
+        depositFee = true;
+        break;
+      }
+      nameAt = at;
+    }
+    if (depositFee && nameAt == null) continue;
+    return nameAt ?? match.index;
+  }
+
+  const serviceRe = new RegExp(
+    `\\b([A-Za-z][A-Za-z0-9.&'/-]*)\\s+(?:is|are)\\s+non-?refundable\\b`,
+    'gi'
+  );
+  while ((match = serviceRe.exec(segment)) !== null) {
+    const word = match[1];
+    if (/^deposit$/i.test(word) || SUBJECT_GLUE.test(word) || isDepositTermWord(word)) continue;
+    if (new RegExp(`^(?:${FEE_WORD})$`, 'i').test(word)) continue;
     return match.index;
   }
   return -1;
@@ -261,7 +328,7 @@ function depositClauses(text: string): string[] {
     const before = text.slice(0, match.index);
     let start = 0;
     const nl = before.lastIndexOf('\n');
-    const dot = before.lastIndexOf('.');
+    const dot = lastIndexOfSentenceDot(before);
     if (nl >= 0) start = nl + 1;
     if (dot >= 0) start = Math.max(start, dot + 1);
     const look = before.slice(start);
@@ -270,7 +337,7 @@ function depositClauses(text: string): string[] {
     const rest = text.slice(match.index + match[0].length);
     let end = rest.length;
     const restNl = rest.indexOf('\n');
-    const restDot = rest.indexOf('.');
+    const restDot = indexOfSentenceDot(rest);
     if (restNl >= 0) end = Math.min(end, restNl);
     if (restDot >= 0) end = Math.min(end, restDot);
     const window = rest.slice(0, end);
@@ -283,20 +350,24 @@ function depositClauses(text: string): string[] {
   return clauses;
 }
 
+/** Gap that may contain $300.00 and must not treat that decimal as a period. */
+const CLAUSE_GAP = String.raw`(?:[^\n.]|\.(?=\d))`;
+
 function clauseSaysDepositNonRefundable(clause: string): boolean {
   if (
-    /\bnon-?refundable(?:\s+(?:initial|required|upfront|booking|the|a|an)){0,2}\s+deposit\b/i.test(
-      clause
-    )
+    new RegExp(
+      String.raw`\bnon-?refundable(?:\s+(?:initial|required|upfront|booking|the|a|an|\$?\d[\d,]*(?:\.\d{2})?)){0,4}\s+deposit\b`,
+      'i'
+    ).test(clause)
   ) {
     return true;
   }
-  const re = /\bdeposit\b([^.\n]{0,80}?)\bnon-?refundable\b/gi;
+  const re = new RegExp(String.raw`\bdeposit\b(${CLAUSE_GAP}{0,80}?)\bnon-?refundable\b`, 'gi');
   let match: RegExpExecArray | null;
   while ((match = re.exec(clause)) !== null) {
     if (indexOfFieldLabel(match[1]) !== -1) continue;
     if (otherMoneySubject(match[1]) !== -1) continue;
-    if (/\brefundable\b/i.test(match[1])) continue;
+    if (/\brefundable\b/i.test(match[1].replace(/non-?refundable/gi, ''))) continue;
     return true;
   }
   return false;
@@ -306,14 +377,20 @@ function clauseSaysDepositNonRefundable(clause: string): boolean {
 function nonRefundableWindowDays(text: string): string | null {
   for (const clause of depositClauses(text)) {
     if (!clauseSaysDepositNonRefundable(clause)) continue;
-    const after = /\bnon-?refundable\b([^.\n]{0,80}?)(\d{1,3})\s+days\b/gi;
+    const after = new RegExp(
+      String.raw`\bnon-?refundable\b(${CLAUSE_GAP}{0,80}?)(\d{1,3})\s+days\b`,
+      'gi'
+    );
     let match: RegExpExecArray | null;
     while ((match = after.exec(clause)) !== null) {
       if (indexOfFieldLabel(match[1]) !== -1) continue;
       if (otherMoneySubject(match[1]) !== -1) continue;
       return String(Number(match[2]));
     }
-    const before = /\bwithin\s+(\d{1,3})\s+days\b([^.\n]{0,80}?)\bnon-?refundable\b/gi;
+    const before = new RegExp(
+      String.raw`\bwithin\s+(\d{1,3})\s+days\b(${CLAUSE_GAP}{0,80}?)\bnon-?refundable\b`,
+      'gi'
+    );
     while ((match = before.exec(clause)) !== null) {
       if (indexOfFieldLabel(match[2]) !== -1) continue;
       if (otherMoneySubject(match[2]) !== -1) continue;
