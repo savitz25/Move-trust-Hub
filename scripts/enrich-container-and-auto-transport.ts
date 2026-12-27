@@ -36,6 +36,7 @@ import {
 import { fetchBbbPublicScrape } from '../lib/verification/bbb-public-scrape';
 import type { PublicScrapeData } from '../lib/verification/types';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 loadEnvLocal();
 
@@ -196,7 +197,7 @@ async function main() {
         const res = await admin
           .from('companies')
           .select(
-            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address'
+            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address, updated_at'
           )
           .eq('slug', company.slug)
           .maybeSingle();
@@ -246,7 +247,7 @@ async function main() {
         const res = await admin
           .from('companies')
           .select(
-            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address'
+            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address, updated_at'
           )
           .eq('slug', company.slug)
           .maybeSingle();
@@ -260,6 +261,8 @@ async function main() {
       }
 
       const patch: Record<string, unknown> = {};
+      /** fmcsa_raw to store, written only through guardedCompanyFmcsaUpdate. */
+      let nextRaw: Record<string, unknown> | undefined;
       const sourcesNow = parseVerificationSources(current?.verification_sources);
       let googleExisting =
         mergeGoogleSnapshots(
@@ -299,7 +302,7 @@ async function main() {
             console.log('  fmcsa: skipped (fresh)');
           } else if (fetchResult.snapshot) {
             const snap = fetchResult.snapshot;
-            patch.fmcsa_raw = snap.raw;
+            nextRaw = snap.raw;
             patch.fmcsa_last_checked = new Date().toISOString();
             patch.fmcsa_legal_name = snap.legalName ?? company.fmcsaLegalName;
             patch.fmcsa_safety_rating = snap.safetyRating;
@@ -342,7 +345,7 @@ async function main() {
         console.log('  fmcsa: skip (FMCSA_WEB_KEY missing)');
       }
 
-      const fmcsaContact = extractContactFromFmcsaRaw(patch.fmcsa_raw ?? current?.fmcsa_raw);
+      const fmcsaContact = extractContactFromFmcsaRaw(nextRaw ?? current?.fmcsa_raw);
 
       // ── Google ──
       await sleep(delayMs);
@@ -510,15 +513,29 @@ async function main() {
       };
 
       // ── Persist ──
-      if (!dryRun && admin && Object.keys(patch).length) {
+      if (!dryRun && admin && (Object.keys(patch).length || nextRaw)) {
         patch.verification_last_synced_at = new Date().toISOString();
         patch.last_updated = new Date().toISOString().slice(0, 10);
-        const { error: updateErr } = await admin
-          .from('companies')
-          .update(patch)
-          .eq('slug', company.slug);
-        if (updateErr) {
-          throw new Error(`update failed: ${updateErr.message}`);
+        if (nextRaw && current?.id) {
+          const write = await guardedCompanyFmcsaUpdate({
+            client: admin,
+            companyId: String(current.id),
+            initialRow: {
+              ...(current as Record<string, unknown>),
+              usdot_number: (current.usdot_number as string | null | undefined) ?? null,
+              fmcsa_raw: current.fmcsa_raw ?? null,
+            },
+            buildPatch: () => ({ patch, nextRaw }),
+          });
+          if (!write.ok) throw new Error(`update failed: ${write.error ?? write.status}`);
+        } else {
+          const { error: updateErr } = await admin
+            .from('companies')
+            .update(patch)
+            .eq('slug', company.slug);
+          if (updateErr) {
+            throw new Error(`update failed: ${updateErr.message}`);
+          }
         }
         console.log(`  saved: ${Object.keys(patch).join(', ')}`);
       } else if (dryRun || !admin) {

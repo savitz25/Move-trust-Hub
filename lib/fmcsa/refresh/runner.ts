@@ -31,6 +31,7 @@ import { FMCSA_CANARY_MAX_LIMIT } from '@/lib/fmcsa/refresh/canary';
 import { resolvePublicCompanyNameFromSources } from '@/lib/companies/public-display-name';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
+import { guardedCompanyFmcsaUpdate } from '@/lib/fmcsa/fmcsa-raw-write.mjs';
 
 /** Query builder surface used by the refresh runner. Tests pass an in-memory fake. */
 export type FmcsaRefreshDb = {
@@ -43,6 +44,7 @@ export type FmcsaRefreshQuery = {
   update: (row: Record<string, unknown>) => FmcsaRefreshQuery;
   eq: (column: string, value: unknown) => FmcsaRefreshQuery;
   neq: (column: string, value: unknown) => FmcsaRefreshQuery;
+  is: (column: string, value: null) => FmcsaRefreshQuery;
   not: (column: string, operator: string, value: unknown) => FmcsaRefreshQuery;
   or: (filters: string) => FmcsaRefreshQuery;
   order: (
@@ -179,7 +181,7 @@ async function selectCompanies(
   let query = supabase
     .from('companies')
     .select(
-      'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business'
+      'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, updated_at'
     )
     .not('usdot_number', 'is', null)
     .neq('usdot_number', '')
@@ -609,7 +611,6 @@ export async function runFmcsaRefresh(
           data_hash: dataHash,
           fmcsa_last_checked: new Date(now()).toISOString(),
           fmcsa_legal_name: snapshot.legalName ?? null,
-          fmcsa_raw: snapshot.raw,
           services,
           reputation_score: reputationScore,
           last_updated: new Date(now()).toISOString(),
@@ -637,15 +638,24 @@ export async function runFmcsaRefresh(
           break;
         }
 
-        const { error: updateError } = await supabase
-          .from('companies')
-          .update(updateRow)
-          .eq('id', company.id);
+        // fmcsa_raw goes through the shared guarded writer: saved metadata such as
+        // _safer_hhg_audit is carried forward, and the write is compare-and-set on the
+        // USDOT, updated_at and audit that this run read (lib/fmcsa/fmcsa-raw-write.mjs).
+        const write = await guardedCompanyFmcsaUpdate({
+          client: supabase,
+          companyId: company.id,
+          initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+          buildPatch: () => ({
+            patch: updateRow,
+            nextRaw: snapshot.raw,
+            nextUsdot: snapshot.dotNumber ?? company.usdot_number,
+          }),
+        });
 
-        if (updateError) {
+        if (!write.ok) {
           processed++;
           failed++;
-          errors.push(`${company.slug}: DB update failed — ${updateError.message}`);
+          errors.push(`${company.slug}: DB update failed — ${write.error ?? write.status}`);
           await bumpLastChecked(company.id);
           await checkpoint(false);
           continue;

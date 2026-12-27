@@ -15,6 +15,7 @@ import type { Database } from '@/types/supabase';
 import type { Json } from '@/types/supabase';
 import { mergeGoogleSnapshots } from '@/lib/verification/google-places';
 import type { GooglePlacesData, PublicScrapeData } from '@/lib/verification/types';
+import { guardedCompanyFmcsaUpdate } from '@/lib/fmcsa/fmcsa-raw-write.mjs';
 
 export type PublishedEnrichmentInput = {
   googleData: GooglePlacesData | null;
@@ -183,7 +184,6 @@ export async function applyPublishedEnrichment(
     bbb_accredited: scrape?.bbb_accredited ?? input.bbbAccredited,
     reputation_score: input.reputationScore,
     coverage: input.coverage,
-    fmcsa_raw: input.fmcsaRaw,
     fmcsa_last_checked: input.fmcsaLastChecked,
     fmcsa_legal_name: input.fmcsaLegalName,
     fmcsa_safety_rating: input.fmcsaSafetyRating,
@@ -201,15 +201,21 @@ export async function applyPublishedEnrichment(
     public_scrape_data: scrape ? toJsonbColumn(scrape, { label: 'public_scrape_data' }) : null,
   };
 
-  const attempts: Array<{ label: string; patch: Record<string, unknown>; mode: EnrichmentCopyLog['storageMode'] }> = [
-    { label: 'verification_sources_bundle', patch: verificationSourcesPatch, mode: 'verification_sources' },
-    { label: 'legacy_full', patch: legacyPatch, mode: 'legacy_columns' },
+  const attempts: Array<{
+    label: string;
+    patch: Record<string, unknown>;
+    mode: EnrichmentCopyLog['storageMode'];
+    /** fmcsa_raw is written by the guarded writer, never in the patch itself. */
+    writesFmcsaRaw?: boolean;
+  }> = [
+    { label: 'verification_sources_bundle', patch: verificationSourcesPatch, mode: 'verification_sources', writesFmcsaRaw: true },
+    { label: 'legacy_full', patch: legacyPatch, mode: 'legacy_columns', writesFmcsaRaw: true },
     {
       label: 'ratings_only',
+      writesFmcsaRaw: false,
       patch: stripKeys(verificationSourcesPatch, [
         'verification_sources',
         'verification_last_synced_at',
-        'fmcsa_raw',
         'fmcsa_last_checked',
         'fmcsa_legal_name',
         'data_hash',
@@ -228,10 +234,39 @@ export async function applyPublishedEnrichment(
   for (const attempt of attempts) {
     if (!Object.keys(attempt.patch).length) continue;
 
-    const { error } = await admin
-      .from('companies')
-      .update(attempt.patch)
-      .or(`id.eq.${companyKey},slug.eq.${companyKey}`);
+    let error: { message: string; code?: string } | null = null;
+    const existingId = typeof existingRow?.id === 'string' ? existingRow.id : null;
+    if (attempt.writesFmcsaRaw && input.fmcsaRaw !== undefined && existingId) {
+      // Existing company: fmcsa_raw is replaced through the shared guarded writer, so
+      // saved metadata (_safer_hhg_audit) is carried forward when the USDOT is unchanged
+      // and the write is compare-and-set against the row read above.
+      const existingRecord = existingRow as Record<string, unknown>;
+      const write = await guardedCompanyFmcsaUpdate({
+        client: admin,
+        companyId: existingId,
+        initialRow: {
+          ...existingRecord,
+          usdot_number: (existingRecord.usdot_number as string | null | undefined) ?? null,
+          fmcsa_raw: existingRecord.fmcsa_raw ?? null,
+          updated_at: (existingRecord.updated_at as string | null | undefined) ?? null,
+        },
+        buildPatch: () => ({ patch: attempt.patch, nextRaw: input.fmcsaRaw ?? null }),
+      });
+      if (!write.ok) {
+        error = {
+          message: write.error ?? `fmcsa_raw write ${write.status}`,
+          code: write.status === 'error' ? undefined : `guarded_${write.status}`,
+        };
+      }
+    } else if (attempt.writesFmcsaRaw && input.fmcsaRaw !== undefined && !existingId) {
+      error = { message: `company ${companyKey} not found for enrichment`, code: 'guarded_missing' };
+    } else {
+      const result = await admin
+        .from('companies')
+        .update(attempt.patch)
+        .or(`id.eq.${companyKey},slug.eq.${companyKey}`);
+      error = result.error;
+    }
 
     log.patchAttempts.push(attempt.label);
 

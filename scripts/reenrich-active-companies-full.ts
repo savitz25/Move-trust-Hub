@@ -48,6 +48,7 @@ import {
 } from '../lib/verification/google-places';
 import { fetchPublicScrapeData } from '../lib/verification/public-scrape';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 loadEnvLocal();
 
@@ -182,9 +183,9 @@ async function main() {
 
   // Load active companies with progressive column fallback
   const selectAttempts = [
-    'id, slug, name, headquarters, physical_address, phone, email, website, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, service_scope, out_of_service',
-    'id, slug, name, headquarters, physical_address, phone, website, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, overall_rating, review_count, bbb_rating, bbb_accredited, service_scope, out_of_service',
-    'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, overall_rating, review_count, bbb_rating, bbb_accredited, out_of_service',
+    'id, slug, name, headquarters, physical_address, phone, email, website, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, service_scope, out_of_service, updated_at',
+    'id, slug, name, headquarters, physical_address, phone, website, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, overall_rating, review_count, bbb_rating, bbb_accredited, service_scope, out_of_service, updated_at',
+    'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, overall_rating, review_count, bbb_rating, bbb_accredited, out_of_service, updated_at',
   ];
 
   async function loadAll(): Promise<CompanyRow[]> {
@@ -259,6 +260,8 @@ async function main() {
 
     try {
       const patch: Record<string, unknown> = {};
+      /** fmcsa_raw to store, written only through guardedCompanyFmcsaUpdate. */
+      let nextRaw: Record<string, unknown> | undefined;
       const sourcesNow = parseVerificationSources(row.verification_sources);
       let googleExisting =
         mergeGoogleSnapshots(
@@ -297,7 +300,7 @@ async function main() {
             const snap = fetchResult.snapshot;
             fmcsaRaw = snap.raw;
             fmcsaContact = extractContactFromFmcsaRaw(snap.raw);
-            patch.fmcsa_raw = snap.raw;
+            nextRaw = snap.raw;
             patch.fmcsa_last_checked = new Date().toISOString();
             patch.fmcsa_legal_name = snap.legalName ?? row.fmcsa_legal_name;
             patch.fmcsa_safety_rating = snap.safetyRating;
@@ -544,13 +547,24 @@ async function main() {
 
       if (!dryRun) {
         // Progressive write (email/google_data may be missing)
-        let { error } = await admin.from('companies').update(patch).eq('id', row.id);
+        const writePatch = async (body: Record<string, unknown>) => {
+          if (nextRaw === undefined) {
+            return (await admin.from('companies').update(body).eq('id', row.id)).error;
+          }
+          const write = await guardedCompanyFmcsaUpdate({
+            client: admin,
+            companyId: row.id,
+            initialRow: { ...row, fmcsa_raw: row.fmcsa_raw ?? null },
+            buildPatch: () => ({ patch: body, nextRaw }),
+          });
+          return write.ok ? null : { message: write.error ?? write.status, code: undefined as string | undefined };
+        };
+        let error = await writePatch(patch);
         if (error && (error.code === 'PGRST204' || error.message?.includes('does not exist'))) {
           const drop = ['email', 'google_data', 'public_scrape_data', 'physical_address'];
           const slim = { ...patch };
           for (const k of drop) delete slim[k];
-          const retry = await admin.from('companies').update(slim).eq('id', row.id);
-          error = retry.error;
+          error = await writePatch(slim);
         }
         if (error) {
           throw new Error(error.message);

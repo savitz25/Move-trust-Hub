@@ -239,6 +239,19 @@ function noteProjectionOutcome(columns: string, error: { message?: string; code?
   }
 }
 
+/** Company fields from fmcsa_raw._safer_hhg_audit. An audit for another USDOT is ignored. */
+function saferHhgAuditFields(
+  raw: unknown,
+  usdot: string | null | undefined
+): Pick<Company, 'saferHhgAuditCategory' | 'saferHhgAuditOutOfService' | 'saferHhgAuditLookedUpAt'> {
+  const audit = saferHhgAuditFromRaw(raw, usdot ?? null);
+  return {
+    saferHhgAuditCategory: audit?.category ?? null,
+    saferHhgAuditOutOfService: audit?.outOfService === true,
+    saferHhgAuditLookedUpAt: audit?.lookedUpAt ?? audit?.saferDataAsOf ?? null,
+  };
+}
+
 /** Map a public.companies row → Company display model. Shared by list + DB directory engine. */
 export function mapCompanyRow(
   row: Record<string, unknown>,
@@ -388,8 +401,7 @@ export function mapCompanyRow(
     coverage: (row.coverage as Company['coverage']) || 'Continental US',
     coverageListed: typeof row.coverage === 'string' && row.coverage.trim().length > 0,
     householdGoodsCargoListed: householdGoodsCargoListedFromRaw(rowForFmcsa.fmcsa_raw),
-    saferHhgAuditCategory: saferHhgAuditFromRaw(rowForFmcsa.fmcsa_raw)?.category ?? null,
-    saferHhgAuditOutOfService: saferHhgAuditFromRaw(rowForFmcsa.fmcsa_raw)?.outOfService === true,
+    ...saferHhgAuditFields(rowForFmcsa.fmcsa_raw, row.usdot_number as string | null | undefined),
     services: fmcsaFields.services,
     entityType: fmcsaFields.entityType,
     usdotStatus: fmcsaFields.usdotStatus,

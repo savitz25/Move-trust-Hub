@@ -14,18 +14,44 @@
 --   unknown_inactive_record: 522
 --   unclassified: 1
 --
+-- Expected PUBLISHABLE matches: NOT SET. This draft refuses to run until it is regenerated with --expected-matches=N, N taken from READONLY-COUNT-mth-safer-hhg-backfill-20261223.sql.
+--
 -- Writes one additive top-level key, fmcsa_raw._safer_hhg_audit, on companies whose
 -- publication_state is 'PUBLISHABLE' and whose normalized usdot_number (digits only,
 -- leading zeros removed) equals a source USDOT. Rows whose fmcsa_raw is a non-object
--- JSON value are skipped.
--- It does not change fmcsa_raw.cargoCarried, _supplemental, or any other QCMobile key.
--- It does not touch RLS, policies, grants, columns, or any other table.
--- Audit values are copied verbatim from results.csv. Empty cells become JSON null.
+-- JSON value are skipped. Every other fmcsa_raw key is kept.
+-- The audit records category, hhg_carrier/broker/forwarder, usdot_status, oos_date,
+-- safer_data_as_of, looked_up_at, the matched usdot, source_sha256, and raw_was_null.
+-- Stops, writing nothing, if the matched count differs from the expected count, if a
+-- matched row already holds a different audit, or if the written count is off.
+-- A repeated identical apply writes nothing (updated_at unchanged).
+-- Uses a temporary table that is dropped at COMMIT. No RLS, policy, grant, column,
+-- trigger, or other table change.
+-- updated_at: the companies_updated_at trigger sets it on every row this writes. The
+-- rollback cannot restore those values without a schema change.
 -- Rollback: ROLLBACK-mth-safer-hhg-backfill-20261223-NOT-APPLIED.sql
 
 BEGIN;
 
-WITH src (usdot, category, hhg_carrier, hhg_broker, hhg_forwarder, usdot_status, oos_date, safer_data_as_of, looked_up_at) AS (
+CREATE TEMP TABLE safer_hhg_audit_src_20261223 (
+  usdot text PRIMARY KEY,
+  audit jsonb NOT NULL
+) ON COMMIT DROP;
+
+INSERT INTO safer_hhg_audit_src_20261223 (usdot, audit)
+SELECT v.usdot, jsonb_build_object(
+    'category', v.category::text,
+    'hhg_carrier', v.hhg_carrier::text,
+    'hhg_broker', v.hhg_broker::text,
+    'hhg_forwarder', v.hhg_forwarder::text,
+    'usdot_status', v.usdot_status::text,
+    'oos_date', v.oos_date::text,
+    'safer_data_as_of', v.safer_data_as_of::text,
+    'looked_up_at', v.looked_up_at::text,
+    'usdot', v.usdot::text,
+    'source_sha256', 'f536c55911c662a034ad7f5c97605d8d390f033e29155f1c11131eb02cb766d9'
+  )
+FROM (
   VALUES
     ('3624', 'authorized_hhg_mover', 'Y', 'N', 'N', 'ACTIVE', 'None', '12/21/2026', '2026-12-23T16:40:01-05:00'),
     ('6038', 'authorized_hhg_mover', 'Y', 'N', 'N', 'ACTIVE', 'None', '12/21/2026', '2026-12-23T16:47:39-05:00'),
@@ -4628,24 +4654,62 @@ WITH src (usdot, category, hhg_carrier, hhg_broker, hhg_forwarder, usdot_status,
     ('4569791', 'unknown_inactive_record', NULL, NULL, NULL, NULL, NULL, NULL, '2026-12-23T16:19:09-05:00'),
     ('4572752', 'authorized_hhg_mover', 'Y', 'N', 'N', 'ACTIVE', 'None', '12/21/2026', '2026-12-23T17:50:28-05:00'),
     ('4573351', 'unknown_inactive_record', NULL, NULL, NULL, NULL, NULL, NULL, '2026-12-23T18:05:18-05:00')
-)
-UPDATE public.companies AS c
-SET fmcsa_raw = coalesce(c.fmcsa_raw, '{}'::jsonb) || jsonb_build_object(
-  '_safer_hhg_audit', jsonb_build_object(
-    'category', src.category::text,
-    'hhg_carrier', src.hhg_carrier::text,
-    'hhg_broker', src.hhg_broker::text,
-    'hhg_forwarder', src.hhg_forwarder::text,
-    'usdot_status', src.usdot_status::text,
-    'oos_date', src.oos_date::text,
-    'safer_data_as_of', src.safer_data_as_of::text,
-    'looked_up_at', src.looked_up_at::text,
-    'source_sha256', 'f536c55911c662a034ad7f5c97605d8d390f033e29155f1c11131eb02cb766d9'
-  )
-)
-FROM src
-WHERE c.publication_state = 'PUBLISHABLE'
-  AND (c.fmcsa_raw IS NULL OR jsonb_typeof(c.fmcsa_raw) = 'object')
-  AND ltrim(regexp_replace(coalesce(c.usdot_number, ''), '\D', '', 'g'), '0') = src.usdot::text;
+) AS v (usdot, category, hhg_carrier, hhg_broker, hhg_forwarder, usdot_status, oos_date, safer_data_as_of, looked_up_at);
+
+DO $apply$
+DECLARE
+  expected_matches constant integer := NULL;
+  matched integer;
+  identical integer;
+  conflicting integer;
+  conflict_sample text;
+  to_write integer;
+  written integer;
+BEGIN
+  PERFORM 1
+  FROM public.companies AS c
+      JOIN safer_hhg_audit_src_20261223 AS s
+        ON ltrim(regexp_replace(coalesce(c.usdot_number, ''), '\D', '', 'g'), '0') = s.usdot
+     WHERE c.publication_state = 'PUBLISHABLE'
+       AND (c.fmcsa_raw IS NULL OR jsonb_typeof(c.fmcsa_raw) = 'object')
+     FOR UPDATE OF c;
+
+  SELECT count(*),
+         count(*) FILTER (WHERE c.fmcsa_raw ? '_safer_hhg_audit' AND (c.fmcsa_raw -> '_safer_hhg_audit') - 'raw_was_null' = s.audit),
+         count(*) FILTER (WHERE c.fmcsa_raw ? '_safer_hhg_audit' AND (c.fmcsa_raw -> '_safer_hhg_audit') - 'raw_was_null' IS DISTINCT FROM s.audit),
+         string_agg(c.id::text, ', ') FILTER (WHERE c.fmcsa_raw ? '_safer_hhg_audit' AND (c.fmcsa_raw -> '_safer_hhg_audit') - 'raw_was_null' IS DISTINCT FROM s.audit)
+    INTO matched, identical, conflicting, conflict_sample
+  FROM public.companies AS c
+      JOIN safer_hhg_audit_src_20261223 AS s
+        ON ltrim(regexp_replace(coalesce(c.usdot_number, ''), '\D', '', 'g'), '0') = s.usdot
+     WHERE c.publication_state = 'PUBLISHABLE'
+       AND (c.fmcsa_raw IS NULL OR jsonb_typeof(c.fmcsa_raw) = 'object')
+  ;
+
+  IF expected_matches IS NULL THEN
+    RAISE EXCEPTION 'expected_matches is not set (matched % PUBLISHABLE rows). Run READONLY-COUNT-mth-safer-hhg-backfill-20261223.sql, then regenerate with --expected-matches=N.', matched;
+  END IF;
+  IF matched <> expected_matches THEN
+    RAISE EXCEPTION 'matched % PUBLISHABLE rows, expected %. Nothing written.', matched, expected_matches;
+  END IF;
+  IF conflicting > 0 THEN
+    RAISE EXCEPTION '% matched rows already hold a different _safer_hhg_audit (ids: %). Nothing written.', conflicting, left(conflict_sample, 500);
+  END IF;
+
+  to_write := matched - identical;
+  UPDATE public.companies AS c
+     SET fmcsa_raw = coalesce(c.fmcsa_raw, '{}'::jsonb) || jsonb_build_object(
+           '_safer_hhg_audit', s.audit || jsonb_build_object('raw_was_null', c.fmcsa_raw IS NULL))
+    FROM safer_hhg_audit_src_20261223 AS s
+   WHERE ltrim(regexp_replace(coalesce(c.usdot_number, ''), '\D', '', 'g'), '0') = s.usdot
+     AND c.publication_state = 'PUBLISHABLE'
+     AND (c.fmcsa_raw IS NULL OR (jsonb_typeof(c.fmcsa_raw) = 'object' AND NOT c.fmcsa_raw ? '_safer_hhg_audit'));
+  GET DIAGNOSTICS written = ROW_COUNT;
+  IF written <> to_write THEN
+    RAISE EXCEPTION 'wrote % rows, expected % (matched % minus % already identical). Rolled back.', written, to_write, matched, identical;
+  END IF;
+  RAISE NOTICE 'SAFER HHG backfill: matched %, already identical %, written %', matched, identical, written;
+END
+$apply$;
 
 COMMIT;

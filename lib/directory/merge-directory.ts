@@ -220,10 +220,15 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
       directory.saferHhgAuditCategory ??
       catalog.saferHhgAuditCategory ??
       merged.saferHhgAuditCategory,
+    // The audit lives only on the live row's fmcsa_raw; the catalog never carries one.
     saferHhgAuditOutOfService:
-      directory.saferHhgAuditOutOfService ??
-      catalog.saferHhgAuditOutOfService ??
-      merged.saferHhgAuditOutOfService,
+      directory.saferHhgAuditCategory != null
+        ? directory.saferHhgAuditOutOfService === true
+        : catalog.saferHhgAuditOutOfService ?? merged.saferHhgAuditOutOfService,
+    saferHhgAuditLookedUpAt:
+      directory.saferHhgAuditLookedUpAt ??
+      catalog.saferHhgAuditLookedUpAt ??
+      merged.saferHhgAuditLookedUpAt,
     publicationState:
       directory.publicationState ?? catalog.publicationState ?? merged.publicationState,
     indexable: directory.indexable ?? catalog.indexable ?? merged.indexable,

@@ -16,10 +16,11 @@ import { resolvePublicCompanyNameFromSources } from '@/lib/companies/public-disp
 import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
 import { revalidatePublishedCompany } from '@/lib/directory/revalidate-company';
+import { guardedCompanyFmcsaUpdate } from '@/lib/fmcsa/fmcsa-raw-write.mjs';
 import type { ServiceType } from '@/types';
 
 const COMPANY_SELECT =
-  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business';
+  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, updated_at';
 
 /** Contact fields from FMCSA snapshot for storage on companies. */
 export function contactFieldsFromSnapshot(
@@ -32,12 +33,16 @@ export function contactFieldsFromSnapshot(
   };
 }
 
+/**
+ * Column patch for a refreshed company. fmcsa_raw is returned separately as nextRaw:
+ * only guardedCompanyFmcsaUpdate writes it, carrying saved metadata forward.
+ */
 function buildFmcsaUpdatePayload(
   company: CompanyRefreshRow,
   snapshot: NonNullable<Awaited<ReturnType<typeof fetchFmcsaCarrierForCompany>>['snapshot']>,
   dataHash: string,
   includeEntityTypeColumn: boolean
-) {
+): { patch: Record<string, unknown>; nextRaw: Record<string, unknown>; nextUsdot: string | null } {
   const display = extractDisplayFieldsFromSnapshot(snapshot);
   const existingServices = (company.services ?? []) as ServiceType[];
   const services = mergeServicesWithEntityType(existingServices, display.entityType);
@@ -67,7 +72,6 @@ function buildFmcsaUpdatePayload(
     data_hash: dataHash,
     fmcsa_last_checked: new Date().toISOString(),
     fmcsa_legal_name: snapshot.legalName ?? null,
-    fmcsa_raw: snapshot.raw,
     services,
     reputation_score: reputationScore,
     last_updated: new Date().toISOString().slice(0, 10),
@@ -103,7 +107,7 @@ function buildFmcsaUpdatePayload(
   const prevDot = company.usdot_number?.replace(/\D/g, '') || null;
   if (nextDot && nextDot !== prevDot) payload.usdot_number = nextDot;
 
-  return payload;
+  return { patch: payload, nextRaw: snapshot.raw, nextUsdot: nextDot ?? prevDot };
 }
 
 export type SingleFmcsaRefreshResult = {
@@ -114,19 +118,29 @@ export type SingleFmcsaRefreshResult = {
   removed?: boolean;
 };
 
+/** Test seams. Production callers pass none of these. */
+export type SingleFmcsaRefreshDeps = {
+  supabase?: ReturnType<typeof createAdminClient>;
+  fetchCarrier?: typeof fetchFmcsaCarrierForCompany;
+  revalidate?: (slug: string) => void;
+};
+
 export async function refreshSingleCompanyFmcsa(
   companyId: string,
-  options?: { force?: boolean }
+  options?: { force?: boolean },
+  deps?: SingleFmcsaRefreshDeps
 ): Promise<SingleFmcsaRefreshResult> {
-  if (!isSupabaseAdminConfigured()) {
+  if (!deps?.supabase && !isSupabaseAdminConfigured()) {
     return { success: false, error: 'Database not configured' };
   }
 
-  if (!process.env.FMCSA_WEB_KEY?.trim()) {
+  if (!deps?.fetchCarrier && !process.env.FMCSA_WEB_KEY?.trim()) {
     return { success: false, error: 'FMCSA_WEB_KEY not configured' };
   }
 
-  const supabase = createAdminClient();
+  const supabase = deps?.supabase ?? createAdminClient();
+  const fetchCarrier = deps?.fetchCarrier ?? fetchFmcsaCarrierForCompany;
+  const revalidate = deps?.revalidate ?? revalidatePublishedCompany;
   const { data: company, error: fetchError } = await supabase
     .from('companies')
     .select(COMPANY_SELECT)
@@ -143,7 +157,7 @@ export async function refreshSingleCompanyFmcsa(
     return { success: false, error: 'Company has no USDOT number' };
   }
 
-  const fetchResult = await fetchFmcsaCarrierForCompany({
+  const fetchResult = await fetchCarrier({
     usdot: dot,
     mcNumber: row.mc_number,
     companyName: row.name,
@@ -168,7 +182,7 @@ export async function refreshSingleCompanyFmcsa(
       if (deleteError) {
         return { success: false, error: `Remove failed: ${deleteError.message}` };
       }
-      revalidatePublishedCompany(row.slug);
+      revalidate(row.slug);
       return {
         success: true,
         removed: true,
@@ -184,22 +198,21 @@ export async function refreshSingleCompanyFmcsa(
   const includeEntityTypeColumn = await supportsEntityTypeColumn(supabase);
   const dataHash = computeFmcsaDataHash(snapshot);
   const fieldChanges = detectBatchFieldChanges(row, snapshot);
-  const updatePayload = buildFmcsaUpdatePayload(row, snapshot, dataHash, includeEntityTypeColumn);
+  // Compare-and-set: lands only if the USDOT, updated_at and audit are still what was
+  // read above; otherwise rereads, rebuilds and retries (lib/fmcsa/fmcsa-raw-write.mjs).
+  const write = await guardedCompanyFmcsaUpdate({
+    client: supabase,
+    companyId,
+    initialRow: { ...row, fmcsa_raw: row.fmcsa_raw ?? null },
+    buildPatch: (current) =>
+      buildFmcsaUpdatePayload(current as CompanyRefreshRow, snapshot, dataHash, includeEntityTypeColumn),
+  });
 
-  if (!updatePayload) {
-    return { success: false, error: 'Failed to build FMCSA update payload' };
+  if (!write.ok) {
+    return { success: false, error: write.error ?? `FMCSA write ${write.status}` };
   }
 
-  const { error: updateError } = await supabase
-    .from('companies')
-    .update(updatePayload as never)
-    .eq('id', companyId);
-
-  if (updateError) {
-    return { success: false, error: updateError.message };
-  }
-
-  revalidatePublishedCompany(row.slug);
+  revalidate(row.slug);
 
   const fieldsUpdated = Math.max(fieldChanges.length, 1);
   return {

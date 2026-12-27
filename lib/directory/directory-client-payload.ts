@@ -89,6 +89,7 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           householdGoodsCargoListed: c.householdGoodsCargoListed ?? null,
           saferHhgAuditCategory: c.saferHhgAuditCategory ?? null,
           saferHhgAuditOutOfService: c.saferHhgAuditOutOfService === true,
+          saferHhgAuditLookedUpAt: c.saferHhgAuditLookedUpAt ?? null,
           entityType: c.entityType ?? null,
           /** Required for Local Mover vs Carrier type badges on directory cards */
           serviceScope: c.serviceScope ?? null,

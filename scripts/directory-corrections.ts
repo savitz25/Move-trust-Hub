@@ -21,6 +21,7 @@ import type { CompanyRefreshRow } from '@/lib/fmcsa/refresh/types';
 import { buildVerificationSourcesFromOnboarding } from '@/lib/suggestions/build-verification-sources';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 loadEnvLocal();
 
@@ -35,7 +36,7 @@ const REMOVAL_TARGETS = [
 ] as const;
 
 const COMPANY_SELECT =
-  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, verification_sources';
+  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, verification_sources, updated_at';
 
 type ChangeLog = {
   executedAt: string;
@@ -117,7 +118,6 @@ async function refreshJkMovingFmcsa(
     data_hash: dataHash,
     fmcsa_last_checked: new Date().toISOString(),
     fmcsa_legal_name: snapshot.legalName ?? null,
-    fmcsa_raw: snapshot.raw,
     services,
     reputation_score: reputationScore,
     verification_sources: verificationSources,
@@ -127,8 +127,14 @@ async function refreshJkMovingFmcsa(
   };
 
   if (!dryRun) {
-    const { error } = await admin.from('companies').update(updatePayload).eq('id', company.id);
-    if (error) throw new Error(`JK Moving update failed: ${error.message}`);
+    // USDOT changes here, so the shared writer drops any _safer_hhg_audit for the old DOT.
+    const write = await guardedCompanyFmcsaUpdate({
+      client: admin,
+      companyId: company.id,
+      initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+      buildPatch: () => ({ patch: updatePayload, nextRaw: snapshot.raw }),
+    });
+    if (!write.ok) throw new Error(`JK Moving update failed: ${write.error ?? write.status}`);
   }
 
   return {

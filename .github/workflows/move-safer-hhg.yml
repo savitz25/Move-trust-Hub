@@ -1,0 +1,24 @@
+name: Move SAFER HHG audit and fmcsa_raw writers
+
+# Runs on every PR (including the combined code once PR #290 is on main) and on main.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  safer-hhg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - name: SAFER HHG audit controls the shortlist (lib/home/safer-hhg-audit.test.ts)
+        run: npx --yes tsx --test lib/home/safer-hhg-audit.test.ts
+      - name: Shortlist and homepage suite (includes safer-hhg-audit)
+        run: npm run test:move-home-intel
+      - name: fmcsa_raw writers go through the guarded helper; refresh keeps the audit
+        run: npm run test:fmcsa-raw-write

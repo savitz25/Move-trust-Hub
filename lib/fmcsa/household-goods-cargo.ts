@@ -1,3 +1,5 @@
+import { SAFER_HHG_AUDIT_KEY, normalizeUsdotDigits } from '@/lib/fmcsa/fmcsa-raw-write.mjs';
+
 import { extractCargoCarried } from '@/lib/fmcsa/carrier-fields';
 import { unwrapFmcsaCarrier } from '@/lib/fmcsa/regulatory-evidence';
 
@@ -34,17 +36,20 @@ export const SAFER_HHG_AUDIT_CATEGORIES = [
 export type SaferHhgAuditCategory = (typeof SAFER_HHG_AUDIT_CATEGORIES)[number];
 
 /** Top-level fmcsa_raw key the backfill writes. Separate from every QCMobile key. */
-export const SAFER_HHG_AUDIT_KEY = '_safer_hhg_audit';
+export { SAFER_HHG_AUDIT_KEY };
 
 /**
  * Reads fmcsa_raw._safer_hhg_audit.category.
- * null = no audit on file (backfill not applied to this row). Callers keep the
- * pre-backfill fallback.
+ * null = no audit on file (backfill not applied to this row), or the audit names a
+ * different USDOT than canonicalUsdot. Callers keep the pre-backfill fallback.
  * When an audit object is on file but its category is missing or unrecognised,
  * returns 'unclassified', so it never counts as an authorized HHG mover.
  */
-export function saferHhgAuditCategoryFromRaw(raw: unknown): SaferHhgAuditCategory | null {
-  return saferHhgAuditFromRaw(raw)?.category ?? null;
+export function saferHhgAuditCategoryFromRaw(
+  raw: unknown,
+  canonicalUsdot?: string | null
+): SaferHhgAuditCategory | null {
+  return saferHhgAuditFromRaw(raw, canonicalUsdot)?.category ?? null;
 }
 
 /** SAFER categories that confirm the USDOT is not a household-goods motor carrier. */
@@ -54,25 +59,50 @@ export const SAFER_HHG_CONFIRMED_NON_MOVER: readonly SaferHhgAuditCategory[] = [
   'hhg_freight_forwarder',
 ];
 
+export type SaferHhgAudit = {
+  category: SaferHhgAuditCategory;
+  outOfService: boolean;
+  /** USDOT the backfill matched, digits only. null on audits written before it was stored. */
+  usdot: string | null;
+  /** When the audit looked the USDOT up in SAFER (ISO time). */
+  lookedUpAt: string | null;
+  /** SAFER's own "data as of" date for the lookup. */
+  saferDataAsOf: string | null;
+};
+
+function stringOrNull(value: unknown): string | null {
+  return typeof value === 'string' && value.trim() ? value.trim() : null;
+}
+
 /**
  * Reads fmcsa_raw._safer_hhg_audit. null = no audit on file.
+ * With canonicalUsdot, an audit that records a different USDOT is ignored (null), so an
+ * audit is never used for another carrier.
  * outOfService is true only when the audit's SAFER usdot_status is OUT-OF-SERVICE.
  */
-export function saferHhgAuditFromRaw(
-  raw: unknown
-): { category: SaferHhgAuditCategory; outOfService: boolean } | null {
+export function saferHhgAuditFromRaw(raw: unknown, canonicalUsdot?: string | null): SaferHhgAudit | null {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
   const audit = (raw as Record<string, unknown>)[SAFER_HHG_AUDIT_KEY];
   if (audit === undefined || audit === null) return null;
   if (typeof audit !== 'object' || Array.isArray(audit)) {
-    return { category: 'unclassified', outOfService: false };
+    return { category: 'unclassified', outOfService: false, usdot: null, lookedUpAt: null, saferDataAsOf: null };
   }
   const record = audit as Record<string, unknown>;
+  const auditUsdot = record.usdot == null ? '' : normalizeUsdotDigits(record.usdot);
+  if (auditUsdot && canonicalUsdot != null && normalizeUsdotDigits(canonicalUsdot) !== auditUsdot) {
+    return null;
+  }
   const status = typeof record.usdot_status === 'string' ? record.usdot_status : '';
   const outOfService = /^out[\s-]*of[\s-]*service$/i.test(status.trim());
   const normalized = typeof record.category === 'string' ? record.category.trim().toLowerCase() : '';
   const category = (SAFER_HHG_AUDIT_CATEGORIES as readonly string[]).includes(normalized)
     ? (normalized as SaferHhgAuditCategory)
     : 'unclassified';
-  return { category, outOfService };
+  return {
+    category,
+    outOfService,
+    usdot: auditUsdot || null,
+    lookedUpAt: stringOrNull(record.looked_up_at),
+    saferDataAsOf: stringOrNull(record.safer_data_as_of),
+  };
 }

@@ -103,6 +103,8 @@ export interface Company {
   saferHhgAuditCategory?: string | null;
   /** fmcsa_raw._safer_hhg_audit.usdot_status is OUT-OF-SERVICE. */
   saferHhgAuditOutOfService?: boolean;
+  /** When the SAFER HHG audit looked this USDOT up (its own retrieval time). */
+  saferHhgAuditLookedUpAt?: string | null;
   /** false when the stored record had no coverage value and `coverage` is a display default. */
   coverageListed?: boolean;
   bbbRating: 'A+' | 'A' | 'A-' | 'B+' | 'B' | 'B-' | 'C+' | 'C' | 'C-' | 'D+' | 'D' | 'D-' | 'F' | 'NR';

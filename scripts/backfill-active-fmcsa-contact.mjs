@@ -13,6 +13,7 @@
 import { createClient } from '@supabase/supabase-js';
 import { readFileSync, existsSync, writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 function loadEnv(file) {
   const p = resolve(process.cwd(), file);
@@ -136,8 +137,8 @@ async function main() {
   const hasContactCols = await detectContactColumns();
 
   const selectCols = hasContactCols
-    ? 'id, slug, name, usdot_number, headquarters, physical_address, phone, fmcsa_raw, google_data, out_of_service'
-    : 'id, slug, name, usdot_number, headquarters, fmcsa_raw, google_data, out_of_service';
+    ? 'id, slug, name, usdot_number, headquarters, physical_address, phone, fmcsa_raw, google_data, out_of_service, updated_at'
+    : 'id, slug, name, usdot_number, headquarters, fmcsa_raw, google_data, out_of_service, updated_at';
 
   let query = admin
     .from('companies')
@@ -220,8 +221,8 @@ async function main() {
     if (contact.phone) stats.withPhone++;
     else stats.missingPhone++;
 
+    // fmcsa_raw (carrier) is written only through guardedCompanyFmcsaUpdate below.
     const patch = {
-      fmcsa_raw: carrier,
       fmcsa_last_checked: new Date().toISOString(),
       updated_at: new Date().toISOString(),
     };
@@ -272,14 +273,23 @@ async function main() {
       continue;
     }
 
-    const { error: upErr } = await admin.from('companies').update(patch).eq('id', c.id);
+    const writeGuarded = async (body) => {
+      const write = await guardedCompanyFmcsaUpdate({
+        client: admin,
+        companyId: c.id,
+        initialRow: { ...c, fmcsa_raw: c.fmcsa_raw ?? null },
+        buildPatch: () => ({ patch: body, nextRaw: carrier }),
+      });
+      return write.ok ? null : { message: write.error ?? write.status };
+    };
+    const upErr = await writeGuarded(patch);
 
     if (upErr) {
       // Strip contact cols and retry
       const fallback = { ...patch };
       delete fallback.physical_address;
       delete fallback.phone;
-      const { error: up2 } = await admin.from('companies').update(fallback).eq('id', c.id);
+      const up2 = await writeGuarded(fallback);
       if (up2) {
         stats.errors.push(`${c.slug}: ${up2.message}`);
         console.log(`${prefix}: update failed — ${up2.message}`);

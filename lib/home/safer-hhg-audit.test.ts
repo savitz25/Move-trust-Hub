@@ -16,6 +16,7 @@ import { householdGoodsEvidence, rankMoversForPickup } from './rank-movers-for-r
 const SOURCE_SHA256 = 'f536c55911c662a034ad7f5c97605d8d390f033e29155f1c11131eb02cb766d9';
 const APPLY_SQL = 'supabase/drafts/mth-safer-hhg-backfill-20261223-NOT-APPLIED.sql';
 const ROLLBACK_SQL = 'supabase/drafts/ROLLBACK-mth-safer-hhg-backfill-20261223-NOT-APPLIED.sql';
+const COUNT_SQL = 'supabase/drafts/READONLY-COUNT-mth-safer-hhg-backfill-20261223.sql';
 
 function company(
   partial: Partial<Company> & Pick<Company, 'id' | 'slug' | 'name' | 'headquarters'>
@@ -253,8 +254,17 @@ test('same-state: SAFER OOS and confirmed non-HHG types never list; others keep 
   }
 
   // An interstate carrier with a non-authorized audit does not reach the federal fallback same-state.
-  const bareInterstate = fromRaw(interstate, audit('unknown_inactive_record', ''));
-  assert.equal(householdGoodsEvidence(bareInterstate, { interstate: false }), null);
+  // D-9 (Founder review): unknown, inactive, unclassified and not-authorized-but-active
+  // records never reach the federal active-authority fallback on any route.
+  for (const [category, status] of [
+    ['unknown_inactive_record', ''],
+    ['unclassified', ''],
+    ['not_authorized_or_oos', 'ACTIVE'],
+  ] as const) {
+    const bareInterstate = fromRaw(interstate, audit(category, status));
+    assert.equal(householdGoodsEvidence(bareInterstate, { interstate: false }), null, category);
+    assert.equal(householdGoodsEvidence(bareInterstate, { interstate: true }), null, category);
+  }
   assert.equal(
     householdGoodsEvidence(fromRaw(interstate, audit('authorized_hhg_mover')), { interstate: false }),
     'safer_hhg_audit'
@@ -296,8 +306,8 @@ test('the audit key does not change regulatory evidence (PR #283 resolver)', () 
   }
 });
 
-test('SQL drafts: NOT APPLIED, transactional, additive, and keyed on normalized USDOT', () => {
-  assert.ok(existsSync(APPLY_SQL) && existsSync(ROLLBACK_SQL));
+test('SQL drafts: NOT APPLIED, transactional, additive, guarded, and keyed on normalized USDOT', () => {
+  assert.ok(existsSync(APPLY_SQL) && existsSync(ROLLBACK_SQL) && existsSync(COUNT_SQL));
   assert.ok(!readdirSync('supabase/migrations').some((f) => /safer-hhg/i.test(f)));
 
   const sql = readFileSync(APPLY_SQL, 'utf8');
@@ -329,23 +339,23 @@ test('SQL drafts: NOT APPLIED, transactional, additive, and keyed on normalized 
   });
   assert.match(sql, /^    \('261521', 'unclassified', /m);
 
-  // One statement besides BEGIN/COMMIT: an UPDATE of public.companies only.
-  const statements = sql
-    .split('\n')
-    .filter((line) => !line.startsWith('--'))
-    .join('\n')
-    .split(';')
-    .map((s) => s.trim())
-    .filter(Boolean);
-  assert.equal(statements.length, 3);
-  assert.equal(statements[0], 'BEGIN');
-  assert.equal(statements[2], 'COMMIT');
-  const update = statements[1];
-  assert.match(update, /UPDATE public\.companies AS c\nSET fmcsa_raw = coalesce\(c\.fmcsa_raw, '\{\}'::jsonb\) \|\| jsonb_build_object\(\n  '_safer_hhg_audit', jsonb_build_object\(/);
-  assert.match(update, /WHERE c\.publication_state = 'PUBLISHABLE'/);
-  assert.match(update, /ltrim\(regexp_replace\(coalesce\(c\.usdot_number, ''\), '\\D', '', 'g'\), '0'\) = src\.usdot::text$/);
-  assert.ok(update.includes(`'source_sha256', '${SOURCE_SHA256}'`));
-  const keys = [...update.matchAll(/^    '([a-z0-9_]+)', /gm)].map((m) => m[1]);
+  // The committed draft refuses to run until the expected count is pinned (D-3).
+  assert.match(sql, /expected_matches constant integer := NULL;/);
+  assert.match(sql, /IF expected_matches IS NULL THEN\n    RAISE EXCEPTION/);
+  assert.match(sql, /IF matched <> expected_matches THEN\n    RAISE EXCEPTION/);
+  // A different existing audit stops it; a written count that is off rolls it back.
+  assert.match(sql, /IF conflicting > 0 THEN\n    RAISE EXCEPTION/);
+  assert.match(sql, /IF written <> to_write THEN\n    RAISE EXCEPTION/);
+  // Only rows with no audit yet are written, so a repeat apply writes nothing.
+  assert.match(sql, /AND \(c\.fmcsa_raw IS NULL OR \(jsonb_typeof\(c\.fmcsa_raw\) = 'object' AND NOT c\.fmcsa_raw \? '_safer_hhg_audit'\)\);/);
+  // Scope: PUBLISHABLE only, normalized USDOT join, matched USDOT stored in the audit.
+  assert.equal((sql.match(/c\.publication_state = 'PUBLISHABLE'/g) ?? []).length, 3);
+  assert.doesNotMatch(sql, /INDEXABLE|VERIFIED/);
+  assert.match(sql, /ltrim\(regexp_replace\(coalesce\(c\.usdot_number, ''\), '\\D', '', 'g'\), '0'\) = s\.usdot/);
+  assert.ok(sql.includes(`'source_sha256', '${SOURCE_SHA256}'`));
+  assert.match(sql, /'usdot', v\.usdot::text,/);
+  assert.match(sql, /jsonb_build_object\('raw_was_null', c\.fmcsa_raw IS NULL\)/);
+  const keys = [...sql.matchAll(/^    '([a-z0-9_]+)', v\./gm)].map((m) => m[1]);
   assert.deepEqual(keys, [
     'category',
     'hhg_carrier',
@@ -355,22 +365,43 @@ test('SQL drafts: NOT APPLIED, transactional, additive, and keyed on normalized 
     'oos_date',
     'safer_data_as_of',
     'looked_up_at',
-    'source_sha256',
+    'usdot',
   ]);
-  const code = statements.join('\n');
+  const code = sql
+    .split('\n')
+    .filter((line) => !line.startsWith('--'))
+    .join('\n');
   assert.doesNotMatch(code, /cargoCarried|_supplemental/i, 'never writes cargoCarried');
-  assert.doesNotMatch(code, /\b(DELETE|INSERT|DROP|ALTER|GRANT|REVOKE|POLICY|TRUNCATE|CREATE)\b/i);
+  assert.doesNotMatch(code.replace(') ON COMMIT DROP;', ''), /\b(DELETE|DROP|ALTER|GRANT|REVOKE|POLICY|TRUNCATE)\b/i);
+  // The only CREATE is the session temp table, dropped at COMMIT; the only INSERT fills it.
+  assert.deepEqual(code.match(/\bCREATE\b[^\n]*/gi), ['CREATE TEMP TABLE safer_hhg_audit_src_20261223 (']);
+  assert.match(code, /\) ON COMMIT DROP;/);
+  assert.deepEqual(code.match(/\bINSERT\b[^\n]*/gi), ['INSERT INTO safer_hhg_audit_src_20261223 (usdot, audit)']);
+  assert.equal((code.match(/\bUPDATE\b/g) ?? []).length, 2, 'FOR UPDATE lock + one UPDATE of public.companies');
+  assert.match(code, /FOR UPDATE OF c;/);
 
   const rollback = readFileSync(ROLLBACK_SQL, 'utf8');
   assert.match(rollback, /^-- NOT APPLIED\./);
-  const rb = rollback
-    .split('\n')
-    .filter((line) => line.trim() && !line.startsWith('--'));
-  assert.deepEqual(rb, [
-    'BEGIN;',
-    "UPDATE public.companies SET fmcsa_raw = fmcsa_raw - '_safer_hhg_audit' WHERE fmcsa_raw ? '_safer_hhg_audit';",
-    'COMMIT;',
-  ]);
+  const rb = rollback.split('\n').filter((line) => !line.startsWith('--')).join('\n');
+  assert.match(rb, /WHERE jsonb_typeof\(c\.fmcsa_raw\) = 'object'/);
+  assert.match(rb, /AND jsonb_typeof\(c\.fmcsa_raw -> '_safer_hhg_audit'\) = 'object'/);
+  assert.ok(rb.includes(`AND c.fmcsa_raw -> '_safer_hhg_audit' ->> 'source_sha256' = '${SOURCE_SHA256}';`));
+  assert.match(rb, /WHEN c\.fmcsa_raw -> '_safer_hhg_audit' ->> 'raw_was_null' = 'true'\n\s+AND c\.fmcsa_raw - '_safer_hhg_audit' = '\{\}'::jsonb THEN NULL/);
+  assert.doesNotMatch(rb, /\b(DELETE|INSERT|DROP|ALTER|GRANT|REVOKE|POLICY|TRUNCATE|CREATE)\b/i);
+  assert.doesNotMatch(rb, /\bfmcsa_raw \? /, 'no bare ? test: it also matches array elements');
+
+  const count = readFileSync(COUNT_SQL, 'utf8');
+  assert.match(count, /^-- READ ONLY\./);
+  assert.match(count, /^BEGIN TRANSACTION READ ONLY;$/m);
+  assert.ok(count.trimEnd().endsWith('ROLLBACK;'));
+  assert.doesNotMatch(
+    count.split('\n').filter((l) => !l.startsWith('--')).join('\n'),
+    /\b(UPDATE|DELETE|INSERT|DROP|ALTER|GRANT|REVOKE|CREATE|TRUNCATE|COMMIT)\b/i
+  );
+  assert.equal((count.match(/\('\d+', '[a-z_]+'\)/g) ?? []).length, 4601);
+  assert.match(count, /coalesce\(publication_state, '\(NULL\)'\)/);
+  assert.match(count, /AS fmcsa_raw_null,/);
+  assert.match(count, /AS fmcsa_raw_non_object,/);
 });
 
 test('generator: CSV parsing, SHA gate, and rollback text match the committed drafts', async () => {
@@ -382,4 +413,14 @@ test('generator: CSV parsing, SHA gate, and rollback text match the committed dr
   assert.equal(gen.SOURCE_SHA256, SOURCE_SHA256);
   assert.throws(() => gen.loadAuditRows(Buffer.from('usdot,category\n1,x\n')), /does not match/);
   assert.equal(gen.renderRollbackSql(), readFileSync(ROLLBACK_SQL, 'utf8'));
+  // Pinning the expected count changes only that constant and its header line.
+  const rows = [
+    { usdot: '1', category: 'authorized_hhg_mover', hhg_carrier: 'Y', hhg_broker: 'N', hhg_forwarder: 'N', usdot_status: 'ACTIVE', oos_date: 'None', safer_data_as_of: '12/21/2026', looked_up_at: 'x' },
+  ];
+  const unset = gen.renderApplySql(rows);
+  const pinned = gen.renderApplySql(rows, { expectedMatches: 7 });
+  assert.match(pinned, /expected_matches constant integer := 7;/);
+  const diff = unset.split('\n').filter((line: string, i: number) => line !== pinned.split('\n')[i]);
+  assert.equal(diff.length, 2);
+  assert.throws(() => gen.renderApplySql(rows, { expectedMatches: -1 }));
 });
