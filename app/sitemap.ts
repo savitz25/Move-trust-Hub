@@ -115,9 +115,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   });
 
   const staticPages = indexableCoreRoutes.map((route) => {
-    return {
+    const lastModified = consumerSitemapLastModified(route);
+    const page = {
       url: `${SITE}${route}`,
-      lastModified: consumerSitemapLastModified(route),
       changeFrequency: 'weekly' as const,
       priority:
         route === ''
@@ -144,6 +144,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
                     ? 0.88
                     : 0.8,
     };
+    if (!lastModified) return page;
+    return { ...page, lastModified };
   });
 
   const companyPages = companySitemap
