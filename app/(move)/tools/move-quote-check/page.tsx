@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { MoveQuoteCheckClient } from '@/components/move-quote-check/move-quote-check-client';
+import { QuoteCheckPublicCopy } from '@/components/move-quote-check/quote-check-public-copy';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { SITE_URL } from '@/lib/seo/site-metadata';
@@ -47,6 +48,7 @@ export default function MoveQuoteCheckPage() {
           </ol>
         </nav>
 
+        <QuoteCheckPublicCopy />
         <MoveQuoteCheckClient />
       </div>
     </div>

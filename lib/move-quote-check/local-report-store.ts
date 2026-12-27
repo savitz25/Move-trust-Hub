@@ -1,7 +1,9 @@
 /**
- * Phase 2 — compact quote-check summary in device storage (guest-friendly).
+ * Compact quote-check summary in device storage (guest-friendly).
  * Does not store raw pasted estimate text.
  */
+
+import type { QuoteCheckAnswers } from '@/lib/move-quote-check/types';
 
 export type QuoteCheckSavedSummary = {
   id: string;
@@ -20,6 +22,7 @@ export type QuoteCheckSavedSummary = {
 };
 
 const KEY = 'mth-quote-check-summaries-v1';
+const DRAFT_KEY = 'mth-quote-check-draft-v1';
 const MAX = 12;
 
 function read(): QuoteCheckSavedSummary[] {
@@ -73,5 +76,33 @@ export function clearQuoteCheckSummaries(): void {
     localStorage.removeItem(KEY);
   } catch {
     /* ignore */
+  }
+}
+
+export type QuoteCheckDraft = {
+  step: string;
+  answers: QuoteCheckAnswers;
+};
+
+/** This tab only. Answers, not the raw paste. */
+export function saveQuoteCheckDraft(draft: QuoteCheckDraft): void {
+  if (typeof window === 'undefined') return;
+  try {
+    sessionStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+  } catch {
+    /* ignore */
+  }
+}
+
+export function loadQuoteCheckDraft(): QuoteCheckDraft | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const raw = sessionStorage.getItem(DRAFT_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<QuoteCheckDraft>;
+    if (!parsed?.answers || typeof parsed.step !== 'string') return null;
+    return { step: parsed.step, answers: parsed.answers };
+  } catch {
+    return null;
   }
 }

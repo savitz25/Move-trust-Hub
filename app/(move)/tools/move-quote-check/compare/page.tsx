@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { CompareTwoEstimatesClient } from '@/components/move-quote-check/compare-two-estimates-client';
+import { QuoteCheckPublicCopy } from '@/components/move-quote-check/quote-check-public-copy';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { SITE_URL } from '@/lib/seo/site-metadata';
@@ -44,7 +45,7 @@ export default function CompareTwoEstimatesPage() {
         </nav>
         <div className="mb-8 max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-wider text-primary">
-            Decision tool · Phase 4
+            Decision tool
           </p>
           <h1 className="mt-1 text-3xl font-semibold tracking-tight sm:text-4xl">
             Compare two estimates
@@ -54,6 +55,7 @@ export default function CompareTwoEstimatesPage() {
             deposits. Research only. No winner verdict. No lead form.
           </p>
         </div>
+        <QuoteCheckPublicCopy compare />
         <CompareTwoEstimatesClient />
       </div>
     </div>

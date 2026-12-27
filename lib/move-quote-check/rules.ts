@@ -7,12 +7,18 @@ import type {
   QuoteCheckAnswers,
   QuoteCheckFinding,
   QuoteCheckReport,
+  QuoteCheckSection,
 } from '@/lib/move-quote-check/types';
+import { CONSUMER_QUESTIONS } from '@/lib/move-quote-check/consumer-questions';
 import {
   compareInventoryToEstimate,
+  defaultInventoryConfirmation,
   inventoryComparisonFindings,
+  type InventoryConfirmation,
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
+import { formatUsd } from '@/lib/move-quote-check/format-money';
+import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import { LBS_PER_CU_FT } from '@/lib/moving-calculator/estimates';
 
 function parseMoney(raw: string): number | null {
@@ -45,6 +51,20 @@ function finding(f: QuoteCheckFinding): QuoteCheckFinding {
 export type EvaluateQuoteCheckOptions = {
   userInventory?: UserInventoryTotals | null;
   useUserInventory?: boolean;
+  /** Required before a saved list can raise a volume or weight finding. */
+  inventoryConfirmation?: InventoryConfirmation;
+  /** Role from the matched directory profile. Wins over estimate wording. */
+  directoryRole?: QuoteCheckDirectoryRole | null;
+  /** Public FMCSA facts from an exact USDOT or MC match. Omitted before lookup. */
+  directoryRecord?: QuoteCheckDirectoryRecord | null;
+};
+
+export type QuoteCheckDirectoryRecord = {
+  matched: boolean;
+  name?: string;
+  authorityStatus?: string;
+  complaintsLast12m?: number | null;
+  complaintsLast36m?: number | null;
 };
 
 /**
@@ -60,11 +80,13 @@ export function evaluateQuoteCheck(
   const usdot = digitsOnly(answers.usdot);
 
   // —— Phase 3 inventory comparison (before summary counts) ——
+  const inventory = options?.userInventory ?? null;
   const inventoryComparison = compareInventoryToEstimate({
     estimateCubicFeet: answers.estimateCubicFeet,
     estimateWeightLbs: answers.estimateWeightLbs,
-    userInventory: options?.userInventory ?? null,
+    userInventory: inventory,
     useUserInventory: options?.useUserInventory !== false,
+    confirmation: options?.inventoryConfirmation ?? defaultInventoryConfirmation(inventory),
   });
   findings.push(...inventoryComparisonFindings(inventoryComparison));
 
@@ -198,29 +220,80 @@ export function evaluateQuoteCheck(
   }
 
   let exposureNote: QuoteCheckReport['exposureNote'] = null;
-  if (answers.estimateType === 'non_binding' && total != null && total > 0) {
+  if (
+    answers.estimateType === 'non_binding' &&
+    total != null &&
+    total > 0 &&
+    answers.moveScope === 'interstate'
+  ) {
     const cap = Math.round(total * 1.1 * 100) / 100;
     exposureNote = {
       estimatedTotal: total,
       educationalMaxAtDelivery: cap,
-      explanation:
-        'For educational context only: federal consumer materials for interstate household goods moves discuss a common protection pattern around non-binding estimates and amounts demanded before delivery is completed. This calculator multiplies your entered estimate by 110% so you can discuss delivery payment terms with the company. It is not legal advice and does not decide your specific shipment.',
+      explanation: `This is a non-binding estimate. Under federal rules for interstate moves (49 CFR 375.405), the mover can't require more than 110% of the estimate (${formatUsd(cap)}) at delivery. Limited extra charges for "impracticable operations" can add up to 15% of other charges due at delivery. Anything above that is billed later. Get the mover's delivery payment terms in writing.`,
     };
     findings.push(
       finding({
         id: 'est-110-context',
         family: 'estimate_type',
         severity: 'info',
-        status: 'needs_review',
-        title: 'Educational delivery-payment context (110% figure)',
-        explanation: `Based on your entered estimate of $${total.toLocaleString('en-US')}, a commonly discussed educational figure is about $${cap.toLocaleString('en-US')} (110%). Confirm the company’s written delivery collection policy.`,
+        status: 'present',
+        title: `Most you can be required to pay at delivery: ${formatUsd(cap)}`,
+        explanation: `This is a non-binding estimate. Under federal rules for interstate moves (49 CFR 375.405), the mover can't require more than 110% of the estimate (${formatUsd(cap)}) at delivery. Limited extra charges for "impracticable operations" can add up to 15% of other charges due at delivery. Anything above that is billed later. Get the mover's delivery payment terms in writing.`,
         action:
-          'Ask in writing how much must be paid before unloading and what happens if the final charges exceed the estimate.',
-        citation:
-          'FMCSA household goods consumer-protection materials on non-binding estimates — educational framing only.',
+          'Ask the mover for the written delivery payment terms, including any impracticable-operations charges.',
+        citation: '49 CFR 375.405 — educational summary, not legal advice.',
+      })
+    );
+  } else if (
+    answers.estimateType === 'non_binding' &&
+    total != null &&
+    total > 0 &&
+    answers.moveScope === 'intrastate'
+  ) {
+    findings.push(
+      finding({
+        id: 'est-state-rules',
+        family: 'estimate_type',
+        severity: 'info',
+        status: 'present',
+        title: 'Same-state move: state tariff or rules apply',
+        explanation:
+          'This estimate is non-binding and the pickup and delivery are in the same state. The federal 110% rule in 49 CFR Part 375 applies to interstate moves. State tariff or rules apply instead. This check does not calculate a federal delivery cap for a same-state move.',
+        action: 'Ask which state tariff or rule sets what you must pay before unloading.',
+        citation: '49 CFR Part 375 applies to interstate household-goods moves — educational only.',
       })
     );
   }
+
+  const cubicFeet = parseMoney(answers.estimateCubicFeet);
+  if (total != null && total > 0 && cubicFeet != null && cubicFeet > 0) {
+    const perFoot = total / cubicFeet;
+    findings.push(
+      finding({
+        id: 'price-per-cuft',
+        family: 'estimate_type',
+        severity: 'info',
+        status: 'present',
+        title: `Price per cubic foot: ${formatUsd(perFoot)}`,
+        explanation: `${formatUsd(total)} divided by ${Math.round(cubicFeet).toLocaleString('en-US')} cubic feet is ${formatUsd(perFoot)} per cubic foot. This is arithmetic from the estimate. It is not a price score and not a market comparison.`,
+        action: 'Compare this rate only with another estimate that lists cubic feet for the same goods.',
+        citation: 'Figure read from the written estimate — educational only.',
+      })
+    );
+  }
+  findings.push(
+    finding({
+      id: 'price-scope',
+      family: 'estimate_type',
+      severity: 'info',
+      status: answers.extraFeesNoted === 'yes' ? 'needs_review' : 'present',
+      title: 'Included and excluded services',
+      explanation: scopeExplanation(answers),
+      action: 'Ask for a written list of services inside the total and services billed extra.',
+      citation: 'Services named on the written estimate — educational only.',
+    })
+  );
 
   // —— B. Company identity ——
   if (!usdot || usdot.length < 5) {
@@ -254,7 +327,50 @@ export function evaluateQuoteCheck(
     );
   }
 
-  if (answers.companyRole === 'broker') {
+  const directoryRole = options?.directoryRole ?? null;
+  const wordingPhrase = answers.brokerWordingPhrase?.trim() ?? '';
+  if (directoryRole === 'broker') {
+    findings.push(
+      finding({
+        id: 'id-fmcsa-broker',
+        family: 'identity',
+        severity: 'high',
+        status: 'needs_review',
+        title: 'FMCSA lists this company as a broker',
+        explanation:
+          "A broker books your move and hires a separate company to haul it. Before you pay, ask for the carrier's name, USDOT and MC, and whether that carrier agreed in writing to honor this estimate.",
+        action:
+          "Ask for the hauling carrier's name, USDOT and MC, and written confirmation that the carrier will honor this estimate.",
+        citation: 'FMCSA broker authority on the matched directory profile — educational only, not a verdict.',
+      })
+    );
+  } else if (directoryRole === 'both') {
+    findings.push(
+      finding({
+        id: 'id-fmcsa-both',
+        family: 'identity',
+        severity: 'review',
+        status: 'needs_review',
+        title: 'This company holds both carrier and broker authority',
+        explanation: 'Ask which one applies to your move and who will haul your goods.',
+        action: 'Ask whether this move is under the carrier authority or the broker authority, and who will haul the load.',
+        citation: 'FMCSA carrier and broker authority on the matched directory profile — educational only.',
+      })
+    );
+  } else if (directoryRole === 'carrier') {
+    findings.push(
+      finding({
+        id: 'id-fmcsa-carrier',
+        family: 'identity',
+        severity: 'info',
+        status: 'present',
+        title: 'FMCSA lists this company as a carrier',
+        explanation: 'Confirm in writing that it will haul your load with its own crew.',
+        action: 'Ask the company to confirm in writing that its own crew will haul this shipment.',
+        citation: 'FMCSA carrier authority on the matched directory profile — educational only.',
+      })
+    );
+  } else if (answers.companyRole === 'broker') {
     findings.push(
       finding({
         id: 'id-broker',
@@ -267,6 +383,19 @@ export function evaluateQuoteCheck(
         action:
           'Ask for the transporting carrier’s legal name and USDOT in writing before load day, and verify that carrier separately.',
         citation: 'FMCSA broker vs carrier roles — educational only.',
+      })
+    );
+  } else if (wordingPhrase) {
+    findings.push(
+      finding({
+        id: 'id-broker-wording',
+        family: 'identity',
+        severity: 'review',
+        status: 'needs_review',
+        title: 'Wording suggests a broker arranges this move',
+        explanation: `Phrases like "${wordingPhrase}" usually mean a broker will hand your move to another company. Ask who will haul your load, and get that carrier's USDOT before you pay.`,
+        action: "Ask who will haul your load, and get that carrier's name, USDOT, and MC before you pay.",
+        citation: 'Common broker wording on household-goods estimates — a question, not a verdict.',
       })
     );
   } else if (answers.companyRole === 'unclear') {
@@ -299,8 +428,42 @@ export function evaluateQuoteCheck(
     );
   }
 
+  const directoryRecord = options?.directoryRecord;
+  if (directoryRecord) {
+    findings.push(
+      finding({
+        id: 'id-fmcsa-record',
+        family: 'identity',
+        severity: directoryRecord.matched ? 'info' : 'review',
+        status: directoryRecord.matched ? 'present' : 'missing_unclear',
+        title: directoryRecord.matched
+          ? 'Public FMCSA record on file'
+          : 'No verified FMCSA match on file',
+        explanation: legitimateLead(answers, directoryRole, directoryRecord),
+        action: directoryRecord.matched
+          ? 'Open the FMCSA profile and confirm the legal name, authority, role, and complaint history match this estimate.'
+          : 'Ask for the USDOT or MC that will appear on the bill of lading, then match that exact number.',
+        citation: 'Public FMCSA record — identity, authority, role, and complaints only.',
+      })
+    );
+  }
+
   // —— C. Survey ——
-  if (answers.surveyBasis === 'phone_only') {
+  if (answers.surveyWaived === 'yes') {
+    findings.push(
+      finding({
+        id: 'survey-waived',
+        family: 'survey',
+        severity: 'review',
+        status: 'needs_review',
+        title: 'Physical in-home survey was waived',
+        explanation:
+          'The estimate says the shipper waives the physical in-home survey. The price is based on a description instead of a walkthrough, so the total can change when the crew sees the goods.',
+        action: 'Ask for a survey before you pay, or for a written item list the price is locked to.',
+        citation: 'Estimate survey practices — educational only.',
+      })
+    );
+  } else if (answers.surveyBasis === 'phone_only') {
     findings.push(
       finding({
         id: 'survey-phone',
@@ -347,7 +510,21 @@ export function evaluateQuoteCheck(
   }
 
   // —— D. Inventory ——
-  if (answers.inventoryDetail === 'little_or_none') {
+  if (answers.itemizedInventoryMissing === 'yes') {
+    findings.push(
+      finding({
+        id: 'inv-not-attached',
+        family: 'inventory',
+        severity: 'review',
+        status: 'missing_unclear',
+        title: 'No itemized inventory is attached',
+        explanation:
+          'The estimate says an itemized inventory is not attached. Without that list, added items or a different volume on load day can raise the price.',
+        action: 'Ask for the itemized inventory before you book, and keep a copy of your own list.',
+        citation: 'Household goods inventory practices — educational only.',
+      })
+    );
+  } else if (answers.inventoryDetail === 'little_or_none') {
     findings.push(
       finding({
         id: 'inv-thin',
@@ -407,8 +584,8 @@ export function evaluateQuoteCheck(
   if (deposit != null && total != null && total > 0) {
     const ratio = deposit / total;
     const pct = Math.round(ratio * 100);
-    const amountLabel = `$${deposit.toLocaleString('en-US')}`;
-    const totalLabel = `$${total.toLocaleString('en-US')}`;
+    const amountLabel = formatUsd(deposit);
+    const totalLabel = formatUsd(total);
     if (ratio > 0.3) {
       findings.push(
         finding({
@@ -474,6 +651,22 @@ export function evaluateQuoteCheck(
           'Prefer traceable payment methods stated in the written estimate, and avoid paying large sums before services are performed when you can negotiate safer terms.',
         citation:
           'FMCSA / consumer-protection style warnings on payment methods — educational only.',
+      })
+    );
+  }
+
+  const nonRefundableDays = Number(String(answers.depositNonRefundableWithinDays).replace(/\D/g, ''));
+  if (Number.isFinite(nonRefundableDays) && nonRefundableDays > 0) {
+    findings.push(
+      finding({
+        id: 'dep-nonrefundable-window',
+        family: 'deposit',
+        severity: 'review',
+        status: 'needs_review',
+        title: `Deposit is non-refundable within ${nonRefundableDays} days of the move date`,
+        explanation: `The estimate says the deposit is non-refundable within ${nonRefundableDays} days of the move date. Cancel inside that window and the written terms keep the deposit.`,
+        action: 'Get the refund and cancellation window in the agreement before you pay.',
+        citation: 'Written deposit terms on the estimate — educational only.',
       })
     );
   }
@@ -664,6 +857,14 @@ export function evaluateQuoteCheck(
 
   const questions = buildQuestions(answers, findings, usdot, inventoryComparison.status);
   const verifyDotHref = usdot.length >= 5 ? `/verify-dot?q=${encodeURIComponent(usdot)}` : null;
+  const sections = buildSections(
+    answers,
+    findings,
+    questions,
+    exposureNote,
+    directoryRole,
+    options?.directoryRecord ?? null
+  );
 
   return {
     summaryHeadline,
@@ -677,6 +878,7 @@ export function evaluateQuoteCheck(
     inventoryComparison,
     questions,
     verifyDotHref,
+    sections,
   };
 }
 
@@ -690,8 +892,12 @@ function buildQuestions(
   const ids = new Set(findings.map((f) => f.id));
 
   if (
+    inventoryStatus === 'below' ||
+    inventoryStatus === 'above' ||
     inventoryStatus === 'material_mismatch' ||
     inventoryStatus === 'moderate_mismatch' ||
+    ids.has('inventory_below') ||
+    ids.has('inventory_above') ||
     ids.has('inventory_material_mismatch') ||
     ids.has('inventory_moderate_mismatch')
   ) {
@@ -717,16 +923,39 @@ function buildQuestions(
         : 'What is the USDOT (and MC, if any) of the company that will transport my household goods?'
     );
   }
-  if (ids.has('id-broker') || ids.has('id-role-unclear')) {
+  if (
+    ids.has('id-fmcsa-broker') ||
+    ids.has('id-fmcsa-both') ||
+    ids.has('id-broker') ||
+    ids.has('id-broker-wording')
+  ) {
+    qs.unshift(
+      'What is the name, USDOT and MC of the carrier that will haul my goods, and when will I know?',
+      'Has that carrier agreed in writing to honor this estimate?'
+    );
+  } else if (ids.has('id-role-unclear')) {
     qs.push(
       'Are you the motor carrier or a broker? If a broker, what is the name and USDOT of the transporting carrier?'
     );
   }
-  if (ids.has('survey-phone') || ids.has('survey-unsure')) {
+  if (ids.has('survey-waived')) {
+    qs.push(
+      'The estimate waives the physical in-home survey. Can we schedule a survey before I pay, or will you lock the price to a written item list?'
+    );
+  } else if (ids.has('survey-phone') || ids.has('survey-unsure')) {
     qs.push('Can we complete a virtual or in-home survey so the inventory matches what I am shipping?');
   }
-  if (ids.has('inv-thin') || ids.has('inv-volume') || ids.has('inv-unsure')) {
+  if (ids.has('inv-not-attached')) {
+    qs.push(
+      'No itemized inventory is attached. Please send that list before I book, and tell me how the price changes if items are added on load day.'
+    );
+  } else if (ids.has('inv-thin') || ids.has('inv-volume') || ids.has('inv-unsure')) {
     qs.push('Please provide an itemized inventory attachment that supports this estimate total.');
+  }
+  if (ids.has('dep-nonrefundable-window')) {
+    qs.push(
+      `The deposit is non-refundable within ${answers.depositNonRefundableWithinDays || 'the stated'} days of the move date. What is refundable before that window, in writing?`
+    );
   }
   if (ids.has('dep-large-pct') || ids.has('dep-elevated-pct') || ids.has('dep-large-abs') || ids.has('pay-pressure')) {
     qs.push(
@@ -752,5 +981,170 @@ function buildQuestions(
     qs.push('Which accessorials (stairs, long carry, packing, storage) are included vs extra?');
   }
 
-  return qs.slice(0, 8);
+  return qs.slice(0, 10);
+}
+
+function scopeExplanation(answers: QuoteCheckAnswers): string {
+  const packing =
+    answers.packingIncluded === 'yes'
+      ? 'Packing is included.'
+      : answers.packingIncluded === 'no'
+        ? 'Packing is not included.'
+        : 'Packing is not stated as included or excluded.';
+  const shuttle =
+    answers.shuttleMentioned === 'yes'
+      ? 'Shuttle is mentioned.'
+      : 'Shuttle is not mentioned.';
+  const storage =
+    answers.storageMentioned === 'yes'
+      ? 'Storage is mentioned.'
+      : 'Storage is not mentioned.';
+  const extra =
+    answers.extraFeesNoted === 'yes'
+      ? 'The estimate names extra fees such as stairs, long carry, shuttle, or packing materials.'
+      : 'No separate extra-fee sentence was read.';
+  return `${packing} ${shuttle} ${storage} ${extra} This list is what the estimate states. It is not a price score.`;
+}
+
+function legitimateLead(
+  _answers: QuoteCheckAnswers,
+  role: QuoteCheckDirectoryRole | null,
+  record: QuoteCheckDirectoryRecord
+): string {
+  const parts = [
+    'Legitimacy is not decided in this report. These lines are the public FMCSA facts on file.',
+  ];
+  if (!record.matched) {
+    parts.push('No verified FMCSA match on file.');
+    parts.push(
+      'Identity, active or inactive authority, carrier or broker role, and complaint history are not available from a directory record.'
+    );
+    return parts.join(' ');
+  }
+  if (record.name) parts.push(`Matched record: ${record.name}.`);
+  if (role === 'broker') parts.push('FMCSA lists this company as a broker.');
+  else if (role === 'carrier') parts.push('FMCSA lists this company as a carrier.');
+  else if (role === 'both') parts.push('FMCSA lists this company as both a carrier and a broker.');
+  else parts.push('The matched record does not state a carrier or broker role.');
+  if (record.authorityStatus) parts.push(`Authority: ${record.authorityStatus}.`);
+  else parts.push('Authority status was not on the matched record.');
+  if (typeof record.complaintsLast12m === 'number') {
+    parts.push(`Public complaint count, last 12 months: ${record.complaintsLast12m}.`);
+  } else {
+    parts.push('A 12-month complaint count was not on the matched record.');
+  }
+  if (typeof record.complaintsLast36m === 'number') {
+    parts.push(`Public complaint count, last 36 months: ${record.complaintsLast36m}.`);
+  }
+  return parts.join(' ');
+}
+
+function buildSections(
+  answers: QuoteCheckAnswers,
+  findings: QuoteCheckFinding[],
+  questions: string[],
+  exposureNote: QuoteCheckReport['exposureNote'],
+  role: QuoteCheckDirectoryRole | null,
+  record: QuoteCheckDirectoryRecord | null
+): QuoteCheckSection[] {
+  const total = parseMoney(answers.estimatedTotal);
+  const cubicFeet = parseMoney(answers.estimateCubicFeet);
+  const deposit = parseMoney(answers.depositAmount);
+  const byId = new Map(CONSUMER_QUESTIONS.map((item) => [item.id, item.question]));
+
+  const priceBits: string[] = [];
+  if (total != null && total > 0 && cubicFeet != null && cubicFeet > 0) {
+    priceBits.push(
+      `Price per cubic foot is ${formatUsd(total / cubicFeet)} (${formatUsd(total)} ÷ ${Math.round(cubicFeet).toLocaleString('en-US')} cu ft).`
+    );
+  } else {
+    priceBits.push('Price per cubic foot needs both a written total and a cubic-foot figure. Neither number is guessed.');
+  }
+  priceBits.push(scopeExplanation(answers));
+  if (exposureNote) {
+    priceBits.push(
+      `Most due at delivery under the federal interstate rule is ${formatUsd(exposureNote.educationalMaxAtDelivery)}.`
+    );
+  } else if (answers.moveScope === 'intrastate' && answers.estimateType === 'non_binding') {
+    priceBits.push(
+      'This is a same-state move. The federal 110% rule does not apply. State tariff or rules apply instead.'
+    );
+  } else if (answers.estimateType === 'non_binding') {
+    priceBits.push(
+      'A federal 110% delivery figure is shown only for an interstate non-binding estimate. This move was not identified as interstate.'
+    );
+  } else if (total != null && total > 0) {
+    priceBits.push(`The written total is ${formatUsd(total)}.`);
+  }
+  priceBits.push('This is estimate math only.');
+
+  const depositPct =
+    deposit != null && total != null && total > 0 ? Math.round((deposit / total) * 100) : null;
+  const agreeingBits = [
+    deposit != null
+      ? `Deposit: ${formatUsd(deposit)}${depositPct != null ? ` (${depositPct}% of the written total)` : ''}.`
+      : 'A deposit amount was not read from the estimate.',
+  ];
+  if (answers.depositNonRefundableWithinDays.trim()) {
+    agreeingBits.push(
+      `The deposit is non-refundable within ${answers.depositNonRefundableWithinDays} days of the move date.`
+    );
+  } else {
+    agreeingBits.push('A cancellation or refund window was not read from the estimate.');
+  }
+  agreeingBits.push(
+    answers.valuation === 'released'
+      ? 'Valuation on the estimate is released value.'
+      : answers.valuation === 'full_value'
+        ? 'Valuation on the estimate is full value protection.'
+        : 'Valuation is not stated.'
+  );
+  agreeingBits.push(
+    answers.serviceWindowPhrase.trim()
+      ? `Delivery window: ${answers.serviceWindowPhrase.trim()}.`
+      : 'A delivery window was not read from the estimate.'
+  );
+  if (answers.extraFeesNoted === 'yes') {
+    agreeingBits.push('Extra fees are named on the estimate.');
+  }
+
+  const increaseBits: string[] = [];
+  if (answers.estimateType === 'non_binding') {
+    increaseBits.push('The estimate is non-binding, so the final charges can differ from the written total.');
+  } else if (answers.estimateType === 'binding' || answers.estimateType === 'binding_nte') {
+    increaseBits.push('Read the written exceptions. A binding or not-to-exceed price can still change when services outside the agreement are added.');
+  } else {
+    increaseBits.push('The estimate type is not stated, so it is unclear what can change the price.');
+  }
+  if (answers.surveyWaived === 'yes') {
+    increaseBits.push('The physical in-home survey was waived.');
+  }
+  if (answers.itemizedInventoryMissing === 'yes' || answers.inventoryDetail === 'little_or_none') {
+    increaseBits.push('An itemized inventory is missing, so weight or volume can change on load day.');
+  }
+  if (answers.extraFeesNoted === 'yes' || answers.shuttleMentioned === 'yes' || answers.packingIncluded === 'no') {
+    increaseBits.push('Excluded services can be billed in addition to the total.');
+  }
+  if (increaseBits.length === 1) {
+    increaseBits.push('A change in weight or volume, or a service that is not in the total, can raise what you pay.');
+  }
+
+  const leads: Record<QuoteCheckSection['id'], string> = {
+    legitimate: record
+      ? legitimateLead(answers, role, record)
+      : 'Legitimacy is not decided in this report. Identity, active or inactive authority, carrier or broker role, and complaint history come from a public FMCSA record after an exact USDOT or MC match.',
+    price: priceBits.join(' '),
+    agreeing: agreeingBits.join(' '),
+    increase: increaseBits.join(' '),
+    next:
+      questions.length > 0
+        ? `Before you book, ask these questions and finish these steps. ${questions.length} item${questions.length === 1 ? '' : 's'} are on the checklist.`
+        : 'Before you book, confirm the USDOT, the refund window, and the inventory the price is based on.',
+  };
+
+  return CONSUMER_QUESTIONS.map((item) => ({
+    id: item.id,
+    question: byId.get(item.id) ?? item.question,
+    lead: leads[item.id],
+  }));
 }

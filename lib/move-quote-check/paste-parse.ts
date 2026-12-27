@@ -6,11 +6,13 @@
 import type {
   CompanyRole,
   EstimateType,
+  MoveScope,
   PaymentMethod,
   QuoteCheckAnswers,
   ValuationType,
   YesNoUnsure,
 } from '@/lib/move-quote-check/types';
+import { detectBrokerLanguage } from '@/lib/move-quote-check/broker-language';
 
 export type PasteSuggestion = {
   field: keyof QuoteCheckAnswers;
@@ -24,6 +26,93 @@ export type PasteParseResult = {
   /** Short list of what was noticed (for UI) */
   notices: string[];
 };
+
+const STATE_CODE =
+  'AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC';
+
+const STATE_NAMES: [string, string][] = [
+  ['new hampshire', 'NH'],
+  ['new jersey', 'NJ'],
+  ['new mexico', 'NM'],
+  ['new york', 'NY'],
+  ['north carolina', 'NC'],
+  ['north dakota', 'ND'],
+  ['rhode island', 'RI'],
+  ['south carolina', 'SC'],
+  ['south dakota', 'SD'],
+  ['west virginia', 'WV'],
+  ['district of columbia', 'DC'],
+  ['alabama', 'AL'],
+  ['alaska', 'AK'],
+  ['arizona', 'AZ'],
+  ['arkansas', 'AR'],
+  ['california', 'CA'],
+  ['colorado', 'CO'],
+  ['connecticut', 'CT'],
+  ['delaware', 'DE'],
+  ['florida', 'FL'],
+  ['georgia', 'GA'],
+  ['hawaii', 'HI'],
+  ['idaho', 'ID'],
+  ['illinois', 'IL'],
+  ['indiana', 'IN'],
+  ['iowa', 'IA'],
+  ['kansas', 'KS'],
+  ['kentucky', 'KY'],
+  ['louisiana', 'LA'],
+  ['maine', 'ME'],
+  ['maryland', 'MD'],
+  ['massachusetts', 'MA'],
+  ['michigan', 'MI'],
+  ['minnesota', 'MN'],
+  ['mississippi', 'MS'],
+  ['missouri', 'MO'],
+  ['montana', 'MT'],
+  ['nebraska', 'NE'],
+  ['nevada', 'NV'],
+  ['ohio', 'OH'],
+  ['oklahoma', 'OK'],
+  ['oregon', 'OR'],
+  ['pennsylvania', 'PA'],
+  ['tennessee', 'TN'],
+  ['texas', 'TX'],
+  ['utah', 'UT'],
+  ['vermont', 'VT'],
+  ['virginia', 'VA'],
+  ['washington', 'WA'],
+  ['wisconsin', 'WI'],
+  ['wyoming', 'WY'],
+];
+
+function stateInSegment(segment: string): string | null {
+  const comma = segment.match(new RegExp(`,\\s*(${STATE_CODE})\\b`, 'i'));
+  if (comma?.[1]) return comma[1].toUpperCase();
+  const lower = segment.toLowerCase();
+  for (const [name, code] of STATE_NAMES) {
+    if (lower.includes(name)) return code;
+  }
+  return null;
+}
+
+function labeledSegment(text: string, label: string): string | null {
+  const match = text.match(new RegExp(`${label}\\s*[:\\-]\\s*([^.]{0,120})`, 'i'));
+  return match?.[1] ?? null;
+}
+
+/** Interstate when labeled origin and destination states differ. */
+export function parseMoveScope(raw: string): MoveScope {
+  const text = raw.replace(/\r\n/g, '\n');
+  const origin = labeledSegment(text, '(?:pickup|origin|loading)');
+  const destination = labeledSegment(text, '(?:delivery|destination|unloading)');
+  const originState = origin ? stateInSegment(origin) : null;
+  const destinationState = destination ? stateInSegment(destination) : null;
+  if (originState && destinationState) {
+    return originState === destinationState ? 'intrastate' : 'interstate';
+  }
+  if (/\bintrastate\b/i.test(text) && !/\binterstate\b/i.test(text)) return 'intrastate';
+  if (/\binterstate\b/i.test(text)) return 'interstate';
+  return 'unknown';
+}
 
 function moneyCandidates(text: string): number[] {
   const out: number[] = [];
@@ -104,20 +193,26 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     notices.push(`MC-${mcMatch[1]}`);
   }
 
-  // Broker language — carriers that haul stay on the carrier branch below.
-  if (
-    /\bbroker\b|\bnetwork\s+of\s+carriers\b|\bwe\s+(?:will\s+|'ll\s+)?arrange\b|\barrange(?:s|d)?\s+(?:for\s+)?(?:transportation|shipment|your\s+move|the\s+move|a\s+carrier|carriers)\b/i.test(
-      text
-    )
-  ) {
+  // Broker language. The word "broker" is explicit. Suggestive phrases are not a verdict.
+  // Negations ("we are not a broker", "our own crews") do not set a broker signal.
+  const brokerHit = detectBrokerLanguage(text);
+  if (brokerHit.kind === 'explicit') {
     suggestions.push({
       field: 'companyRole',
       value: 'broker' satisfies CompanyRole,
-      note: 'Broker / arrange-transport language found',
+      note: 'Estimate describes the company as a broker',
+      confidence: 'high',
+    });
+    notices.push('Broker self-description');
+  } else if (brokerHit.kind === 'wording') {
+    suggestions.push({
+      field: 'brokerWordingPhrase',
+      value: brokerHit.phrase,
+      note: `Wording suggests a broker: “${brokerHit.phrase}”`,
       confidence: 'medium',
     });
-    notices.push('Possible broker language');
-  } else if (/\bmotor\s+carrier\b|\bhousehold\s+goods\s+carrier\b/i.test(text)) {
+    notices.push('Wording suggests a broker arranges this move');
+  } else if (/\bmotor\s+carrier\b|\bhousehold\s+goods\s+carrier\b|\bour own crews\b/i.test(text)) {
     suggestions.push({
       field: 'companyRole',
       value: 'carrier' satisfies CompanyRole,
@@ -354,6 +449,88 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     notices.push(`Possible deposit $${depositAmount.toLocaleString('en-US')}`);
   }
 
+  const moveScope = parseMoveScope(text);
+  if (moveScope !== 'unknown') {
+    suggestions.push({
+      field: 'moveScope',
+      value: moveScope,
+      note:
+        moveScope === 'interstate'
+          ? 'Origin and destination are in different states'
+          : 'Origin and destination are in the same state',
+      confidence: 'high',
+    });
+  }
+
+  if (/\bwaiv(?:e|es|ed|ing)\b[^.]{0,80}\bsurvey\b/i.test(text)) {
+    suggestions.push({
+      field: 'surveyWaived',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'Shipper waives a physical survey',
+      confidence: 'high',
+    });
+    notices.push('Physical survey waiver');
+  }
+
+  if (
+    /\bno itemized inventory\b/i.test(text) ||
+    /\bitemized inventory is not attached\b/i.test(text) ||
+    /\bwithout an itemized inventory\b/i.test(text)
+  ) {
+    suggestions.push({
+      field: 'itemizedInventoryMissing',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'No itemized inventory is attached',
+      confidence: 'high',
+    });
+    suggestions.push({
+      field: 'inventoryDetail',
+      value: 'little_or_none',
+      note: 'No itemized inventory is attached',
+      confidence: 'high',
+    });
+    notices.push('Itemized inventory is not attached');
+  }
+
+  const nonRefundable = text.match(
+    /\bnon-?refundable\b[^.]{0,80}?(\d{1,3})\s+days\b/i
+  );
+  if (nonRefundable?.[1]) {
+    suggestions.push({
+      field: 'depositNonRefundableWithinDays',
+      value: String(Number(nonRefundable[1])),
+      note: `Deposit is non-refundable within ${nonRefundable[1]} days of the move date`,
+      confidence: 'high',
+    });
+    notices.push(`Non-refundable within ${nonRefundable[1]} days`);
+  }
+
+  const serviceWindow = text.match(
+    /(?:delivery|pickup)\s+(?:window|spread)\s*[:\-]?\s*[^.\n]{0,48}/i
+  );
+  if (serviceWindow) {
+    suggestions.push({
+      field: 'serviceWindowPhrase',
+      value: serviceWindow[0].replace(/\s+/g, ' ').trim(),
+      note: 'Pickup or delivery window found',
+      confidence: 'medium',
+    });
+  }
+
+  if (
+    /\b(?:long carry|stairs|shuttle|packing materials)\b[^.]{0,60}\b(?:extra|may apply|billed)\b/i.test(
+      text
+    ) ||
+    /\b(?:extra|additional)\s+(?:charges|fees)\b/i.test(text)
+  ) {
+    suggestions.push({
+      field: 'extraFeesNoted',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'Extra fees are named on the estimate',
+      confidence: 'medium',
+    });
+  }
+
   // Company name — first line-ish with Moving/Movers/Van
   const companyLine = text.match(
     /(?:^|\n)\s*([A-Z][A-Za-z0-9&.'\-\s]{2,60}(?:Moving|Movers|Van\s+Lines|Relocation|Transport)[A-Za-z0-9&.'\-\s]{0,40})/
@@ -410,7 +587,8 @@ export function applyPasteSuggestions(
     const isDefaultEnum =
       current === 'not_sure' ||
       current === 'unclear' ||
-      current === 'none';
+      current === 'none' ||
+      current === 'unknown';
     if (!force && !isEmptyString && !isDefaultEnum) continue;
 
     Object.assign(next, { [s.field]: s.value });
