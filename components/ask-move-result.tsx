@@ -1,5 +1,6 @@
 import { AskMoveResultCard } from './ask-move-result-card';
 import { MoveJourneyResearch } from './move-journey-research';
+import { CarrierCheckForm } from './resources/carrier-check-form';
 import Link from 'next/link';
 import { ASK_DEFINITIONS, MOVE_ASK_PAGE_SIZE } from '@/lib/move-ask/contract';
 import type { MoveAskResult } from '@/lib/move-ask/execute';
@@ -158,12 +159,7 @@ export function AskMoveResultView({ result, locality }: { result: MoveAskResult;
             source.
           </p>
           {q.nameQuery ? (
-            <form action="/verify-dot" method="get" className="mt-4 flex flex-col gap-2 sm:flex-row">
-              <label htmlFor="ask-name-check" className="sr-only">USDOT, MC, or company name</label>
-              <input id="ask-name-check" name="q" defaultValue={q.nameQuery} placeholder="USDOT, MC, or company name" className="min-h-11 min-w-0 flex-1 rounded-xl border border-[#E2E8F0] px-3 text-sm" />
-              <input type="hidden" name="mode" value="name" />
-              <button type="submit" className="inline-flex min-h-11 items-center justify-center rounded-xl bg-[#0A2540] px-4 text-sm font-semibold text-white">Check on Verify DOT</button>
-            </form>
+            <CarrierCheckForm id="ask-name-check" defaultValue={q.nameQuery} variant="inline" />
           ) : null}
           {q.nameQuery ? (
             <p className="mt-3 text-sm">

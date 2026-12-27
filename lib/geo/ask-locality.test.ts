@@ -36,6 +36,17 @@ test('single-state cities resolve and ambiguous names stay chips', () => {
   assert.equal(place('movers in west palm beach').hit.label, 'West Palm Beach, FL');
   assert.equal(place('kissimmee movers').hit.label, 'Kissimmee, FL');
   assert.equal(place('st. petersburg movers').hit.label, 'St. Petersburg, FL');
+  assert.equal(place('movers in saint petersburg').hit.label, 'St. Petersburg, FL');
+  assert.equal(place('movers in st petersburg').hit.label, 'St. Petersburg, FL');
+  assert.equal(place('movers in st. louis').hit.city, 'St. Louis');
+  assert.equal(place('movers in saint louis').hit.label, place('movers in st. louis').hit.label);
+  assert.equal(place('st. augustine movers').hit.label, 'St. Augustine, FL');
+  assert.equal(place('saint augustine movers').hit.label, 'St. Augustine, FL');
+  assert.equal(place('movers in port st. lucie').hit.label, 'Port St. Lucie, FL');
+  assert.equal(place('movers in port saint lucie').hit.label, 'Port St. Lucie, FL');
+  assert.equal(place('movers in fort lauderdale').hit.label, 'Fort Lauderdale, FL');
+  assert.equal(place('movers in ft lauderdale').hit.label, 'Fort Lauderdale, FL');
+  assert.equal(place('movers in ft. lauderdale').hit.label, 'Fort Lauderdale, FL');
   assert.equal(place('movers in boise').hit.label, 'Boise, ID');
   assert.match(place('movers in boise').countyHref, /\/local-movers\/idaho\/ada$/);
 
