@@ -1,5 +1,8 @@
 export declare const SAFER_HHG_AUDIT_KEY: '_safer_hhg_audit';
+export declare const FMCSA_COMPLAINT_EVIDENCE_KEY: '_fmcsaComplaintEvidence';
+export declare const PRESERVED_FMCSA_RAW_KEY_POLICY: Readonly<Record<string, 'carried' | 'writer_wins'>>;
 export declare const PRESERVED_FMCSA_RAW_KEYS: readonly string[];
+export declare function withoutPreservedFmcsaRawKeys<T>(raw: T): T;
 export declare const FMCSA_RAW_WRITE_MAX_ATTEMPTS: number;
 export declare const FMCSA_RAW_GUARD_COLUMNS: string;
 

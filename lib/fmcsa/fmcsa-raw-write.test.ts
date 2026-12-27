@@ -2,10 +2,12 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   carryForwardPreservedFmcsaRaw,
+  FMCSA_COMPLAINT_EVIDENCE_KEY,
   FMCSA_RAW_WRITE_MAX_ATTEMPTS,
   guardedCompanyFmcsaUpdate,
   guardedSqlFmcsaRawUpdate,
   SAFER_HHG_AUDIT_KEY,
+  withoutPreservedFmcsaRawKeys,
 } from '@/lib/fmcsa/fmcsa-raw-write.mjs';
 import { saferHhgAuditFromRaw } from '@/lib/fmcsa/household-goods-cargo';
 import { refreshSingleCompanyFmcsa } from '@/lib/fmcsa/refresh/single-company';
@@ -206,6 +208,37 @@ test('carry-forward: kept only when both values are objects and the USDOT is unc
   assert.deepEqual(carryForwardPreservedFmcsaRaw({ [SAFER_HHG_AUDIT_KEY]: audit('7777') }, next, same), next);
   // No USDOT on either side: cannot verify, dropped.
   assert.deepEqual(carryForwardPreservedFmcsaRaw(prev, next, { previousUsdot: null, nextUsdot: null }), next);
+});
+
+test('carry-forward: PR #290 complaint evidence — the writer\'s value wins, the stored one fills a gap', () => {
+  const audit = { category: 'authorized_hhg_mover', usdot: '6045' };
+  const oldEvidence = { status: 'verified', count: 4, source: 'fmcsa_complaints_api', retrievedAt: '2026-12-26' };
+  const newEvidence = { status: 'unavailable', source: 'fmcsa_complaints_api', retrievedAt: '2026-12-27' };
+  const stored = { legalName: 'OLD', [SAFER_HHG_AUDIT_KEY]: audit, [FMCSA_COMPLAINT_EVIDENCE_KEY]: oldEvidence };
+  const same = { previousUsdot: '6045', nextUsdot: '006045' };
+
+  const withNew = carryForwardPreservedFmcsaRaw(stored, { legalName: 'NEW', [FMCSA_COMPLAINT_EVIDENCE_KEY]: newEvidence }, same);
+  assert.deepEqual(withNew, { legalName: 'NEW', [FMCSA_COMPLAINT_EVIDENCE_KEY]: newEvidence, [SAFER_HHG_AUDIT_KEY]: audit });
+
+  const withoutNew = carryForwardPreservedFmcsaRaw(stored, { legalName: 'NEW' }, same);
+  assert.deepEqual(withoutNew, { legalName: 'NEW', [SAFER_HHG_AUDIT_KEY]: audit, [FMCSA_COMPLAINT_EVIDENCE_KEY]: oldEvidence });
+
+  // A writer cannot set the audit, even by copying a stored object.
+  const forged = carryForwardPreservedFmcsaRaw(stored, { [SAFER_HHG_AUDIT_KEY]: { category: 'x' } }, same) as Record<string, unknown>;
+  assert.deepEqual(forged[SAFER_HHG_AUDIT_KEY], audit);
+
+  // USDOT changed: neither stored value is carried; the writer's own evidence stays.
+  const moved = { previousUsdot: '6045', nextUsdot: '17632' };
+  assert.deepEqual(carryForwardPreservedFmcsaRaw(stored, { legalName: 'NEW' }, moved), { legalName: 'NEW' });
+  assert.deepEqual(
+    carryForwardPreservedFmcsaRaw(stored, { legalName: 'NEW', [FMCSA_COMPLAINT_EVIDENCE_KEY]: newEvidence }, moved),
+    { legalName: 'NEW', [FMCSA_COMPLAINT_EVIDENCE_KEY]: newEvidence }
+  );
+
+  // Builders that merge a stored object start from a copy without the metadata keys.
+  assert.deepEqual(withoutPreservedFmcsaRawKeys(stored), { legalName: 'OLD' });
+  assert.deepEqual(withoutPreservedFmcsaRawKeys(['_safer_hhg_audit']), ['_safer_hhg_audit']);
+  assert.equal(withoutPreservedFmcsaRawKeys(null), null);
 });
 
 test('reader: an audit is never used for a different USDOT', () => {
