@@ -32,6 +32,7 @@ import {
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
 import {
+  COMPARE_DRAFT_CLEARED_EVENT,
   compareTwoEstimates,
   loadCompareDraft,
   loadCompareHandoffA,
@@ -138,6 +139,24 @@ export function CompareTwoEstimatesClient() {
     if (!hydrated) return;
     saveCompareDraft({ phase, answersA, answersB });
   }, [hydrated, phase, answersA, answersB]);
+
+  useEffect(() => {
+    const clearDisplayedComparison = () => {
+      setPhase('a');
+      setAnswersA({ ...DEFAULT_ANSWERS });
+      setAnswersB({ ...DEFAULT_ANSWERS });
+      setPasteA('');
+      setPasteB('');
+      setReport(null);
+      setMatchA(null);
+      setMatchB(null);
+      setSaveMsg(null);
+      directoryRoleARef.current = null;
+      directoryRoleBRef.current = null;
+    };
+    window.addEventListener(COMPARE_DRAFT_CLEARED_EVENT, clearDisplayedComparison);
+    return () => window.removeEventListener(COMPARE_DRAFT_CLEARED_EVENT, clearDisplayedComparison);
+  }, []);
 
   const patchA = useCallback((p: Partial<QuoteCheckAnswers>) => {
     setAnswersA((a) => ({ ...a, ...p }));

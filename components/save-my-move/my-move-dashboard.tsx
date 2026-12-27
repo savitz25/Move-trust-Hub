@@ -29,7 +29,7 @@ import {
   deleteAccountAction,
 } from '@/actions/account';
 import { createBrowserSupabaseClient } from '@/lib/supabase/client';
-import { handleMoveAuthIdentity } from '@/lib/my-move-plan/account-tab';
+import { clearQuoteCheckOnAccountExit, handleMoveAuthIdentity } from '@/lib/my-move-plan/account-tab';
 import { MOVE_VIEWER_EVENT } from '@/lib/my-move-plan/storage';
 import { DASHBOARD_DEMO_USER_ID, dashboardDataChoice } from '@/lib/save-my-move/dashboard-viewer';
 import type { InventoryItem } from '@/store/calculator-store';
@@ -140,6 +140,7 @@ export function MyMoveDashboard({
 
   const handleSignOut = async () => {
     // Always leave a clean page — never leave the user on a crashed client tree.
+    clearQuoteCheckOnAccountExit();
     handleMoveAuthIdentity(null);
     try {
       setSettingsOpen(false);
@@ -536,6 +537,7 @@ export function MyMoveDashboard({
         // A non-uuid id is not a device partition. The account delete already finished.
       }
       toast.success('Account deleted');
+      clearQuoteCheckOnAccountExit();
       handleMoveAuthIdentity(null);
       window.location.href = '/';
     } catch {

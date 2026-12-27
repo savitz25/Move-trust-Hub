@@ -1,9 +1,11 @@
 /**
- * Compact quote-check summary in device storage (guest-friendly).
+ * Compact quote-check summary returned to the plan save, plus this tab's draft.
+ * The old unlabelled localStorage copy is no longer written.
  * Does not store raw pasted estimate text.
  */
 
 import type { QuoteCheckAnswers } from '@/lib/move-quote-check/types';
+import { QUOTE_CHECK_COMPARE_SUMMARIES_KEY } from '@/lib/move-quote-check/compare-save';
 
 export type QuoteCheckSavedSummary = {
   id: string;
@@ -22,8 +24,8 @@ export type QuoteCheckSavedSummary = {
 };
 
 const KEY = 'mth-quote-check-summaries-v1';
-const DRAFT_KEY = 'mth-quote-check-draft-v1';
-const MAX = 12;
+export const QUOTE_CHECK_DRAFT_KEY = 'mth-quote-check-draft-v1';
+export const QUOTE_CHECK_DRAFT_CLEARED_EVENT = 'mth-quote-check-draft-cleared';
 
 function read(): QuoteCheckSavedSummary[] {
   if (typeof window === 'undefined') return [];
@@ -41,10 +43,12 @@ function read(): QuoteCheckSavedSummary[] {
   }
 }
 
-function write(rows: QuoteCheckSavedSummary[]) {
-  if (typeof window === 'undefined') return;
+/** These copies have no account label. Nothing reads them. Drop leftovers and do not write new ones. */
+export function removeUnusedQuoteCheckCopies(): void {
+  if (typeof localStorage === 'undefined') return;
   try {
-    localStorage.setItem(KEY, JSON.stringify(rows.slice(0, MAX)));
+    localStorage.removeItem(KEY);
+    localStorage.removeItem(QUOTE_CHECK_COMPARE_SUMMARIES_KEY);
   } catch {
     /* private mode */
   }
@@ -65,8 +69,7 @@ export function saveQuoteCheckSummary(
     savedAt: new Date().toISOString(),
     toolPath: input.toolPath ?? '/tools/move-quote-check',
   };
-  const next = [row, ...read().filter((r) => r.id !== row.id)];
-  write(next);
+  removeUnusedQuoteCheckCopies();
   return row;
 }
 
@@ -88,7 +91,7 @@ export type QuoteCheckDraft = {
 export function saveQuoteCheckDraft(draft: QuoteCheckDraft): void {
   if (typeof window === 'undefined') return;
   try {
-    sessionStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+    sessionStorage.setItem(QUOTE_CHECK_DRAFT_KEY, JSON.stringify(draft));
   } catch {
     /* ignore */
   }
@@ -97,12 +100,30 @@ export function saveQuoteCheckDraft(draft: QuoteCheckDraft): void {
 export function loadQuoteCheckDraft(): QuoteCheckDraft | null {
   if (typeof window === 'undefined') return null;
   try {
-    const raw = sessionStorage.getItem(DRAFT_KEY);
+    const raw = sessionStorage.getItem(QUOTE_CHECK_DRAFT_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as Partial<QuoteCheckDraft>;
     if (!parsed?.answers || typeof parsed.step !== 'string') return null;
     return { step: parsed.step, answers: parsed.answers };
   } catch {
     return null;
+  }
+}
+
+/** Sign-out and account switch. The open Quote Check screen listens and clears itself. */
+export function clearQuoteCheckDraft(): void {
+  if (typeof sessionStorage !== 'undefined') {
+    try {
+      sessionStorage.removeItem(QUOTE_CHECK_DRAFT_KEY);
+    } catch {
+      /* ignore */
+    }
+  }
+  if (typeof window !== 'undefined') {
+    try {
+      window.dispatchEvent(new Event(QUOTE_CHECK_DRAFT_CLEARED_EVENT));
+    } catch {
+      /* ignore */
+    }
   }
 }

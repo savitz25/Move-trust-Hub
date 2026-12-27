@@ -17,7 +17,7 @@ import {
   setActivePlanId,
   upsertActivePlanFromState,
 } from '@/lib/my-move-plan/plan-library';
-import { normalizePlanOwner } from '@/lib/my-move-plan/plan-owner';
+import { holdQuoteCheckUntilIdentity, isIdentityPending, normalizePlanOwner } from '@/lib/my-move-plan/plan-owner';
 import { clearMyMovePlan, loadMyMovePlan, saveMyMovePlan } from '@/lib/my-move-plan/storage';
 import { activeAccountPartition } from '@/lib/save-my-move/device-partition';
 import {
@@ -130,6 +130,11 @@ export function saveInventoryOntoActivePlan(
 }
 
 export function attachQuoteCheckToActivePlan(input: QuoteCheckAttachInput): MyMovePlanState {
+  // The sign-in check names the owner. Until then the quote check stays in this tab.
+  if (isIdentityPending()) {
+    holdQuoteCheckUntilIdentity(input);
+    return loadMyMovePlan() ?? { ...EMPTY_PLAN_STATE };
+  }
   const existing = ensureActivePlanInSession();
   return saveActiveGuestPlan(mergeQuoteCheckIntoPlan(existing, input));
 }

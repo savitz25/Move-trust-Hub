@@ -832,7 +832,8 @@ export function clearCompareHandoffA(): void {
   }
 }
 
-const COMPARE_DRAFT_KEY = 'mth-quote-check-compare-draft-v1';
+export const COMPARE_DRAFT_KEY = 'mth-quote-check-compare-draft-v1';
+export const COMPARE_DRAFT_CLEARED_EVENT = 'mth-quote-check-compare-draft-cleared';
 
 export type CompareDraft = {
   phase: 'a' | 'b' | 'report';
@@ -867,5 +868,23 @@ export function loadCompareDraft(): CompareDraft | null {
     };
   } catch {
     return null;
+  }
+}
+
+/** Sign-out and account switch. The open comparison screen listens and clears itself. */
+export function clearCompareDraft(): void {
+  if (typeof sessionStorage !== 'undefined') {
+    try {
+      sessionStorage.removeItem(COMPARE_DRAFT_KEY);
+    } catch {
+      /* ignore */
+    }
+  }
+  if (typeof window !== 'undefined') {
+    try {
+      window.dispatchEvent(new Event(COMPARE_DRAFT_CLEARED_EVENT));
+    } catch {
+      /* ignore */
+    }
   }
 }

@@ -59,6 +59,7 @@ export function markIdentityCheckPending(): void {
   if (typeof sessionStorage === 'undefined') return;
   try {
     sessionStorage.setItem(IDENTITY_PENDING_KEY, '1');
+    if (browserHadAuthToken()) sessionStorage.setItem(QUOTE_CHECK_AUTH_SEEN_KEY, '1');
   } catch {
     // Session storage can be blocked. The row then stays unlabelled.
   }
@@ -124,4 +125,103 @@ export function ownerForNewPlan(): PlanOwnerLabel | undefined {
   const account = activeAccountPartition();
   if (isOpaqueAccountId(account)) return account;
   return 'guest';
+}
+
+/** Quote Check saved before the sign-in check finishes. Session-only, never the shared library. */
+export const HELD_QUOTE_CHECKS_KEY = 'mth-quote-check-held-v1';
+const QUOTE_CHECK_AUTH_SEEN_KEY = 'mth-quote-check-auth-seen';
+
+export function quoteCheckSawSignedInBrowser(): boolean {
+  if (typeof sessionStorage === 'undefined') return false;
+  try {
+    return sessionStorage.getItem(QUOTE_CHECK_AUTH_SEEN_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+export function clearQuoteCheckAuthSeen(): void {
+  if (typeof sessionStorage === 'undefined') return;
+  try {
+    sessionStorage.removeItem(QUOTE_CHECK_AUTH_SEEN_KEY);
+  } catch {
+    // ignore
+  }
+}
+
+export type HeldQuoteCheckInput = {
+  id: string;
+  savedAt: string;
+  estimateTypeLabel: string;
+  summaryHeadline: string;
+  findingTitles: string[];
+  usdot?: string;
+  companyName?: string;
+  toolPath?: string;
+};
+
+export type HeldQuoteCheck = {
+  input: HeldQuoteCheckInput;
+  /** An auth token was already in this browser, so this must not be published as a guest plan. */
+  signedInBrowser: boolean;
+};
+
+function browserHadAuthToken(): boolean {
+  if (typeof localStorage === 'undefined') return false;
+  try {
+    for (let index = 0; index < localStorage.length; index += 1) {
+      const key = localStorage.key(index);
+      if (key && key.startsWith('sb-') && key.includes('auth') && localStorage.getItem(key)) return true;
+    }
+  } catch {
+    return false;
+  }
+  return false;
+}
+
+function isHeldInput(value: unknown): value is HeldQuoteCheckInput {
+  if (!value || typeof value !== 'object') return false;
+  const row = value as HeldQuoteCheckInput;
+  return typeof row.id === 'string'
+    && typeof row.savedAt === 'string'
+    && typeof row.estimateTypeLabel === 'string'
+    && typeof row.summaryHeadline === 'string'
+    && Array.isArray(row.findingTitles);
+}
+
+export function holdQuoteCheckUntilIdentity(input: HeldQuoteCheckInput): void {
+  if (typeof sessionStorage === 'undefined') return;
+  try {
+    const parsed = JSON.parse(sessionStorage.getItem(HELD_QUOTE_CHECKS_KEY) || '[]') as unknown;
+    const rows = Array.isArray(parsed) ? parsed.filter((item): item is HeldQuoteCheck => {
+      return Boolean(item && typeof item === 'object' && isHeldInput((item as HeldQuoteCheck).input));
+    }) : [];
+    rows.push({ input, signedInBrowser: browserHadAuthToken() });
+    sessionStorage.setItem(HELD_QUOTE_CHECKS_KEY, JSON.stringify(rows));
+  } catch {
+    // No shared-library write. A blocked session cannot publish the quote check.
+  }
+}
+
+export function abandonHeldQuoteChecks(): void {
+  if (typeof sessionStorage === 'undefined') return;
+  try {
+    sessionStorage.removeItem(HELD_QUOTE_CHECKS_KEY);
+  } catch {
+    // ignore
+  }
+}
+
+export function takeHeldQuoteChecks(): HeldQuoteCheck[] {
+  if (typeof sessionStorage === 'undefined') return [];
+  try {
+    const parsed = JSON.parse(sessionStorage.getItem(HELD_QUOTE_CHECKS_KEY) || '[]') as unknown;
+    sessionStorage.removeItem(HELD_QUOTE_CHECKS_KEY);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter((item): item is HeldQuoteCheck => {
+      return Boolean(item && typeof item === 'object' && isHeldInput((item as HeldQuoteCheck).input));
+    });
+  } catch {
+    return [];
+  }
 }

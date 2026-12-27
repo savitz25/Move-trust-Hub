@@ -29,6 +29,7 @@ import { getLocalSavedMoverSlugs } from '@/lib/save-my-move/local-shortlist';
 import {
   applyExternalAuthStorageEvent,
   applyServerAccountPlanRelease,
+  clearQuoteCheckOnAccountExit,
   handleMoveAuthIdentity,
   markIdentityCheckPending,
 } from '@/lib/my-move-plan/account-tab';
@@ -233,6 +234,7 @@ export function SaveMyMoveProvider({ children, onValue }: { children?: React.Rea
     const { data: sub } = supabase.auth.onAuthStateChange((event, session) => {
       const nextUser = session?.user ?? null;
       if (event === 'SIGNED_OUT') {
+        clearQuoteCheckOnAccountExit();
         handleMoveAuthIdentity(null);
         resetTrustHubUser();
       } else if (
