@@ -14,6 +14,7 @@ function company(partial: Partial<Company> & Pick<Company, 'id' | 'slug' | 'name
     bbbAccredited: false, overallRating: 0, reviewCount: 0, reputationScore: 0, yearsInBusiness: 1,
     avgPricePerMove: 0, priceRange: '', coverage: 'Northeast', services: [], specialties: [],
     ratingBreakdown: { fiveStar: 0, fourStar: 0, threeStar: 0, twoStar: 0, oneStar: 0 },
+    householdGoodsCargoListed: true,
     ...partial,
   } as Company;
 }
