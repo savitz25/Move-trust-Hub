@@ -6,13 +6,14 @@ import { reviewedSaferSnapshots } from '@/lib/fmcsa/reviewed-safer-snapshots';
 import { countyCentroid } from '@/lib/geo/county-centroids';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import { getUsPlaceIndex, normalizePlaceQuery } from '@/lib/geo/us-place-index';
+import { localStates } from '@/lib/local-movers/states';
 import type { LocalCounty } from '@/lib/local-movers/types';
 import {
   ALL_US_STATE_SLUGS,
   CONTINENTAL_US_STATE_SLUGS,
   REGION_STATE_SLUGS,
 } from '@/lib/map/coverage-regions';
-import { censusComplaintCount } from '@/lib/trust/profile-metrics';
+import { getComplaintEvidence } from '@/lib/trust/profile-metrics';
 import { isReviewedNationalVanLine } from '@/lib/home/national-van-lines';
 import type { Company } from '@/types';
 
@@ -262,34 +263,80 @@ function normalizeCity(value: string): string {
     .trim();
 }
 
+const STATE_CODE_BY_NAME = new Map(
+  localStates.map((state) => [state.name.toLowerCase(), state.code])
+);
+const STATE_CODES = new Set(localStates.map((state) => state.code));
+const STATE_NAMES_LONGEST_FIRST = [...localStates]
+  .map((state) => state.name)
+  .sort((left, right) => right.length - left.length);
+
+/** A written state abbreviation or full state name. Unknown tokens are not a state. */
+function stateCodeFromSegment(segment: string): string | null {
+  const withoutCountry = segment
+    .trim()
+    .replace(/\s*,?\s*(usa|u\.s\.a\.|united states)$/i, '')
+    .trim();
+  const token = withoutCountry.replace(/\./g, '').replace(/\s+/g, ' ').trim();
+  if (!token) return null;
+  if (/^[A-Za-z]{2}$/.test(token)) {
+    const code = token.toUpperCase();
+    return STATE_CODES.has(code) ? code : null;
+  }
+  return STATE_CODE_BY_NAME.get(token.toLowerCase()) ?? null;
+}
+
+function parseTrailingState(text: string): { city: string; stateCode: string } | null {
+  const lower = text.toLowerCase();
+  for (const name of STATE_NAMES_LONGEST_FIRST) {
+    const needle = name.toLowerCase();
+    if (!lower.endsWith(needle)) continue;
+    const city = text.slice(0, text.length - name.length).replace(/[,\s]+$/, '').trim();
+    const code = STATE_CODE_BY_NAME.get(needle);
+    if (city && code) return { city, stateCode: code };
+  }
+  const codeMatch = text.match(/^(.*?)[,\s]+([A-Za-z]{2})\.?$/);
+  if (!codeMatch) return null;
+  const code = stateCodeFromSegment(codeMatch[2] ?? '');
+  const city = (codeMatch[1] ?? '').replace(/[,\s]+$/, '').trim();
+  if (!code || !city) return null;
+  return { city, stateCode: code };
+}
+
+/**
+ * Written city and state. Full state names and abbreviations both count.
+ * A missing or unknown state is not filled in from the pickup or from a
+ * city name that exists in more than one state.
+ */
 function parseHeadquarters(headquarters: string): { city: string; stateCode: string } | null {
-  const match = headquarters.trim().match(/^(.+?),\s*([A-Za-z]{2})(?:\s+\d{5}(?:-\d{4})?)?$/);
-  if (!match) return null;
-  return { city: match[1].trim(), stateCode: match[2].toUpperCase() };
+  let text = headquarters.trim().replace(/\s+/g, ' ');
+  if (!text) return null;
+  text = text.replace(/,?\s+\d{5}(?:-\d{4})?\s*$/, '').trim().replace(/[,\s]+$/, '');
+  if (!text) return null;
+  const parts = text.split(',').map((part) => part.trim()).filter(Boolean);
+  if (parts.length >= 2) {
+    for (let index = parts.length - 1; index >= 1; index -= 1) {
+      const code = stateCodeFromSegment(parts[index] ?? '');
+      if (!code) continue;
+      const city = (parts[index - 1] ?? '').trim();
+      if (!city || stateCodeFromSegment(city)) continue;
+      return { city, stateCode: code };
+    }
+  }
+  return parseTrailingState(text);
 }
 
 /**
  * City and state for distance and section placement.
- * "City, ST" wins. A bare city name uses the pickup state when that city is
- * in it (Gainesville on a Florida route), otherwise the one place-index hit.
+ * The written state wins in every address format. The pickup state is not
+ * used when the headquarters leaves the state out.
  */
-function resolveHeadquarters(
+export function resolveHeadquarters(
   company: Company,
   place: UsZipPlace
 ): { city: string; stateCode: string } | null {
-  const parsed = parseHeadquarters(company.headquarters || '');
-  if (parsed) return parsed;
-  const city = (company.headquarters || '').split(',')[0]?.trim() || '';
-  if (!city) return null;
-  if (countyForCity(city, place.stateCode)) {
-    return { city, stateCode: place.stateCode.toUpperCase() };
-  }
-  const cityNorm = normalizePlaceQuery(city);
-  const hits = getUsPlaceIndex().filter((row) => row.cityNorm === cityNorm && row.stateCode);
-  if (hits.length === 1) {
-    return { city, stateCode: hits[0]!.stateCode.toUpperCase() };
-  }
-  return null;
+  void place;
+  return parseHeadquarters(company.headquarters || '');
 }
 
 let cityPoints: Map<string, { lat: number; lng: number }> | null = null;
@@ -558,15 +605,10 @@ export function yearsOnFile(company: Company, currentYear: number): number | nul
   return null;
 }
 
-/** FMCSA complaint count on file. Null unless the census payload has a complaint field. */
+/** Verified FMCSA complaints-API count. Null when the count is missing or unverified. */
 export function fmcsaComplaintsOnFile(company: Company): number | null {
-  if (company.fmcsaRaw && typeof company.fmcsaRaw === 'object') {
-    return censusComplaintCount(company.fmcsaRaw);
-  }
-  if (company.fmcsaComplaintsRecorded !== true) return null;
-  const count = Number(company.fmcsaComplaints);
-  if (!Number.isFinite(count) || count < 0) return null;
-  return count;
+  const evidence = getComplaintEvidence(company);
+  return evidence.status === 'recorded' ? evidence.complaints : null;
 }
 
 export function tierLabel(

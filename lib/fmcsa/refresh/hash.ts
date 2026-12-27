@@ -5,6 +5,7 @@ import {
   extractPowerUnits,
   formatAuthorityStatus,
 } from '@/lib/fmcsa/carrier-fields';
+import { verifiedComplaintCount } from '@/lib/fmcsa/complaint-evidence';
 import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 
 /** Deterministic hash of FMCSA fields used for change detection. */
@@ -21,7 +22,10 @@ export function computeFmcsaDataHash(snapshot: FmcsaCarrierSnapshot): string {
     authority: snapshot.authorityActive,
     oos: snapshot.outOfService,
     safety: snapshot.safetyRating,
-    complaints: snapshot.complaintsLast12m,
+    complaints:
+      snapshot.complaintEvidence?.status === 'unavailable'
+        ? null
+        : verifiedComplaintCount(snapshot) ?? snapshot.complaintsLast12m,
     shipments: snapshot.shipments,
     revoked: snapshot.revocationDate ?? '',
     commonAuth: snapshot.commonAuthorityStatus ?? '',

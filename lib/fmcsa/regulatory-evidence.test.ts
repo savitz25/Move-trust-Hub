@@ -420,7 +420,10 @@ test('United Van Lines shows fleet context next to complaint evidence', () => {
   assert.equal(evidence.role, 'Carrier / Broker');
   const book = buildBeforeYouBook(united);
   assert.equal(book.rows.find((row) => row.id === 'complaints')?.value, 'Not available');
-  assert.match(book.rows.find((row) => row.id === 'complaints')?.detail ?? '', /4,731 power units/);
+  const complaintDetail = book.rows.find((row) => row.id === 'complaints')?.detail ?? '';
+  assert.match(complaintDetail, /A verified FMCSA complaint count is not available/);
+  assert.doesNotMatch(complaintDetail, /not in the stored record/i);
+  assert.match(complaintDetail, /4,731 power units/);
 });
 
 test('pure broker, intrastate-only, and sparse records stay honest', () => {

@@ -2,6 +2,10 @@ import 'server-only';
 
 import { revalidatePath } from 'next/cache';
 import { computeReputationScore } from '@/data/seed-companies';
+import {
+  verifiedComplaintCount,
+  withVerifiedComplaintColumns,
+} from '@/lib/fmcsa/complaint-evidence';
 import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
 import { extractDisplayFieldsFromSnapshot } from '@/lib/fmcsa/refresh/batch-fields';
 import {
@@ -589,7 +593,7 @@ export async function runFmcsaRefresh(
         const reputationScore = computeReputationScore({
           overallRating: company.overall_rating ?? 0,
           reviewCount: company.review_count,
-          fmcsaComplaints: snapshot.complaintsLast12m,
+          fmcsaComplaints: verifiedComplaintCount(snapshot) ?? company.fmcsa_complaints,
           fmcsaShipments: snapshot.shipments,
           bbbRating: (company.bbb_rating as 'NR') ?? 'NR',
           bbbAccredited: company.bbb_accredited,
@@ -598,11 +602,9 @@ export async function runFmcsaRefresh(
         });
 
         const contact = extractContactFromFmcsaRaw(snapshot.raw);
-        const updateRow: Record<string, unknown> = {
+        const updateRow: Record<string, unknown> = withVerifiedComplaintColumns({
           fmcsa_safety_rating: snapshot.safetyRating,
-          fmcsa_complaints: snapshot.complaintsLast12m,
           fmcsa_shipments: snapshot.shipments,
-          complaints_last_12m: snapshot.complaintsLast12m,
           authority_active: snapshot.authorityActive,
           out_of_service: snapshot.outOfService,
           revocation_date: snapshot.revocationDate,
@@ -614,7 +616,7 @@ export async function runFmcsaRefresh(
           reputation_score: reputationScore,
           last_updated: new Date(now()).toISOString(),
           updated_at: new Date(now()).toISOString(),
-        };
+        }, snapshot);
         const publicNames = resolvePublicCompanyNameFromSources({
           storedName: company.name,
           legalName: snapshot.legalName,

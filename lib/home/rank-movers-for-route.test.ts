@@ -4,7 +4,16 @@ import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import type { LocalCounty } from '@/lib/local-movers/types';
 import type { Company } from '@/types';
 import { readFileSync } from 'node:fs';
-import { classifyMoverCoverage, pickupDistance, rankMoversForPickup } from './rank-movers-for-route';
+import {
+  NATIONAL_CARRIERS_WITHOUT_VERIFIED_USDOT,
+  isReviewedNationalVanLine,
+} from './national-van-lines';
+import {
+  classifyMoverCoverage,
+  pickupDistance,
+  rankMoversForPickup,
+  resolveHeadquarters,
+} from './rank-movers-for-route';
 
 const newark: UsZipPlace = {
   zip: '07102',
@@ -174,7 +183,8 @@ test('a ZIP route lists the closer household-goods mover first and drops non-mov
 test('the shortlist says the order is not a ranking and stays open without sign-in', () => {
   const wizard = readFileSync('components/my-move-plan/my-move-plan-wizard.tsx', 'utf8');
   assert.match(wizard, /Order is not a ranking/);
-  assert.match(wizard, /Listed by name, not a ranking/);
+  assert.match(wizard, /listed by name\. Not a ranking/);
+  assert.match(wizard, /sorted by distance, then name/);
   assert.match(wizard, /Other companies outside/);
   assert.match(wizard, /Continue to shortlist/);
   assert.match(wizard, /disabled=\{!fromPlace\}/);
@@ -288,7 +298,119 @@ test('national is the reviewed van-line list, in name order, with no pickup-stat
     coverage: 'Northeast',
     usdotNumber: '444',
   });
+  assert.equal(resolveHeadquarters(bare, orlando), null);
+  assert.equal(classifyMoverCoverage(bare, orlando, orangeFl), 'outside');
+  assert.equal(pickupDistance(bare, orlando), null);
   const bareRanked = rankMoversForPickup([bare], orlando, orangeFl, { interstate: true, limit: 5 });
-  assert.equal(bareRanked[0]?.coverageTier, 'state');
-  assert.equal(typeof bareRanked[0]?.pickupMiles, 'number');
+  assert.equal(bareRanked.some((mover) => mover.pickupMiles === 0), false);
+  assert.equal(bareRanked.some((mover) => mover.coverageTier === 'state'), false);
+});
+
+test('Allied Van Lines is national only at reviewed USDOT 76235', () => {
+  const genuine = company({
+    id: 'allied',
+    slug: 'allied-van-lines',
+    name: 'Allied Van Lines',
+    headquarters: 'Oakbrook Terrace, IL',
+    usdotNumber: '76235',
+    coverage: 'All 50 States',
+    serviceScope: 'interstate',
+  });
+  const impostor = company({
+    id: 'fake-allied',
+    slug: 'allied-van-lines-dallas',
+    name: 'Allied Van Lines',
+    headquarters: 'Dallas, TX',
+    usdotNumber: '9999999',
+    coverage: 'All 50 States',
+    serviceScope: 'interstate',
+  });
+  const missingDot = company({
+    id: 'allied-blank',
+    slug: 'allied-van-lines',
+    name: 'Allied Van Lines',
+    headquarters: 'Dallas, TX',
+    usdotNumber: '',
+    coverage: 'Northeast',
+    serviceScope: 'interstate',
+  });
+  assert.equal(isReviewedNationalVanLine(genuine), true);
+  assert.equal(isReviewedNationalVanLine(impostor), false);
+  assert.equal(isReviewedNationalVanLine(missingDot), false);
+  const ranked = rankMoversForPickup([impostor, genuine], newark, essexNj, {
+    interstate: true,
+    limit: 20,
+  });
+  assert.equal(ranked.find((mover) => mover.id === 'allied')?.coverageTier, 'national');
+  assert.equal(ranked.find((mover) => mover.id === 'fake-allied')?.coverageTier, 'outside');
+  assert.equal(classifyMoverCoverage(missingDot, newark, essexNj), 'outside');
+  assert.deepEqual(
+    NATIONAL_CARRIERS_WITHOUT_VERIFIED_USDOT.map((carrier) => carrier.slug),
+    ['bekins-van-lines', 'graebel-van-lines']
+  );
+  for (const carrier of NATIONAL_CARRIERS_WITHOUT_VERIFIED_USDOT) {
+    assert.equal(
+      isReviewedNationalVanLine({ name: carrier.name, slug: carrier.slug, usdotNumber: '' }),
+      false
+    );
+  }
+});
+
+test('Newark, Delaware is not local to Newark, New Jersey', () => {
+  for (const headquarters of ['Newark, NJ', 'Newark, New Jersey', 'Newark, NJ 07102']) {
+    const mover = company({
+      id: 'nj-hq',
+      slug: 'newark-nj-hq',
+      name: 'Newark NJ Movers',
+      headquarters,
+      serviceScope: 'interstate',
+      usdotNumber: '100',
+    });
+    const resolved = resolveHeadquarters(mover, newark);
+    assert.equal(resolved?.city, 'Newark', headquarters);
+    assert.equal(resolved?.stateCode, 'NJ', headquarters);
+    assert.equal(pickupDistance(mover, newark)?.miles, 0, headquarters);
+    assert.equal(classifyMoverCoverage(mover, newark, essexNj), 'local', headquarters);
+  }
+
+  for (const headquarters of [
+    'Newark, DE',
+    'Newark, Delaware',
+    'Newark, Delaware 19711',
+    '100 Library Ave, Newark, Delaware 19711',
+  ]) {
+    const mover = company({
+      id: 'de-hq',
+      slug: 'newark-de',
+      name: 'Newark Delaware Movers',
+      headquarters,
+      serviceScope: 'interstate',
+      usdotNumber: '500',
+    });
+    const resolved = resolveHeadquarters(mover, newark);
+    assert.equal(resolved?.city, 'Newark', headquarters);
+    assert.equal(resolved?.stateCode, 'DE', headquarters);
+    const miles = pickupDistance(mover, newark)?.miles;
+    assert.equal(typeof miles, 'number', headquarters);
+    assert.ok((miles ?? 0) > 50, headquarters);
+    assert.notEqual(classifyMoverCoverage(mover, newark, essexNj), 'local', headquarters);
+    const ranked = rankMoversForPickup([mover], newark, essexNj, { interstate: true, limit: 5 });
+    assert.equal(
+      ranked.some((row) => row.coverageTier === 'local' && row.pickupMiles === 0),
+      false,
+      headquarters
+    );
+  }
+
+  const unknown = company({
+    id: 'bare-newark',
+    slug: 'newark-bare',
+    name: 'Newark Name Only',
+    headquarters: 'Newark',
+    serviceScope: 'interstate',
+    usdotNumber: '600',
+  });
+  assert.equal(resolveHeadquarters(unknown, newark), null);
+  assert.equal(pickupDistance(unknown, newark), null);
+  assert.notEqual(classifyMoverCoverage(unknown, newark, essexNj), 'local');
 });

@@ -1,3 +1,4 @@
+import { verifiedComplaintCount } from '@/lib/fmcsa/complaint-evidence';
 import type { CompanyRefreshRow, FieldChange } from '@/lib/fmcsa/refresh/types';
 import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 
@@ -22,12 +23,21 @@ export function detectFieldChanges(
   snapshot: FmcsaCarrierSnapshot,
   dataHash: string
 ): FieldChange[] {
+  const verifiedComplaints = verifiedComplaintCount(snapshot);
+  const complaintValue =
+    snapshot.complaintEvidence?.status === 'unavailable'
+      ? null
+      : verifiedComplaints ?? snapshot.complaintsLast12m;
   const next = {
     fmcsa_safety_rating: snapshot.safetyRating,
     authority_active: String(snapshot.authorityActive),
     out_of_service: String(snapshot.outOfService),
-    complaints_last_12m: String(snapshot.complaintsLast12m),
-    fmcsa_complaints: String(snapshot.complaintsLast12m),
+    ...(complaintValue == null
+      ? {}
+      : {
+          complaints_last_12m: String(complaintValue),
+          fmcsa_complaints: String(complaintValue),
+        }),
     revocation_date: snapshot.revocationDate ?? '',
     data_hash: dataHash,
     fmcsa_legal_name: snapshot.legalName ?? '',

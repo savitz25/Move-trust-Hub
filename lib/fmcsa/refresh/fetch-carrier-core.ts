@@ -4,6 +4,12 @@ import {
   type DotLookupResult,
 } from '@/lib/fmcsa/refresh/inactive-dot';
 import { isFetchAbortError } from '@/lib/fmcsa/refresh/budget';
+import {
+  mergeComplaintEvidence,
+  unavailableComplaintEvidence,
+  verifiedComplaintEvidence,
+  type FmcsaComplaintEvidence,
+} from '@/lib/fmcsa/complaint-evidence';
 import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 import { FMCSA_REFRESH_CONFIG, sleep } from '@/lib/fmcsa/refresh/rate-limit';
 
@@ -212,7 +218,8 @@ function snapshotFromCarrier(
   carrier: FmcsaApiCarrier,
   dot: string,
   mcNumber: string | undefined,
-  complaints: number
+  complaints: number | null,
+  complaintEvidence: FmcsaComplaintEvidence
 ): FmcsaCarrierSnapshot {
   const allowed = (carrier.allowedToOperate ?? '').trim().toUpperCase() === 'Y';
   const authorityActive =
@@ -237,11 +244,12 @@ function snapshotFromCarrier(
     outOfService: Boolean(carrier.oosDate),
     safetyRating: normalizeSafetyRating(carrier.safetyRating),
     complaintsLast12m: complaints,
+    complaintEvidence,
     shipments,
     revocationDate: parseRevocationDate(carrier),
     commonAuthorityStatus: carrier.commonAuthorityStatus,
     brokerAuthorityStatus: carrier.brokerAuthorityStatus,
-    raw: carrier as Record<string, unknown>,
+    raw: mergeComplaintEvidence(carrier as Record<string, unknown>, complaintEvidence),
   };
 }
 
@@ -252,11 +260,15 @@ export async function snapshotFromResolvedCarrier(params: {
   webKey: string;
   signal?: AbortSignal;
 }): Promise<FmcsaCarrierSnapshot | null> {
-  let complaints = params.carrier.totalComplaints ?? params.carrier.complaintCount ?? 0;
+  const retrievedAt = new Date().toISOString();
   const complaintFetch = await fetchComplaintsByDot(params.dot, params.webKey, params.signal);
-  if (complaintFetch !== null) {
-    complaints = complaintFetch;
-  }
+  // A missing or failed complaints-API lookup is not a zero. Census complaint
+  // fields are not copied in as a fallback.
+  const complaintEvidence =
+    complaintFetch !== null && Number.isFinite(complaintFetch) && complaintFetch >= 0
+      ? verifiedComplaintEvidence(complaintFetch, retrievedAt)
+      : unavailableComplaintEvidence(retrievedAt);
+  const complaints = complaintEvidence.status === 'verified' ? complaintEvidence.count : null;
 
   const supplemental = await fetchSupplementalCarrierData(params.dot, params.webKey, params.signal);
   await sleep(FMCSA_REFRESH_CONFIG.requestDelayMs);
@@ -270,7 +282,8 @@ export async function snapshotFromResolvedCarrier(params: {
     enrichedCarrier,
     params.dot,
     params.mcNumber,
-    complaints
+    complaints,
+    complaintEvidence
   );
 }
 

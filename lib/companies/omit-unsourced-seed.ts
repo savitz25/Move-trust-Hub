@@ -1,4 +1,5 @@
 import { seedCompanies } from '@/data/seed-companies';
+import type { RatingProvenance } from '@/lib/verification/rating-provenance';
 import type { Company } from '@/types';
 
 /**
@@ -74,9 +75,35 @@ export function omitUnsourcedSeedFields<T extends Company>(company: T): T {
     next.overallRating === seed.overallRating &&
     next.reviewCount === seed.reviewCount
   ) {
+    const seedRating = Number(seed.overallRating);
+    const seedCount = Number(seed.reviewCount);
+    const removingPositive =
+      (Number.isFinite(seedRating) && seedRating > 0) ||
+      (Number.isFinite(seedCount) && seedCount > 0);
     next.overallRating = 0;
     next.reviewCount = 0;
     next.reputationScore = 0;
+    if (removingPositive) {
+      next.ratingProvenance = withheldUnsourcedSeedRating(next);
+    }
   }
   return next;
+}
+
+/** Marks a removed catalog rating so a later zero is not read as "no reviews". */
+function withheldUnsourcedSeedRating(company: Pick<Company, 'id' | 'slug'>): RatingProvenance {
+  return {
+    providerId: company.id || company.slug || '',
+    source: 'none',
+    sourceLabel: '',
+    scope: 'none',
+    scopeLabel: '',
+    observedAt: null,
+    rating: null,
+    reviewCount: null,
+    placeId: null,
+    placeName: null,
+    applicable: false,
+    withheldReason: 'unsourced_seed',
+  };
 }

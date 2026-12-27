@@ -29,7 +29,7 @@ import {
   decodeSafetyRating,
 } from '@/lib/fmcsa/regulatory-evidence';
 import { householdGoodsCargoListedFromRaw } from '@/lib/fmcsa/household-goods-cargo';
-import { censusComplaintCount } from '@/lib/trust/profile-metrics';
+import { readFmcsaComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
 import {
   fmcsaRawBelongsToCanonicalUsdot,
@@ -332,7 +332,9 @@ export function mapCompanyRow(
     fmcsaAddr ||
     null;
 
-  const verifiedComplaints = censusComplaintCount(matchedRaw);
+  const complaintEvidence = readFmcsaComplaintEvidence(matchedRaw);
+  const verifiedComplaints =
+    complaintEvidence?.status === 'verified' ? complaintEvidence.count : null;
   const mapped = normalizeCompanyForDisplay({
     id: row.id as string,
     slug: row.slug as string,

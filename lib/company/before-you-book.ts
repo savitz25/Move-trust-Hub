@@ -116,7 +116,7 @@ function complaintsRow(company: Company): BeforeYouBookRow {
       value: evidence.status === 'not_available' ? 'Not available' : 'Unknown',
       detail:
         evidence.status === 'not_available'
-          ? `A complaint count is not in the stored record. Not available is not zero.${fleet}`
+          ? `A verified FMCSA complaint count is not available. Not available is not zero.${fleet}`
           : 'No FMCSA complaint count is stored for an available period. Unknown is not zero.',
       href,
       hrefLabel: href ? 'Official record' : null,

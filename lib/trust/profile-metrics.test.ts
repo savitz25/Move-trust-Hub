@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
+  unavailableComplaintEvidence,
+  verifiedComplaintEvidence,
+} from '@/lib/fmcsa/complaint-evidence';
+import {
   formatComplaintEvidenceLabel,
   getComplaintEvidence,
   NORMALIZED_COMPLAINT_RATE_UNAVAILABLE_NOTE,
@@ -12,27 +16,54 @@ test('getComplaintEvidence: no FMCSA identity -> no_record, never a fabricated 0
   assert.equal(formatComplaintEvidenceLabel(e), 'No FMCSA complaint record on file');
 });
 
-test('getComplaintEvidence: a census complaint field shows the count', () => {
-  const one = getComplaintEvidence({
+test('getComplaintEvidence: a verified complaints-API count is recorded, including zero', () => {
+  const retrievedAt = '2026-12-27T15:00:00.000Z';
+  const positive = getComplaintEvidence({
+    fmcsaComplaints: 4,
+    usdotNumber: '123456',
+    fmcsaLastChecked: '2026-12-27',
+    fmcsaRaw: {
+      complaintCount: 9,
+      totalPowerUnits: 40,
+      _fmcsaComplaintEvidence: verifiedComplaintEvidence(4, retrievedAt),
+    },
+  });
+  assert.deepEqual(positive, { status: 'recorded', complaints: 4 });
+  assert.equal(formatComplaintEvidenceLabel(positive), '4 complaints recorded');
+
+  const verifiedZero = getComplaintEvidence({
+    fmcsaComplaints: 0,
+    usdotNumber: '70851',
+    fmcsaLastChecked: '2026-11-26',
+    fmcsaRaw: {
+      complaintCount: 12,
+      _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, retrievedAt),
+    },
+  });
+  assert.deepEqual(verifiedZero, { status: 'recorded', complaints: 0 });
+  assert.equal(formatComplaintEvidenceLabel(verifiedZero), '0 complaints recorded');
+});
+
+test('getComplaintEvidence: default zero, bare census keys, and catalog numbers are not a count', () => {
+  const censusOnly = getComplaintEvidence({
     fmcsaComplaints: 1,
     usdotNumber: '123456',
     fmcsaLastChecked: null,
-    fmcsaRaw: { complaintCount: 1 },
+    fmcsaRaw: { complaintCount: 1, totalComplaints: 187 },
   });
-  assert.deepEqual(one, { status: 'recorded', complaints: 1 });
-  assert.equal(formatComplaintEvidenceLabel(one), '1 complaint recorded');
+  assert.equal(censusOnly.status, 'not_available');
 
-  const many = getComplaintEvidence({
-    fmcsaComplaints: 187,
+  const failedLookup = getComplaintEvidence({
+    fmcsaComplaints: 0,
     usdotNumber: '76235',
-    fmcsaLastChecked: '2026-07-21',
-    fmcsaRaw: { totalComplaints: 187 },
+    fmcsaLastChecked: '2026-12-27',
+    fmcsaRaw: {
+      complaintCount: 0,
+      _fmcsaComplaintEvidence: unavailableComplaintEvidence('2026-12-27T15:00:00.000Z'),
+    },
   });
-  assert.deepEqual(many, { status: 'recorded', complaints: 187 });
-  assert.equal(formatComplaintEvidenceLabel(many), '187 complaints recorded');
-});
+  assert.equal(failedLookup.status, 'not_available');
 
-test('getComplaintEvidence: catalog or column numbers without a complaint field are not a count', () => {
   for (const complaints of [0, 51, 121, 214, 163]) {
     const evidence = getComplaintEvidence({
       fmcsaComplaints: complaints,
@@ -49,13 +80,6 @@ test('getComplaintEvidence: catalog or column numbers without a complaint field 
     fmcsaLastChecked: '2026-01-01',
   });
   assert.equal(noRaw.status, 'not_available');
-  const verifiedZero = getComplaintEvidence({
-    fmcsaComplaints: 0,
-    usdotNumber: '70851',
-    fmcsaLastChecked: '2026-11-26',
-    fmcsaRaw: { complaintCount: 0 },
-  });
-  assert.deepEqual(verifiedZero, { status: 'recorded', complaints: 0 });
 });
 
 test('MOVE-PROFILE-V3-001D: no code path derives a normalized rate from fmcsaShipments any more', () => {

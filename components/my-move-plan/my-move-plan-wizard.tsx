@@ -31,6 +31,7 @@ import {
   buildCompanyProfileHref,
   storeCompanyReturnPath,
 } from '@/lib/directory/profile-back-link';
+import { HHG_AUTHORITY_SAFER_RETRIEVED_AT } from '@/lib/fmcsa/hhg-authority-retrieved-at';
 import type { HomeRouteMover, HomeRouteResult } from '@/lib/home/resolve-route-from-zip';
 import { shortlistAreaState } from '@/lib/home/shortlist-empty';
 import {
@@ -41,6 +42,7 @@ import {
   formatPickupMiles,
   formatSourcedRating,
   hasDisplayableStarRating,
+  shortlistRatingLabel,
   YEARS_ON_FILE_OPTIONS,
   type ComplaintFilter,
   type ShortlistFilters,
@@ -481,10 +483,6 @@ export function MyMovePlanWizard({
     routeLoading,
     restored: restoredPlan,
   });
-  const interstatePlan = Boolean(
-    fromPlace && toPlace && fromPlace.stateCode !== toPlace.stateCode
-  );
-  const stateOnlyPickup = Boolean(fromPlace && !String(fromPlace.city || '').trim());
   const routeMovers = route?.topMovers?.length ? route.topMovers : null;
   const destinationStateCode = toPlace?.stateCode || '';
   // A destination filter means nothing without a destination.
@@ -1259,11 +1257,7 @@ export function MyMovePlanWizard({
             <p className="text-xs text-muted-foreground" data-shortlist-order="not-a-ranking">
               {shortlistNameOrder
                 ? 'Name A–Z. Order is not a ranking.'
-                : interstatePlan
-                  ? 'Active USDOT and operating authority on file. Not a ranking.'
-                  : stateOnlyPickup
-                    ? 'Sorted by distance from your pickup state. Not a ranking.'
-                    : 'Sorted by distance from your pickup ZIP. Not a ranking.'}
+                : 'Grouped local, then statewide, then national, then out of state. Local, statewide, and out-of-state movers are sorted by distance, then name. National carriers are listed by name. Not a ranking.'}
             </p>
             <div className="flex flex-wrap gap-2">
               <button
@@ -1392,7 +1386,10 @@ export function MyMovePlanWizard({
                   {(
                     [
                       ['carriersOnly', 'Carriers only'],
-                      ['householdGoodsAuthority', 'Has household-goods authority'],
+                      [
+                        'householdGoodsAuthority',
+                        `Has household-goods authority · SAFER ${HHG_AUTHORITY_SAFER_RETRIEVED_AT}`,
+                      ],
                       ['hasReviews', 'Has reviews'],
                     ] as const
                   ).map(([key, label]) => (
@@ -1450,22 +1447,22 @@ export function MyMovePlanWizard({
                         {
                           tier: 'local' as const,
                           label: `Local · ${route?.localAreaLabel || fromPlace?.label || 'your area'}`,
-                          note: 'Same county as the pickup. Not a ranking.',
+                          note: 'Same city or county as the pickup, then sorted by distance and name. Not a ranking.',
                         },
                         {
                           tier: 'state' as const,
                           label: `Statewide · ${fromPlace?.stateCode || 'your state'}`,
-                          note: 'Sorted by miles from pickup. Not a ranking.',
+                          note: 'Other pickup-state movers, sorted by distance, then name. Not a ranking.',
                         },
                         {
                           tier: 'national' as const,
                           label: 'National carriers',
-                          note: 'Listed by name, not a ranking.',
+                          note: 'Reviewed van lines outside the pickup state, listed by name. Not a ranking.',
                         },
                         {
                           tier: 'outside' as const,
                           label: `Other companies outside ${route?.from?.stateName || 'the pickup state'}`,
-                          note: 'Sorted by miles from pickup. Not a ranking.',
+                          note: 'Other companies outside the pickup state, sorted by distance, then name. Not a ranking.',
                         },
                       ] as const)
                 ).map((group) => {
@@ -1550,7 +1547,7 @@ export function MyMovePlanWizard({
                                   className="mt-2 text-xs text-muted-foreground"
                                   data-no-reviews
                                 >
-                                  No reviews yet
+                                  {shortlistRatingLabel(m)}
                                 </div>
                               )}
 
@@ -1845,7 +1842,7 @@ export function MyMovePlanWizard({
                   </div>
                 ) : (
                   <div className="mt-2 text-xs text-muted-foreground" data-no-reviews>
-                    No reviews yet
+                    {shortlistRatingLabel(m)}
                   </div>
                 )}
               </Link>

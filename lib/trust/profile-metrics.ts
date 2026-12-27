@@ -1,3 +1,4 @@
+import { readFmcsaComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import type { Company } from '@/types';
 import {
   EDITORIAL_REVIEW_VOLUME_NOTE,
@@ -38,11 +39,13 @@ export const PROFILE_METRIC_TOOLTIPS = {
  * heuristic, not FMCSA evidence. This explains why 569/610 nonzero rows
  * were found to be exactly 1000 (the formula's floor, not a coincidence).
  *
- * `fmcsaComplaints` (== `complaints_last_12m`), by contrast, IS real: it
- * comes from a live call to the FMCSA QC Mobile complaints API
- * (fetchComplaintsByDot in fetch-carrier-core.ts), with a fallback to the
- * carrier-profile API's own totalComplaints/complaintCount field — both
- * genuine FMCSA sources.
+ * `fmcsaComplaints` is an FMCSA complaints-API count only when fmcsa_raw
+ * carries `_fmcsaComplaintEvidence` with source `fmcsa_complaints_api`,
+ * a retrieval time, and status `verified` (including a verified zero).
+ * A column value, a default zero, or a census key without that record is
+ * not displayed. Catalog numbers in data/seed-companies.ts have no API
+ * retrieval time. PR #292's `_safer_hhg_audit` key on the same object is
+ * a different fact and is left alone.
  *
  * Per the V3-001D fail-closed decision: the raw complaint COUNT is real
  * evidence and stays. A normalized "per 1,000 shipments" rate is NEVER
@@ -81,16 +84,17 @@ export function censusComplaintCount(raw: unknown): number | null {
   return null;
 }
 
-/** Real complaint evidence only — never a rate derived from the synthetic shipment estimate. */
+/**
+ * Real complaint evidence only — never a rate derived from the synthetic shipment estimate.
+ * The profile card, Before you book, and the shortlist "No complaints" filter all use this.
+ * A verified API count, including zero, is recorded. Anything else is not a zero.
+ */
 export function getComplaintEvidence(
   company: Pick<Company, 'fmcsaComplaints' | 'usdotNumber' | 'fmcsaLastChecked' | 'fmcsaComplaintsRecorded' | 'fmcsaRaw'>
 ): ComplaintEvidence {
   if (!hasFmcsaRecord(company)) return { status: 'no_record' };
-  const fromCensus = censusComplaintCount(company.fmcsaRaw);
-  if (fromCensus != null) return { status: 'recorded', complaints: fromCensus };
-  // Reviewed SAFER snapshots in this repo do not store a complaint count.
-  // A column value — including a stored 0 and catalog numbers such as 51, 121, or 214 —
-  // is not an FMCSA complaint count unless the census payload has the field.
+  const stored = readFmcsaComplaintEvidence(company.fmcsaRaw);
+  if (stored?.status === 'verified') return { status: 'recorded', complaints: stored.count };
   return { status: 'not_available' };
 }
 

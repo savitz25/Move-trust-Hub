@@ -1,4 +1,8 @@
 import { computeReputationScore } from '@/data/seed-companies';
+import {
+  verifiedComplaintCount,
+  withVerifiedComplaintColumns,
+} from '@/lib/fmcsa/complaint-evidence';
 import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
 import { mergeServicesWithEntityType } from '@/lib/fmcsa/derive-directory-services';
 import {
@@ -74,7 +78,7 @@ function buildFmcsaUpdatePayload(
   const reputationScore = computeReputationScore({
     overallRating: company.overall_rating ?? 0,
     reviewCount: company.review_count,
-    fmcsaComplaints: snapshot.complaintsLast12m,
+    fmcsaComplaints: verifiedComplaintCount(snapshot) ?? company.fmcsa_complaints,
     fmcsaShipments: snapshot.shipments,
     bbbRating: (company.bbb_rating as any) ?? 'NR',
     bbbAccredited: company.bbb_accredited,
@@ -84,12 +88,10 @@ function buildFmcsaUpdatePayload(
 
   const nextMc = snapshot.mcNumber?.replace(/\D/g, '') || null;
   const contact = extractContactFromFmcsaRaw(snapshot.raw);
-  const payload: Record<string, unknown> = {
+  const payload: Record<string, unknown> = withVerifiedComplaintColumns({
     ...(includeEntityTypeColumn ? { entity_type: display.entityType } : {}),
     fmcsa_safety_rating: snapshot.safetyRating,
-    fmcsa_complaints: snapshot.complaintsLast12m,
     fmcsa_shipments: snapshot.shipments,
-    complaints_last_12m: snapshot.complaintsLast12m,
     authority_active: snapshot.authorityActive,
     out_of_service: snapshot.outOfService,
     revocation_date: snapshot.revocationDate,
@@ -101,7 +103,7 @@ function buildFmcsaUpdatePayload(
     reputation_score: reputationScore,
     last_updated: new Date().toISOString(),
     updated_at: new Date().toISOString(),
-  };
+  }, snapshot);
 
   const publicNames = resolvePublicCompanyNameFromSources({
     storedName: company.name,

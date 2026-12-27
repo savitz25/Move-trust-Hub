@@ -9,6 +9,7 @@ import {
   resolveEntityTypeFromFmcsaRaw,
 } from '@/lib/fmcsa/entity-type-display';
 import type { CompanyRefreshRow, FieldChange } from '@/lib/fmcsa/refresh/types';
+import { verifiedComplaintCount } from '@/lib/fmcsa/complaint-evidence';
 import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 
 export type FmcsaDisplayFields = {
@@ -73,7 +74,14 @@ export function extractDisplayFieldsFromSnapshot(
     mcNumber: formatMc(snapshot.mcNumber ?? null),
     authorityStatus: formatAuthorityStatus(carrier),
     safetyRating: snapshot.safetyRating,
-    complaintsLast12m: String(snapshot.complaintsLast12m),
+    complaintsLast12m:
+      snapshot.complaintEvidence?.status === 'unavailable'
+        ? null
+        : verifiedComplaintCount(snapshot) != null
+          ? String(verifiedComplaintCount(snapshot))
+          : snapshot.complaintsLast12m == null
+            ? null
+            : String(snapshot.complaintsLast12m),
   };
 }
 

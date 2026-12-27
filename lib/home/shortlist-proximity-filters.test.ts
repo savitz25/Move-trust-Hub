@@ -16,6 +16,8 @@ import {
   servesStateOnFile,
   yearsOnFile,
 } from './rank-movers-for-route';
+import { HHG_AUTHORITY_SAFER_RETRIEVED_AT } from '@/lib/fmcsa/hhg-authority-retrieved-at';
+import { verifiedComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import {
   applyShortlistFilters,
   countActiveShortlistFilters,
@@ -23,6 +25,7 @@ import {
   formatPickupMiles,
   formatSourcedRating,
   hasDisplayableStarRating,
+  shortlistRatingLabel,
 } from './shortlist-filters';
 import { statePlaceForRoute } from './state-route-place';
 
@@ -526,9 +529,33 @@ test('years on file and FMCSA complaints on file are null when not on file', () 
   );
   assert.equal(
     fmcsaComplaintsOnFile(
-      hhg('h', 'H', 'Miami, FL', { fmcsaComplaints: 3, fmcsaComplaintsRecorded: true })
+      hhg('h', 'H', 'Miami, FL', { fmcsaComplaints: 3, fmcsaComplaintsRecorded: true, usdotNumber: '1' })
     ),
-    3
+    null
+  );
+  const retrievedAt = '2026-12-27T15:00:00.000Z';
+  assert.equal(
+    fmcsaComplaintsOnFile(
+      hhg('i', 'I', 'Miami, FL', {
+        usdotNumber: '77949',
+        fmcsaComplaints: 214,
+        fmcsaRaw: {
+          totalComplaints: 214,
+          _fmcsaComplaintEvidence: verifiedComplaintEvidence(4, retrievedAt),
+        },
+      })
+    ),
+    4
+  );
+  assert.equal(
+    fmcsaComplaintsOnFile(
+      hhg('j', 'J', 'Miami, FL', {
+        usdotNumber: '70851',
+        fmcsaComplaints: 0,
+        fmcsaRaw: { _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, retrievedAt) },
+      })
+    ),
+    0
   );
 });
 
@@ -599,8 +626,10 @@ test('the wizard offers the three factual filters and no score or ranking contro
   assert.match(wizard, /data-filter="years-on-file"/);
   assert.match(wizard, /data-filter="fmcsa-complaints"/);
   assert.match(wizard, /They do not score or reorder/);
-  assert.match(wizard, /Active USDOT and operating authority on file/);
+  assert.match(wizard, /Grouped local, then statewide, then national, then out of state/);
+  assert.match(wizard, /National carriers are listed by name/);
   assert.match(wizard, /Order is not a ranking/);
+  assert.doesNotMatch(wizard, /Active USDOT and operating authority on file/);
   assert.doesNotMatch(wizard, /sort by (score|rating|rank)/i);
 });
 
@@ -627,13 +656,38 @@ test('zero-review companies do not get a star block', () => {
   };
   assert.equal(hasDisplayableStarRating(sourced), true);
   assert.equal(formatSourcedRating(sourced), '4.6 on Google Places, Nov 2, 2026');
+  assert.equal(shortlistRatingLabel({ overallRating: 0, reviewCount: 0 }), 'No reviews yet');
+  assert.equal(shortlistRatingLabel({ overallRating: 4.3, reviewCount: 6510 }), 'Rating not available');
+  assert.equal(shortlistRatingLabel({ overallRating: null, reviewCount: null }), 'Rating not available');
+  assert.equal(
+    shortlistRatingLabel({
+      overallRating: 0,
+      reviewCount: 0,
+      ratingProvenance: { withheldReason: 'unsourced_seed', applicable: false },
+    }),
+    'Rating not available'
+  );
 });
 
 test('every wizard star rating is behind the zero-review guard with a plain-text fallback', () => {
   const wizard = readFileSync('components/my-move-plan/my-move-plan-wizard.tsx', 'utf8');
   const stars = wizard.match(/<StarRating\b/g) ?? [];
   const guards = wizard.match(/hasDisplayableStarRating\(m\) \?/g) ?? [];
+  const labels = wizard.match(/shortlistRatingLabel\(m\)/g) ?? [];
   assert.ok(stars.length >= 2);
   assert.equal(guards.length, stars.length);
-  assert.equal((wizard.match(/No reviews yet/g) ?? []).length, stars.length);
+  assert.equal(labels.length, stars.length);
+  assert.equal(wizard.includes('No reviews yet'), false);
+});
+
+test('the household-goods chip shows the SAFER retrieval date and stays off', () => {
+  const json = JSON.parse(readFileSync('data/fmcsa/fl-nj-hhg-authority.json', 'utf8')) as {
+    retrievedAt?: string;
+  };
+  assert.equal(HHG_AUTHORITY_SAFER_RETRIEVED_AT, json.retrievedAt);
+  assert.equal(DEFAULT_SHORTLIST_FILTERS.householdGoodsAuthority, false);
+  const wizard = readFileSync('components/my-move-plan/my-move-plan-wizard.tsx', 'utf8');
+  assert.match(wizard, /HHG_AUTHORITY_SAFER_RETRIEVED_AT/);
+  assert.match(wizard, /Has household-goods authority/);
+  assert.equal(wizard.includes('fl-nj-hhg-authority.json'), false);
 });

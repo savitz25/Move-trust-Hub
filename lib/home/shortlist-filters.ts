@@ -143,6 +143,26 @@ export function hasDisplayableStarRating(mover: {
   return true;
 }
 
+/**
+ * Fallback when the star rating is hidden.
+ * "No reviews yet" is only a record that actually has zero reviews and was
+ * not withheld. A withheld seed value, a missing count, or a positive count
+ * without a source is "Rating not available".
+ */
+export function shortlistRatingLabel(mover: {
+  overallRating?: number | null;
+  reviewCount?: number | null;
+  ratingProvenance?: NamedRatingSource | null;
+}): 'No reviews yet' | 'Rating not available' {
+  if (mover.ratingProvenance?.withheldReason) return 'Rating not available';
+  const rating = Number(mover.overallRating);
+  const count = Number(mover.reviewCount);
+  const noRating = mover.overallRating == null || !Number.isFinite(rating) || rating === 0;
+  const noReviews = mover.reviewCount != null && Number.isFinite(count) && count === 0;
+  if (noRating && noReviews) return 'No reviews yet';
+  return 'Rating not available';
+}
+
 /** "4.3 on Google Places, Nov 2, 2026". Null when the rating is not displayable. */
 export function formatSourcedRating(mover: {
   overallRating?: number | null;
