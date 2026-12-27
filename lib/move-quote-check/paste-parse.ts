@@ -133,30 +133,30 @@ function endsAddress(words: string[], index: number): boolean {
 /**
  * Any "Label:" field, including labels this parser does not score.
  * A colon is required so "non-refundable" and "deposit is" stay in the sentence.
- * The label is only the words touching the colon, so "Florida Delivery:" stays a
- * destination label and the city stays in the address.
+ * The token touching the colon is always part of the label, even when it is a
+ * state code ("Customer ID:") or a number ("Address 2:"). Earlier words still
+ * stop at the street or the city, so "Florida Delivery:" stays "Delivery:".
  * Returns the index of the label word, or -1.
  */
 function indexOfFieldLabel(segment: string): number {
   const colonRe = /:/g;
   let colon: RegExpExecArray | null;
+  const token = "(?:[A-Za-z][A-Za-z0-9.&'/-]*|\\d{1,6})";
   while ((colon = colonRe.exec(segment)) !== null) {
     const before = segment.slice(0, colon.index);
-    const tail = before.match(
-      /[A-Za-z][A-Za-z0-9.&'/-]*(?:\s+[A-Za-z][A-Za-z0-9.&'/-]*){0,5}\s*$/
-    );
+    const tail = before.match(new RegExp(`${token}(?:\\s+${token}){0,5}\\s*$`));
     if (!tail || tail.index === undefined) continue;
     const words = tail[0].trim().split(/\s+/);
     const kept: string[] = [];
     for (let i = words.length - 1; i >= 0 && kept.length < MAX_LABEL_WORDS; i--) {
-      if (endsAddress(words, i)) break;
+      if (kept.length > 0 && endsAddress(words, i)) break;
       kept.push(words[i]);
     }
     if (kept.length === 0) continue;
     kept.reverse();
     const label = kept.join(' ');
     if (/^https?$/i.test(label)) continue;
-    if (!label.includes(' ') && label.length < 2) continue;
+    if (!kept.some((word) => /[A-Za-z]{2,}/.test(word))) continue;
     const rel = tail[0].trimEnd().lastIndexOf(label);
     if (rel < 0) continue;
     return tail.index + rel;
@@ -240,25 +240,92 @@ function labeledSegment(text: string, label: string): string | null {
   return combined;
 }
 
-/** Days tied to a non-refundable deposit, on the same clause only. */
-function nonRefundableWindowDays(text: string): string | null {
-  const after = /\bnon-?refundable\b([^.\n]{0,80}?)(\d{1,3})\s+days\b/gi;
+/** A fee or charge named separately from the deposit. Index in the segment, or -1. */
+function otherMoneySubject(segment: string): number {
+  const re =
+    /\b([A-Za-z][A-Za-z0-9.&'/-]*)(?:\s+[A-Za-z][A-Za-z0-9.&'/-]*){0,3}\s+(?:fee|charge|penalty|surcharge)\b/gi;
   let match: RegExpExecArray | null;
-  while ((match = after.exec(text)) !== null) {
-    if (indexOfFieldLabel(match[1]) === -1) return String(Number(match[2]));
+  while ((match = re.exec(segment)) !== null) {
+    if (/^deposit\s+(?:fee|charge|penalty|surcharge)$/i.test(match[0])) continue;
+    return match.index;
   }
-  const before = /\bwithin\s+(\d{1,3})\s+days\b([^.\n]{0,80}?)\bnon-?refundable\b/gi;
-  while ((match = before.exec(text)) !== null) {
-    if (indexOfFieldLabel(match[2]) === -1) return String(Number(match[1]));
+  return -1;
+}
+
+/** Text around one "deposit", stopped at the next label, sentence, or other fee. */
+function depositClauses(text: string): string[] {
+  const clauses: string[] = [];
+  const re = /\bdeposit\b/gi;
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(text)) !== null) {
+    const before = text.slice(0, match.index);
+    let start = 0;
+    const nl = before.lastIndexOf('\n');
+    const dot = before.lastIndexOf('.');
+    if (nl >= 0) start = nl + 1;
+    if (dot >= 0) start = Math.max(start, dot + 1);
+    const look = before.slice(start);
+    if (indexOfFieldLabel(look) >= 0 || otherMoneySubject(look) >= 0) start = match.index;
+
+    const rest = text.slice(match.index + match[0].length);
+    let end = rest.length;
+    const restNl = rest.indexOf('\n');
+    const restDot = rest.indexOf('.');
+    if (restNl >= 0) end = Math.min(end, restNl);
+    if (restDot >= 0) end = Math.min(end, restDot);
+    const window = rest.slice(0, end);
+    const labelAt = indexOfFieldLabel(window);
+    if (labelAt >= 0) end = Math.min(end, labelAt);
+    const subjectAt = otherMoneySubject(rest.slice(0, end));
+    if (subjectAt >= 0) end = Math.min(end, subjectAt);
+    clauses.push(text.slice(start, match.index + match[0].length + end));
+  }
+  return clauses;
+}
+
+function clauseSaysDepositNonRefundable(clause: string): boolean {
+  if (
+    /\bnon-?refundable(?:\s+(?:initial|required|upfront|booking|the|a|an)){0,2}\s+deposit\b/i.test(
+      clause
+    )
+  ) {
+    return true;
+  }
+  const re = /\bdeposit\b([^.\n]{0,80}?)\bnon-?refundable\b/gi;
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(clause)) !== null) {
+    if (indexOfFieldLabel(match[1]) !== -1) continue;
+    if (otherMoneySubject(match[1]) !== -1) continue;
+    if (/\brefundable\b/i.test(match[1])) continue;
+    return true;
+  }
+  return false;
+}
+
+/** Days tied to a non-refundable deposit, on the deposit's own clause only. */
+function nonRefundableWindowDays(text: string): string | null {
+  for (const clause of depositClauses(text)) {
+    if (!clauseSaysDepositNonRefundable(clause)) continue;
+    const after = /\bnon-?refundable\b([^.\n]{0,80}?)(\d{1,3})\s+days\b/gi;
+    let match: RegExpExecArray | null;
+    while ((match = after.exec(clause)) !== null) {
+      if (indexOfFieldLabel(match[1]) !== -1) continue;
+      if (otherMoneySubject(match[1]) !== -1) continue;
+      return String(Number(match[2]));
+    }
+    const before = /\bwithin\s+(\d{1,3})\s+days\b([^.\n]{0,80}?)\bnon-?refundable\b/gi;
+    while ((match = before.exec(clause)) !== null) {
+      if (indexOfFieldLabel(match[2]) !== -1) continue;
+      if (otherMoneySubject(match[2]) !== -1) continue;
+      if (!/\bdeposit\b/i.test(match[2])) continue;
+      return String(Number(match[1]));
+    }
   }
   return null;
 }
 
 function depositMarkedNonRefundable(text: string): boolean {
-  return (
-    /\bdeposit\b[^.\n]{0,80}\bnon-?refundable\b/i.test(text) ||
-    /\bnon-?refundable\b[^.\n]{0,40}\bdeposit\b/i.test(text)
-  );
+  return depositClauses(text).some(clauseSaysDepositNonRefundable);
 }
 
 /** Interstate when labeled origin and destination states differ. */
