@@ -103,6 +103,16 @@ export interface Company {
    * cargo list was captured without it, null/undefined = no cargo list captured.
    */
   householdGoodsCargoListed?: boolean | null;
+  /**
+   * fmcsa_raw._safer_hhg_audit.category (Dec 23 2026 SAFER HHG audit).
+   * 'unverified' = the audit on file names a different USDOT than this company.
+   * null/undefined = no audit on file.
+   */
+  saferHhgAuditCategory?: string | null;
+  /** fmcsa_raw._safer_hhg_audit.usdot_status is OUT-OF-SERVICE. */
+  saferHhgAuditOutOfService?: boolean;
+  /** When the SAFER HHG audit looked this USDOT up (its own retrieval time). */
+  saferHhgAuditLookedUpAt?: string | null;
   /** false when the stored record had no coverage value and `coverage` is a display default. */
   coverageListed?: boolean;
   bbbRating: 'A+' | 'A' | 'A-' | 'B+' | 'B' | 'B-' | 'C+' | 'C' | 'C-' | 'D+' | 'D' | 'D-' | 'F' | 'NR';

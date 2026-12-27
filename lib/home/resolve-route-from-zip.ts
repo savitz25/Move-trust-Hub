@@ -13,7 +13,10 @@ import {
   type CountyMatchMethod,
 } from '@/lib/home/resolve-local-movers-href';
 import { applyShopperBrand } from '@/lib/companies/shopper-brand';
-import { hasBackfilledHouseholdGoodsMotorCarrier } from '@/lib/fmcsa/hhg-authority-backfill';
+import {
+  backfillDeniesHouseholdGoodsMotorCarrier,
+  hasBackfilledHouseholdGoodsMotorCarrier,
+} from '@/lib/fmcsa/hhg-authority-backfill';
 import {
   fmcsaComplaintsOnFile,
   servesStateOnFile,
@@ -49,7 +52,7 @@ export type HomeRouteMover = {
   coverageTier?: MoverCoverageTier;
   /** Fact that confirmed household-goods eligibility for this shortlist. */
   householdGoodsEvidence?: HouseholdGoodsEvidence;
-  /** Cargo, reviewed SAFER, or the FL/NJ SAFER licensing backfill. Not the default gate. */
+  /** SAFER HHG audit, cargo, reviewed SAFER, or the FL/NJ SAFER licensing backfill. Not the default gate. */
   householdGoodsAuthorityOnFile?: boolean;
   /** Named review source. A catalog rating without this stays off the card. */
   ratingProvenance?: RatingProvenance | null;
@@ -108,6 +111,26 @@ export function toHomeRouteMover(
   };
 }
 
+/**
+ * "Has household-goods authority" filter fact. With a SAFER HHG audit on file, the audit
+ * must say authorized and no other source may contradict it.
+ */
+export function householdGoodsAuthorityOnFile(company: RankedCompany): boolean {
+  if (company.saferHhgAuditCategory != null) {
+    return (
+      company.saferHhgAuditCategory === 'authorized_hhg_mover' &&
+      company.authorityActive !== false &&
+      company.householdGoodsCargoListed !== false &&
+      !backfillDeniesHouseholdGoodsMotorCarrier(company.usdotNumber)
+    );
+  }
+  return (
+    company.householdGoodsEvidence === 'fmcsa_cargo' ||
+    company.householdGoodsEvidence === 'reviewed_safer' ||
+    hasBackfilledHouseholdGoodsMotorCarrier(company.usdotNumber)
+  );
+}
+
 /** Shortlist mover with the facts the wizard filters on. */
 export function toRouteShortlistMover(
   company: RankedCompany,
@@ -117,10 +140,7 @@ export function toRouteShortlistMover(
   return {
     ...toHomeRouteMover(company, company.coverageTier),
     householdGoodsEvidence: company.householdGoodsEvidence,
-    householdGoodsAuthorityOnFile:
-      company.householdGoodsEvidence === 'fmcsa_cargo' ||
-      company.householdGoodsEvidence === 'reviewed_safer' ||
-      hasBackfilledHouseholdGoodsMotorCarrier(company.usdotNumber),
+    householdGoodsAuthorityOnFile: householdGoodsAuthorityOnFile(company),
     pickupMiles:
       typeof company.pickupMiles === 'number' && Number.isFinite(company.pickupMiles)
         ? Math.round(company.pickupMiles * 10) / 10

@@ -41,9 +41,12 @@ function fakeAdmin(selectResult: { data: unknown; error: { message: string } | n
     eq() {
       return api;
     },
+    is() {
+      return api;
+    },
     maybeSingle: async () => selectResult,
-    then(resolve: (value: { error: null }) => void) {
-      resolve({ error: null });
+    then(resolve: (value: { data: { id: string }[]; error: null }) => void) {
+      resolve({ data: [{ id: 'harbor-movers' }], error: null });
     },
   };
   return {
@@ -150,4 +153,107 @@ test('a published full census keeps same-USDOT supplemental and drops omitted ce
   assert.equal(Object.hasOwn(patch.fmcsa_raw, 'censusNote'), false);
   assert.deepEqual(patch.fmcsa_raw._supplemental, storedSupplemental);
   assert.deepEqual(patch.fmcsa_raw._safer_hhg_audit, { householdGoods: true });
+});
+
+const FMCSA_COLUMNS = [
+  'fmcsa_raw',
+  'fmcsa_last_checked',
+  'fmcsa_legal_name',
+  'fmcsa_safety_rating',
+  'fmcsa_complaints',
+  'complaints_last_12m',
+  'authority_active',
+  'out_of_service',
+  'revocation_date',
+  'data_hash',
+];
+
+test('publishing an existing company without new FMCSA data leaves every stored FMCSA fact alone', async () => {
+  const storedSource = { source: 'fmcsa_api', dot_number: '9001001', authority_active: true };
+  const noLookup = { fmcsaLastChecked: null, fmcsaLegalName: 'Typed Name', authorityActive: null, dataHash: null };
+  const cases: Array<[string, Partial<PublishedEnrichmentInput>]> = [
+    ['null', { ...noLookup, fmcsaRaw: null }],
+    ['empty object', { ...noLookup, fmcsaRaw: {} }],
+    ['old suggestion record, nothing looked up', { ...noLookup, fmcsaRaw: { dotNumber: '9001001', legalName: 'Old' } }],
+    ['null raw with a check time', { fmcsaRaw: null }],
+    [
+      'metadata only',
+      { fmcsaRaw: { _fmcsaComplaintEvidence: { status: 'unavailable', source: 'fmcsa_complaints_api', retrievedAt: 'x' } } },
+    ],
+  ];
+  for (const [label, overrides] of cases) {
+    const admin = fakeAdmin({
+      data: {
+        id: 'harbor-movers',
+        slug: 'harbor-movers',
+        usdot_number: '9001001',
+        fmcsa_raw: { dotNumber: '9001001', legalName: 'Harbor', allowedToOperate: 'Y' },
+        verification_sources: { fmcsa: storedSource },
+      },
+      error: null,
+    });
+    const input = {
+      ...enrichment(null),
+      verificationSources: { fmcsa: { source: 'fmcsa_api', authority_active: null } },
+      ...overrides,
+    } as PublishedEnrichmentInput;
+    const log = await applyPublishedEnrichment(admin.client, 'harbor-movers', input);
+    assert.equal(log.storageMode, 'verification_sources', label);
+    assert.equal(log.copied.fmcsa_raw, false, label);
+    assert.equal(admin.updates.length, 1, label);
+    const patch = admin.updates[0] as Record<string, unknown>;
+    for (const column of FMCSA_COLUMNS) assert.equal(column in patch, false, `${label}: ${column}`);
+    assert.deepEqual((patch.verification_sources as { fmcsa: unknown }).fmcsa, storedSource, label);
+    assert.equal(patch.coverage, 'Continental US', `${label}: other fields still publish`);
+  }
+});
+
+test('FMCSA data for a different USDOT rejects the whole enrichment write', async () => {
+  const other = { dotNumber: '9001002', legalName: 'Other', allowedToOperate: 'Y' };
+  const cases: Array<[string, Partial<PublishedEnrichmentInput>]> = [
+    ['raw record', { fmcsaRaw: other }],
+    ['raw record without a check time', { fmcsaRaw: other, fmcsaLastChecked: null }],
+    ['partial raw record', { fmcsaRaw: { usdot: '9001002' } }],
+    ['source entry only', { fmcsaRaw: null, verificationSources: { fmcsa: { dot_number: '9001002' } } as never }],
+    ['source raw only', { fmcsaRaw: null, verificationSources: { fmcsa: { raw: other } } as never }],
+  ];
+  for (const [label, overrides] of cases) {
+    const admin = fakeAdmin({
+      data: {
+        id: 'harbor-movers',
+        slug: 'harbor-movers',
+        usdot_number: '9001001',
+        fmcsa_raw: { dotNumber: '9001001', legalName: 'Harbor', allowedToOperate: 'Y' },
+      },
+      error: null,
+    });
+    const log = await applyPublishedEnrichment(admin.client, 'harbor-movers', {
+      ...enrichment(null),
+      overallRating: 4.8,
+      reviewCount: 90,
+      bbbRating: 'A+',
+      ...overrides,
+    });
+    assert.equal(admin.updates.length, 0, label);
+    assert.deepEqual(log.patchAttempts, [], label);
+    assert.equal(log.storageMode, 'failed', label);
+    assert.ok(Object.values(log.copied).every((copied) => copied === false), label);
+    assert.match(log.error ?? '', /names USDOT 9001002/, label);
+  }
+});
+
+test('leading zeros, and a company with no USDOT on file, are not a mismatch', async () => {
+  for (const usdot of ['0009001001', null]) {
+    const admin = fakeAdmin({
+      data: { id: 'harbor-movers', slug: 'harbor-movers', usdot_number: usdot, fmcsa_raw: null },
+      error: null,
+    });
+    const log = await applyPublishedEnrichment(
+      admin.client,
+      'harbor-movers',
+      enrichment({ dotNumber: '9001001', legalName: 'Harbor', allowedToOperate: 'Y' })
+    );
+    assert.equal(log.error, undefined, String(usdot));
+    assert.equal(admin.updates.length, 1, String(usdot));
+  }
 });

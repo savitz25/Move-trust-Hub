@@ -1,3 +1,4 @@
+import { SAFER_HHG_CONFIRMED_NON_MOVER } from '@/lib/fmcsa/household-goods-cargo';
 import { companyResolvesAsLocalMover } from '@/lib/companies/is-local-mover';
 import { haversineMiles } from '@/lib/destinations/hub-proximity';
 import { extractStateCodeFromHeadquarters, stateCodeToSlug } from '@/lib/directory/coverage-filter';
@@ -148,13 +149,17 @@ export function isHouseholdGoodsShortlistEntity(company: Company): boolean {
  * The fact that puts a company on a shortlist as a household-goods mover.
  * fmcsa_cargo: the FMCSA cargo-carried list names Household Goods.
  * reviewed_safer: a reviewed SAFER snapshot shows household-goods carrier authority.
+ * safer_hhg_audit: fmcsa_raw._safer_hhg_audit.category is authorized_hhg_mover
+ *   (Dec 23 2026 SAFER HHG audit).
  * active_operating_authority: active interstate authority is on file, but household-goods
  *   authority is not. The interstate default can still list a Carrier or
- *   Carrier/Broker with that flag. It is not household-goods authority.
+ *   Carrier/Broker with that flag. It is not household-goods authority. Never used
+ *   when a SAFER HHG audit is on file.
  * state_listed_local: an in-state (intrastate) mover record. Same-state routes only.
  * county_assignment: listed for the pickup county. Same-state routes only.
  */
 export type HouseholdGoodsEvidence =
+  | 'safer_hhg_audit'
   | 'fmcsa_cargo'
   | 'reviewed_safer'
   | 'active_operating_authority'
@@ -202,6 +207,7 @@ function isCarrierOrCarrierBroker(company: Company): boolean {
  * Interstate default, and the same-state add-on: active USDOT, the stored
  * operating-authority flag, and entity type Carrier or Carrier/Broker.
  * A cargo list that names something other than household goods stays off.
+ * A SAFER HHG audit on file decides instead: only authorized_hhg_mover passes.
  * This is not a ranking and not household-goods authority.
  */
 export function isDefaultActiveAuthorityCarrier(company: Company): boolean {
@@ -209,9 +215,17 @@ export function isDefaultActiveAuthorityCarrier(company: Company): boolean {
   if (!normalizeUsdot(company.usdotNumber)) return false;
   if (isOutOfServiceOrInactive(company)) return false;
   if (!isHouseholdGoodsShortlistEntity(company)) return false;
+  // An 'unverified' audit (it names another USDOT) counts as on file, so it is off here too.
+  if (hasSaferHhgAudit(company)) return company.saferHhgAuditCategory === 'authorized_hhg_mover';
   if (company.householdGoodsCargoListed === false) return false;
   return isCarrierOrCarrierBroker(company);
 }
+
+/** A SAFER HHG audit is on file, 'unverified' included. It decides eligibility in every section. */
+function hasSaferHhgAudit(company: Company): boolean {
+  return company.saferHhgAuditCategory !== null && company.saferHhgAuditCategory !== undefined;
+}
+
 export function isOutOfServiceOrInactive(company: Company): boolean {
   if (company.outOfService === true) return true;
   return company.usdotStatus === 'OUT OF SERVICE' || company.usdotStatus === 'INACTIVE';
@@ -220,6 +234,12 @@ export function isOutOfServiceOrInactive(company: Company): boolean {
 /**
  * Household-goods mover eligibility for the Move Plan shortlist.
  * 1. Inactive or out-of-service USDOT, or a non-mover business: never listed.
+ * 1a. SAFER HHG audit on file (fmcsa_raw._safer_hhg_audit): only
+ *     authorized_hhg_mover lists on interstate routes. Every other category is
+ *     excluded there. On same-state routes, SAFER out-of-service and confirmed
+ *     non-HHG types (general freight, HHG broker, HHG forwarder) are excluded; other
+ *     categories, and an 'unverified' audit that names another USDOT, keep county and
+ *     in-state records only, never the federal fallback. With no audit on file, steps 2-5 apply.
  * 2. Reviewed SAFER HHG snapshot: listed.
  * 3. A non-empty FMCSA cargo-carried list: listed only when it names Household Goods.
  * 4. No cargo list on file: falls back to active interstate operating authority
@@ -235,6 +255,20 @@ export function householdGoodsEvidence(
   if (!isHouseholdGoodsShortlistEntity(company)) return null;
 
   const federalAuthorityOff = company.authorityActive === false;
+
+  const auditCategory = company.saferHhgAuditCategory;
+  if (auditCategory !== null && auditCategory !== undefined) {
+    if (auditCategory === 'authorized_hhg_mover' && !federalAuthorityOff) return 'safer_hhg_audit';
+    if (options?.interstate) return null;
+    // Same-state: a SAFER out-of-service status or a confirmed non-HHG carrier type
+    // never lists. Other categories keep county and in-state records only.
+    if (company.saferHhgAuditOutOfService === true) return null;
+    if ((SAFER_HHG_CONFIRMED_NON_MOVER as readonly string[]).includes(auditCategory)) return null;
+    if (options?.localSlugs?.has(company.slug)) return 'county_assignment';
+    if (isStateListedLocalMover(company)) return 'state_listed_local';
+    return null;
+  }
+
   if (!federalAuthorityOff && hasReviewedSaferHouseholdGoodsAuthority(company)) {
     return 'reviewed_safer';
   }
@@ -493,7 +527,11 @@ export function collectShortlist(
     if (!servesPickupShortlist(c, place, interstate)) continue;
     if (isOutOfServiceOrInactive(c)) continue;
     const evidence = householdGoodsEvidence(c, { interstate, localSlugs });
+    // An audit that does not support this route keeps the company out of every section,
+    // including "Show all companies on file".
+    if (evidence === null && hasSaferHhgAudit(c)) continue;
     const proven =
+      evidence === 'safer_hhg_audit' ||
       evidence === 'fmcsa_cargo' ||
       evidence === 'reviewed_safer' ||
       evidence === 'state_listed_local' ||

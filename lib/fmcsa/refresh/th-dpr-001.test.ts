@@ -246,6 +246,9 @@ function createHarness(options?: {
         neq() {
           return api;
         },
+        is() {
+          return api;
+        },
         not() {
           return api;
         },

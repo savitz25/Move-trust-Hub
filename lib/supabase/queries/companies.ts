@@ -28,7 +28,11 @@ import {
   applyRegulatoryEvidenceToCompany,
   decodeSafetyRating,
 } from '@/lib/fmcsa/regulatory-evidence';
-import { householdGoodsCargoListedFromRaw } from '@/lib/fmcsa/household-goods-cargo';
+import {
+  householdGoodsCargoListedFromRaw,
+  SAFER_HHG_AUDIT_UNVERIFIED,
+  saferHhgAuditFromRaw,
+} from '@/lib/fmcsa/household-goods-cargo';
 import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
 import {
@@ -238,6 +242,28 @@ function noteProjectionOutcome(columns: string, error: { message?: string; code?
   }
 }
 
+/** Company fields from fmcsa_raw._safer_hhg_audit. An audit for another USDOT is ignored. */
+function saferHhgAuditFields(
+  raw: unknown,
+  usdot: string | null | undefined,
+  rawMatchesCanonical: boolean
+): Pick<Company, 'saferHhgAuditCategory' | 'saferHhgAuditOutOfService' | 'saferHhgAuditLookedUpAt'> {
+  const audit = saferHhgAuditFromRaw(raw, usdot ?? null);
+  // An audit with no USDOT of its own takes the carrier record's. Another carrier's is unverified.
+  if (audit && !audit.usdot && !rawMatchesCanonical) {
+    return {
+      saferHhgAuditCategory: SAFER_HHG_AUDIT_UNVERIFIED,
+      saferHhgAuditOutOfService: false,
+      saferHhgAuditLookedUpAt: null,
+    };
+  }
+  return {
+    saferHhgAuditCategory: audit?.category ?? null,
+    saferHhgAuditOutOfService: audit?.outOfService === true,
+    saferHhgAuditLookedUpAt: audit?.lookedUpAt ?? audit?.saferDataAsOf ?? null,
+  };
+}
+
 /** Map a public.companies row → Company display model. Shared by list + DB directory engine. */
 export function mapCompanyRow(
   row: Record<string, unknown>,
@@ -396,6 +422,13 @@ export function mapCompanyRow(
     coverage: (row.coverage as Company['coverage']) || 'Continental US',
     coverageListed: typeof row.coverage === 'string' && row.coverage.trim().length > 0,
     householdGoodsCargoListed: householdGoodsCargoListedFromRaw(rowForFmcsa.fmcsa_raw),
+    // Read from the stored row: rowForFmcsa blanks another carrier's record, and an audit in
+    // it would then look like "no audit on file".
+    ...saferHhgAuditFields(
+      row.fmcsa_raw,
+      row.usdot_number as string | null | undefined,
+      rawMatchesCanonical
+    ),
     services: fmcsaFields.services,
     entityType: fmcsaFields.entityType,
     usdotStatus: fmcsaFields.usdotStatus,

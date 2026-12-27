@@ -27,6 +27,7 @@ import type { CompanyRefreshRow, FmcsaCarrierSnapshot } from '@/lib/fmcsa/refres
 import { buildVerificationSourcesFromOnboarding } from '@/lib/suggestions/build-verification-sources';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 loadEnvLocal();
 
@@ -41,7 +42,7 @@ const REMOVAL_TARGETS = [
 ] as const;
 
 const COMPANY_SELECT =
-  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, verification_sources';
+  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, verification_sources, updated_at';
 
 type ChangeLog = {
   executedAt: string;
@@ -148,13 +149,26 @@ async function refreshJkMovingFmcsa(
   }
 
   const checkedAt = new Date().toISOString();
-  const updatePayload = buildJkMovingFmcsaUpdate(company, snapshot, checkedAt);
+  buildJkMovingFmcsaUpdate(company, snapshot, checkedAt); // throws on a USDOT mismatch, dry run included
   const fieldChanges = detectBatchFieldChanges(company, snapshot);
   const displayFields = extractDisplayFieldsFromSnapshot(snapshot);
 
   if (!dryRun) {
-    const { error } = await admin.from('companies').update(updatePayload).eq('id', company.id);
-    if (error) throw new Error(`JK Moving update failed: ${error.message}`);
+    // USDOT changes here, so the shared writer drops any _safer_hhg_audit for the old DOT.
+    const write = await guardedCompanyFmcsaUpdate({
+      client: admin,
+      companyId: company.id,
+      initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+      buildPatch: (current) => {
+        const { fmcsa_raw: nextRaw, ...patch } = buildJkMovingFmcsaUpdate(
+          current as CompanyRefreshRow,
+          snapshot,
+          checkedAt
+        );
+        return { patch, nextRaw, nextUsdot: JK_NEW_DOT };
+      },
+    });
+    if (!write.ok) throw new Error(`JK Moving update failed: ${write.error ?? write.status}`);
   }
 
   return {

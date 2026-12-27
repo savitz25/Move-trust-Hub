@@ -9,7 +9,12 @@ import {
 } from '@/lib/fmcsa/complaint-evidence';
 import { fetchFmcsaCarrierForCompany } from '@/lib/fmcsa/refresh/fetch-company';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
-import { collectShortlist, fmcsaComplaintsOnFile } from '@/lib/home/rank-movers-for-route';
+import {
+  collectShortlist,
+  fmcsaComplaintsOnFile,
+  householdGoodsEvidence,
+  isDefaultActiveAuthorityCarrier,
+} from '@/lib/home/rank-movers-for-route';
 import { toRouteShortlistMover } from '@/lib/home/resolve-route-from-zip';
 import {
   applyShortlistFilters,
@@ -43,7 +48,7 @@ function carrierRaw(dot: string, extra: Record<string, unknown> = {}) {
     totalPowerUnits: 12,
     complaintCount: 187,
     cargoCarried: [{ cargoClassDesc: 'Household Goods' }],
-    _safer_hhg_audit: { householdGoods: true, retrievedAt: '2026-12-27' },
+    _safer_hhg_audit: { category: 'authorized_hhg_mover', looked_up_at: '2026-12-23T16:40:01-05:00' },
     ...extra,
   };
 }
@@ -298,4 +303,82 @@ test('a mocked FMCSA outage through fetch-company returns skipped_existing and l
     if (previousKey === undefined) delete process.env.FMCSA_WEB_KEY;
     else process.env.FMCSA_WEB_KEY = previousKey;
   }
+});
+
+test('the household-goods authority filter follows the SAFER audit and drops contradicted companies', () => {
+  const audited = (usdot: string, category: string, extra: Record<string, unknown> = {}) =>
+    dbRow(usdot, `Harbor ${usdot} Movers`, carrierRaw(usdot, { _safer_hhg_audit: { category, usdot }, ...extra }), 0);
+  const freight = { _supplemental: { cargoCarried: [{ cargoClassDesc: 'General Freight' }] } };
+  const prepared = prepareCompaniesForDirectoryClient(
+    [
+      audited('9002001', 'authorized_hhg_mover'),
+      audited('9002002', 'general_freight_only'),
+      audited('9002003', 'authorized_hhg_mover', freight),
+    ].map((row) => mapCompanyRow(row))
+  );
+  const pools = collectShortlist(prepared, miami, null, { interstate: true, limit: 20 });
+  assert.deepEqual(pools.hidden, []);
+  const movers = pools.confirmed.map((company) => toRouteShortlistMover(company, null, 2026));
+  assert.deepEqual(movers.map((mover) => mover.slug), ['r1-9002001', 'r1-9002003']);
+  const kept = applyShortlistFilters(movers, { ...DEFAULT_SHORTLIST_FILTERS, householdGoodsAuthority: true });
+  assert.deepEqual(kept.map((mover) => mover.slug), ['r1-9002001']);
+});
+
+test('an audit that names another USDOT is unverified, not missing', () => {
+  const authorized = (usdot?: string) => ({
+    _safer_hhg_audit: { category: 'authorized_hhg_mover', usdot_status: 'OUT-OF-SERVICE', ...(usdot ? { usdot } : {}) },
+  });
+  const row = (usdot: string, raw: Record<string, unknown>, extra: Record<string, unknown> = {}) => ({
+    ...dbRow(usdot, `Harbor ${usdot} Movers`, raw, 0),
+    entity_type: 'Carrier',
+    ...extra,
+  });
+  const [mismatched, foreignRecord, unlabelled, local, noAudit] = prepareCompaniesForDirectoryClient(
+    [
+      // Would pass every pre-backfill rule on cargo and authority.
+      row('9003001', carrierRaw('9003001', authorized('9009999'))),
+      // The whole stored record is another carrier's, so its cargo and identity are ignored.
+      row('9003002', carrierRaw('9009999', authorized('9009999'))),
+      row('9003003', carrierRaw('9009999', authorized())),
+      row('9003004', carrierRaw('9003004', authorized('9009999')), { service_scope: 'intrastate' }),
+      row('9003005', carrierRaw('9003005', { _safer_hhg_audit: undefined })),
+    ].map((item) => mapCompanyRow(item))
+  );
+  const all = [mismatched, foreignRecord, unlabelled, local, noAudit];
+  for (const company of [mismatched, foreignRecord, unlabelled, local]) {
+    assert.equal(company.saferHhgAuditCategory, 'unverified', company.slug);
+    assert.equal(company.saferHhgAuditOutOfService, false, company.slug);
+    assert.equal(company.saferHhgAuditLookedUpAt, null, company.slug);
+    assert.equal(isDefaultActiveAuthorityCarrier(company), false, company.slug);
+    assert.equal(householdGoodsEvidence(company, { interstate: true, localSlugs: new Set([company.slug]) }), null);
+  }
+  assert.equal(noAudit.saferHhgAuditCategory, null);
+
+  const slugs = (pool: { slug: string }[]) => pool.map((company) => company.slug).sort();
+  for (const includeUnconfirmed of [false, true]) {
+    const interstate = collectShortlist(all, miami, null, { interstate: true, limit: 20, includeUnconfirmed });
+    assert.deepEqual(slugs(interstate.confirmed), ['r1-9003005']);
+    assert.deepEqual(interstate.hidden, []);
+  }
+
+  // Same state: the county assignment and the in-state mover record, nothing federal.
+  const sameState = collectShortlist(all, miami, null, {
+    interstate: false,
+    limit: 20,
+    localSlugs: new Set(['r1-9003001']),
+  });
+  assert.deepEqual(sameState.hidden, []);
+  assert.deepEqual(
+    sameState.confirmed.map((company) => [company.slug, company.householdGoodsEvidence]).sort(),
+    [
+      ['r1-9003001', 'county_assignment'],
+      ['r1-9003004', 'state_listed_local'],
+      ['r1-9003005', 'fmcsa_cargo'],
+    ]
+  );
+  const filtered = applyShortlistFilters(
+    sameState.confirmed.map((company) => toRouteShortlistMover(company, null, 2026)),
+    { ...DEFAULT_SHORTLIST_FILTERS, householdGoodsAuthority: true }
+  );
+  assert.deepEqual(slugs(filtered), ['r1-9003005']);
 });

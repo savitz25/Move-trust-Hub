@@ -24,11 +24,12 @@ import type {
 import { supportsEntityTypeColumn } from '@/lib/fmcsa/refresh/entity-type-column';
 import { resolvePublicCompanyNameFromSources } from '@/lib/companies/public-display-name';
 import { createAdminClient } from '@/lib/supabase/admin';
+import { guardedCompanyFmcsaUpdate, type BuiltFmcsaPatch } from '@/lib/fmcsa/fmcsa-raw-write.mjs';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
 import type { ServiceType } from '@/types';
 
 const COMPANY_SELECT =
-  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business';
+  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, updated_at';
 
 async function countCompaniesWithUsdot(): Promise<number> {
   const supabase = createAdminClient();
@@ -67,7 +68,7 @@ function buildFmcsaUpdatePayload(
   snapshot: NonNullable<Awaited<ReturnType<typeof fetchFmcsaCarrierForCompany>>['snapshot']>,
   dataHash: string,
   includeEntityTypeColumn: boolean
-) {
+): BuiltFmcsaPatch | null {
   if (!snapshot) return null;
 
   const display = extractDisplayFieldsFromSnapshot(snapshot);
@@ -109,7 +110,6 @@ function buildFmcsaUpdatePayload(
     data_hash: dataHash,
     fmcsa_last_checked: new Date().toISOString(),
     fmcsa_legal_name: snapshot.legalName ?? null,
-    fmcsa_raw: rawPlan.raw,
     services,
     reputation_score: reputationScore,
     last_updated: new Date().toISOString(),
@@ -143,7 +143,13 @@ function buildFmcsaUpdatePayload(
     payload.mc_number = nextMc;
   }
 
-  return payload;
+  // fmcsa_raw is written only by guardedCompanyFmcsaUpdate (carry-forward + compare-and-set).
+  return {
+    patch: payload,
+    nextRaw: rawPlan.raw,
+    nextUsdot: companyDot,
+    storedCarrierDropped: rawPlan.droppedStoredCarrier,
+  };
 }
 
 async function persistLookupFailure(
@@ -151,17 +157,22 @@ async function persistLookupFailure(
   company: CompanyRefreshRow
 ): Promise<string | null> {
   const checkedAt = new Date().toISOString();
-  const recorded = recordCarrierLookupFailure(company.fmcsa_raw, checkedAt, {
-    currentUsdot: company.usdot_number,
-    resultingUsdot: company.usdot_number,
+  const write = await guardedCompanyFmcsaUpdate({
+    client: supabase,
+    companyId: company.id,
+    initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+    buildPatch: (current) => {
+      const recorded = recordCarrierLookupFailure(current.fmcsa_raw, checkedAt, {
+        currentUsdot: current.usdot_number,
+        resultingUsdot: current.usdot_number,
+      });
+      return {
+        patch: { fmcsa_last_checked: checkedAt, updated_at: checkedAt },
+        ...(recorded.writeRaw ? { nextRaw: recorded.raw } : {}),
+      };
+    },
   });
-  const patch: Record<string, unknown> = {
-    fmcsa_last_checked: checkedAt,
-    updated_at: checkedAt,
-  };
-  if (recorded.writeRaw) patch.fmcsa_raw = recorded.raw;
-  const { error } = await supabase.from('companies').update(patch).eq('id', company.id);
-  return error ? error.message : null;
+  return write.ok ? null : write.error ?? write.status;
 }
 
 function buildRemovalRecord(
@@ -468,14 +479,17 @@ export async function runFmcsaBatchRefresh(
       continue;
     }
 
-    const { error: updateError } = await supabase
-      .from('companies')
-      .update(updatePayload)
-      .eq('id', company.id);
+    const write = await guardedCompanyFmcsaUpdate({
+      client: supabase,
+      companyId: company.id,
+      initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+      buildPatch: (current) =>
+        buildFmcsaUpdatePayload(current as CompanyRefreshRow, snapshot, dataHash, includeEntityTypeColumn),
+    });
 
-    if (updateError) {
+    if (!write.ok || write.status === 'skipped') {
       failed++;
-      const error = `DB update failed — ${updateError.message}`;
+      const error = `DB update failed — ${write.error ?? write.status}`;
       errors.push(`${company.slug}: ${error}`);
       outcomes.push({
         index: offset + i + 1,

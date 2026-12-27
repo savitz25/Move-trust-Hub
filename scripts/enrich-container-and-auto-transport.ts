@@ -22,6 +22,7 @@ import { extractContactFromFmcsaRaw } from '../lib/fmcsa/company-from-row';
 import {
   planSnapshotRaw,
   recordCarrierLookupFailure,
+  type FmcsaRawWritePlan,
 } from '../lib/fmcsa/complaint-evidence';
 import { fetchFmcsaCarrierForCompany } from '../lib/fmcsa/refresh/fetch-company';
 import { computeFmcsaDataHash } from '../lib/fmcsa/refresh/hash';
@@ -40,6 +41,7 @@ import {
 import { fetchBbbPublicScrape } from '../lib/verification/bbb-public-scrape';
 import type { PublicScrapeData } from '../lib/verification/types';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 loadEnvLocal();
 
@@ -200,7 +202,7 @@ async function main() {
         const res = await admin
           .from('companies')
           .select(
-            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address'
+            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address, updated_at'
           )
           .eq('slug', company.slug)
           .maybeSingle();
@@ -250,7 +252,7 @@ async function main() {
         const res = await admin
           .from('companies')
           .select(
-            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address'
+            'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_legal_name, fmcsa_raw, fmcsa_last_checked, verification_sources, google_data, public_scrape_data, overall_rating, review_count, bbb_rating, bbb_accredited, phone, website, physical_address, updated_at'
           )
           .eq('slug', company.slug)
           .maybeSingle();
@@ -264,6 +266,8 @@ async function main() {
       }
 
       const patch: Record<string, unknown> = {};
+      /** Plans fmcsa_raw from the stored row. Written only through guardedCompanyFmcsaUpdate. */
+      let planRaw: ((storedRaw: unknown) => FmcsaRawWritePlan) | undefined;
       const sourcesNow = parseVerificationSources(current?.verification_sources);
       let googleExisting =
         mergeGoogleSnapshots(
@@ -300,32 +304,34 @@ async function main() {
           });
           if (fetchResult.lookupMethod === 'skipped_existing') {
             const checkedAt = new Date().toISOString();
-            const recorded = recordCarrierLookupFailure(current?.fmcsa_raw, checkedAt, {
-              currentUsdot: usdot,
-              resultingUsdot: usdot,
+            planRaw = (storedRaw) => ({
+              ...recordCarrierLookupFailure(storedRaw, checkedAt, {
+                currentUsdot: usdot,
+                resultingUsdot: usdot,
+              }),
+              droppedStoredCarrier: false,
+              setComplaintColumns: false,
+              complaintCount: null,
             });
             patch.fmcsa_last_checked = checkedAt;
-            if (recorded.writeRaw) patch.fmcsa_raw = recorded.raw;
             row.fmcsa = 'lookup_failed';
             console.log('  fmcsa: lookup failed, previous record kept');
           } else if (fetchResult.snapshot) {
             const snap = fetchResult.snapshot;
-            const rawPlan = planSnapshotRaw(current?.fmcsa_raw, snap, {
-              currentUsdot: usdot,
-              resultingUsdot: snap.dotNumber || usdot,
-            });
+            const planSnapshot = (storedRaw: unknown) =>
+              planSnapshotRaw(storedRaw, snap, {
+                currentUsdot: usdot,
+                resultingUsdot: snap.dotNumber || usdot,
+              });
+            const rawPlan = planSnapshot(current?.fmcsa_raw);
             if (!rawPlan.writeRaw) {
               row.fmcsa = 'usdot_conflict';
               console.log('  fmcsa: record USDOT does not match company');
             } else {
-            patch.fmcsa_raw = rawPlan.raw;
+            planRaw = planSnapshot;
             patch.fmcsa_last_checked = new Date().toISOString();
             patch.fmcsa_legal_name = snap.legalName ?? company.fmcsaLegalName;
             patch.fmcsa_safety_rating = snap.safetyRating;
-            if (rawPlan.setComplaintColumns) {
-              patch.fmcsa_complaints = rawPlan.complaintCount;
-              patch.complaints_last_12m = rawPlan.complaintCount;
-            }
             patch.fmcsa_shipments = snap.shipments;
             patch.authority_active = snap.authorityActive;
             patch.out_of_service = snap.outOfService;
@@ -350,12 +356,16 @@ async function main() {
             }
           } else {
             const checkedAt = new Date().toISOString();
-            const recorded = recordCarrierLookupFailure(current?.fmcsa_raw, checkedAt, {
-              currentUsdot: usdot,
-              resultingUsdot: usdot,
+            planRaw = (storedRaw) => ({
+              ...recordCarrierLookupFailure(storedRaw, checkedAt, {
+                currentUsdot: usdot,
+                resultingUsdot: usdot,
+              }),
+              droppedStoredCarrier: false,
+              setComplaintColumns: false,
+              complaintCount: null,
             });
             patch.fmcsa_last_checked = checkedAt;
-            if (recorded.writeRaw) patch.fmcsa_raw = recorded.raw;
             row.fmcsa = fetchResult.error ?? 'no_snapshot';
             console.log(`  fmcsa: ${row.fmcsa}`);
           }
@@ -371,7 +381,9 @@ async function main() {
         console.log('  fmcsa: skip (FMCSA_WEB_KEY missing)');
       }
 
-      const fmcsaContact = extractContactFromFmcsaRaw(patch.fmcsa_raw ?? current?.fmcsa_raw);
+      const fmcsaContact = extractContactFromFmcsaRaw(
+        planRaw ? planRaw(current?.fmcsa_raw).raw : current?.fmcsa_raw
+      );
 
       // ── Google ──
       await sleep(delayMs);
@@ -539,15 +551,39 @@ async function main() {
       };
 
       // ── Persist ──
-      if (!dryRun && admin && Object.keys(patch).length) {
+      if (!dryRun && admin && (Object.keys(patch).length || planRaw)) {
         patch.verification_last_synced_at = new Date().toISOString();
         patch.last_updated = new Date().toISOString().slice(0, 10);
-        const { error: updateErr } = await admin
-          .from('companies')
-          .update(patch)
-          .eq('slug', company.slug);
-        if (updateErr) {
-          throw new Error(`update failed: ${updateErr.message}`);
+        if (planRaw && current?.id) {
+          const write = await guardedCompanyFmcsaUpdate({
+            client: admin,
+            companyId: String(current.id),
+            initialRow: {
+              ...(current as Record<string, unknown>),
+              usdot_number: (current.usdot_number as string | null | undefined) ?? null,
+              fmcsa_raw: current.fmcsa_raw ?? null,
+            },
+            buildPatch: (stored) => {
+              const plan = planRaw?.(stored.fmcsa_raw);
+              if (!plan?.writeRaw) return { patch };
+              return {
+                patch: plan.setComplaintColumns
+                  ? { ...patch, fmcsa_complaints: plan.complaintCount, complaints_last_12m: plan.complaintCount }
+                  : patch,
+                nextRaw: plan.raw,
+                storedCarrierDropped: plan.droppedStoredCarrier,
+              };
+            },
+          });
+          if (!write.ok) throw new Error(`update failed: ${write.error ?? write.status}`);
+        } else {
+          const { error: updateErr } = await admin
+            .from('companies')
+            .update(patch)
+            .eq('slug', company.slug);
+          if (updateErr) {
+            throw new Error(`update failed: ${updateErr.message}`);
+          }
         }
         console.log(`  saved: ${Object.keys(patch).join(', ')}`);
       } else if (dryRun || !admin) {

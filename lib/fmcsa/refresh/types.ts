@@ -42,6 +42,8 @@ export type CompanyRefreshRow = {
   data_hash: string | null;
   fmcsa_last_checked: string | null;
   fmcsa_raw?: Record<string, unknown> | null;
+  /** Row version for the guarded fmcsa_raw write (lib/fmcsa/fmcsa-raw-write.mjs). */
+  updated_at?: string | null;
   services?: string[] | null;
   reputation_score: number;
   overall_rating: number | null;

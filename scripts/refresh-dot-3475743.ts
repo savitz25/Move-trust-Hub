@@ -22,6 +22,7 @@ import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
 import type { ServiceType } from '@/types';
+import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
 loadEnvLocal();
 
@@ -29,7 +30,7 @@ const TARGET_DOT = '3475743';
 const CONFIRM = process.argv.includes('--confirm');
 
 const COMPANY_SELECT =
-  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business';
+  'id, slug, name, headquarters, usdot_number, mc_number, fmcsa_safety_rating, fmcsa_complaints, fmcsa_shipments, authority_active, out_of_service, complaints_last_12m, revocation_date, data_hash, fmcsa_last_checked, fmcsa_raw, services, reputation_score, overall_rating, review_count, bbb_rating, bbb_accredited, is_verified, years_in_business, updated_at';
 
 async function main() {
   const admin = createAdminClient();
@@ -110,31 +111,40 @@ async function main() {
     yearsInBusiness: company.years_in_business ?? 0,
   });
 
-  const rawPlan = planSnapshotRaw(company.fmcsa_raw, snapshot, {
-    currentUsdot: company.usdot_number,
-    resultingUsdot: snapshot.dotNumber || company.usdot_number,
-  });
-  if (!rawPlan.writeRaw) {
-    throw new Error('FMCSA record USDOT does not match this company');
-  }
-  const updatePayload: Record<string, unknown> = {
-    fmcsa_safety_rating: snapshot.safetyRating,
-    ...(rawPlan.setComplaintColumns
-      ? { fmcsa_complaints: rawPlan.complaintCount, complaints_last_12m: rawPlan.complaintCount }
-      : {}),
-    fmcsa_shipments: snapshot.shipments,
-    authority_active: snapshot.authorityActive,
-    out_of_service: snapshot.outOfService,
-    revocation_date: snapshot.revocationDate,
-    data_hash: dataHash,
-    fmcsa_last_checked: new Date().toISOString(),
-    fmcsa_legal_name: snapshot.legalName ?? null,
-    fmcsa_raw: rawPlan.raw,
-    services,
-    reputation_score: reputationScore,
-    last_updated: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
+  /** Planned from the stored row it replaces, again on each retry. */
+  const buildUpdate = (storedRaw: unknown) => {
+    const rawPlan = planSnapshotRaw(storedRaw, snapshot, {
+      currentUsdot: company.usdot_number,
+      resultingUsdot: snapshot.dotNumber || company.usdot_number,
+    });
+    if (!rawPlan.writeRaw) {
+      throw new Error('FMCSA record USDOT does not match this company');
+    }
+    const patch: Record<string, unknown> = {
+      fmcsa_safety_rating: snapshot.safetyRating,
+      ...(rawPlan.setComplaintColumns
+        ? { fmcsa_complaints: rawPlan.complaintCount, complaints_last_12m: rawPlan.complaintCount }
+        : {}),
+      fmcsa_shipments: snapshot.shipments,
+      authority_active: snapshot.authorityActive,
+      out_of_service: snapshot.outOfService,
+      revocation_date: snapshot.revocationDate,
+      data_hash: dataHash,
+      fmcsa_last_checked: new Date().toISOString(),
+      fmcsa_legal_name: snapshot.legalName ?? null,
+      services,
+      reputation_score: reputationScore,
+      last_updated: new Date().toISOString(),
+      updated_at: new Date().toISOString(),
+    };
+    return {
+      patch,
+      nextRaw: rawPlan.raw,
+      nextUsdot: snapshot.dotNumber ?? company.usdot_number,
+      storedCarrierDropped: rawPlan.droppedStoredCarrier,
+    };
   };
+  buildUpdate(company.fmcsa_raw);
 
   console.log('\n--- Planned update ---');
   console.log({
@@ -150,12 +160,14 @@ async function main() {
     return;
   }
 
-  const { error: updateError } = await admin
-    .from('companies')
-    .update(updatePayload)
-    .eq('id', company.id);
+  const write = await guardedCompanyFmcsaUpdate({
+    client: admin,
+    companyId: company.id,
+    initialRow: { ...company, fmcsa_raw: company.fmcsa_raw ?? null },
+    buildPatch: (current) => buildUpdate(current.fmcsa_raw),
+  });
 
-  if (updateError) throw updateError;
+  if (!write.ok) throw new Error(write.error ?? `FMCSA write ${write.status}`);
   console.log('\nUpdated company', company.slug, 'with fresh FMCSA data.');
 }
 

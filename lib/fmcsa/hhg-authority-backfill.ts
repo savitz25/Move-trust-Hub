@@ -12,3 +12,11 @@ export function hasBackfilledHouseholdGoodsMotorCarrier(
   if (!digits) return false;
   return rows[digits]?.householdGoodsMotorCarrier === true;
 }
+
+/** True when a fetched SAFER authority cell is on file and does not list household goods. */
+export function backfillDeniesHouseholdGoodsMotorCarrier(
+  usdot: string | null | undefined
+): boolean {
+  const digits = String(usdot ?? '').replace(/\D/g, '').replace(/^0+/, '');
+  return Boolean(digits) && rows[digits]?.householdGoodsMotorCarrier === false;
+}

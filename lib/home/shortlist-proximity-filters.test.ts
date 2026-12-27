@@ -16,7 +16,7 @@ import {
   servesStateOnFile,
   yearsOnFile,
 } from './rank-movers-for-route';
-import { HHG_AUTHORITY_SAFER_RETRIEVED_AT } from '@/lib/fmcsa/hhg-authority-retrieved-at';
+import { HHG_AUTHORITY_FILTER_LABEL, HHG_AUTHORITY_SAFER_RETRIEVED_AT } from '@/lib/fmcsa/hhg-authority-retrieved-at';
 import { verifiedComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import {
   applyShortlistFilters,
@@ -680,14 +680,17 @@ test('every wizard star rating is behind the zero-review guard with a plain-text
   assert.equal(wizard.includes('No reviews yet'), false);
 });
 
-test('the household-goods chip shows the SAFER retrieval date and stays off', () => {
+test('the household-goods chip shows both SAFER dates and stays off', () => {
   const json = JSON.parse(readFileSync('data/fmcsa/fl-nj-hhg-authority.json', 'utf8')) as {
     retrievedAt?: string;
   };
   assert.equal(HHG_AUTHORITY_SAFER_RETRIEVED_AT, json.retrievedAt);
   assert.equal(DEFAULT_SHORTLIST_FILTERS.householdGoodsAuthority, false);
   const wizard = readFileSync('components/my-move-plan/my-move-plan-wizard.tsx', 'utf8');
-  assert.match(wizard, /HHG_AUTHORITY_SAFER_RETRIEVED_AT/);
-  assert.match(wizard, /Has household-goods authority/);
+  assert.equal(
+    HHG_AUTHORITY_FILTER_LABEL,
+    'Has household-goods authority · SAFER audit 2026-12-23, FL/NJ SAFER 2026-12-27'
+  );
+  assert.match(wizard, /\['householdGoodsAuthority', HHG_AUTHORITY_FILTER_LABEL\]/);
   assert.equal(wizard.includes('fl-nj-hhg-authority.json'), false);
 });
