@@ -3,6 +3,8 @@ import 'server-only';
 import { revalidatePath } from 'next/cache';
 import { computeReputationScore } from '@/data/seed-companies';
 import {
+  complaintEvidencePersistPatch,
+  fmcsaRawWithComplaintEvidence,
   verifiedComplaintCount,
   withVerifiedComplaintColumns,
 } from '@/lib/fmcsa/complaint-evidence';
@@ -577,11 +579,21 @@ export async function runFmcsaRefresh(
             outcome = 'budget';
             break;
           }
+          const checkedAt = new Date(now()).toISOString();
+          // Same carrier hash can still be the first verified complaint record,
+          // or a change between verified and unavailable. A matching status and
+          // count keeps the stored retrieval time.
+          const evidencePatch = complaintEvidencePersistPatch(company.fmcsa_raw, snapshot);
           await supabase
             .from('companies')
-            .update({ fmcsa_last_checked: new Date(now()).toISOString() })
+            .update(
+              evidencePatch
+                ? { fmcsa_last_checked: checkedAt, updated_at: checkedAt, ...evidencePatch }
+                : { fmcsa_last_checked: checkedAt }
+            )
             .eq('id', company.id);
           processed++;
+          if (evidencePatch) updated++;
           await checkpoint(false);
           continue;
         }
@@ -611,7 +623,7 @@ export async function runFmcsaRefresh(
           data_hash: dataHash,
           fmcsa_last_checked: new Date(now()).toISOString(),
           fmcsa_legal_name: snapshot.legalName ?? null,
-          fmcsa_raw: snapshot.raw,
+          fmcsa_raw: fmcsaRawWithComplaintEvidence(company.fmcsa_raw, snapshot),
           services,
           reputation_score: reputationScore,
           last_updated: new Date(now()).toISOString(),

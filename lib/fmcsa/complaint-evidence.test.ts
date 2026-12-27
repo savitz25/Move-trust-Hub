@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
+import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 import {
+  complaintEvidencePersistPatch,
+  fmcsaRawWithComplaintEvidence,
   readFmcsaComplaintEvidence,
   mergeComplaintEvidence,
   unavailableComplaintEvidence,
@@ -48,4 +52,185 @@ test('complaint evidence keeps other census fields and wins over a conflicting c
   assert.equal(verifiedComplaintCount({ raw: merged }), 4);
   assert.equal(readFmcsaComplaintEvidence({ complaintCount: 0 }), null);
   assert.equal(readFmcsaComplaintEvidence({ totalComplaints: 214 }), null);
+});
+
+const earlier = '2026-12-26T12:00:00.000Z';
+const later = '2026-12-27T18:30:00.000Z';
+const saferAudit = { householdGoods: true, retrievedAt: '2026-12-27' };
+
+function censusCarrier(): Record<string, unknown> {
+  return {
+    legalName: 'American Van Lines',
+    allowedToOperate: 'Y',
+    dotNumber: '614506',
+    totalPowerUnits: 40,
+    complaintCount: 99,
+  };
+}
+
+function snapshotFor(
+  complaintsLast12m: number | null,
+  evidence?: ReturnType<typeof verifiedComplaintEvidence>
+): FmcsaCarrierSnapshot {
+  const carrier = censusCarrier();
+  return {
+    dotNumber: '614506',
+    mcNumber: '214000',
+    legalName: 'American Van Lines',
+    allowedToOperate: true,
+    authorityActive: true,
+    outOfService: false,
+    safetyRating: 'Satisfactory',
+    complaintsLast12m,
+    ...(evidence ? { complaintEvidence: evidence } : {}),
+    shipments: 2000,
+    revocationDate: null,
+    commonAuthorityStatus: 'A',
+    brokerAuthorityStatus: 'N',
+    raw: evidence ? mergeComplaintEvidence(carrier, evidence) : carrier,
+  };
+}
+
+function storedCensus(): Record<string, unknown> {
+  return {
+    totalPowerUnits: 11,
+    complaintCount: 4,
+    censusNote: 'kept',
+    _safer_hhg_audit: { ...saferAudit },
+  };
+}
+
+function assertOtherRawKeys(raw: Record<string, unknown>, stored: Record<string, unknown>) {
+  assert.equal(raw.censusNote, 'kept');
+  assert.deepEqual(raw._safer_hhg_audit, stored._safer_hhg_audit);
+  assert.equal(raw.totalPowerUnits, 40);
+  assert.equal(raw.complaintCount, 99);
+  assert.equal(raw.legalName, 'American Van Lines');
+}
+
+test('an unchanged complaint count still saves evidence when the stored row has none', () => {
+  const stored = storedCensus();
+  const incoming = snapshotFor(4, verifiedComplaintEvidence(4, later));
+  const alreadyHashed = snapshotFor(4);
+  assert.equal(computeFmcsaDataHash(incoming), computeFmcsaDataHash(alreadyHashed));
+
+  const patch = complaintEvidencePersistPatch(stored, incoming);
+  assert.ok(patch);
+  const raw = patch.fmcsa_raw as Record<string, unknown>;
+  assert.deepEqual(readFmcsaComplaintEvidence(raw), verifiedComplaintEvidence(4, later));
+  assert.equal(patch.fmcsa_complaints, 4);
+  assert.equal(patch.complaints_last_12m, 4);
+  assertOtherRawKeys(raw, stored);
+
+  const zeroStored = storedCensus();
+  const zeroIncoming = snapshotFor(0, verifiedComplaintEvidence(0, later));
+  assert.equal(computeFmcsaDataHash(zeroIncoming), computeFmcsaDataHash(snapshotFor(0)));
+  const zeroPatch = complaintEvidencePersistPatch(zeroStored, zeroIncoming);
+  assert.ok(zeroPatch);
+  assert.deepEqual(
+    readFmcsaComplaintEvidence(zeroPatch.fmcsa_raw),
+    verifiedComplaintEvidence(0, later)
+  );
+  assert.equal(zeroPatch.fmcsa_complaints, 0);
+  assert.equal(zeroPatch.complaints_last_12m, 0);
+  assertOtherRawKeys(zeroPatch.fmcsa_raw as Record<string, unknown>, zeroStored);
+});
+
+test('an unchanged verified zero does not rewrite the stored evidence', () => {
+  const stored = {
+    ...storedCensus(),
+    _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, earlier),
+  };
+  const incoming = snapshotFor(0, verifiedComplaintEvidence(0, later));
+  const alreadyHashed = snapshotFor(0, verifiedComplaintEvidence(0, earlier));
+  assert.equal(computeFmcsaDataHash(incoming), computeFmcsaDataHash(alreadyHashed));
+  assert.equal(complaintEvidencePersistPatch(stored, incoming), null);
+  assert.equal(readFmcsaComplaintEvidence(stored)?.retrievedAt, earlier);
+  assert.deepEqual(stored._safer_hhg_audit, saferAudit);
+});
+
+test('a failed lookup is saved as unavailable and a repeat is left alone', () => {
+  const missing = storedCensus();
+  const firstFailure = snapshotFor(null, unavailableComplaintEvidence(later));
+  assert.equal(computeFmcsaDataHash(firstFailure), computeFmcsaDataHash(snapshotFor(null)));
+  const firstPatch = complaintEvidencePersistPatch(missing, firstFailure);
+  assert.ok(firstPatch);
+  assert.deepEqual(
+    readFmcsaComplaintEvidence(firstPatch.fmcsa_raw),
+    unavailableComplaintEvidence(later)
+  );
+  assert.equal(Object.hasOwn(firstPatch, 'fmcsa_complaints'), false);
+  assert.equal(Object.hasOwn(firstPatch, 'complaints_last_12m'), false);
+  assertOtherRawKeys(firstPatch.fmcsa_raw as Record<string, unknown>, missing);
+
+  const stored = {
+    ...storedCensus(),
+    _fmcsaComplaintEvidence: verifiedComplaintEvidence(4, earlier),
+  };
+  const incoming = snapshotFor(null, unavailableComplaintEvidence(later));
+  assert.notEqual(computeFmcsaDataHash(incoming), computeFmcsaDataHash(snapshotFor(4, verifiedComplaintEvidence(4, earlier))));
+
+  const patch = complaintEvidencePersistPatch(stored, incoming);
+  assert.ok(patch);
+  const raw = patch.fmcsa_raw as Record<string, unknown>;
+  assert.deepEqual(readFmcsaComplaintEvidence(raw), unavailableComplaintEvidence(later));
+  assert.equal(Object.hasOwn(patch, 'fmcsa_complaints'), false);
+  assert.equal(Object.hasOwn(patch, 'complaints_last_12m'), false);
+  assertOtherRawKeys(raw, stored);
+
+  const unavailableStored = {
+    ...storedCensus(),
+    _fmcsaComplaintEvidence: unavailableComplaintEvidence(earlier),
+  };
+  const repeat = snapshotFor(null, unavailableComplaintEvidence(later));
+  assert.equal(
+    computeFmcsaDataHash(repeat),
+    computeFmcsaDataHash(snapshotFor(null, unavailableComplaintEvidence(earlier)))
+  );
+  assert.equal(complaintEvidencePersistPatch(unavailableStored, repeat), null);
+  assert.equal(readFmcsaComplaintEvidence(unavailableStored)?.retrievedAt, earlier);
+});
+
+test('recovery after a failed lookup saves the verified count, including zero', () => {
+  const stored = {
+    ...storedCensus(),
+    _fmcsaComplaintEvidence: unavailableComplaintEvidence(earlier),
+  };
+  const incoming = snapshotFor(0, verifiedComplaintEvidence(0, later));
+  const patch = complaintEvidencePersistPatch(stored, incoming);
+  assert.ok(patch);
+  const raw = patch.fmcsa_raw as Record<string, unknown>;
+  assert.deepEqual(readFmcsaComplaintEvidence(raw), verifiedComplaintEvidence(0, later));
+  assert.equal(patch.fmcsa_complaints, 0);
+  assert.equal(patch.complaints_last_12m, 0);
+  assertOtherRawKeys(raw, stored);
+
+  const positive = complaintEvidencePersistPatch(stored, snapshotFor(4, verifiedComplaintEvidence(4, later)));
+  assert.ok(positive);
+  assert.deepEqual(
+    readFmcsaComplaintEvidence(positive.fmcsa_raw),
+    verifiedComplaintEvidence(4, later)
+  );
+  assert.equal(positive.fmcsa_complaints, 4);
+  assert.equal(positive.complaints_last_12m, 4);
+  assertOtherRawKeys(positive.fmcsa_raw as Record<string, unknown>, stored);
+});
+
+test('refresh merges keep stored fmcsa_raw keys the new census object does not have', () => {
+  const stored = storedCensus();
+  const verified = snapshotFor(4, verifiedComplaintEvidence(4, later));
+  const merged = fmcsaRawWithComplaintEvidence(stored, verified);
+  assert.deepEqual(readFmcsaComplaintEvidence(merged), verifiedComplaintEvidence(4, later));
+  assertOtherRawKeys(merged, stored);
+  assert.equal(Object.hasOwn(verified.raw, '_safer_hhg_audit'), false);
+
+  const failed = fmcsaRawWithComplaintEvidence(
+    {
+      ...stored,
+      _fmcsaComplaintEvidence: verifiedComplaintEvidence(4, earlier),
+    },
+    snapshotFor(null, unavailableComplaintEvidence(later))
+  );
+  assert.deepEqual(readFmcsaComplaintEvidence(failed), unavailableComplaintEvidence(later));
+  assertOtherRawKeys(failed, stored);
 });

@@ -2,6 +2,7 @@ import 'server-only';
 
 import { computeReputationScore } from '@/data/seed-companies';
 import {
+  fmcsaRawWithComplaintEvidence,
   verifiedComplaintCount,
   withVerifiedComplaintColumns,
 } from '@/lib/fmcsa/complaint-evidence';
@@ -69,7 +70,7 @@ function buildFmcsaUpdatePayload(
     data_hash: dataHash,
     fmcsa_last_checked: new Date().toISOString(),
     fmcsa_legal_name: snapshot.legalName ?? null,
-    fmcsa_raw: snapshot.raw,
+    fmcsa_raw: fmcsaRawWithComplaintEvidence(company.fmcsa_raw, snapshot),
     services,
     reputation_score: reputationScore,
     last_updated: new Date().toISOString().slice(0, 10),

@@ -84,6 +84,60 @@ export function mergeComplaintEvidence(
   return { ...(raw ?? {}), [FMCSA_COMPLAINT_EVIDENCE_KEY]: evidence };
 }
 
+function asRawRecord(raw: unknown): Record<string, unknown> {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
+  return { ...(raw as Record<string, unknown>) };
+}
+
+function evidenceOnSnapshot(snapshot: {
+  complaintEvidence?: FmcsaComplaintEvidence | null;
+  raw?: unknown;
+}): FmcsaComplaintEvidence | null {
+  return snapshot.complaintEvidence ?? readFmcsaComplaintEvidence(snapshot.raw);
+}
+
+/**
+ * Stored census plus the new carrier snapshot. Keys that exist only on the
+ * stored row, including `_safer_hhg_audit`, stay. The complaints-API record
+ * on the snapshot replaces any older evidence.
+ */
+export function fmcsaRawWithComplaintEvidence(
+  storedRaw: unknown,
+  snapshot: { complaintEvidence?: FmcsaComplaintEvidence | null; raw?: unknown }
+): Record<string, unknown> {
+  const evidence = evidenceOnSnapshot(snapshot);
+  const merged = { ...asRawRecord(storedRaw), ...asRawRecord(snapshot.raw) };
+  if (evidence) merged[FMCSA_COMPLAINT_EVIDENCE_KEY] = evidence;
+  return merged;
+}
+
+/**
+ * Write complaint evidence when the stored row has none, the status changes,
+ * or a verified count changes. The same verified count, including zero, and
+ * the same unavailable status do not need another write. Retrieval time is
+ * the snapshot's time.
+ */
+export function complaintEvidencePersistPatch(
+  storedRaw: unknown,
+  snapshot: { complaintEvidence?: FmcsaComplaintEvidence | null; raw?: unknown }
+): Record<string, unknown> | null {
+  const incoming = evidenceOnSnapshot(snapshot);
+  if (!incoming) return null;
+  const stored = readFmcsaComplaintEvidence(storedRaw);
+  if (stored && stored.status === incoming.status) {
+    if (stored.status === 'unavailable') return null;
+    if (stored.status === 'verified' && stored.count === incoming.count) return null;
+  }
+  const patch: Record<string, unknown> = {
+    fmcsa_raw: fmcsaRawWithComplaintEvidence(storedRaw, snapshot),
+  };
+  if (incoming.status === 'verified') {
+    patch.fmcsa_complaints = incoming.count;
+    patch.complaints_last_12m = incoming.count;
+  }
+  return patch;
+}
+
 /** Count to write on the complaint columns. Null unless the API lookup was verified. */
 export function verifiedComplaintCount(snapshot: {
   complaintEvidence?: FmcsaComplaintEvidence | null;
