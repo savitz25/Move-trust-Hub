@@ -45,6 +45,13 @@ export default function ResourcesPage() {
         , or{' '}
         <Link href="/companies" className="text-primary underline underline-offset-2">compare movers</Link>.
       </p>
+      <p className="text-base text-muted-foreground mb-6 max-w-3xl">
+        Guides sit next to the records. See the{' '}
+        <Link href="/evidence" className="text-primary underline underline-offset-2">evidence inventory</Link>{' '}
+        for official sources and the{' '}
+        <Link href="/about/methodology" className="text-primary underline underline-offset-2">methodology</Link>{' '}
+        for how licensing, complaints, and reviews are shown. Not a ranking. You decide.
+      </p>
 
       <PageHeroCta />
 

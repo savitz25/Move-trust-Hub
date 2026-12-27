@@ -9,6 +9,7 @@ import { MoveEvidenceShowcase } from '@/components/intelligence/MoveEvidenceShow
 import { LocalMoversMapLoader } from '@/components/map/local-movers-map-loader';
 import { getMoveHomeIntelligenceSnapshot } from '@/lib/intelligence/home-snapshot';
 import { absoluteDocumentTitle, formatDocumentTitle } from '@/lib/seo/document-title';
+import { JsonLd } from '@/lib/seo/json-ld';
 import {
   buildOpenGraph,
   buildTwitter,
@@ -46,6 +47,30 @@ export default async function EvidencePage() {
   const payload = await getMoveHomeIntelligenceSnapshot();
   return (
     <div className="flex flex-col">
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'CollectionPage',
+              '@id': `${EVIDENCE_CANONICAL}#page`,
+              name: 'Evidence inventory',
+              description: EVIDENCE_DESCRIPTION,
+              url: EVIDENCE_CANONICAL,
+              isPartOf: { '@id': `${SITE_URL}/#website` },
+              about: { '@id': `${SITE_URL}/#organization` },
+            },
+            {
+              '@type': 'BreadcrumbList',
+              '@id': `${EVIDENCE_CANONICAL}#breadcrumb`,
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+                { '@type': 'ListItem', position: 2, name: 'Evidence inventory', item: EVIDENCE_CANONICAL },
+              ],
+            },
+          ],
+        }}
+      />
       <HomeIntelEvents />
       <section className="move-section border-b border-border/60">
         <div className="move-section-inner">
