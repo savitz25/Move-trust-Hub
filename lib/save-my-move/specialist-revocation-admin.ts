@@ -6,7 +6,12 @@ import {
   type RevocationPorts,
   type SpecialistLinkRecord,
 } from "@/lib/save-my-move/specialist-revocation";
-import { tombstoneConsumeDecision } from "@/lib/save-my-move/linked-account-deletion";
+import {
+  identityIlikeExact,
+  isMissingIdentityColumn,
+  normalizeIdentityToken,
+  tombstoneConsumeDecision,
+} from "@/lib/save-my-move/linked-account-deletion";
 
 const PRODUCTION_MOVE_AUDIENCE = "https://www.movetrusthub.com";
 
@@ -19,6 +24,9 @@ type Admin = {
     };
     select: (columns: string) => {
       eq: (column: string, value: string) => {
+        maybeSingle: () => Promise<{ data: unknown; error: QueryError }>;
+      };
+      ilike: (column: string, value: string) => {
         maybeSingle: () => Promise<{ data: unknown; error: QueryError }>;
       };
     };
@@ -39,6 +47,18 @@ type Admin = {
   };
 };
 
+async function lookupNormalized(
+  admin: Admin,
+  table: string,
+  keyColumn: string,
+  rawColumn: string,
+  value: string,
+): Promise<{ data: unknown; error: QueryError }> {
+  const byKey = await admin.from(table).select(rawColumn).eq(keyColumn, normalizeIdentityToken(value)).maybeSingle();
+  if (!isMissingIdentityColumn(byKey.error)) return byKey;
+  return admin.from(table).select(rawColumn).ilike(rawColumn, identityIlikeExact(value)).maybeSingle();
+}
+
 /**
  * Production ports for specialist revocation.
  * This function is not called unless a production verification key is configured.
@@ -48,17 +68,23 @@ export function productionRevocationPorts(): RevocationPorts {
   const admin = createAdminClient() as unknown as Admin;
   return {
     async consumeAssertion(input) {
-      const subject = await admin.from("consumer_identity_tombstones")
-        .select("ask_sub")
-        .eq("ask_sub", input.askSub)
-        .maybeSingle();
-      const jtiHit = subject.error || subject.data
-        ? { data: null, error: null }
-        : await admin.from("consumer_identity_tombstone_assertions")
-          .select("jti")
-          .eq("jti", input.jti)
-          .maybeSingle();
+      const subject = await lookupNormalized(
+        admin,
+        "consumer_identity_tombstones",
+        "ask_sub_key",
+        "ask_sub",
+        input.askSub,
+      );
+      const jtiHit = await lookupNormalized(
+        admin,
+        "consumer_identity_tombstone_assertions",
+        "jti_key",
+        "jti",
+        input.jti,
+      );
       const decision = tombstoneConsumeDecision({
+        askSub: input.askSub,
+        jti: input.jti,
         subjectError: subject.error,
         subjectRow: subject.data,
         jtiError: jtiHit.error,

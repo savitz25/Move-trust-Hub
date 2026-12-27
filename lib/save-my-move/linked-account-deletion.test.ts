@@ -20,6 +20,7 @@ import {
   applyDeletionPlan,
   assertionReplayDecision,
   deleteLinkedConsumerAccount,
+  IDENTITY_TOMBSTONE_RPC_REQUIRED,
   planLinkedAccountDeletion,
   relinkDecision,
   tombstoneConsumeDecision,
@@ -166,6 +167,11 @@ test("identity drafts keep ON DELETE RESTRICT and the gate 3 tombstone has no au
   assert.match(gate, /identity_replay_refused/);
   assert.match(gate, /LINK_REVOKED/);
   assert.match(gate, /ON DELETE RESTRICT/);
+  assert.match(gate, /pg_catalog\.lower\(pg_catalog\.btrim\(/);
+  assert.match(gate, /BEFORE INSERT OR UPDATE ON public\.consumed_assertions/);
+  assert.match(gate, /BEFORE INSERT OR UPDATE ON public\.consumer_identity_links/);
+  assert.doesNotMatch(gate, /BEFORE INSERT ON public\.consumed_assertions/);
+  assert.doesNotMatch(gate, /BEFORE INSERT ON public\.consumer_identity_links/);
   assert.doesNotMatch(gate, /on\s+delete\s+cascade/i);
   assert.doesNotMatch(gate, /DROP CONSTRAINT[^;]*consumer_identity_links_move_user_id_fkey/i);
   const tombstoneTable = gate.slice(
@@ -180,7 +186,11 @@ test("identity drafts keep ON DELETE RESTRICT and the gate 3 tombstone has no au
 test("legacy identity undo aborts when any live or revoked identity row exists", () => {
   const sql = readRepo("supabase/drafts/ROLLBACK-mth-unified-move-007-identity-rls-v2.sql");
   assert.match(sql, /HARD GUARD/);
+  assert.match(sql, /ON_ERROR_STOP/);
+  assert.match(sql, /STATUS: NOT APPLIED/);
   assertIdentityUndoScript(sql);
+  const unwrapped = sql.replace(/^\s*BEGIN;\s*$/m, "").replace(/^\s*COMMIT;\s*$/m, "");
+  assert.throws(() => assertIdentityUndoScript(unwrapped), /identity_undo_transaction_missing/);
   assert.throws(() => assertIdentityUndoAllowed({ links: 1, assertions: 0, tombstones: 0 }), new RegExp(IDENTITY_UNDO_ABORT));
   assert.throws(() => assertIdentityUndoAllowed({ links: 0, assertions: 2, tombstones: 0 }), new RegExp(IDENTITY_UNDO_ABORT));
   assert.throws(() => assertIdentityUndoAllowed({ links: 0, assertions: 0, tombstones: 1 }), new RegExp(IDENTITY_UNDO_ABORT));
@@ -197,40 +207,83 @@ test("account deletion delegates to the tombstone flow and does not weaken the f
   assert.doesNotMatch(account, /from\('consumed_assertions'\)/);
   assert.doesNotMatch(account, /on\s+delete\s+cascade/i);
   const consumeBody = consume.slice(consume.indexOf("async consumeAssertion"), consume.indexOf("async readLink"));
-  assert.ok(consumeBody.indexOf("consumer_identity_tombstones") >= 0);
+  assert.ok(consumeBody.indexOf("ask_sub_key") >= 0);
+  assert.ok(consumeBody.indexOf("normalizeIdentityToken") < 0 || consume.includes("normalizeIdentityToken"));
   assert.ok(consumeBody.indexOf("consumer_identity_tombstones") < consumeBody.indexOf('from("consumed_assertions")'));
+  const deletion = readRepo("lib/save-my-move/linked-account-deletion.ts");
+  const deleter = deletion.slice(
+    deletion.indexOf("export async function deleteLinkedConsumerAccount"),
+    deletion.indexOf("function applyStepToState"),
+  );
+  assert.match(deleter, /throw new Error\(IDENTITY_TOMBSTONE_RPC_REQUIRED\)/);
+  assert.equal(IDENTITY_TOMBSTONE_RPC_REQUIRED, "identity_tombstone_rpc_required");
+  assert.doesNotMatch(deleter, /consumer_identity_links/);
+  assert.doesNotMatch(deleter, /consumed_assertions/);
+  assert.doesNotMatch(deleter, /consumer_identity_tombstones/);
+});
+
+function consumeDecision(
+  overrides: Partial<Parameters<typeof tombstoneConsumeDecision>[0]> = {},
+) {
+  return tombstoneConsumeDecision({
+    askSub: "ask-subject",
+    jti: "assertion-jti",
+    subjectError: null,
+    subjectRow: null,
+    jtiError: null,
+    jtiRow: null,
+    ...overrides,
+  });
+}
+
+test("tombstone refusal matches a trimmed lowercase ask_sub or jti", () => {
+  const row = link({ askSub: " Ask-Subject " });
+  const steps = planLinkedAccountDeletion({
+    moveUserId: USER_ID,
+    nowIso: NOW,
+    link: row,
+    assertionJtis: [" Assertion-JTI "],
+  });
+  const tombstone = steps.find((step) => step.op === "insert_tombstone");
+  assert.equal(tombstone?.op === "insert_tombstone" ? tombstone.tombstone.askSub : "", "ask-subject");
+  assert.deepEqual(tombstone?.op === "insert_tombstone" ? [...tombstone.tombstone.assertionJtis] : [], ["assertion-jti"]);
+  const state = emptyState({
+    links: [row],
+    assertions: [{ jti: " Assertion-JTI ", askSub: " Ask-Subject " }],
+  });
+  applyDeletionPlan(state, steps);
+  assert.equal(state.links.length, 0);
+  assert.equal(assertionReplayDecision(state, { jti: "assertion-jti", askSub: "other-subject" }), "replay");
+  assert.equal(assertionReplayDecision(state, { jti: "fresh-jti", askSub: "ASK-SUBJECT" }), "replay");
+  assert.equal(relinkDecision(state, "  ask-subject"), "LINK_REVOKED");
+  assert.equal(consumeDecision({
+    askSub: " ASK-SUBJECT ",
+    jti: "other-jti",
+    subjectRow: { ask_sub: "ask-subject" },
+  }), "replay");
+  assert.equal(consumeDecision({
+    askSub: "other-subject",
+    jti: " Assertion-Jti ",
+    jtiRow: { jti: "assertion-jti" },
+  }), "replay");
+  assert.equal(consumeDecision({
+    subjectRow: { ask_sub: "different-subject" },
+    jtiRow: { jti: "different-jti" },
+  }), "clear");
 });
 
 test("tombstone consume decision refuses a deleted subject or jti and ignores a missing draft", () => {
-  assert.equal(tombstoneConsumeDecision({
-    subjectError: null,
-    subjectRow: { ask_sub: "ask-subject" },
-    jtiError: null,
-    jtiRow: null,
-  }), "replay");
-  assert.equal(tombstoneConsumeDecision({
-    subjectError: null,
-    subjectRow: null,
-    jtiError: null,
-    jtiRow: { jti: "assertion-jti" },
-  }), "replay");
-  assert.equal(tombstoneConsumeDecision({
-    subjectError: null,
-    subjectRow: null,
-    jtiError: null,
-    jtiRow: null,
-  }), "clear");
-  assert.equal(tombstoneConsumeDecision({
+  assert.equal(consumeDecision({ subjectRow: { ask_sub: "ask-subject" } }), "replay");
+  assert.equal(consumeDecision({ jtiRow: { jti: "assertion-jti" } }), "replay");
+  assert.equal(consumeDecision(), "clear");
+  assert.equal(consumeDecision({
     subjectError: { code: "42P01", message: 'relation "public.consumer_identity_tombstones" does not exist' },
-    subjectRow: null,
-    jtiError: null,
-    jtiRow: null,
   }), "absent");
-  assert.equal(tombstoneConsumeDecision({
+  assert.equal(consumeDecision({
+    subjectError: { code: "PGRST204", message: "Could not find the 'ask_sub_key' column of 'consumer_identity_tombstones' in the schema cache" },
+  }), "error");
+  assert.equal(consumeDecision({
     subjectError: { code: "57014", message: "canceling statement due to statement timeout" },
-    subjectRow: null,
-    jtiError: null,
-    jtiRow: null,
   }), "error");
 });
 
@@ -244,12 +297,12 @@ type Stored = {
 
 function deletionAdmin(options: {
   userId: string;
-  rpc?: "missing" | "tombstoned" | "empty" | "restrict";
+  rpc?: "missing" | "undefined_function" | "tombstoned" | "empty" | "restrict";
   link?: Record<string, unknown> | null;
   linkMissing?: boolean;
   assertions?: Record<string, unknown>[];
   tombstoneMissing?: boolean;
-  failDeleteAssertionsOnce?: boolean;
+  failSavedDelete?: boolean;
 }): LinkedDeletionAdmin & { ops: string[]; stored: Stored } {
   const ops: string[] = [];
   const stored: Stored = {
@@ -259,7 +312,6 @@ function deletionAdmin(options: {
     tombstoneJtis: [],
     userDeleted: false,
   };
-  let assertionDeletes = 0;
   const selectEq = (table: string, column: string, value: string): EqBuilder => {
     const promise: Promise<EqResult> = Promise.resolve().then(() => {
       ops.push(`select:${table}`);
@@ -316,11 +368,10 @@ function deletionAdmin(options: {
           return {
             async eq(column: string, value: string) {
               ops.push(`delete:${table}`);
+              if (options.failSavedDelete && table === "saved_inventories") {
+                return { error: { message: "saved_delete_failed" } };
+              }
               if (table === "consumed_assertions") {
-                assertionDeletes += 1;
-                if (options.failDeleteAssertionsOnce && assertionDeletes === 1) {
-                  return { error: { message: "canceling statement" } };
-                }
                 stored.assertions = stored.assertions.filter((row) => row[column] !== value);
               }
               if (table === "consumer_identity_links" && stored.link && stored.link[column] === value) stored.link = null;
@@ -333,6 +384,15 @@ function deletionAdmin(options: {
     async rpc(fn: string) {
       ops.push(`rpc:${fn}`);
       if (options.rpc === "restrict") return { data: null, error: { message: "identity_fk_restrict_required" } };
+      if (options.rpc === "undefined_function") {
+        return {
+          data: null,
+          error: {
+            code: "42883",
+            message: "function public.mth_tombstone_linked_identity(uuid, timestamptz) does not exist",
+          },
+        };
+      }
       if (options.rpc === "empty") return { data: null, error: null };
       if (options.rpc === "tombstoned") {
         if (stored.link) {
@@ -381,62 +441,53 @@ function dbLink(overrides: Record<string, unknown> = {}): Record<string, unknown
   };
 }
 
-test("admin deletion of a linked account keeps RESTRICT, writes the tombstone, and then deletes the user", async () => {
+test("admin deletion calls the tombstone rpc and then deletes saved rows and the user", async () => {
   const admin = deletionAdmin({
     userId: USER_ID,
+    rpc: "tombstoned",
     link: dbLink(),
     assertions: [{ jti: "assertion-jti", ask_sub: "ask-subject" }],
   });
   const result = await deleteLinkedConsumerAccount(admin, USER_ID, NOW);
   assert.deepEqual(result, { deleted: true, tombstoned: true });
-  const insertTombstone = admin.ops.indexOf("insert:consumer_identity_tombstones");
-  const insertJti = admin.ops.indexOf("insert:consumer_identity_tombstone_assertions");
-  const deleteAssertions = admin.ops.indexOf("delete:consumed_assertions");
-  const deleteLink = admin.ops.indexOf("delete:consumer_identity_links");
+  assert.equal(admin.ops[0], "rpc:mth_tombstone_linked_identity");
+  assert.equal(admin.ops.some((op) => op.startsWith("insert:")), false);
+  assert.equal(admin.ops.includes("delete:consumer_identity_links"), false);
+  assert.equal(admin.ops.includes("delete:consumed_assertions"), false);
   const deleteUser = admin.ops.indexOf("deleteUser");
-  assert.ok(insertTombstone >= 0 && insertTombstone < insertJti);
-  assert.ok(insertJti < deleteAssertions && deleteAssertions < deleteLink && deleteLink < deleteUser);
+  assert.ok(deleteUser > 0);
   assert.equal(admin.stored.link, null);
-  assert.equal(admin.stored.assertions.length, 0);
   assert.equal(admin.stored.userDeleted, true);
-  assert.equal(admin.stored.tombstones[0]?.revoked_at, REVOKED_AT);
-  assert.deepEqual(admin.stored.tombstones[0]?.assertion_jtis, ["assertion-jti"]);
-  assert.equal(tombstoneConsumeDecision({
-    subjectError: null,
+  assert.equal(consumeDecision({
     subjectRow: admin.stored.tombstones[0] ?? null,
-    jtiError: null,
-    jtiRow: null,
   }), "replay");
-  assert.equal(tombstoneConsumeDecision({
-    subjectError: null,
+  assert.equal(consumeDecision({
     subjectRow: null,
-    jtiError: null,
     jtiRow: admin.stored.tombstoneJtis[0] ?? null,
   }), "replay");
-  for (const [table] of [
-    ["saved_inventories"],
-    ["saved_movers"],
-    ["saved_comparisons"],
-    ["saved_move_plans"],
-    ["user_profiles"],
-  ]) {
+  for (const table of ["saved_inventories", "saved_movers", "saved_comparisons", "saved_move_plans", "user_profiles"]) {
     assert.ok(admin.ops.includes(`delete:${table}`));
-    assert.ok(admin.ops.indexOf(`delete:${table}`) > deleteLink);
     assert.ok(admin.ops.indexOf(`delete:${table}`) < deleteUser);
   }
 });
 
-test("a linked account is kept when the tombstone table is missing or the foreign key is not RESTRICT", async () => {
-  const missing = deletionAdmin({
-    userId: USER_ID,
-    link: dbLink({ revoked_at: null }),
-    assertions: [{ jti: "assertion-jti", ask_sub: "ask-subject" }],
-    tombstoneMissing: true,
-  });
-  await assert.rejects(deleteLinkedConsumerAccount(missing, USER_ID, NOW), /identity_tombstone_required/);
-  assert.equal(missing.stored.userDeleted, false);
-  assert.ok(missing.stored.link);
-  assert.equal(missing.ops.includes("deleteUser"), false);
+test("a missing tombstone rpc fails closed and a non-RESTRICT foreign key keeps the account", async () => {
+  for (const rpc of ["missing", "undefined_function"] as const) {
+    const missing = deletionAdmin({
+      userId: USER_ID,
+      rpc,
+      link: dbLink({ revoked_at: null }),
+      assertions: [{ jti: "assertion-jti", ask_sub: "ask-subject" }],
+    });
+    await assert.rejects(
+      deleteLinkedConsumerAccount(missing, USER_ID, NOW),
+      new RegExp(IDENTITY_TOMBSTONE_RPC_REQUIRED),
+    );
+    assert.equal(missing.stored.userDeleted, false);
+    assert.ok(missing.stored.link);
+    assert.equal(missing.ops.some((op) => op.startsWith("insert:") || op.startsWith("delete:")), false);
+    assert.equal(missing.ops.includes("deleteUser"), false);
+  }
 
   const restrict = deletionAdmin({ userId: USER_ID, rpc: "restrict", link: dbLink() });
   await assert.rejects(deleteLinkedConsumerAccount(restrict, USER_ID, NOW), /identity_fk_restrict_required/);
@@ -444,12 +495,19 @@ test("a linked account is kept when the tombstone table is missing or the foreig
   assert.ok(restrict.stored.link);
 });
 
-test("a missing identity draft still deletes an unlinked auth user, and the rpc path does not delete the link twice", async () => {
-  const unlinked = deletionAdmin({ userId: USER_ID, linkMissing: true });
+test("an empty tombstone rpc deletes an unlinked auth user and does not delete the link twice", async () => {
+  const closed = deletionAdmin({ userId: USER_ID, linkMissing: true });
+  await assert.rejects(
+    deleteLinkedConsumerAccount(closed, USER_ID, NOW),
+    new RegExp(IDENTITY_TOMBSTONE_RPC_REQUIRED),
+  );
+  assert.equal(closed.stored.userDeleted, false);
+
+  const unlinked = deletionAdmin({ userId: USER_ID, rpc: "empty", linkMissing: true });
   const missingDraft = await deleteLinkedConsumerAccount(unlinked, USER_ID, NOW);
   assert.deepEqual(missingDraft, { deleted: true, tombstoned: false });
   assert.equal(unlinked.stored.userDeleted, true);
-  assert.equal(unlinked.ops.includes("insert:consumer_identity_tombstones"), false);
+  assert.equal(unlinked.ops.some((op) => op.startsWith("insert:")), false);
 
   const rpc = deletionAdmin({
     userId: USER_ID,
@@ -462,29 +520,22 @@ test("a missing identity draft still deletes an unlinked auth user, and the rpc 
   assert.equal(rpc.ops.includes("delete:consumer_identity_links"), false);
   assert.equal(rpc.stored.userDeleted, true);
   assert.equal(rpc.stored.link, null);
-  assert.equal(tombstoneConsumeDecision({
-    subjectError: null,
+  assert.equal(consumeDecision({
     subjectRow: rpc.stored.tombstones[0] ?? null,
-    jtiError: null,
-    jtiRow: null,
   }), "replay");
 });
 
-test("a partial linked delete can be retried without dropping the tombstone or the auth user early", async () => {
+test("a saved-row delete failure after the tombstone rpc does not delete the auth user", async () => {
   const admin = deletionAdmin({
     userId: USER_ID,
+    rpc: "tombstoned",
     link: dbLink(),
     assertions: [{ jti: "assertion-jti", ask_sub: "ask-subject" }],
-    failDeleteAssertionsOnce: true,
+    failSavedDelete: true,
   });
-  await assert.rejects(deleteLinkedConsumerAccount(admin, USER_ID, NOW), /identity_link_delete_failed/);
+  await assert.rejects(deleteLinkedConsumerAccount(admin, USER_ID, NOW), /saved_delete_failed/);
   assert.equal(admin.stored.userDeleted, false);
-  assert.ok(admin.stored.link);
-  assert.equal(admin.stored.tombstones.length, 1);
-  const retried = await deleteLinkedConsumerAccount(admin, USER_ID, NOW);
-  assert.deepEqual(retried, { deleted: true, tombstoned: true });
+  assert.equal(admin.ops.includes("deleteUser"), false);
+  assert.equal(admin.ops[0], "rpc:mth_tombstone_linked_identity");
   assert.equal(admin.stored.link, null);
-  assert.equal(admin.stored.assertions.length, 0);
-  assert.equal(admin.stored.userDeleted, true);
-  assert.equal(admin.stored.tombstones.length, 1);
 });

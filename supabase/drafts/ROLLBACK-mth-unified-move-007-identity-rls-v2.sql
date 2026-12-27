@@ -3,21 +3,27 @@
 -- Legacy undo script named by mth-unified-move-007-identity-rls-v2-NOT-APPLIED.sql.
 -- STATUS: NOT APPLIED. Do not execute against production or any shared database.
 --
--- HARD GUARD: this script aborts when any consumer_identity_links,
--- consumed_assertions, consumer_identity_tombstones, or
--- consumer_identity_tombstone_assertions row exists, including revoked links
--- and account-deletion tombstones. Do not remove the DO block.
+-- HARD GUARD: this script is one explicit transaction. BEGIN starts it and
+-- COMMIT ends it. The DO block aborts that transaction when any
+-- consumer_identity_links, consumed_assertions, consumer_identity_tombstones,
+-- or consumer_identity_tombstone_assertions row exists, including revoked links
+-- and account-deletion tombstones. A RAISE EXCEPTION aborts the transaction
+-- even when psql is not using ON_ERROR_STOP. Statements after the guard,
+-- including DROP statements if they are uncommented, then fail until the
+-- transaction ends, and COMMIT rolls the aborted transaction back.
+-- Do not remove the BEGIN, the DO block, or the COMMIT.
 -- Do not change consumer_identity_links(move_user_id) from ON DELETE RESTRICT
 -- to ON DELETE CASCADE. A tombstone is not live link state that this script may
 -- discard. Application counterpart: assertIdentityUndoAllowed in
 -- lib/save-my-move/identity-undo-guard.ts.
 --
--- The DROP statements below are intentionally commented. A partial run must not
--- drop identity tables. Uncommenting them is outside this guard and is refused
--- while any counted row exists because the DO block runs first.
+-- The DROP statements below stay commented. They sit inside the transaction so
+-- an uncommented DROP still cannot commit after the guard raises.
 -- =============================================================================
 
--- Runtime check. This is the first executable statement.
+-- First executable statement. Holds every later statement in one transaction.
+BEGIN;
+
 DO $identity_undo_guard$
 DECLARE
   v_live bigint := 0;
@@ -50,3 +56,5 @@ $identity_undo_guard$;
 -- DROP TABLE IF EXISTS public.consumer_identity_tombstones;
 -- DROP TABLE IF EXISTS public.consumer_identity_links;
 -- DROP TABLE IF EXISTS public.mth_provision_leases;
+
+COMMIT;

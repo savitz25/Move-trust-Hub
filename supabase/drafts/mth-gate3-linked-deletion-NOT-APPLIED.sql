@@ -13,7 +13,9 @@
 --     with no foreign key to auth.users, so the auth user can be deleted after the
 --     link row is removed without losing the revocation record.
 --   * Assertion jtis are copied onto the tombstone before consumed_assertions and
---     the link row are deleted. A later insert of the same jti or ask_sub is refused.
+--     the link row are deleted. A later insert or update of the same jti or
+--     ask_sub is refused. Comparison is lower(btrim(...)), so case or surrounding
+--     whitespace cannot bypass the tombstone.
 --   * service_role only. FORCE ROW LEVEL SECURITY. No anon or authenticated grant.
 -- =============================================================================
 
@@ -44,6 +46,7 @@ $gate3_fk_restrict$;
 
 CREATE TABLE IF NOT EXISTS public.consumer_identity_tombstones (
   ask_sub text NOT NULL,
+  ask_sub_key text GENERATED ALWAYS AS (pg_catalog.lower(pg_catalog.btrim(ask_sub))) STORED NOT NULL,
   former_move_user_id uuid NOT NULL,
   method text NOT NULL,
   linked_at timestamptz NOT NULL,
@@ -53,6 +56,7 @@ CREATE TABLE IF NOT EXISTS public.consumer_identity_tombstones (
   reason text NOT NULL,
   assertion_jtis text[] NOT NULL DEFAULT '{}',
   CONSTRAINT consumer_identity_tombstones_pkey PRIMARY KEY (ask_sub),
+  CONSTRAINT consumer_identity_tombstones_ask_sub_key_key UNIQUE (ask_sub_key),
   CONSTRAINT consumer_identity_tombstones_former_user_key UNIQUE (former_move_user_id),
   CONSTRAINT consumer_identity_tombstones_method_check CHECK (
     method IN ('verified_ownership', 'new_specialist_account')
@@ -69,8 +73,11 @@ CREATE TABLE IF NOT EXISTS public.consumer_identity_tombstones (
 
 CREATE TABLE IF NOT EXISTS public.consumer_identity_tombstone_assertions (
   jti text NOT NULL,
+  jti_key text GENERATED ALWAYS AS (pg_catalog.lower(pg_catalog.btrim(jti))) STORED NOT NULL,
   ask_sub text NOT NULL,
+  ask_sub_key text GENERATED ALWAYS AS (pg_catalog.lower(pg_catalog.btrim(ask_sub))) STORED NOT NULL,
   CONSTRAINT consumer_identity_tombstone_assertions_pkey PRIMARY KEY (jti),
+  CONSTRAINT consumer_identity_tombstone_assertions_jti_key_key UNIQUE (jti_key),
   CONSTRAINT consumer_identity_tombstone_assertions_ask_sub_fkey
     FOREIGN KEY (ask_sub) REFERENCES public.consumer_identity_tombstones (ask_sub) ON DELETE RESTRICT,
   CONSTRAINT consumer_identity_tombstone_assertions_jti_check CHECK (
@@ -95,10 +102,15 @@ AS $gate3_refuse_assertion$
 BEGIN
   IF EXISTS (
     SELECT 1 FROM public.consumer_identity_tombstones existing
-    WHERE existing.ask_sub = NEW.ask_sub
+    WHERE existing.ask_sub_key = pg_catalog.lower(pg_catalog.btrim(NEW.ask_sub))
+       OR EXISTS (
+         SELECT 1
+         FROM pg_catalog.unnest(existing.assertion_jtis) AS stored(jti)
+         WHERE pg_catalog.lower(pg_catalog.btrim(stored.jti)) = pg_catalog.lower(pg_catalog.btrim(NEW.jti))
+       )
   ) OR EXISTS (
     SELECT 1 FROM public.consumer_identity_tombstone_assertions existing
-    WHERE existing.jti = NEW.jti
+    WHERE existing.jti_key = pg_catalog.lower(pg_catalog.btrim(NEW.jti))
   ) THEN
     RAISE EXCEPTION 'identity_replay_refused';
   END IF;
@@ -110,7 +122,7 @@ REVOKE ALL ON FUNCTION public.mth_refuse_tombstoned_assertion() FROM PUBLIC, ano
 
 DROP TRIGGER IF EXISTS consumed_assertions_refuse_tombstone ON public.consumed_assertions;
 CREATE TRIGGER consumed_assertions_refuse_tombstone
-  BEFORE INSERT ON public.consumed_assertions
+  BEFORE INSERT OR UPDATE ON public.consumed_assertions
   FOR EACH ROW
   EXECUTE FUNCTION public.mth_refuse_tombstoned_assertion();
 
@@ -122,7 +134,7 @@ AS $gate3_refuse_relink$
 BEGIN
   IF EXISTS (
     SELECT 1 FROM public.consumer_identity_tombstones existing
-    WHERE existing.ask_sub = NEW.ask_sub
+    WHERE existing.ask_sub_key = pg_catalog.lower(pg_catalog.btrim(NEW.ask_sub))
   ) THEN
     RAISE EXCEPTION 'LINK_REVOKED';
   END IF;
@@ -134,7 +146,7 @@ REVOKE ALL ON FUNCTION public.mth_refuse_tombstoned_relink() FROM PUBLIC, anon, 
 
 DROP TRIGGER IF EXISTS consumer_identity_links_refuse_tombstone ON public.consumer_identity_links;
 CREATE TRIGGER consumer_identity_links_refuse_tombstone
-  BEFORE INSERT ON public.consumer_identity_links
+  BEFORE INSERT OR UPDATE ON public.consumer_identity_links
   FOR EACH ROW
   EXECUTE FUNCTION public.mth_refuse_tombstoned_relink();
 
@@ -162,13 +174,14 @@ BEGIN
   END IF;
   IF EXISTS (
     SELECT 1 FROM public.consumer_identity_tombstones tombstone
-    WHERE tombstone.ask_sub = p_ask_sub
+    WHERE tombstone.ask_sub_key = pg_catalog.lower(pg_catalog.btrim(p_ask_sub))
   ) THEN
     RAISE EXCEPTION 'LINK_REVOKED';
   END IF;
   IF EXISTS (
     SELECT 1 FROM public.consumer_identity_links existing
-    WHERE existing.ask_sub = p_ask_sub AND existing.revoked_at IS NOT NULL
+    WHERE pg_catalog.lower(pg_catalog.btrim(existing.ask_sub)) = pg_catalog.lower(pg_catalog.btrim(p_ask_sub))
+      AND existing.revoked_at IS NOT NULL
   ) THEN
     RAISE EXCEPTION 'LINK_REVOKED';
   END IF;
@@ -206,6 +219,7 @@ DECLARE
   v_generation bigint;
   v_jtis text[];
   v_former uuid;
+  v_stored_ask text;
 BEGIN
   IF p_move_user_id IS NULL OR p_now IS NULL THEN
     RAISE EXCEPTION 'identity_link_delete_failed';
@@ -235,41 +249,50 @@ BEGIN
   SELECT coalesce(array_agg(assertion.jti ORDER BY assertion.jti), '{}'::text[])
   INTO v_jtis
   FROM public.consumed_assertions assertion
-  WHERE assertion.ask_sub = v_ask_sub;
+  WHERE pg_catalog.lower(pg_catalog.btrim(assertion.ask_sub)) = pg_catalog.lower(pg_catalog.btrim(v_ask_sub));
 
-  INSERT INTO public.consumer_identity_tombstones (
-    ask_sub, former_move_user_id, method, linked_at, revoked_at, deleted_at,
-    session_generation, reason, assertion_jtis
-  ) VALUES (
-    v_ask_sub, p_move_user_id, v_method, v_linked_at, coalesce(v_revoked_at, p_now), p_now,
-    v_generation, 'account_deleted', v_jtis
-  )
-  ON CONFLICT (ask_sub) DO NOTHING;
-
-  SELECT tombstone.former_move_user_id INTO v_former
+  SELECT tombstone.ask_sub, tombstone.former_move_user_id INTO v_stored_ask, v_former
   FROM public.consumer_identity_tombstones tombstone
-  WHERE tombstone.ask_sub = v_ask_sub;
-  IF v_former IS DISTINCT FROM p_move_user_id THEN
+  WHERE tombstone.ask_sub_key = pg_catalog.lower(pg_catalog.btrim(v_ask_sub))
+  FOR UPDATE;
+  IF FOUND AND v_former IS DISTINCT FROM p_move_user_id THEN
     RAISE EXCEPTION 'identity_tombstone_conflict';
   END IF;
-
-  INSERT INTO public.consumer_identity_tombstone_assertions (jti, ask_sub)
-  SELECT assertion.jti, assertion.ask_sub
-  FROM public.consumed_assertions assertion
-  WHERE assertion.ask_sub = v_ask_sub
-  ON CONFLICT (jti) DO NOTHING;
+  IF NOT FOUND THEN
+    INSERT INTO public.consumer_identity_tombstones (
+      ask_sub, former_move_user_id, method, linked_at, revoked_at, deleted_at,
+      session_generation, reason, assertion_jtis
+    ) VALUES (
+      v_ask_sub, p_move_user_id, v_method, v_linked_at, coalesce(v_revoked_at, p_now), p_now,
+      v_generation, 'account_deleted', v_jtis
+    );
+    v_stored_ask := v_ask_sub;
+  END IF;
 
   IF EXISTS (
     SELECT 1
     FROM public.consumer_identity_tombstone_assertions copied
-    JOIN public.consumed_assertions assertion ON assertion.jti = copied.jti
-    WHERE assertion.ask_sub = v_ask_sub
-      AND copied.ask_sub IS DISTINCT FROM v_ask_sub
+    JOIN public.consumed_assertions assertion
+      ON copied.jti_key = pg_catalog.lower(pg_catalog.btrim(assertion.jti))
+    WHERE pg_catalog.lower(pg_catalog.btrim(assertion.ask_sub)) = pg_catalog.lower(pg_catalog.btrim(v_ask_sub))
+      AND pg_catalog.lower(pg_catalog.btrim(copied.ask_sub)) IS DISTINCT FROM pg_catalog.lower(pg_catalog.btrim(v_ask_sub))
   ) THEN
     RAISE EXCEPTION 'identity_tombstone_conflict';
   END IF;
 
-  DELETE FROM public.consumed_assertions WHERE ask_sub = v_ask_sub;
+  INSERT INTO public.consumer_identity_tombstone_assertions (jti, ask_sub)
+  SELECT assertion.jti, v_stored_ask
+  FROM public.consumed_assertions assertion
+  WHERE pg_catalog.lower(pg_catalog.btrim(assertion.ask_sub)) = pg_catalog.lower(pg_catalog.btrim(v_ask_sub))
+    AND NOT EXISTS (
+      SELECT 1
+      FROM public.consumer_identity_tombstone_assertions existing
+      WHERE existing.jti_key = pg_catalog.lower(pg_catalog.btrim(assertion.jti))
+        AND pg_catalog.lower(pg_catalog.btrim(existing.ask_sub)) = pg_catalog.lower(pg_catalog.btrim(v_ask_sub))
+    );
+
+  DELETE FROM public.consumed_assertions
+  WHERE pg_catalog.lower(pg_catalog.btrim(ask_sub)) = pg_catalog.lower(pg_catalog.btrim(v_ask_sub));
   DELETE FROM public.consumer_identity_links WHERE move_user_id = p_move_user_id;
   RETURN v_ask_sub;
 END

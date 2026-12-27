@@ -1,8 +1,10 @@
 /**
  * Hard stop for the legacy identity undo script.
  * Running that script while any link, consumed assertion, or account-deletion
- * tombstone exists would destroy replay evidence. The SQL file raises
- * identity_undo_aborted before any other statement. Destructive drops stay commented.
+ * tombstone exists would destroy replay evidence. The SQL file wraps the
+ * guard and any later statements in BEGIN ... COMMIT, so a raised
+ * identity_undo_aborted aborts that transaction even without ON_ERROR_STOP.
+ * Destructive drops stay commented.
  */
 export const IDENTITY_UNDO_ABORT = "identity_undo_aborted: live linked or revoked rows exist";
 
@@ -46,4 +48,9 @@ export function assertIdentityUndoScript(sql: string): void {
   if (!/consumer_identity_tombstone_assertions/.test(live)) throw new Error("identity_undo_guard_incomplete");
   if (/drop\s+table/i.test(live)) throw new Error("identity_undo_destructive_sql");
   if (/on\s+delete\s+cascade/i.test(live)) throw new Error("identity_undo_destructive_sql");
+  const lines = live.split(/\n/).map((line) => line.trim()).filter((line) => line.length > 0);
+  const abortAt = lines.findIndex((line) => line.includes(IDENTITY_UNDO_ABORT));
+  if (lines[0] !== "BEGIN;" || lines[lines.length - 1] !== "COMMIT;" || abortAt <= 0 || abortAt >= lines.length - 1) {
+    throw new Error("identity_undo_transaction_missing");
+  }
 }
