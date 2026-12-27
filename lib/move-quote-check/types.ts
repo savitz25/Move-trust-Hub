@@ -85,6 +85,8 @@ export type QuoteCheckAnswers = {
   itemizedInventoryMissing: YesNoUnsure;
   /** Days before the move when the deposit becomes non-refundable. Empty if unstated. */
   depositNonRefundableWithinDays: string;
+  /** Deposit is non-refundable even when the estimate states no day count. */
+  depositNonRefundable: YesNoUnsure;
   /** Pickup or delivery window copied from the estimate. */
   serviceWindowPhrase: string;
   /** Stairs, shuttle, long carry, or packing called out as extra. */
@@ -203,6 +205,7 @@ export const DEFAULT_ANSWERS: QuoteCheckAnswers = {
   surveyWaived: 'not_sure',
   itemizedInventoryMissing: 'not_sure',
   depositNonRefundableWithinDays: '',
+  depositNonRefundable: 'not_sure',
   serviceWindowPhrase: '',
   extraFeesNoted: 'not_sure',
 };

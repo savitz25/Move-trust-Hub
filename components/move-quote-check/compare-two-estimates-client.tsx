@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
   ArrowLeft,
@@ -51,6 +51,7 @@ import {
   matchQuoteCheckDirectory,
   type QuoteCheckDirectoryMatch,
 } from '@/actions/move-quote-check-match';
+import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import { EstimateUploadAssist } from '@/components/move-quote-check/estimate-upload-assist';
 import {
   trackQuoteCheckPasteUsed,
@@ -60,6 +61,28 @@ import {
 
 type Phase = 'a' | 'b' | 'report';
 type MobileTab = 'A' | 'B' | 'diff';
+
+function hasCarrierId(answers: QuoteCheckAnswers): boolean {
+  return Boolean(answers.usdot.replace(/\D/g, '') || answers.mcNumber.replace(/\D/g, ''));
+}
+
+function pendingDirectoryMatch(answers: QuoteCheckAnswers): QuoteCheckDirectoryMatch {
+  return {
+    matched: false,
+    directoryRole: null,
+    note: hasCarrierId(answers)
+      ? 'Checking the saved USDOT or MC against the public FMCSA record.'
+      : 'Add a USDOT or MC to search the public FMCSA record. A company name alone is not a match.',
+  };
+}
+
+function unavailableDirectoryMatch(): QuoteCheckDirectoryMatch {
+  return {
+    matched: false,
+    directoryRole: null,
+    note: 'Directory lookup unavailable right now. You can still use Verify DOT.',
+  };
+}
 
 /**
  * Compare two estimates (assumptions and price, not a winner).
@@ -79,6 +102,9 @@ export function CompareTwoEstimatesClient() {
   const [userInventory, setUserInventory] = useState<UserInventoryTotals | null>(null);
   const [inventoryConfirmation, setInventoryConfirmation] = useState<InventoryConfirmation>('pending');
   const [hydrated, setHydrated] = useState(false);
+  const directoryRoleARef = useRef<QuoteCheckDirectoryRole | null>(null);
+  const directoryRoleBRef = useRef<QuoteCheckDirectoryRole | null>(null);
+  const inventoryConfirmationRef = useRef<InventoryConfirmation>('pending');
 
   useEffect(() => {
     trackCompareStart();
@@ -86,6 +112,7 @@ export function CompareTwoEstimatesClient() {
     setUserInventory(inv);
     const confirmation = defaultInventoryConfirmation(inv);
     setInventoryConfirmation(confirmation);
+    inventoryConfirmationRef.current = confirmation;
     const draft = loadCompareDraft();
     const handoff = loadCompareHandoffA();
     const nextA = { ...DEFAULT_ANSWERS, ...(draft?.answersA ?? handoff ?? {}) };
@@ -102,6 +129,7 @@ export function CompareTwoEstimatesClient() {
           inventoryConfirmation: confirmation,
         })
       );
+      void restoreSavedCompareMatch(nextA, nextB, inv, confirmation);
     }
     setHydrated(true);
   }, []);
@@ -149,13 +177,53 @@ export function CompareTwoEstimatesClient() {
       userInventory: inv,
       useUserInventory: Boolean(inv),
       inventoryConfirmation: confirmation,
+      directoryRoleA: directoryRoleARef.current,
+      directoryRoleB: directoryRoleBRef.current,
     });
+  }
+
+  async function restoreSavedCompareMatch(
+    a: QuoteCheckAnswers,
+    b: QuoteCheckAnswers,
+    inv: UserInventoryTotals | null,
+    confirmation: InventoryConfirmation
+  ) {
+    setMatchA(pendingDirectoryMatch(a));
+    setMatchB(pendingDirectoryMatch(b));
+    const [ma, mb] = await Promise.all([
+      matchQuoteCheckDirectory({
+        usdot: a.usdot,
+        mcNumber: a.mcNumber,
+      }).catch(() => null),
+      matchQuoteCheckDirectory({
+        usdot: b.usdot,
+        mcNumber: b.mcNumber,
+      }).catch(() => null),
+    ]);
+    const resolvedA = ma ?? unavailableDirectoryMatch();
+    const resolvedB = mb ?? unavailableDirectoryMatch();
+    directoryRoleARef.current = resolvedA.directoryRole ?? null;
+    directoryRoleBRef.current = resolvedB.directoryRole ?? null;
+    setMatchA(resolvedA);
+    setMatchB(resolvedB);
+    setReport(
+      compareTwoEstimates(a, b, {
+        userInventory: inv,
+        useUserInventory: Boolean(inv),
+        inventoryConfirmation: inventoryConfirmationRef.current || confirmation,
+        directoryRoleA: resolvedA.directoryRole ?? null,
+        directoryRoleB: resolvedB.directoryRole ?? null,
+      })
+    );
   }
 
   async function generate(confirmation = inventoryConfirmation) {
     const inv = loadUserInventoryTotals();
     const choice = inv ? confirmation : 'pending';
     if (inv) setInventoryConfirmation(choice);
+    inventoryConfirmationRef.current = choice;
+    directoryRoleARef.current = null;
+    directoryRoleBRef.current = null;
     const r = compareTwoEstimates(answersA, answersB, {
       userInventory: inv,
       useUserInventory: Boolean(inv),
@@ -169,21 +237,7 @@ export function CompareTwoEstimatesClient() {
       material_rows: r.matrix.filter((m) => m.material).length,
       has_inventory: Boolean(inv && choice === 'yes'),
     });
-
-    const [ma, mb] = await Promise.all([
-      matchQuoteCheckDirectory({
-        usdot: answersA.usdot,
-        mcNumber: answersA.mcNumber,
-        companyName: answersA.companyName,
-      }).catch(() => null),
-      matchQuoteCheckDirectory({
-        usdot: answersB.usdot,
-        mcNumber: answersB.mcNumber,
-        companyName: answersB.companyName,
-      }).catch(() => null),
-    ]);
-    setMatchA(ma);
-    setMatchB(mb);
+    await restoreSavedCompareMatch(answersA, answersB, inv, choice);
   }
 
   async function copyQuestions() {
@@ -490,6 +544,7 @@ export function CompareTwoEstimatesClient() {
                   size="sm"
                   variant={inventoryConfirmation === 'yes' ? 'default' : 'outline'}
                   onClick={() => {
+                    inventoryConfirmationRef.current = 'yes';
                     setInventoryConfirmation('yes');
                     setReport(buildComparison('yes'));
                   }}
@@ -501,6 +556,7 @@ export function CompareTwoEstimatesClient() {
                   size="sm"
                   variant={inventoryConfirmation === 'no' ? 'default' : 'outline'}
                   onClick={() => {
+                    inventoryConfirmationRef.current = 'no';
                     setInventoryConfirmation('no');
                     setReport(buildComparison('no'));
                   }}

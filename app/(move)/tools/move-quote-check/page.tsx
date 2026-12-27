@@ -48,8 +48,8 @@ export default function MoveQuoteCheckPage() {
           </ol>
         </nav>
 
-        <QuoteCheckPublicCopy />
         <MoveQuoteCheckClient />
+        <QuoteCheckPublicCopy />
       </div>
     </div>
   );

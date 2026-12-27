@@ -9,7 +9,7 @@ import {
  */
 export function QuoteCheckPublicCopy({ compare = false }: { compare?: boolean }) {
   return (
-    <div className="mb-8 min-w-0 max-w-3xl space-y-8 break-words text-sm leading-relaxed text-foreground">
+    <div className="mb-8 mt-10 min-w-0 max-w-3xl space-y-8 break-words text-sm leading-relaxed text-foreground">
       <section aria-labelledby="quote-check-questions">
         <h2 id="quote-check-questions" className="text-xl font-semibold tracking-tight">
           Five questions before you book

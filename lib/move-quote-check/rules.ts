@@ -669,6 +669,20 @@ export function evaluateQuoteCheck(
         citation: 'Written deposit terms on the estimate — educational only.',
       })
     );
+  } else if (answers.depositNonRefundable === 'yes') {
+    findings.push(
+      finding({
+        id: 'dep-nonrefundable',
+        family: 'deposit',
+        severity: 'review',
+        status: 'needs_review',
+        title: 'Deposit is non-refundable',
+        explanation:
+          'The estimate says the deposit is non-refundable. It does not state how many days before the move that starts.',
+        action: 'Get the refund and cancellation window in the agreement before you pay.',
+        citation: 'Written deposit terms on the estimate — educational only.',
+      })
+    );
   }
 
   if (answers.depositTiming === 'at_booking' || answers.depositTiming === 'before_load') {
@@ -956,6 +970,8 @@ function buildQuestions(
     qs.push(
       `The deposit is non-refundable within ${answers.depositNonRefundableWithinDays || 'the stated'} days of the move date. What is refundable before that window, in writing?`
     );
+  } else if (ids.has('dep-nonrefundable')) {
+    qs.push('The deposit is non-refundable. What is refundable, and when, in writing?');
   }
   if (ids.has('dep-large-pct') || ids.has('dep-elevated-pct') || ids.has('dep-large-abs') || ids.has('pay-pressure')) {
     qs.push(
@@ -1088,6 +1104,10 @@ function buildSections(
   if (answers.depositNonRefundableWithinDays.trim()) {
     agreeingBits.push(
       `The deposit is non-refundable within ${answers.depositNonRefundableWithinDays} days of the move date.`
+    );
+  } else if (answers.depositNonRefundable === 'yes') {
+    agreeingBits.push(
+      'The deposit is non-refundable. The estimate does not state how many days before the move that starts.'
     );
   } else {
     agreeingBits.push('A cancellation or refund window was not read from the estimate.');

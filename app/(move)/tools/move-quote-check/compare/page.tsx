@@ -55,8 +55,8 @@ export default function CompareTwoEstimatesPage() {
             deposits. Research only. No winner verdict. No lead form.
           </p>
         </div>
-        <QuoteCheckPublicCopy compare />
         <CompareTwoEstimatesClient />
+        <QuoteCheckPublicCopy compare />
       </div>
     </div>
   );

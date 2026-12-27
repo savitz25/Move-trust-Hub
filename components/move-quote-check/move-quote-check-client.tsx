@@ -183,6 +183,7 @@ export function MoveQuoteCheckClient() {
             inventoryConfirmation: confirmation,
           })
         );
+        void restoreSavedQuoteCheckReport(restored, inv, confirmation);
       }
     }
     setHydrated(true);
@@ -268,6 +269,42 @@ export function MoveQuoteCheckClient() {
     });
   }
 
+  async function restoreSavedQuoteCheckReport(
+    working: QuoteCheckAnswers,
+    inv: UserInventoryTotals | null,
+    confirmation: InventoryConfirmation
+  ) {
+    setMatchLoading(true);
+    try {
+      const match = await matchQuoteCheckDirectory({
+        usdot: working.usdot,
+        mcNumber: working.mcNumber,
+      });
+      setDirectoryMatch(match);
+      const role = match.directoryRole ?? null;
+      const record: QuoteCheckDirectoryRecord = {
+        matched: match.matched,
+        name: match.name,
+        authorityStatus: match.authorityStatus,
+        complaintsLast12m: match.complaintsLast12m,
+        complaintsLast36m: match.complaintsLast36m,
+      };
+      directoryRoleRef.current = role;
+      directoryRecordRef.current = record;
+      setReport(scoreReport(working, inv, inventoryConfirmationRef.current || confirmation, role, record));
+    } catch {
+      directoryRoleRef.current = null;
+      directoryRecordRef.current = null;
+      setDirectoryMatch({
+        matched: false,
+        directoryRole: null,
+        note: 'Directory lookup unavailable right now. You can still use Verify DOT.',
+      });
+    } finally {
+      setMatchLoading(false);
+    }
+  }
+
   async function goReport() {
     const resolved =
       step === 'paste' ? resolveAnswersForAnalysis(answers, pasteText) : null;
@@ -305,38 +342,7 @@ export function MoveQuoteCheckClient() {
         trackQuoteCheckInventoryMismatchMaterial();
       }
     }
-    setMatchLoading(true);
-    setDirectoryMatch(null);
-    try {
-      const match = await matchQuoteCheckDirectory({
-        usdot: working.usdot,
-        mcNumber: working.mcNumber,
-        companyName: working.companyName,
-      });
-      setDirectoryMatch(match);
-      const role = match.directoryRole ?? null;
-      const record: QuoteCheckDirectoryRecord = {
-        matched: match.matched,
-        name: match.name,
-        authorityStatus: match.authorityStatus,
-        complaintsLast12m: match.complaintsLast12m,
-        complaintsLast36m: match.complaintsLast36m,
-      };
-      directoryRoleRef.current = role;
-      directoryRecordRef.current = record;
-      setReport(
-        scoreReport(working, inv, inventoryConfirmationRef.current, role, record)
-      );
-    } catch {
-      setDirectoryMatch({
-        matched: false,
-        directoryRole: null,
-        note: 'Directory lookup unavailable right now. You can still use Verify DOT.',
-        verifyDotHref: r.verifyDotHref ?? undefined,
-      });
-    } finally {
-      setMatchLoading(false);
-    }
+    await restoreSavedQuoteCheckReport(working, inv, inventoryConfirmationRef.current);
   }
 
   function chooseInventory(nextChoice: InventoryConfirmation) {
@@ -950,6 +956,10 @@ export function MoveQuoteCheckClient() {
                   </p>
                 )}
               </div>
+            ) : answers.usdot.replace(/\D/g, '') || answers.mcNumber.replace(/\D/g, '') ? (
+              <p className="mt-2 text-sm text-muted-foreground">
+                Checking the saved USDOT or MC against the public FMCSA record.
+              </p>
             ) : (
               <p className="mt-2 text-sm text-muted-foreground">
                 Add a USDOT on the company step for directory matching.

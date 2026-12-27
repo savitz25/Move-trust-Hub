@@ -3,6 +3,7 @@
  * No winner verdict. Normalize assumptions, not just sticker price.
  */
 
+import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import type { QuoteCheckAnswers } from '@/lib/move-quote-check/types';
 import { formatUsd } from '@/lib/move-quote-check/format-money';
 import {
@@ -42,6 +43,32 @@ function labelRole(r: QuoteCheckAnswers['companyRole']): string {
   if (r === 'carrier') return 'Carrier / mover';
   if (r === 'broker') return 'Broker';
   return 'Unclear';
+}
+
+type StatedRole = QuoteCheckDirectoryRole | 'unclear';
+
+/** FMCSA directory role wins over the role written on the estimate. */
+function effectiveCompanyRole(
+  wording: QuoteCheckAnswers['companyRole'],
+  directory: QuoteCheckDirectoryRole | null | undefined
+): StatedRole {
+  if (directory === 'broker' || directory === 'carrier' || directory === 'both') return directory;
+  if (wording === 'broker' || wording === 'carrier') return wording;
+  return 'unclear';
+}
+
+function labelStatedRole(role: StatedRole): string {
+  if (role === 'carrier') return 'Carrier / mover';
+  if (role === 'broker') return 'Broker';
+  if (role === 'both') return 'Carrier and broker';
+  return labelRole('unclear');
+}
+
+function roleSentence(label: 'A' | 'B', role: StatedRole): string {
+  if (role === 'unclear') return `${label}'s role is not stated.`;
+  if (role === 'broker') return `${label} is described as a broker.`;
+  if (role === 'carrier') return `${label} is described as a carrier / mover.`;
+  return `${label} holds both carrier and broker authority.`;
 }
 
 function labelYesNo(v: QuoteCheckAnswers['packingIncluded']): string {
@@ -217,8 +244,13 @@ export function compareTwoEstimates(
     userInventory?: UserInventoryTotals | null;
     useUserInventory?: boolean;
     inventoryConfirmation?: InventoryConfirmation;
+    /** Exact USDOT/MC directory role. Wins over estimate wording. */
+    directoryRoleA?: QuoteCheckDirectoryRole | null;
+    directoryRoleB?: QuoteCheckDirectoryRole | null;
   }
 ): TwoEstimateCompareReport {
+  const roleA = effectiveCompanyRole(a.companyRole, opts?.directoryRoleA);
+  const roleB = effectiveCompanyRole(b.companyRole, opts?.directoryRoleB);
   const sideA = sideSummary('A', a);
   const sideB = sideSummary('B', b);
   const priceA = sideA.price;
@@ -274,8 +306,10 @@ export function compareTwoEstimates(
           : undefined,
     }
   );
-  push('role', 'Company type', labelRole(a.companyRole), labelRole(b.companyRole), {
-    material: a.companyRole !== b.companyRole && (a.companyRole === 'broker' || b.companyRole === 'broker'),
+  push('role', 'Company type', labelStatedRole(roleA), labelStatedRole(roleB), {
+    material:
+      roleA !== roleB &&
+      (roleA === 'broker' || roleB === 'broker' || roleA === 'both' || roleB === 'both'),
   });
   push('est_type', 'Estimate type', labelEstimateType(a.estimateType), labelEstimateType(b.estimateType), {
     material: a.estimateType !== b.estimateType,
@@ -502,6 +536,9 @@ export function compareTwoEstimates(
     });
   }
 
+  pushDirectoryRoleCallout(callouts, 'A', opts?.directoryRoleA);
+  pushDirectoryRoleCallout(callouts, 'B', opts?.directoryRoleB);
+
   // Inventory baseline
   const useInv = opts?.useUserInventory !== false;
   const userInv = opts?.userInventory ?? null;
@@ -572,7 +609,10 @@ export function compareTwoEstimates(
   }
 
   const questions = buildCompareQuestions(a, b, matrix, fartherFromInventory);
-  const tradeoffSummary = buildCompareTradeoffParagraph(a, b);
+  const tradeoffSummary = buildCompareTradeoffParagraph(a, b, {
+    directoryRoleA: opts?.directoryRoleA,
+    directoryRoleB: opts?.directoryRoleB,
+  });
 
   return {
     sideA,
@@ -624,7 +664,43 @@ function capSentence(answers: QuoteCheckAnswers, label: 'A' | 'B'): string {
   return `${label} does not state an estimate type, so a federal 110% figure is not applied.`;
 }
 
-export function buildCompareTradeoffParagraph(a: QuoteCheckAnswers, b: QuoteCheckAnswers): string {
+function pushDirectoryRoleCallout(
+  callouts: CompareCallout[],
+  label: 'A' | 'B',
+  directory: QuoteCheckDirectoryRole | null | undefined
+) {
+  if (directory === 'broker') {
+    callouts.push({
+      id: `${label.toLowerCase()}-fmcsa-broker`,
+      severity: 'review',
+      title: `FMCSA lists Estimate ${label} as a broker`,
+      body: "A broker books the move and hires a separate company to haul it. Ask for the carrier's name, USDOT and MC, and whether that carrier agreed in writing to honor this estimate.",
+    });
+  } else if (directory === 'both') {
+    callouts.push({
+      id: `${label.toLowerCase()}-fmcsa-both`,
+      severity: 'review',
+      title: `Estimate ${label} holds both carrier and broker authority`,
+      body: 'Ask which authority applies to this move and who will haul the goods.',
+    });
+  } else if (directory === 'carrier') {
+    callouts.push({
+      id: `${label.toLowerCase()}-fmcsa-carrier`,
+      severity: 'info',
+      title: `FMCSA lists Estimate ${label} as a carrier`,
+      body: 'Confirm in writing that this company will haul the load with its own crew.',
+    });
+  }
+}
+
+export function buildCompareTradeoffParagraph(
+  a: QuoteCheckAnswers,
+  b: QuoteCheckAnswers,
+  roles?: {
+    directoryRoleA?: QuoteCheckDirectoryRole | null;
+    directoryRoleB?: QuoteCheckDirectoryRole | null;
+  }
+): string {
   const sentences: string[] = [];
   const priceA = parseMoney(a.estimatedTotal);
   const priceB = parseMoney(b.estimatedTotal);
@@ -661,7 +737,10 @@ export function buildCompareTradeoffParagraph(a: QuoteCheckAnswers, b: QuoteChec
     `A collects that deposit by ${paymentWords(a.paymentMethod)}. B collects that deposit by ${paymentWords(b.paymentMethod)}. Cash, wire, or instant transfer is paid before the move and is harder to dispute. A card charge leaves more payment-dispute leverage with the card issuer. That difference is upfront risk and dispute leverage. It is not a federal payment cap.`
   );
   sentences.push(
-    `A is described as a ${labelRole(a.companyRole).toLowerCase()}. B is described as a ${labelRole(b.companyRole).toLowerCase()}.`
+    roleSentence('A', effectiveCompanyRole(a.companyRole, roles?.directoryRoleA))
+  );
+  sentences.push(
+    roleSentence('B', effectiveCompanyRole(b.companyRole, roles?.directoryRoleB))
   );
   sentences.push(capSentence(a, 'A'));
   sentences.push(capSentence(b, 'B'));

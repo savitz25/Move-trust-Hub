@@ -87,6 +87,12 @@ const STATE_NAMES: [string, string][] = [
 function stateInSegment(segment: string): string | null {
   const comma = segment.match(new RegExp(`,\\s*(${STATE_CODE})\\b`, 'i'));
   if (comma?.[1]) return comma[1].toUpperCase();
+  // "Hoboken NJ 07030" has no comma. Check the code before a full state name so
+  // "Washington NJ 07882" stays New Jersey instead of matching the city name.
+  const codeZip = segment.match(
+    new RegExp(`\\b(${STATE_CODE})\\s+\\d{5}(?:-\\d{4})?\\b`, 'i')
+  );
+  if (codeZip?.[1]) return codeZip[1].toUpperCase();
   const lower = segment.toLowerCase();
   for (const [name, code] of STATE_NAMES) {
     if (lower.includes(name)) return code;
@@ -95,13 +101,29 @@ function stateInSegment(segment: string): string | null {
 }
 
 function labeledSegment(text: string, label: string): string | null {
-  const match = text.match(new RegExp(`${label}\\s*[:\\-]\\s*([^.]{0,120})`, 'i'));
-  return match?.[1] ?? null;
+  const match = text.match(new RegExp(`${label}\\s*[:\\-]\\s*([^\\n.]{0,120})`, 'i'));
+  return match?.[1]?.trim() ?? null;
+}
+
+/** Days tied to a non-refundable deposit, on the same line only. */
+function nonRefundableWindowDays(text: string): string | null {
+  const after = text.match(/\bnon-?refundable\b[^.\n]{0,80}?(\d{1,3})\s+days\b/i);
+  if (after?.[1]) return String(Number(after[1]));
+  const before = text.match(/\bwithin\s+(\d{1,3})\s+days\b[^.\n]{0,80}?\bnon-?refundable\b/i);
+  if (before?.[1]) return String(Number(before[1]));
+  return null;
+}
+
+function depositMarkedNonRefundable(text: string): boolean {
+  return (
+    /\bdeposit\b[^.\n]{0,80}\bnon-?refundable\b/i.test(text) ||
+    /\bnon-?refundable\b[^.\n]{0,40}\bdeposit\b/i.test(text)
+  );
 }
 
 /** Interstate when labeled origin and destination states differ. */
 export function parseMoveScope(raw: string): MoveScope {
-  const text = raw.replace(/\r\n/g, '\n');
+  const text = raw.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
   const origin = labeledSegment(text, '(?:pickup|origin|loading)');
   const destination = labeledSegment(text, '(?:delivery|destination|unloading)');
   const originState = origin ? stateInSegment(origin) : null;
@@ -492,17 +514,29 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     notices.push('Itemized inventory is not attached');
   }
 
-  const nonRefundable = text.match(
-    /\bnon-?refundable\b[^.]{0,80}?(\d{1,3})\s+days\b/i
-  );
-  if (nonRefundable?.[1]) {
+  const nonRefundableDays = nonRefundableWindowDays(text);
+  if (nonRefundableDays) {
     suggestions.push({
       field: 'depositNonRefundableWithinDays',
-      value: String(Number(nonRefundable[1])),
-      note: `Deposit is non-refundable within ${nonRefundable[1]} days of the move date`,
+      value: nonRefundableDays,
+      note: `Deposit is non-refundable within ${nonRefundableDays} days of the move date`,
       confidence: 'high',
     });
-    notices.push(`Non-refundable within ${nonRefundable[1]} days`);
+    suggestions.push({
+      field: 'depositNonRefundable',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'Deposit is non-refundable',
+      confidence: 'high',
+    });
+    notices.push(`Non-refundable within ${nonRefundableDays} days`);
+  } else if (depositMarkedNonRefundable(text)) {
+    suggestions.push({
+      field: 'depositNonRefundable',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'Deposit is non-refundable',
+      confidence: 'high',
+    });
+    notices.push('Deposit is non-refundable');
   }
 
   const serviceWindow = text.match(
