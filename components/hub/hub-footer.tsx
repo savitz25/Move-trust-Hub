@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { TrustHubLogoImage } from '@/components/hub/trust-hub-logo-image';
+import { TrustMark } from '@/components/network/trust-mark';
 
 import { SITE_EMAIL as MOVE_SITE_EMAIL } from '@/lib/contact';
 import { AfterYourMoveModule } from '@/components/hub/after-your-move-module';
@@ -154,6 +155,9 @@ export function HubFooter({ hubId }: { hubId?: HubId }) {
                 >
                   Independence policy
                 </a>
+              </div>
+              <div>
+                <TrustMark variant="inline" />
               </div>
               <div>
                 <a

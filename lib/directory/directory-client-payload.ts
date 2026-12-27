@@ -1,4 +1,6 @@
 import type { PublicScrapeData, PublicSourceMeta } from '@/lib/verification/types';
+import { applyShopperBrand } from '@/lib/companies/shopper-brand';
+import { omitUnsourcedSeedFields } from '@/lib/companies/omit-unsourced-seed';
 import { normalizeCompanyForDisplay } from '@/lib/directory/normalize-company';
 import type { Company } from '@/types';
 
@@ -66,7 +68,7 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
   return companies
     .map((raw): Company | null => {
       try {
-        const c = normalizeCompanyForDisplay(raw);
+        const c = omitUnsourcedSeedFields(applyShopperBrand(normalizeCompanyForDisplay(raw)));
         return {
           id: c.id,
           slug: c.slug,
@@ -81,6 +83,8 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           identifierIntegrity: c.identifierIntegrity,
           fmcsaSafetyRating: c.fmcsaSafetyRating,
           fmcsaComplaints: c.fmcsaComplaints,
+          fmcsaComplaintsRecorded: c.fmcsaComplaintsRecorded === true,
+          complaintEvidence: c.complaintEvidence ?? null,
           fmcsaShipments: c.fmcsaShipments,
           fmcsaLastChecked: c.fmcsaLastChecked ?? null,
           authorityActive: c.authorityActive,

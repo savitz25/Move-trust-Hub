@@ -9,6 +9,7 @@ import {
   publicScrapeFromVerificationSources,
   type VerificationSources,
 } from '@/lib/verification/backfill-helpers';
+import { planFmcsaRawWrite, readFmcsaComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { toJsonbColumn } from '@/lib/suggestions/jsonb-payload';
 import { logger } from '@/lib/logging/logger';
 import type { Database } from '@/types/supabase';
@@ -153,11 +154,26 @@ export async function applyPublishedEnrichment(
     storageMode: 'failed',
   };
 
-  const { data: existingRow } = await admin
+  const { data: existingRow, error: readError } = await admin
     .from('companies')
     .select('*')
     .or(`id.eq.${companyKey},slug.eq.${companyKey}`)
     .maybeSingle();
+
+  if (readError) {
+    log.error = `Could not read company ${companyKey}: ${readError.message}`;
+    logger.error('approve.enrichment_read_failed', {
+      companyKey,
+      message: readError.message,
+    });
+    return log;
+  }
+
+  if (!existingRow) {
+    log.error = `No company found for ${companyKey}`;
+    logger.error('approve.enrichment_company_missing', { companyKey });
+    return log;
+  }
 
   const existing = readExistingEnrichment(
     (existingRow as Record<string, unknown> | null) ?? null
@@ -173,6 +189,14 @@ export async function applyPublishedEnrichment(
   );
 
   const verificationSourcesJson = toJsonbColumn(sources, { label: 'verification_sources' });
+  const existingRecord = existingRow as Record<string, unknown>;
+  const companyUsdot = typeof existingRecord.usdot_number === 'string' ? existingRecord.usdot_number : null;
+  const rawPlan = planFmcsaRawWrite(
+    existingRecord.fmcsa_raw,
+    input.fmcsaRaw,
+    readFmcsaComplaintEvidence(input.fmcsaRaw),
+    { currentUsdot: companyUsdot, resultingUsdot: companyUsdot }
+  );
 
   const verificationSourcesPatch: Record<string, unknown> = {
     verification_sources: verificationSourcesJson,
@@ -183,15 +207,24 @@ export async function applyPublishedEnrichment(
     bbb_accredited: scrape?.bbb_accredited ?? input.bbbAccredited,
     reputation_score: input.reputationScore,
     coverage: input.coverage,
-    fmcsa_raw: input.fmcsaRaw,
-    fmcsa_last_checked: input.fmcsaLastChecked,
-    fmcsa_legal_name: input.fmcsaLegalName,
-    fmcsa_safety_rating: input.fmcsaSafetyRating,
-    authority_active: input.authorityActive,
-    out_of_service: input.outOfService,
-    complaints_last_12m: input.complaintsLast12m,
-    revocation_date: input.revocationDate,
-    data_hash: input.dataHash,
+    ...(rawPlan.writeRaw
+      ? {
+          fmcsa_raw: rawPlan.raw,
+          fmcsa_last_checked: input.fmcsaLastChecked,
+          fmcsa_legal_name: input.fmcsaLegalName,
+          fmcsa_safety_rating: input.fmcsaSafetyRating,
+          authority_active: input.authorityActive,
+          out_of_service: input.outOfService,
+          complaints_last_12m: rawPlan.droppedStoredCarrier
+            ? rawPlan.complaintCount
+            : input.complaintsLast12m,
+          ...(rawPlan.setComplaintColumns
+            ? { fmcsa_complaints: rawPlan.complaintCount }
+            : {}),
+          revocation_date: input.revocationDate,
+          data_hash: input.dataHash,
+        }
+      : {}),
     last_updated: new Date().toISOString().slice(0, 10),
   };
 

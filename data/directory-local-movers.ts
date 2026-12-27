@@ -40,7 +40,7 @@ export const directoryLocalMovers: Record<string, LocalMover> = Object.fromEntri
           name: company.name,
           profileSlug: company.slug,
           rating: company.overallRating,
-          reviewCount: company.reviewCount,
+          reviewCount: company.reviewCount ?? 0,
           shortDescription: company.shortDescription,
           services: mapServices(company.services),
           specialties: company.specialties,

@@ -15,6 +15,9 @@ import {
   extractDisplayFieldsFromSnapshot,
 } from '@/lib/fmcsa/refresh/batch-fields';
 import { fetchFmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/fetch-carrier-core';
+import {
+  planSnapshotRaw,
+} from '@/lib/fmcsa/complaint-evidence';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
@@ -107,18 +110,26 @@ async function main() {
     yearsInBusiness: company.years_in_business ?? 0,
   });
 
+  const rawPlan = planSnapshotRaw(company.fmcsa_raw, snapshot, {
+    currentUsdot: company.usdot_number,
+    resultingUsdot: snapshot.dotNumber || company.usdot_number,
+  });
+  if (!rawPlan.writeRaw) {
+    throw new Error('FMCSA record USDOT does not match this company');
+  }
   const updatePayload: Record<string, unknown> = {
     fmcsa_safety_rating: snapshot.safetyRating,
-    fmcsa_complaints: snapshot.complaintsLast12m,
+    ...(rawPlan.setComplaintColumns
+      ? { fmcsa_complaints: rawPlan.complaintCount, complaints_last_12m: rawPlan.complaintCount }
+      : {}),
     fmcsa_shipments: snapshot.shipments,
-    complaints_last_12m: snapshot.complaintsLast12m,
     authority_active: snapshot.authorityActive,
     out_of_service: snapshot.outOfService,
     revocation_date: snapshot.revocationDate,
     data_hash: dataHash,
     fmcsa_last_checked: new Date().toISOString(),
     fmcsa_legal_name: snapshot.legalName ?? null,
-    fmcsa_raw: snapshot.raw,
+    fmcsa_raw: rawPlan.raw,
     services,
     reputation_score: reputationScore,
     last_updated: new Date().toISOString(),

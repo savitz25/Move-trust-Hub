@@ -1,7 +1,12 @@
 const EARTH_RADIUS_MILES = 3958.8;
 
-/** Typical U.S. road distance is ~25–30% longer than straight-line. */
-export const DRIVING_DISTANCE_FACTOR = 1.27;
+/**
+ * Road distance is longer than straight-line. 1.13 is the factor that stays
+ * within 5% of OSRM driving miles on Chicago–Denver, Orlando–Newark,
+ * New York–Miami, Dallas–Atlanta, and Los Angeles–Seattle (checked 2026-12-26).
+ * It is still an estimate. Callers keep the "~".
+ */
+export const DRIVING_DISTANCE_FACTOR = 1.13;
 
 export type Coordinates = {
   lat: number;

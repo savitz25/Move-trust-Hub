@@ -16,6 +16,8 @@ export function StarRating({ rating, max = 5, size = 'md', showNumber = true, cl
     lg: 'h-5 w-5',
   };
 
+  if (!Number.isFinite(rating) || rating <= 0) return null;
+
   const stars = Array.from({ length: max }, (_, i) => {
     const starValue = i + 1;
     const fill = Math.min(Math.max(rating - i, 0), 1);

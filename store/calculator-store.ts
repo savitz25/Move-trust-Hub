@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { furnitureItems } from '@/data/furniture';
+import { findFurnitureItem } from '@/data/furniture';
 import {
   CALCULATOR_SYNC_EVENT,
   clearCalculatorChangedMark,
@@ -63,7 +63,7 @@ const sessionZip = (raw: string) => String(raw ?? '').replace(/\D/g, '').slice(0
 
 const generateId = () => `${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
 
-const getVolume = (name: string) => furnitureItems.find((i) => i.name === name)?.volume;
+const getVolume = (name: string) => findFurnitureItem(name)?.volume;
 
 const pushUndo = (inventory: InventoryItem[]) =>
   JSON.parse(JSON.stringify(inventory)) as UndoSnapshot;
@@ -120,7 +120,7 @@ export const useCalculatorStore = create<CalculatorState>()(
 
       addItem: (name, room) => {
         markCalculatorChangedByViewer();
-        const itemDef = furnitureItems.find((i) => i.name === name);
+        const itemDef = findFurnitureItem(name);
         if (!itemDef) return;
 
         const { inventory, mode, undoStack } = get();

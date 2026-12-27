@@ -10,11 +10,12 @@ import {
   hasSharedLocationEvidence,
 } from '@/lib/verification/rating-provenance';
 import { GOOGLE_PLACES_MIN_ACCEPT_SCORE } from '@/lib/verification/google-places-name-queries';
+import { displayUsdotNumber } from '@/lib/trust/license-verification';
 import type { GooglePlacesData } from '@/lib/verification/types';
 import type { Company } from '@/types';
 
 function dedupeKey(company: Company): string {
-  const dot = company.usdotNumber?.replace(/\D/g, '');
+  const dot = company.usdotNumber?.replace(/\D/g, '').replace(/^0+/, '');
   if (dot && dot.length >= 5) return `dot:${dot}`;
   const slug = (company.slug || company.id || '').trim().toLowerCase();
   if (slug) return `slug:${slug}`;
@@ -150,6 +151,8 @@ export function mergeEnrichmentOntoProfile(base: Company, enrichment: Company): 
     usdotStatus: enrichment.usdotStatus ?? base.usdotStatus,
     powerUnits: enrichment.powerUnits ?? base.powerUnits ?? null,
     fmcsaRaw: enrichment.fmcsaRaw ?? base.fmcsaRaw ?? null,
+    fmcsaComplaints: enrichment.fmcsaComplaintsRecorded === true ? enrichment.fmcsaComplaints : 0,
+    fmcsaComplaintsRecorded: enrichment.fmcsaComplaintsRecorded === true,
     fmcsaLegalName: enrichment.fmcsaLegalName ?? base.fmcsaLegalName,
     dbaName: enrichment.dbaName ?? base.dbaName ?? null,
     fmcsaSafetyRating: enrichment.fmcsaSafetyRating || base.fmcsaSafetyRating,
@@ -193,9 +196,20 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
     // copied USDOTs or names; never let those overwrite a canonical company.
     id: directory.id || merged.id,
     slug: (directory.slug || merged.slug || '').trim() || merged.slug,
-    usdotNumber: directory.usdotNumber || merged.usdotNumber,
+    usdotNumber:
+      displayUsdotNumber(directory.usdotNumber || merged.usdotNumber) ||
+      directory.usdotNumber ||
+      merged.usdotNumber,
     mcNumber: directory.mcNumber || merged.mcNumber,
     name: directory.name?.trim() || pickPublicDisplayName(directory, catalog),
+    description: (directory.description || '').trim(),
+    shortDescription: (directory.shortDescription || '').trim(),
+    avgPricePerMove: directory.avgPricePerMove || 0,
+    priceRange: directory.priceRange || '',
+    yearsInBusiness: directory.yearsInBusiness || 0,
+    foundedYear: directory.foundedYear || 0,
+    reputationScore: directory.reputationScore || 0,
+    specialties: directory.specialties ?? [],
     fmcsaLegalName:
       directory.fmcsaLegalName ?? catalog.fmcsaLegalName ?? merged.fmcsaLegalName,
     // Keep live scope/type from DB when catalog snapshot is the richer base.
@@ -208,6 +222,8 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
         : merged.authorityActive ?? catalog.authorityActive,
     powerUnits: directory.powerUnits ?? merged.powerUnits ?? catalog.powerUnits ?? null,
     fmcsaRaw: directory.fmcsaRaw ?? merged.fmcsaRaw ?? catalog.fmcsaRaw ?? null,
+    fmcsaComplaints: directory.fmcsaComplaintsRecorded === true ? directory.fmcsaComplaints : 0,
+    fmcsaComplaintsRecorded: directory.fmcsaComplaintsRecorded === true,
     dbaName: directory.dbaName ?? merged.dbaName ?? catalog.dbaName ?? null,
     usdotStatus: directory.usdotStatus ?? merged.usdotStatus ?? catalog.usdotStatus,
     outOfService: directory.outOfService ?? merged.outOfService ?? catalog.outOfService,

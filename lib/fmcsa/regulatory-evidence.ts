@@ -78,6 +78,8 @@ export type RegulatoryEvidence = {
   evidenceAsOfLabel: string | null;
   refreshText: string;
   source: EvidenceSource;
+  /** True when a stored FMCSA census payload matches this USDOT. */
+  censusOnFile: boolean;
   citeSnapshot: boolean;
   saferUrl: string | null;
   snapshotAsOfLabel: string | null;
@@ -748,6 +750,7 @@ export function resolveRegulatoryEvidence(
     evidenceAsOfLabel: asOfLabel,
     refreshText: refreshParts.join(' ') || 'FMCSA data not yet refreshed',
     source,
+    censusOnFile: Boolean(raw),
     citeSnapshot,
     saferUrl,
     snapshotAsOfLabel,

@@ -14,7 +14,7 @@ export const DESTINATIONS_INDEX_DESCRIPTION =
 export const HOMEPAGE_SEO_TITLE =
   'Moving Company Research, FMCSA Authority & Moving Intelligence';
 export const HOMEPAGE_SEO_DESCRIPTION =
-  'Research moving companies through USDOT and MC identity, FMCSA authority, state mover registrations, regulatory evidence, complaints, safety records, and consumer moving rules. No ranking or marketplace.';
+  'Free tools to check a moving company\'s federal license, spot red flags in a moving estimate, and plan your interstate move. No lead forms, no paid rankings.';
 
 export function buildCityHubMetadata(content: CityHubContent): Metadata {
   const canonical = `${SITE_URL}${content.seo.canonicalPath}`;

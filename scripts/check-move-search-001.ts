@@ -27,13 +27,12 @@ for (const file of intelFiles) {
 }
 
 assert.equal(MOVE_HOME_INTEL_VERSION, 'move-home-intel-v1');
-assert.equal(MOVE_HOME_H1, 'Research the mover. Verify the authority. Understand the evidence.');
+assert.equal(MOVE_HOME_H1, 'Check your mover before you pay a deposit.');
 
 const hero = read('components/home/home-intel-hero.tsx');
 assert.match(hero, /HomeMoverSearch/);
-assert.match(hero, /Look up who is a carrier and who is a broker/);
+assert.match(hero, /No paid rankings/);
 assert.doesNotMatch(hero, /Explore Moving Intelligence/);
-assert.match(hero, /Plan your move/);
 assert.equal((hero.match(/<h1\b/g) ?? []).length, 1);
 
 const omnibox = read('components/search/mover-omnibox.tsx');

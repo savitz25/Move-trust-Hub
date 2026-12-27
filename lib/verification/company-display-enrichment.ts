@@ -103,7 +103,7 @@ export function getGoogleDisplayMeta(company: Company): GoogleDisplayMeta & {
   const g = finalized.googleData;
   const available = isDisplayableGooglePlacesRating(g);
   const derivedFromColumns = Boolean(
-    available && g && !g.place_id && (company.overallRating > 0 || company.reviewCount > 0)
+    available && g && !g.place_id && (company.overallRating > 0 || (company.reviewCount ?? 0) > 0)
   );
   return {
     available,
