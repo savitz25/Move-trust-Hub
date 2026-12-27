@@ -128,13 +128,17 @@ test('NJ current carrier count preserves operation, role, source boolean and rec
   const licensed = planMoveRequest({q:'licensed New Jersey PM movers'}); assert.equal(licensed.query.mode, 'fail_closed'); assert.equal(licensed.query.coverageState, 'REQUEST_ONLY');
   assert.equal(planMoveRequest({q:'NJ intrastate movers'}).query.mode, 'fail_closed');
   assert.equal(planMoveRequest({q:'movers in New Jersey and Florida'}).query.mode, 'fail_closed');
+  for (const q of ['movers in Broward County, Florida']) {
+    const p = planMoveRequest({q}); assert.equal(p.query.mode, 'fail_closed', q); assert.ok(p.query.constraints?.some((c) => c.outcome === 'UNSUPPORTED'), q);
+  }
+  // Miami is a recorded-headquarters city (KNOWN_CITY_STATE, expanded in #284). Broward County
+  // above is still not a city cohort.
   const miami = planMoveRequest({q: 'movers in Miami'});
   assert.equal(miami.query.mode, 'entity');
-  assert.equal(miami.query.directoryRequest?.geography?.stateCode, 'FL');
   assert.equal(miami.query.directoryRequest?.geography?.city, 'Miami');
-  const broward = planMoveRequest({q: 'movers in Broward County, Florida'});
-  assert.equal(broward.query.mode, 'fail_closed');
-  assert.ok(broward.query.constraints?.some((c) => c.outcome === 'UNSUPPORTED'));
+  assert.equal(miami.query.directoryRequest?.geography?.stateCode, 'FL');
+  const miamiText = JSON.stringify(miami.interpretation) + JSON.stringify(miami.query.constraints);
+  assert.doesNotMatch(miamiText, /NJ licensing/);
   // TH-DISCOVERY-RESET-001 (production certification fix): "Dallas" is a recognized
   // KNOWN_CITY_STATE city (parse-directory-research-query.ts), and executeMoveSpecialist's
   // recordedHqCity filter (PR #142) genuinely supports any recognized city -- this is not

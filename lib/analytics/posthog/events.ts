@@ -3,6 +3,7 @@ export const TRUSTHUB_HUB = 'move' as const;
 export const TRUSTHUB_EVENTS = {
   SEARCH_SUBMITTED: 'search_submitted',
   SEARCH_RESULTS_RETURNED: 'search_results_returned',
+  SEARCH_NEEDS_CLARIFICATION: 'search_needs_clarification',
   PROFILE_VIEWED: 'profile_viewed',
   // Canonical My TrustHub Save contract, mirrored from Ask's contract. A
   // profile_saved event is emitted only after the parent acknowledges the save.

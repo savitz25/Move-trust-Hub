@@ -158,7 +158,6 @@ test("locality and near me retain conditions and require explicit query-bound br
   for (const q of [
     "movers near me",
     "movers in Broward County",
-    "movers in Austin Texas",
     "mover serving Miami",
   ]) {
     const r = await executeMoveRequest({ q });
@@ -167,24 +166,27 @@ test("locality and near me retain conditions and require explicit query-bound br
     assert.notEqual(r.terminalState, "NO_MATCH");
     assert.equal(r.parsed.query.jurisdiction, undefined);
   }
-  const q = "movers in Austin Texas",
-    consent = journeyConsent(q);
-  const p = planMoveRequest({ q, research: "recorded_state", consent });
-  assert.equal(p.query.journey!.outcome, "USER_APPROVED_RELAXATION");
-  assert.equal(p.query.journey!.locality?.city, "Austin");
-  assert.equal(p.query.directoryRequest?.geography?.stateCode, "TX");
-  assert.equal(p.query.directoryRequest?.geography?.intent, "RECORDED_HQ");
+  const q = "movers in Austin Texas";
+  const austin = planMoveRequest({ q });
+  assert.equal(austin.query.journey, undefined);
+  assert.equal(austin.query.directoryRequest?.geography?.city, "Austin");
+  assert.equal(austin.query.directoryRequest?.geography?.stateCode, "TX");
+  assert.equal(austin.query.directoryRequest?.geography?.intent, "RECORDED_HQ");
+  assert.throws(() =>
+    planMoveRequest({
+      q,
+      research: "recorded_state",
+      consent: journeyConsent(q),
+    }),
+  );
   assert.throws(() =>
     planMoveRequest({
       q: "movers in Dallas Texas",
       research: "recorded_state",
-      consent,
+      consent: journeyConsent(q),
     }),
   );
-  assert.equal(
-    planMoveRequest({ q }).query.journey!.executionGeography,
-    undefined,
-  );
+  assert.equal(austin.query.journey?.executionGeography, undefined);
   assert.equal(
     planMoveRequest({ q: "movers near me", location: "Austin TX" }).query
       .journey!.locality?.city,
@@ -217,18 +219,16 @@ test("role, auto transport, filters and pagination cannot lose scope", async () 
   assert.equal(p.query.authorityCurrent, true);
   assert.equal(p.query.journey!.locality?.city, "Austin");
   assert.equal(p.query.jurisdiction?.state, "TX");
+  assert.equal(p.query.page, 2);
   assert.throws(() =>
     planMoveRequest({ q: "broker from Florida to Texas", role: "carrier" }),
   );
   const failed = await executeMoveRequest(
-    {
-      q: "movers in Austin Texas",
-      research: "recorded_state",
-      consent: journeyConsent("movers in Austin Texas"),
-    },
+    { q: "movers in Austin Texas" },
     {
       directory: async (req) => {
         assert.equal(req.geography?.stateCode, "TX");
+        assert.equal(req.geography?.city, "Austin");
         throw Error("fixture outage");
       },
     },
@@ -357,8 +357,11 @@ test('legal-name signals are not converted to locality requests',()=>{
 });
 
 test('natural-language authority and unsupported route counts stay visible through broadening',()=>{
- const q='current carriers in Austin Texas';const p=planMoveRequest({q,research:'recorded_state',consent:journeyConsent(q)});assert.equal(p.query.authorityCurrent,true);assert.equal(p.query.role,'carrier');assert.equal(p.query.jurisdiction?.state,'TX');
- assert.throws(()=>planMoveRequest({q,authority:'not_current'}));
+ const q='current carriers in Austin Texas';
+ const p=planMoveRequest({q,research:'recorded_state',consent:journeyConsent(q)});assert.equal(p.query.authorityCurrent,true);assert.equal(p.query.role,'carrier');assert.equal(p.query.jurisdiction?.state,'TX');
+ const conflict = planMoveRequest({q,authority:'not_current'});
+ assert.equal(conflict.query.mode,'fail_closed');
+ assert.match(conflict.query.failReason??'',/authority filter conflicts/);
  const count=planMoveRequest({q:'how many movers from Florida to Texas'});assert.ok(count.query.constraints?.some(c=>c.field==='Requested route count, ranking or price'&&c.outcome==='UNSUPPORTED'));
 });
 

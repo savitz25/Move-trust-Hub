@@ -6,6 +6,7 @@ import {
   shouldPrioritizeLocalMoversInCoverage,
   extractStateCodeFromHeadquarters,
   extractCityFromHeadquarters,
+  recordedCitiesMatch,
 } from '@/lib/directory/coverage-filter';
 import { applyScopeToCompanies, type DirectorySearchScope } from '@/lib/directory/search-scope';
 import { scoreCompanySearch } from '@/lib/directory/search-scoring';
@@ -135,8 +136,10 @@ export function filterCompanies(
   }
 
   if (filters.recordedHqCity) {
-    const city = filters.recordedHqCity.trim().toUpperCase();
-    result = result.filter((company) => extractCityFromHeadquarters(company.headquarters) === city);
+    const city = filters.recordedHqCity;
+    result = result.filter((company) =>
+      recordedCitiesMatch(city, extractCityFromHeadquarters(company.headquarters))
+    );
   }
 
   const coverageFilter = normalizeCoverageFilter({

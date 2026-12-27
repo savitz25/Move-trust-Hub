@@ -152,6 +152,8 @@ const ALIASES: Record<string, string> = {
   "nashville|tn": "davidson",
   "memphis|tn": "shelby",
   "knoxville|tn": "knox",
+  // New Jersey — city is not the county name
+  "hoboken|nj": "hudson",
 };
 
 export function lookupCityCountyAlias(
