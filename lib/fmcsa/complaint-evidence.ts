@@ -1,3 +1,5 @@
+import { retainFetchedSupplemental } from '@/lib/fmcsa/refresh/fetch-carrier-core';
+
 /**
  * Provenance for an FMCSA complaints-API count.
  * Stored on fmcsa_raw under FMCSA_COMPLAINT_EVIDENCE_KEY.
@@ -234,7 +236,15 @@ export type FmcsaRawWritePlan = {
  * has no operating-status field and is partial. A partial record overlays the
  * keys it contains and does not erase stored carrier fields it omits.
  * `_supplemental` is FMCSA carrier data (cargo, authority, out of service), not
- * TrustHub metadata, so a full record replaces it.
+ * TrustHub metadata. The same USDOT keeps a stored `_supplemental` when the
+ * incoming record omits it. New supplemental data replaces it. A failed cargo,
+ * operation classification, authority, or out-of-service request keeps that
+ * list's previous rows for the same USDOT and is marked on `failedRequests`.
+ * A successful list, including an empty one, replaces the previous list.
+ * A different USDOT does not keep the stored lists. Successful lists from the
+ * new carrier are saved, and a failed list is marked and left empty.
+ * Omitted census fields such as `commonAuthorityStatus` and `oosDate` are
+ * still removed.
  * Separate TrustHub metadata, preserved only for the same USDOT, is
  * `_safer_hhg_audit`, `_lookupMeta`, `_fmcsaComplaintEvidence`, and
  * `_fmcsaComplaintCheckFailure`. Complaint keys follow the evidence rules
@@ -343,9 +353,38 @@ function finishComplaintPlan(
   return { setComplaintColumns: false, complaintCount: null };
 }
 
+function plainObject(value: unknown): Record<string, unknown> | null {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
+  return value as Record<string, unknown>;
+}
+
+/**
+ * Same-USDOT keeps an omitted `_supplemental`. A fetched `_supplemental`
+ * replaces each successful list and keeps a failed list only for that USDOT.
+ */
+function applySupplementalRetention(
+  merged: Record<string, unknown>,
+  stored: Record<string, unknown>,
+  incoming: Record<string, unknown>,
+  sameUsdot: boolean
+): void {
+  if (!Object.hasOwn(incoming, '_supplemental')) {
+    const storedSupplemental = plainObject(stored._supplemental);
+    if (sameUsdot && storedSupplemental) merged._supplemental = storedSupplemental;
+    else delete merged._supplemental;
+    return;
+  }
+  merged._supplemental = retainFetchedSupplemental(
+    stored._supplemental,
+    incoming._supplemental,
+    sameUsdot
+  );
+}
+
 /**
  * Replace carrier fields on a full record for the same USDOT, overlay a partial
  * record, and refuse an incoming record whose USDOT is a different carrier.
+ * Same-USDOT `_supplemental` stays when the incoming record omits it.
  */
 export function planFmcsaRawWrite(
   storedRaw: unknown,
@@ -385,6 +424,7 @@ export function planFmcsaRawWrite(
     ? sameCarrierMetadata(incoming)
     : { ...sameCarrierMetadata(stored), ...sameCarrierMetadata(incoming) };
   const merged = { ...base, ...metadata };
+  applySupplementalRetention(merged, stored, incoming, !droppedStoredCarrier);
   const evidence = incomingEvidence ?? (droppedStoredCarrier ? null : readFmcsaComplaintEvidence(incoming));
   applyComplaintRetention(merged, stored, evidence, !droppedStoredCarrier);
   return {

@@ -10,6 +10,10 @@ const stored = {
   commonAuthorityStatus: 'A',
   oosDate: '2019-04-01',
   censusNote: 'kept',
+  _supplemental: {
+    cargoCarried: [{ cargoClassDesc: 'Household Goods' }],
+    authority: [{ authority: 'Common' }],
+  },
   _safer_hhg_audit: { householdGoods: true },
   _fmcsaComplaintEvidence: {
     status: 'verified',
@@ -34,6 +38,7 @@ test('a fresh contact backfill replaces omitted carrier fields and keeps same-US
   assert.equal(Object.hasOwn(raw, 'commonAuthorityStatus'), false);
   assert.equal(Object.hasOwn(raw, 'oosDate'), false);
   assert.equal(Object.hasOwn(raw, 'censusNote'), false);
+  assert.deepEqual(raw._supplemental, stored._supplemental);
   assert.deepEqual(raw._safer_hhg_audit, { householdGoods: true });
   assert.equal(readFmcsaComplaintEvidence(raw)?.count, 0);
   assert.equal(planned.complaintCount, 0);
