@@ -184,6 +184,11 @@ test("identity drafts keep ON DELETE RESTRICT and the gate 3 tombstone has no au
   assert.match(gate, /mth_internal\.auth_user_exists/);
   assert.match(gate, /REVOKE ALL ON FUNCTION mth_internal\.auth_user_exists\(uuid\) FROM PUBLIC, anon, authenticated/);
   assert.match(gate, /GRANT EXECUTE ON FUNCTION mth_internal\.auth_user_exists\(uuid\) TO service_role/);
+  assert.match(gate, /mth_internal\.auth_email_exists\(p_email text\)/);
+  assert.match(gate, /REVOKE ALL ON FUNCTION mth_internal\.auth_email_exists\(text\) FROM PUBLIC, anon, authenticated/);
+  assert.match(gate, /GRANT EXECUTE ON FUNCTION mth_internal\.auth_email_exists\(text\) TO service_role/);
+  assert.match(gate, /CREATE OR REPLACE FUNCTION public\.mth_auth_email_exists\(p_email text\)/);
+  assert.match(gate, /REVOKE ALL ON FUNCTION public\.mth_auth_email_exists\(text\) FROM PUBLIC, anon, authenticated/);
   assert.doesNotMatch(gate, /GRANT\s+SELECT\b/i);
   assert.doesNotMatch(gate, /GRANT\s+ALL\s+ON\s+TABLE\s+auth\.users/i);
   const linkFn = gate.slice(

@@ -33,6 +33,16 @@
 -- the existing move_user_id. A second ask_sub for the same move user raises
 -- unique_violation (23505) as move_user_already_linked. A user who disappears
 -- between the helper and the insert is remapped from 23503 to move_user_not_found.
+--
+-- G4-2. consumed_assertions.ask_sub stays a foreign key to
+-- consumer_identity_links(ask_sub). A first-time continuation creates the Move
+-- auth user and the link only after the assertion has already passed signature,
+-- issuer, audience, nonce, expiry, revocation, and tombstone checks.
+-- mth_internal.auth_email_exists returns boolean and no row. public.mth_auth_email_exists
+-- is the service_role RPC wrapper because mth_internal is not a PostgREST schema.
+-- A true result must not link or merge that Move account. This draft still does
+-- not GRANT SELECT on auth.users. Re-running this file is safe: objects use
+-- CREATE OR REPLACE or IF NOT EXISTS, including on top of the c777fe04 draft.
 -- =============================================================================
 
 BEGIN;
@@ -191,6 +201,42 @@ $gate3_auth_user_exists$;
 
 REVOKE ALL ON FUNCTION mth_internal.auth_user_exists(uuid) FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION mth_internal.auth_user_exists(uuid) TO service_role;
+
+-- Boolean only. Does not return a user id and does not write a link.
+CREATE OR REPLACE FUNCTION mth_internal.auth_email_exists(p_email text)
+RETURNS boolean
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path = pg_catalog, auth
+AS $gate4_auth_email_exists$
+  SELECT CASE
+    WHEN p_email IS NULL OR pg_catalog.length(pg_catalog.btrim(p_email)) = 0 THEN false
+    ELSE EXISTS (
+      SELECT 1
+      FROM auth.users AS u
+      WHERE u.deleted_at IS NULL
+        AND u.email IS NOT NULL
+        AND pg_catalog.lower(pg_catalog.btrim(u.email)) = pg_catalog.lower(pg_catalog.btrim(p_email))
+    )
+  END;
+$gate4_auth_email_exists$;
+
+REVOKE ALL ON FUNCTION mth_internal.auth_email_exists(text) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION mth_internal.auth_email_exists(text) TO service_role;
+
+-- service_role RPC. mth_internal stays off the PostgREST schema list.
+CREATE OR REPLACE FUNCTION public.mth_auth_email_exists(p_email text)
+RETURNS boolean
+LANGUAGE sql
+STABLE
+SET search_path = pg_catalog
+AS $gate4_auth_email_exists_public$
+  SELECT mth_internal.auth_email_exists(p_email);
+$gate4_auth_email_exists_public$;
+
+REVOKE ALL ON FUNCTION public.mth_auth_email_exists(text) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.mth_auth_email_exists(text) TO service_role;
 
 CREATE OR REPLACE FUNCTION public.mth_link_new_specialist_account(
   p_ask_sub text,

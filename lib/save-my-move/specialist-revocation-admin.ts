@@ -1,6 +1,9 @@
 import "server-only";
 
+import { randomUUID } from "node:crypto";
+
 import { createAdminClient } from "@/lib/supabase/admin";
+import { provisionSpecialist } from "@/lib/save-my-move/provision-specialist";
 import {
   appMetadataWriteForGoTrueMerge,
   type RevocationPorts,
@@ -39,15 +42,33 @@ type Admin = {
         };
       };
     };
+    delete: () => {
+      eq: (column: string, value: string) => {
+        eq: (column: string, value: string) => Promise<{ error: QueryError }>;
+      };
+    };
   };
-  rpc: (fn: string, args: Record<string, unknown>) => Promise<{ error: { message?: string } | null }>;
+  rpc: (fn: string, args: Record<string, unknown>) => Promise<{ data?: unknown; error: { message?: string; code?: string } | null }>;
   auth: {
     admin: {
       getUserById: (id: string) => Promise<{ data: { user: { app_metadata?: Record<string, unknown> } | null }; error: { message?: string } | null }>;
       updateUserById: (id: string, attrs: { app_metadata: Record<string, unknown> }) => Promise<{ error: { message?: string } | null }>;
+      createUser: (attrs: {
+        email: string;
+        email_confirm: boolean;
+        app_metadata: Record<string, unknown>;
+      }) => Promise<{ data: { user: { id: string } | null }; error: { message?: string; code?: string } | null }>;
+      deleteUser: (id: string) => Promise<{ error: { message?: string } | null }>;
     };
   };
 };
+
+class ExistingMoveAccountError extends Error {
+  constructor() {
+    super("existing_move_account");
+    this.name = "ExistingMoveAccountError";
+  }
+}
 
 async function lookupNormalized(
   admin: Admin,
@@ -190,9 +211,103 @@ export function productionConsumePorts(): ProductionConsumePorts {
         if (isMissingDbRelation(found.error, "consumer_identity_links")) return "error";
         return "error";
       }
-      if (!found.data || typeof found.data !== "object") return "clear";
+      if (!found.data || typeof found.data !== "object") return "absent";
       const revokedAt = (found.data as Record<string, unknown>).revoked_at;
       return typeof revokedAt === "string" && revokedAt.length > 0 ? "revoked" : "clear";
+    },
+    async matchingMoveAccount(email) {
+      try {
+        const found = await admin.rpc("mth_auth_email_exists", { p_email: email });
+        if (found.error) return "error";
+        return found.data === true ? "exists" : "absent";
+      } catch {
+        return "error";
+      }
+    },
+    async provisionFirstAccount(askSub, email) {
+      const held: { askSub: string; token: string } = { askSub: "", token: "" };
+      try {
+        const result = await provisionSpecialist({
+          acquireLease: async (subject) => {
+            const token = randomUUID();
+            const acquired = await admin.rpc("mth_acquire_provision_lease", {
+              p_ask_sub: subject,
+              p_lease_token: token,
+              p_ttl_seconds: 30,
+            });
+            if (acquired.error) throw acquired.error;
+            if (acquired.data !== true) return "busy";
+            held.askSub = subject;
+            held.token = token;
+            return "acquired";
+          },
+          releaseLease: async (subject) => {
+            if (held.askSub !== subject || held.token.length === 0) return;
+            try {
+              await admin.from("mth_provision_leases").delete().eq("ask_sub", subject).eq("lease_token", held.token);
+            } catch {
+              // The lease expires on its own. Release failure must not hide a linked account.
+            }
+            held.askSub = "";
+            held.token = "";
+          },
+          findLink: async (subject) => {
+            const row = await admin.from("consumer_identity_links")
+              .select("move_user_id, revoked_at")
+              .eq("ask_sub", subject)
+              .maybeSingle();
+            if (row.error) throw row.error;
+            if (!row.data || typeof row.data !== "object") return null;
+            const record = row.data as Record<string, unknown>;
+            const moveUserId = typeof record.move_user_id === "string" ? record.move_user_id : "";
+            if (!moveUserId) throw new Error("link_unreadable");
+            return {
+              moveUserId,
+              revokedAt: typeof record.revoked_at === "string" ? record.revoked_at : null,
+            };
+          },
+          findProvisionedUser: async (subject) => {
+            const found = await admin.rpc("mth_find_provisioned_user_by_ask_sub", { p_ask_sub: subject });
+            if (found.error) throw found.error;
+            return typeof found.data === "string" ? found.data : null;
+          },
+          createUser: async ({ askSub: subject }) => {
+            const collision = await admin.rpc("mth_auth_email_exists", { p_email: email });
+            if (collision.error) throw collision.error;
+            if (collision.data === true) throw new ExistingMoveAccountError();
+            const created = await admin.auth.admin.createUser({
+              email,
+              email_confirm: true,
+              app_metadata: { mth_provision_ask_sub: subject },
+            });
+            if (created.error || !created.data.user?.id) {
+              const message = created.error?.message ?? "";
+              if (/already|exists|duplicate|registered/i.test(message)) throw new ExistingMoveAccountError();
+              throw created.error ?? new Error("create_user_failed");
+            }
+            return { id: created.data.user.id };
+          },
+          deleteUser: async (id) => {
+            const removed = await admin.auth.admin.deleteUser(id);
+            if (removed.error) throw removed.error;
+          },
+          linkAccount: async (subject, moveUserId) => {
+            const linked = await admin.rpc("mth_link_new_specialist_account", {
+              p_ask_sub: subject,
+              p_move_user_id: moveUserId,
+              p_now: new Date().toISOString(),
+            });
+            if (linked.error || typeof linked.data !== "string") throw linked.error ?? new Error("link_failed");
+            return { canonicalMoveUserId: linked.data };
+          },
+          delay: (attempt) => new Promise((resolve) => setTimeout(resolve, 40 * (attempt + 1))),
+        }, askSub);
+        if (!result.ok) return result.reason === "LINK_REVOKED" ? "revoked" : "error";
+        return "ready";
+      } catch (error) {
+        if (error instanceof ExistingMoveAccountError) return "email_exists";
+        return "error";
+      }
     },
     async consumeJti(askSub, jti, expiresAt) {
       const { data, error } = await admin.from("consumed_assertions").insert({

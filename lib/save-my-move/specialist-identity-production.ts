@@ -10,6 +10,7 @@
  * MTH_SPECIALIST_IDENTITY_VERIFY_KEY
  */
 import { createHash, createPublicKey, verify } from "node:crypto";
+import { MOVE_ACCESS_JWT_MAX_SECONDS } from "./session-generation";
 
 export const PRODUCTION_ASK_ISSUER = "https://www.asktrusthub.com";
 export const PRODUCTION_MOVE_AUDIENCE = "https://www.movetrusthub.com";
@@ -21,7 +22,11 @@ const MAX_ASSERTION_TTL_MS = 60_000;
 
 export type ProductionConsumePorts = {
   tombstoneDecision: (askSub: string, jti: string) => Promise<"clear" | "replay" | "error">;
-  linkRevocation: (askSub: string) => Promise<"clear" | "revoked" | "error">;
+  /** clear is an active link. absent means no row, so a new account may be provisioned. */
+  linkRevocation: (askSub: string) => Promise<"clear" | "absent" | "revoked" | "error">;
+  /** Boolean existence only. An existing account is never linked from this result. */
+  matchingMoveAccount: (email: string) => Promise<"absent" | "exists" | "error">;
+  provisionFirstAccount: (askSub: string, email: string) => Promise<"ready" | "revoked" | "email_exists" | "error">;
   consumeJti: (askSub: string, jti: string, expiresAt: string) => Promise<"new" | "replay" | "error">;
 };
 
@@ -71,6 +76,12 @@ export async function redeemProductionSpecialistAssertion(
   const link = await ports.linkRevocation(verified.claims.sub);
   if (link === "revoked") return { status: 401, body: { ok: false, reason: "revoked" } };
   if (link === "error") return { status: 503, body: { ok: false, reason: "identity_store_unavailable" } };
+  let accountOutcome: "linked" | "new_specialist_account" = "linked";
+  if (link === "absent") {
+    const opened = await openFirstAccount(verified.claims, ports);
+    if (!opened.ok) return opened.result;
+    accountOutcome = "new_specialist_account";
+  }
   const consumed = await ports.consumeJti(
     verified.claims.sub,
     verified.claims.jti,
@@ -78,9 +89,72 @@ export async function redeemProductionSpecialistAssertion(
   );
   if (consumed === "replay") return { status: 401, body: { ok: false, reason: "replayed" } };
   if (consumed !== "new") return { status: 503, body: { ok: false, reason: "identity_store_unavailable" } };
+  const moveAccessExpiresAt = Math.min(
+    verified.claims.centralExp,
+    nowMs + MOVE_ACCESS_JWT_MAX_SECONDS * 1000,
+  );
   return {
     status: 200,
-    body: { ok: true, redeemed: true, askSub: verified.claims.sub, jti: verified.claims.jti },
+    body: {
+      ok: true,
+      redeemed: true,
+      askSub: verified.claims.sub,
+      jti: verified.claims.jti,
+      accountOutcome,
+      sessionExpiresAt: verified.claims.centralExp,
+      moveAccessExpiresAt,
+    },
+  };
+}
+
+async function openFirstAccount(
+  claims: ContinueClaims,
+  ports: ProductionConsumePorts,
+): Promise<{ ok: true } | { ok: false; result: EndpointResult }> {
+  const emailOk = claims.emailVerified === true && claims.email.includes("@") && !claims.email.includes(" ");
+  if (!emailOk) {
+    return {
+      ok: false,
+      result: {
+        status: 403,
+        body: {
+          ok: false,
+          reason: "email_unverified",
+          registrationRequired: false,
+          specialistLoginRequired: false,
+          accountOutcome: "email_unverified",
+          specialistSubject: null,
+        },
+      },
+    };
+  }
+  const collision = await ports.matchingMoveAccount(claims.email);
+  if (collision === "exists") return { ok: false, result: linkRequired() };
+  if (collision !== "absent") {
+    return { ok: false, result: { status: 503, body: { ok: false, reason: "identity_store_unavailable" } } };
+  }
+  const provisioned = await ports.provisionFirstAccount(claims.sub, claims.email);
+  if (provisioned === "email_exists") return { ok: false, result: linkRequired() };
+  if (provisioned === "revoked") return { ok: false, result: { status: 401, body: { ok: false, reason: "revoked" } } };
+  if (provisioned !== "ready") {
+    return { ok: false, result: { status: 503, body: { ok: false, reason: "identity_store_unavailable" } } };
+  }
+  return { ok: true };
+}
+
+function linkRequired(): EndpointResult {
+  return {
+    status: 403,
+    body: {
+      ok: false,
+      reason: "proof_required",
+      accountOutcome: "proof_screen",
+      specialistSubject: null,
+      registrationRequired: false,
+      specialistLoginRequired: true,
+      createsConsumerAccount: false,
+      emailLookup: "refused",
+    },
   };
 }
 
@@ -106,6 +180,9 @@ function verifyContinue(
     return { ok: false, status: 403, reason: "claims_rejected" };
   }
   if (nowMs > claims.exp + MAX_CLOCK_SKEW_MS) return { ok: false, status: 403, reason: "expired" };
+  if (!Number.isInteger(claims.centralExp)) return { ok: false, status: 403, reason: "claims_rejected" };
+  if (nowMs > claims.centralExp + MAX_CLOCK_SKEW_MS) return { ok: false, status: 403, reason: "expired" };
+  if (claims.centralExp < claims.exp) return { ok: false, status: 403, reason: "claims_rejected" };
   if (browserBindingHash(nonceCookie) !== claims.nonceHash) return { ok: false, status: 403, reason: "browser_mismatch" };
   return { ok: true, claims };
 }

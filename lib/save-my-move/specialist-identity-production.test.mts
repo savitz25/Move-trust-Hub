@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { createHash, createPrivateKey, generateKeyPairSync, sign } from "node:crypto";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 
 import {
@@ -52,15 +53,40 @@ function signed(publicSpki: string, privatePkcs8: string, overrides: Record<stri
   };
 }
 
-function ports(seed?: { tombstone?: "clear" | "replay" | "error"; link?: "clear" | "revoked" | "error" }): ProductionConsumePorts & { seen: string[] } {
+function ports(seed?: {
+  tombstone?: "clear" | "replay" | "error";
+  link?: "clear" | "absent" | "revoked" | "error";
+  email?: "absent" | "exists" | "error";
+  provision?: "ready" | "revoked" | "email_exists" | "error";
+}): ProductionConsumePorts & { seen: string[]; provisionCalls: number; emailCalls: number } {
   const seen: string[] = [];
-  return {
+  let provisionCalls = 0;
+  let emailCalls = 0;
+  let linked = seed?.link !== "absent";
+  const store = {
     seen,
+    get provisionCalls() {
+      return provisionCalls;
+    },
+    get emailCalls() {
+      return emailCalls;
+    },
     async tombstoneDecision() {
       return seed?.tombstone ?? "clear";
     },
     async linkRevocation() {
-      return seed?.link ?? "clear";
+      if (seed?.link === "revoked" || seed?.link === "error") return seed.link;
+      return linked ? "clear" : "absent";
+    },
+    async matchingMoveAccount() {
+      emailCalls += 1;
+      return seed?.email ?? "absent";
+    },
+    async provisionFirstAccount() {
+      provisionCalls += 1;
+      const outcome = seed?.provision ?? "ready";
+      if (outcome === "ready") linked = true;
+      return outcome;
     },
     async consumeJti(_askSub, jti) {
       if (seen.includes(jti)) return "replay";
@@ -68,6 +94,7 @@ function ports(seed?: { tombstone?: "clear" | "replay" | "error"; link?: "clear"
       return "new";
     },
   };
+  return store;
 }
 
 function enabled(publicSpki: string) {
@@ -86,6 +113,10 @@ test("synthetic mode off with a real Ed25519 key redeems a production assertion"
   assert.equal(result.status, 200);
   assert.equal(result.body.redeemed, true);
   assert.equal(result.body.askSub, "ask-subject");
+  assert.equal(result.body.sessionExpiresAt, NOW + 60 * 60 * 1000);
+  assert.equal(result.body.moveAccessExpiresAt, NOW + 600 * 1000);
+  assert.ok(Number(result.body.moveAccessExpiresAt) <= Number(result.body.sessionExpiresAt));
+  assert.equal(store.provisionCalls, 0);
   assert.deepEqual(store.seen, ["jti-real"]);
   const production = await redeemProductionSpecialistAssertion(
     signed(keys.publicSpki, keys.privatePkcs8, { jti: "jti-prod" }),
@@ -124,6 +155,7 @@ test("synthetic mode off fails closed when the linking flag or verification key 
   );
   assert.equal(invalidKey.status, 503);
   assert.equal(store.seen.length, 0);
+  assert.equal(store.provisionCalls, 0);
 });
 
 test("a replayed jti or a revoked ask_sub is refused", async () => {
@@ -151,4 +183,90 @@ test("a replayed jti or a revoked ask_sub is refused", async () => {
   );
   assert.equal(revoked.status, 401);
   assert.equal(revoked.body.reason, "revoked");
+  const wrongNonce = await redeemProductionSpecialistAssertion(
+    { ...signed(keys.publicSpki, keys.privatePkcs8, { jti: "jti-nonce" }), nonceCookie: "other-cookie" },
+    env,
+    ports(),
+    NOW,
+  );
+  assert.equal(wrongNonce.status, 403);
+  assert.equal(wrongNonce.body.reason, "browser_mismatch");
+});
+
+test("an expired or invalid centralExp is rejected and does not open an account", async () => {
+  const keys = pair();
+  const env = enabled(keys.publicSpki);
+  const store = ports({ link: "absent" });
+  const expired = await redeemProductionSpecialistAssertion(
+    signed(keys.publicSpki, keys.privatePkcs8, { jti: "jti-central-expired", centralExp: NOW - 120_000 }),
+    env,
+    store,
+    NOW,
+  );
+  assert.equal(expired.status, 403);
+  assert.equal(expired.body.reason, "expired");
+  const invalid = await redeemProductionSpecialistAssertion(
+    signed(keys.publicSpki, keys.privatePkcs8, { jti: "jti-central-invalid", centralExp: "later" }),
+    env,
+    store,
+    NOW,
+  );
+  assert.equal(invalid.status, 403);
+  assert.equal(invalid.body.reason, "claims_rejected");
+  assert.equal(store.provisionCalls, 0);
+  assert.equal(store.emailCalls, 0);
+  assert.deepEqual(store.seen, []);
+});
+
+test("a first-time user is provisioned only after the assertion checks, and an existing email is not linked", async () => {
+  const keys = pair();
+  const env = enabled(keys.publicSpki);
+  const created = ports({ link: "absent", email: "absent" });
+  const opened = await redeemProductionSpecialistAssertion(
+    signed(keys.publicSpki, keys.privatePkcs8, { jti: "jti-first", sub: "ask-first" }),
+    env,
+    created,
+    NOW,
+  );
+  assert.equal(opened.status, 200);
+  assert.equal(opened.body.accountOutcome, "new_specialist_account");
+  assert.equal(created.provisionCalls, 1);
+  assert.equal(created.emailCalls, 1);
+  assert.deepEqual(created.seen, ["jti-first"]);
+  const collision = ports({ link: "absent", email: "exists" });
+  const blocked = await redeemProductionSpecialistAssertion(
+    signed(keys.publicSpki, keys.privatePkcs8, { jti: "jti-email", sub: "ask-email", email: "taken@example.com" }),
+    env,
+    collision,
+    NOW,
+  );
+  assert.equal(blocked.status, 403);
+  assert.equal(blocked.body.reason, "proof_required");
+  assert.equal(blocked.body.accountOutcome, "proof_screen");
+  assert.equal(blocked.body.specialistLoginRequired, true);
+  assert.equal(blocked.body.createsConsumerAccount, false);
+  assert.equal(blocked.body.emailLookup, "refused");
+  assert.equal(collision.provisionCalls, 0);
+  assert.deepEqual(collision.seen, []);
+  const replayStore = ports({ link: "absent" });
+  const assertion = signed(keys.publicSpki, keys.privatePkcs8, { jti: "jti-replay-first", sub: "ask-replay" });
+  assert.equal((await redeemProductionSpecialistAssertion(assertion, env, replayStore, NOW)).status, 200);
+  const replay = await redeemProductionSpecialistAssertion(assertion, env, replayStore, NOW);
+  assert.equal(replay.status, 401);
+  assert.equal(replay.body.reason, "replayed");
+  assert.equal(replayStore.provisionCalls, 1);
+});
+
+test("production redeem provisions through the existing flow and does not read auth.users", () => {
+  const admin = readFileSync(new URL("./specialist-revocation-admin.ts", import.meta.url), "utf8");
+  const consume = admin.slice(admin.indexOf("export function productionConsumePorts"), admin.length);
+  assert.match(consume, /provisionSpecialist/);
+  assert.match(consume, /mth_auth_email_exists/);
+  assert.match(consume, /mth_acquire_provision_lease/);
+  assert.match(consume, /mth_link_new_specialist_account/);
+  assert.doesNotMatch(consume, /from\(["']auth\.users["']\)/);
+  assert.doesNotMatch(consume, /SELECT[\s\S]{0,80}auth\.users/i);
+  const route = readFileSync(new URL("../../app/api/specialist-identity/consume/route.ts", import.meta.url), "utf8");
+  assert.equal(route.includes("Date.now()"), true);
+  assert.equal(route.includes("centralSessionExpiresAt"), false);
 });

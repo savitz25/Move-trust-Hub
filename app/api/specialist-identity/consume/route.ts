@@ -19,7 +19,7 @@ export async function POST(request: Request) {
   }
   try {
     const { productionConsumePorts } = await import('@/lib/save-my-move/specialist-revocation-admin');
-    const result = await redeemProductionSpecialistAssertion(body, process.env, productionConsumePorts());
+    const result = await redeemProductionSpecialistAssertion(body, process.env, productionConsumePorts(), Date.now());
     return NextResponse.json(result.body, { status: result.status, headers: NO_STORE });
   } catch {
     return NextResponse.json({ ok: false, reason: 'identity_store_unavailable' }, { status: 503, headers: NO_STORE });
