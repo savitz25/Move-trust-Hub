@@ -1196,7 +1196,7 @@ test('force does not overlap a live run and suffixes only a terminal holder', as
   assert.match(created?.idempotency_key ?? '', new RegExp(`^${doneKey}#force-`));
 });
 
-test('a failed company bumps fmcsa_last_checked and skipped_existing does not', async () => {
+test('a failed company and a failed skipped_existing lookup both bump fmcsa_last_checked', async () => {
   const start = Date.parse('2026-10-09T23:30:00.000Z');
   const clock = clockFrom(start);
   const failedSweep = createHarness({
@@ -1235,9 +1235,18 @@ test('a failed company bumps fmcsa_last_checked and skipped_existing does not', 
     budget: quietBudget,
     revalidate() {},
     notify: async () => ({ emailSent: false, smsSent: false }),
-    fetchCompany: async () => ({ snapshot: null, lookupMethod: 'skipped_existing' }),
+    fetchCompany: async () => ({
+      snapshot: null,
+      lookupMethod: 'skipped_existing',
+      skippedReason: 'USDOT lookup failed but existing FMCSA data preserved',
+    }),
   });
-  assert.equal(skipped.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
+  assert.equal(skipped.companies[0]?.fmcsa_last_checked, new Date(start).toISOString());
+  const skippedRaw = skipped.companies[0]?.fmcsa_raw as Record<string, unknown> | null;
+  assert.equal(
+    (skippedRaw?._fmcsaComplaintEvidence as { status?: string } | undefined)?.status,
+    'unavailable'
+  );
 });
 
 test('the admin refresh action pauses every call before the runner', () => {

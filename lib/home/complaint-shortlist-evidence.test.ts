@@ -2,9 +2,12 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
 import {
+  fmcsaRawWithComplaintEvidence,
+  recordCarrierLookupFailure,
   unavailableComplaintEvidence,
   verifiedComplaintEvidence,
 } from '@/lib/fmcsa/complaint-evidence';
+import { fetchFmcsaCarrierForCompany } from '@/lib/fmcsa/refresh/fetch-company';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import { collectShortlist, fmcsaComplaintsOnFile } from '@/lib/home/rank-movers-for-route';
 import { toRouteShortlistMover } from '@/lib/home/resolve-route-from-zip';
@@ -198,5 +201,101 @@ test('database rows reach both ZIP and state No complaints filters without the c
     }
     const kept = applyShortlistFilters(movers, none).map((mover) => mover.slug);
     assert.deepEqual(kept, ['r1-9001001']);
+  }
+});
+
+function noComplaintsSlugs(raw: Record<string, unknown>, usdot: string, name: string) {
+  const prepared = prepareCompaniesForDirectoryClient([
+    mapCompanyRow(dbRow(usdot, name, raw, 0)),
+  ]);
+  const florida = statePlaceForRoute('FL');
+  assert.ok(florida);
+  const none = { ...DEFAULT_SHORTLIST_FILTERS, complaints: 'none' as const };
+  const kept = [miami, florida].map((place) => {
+    const pools = collectShortlist(prepared, place, null, { interstate: true, limit: 20 });
+    const movers = pools.confirmed.map((company) => toRouteShortlistMover(company, null, 2026));
+    return applyShortlistFilters(movers, none).map((mover) => mover.slug);
+  });
+  return { company: prepared[0], kept };
+}
+
+test('a failed whole-carrier lookup after a verified zero drops out of both No complaints shortlists and a later zero returns', () => {
+  const stored = carrierRaw('9001001', {
+    _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, earlier),
+  });
+  const failed = recordCarrierLookupFailure(stored, later, {
+    currentUsdot: '9001001',
+    resultingUsdot: '9001001',
+  });
+  assert.equal(failed.writeRaw, true);
+  assert.deepEqual(failed.raw._safer_hhg_audit, stored._safer_hhg_audit);
+  const hidden = noComplaintsSlugs(failed.raw, '9001001', 'Harbor Zero Movers');
+  assert.equal(
+    formatComplaintEvidenceLabel(getComplaintEvidence(hidden.company)),
+    '0 complaints recorded on Dec 26, 2026. The latest check failed.'
+  );
+  assert.deepEqual(hidden.kept, [[], []]);
+  assert.equal(JSON.stringify(hidden.company).includes('_safer_hhg_audit'), false);
+
+  const recoveredRaw = fmcsaRawWithComplaintEvidence(
+    failed.raw,
+    {
+      dotNumber: '9001001',
+      legalName: 'Example Movers LLC',
+      complaintEvidence: verifiedComplaintEvidence(0, '2026-12-28T00:00:00.000Z'),
+      raw: carrierRaw('9001001'),
+    },
+    { currentUsdot: '9001001', resultingUsdot: '9001001' }
+  );
+  const recovered = noComplaintsSlugs(recoveredRaw, '9001001', 'Harbor Zero Movers');
+  assert.equal(
+    formatComplaintEvidenceLabel(getComplaintEvidence(recovered.company)),
+    '0 complaints recorded on Dec 28, 2026'
+  );
+  assert.deepEqual(recovered.kept, [['r1-9001001'], ['r1-9001001']]);
+
+  const unavailable = recordCarrierLookupFailure(carrierRaw('9001006'), later, {
+    currentUsdot: '9001006',
+    resultingUsdot: '9001006',
+  });
+  const missing = noComplaintsSlugs(unavailable.raw, '9001006', 'Harbor Missing Movers');
+  assert.equal(getComplaintEvidence(missing.company).status, 'not_available');
+  assert.deepEqual(missing.kept, [[], []]);
+});
+
+test('a mocked FMCSA outage through fetch-company returns skipped_existing and leaves both shortlists', async () => {
+  const stored = carrierRaw('9001001', {
+    _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, earlier),
+  });
+  const previousFetch = globalThis.fetch;
+  const previousKey = process.env.FMCSA_WEB_KEY;
+  process.env.FMCSA_WEB_KEY = 'test-key';
+  globalThis.fetch = (async () => ({ ok: false, status: 503, json: async () => ({}) })) as typeof fetch;
+  try {
+    const result = await fetchFmcsaCarrierForCompany({
+      usdot: '9001001',
+      companyName: 'Harbor Zero Movers',
+      headquarters: 'Miami, FL',
+      fmcsaLastChecked: earlier,
+      fmcsaRaw: stored,
+      batchMode: false,
+    });
+    assert.equal(result.lookupMethod, 'skipped_existing');
+    assert.match(result.skippedReason ?? '', /USDOT lookup failed/);
+    assert.equal(result.snapshot, null);
+    const failed = recordCarrierLookupFailure(stored, later, {
+      currentUsdot: '9001001',
+      resultingUsdot: '9001001',
+    });
+    const hidden = noComplaintsSlugs(failed.raw, '9001001', 'Harbor Zero Movers');
+    assert.equal(
+      formatComplaintEvidenceLabel(getComplaintEvidence(hidden.company)),
+      '0 complaints recorded on Dec 26, 2026. The latest check failed.'
+    );
+    assert.deepEqual(hidden.kept, [[], []]);
+  } finally {
+    globalThis.fetch = previousFetch;
+    if (previousKey === undefined) delete process.env.FMCSA_WEB_KEY;
+    else process.env.FMCSA_WEB_KEY = previousKey;
   }
 });

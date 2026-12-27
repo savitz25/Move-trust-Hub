@@ -20,8 +20,8 @@ import { seedAutoTransportCompanies } from '../data/seed-auto-transport';
 import type { Company } from '../types';
 import { extractContactFromFmcsaRaw } from '../lib/fmcsa/company-from-row';
 import {
-  fmcsaRawWithComplaintEvidence,
-  verifiedComplaintCount,
+  planSnapshotRaw,
+  recordCarrierLookupFailure,
 } from '../lib/fmcsa/complaint-evidence';
 import { fetchFmcsaCarrierForCompany } from '../lib/fmcsa/refresh/fetch-company';
 import { computeFmcsaDataHash } from '../lib/fmcsa/refresh/hash';
@@ -299,18 +299,32 @@ async function main() {
             batchMode: !force,
           });
           if (fetchResult.lookupMethod === 'skipped_existing') {
-            row.fmcsa = 'skipped_fresh';
-            console.log('  fmcsa: skipped (fresh)');
+            const checkedAt = new Date().toISOString();
+            const recorded = recordCarrierLookupFailure(current?.fmcsa_raw, checkedAt, {
+              currentUsdot: usdot,
+              resultingUsdot: usdot,
+            });
+            patch.fmcsa_last_checked = checkedAt;
+            if (recorded.writeRaw) patch.fmcsa_raw = recorded.raw;
+            row.fmcsa = 'lookup_failed';
+            console.log('  fmcsa: lookup failed, previous record kept');
           } else if (fetchResult.snapshot) {
             const snap = fetchResult.snapshot;
-            const verifiedComplaints = verifiedComplaintCount(snap);
-            patch.fmcsa_raw = fmcsaRawWithComplaintEvidence(current?.fmcsa_raw, snap);
+            const rawPlan = planSnapshotRaw(current?.fmcsa_raw, snap, {
+              currentUsdot: usdot,
+              resultingUsdot: snap.dotNumber || usdot,
+            });
+            if (!rawPlan.writeRaw) {
+              row.fmcsa = 'usdot_conflict';
+              console.log('  fmcsa: record USDOT does not match company');
+            } else {
+            patch.fmcsa_raw = rawPlan.raw;
             patch.fmcsa_last_checked = new Date().toISOString();
             patch.fmcsa_legal_name = snap.legalName ?? company.fmcsaLegalName;
             patch.fmcsa_safety_rating = snap.safetyRating;
-            if (verifiedComplaints != null) {
-              patch.fmcsa_complaints = verifiedComplaints;
-              patch.complaints_last_12m = verifiedComplaints;
+            if (rawPlan.setComplaintColumns) {
+              patch.fmcsa_complaints = rawPlan.complaintCount;
+              patch.complaints_last_12m = rawPlan.complaintCount;
             }
             patch.fmcsa_shipments = snap.shipments;
             patch.authority_active = snap.authorityActive;
@@ -333,7 +347,15 @@ async function main() {
             console.log(
               `  fmcsa: ok legal=${snap.legalName ?? '—'} dba=${snap.dbaName ?? '—'} safety=${snap.safetyRating}`
             );
+            }
           } else {
+            const checkedAt = new Date().toISOString();
+            const recorded = recordCarrierLookupFailure(current?.fmcsa_raw, checkedAt, {
+              currentUsdot: usdot,
+              resultingUsdot: usdot,
+            });
+            patch.fmcsa_last_checked = checkedAt;
+            if (recorded.writeRaw) patch.fmcsa_raw = recorded.raw;
             row.fmcsa = fetchResult.error ?? 'no_snapshot';
             console.log(`  fmcsa: ${row.fmcsa}`);
           }

@@ -7,9 +7,13 @@ import {
   complaintEvidencePersistPatch,
   directoryComplaintEvidence,
   fmcsaRawWithComplaintEvidence,
+  isFullFmcsaCarrierRecord,
   mergeStoredFmcsaRaw,
+  planFmcsaRawWrite,
+  planSnapshotRaw,
   readFmcsaComplaintCheckFailure,
   readFmcsaComplaintEvidence,
+  recordCarrierLookupFailure,
   mergeComplaintEvidence,
   unavailableComplaintEvidence,
   verifiedComplaintCount,
@@ -100,16 +104,22 @@ function storedCensus(): Record<string, unknown> {
     totalPowerUnits: 11,
     complaintCount: 4,
     censusNote: 'kept',
+    commonAuthorityStatus: 'A',
+    oosDate: '2020-01-02',
+    _lookupMeta: { method: 'name_search', matchedDot: '614506' },
     _safer_hhg_audit: { ...saferAudit },
   };
 }
 
 function assertOtherRawKeys(raw: Record<string, unknown>, stored: Record<string, unknown>) {
-  assert.equal(raw.censusNote, 'kept');
+  assert.equal(Object.hasOwn(raw, 'censusNote'), false);
   assert.deepEqual(raw._safer_hhg_audit, stored._safer_hhg_audit);
+  assert.deepEqual(raw._lookupMeta, stored._lookupMeta);
   assert.equal(raw.totalPowerUnits, 40);
   assert.equal(raw.complaintCount, 99);
   assert.equal(raw.legalName, 'American Van Lines');
+  assert.equal(Object.hasOwn(raw, 'commonAuthorityStatus'), false);
+  assert.equal(Object.hasOwn(raw, 'oosDate'), false);
 }
 
 test('an unchanged complaint count still saves evidence when the stored row has none', () => {
@@ -298,6 +308,8 @@ test('publishing keeps stored complaint evidence unless the writer supplies a ne
   assert.equal(readFmcsaComplaintCheckFailure(kept)?.retrievedAt, '2026-12-27T20:00:00.000Z');
   assert.deepEqual(kept._safer_hhg_audit, saferAudit);
   assert.equal(kept.censusNote, 'kept');
+  assert.equal(kept.commonAuthorityStatus, 'A');
+  assert.equal(kept.oosDate, '2020-01-02');
 
   const older = mergeStoredFmcsaRaw(stored, {
     ...censusOnly,
@@ -359,4 +371,104 @@ test('a complaints array entry without a valid count makes the lookup unavailabl
   );
   assert.equal(complaintCountFromApiPayload({ content: { complaints: [] } }), null);
   assert.equal(complaintCountFromApiPayload(null), null);
+});
+
+test('a full carrier record is distinguished from a partial publishing fragment', () => {
+  assert.equal(isFullFmcsaCarrierRecord(censusCarrier()), true);
+  assert.equal(
+    isFullFmcsaCarrierRecord({ legalName: 'American Van Lines', totalPowerUnits: 40, complaintCount: 99 }),
+    false
+  );
+  const omitted = planSnapshotRaw(
+    {
+      ...storedCensus(),
+      dotNumber: '614506',
+      legalName: 'Old Name',
+      allowedToOperate: 'Y',
+    },
+    snapshotFor(4, verifiedComplaintEvidence(4, later)),
+    { currentUsdot: 'USDOT 0614506', resultingUsdot: '614506' }
+  );
+  assert.equal(omitted.writeRaw, true);
+  assert.equal(omitted.droppedStoredCarrier, false);
+  assert.equal(Object.hasOwn(omitted.raw ?? {}, 'commonAuthorityStatus'), false);
+  assert.equal(Object.hasOwn(omitted.raw ?? {}, 'oosDate'), false);
+  assert.deepEqual(omitted.raw?._safer_hhg_audit, saferAudit);
+  assert.equal(omitted.complaintCount, 4);
+});
+
+test('a different stored carrier is not copied when the company USDOT stays the same', () => {
+  const stored = {
+    dotNumber: '1111111',
+    legalName: 'Other Carrier',
+    allowedToOperate: 'Y',
+    commonAuthorityStatus: 'A',
+    oosDate: '2019-05-01',
+    cargoCarried: [{ cargoClassDesc: 'Household Goods' }],
+    _supplemental: { cargoCarried: [{ cargoClassDesc: 'Household Goods' }] },
+    _safer_hhg_audit: { householdGoods: true },
+    _fmcsaComplaintEvidence: verifiedComplaintEvidence(7, earlier),
+    complaintCount: 7,
+  };
+  const incoming = {
+    dotNumber: '2000002',
+    legalName: 'Right Carrier',
+    allowedToOperate: 'Y',
+    totalPowerUnits: 3,
+  };
+  const plan = planFmcsaRawWrite(stored, incoming, null, {
+    currentUsdot: '2000002',
+    resultingUsdot: '2000002',
+  });
+  assert.equal(plan.writeRaw, true);
+  assert.equal(plan.droppedStoredCarrier, true);
+  assert.equal(plan.setComplaintColumns, true);
+  assert.equal(plan.complaintCount, null);
+  const raw = plan.raw ?? {};
+  assert.equal(raw.legalName, 'Right Carrier');
+  assert.equal(raw.dotNumber, '2000002');
+  assert.equal(Object.hasOwn(raw, 'cargoCarried'), false);
+  assert.equal(Object.hasOwn(raw, '_supplemental'), false);
+  assert.equal(Object.hasOwn(raw, '_safer_hhg_audit'), false);
+  assert.equal(Object.hasOwn(raw, 'commonAuthorityStatus'), false);
+  assert.equal(Object.hasOwn(raw, 'oosDate'), false);
+  assert.equal(readFmcsaComplaintEvidence(raw)?.status, 'unavailable');
+  assert.equal(readFmcsaComplaintCheckFailure(raw), null);
+
+  const conflict = planFmcsaRawWrite(stored, incoming, null, {
+    currentUsdot: '2000002',
+    resultingUsdot: '2000002',
+  });
+  const foreign = planSnapshotRaw(
+    stored,
+    { ...snapshotFor(0, verifiedComplaintEvidence(0, later)), dotNumber: '1111111', raw: { ...censusCarrier(), dotNumber: '1111111' } },
+    { currentUsdot: '2000002', resultingUsdot: '2000002' }
+  );
+  assert.equal(foreign.writeRaw, false);
+  assert.equal(conflict.writeRaw, true);
+});
+
+test('a failed lookup keeps a verified zero and leaves a mismatched record unchanged', () => {
+  const stored = {
+    ...storedCensus(),
+    dotNumber: '614506',
+    _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, earlier),
+  };
+  const failed = recordCarrierLookupFailure(stored, later, {
+    currentUsdot: '614506',
+    resultingUsdot: '614506',
+  });
+  assert.equal(failed.writeRaw, true);
+  assert.deepEqual(readFmcsaComplaintEvidence(failed.raw), verifiedComplaintEvidence(0, earlier));
+  assert.equal(readFmcsaComplaintCheckFailure(failed.raw)?.retrievedAt, later);
+  assert.equal(failed.raw.commonAuthorityStatus, 'A');
+
+  const mismatched = recordCarrierLookupFailure(
+    { ...stored, dotNumber: '1111111' },
+    later,
+    { currentUsdot: '614506', resultingUsdot: '614506' }
+  );
+  assert.equal(mismatched.writeRaw, false);
+  assert.equal(mismatched.raw.dotNumber, '1111111');
+  assert.equal(readFmcsaComplaintCheckFailure(mismatched.raw), null);
 });
