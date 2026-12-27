@@ -244,7 +244,9 @@ test('carry-forward: PR #290 complaint evidence — the writer\'s value wins, th
 test('reader: an audit is never used for a different USDOT', () => {
   const raw = { [SAFER_HHG_AUDIT_KEY]: audit('3624') };
   assert.equal(saferHhgAuditFromRaw(raw, '003624')?.category, 'authorized_hhg_mover');
-  assert.equal(saferHhgAuditFromRaw(raw, '3625'), null);
+  const unverified = { category: 'unverified', outOfService: false, usdot: '3624', lookedUpAt: null, saferDataAsOf: null };
+  assert.deepEqual(saferHhgAuditFromRaw(raw, '3625'), unverified);
+  assert.deepEqual(saferHhgAuditFromRaw(raw, null), unverified);
   assert.equal(saferHhgAuditFromRaw(raw)?.usdot, '3624');
   assert.equal(saferHhgAuditFromRaw(raw)?.lookedUpAt, '2026-12-23T16:40:01-05:00');
   // Pre-D-8 audits without a usdot still read (matched by the backfill's own USDOT join).

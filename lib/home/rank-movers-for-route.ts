@@ -215,12 +215,13 @@ export function isDefaultActiveAuthorityCarrier(company: Company): boolean {
   if (!normalizeUsdot(company.usdotNumber)) return false;
   if (isOutOfServiceOrInactive(company)) return false;
   if (!isHouseholdGoodsShortlistEntity(company)) return false;
+  // An 'unverified' audit (it names another USDOT) counts as on file, so it is off here too.
   if (hasSaferHhgAudit(company)) return company.saferHhgAuditCategory === 'authorized_hhg_mover';
   if (company.householdGoodsCargoListed === false) return false;
   return isCarrierOrCarrierBroker(company);
 }
 
-/** A SAFER HHG audit for this USDOT is on file. It decides eligibility in every section. */
+/** A SAFER HHG audit is on file, 'unverified' included. It decides eligibility in every section. */
 function hasSaferHhgAudit(company: Company): boolean {
   return company.saferHhgAuditCategory !== null && company.saferHhgAuditCategory !== undefined;
 }
@@ -237,7 +238,8 @@ export function isOutOfServiceOrInactive(company: Company): boolean {
  *     authorized_hhg_mover lists on interstate routes. Every other category is
  *     excluded there. On same-state routes, SAFER out-of-service and confirmed
  *     non-HHG types (general freight, HHG broker, HHG forwarder) are excluded; other
- *     categories keep county and in-state records, never the federal fallback. With no audit on file, steps 2-5 apply.
+ *     categories, and an 'unverified' audit that names another USDOT, keep county and
+ *     in-state records only, never the federal fallback. With no audit on file, steps 2-5 apply.
  * 2. Reviewed SAFER HHG snapshot: listed.
  * 3. A non-empty FMCSA cargo-carried list: listed only when it names Household Goods.
  * 4. No cargo list on file: falls back to active interstate operating authority

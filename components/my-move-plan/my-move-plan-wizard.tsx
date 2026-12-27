@@ -31,7 +31,7 @@ import {
   buildCompanyProfileHref,
   storeCompanyReturnPath,
 } from '@/lib/directory/profile-back-link';
-import { HHG_AUTHORITY_SAFER_RETRIEVED_AT } from '@/lib/fmcsa/hhg-authority-retrieved-at';
+import { HHG_AUTHORITY_FILTER_LABEL } from '@/lib/fmcsa/hhg-authority-retrieved-at';
 import type { HomeRouteMover, HomeRouteResult } from '@/lib/home/resolve-route-from-zip';
 import { shortlistAreaState } from '@/lib/home/shortlist-empty';
 import {
@@ -1386,10 +1386,7 @@ export function MyMovePlanWizard({
                   {(
                     [
                       ['carriersOnly', 'Carriers only'],
-                      [
-                        'householdGoodsAuthority',
-                        `Has household-goods authority · SAFER ${HHG_AUTHORITY_SAFER_RETRIEVED_AT}`,
-                      ],
+                      ['householdGoodsAuthority', HHG_AUTHORITY_FILTER_LABEL],
                       ['hasReviews', 'Has reviews'],
                     ] as const
                   ).map(([key, label]) => (

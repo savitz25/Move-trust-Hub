@@ -35,20 +35,29 @@ export const SAFER_HHG_AUDIT_CATEGORIES = [
 
 export type SaferHhgAuditCategory = (typeof SAFER_HHG_AUDIT_CATEGORIES)[number];
 
+/**
+ * Read-side result, never written by the backfill: an audit is on file, but it names a
+ * different USDOT than the company. It says nothing about this company, so it is not
+ * "no audit": it never supports household goods and never opens the pre-backfill fallback.
+ */
+export const SAFER_HHG_AUDIT_UNVERIFIED = 'unverified';
+
+export type SaferHhgAuditResult = SaferHhgAuditCategory | typeof SAFER_HHG_AUDIT_UNVERIFIED;
+
 /** Top-level fmcsa_raw key the backfill writes. Separate from every QCMobile key. */
 export { SAFER_HHG_AUDIT_KEY };
 
 /**
  * Reads fmcsa_raw._safer_hhg_audit.category.
- * null = no audit on file (backfill not applied to this row), or the audit names a
- * different USDOT than canonicalUsdot. Callers keep the pre-backfill fallback.
+ * null = no audit on file (backfill not applied to this row). Callers keep the
+ * pre-backfill fallback. 'unverified' = the audit names a USDOT other than canonicalUsdot.
  * When an audit object is on file but its category is missing or unrecognised,
  * returns 'unclassified', so it never counts as an authorized HHG mover.
  */
 export function saferHhgAuditCategoryFromRaw(
   raw: unknown,
   canonicalUsdot?: string | null
-): SaferHhgAuditCategory | null {
+): SaferHhgAuditResult | null {
   return saferHhgAuditFromRaw(raw, canonicalUsdot)?.category ?? null;
 }
 
@@ -60,7 +69,7 @@ export const SAFER_HHG_CONFIRMED_NON_MOVER: readonly SaferHhgAuditCategory[] = [
 ];
 
 export type SaferHhgAudit = {
-  category: SaferHhgAuditCategory;
+  category: SaferHhgAuditResult;
   outOfService: boolean;
   /** USDOT the backfill matched, digits only. null on audits written before it was stored. */
   usdot: string | null;
@@ -76,8 +85,9 @@ function stringOrNull(value: unknown): string | null {
 
 /**
  * Reads fmcsa_raw._safer_hhg_audit. null = no audit on file.
- * With canonicalUsdot, an audit that records a different USDOT is ignored (null), so an
- * audit is never used for another carrier.
+ * With canonicalUsdot (null = the company has no USDOT), an audit that records a different
+ * USDOT is 'unverified', and that carrier's status and dates are not returned. Omit
+ * canonicalUsdot to read the audit as stored.
  * outOfService is true only when the audit's SAFER usdot_status is OUT-OF-SERVICE.
  */
 export function saferHhgAuditFromRaw(raw: unknown, canonicalUsdot?: string | null): SaferHhgAudit | null {
@@ -89,8 +99,14 @@ export function saferHhgAuditFromRaw(raw: unknown, canonicalUsdot?: string | nul
   }
   const record = audit as Record<string, unknown>;
   const auditUsdot = record.usdot == null ? '' : normalizeUsdotDigits(record.usdot);
-  if (auditUsdot && canonicalUsdot != null && normalizeUsdotDigits(canonicalUsdot) !== auditUsdot) {
-    return null;
+  if (auditUsdot && canonicalUsdot !== undefined && normalizeUsdotDigits(canonicalUsdot ?? '') !== auditUsdot) {
+    return {
+      category: SAFER_HHG_AUDIT_UNVERIFIED,
+      outOfService: false,
+      usdot: auditUsdot,
+      lookedUpAt: null,
+      saferDataAsOf: null,
+    };
   }
   const status = typeof record.usdot_status === 'string' ? record.usdot_status : '';
   const outOfService = /^out[\s-]*of[\s-]*service$/i.test(status.trim());

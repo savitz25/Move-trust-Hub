@@ -105,6 +105,7 @@ export interface Company {
   householdGoodsCargoListed?: boolean | null;
   /**
    * fmcsa_raw._safer_hhg_audit.category (Dec 23 2026 SAFER HHG audit).
+   * 'unverified' = the audit on file names a different USDOT than this company.
    * null/undefined = no audit on file.
    */
   saferHhgAuditCategory?: string | null;

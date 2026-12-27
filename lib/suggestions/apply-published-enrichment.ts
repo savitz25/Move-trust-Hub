@@ -9,7 +9,12 @@ import {
   publicScrapeFromVerificationSources,
   type VerificationSources,
 } from '@/lib/verification/backfill-helpers';
-import { planFmcsaRawWrite, readFmcsaComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
+import {
+  normalizeFmcsaUsdot,
+  planFmcsaRawWrite,
+  readFmcsaComplaintEvidence,
+  usdotOnFmcsaRaw,
+} from '@/lib/fmcsa/complaint-evidence';
 import { toJsonbColumn } from '@/lib/suggestions/jsonb-payload';
 import { logger } from '@/lib/logging/logger';
 import type { Database } from '@/types/supabase';
@@ -136,7 +141,7 @@ function ratingsFromGoogle(
  * FMCSA columns for one write, planned against the stored row.
  * No new FMCSA data means no carrier object, or no check time (nothing was looked up):
  * publishing or approving then leaves every stored FMCSA column alone. A carrier for a
- * different USDOT is not written either.
+ * different USDOT never gets here (conflictingFmcsaUsdot).
  */
 function planPublishedFmcsa(
   storedRow: { usdot_number?: unknown; fmcsa_raw?: unknown },
@@ -166,6 +171,23 @@ function planPublishedFmcsa(
       data_hash: input.dataHash,
     },
   };
+}
+
+/**
+ * USDOT named by the incoming FMCSA data when it is not the company's own, else null.
+ * The FMCSA source entry is checked too: approve.ts passes a null raw record when a lookup
+ * returned another carrier, and that carrier's USDOT is then only in the source entry.
+ */
+function conflictingFmcsaUsdot(companyUsdot: unknown, input: PublishedEnrichmentInput): string | null {
+  const own = normalizeFmcsaUsdot(companyUsdot);
+  if (!own) return null;
+  const source = input.verificationSources.fmcsa as { dot_number?: unknown; raw?: unknown } | undefined;
+  const named = [
+    usdotOnFmcsaRaw(input.fmcsaRaw),
+    normalizeFmcsaUsdot(source?.dot_number),
+    usdotOnFmcsaRaw(source?.raw),
+  ];
+  return named.find((usdot) => usdot !== null && usdot !== own) ?? null;
 }
 
 function hasNewFmcsaData(input: PublishedEnrichmentInput): boolean {
@@ -219,6 +241,14 @@ export async function applyPublishedEnrichment(
   if (!existingRow) {
     log.error = `No company found for ${companyKey}`;
     logger.error('approve.enrichment_company_missing', { companyKey });
+    return log;
+  }
+
+  // Ratings, coverage and sources came with that carrier, so nothing is written, fallbacks included.
+  const otherUsdot = conflictingFmcsaUsdot((existingRow as Record<string, unknown>).usdot_number, input);
+  if (otherUsdot) {
+    log.error = `Enrichment rejected for ${companyKey}: FMCSA data names USDOT ${otherUsdot}, not this company's USDOT`;
+    logger.error('approve.enrichment_usdot_mismatch', { companyKey, incomingUsdot: otherUsdot });
     return log;
   }
 
