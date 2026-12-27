@@ -1445,17 +1445,28 @@ export function MyMovePlanWizard({
               <div className="max-h-[28rem] space-y-4 overflow-y-auto pr-0.5 sm:max-h-none">
                 {(
                   shortlistNameOrder
-                    ? ([{ tier: 'all' as const, label: 'Name A–Z' }] as const)
+                    ? ([{ tier: 'all' as const, label: 'Name A–Z', note: 'Order is not a ranking.' }] as const)
                     : ([
                         {
                           tier: 'local' as const,
                           label: `Local · ${route?.localAreaLabel || fromPlace?.label || 'your area'}`,
+                          note: 'Same county as the pickup. Not a ranking.',
                         },
                         {
                           tier: 'state' as const,
                           label: `Statewide · ${fromPlace?.stateCode || 'your state'}`,
+                          note: 'Sorted by miles from pickup. Not a ranking.',
                         },
-                        { tier: 'national' as const, label: 'National carriers' },
+                        {
+                          tier: 'national' as const,
+                          label: 'National carriers',
+                          note: 'Listed by name, not a ranking.',
+                        },
+                        {
+                          tier: 'outside' as const,
+                          label: `Other companies outside ${route?.from?.stateName || 'the pickup state'}`,
+                          note: 'Sorted by miles from pickup. Not a ranking.',
+                        },
                       ] as const)
                 ).map((group) => {
                   const groupMovers = (
@@ -1472,6 +1483,9 @@ export function MyMovePlanWizard({
                         </span>
                         <span className="h-px flex-1 bg-border" aria-hidden />
                       </div>
+                      {group.note ? (
+                        <p className="mb-2 text-xs text-muted-foreground">{group.note}</p>
+                      ) : null}
                       <div className="grid gap-2 sm:grid-cols-2">
                         {groupMovers.map((m) => {
                           const selected = shortlist.some((s) => s.slug === m.slug);
@@ -1520,7 +1534,9 @@ export function MyMovePlanWizard({
                                     {' · '}
                                     {formatPickupMiles(m.pickupMiles)}
                                   </span>
-                                ) : null}
+                                ) : (
+                                  <span data-miles-not-shown>{' · Miles not shown'}</span>
+                                )}
                               </div>
                               {hasDisplayableStarRating(m) ? (
                                 <div className="mt-2 flex items-center gap-2">

@@ -13,14 +13,16 @@ import {
   REGION_STATE_SLUGS,
 } from '@/lib/map/coverage-regions';
 import { censusComplaintCount } from '@/lib/trust/profile-metrics';
+import { isReviewedNationalVanLine } from '@/lib/home/national-van-lines';
 import type { Company } from '@/types';
 
-export type MoverCoverageTier = 'local' | 'state' | 'national';
+export type MoverCoverageTier = 'local' | 'state' | 'national' | 'outside';
 
 const TIER_ORDER: Record<MoverCoverageTier, number> = {
   local: 0,
   state: 1,
   national: 2,
+  outside: 3,
 };
 
 const NATIONAL_COVERAGE = new Set([
@@ -49,8 +51,12 @@ function hqInState(hq: string, place: UsZipPlace): boolean {
 }
 
 /**
- * Classify a directory company relative to the pickup place/county.
- * Local = same county (or city seat in that county); state = same state; else national.
+ * Local = headquarters city, or the city's own county, in the pickup state.
+ * A county name inside another city ("Orange" inside "Orange Park") is not a match.
+ * Statewide = every other pickup-state company, including in-state van lines.
+ * National = the reviewed nationwide van-line list only, and only when the
+ * headquarters is outside the pickup state. Every other out-of-state company
+ * is "outside" and is sorted by miles, not treated as a national network.
  */
 export function classifyMoverCoverage(
   company: Company,
@@ -58,32 +64,36 @@ export function classifyMoverCoverage(
   county: LocalCounty | null,
   localSlugs?: ReadonlySet<string>
 ): MoverCoverageTier {
-  if (localSlugs?.has(company.slug)) return 'local';
-
   const hq = company.headquarters || '';
-  const hqNorm = normalize(hq);
-  const city = normalize(place.city);
+  const parsed = resolveHeadquarters(company, place);
+  const inState = parsed
+    ? parsed.stateCode === place.stateCode.toUpperCase()
+    : hqInState(hq, place);
+  const hqCounty =
+    parsed && inState ? countyForCity(parsed.city, parsed.stateCode) : null;
+  const sameCity = Boolean(
+    parsed &&
+      place.city?.trim() &&
+      parsed.stateCode === place.stateCode.toUpperCase() &&
+      normalize(parsed.city) === normalize(place.city)
+  );
+  const sameCounty = Boolean(
+    county &&
+      hqCounty &&
+      normalize(hqCounty) === normalize(county.name.replace(/ county$/i, ''))
+  );
 
-  // County and seat names repeat across states (Essex is NJ, MA, and VT).
-  // A local match has to be in the pickup state.
-  if (county && hqInState(hq, place)) {
-    const countyBase = normalize(county.name.replace(/ county$/i, ''));
-    const seat = county.seat ? normalize(county.seat) : '';
-    if (countyBase && hqNorm.includes(countyBase)) return 'local';
-    if (seat && hqNorm.includes(seat)) return 'local';
-  }
-
-  // City in HQ + same state → treat as local to the metro/county market
-  if (city && hqNorm.includes(city) && hqInState(hq, place)) {
+  if (localSlugs?.has(company.slug) && (!hqCounty || !county || sameCounty || sameCity)) {
     return 'local';
   }
 
-  if (hqInState(hq, place)) return 'state';
+  if (inState) {
+    if (sameCity || sameCounty) return 'local';
+    return 'state';
+  }
 
-  const coverage = String(company.coverage || '');
-  if (NATIONAL_COVERAGE.has(coverage)) return 'national';
-
-  return 'national';
+  if (isReviewedNationalVanLine(company)) return 'national';
+  return 'outside';
 }
 
 export type RankedCompany = Company & {
@@ -258,6 +268,30 @@ function parseHeadquarters(headquarters: string): { city: string; stateCode: str
   return { city: match[1].trim(), stateCode: match[2].toUpperCase() };
 }
 
+/**
+ * City and state for distance and section placement.
+ * "City, ST" wins. A bare city name uses the pickup state when that city is
+ * in it (Gainesville on a Florida route), otherwise the one place-index hit.
+ */
+function resolveHeadquarters(
+  company: Company,
+  place: UsZipPlace
+): { city: string; stateCode: string } | null {
+  const parsed = parseHeadquarters(company.headquarters || '');
+  if (parsed) return parsed;
+  const city = (company.headquarters || '').split(',')[0]?.trim() || '';
+  if (!city) return null;
+  if (countyForCity(city, place.stateCode)) {
+    return { city, stateCode: place.stateCode.toUpperCase() };
+  }
+  const cityNorm = normalizePlaceQuery(city);
+  const hits = getUsPlaceIndex().filter((row) => row.cityNorm === cityNorm && row.stateCode);
+  if (hits.length === 1) {
+    return { city, stateCode: hits[0]!.stateCode.toUpperCase() };
+  }
+  return null;
+}
+
 let cityPoints: Map<string, { lat: number; lng: number }> | null = null;
 let cityCounties: Map<string, string> | null = null;
 
@@ -299,7 +333,7 @@ export type PickupDistance = { miles: number; basis: PickupDistanceBasis };
 /** Distance from the pickup point to the headquarters, with its basis. Null when unknown. */
 export function pickupDistance(company: Company, place: UsZipPlace): PickupDistance | null {
   if (!Number.isFinite(place.lat) || !Number.isFinite(place.lng)) return null;
-  const parsed = parseHeadquarters(company.headquarters || '');
+  const parsed = resolveHeadquarters(company, place);
   if (!parsed) return null;
   if (
     place.city?.trim() &&
@@ -334,8 +368,11 @@ export function servesPickupShortlist(
   place: UsZipPlace,
   interstate: boolean
 ): boolean {
-  const inPickup = hqInState(company.headquarters || '', place);
-  const national = isNationalCarrier(company);
+  const resolved = resolveHeadquarters(company, place);
+  const inPickup = resolved
+    ? resolved.stateCode === place.stateCode.toUpperCase()
+    : hqInState(company.headquarters || '', place);
+  const national = isNationalCarrier(company) || isReviewedNationalVanLine(company);
   if (!inPickup && !national) return false;
   if (!interstate) return true;
   return hasInterstateAuthority(company);
@@ -431,6 +468,10 @@ export function collectShortlist(
     rows.sort((a, b) => {
       const tierDiff = TIER_ORDER[a.coverageTier] - TIER_ORDER[b.coverageTier];
       if (tierDiff !== 0) return tierDiff;
+      // National van lines are a list, not a nearest-first ranking.
+      if (a.coverageTier === 'national') {
+        return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
+      }
       if (byProximity) {
         const left = a.pickupMiles;
         const right = b.pickupMiles;
@@ -461,7 +502,7 @@ export function collectShortlist(
   const perTier = options?.perTierLimit;
   const takeConfirmed = () => {
     if (!perTier || perTier <= 0) return unique(listed, options?.limit ?? 10);
-    const counts: Record<MoverCoverageTier, number> = { local: 0, state: 0, national: 0 };
+    const counts: Record<MoverCoverageTier, number> = { local: 0, state: 0, national: 0, outside: 0 };
     const seen = new Set<string>();
     const out: RankedCompany[] = [];
     for (const row of listed) {
@@ -542,5 +583,7 @@ export function tierLabel(
       return `Statewide · ${place.stateName}`;
     case 'national':
       return 'National carriers';
+    case 'outside':
+      return `Other companies outside ${place.stateName}`;
   }
 }

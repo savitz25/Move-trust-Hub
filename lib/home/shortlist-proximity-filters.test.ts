@@ -451,7 +451,7 @@ test('a state-only pickup sorts by distance from the state center, then name', (
   assert.deepEqual(named.map((m) => m.slug), ['a-tallahassee', 'b-orlando', 'c-ftl']);
 });
 
-test('only city-level distances are shown as text', () => {
+test('miles show when the city resolves, including a county centroid', () => {
   assert.equal(formatPickupMiles(0), 'Same city as pickup');
   assert.equal(formatPickupMiles(0.4), 'Under 1 mi from pickup');
   assert.equal(formatPickupMiles(24.02), 'About 24 mi from pickup');
@@ -459,8 +459,19 @@ test('only city-level distances are shown as text', () => {
   assert.equal(formatPickupMiles(undefined), null);
   assert.equal(formatPickupMiles(Number.NaN), null);
 
+  const tampa = pickupDistance(hhg('tampa', 'Tampa Movers', 'Tampa, FL'), miami);
+  assert.equal(tampa?.basis, 'county');
+  assert.ok(tampa && tampa.miles > 0);
+
+  const bartow = pickupDistance(hhg('bartow', 'Bartow Movers', 'Bartow, FL'), miami);
+  assert.equal(bartow?.basis, 'county');
+  assert.ok(bartow && bartow.miles > 0);
+
   const route = readFileSync('lib/home/resolve-route-from-zip.ts', 'utf8');
-  assert.match(route, /pickupDistanceBasis === 'city'/);
+  assert.match(route, /Number\.isFinite\(company\.pickupMiles\)/);
+  assert.doesNotMatch(route, /pickupDistanceBasis === 'city'/);
+  const wizard = readFileSync('components/my-move-plan/my-move-plan-wizard.tsx', 'utf8');
+  assert.match(wizard, /Miles not shown/);
 });
 
 // ---------------------------------------------------------------------------

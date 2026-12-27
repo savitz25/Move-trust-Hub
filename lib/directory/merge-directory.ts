@@ -202,6 +202,14 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
       merged.usdotNumber,
     mcNumber: directory.mcNumber || merged.mcNumber,
     name: directory.name?.trim() || pickPublicDisplayName(directory, catalog),
+    description: (directory.description || '').trim(),
+    shortDescription: (directory.shortDescription || '').trim(),
+    avgPricePerMove: directory.avgPricePerMove || 0,
+    priceRange: directory.priceRange || '',
+    yearsInBusiness: directory.yearsInBusiness || 0,
+    foundedYear: directory.foundedYear || 0,
+    reputationScore: directory.reputationScore || 0,
+    specialties: directory.specialties ?? [],
     fmcsaLegalName:
       directory.fmcsaLegalName ?? catalog.fmcsaLegalName ?? merged.fmcsaLegalName,
     // Keep live scope/type from DB when catalog snapshot is the richer base.

@@ -4,7 +4,7 @@ import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import type { LocalCounty } from '@/lib/local-movers/types';
 import type { Company } from '@/types';
 import { readFileSync } from 'node:fs';
-import { classifyMoverCoverage, rankMoversForPickup } from './rank-movers-for-route';
+import { classifyMoverCoverage, pickupDistance, rankMoversForPickup } from './rank-movers-for-route';
 
 const newark: UsZipPlace = {
   zip: '07102',
@@ -119,7 +119,7 @@ test('an interstate Newark plan keeps interstate authority and drops DE, MA, and
   assert.deepEqual(ranked.map((mover) => mover.slug), ['newark-nj', 'national-tx']);
   assert.equal(states.some((hq) => /\b(DE|MA|VT)\b/.test(hq)), false);
   assert.equal(ranked[0]?.coverageTier, 'local');
-  assert.equal(ranked[1]?.coverageTier, 'national');
+  assert.equal(ranked[1]?.coverageTier, 'outside');
 });
 
 const hoboken: UsZipPlace = {
@@ -174,7 +174,121 @@ test('a ZIP route lists the closer household-goods mover first and drops non-mov
 test('the shortlist says the order is not a ranking and stays open without sign-in', () => {
   const wizard = readFileSync('components/my-move-plan/my-move-plan-wizard.tsx', 'utf8');
   assert.match(wizard, /Order is not a ranking/);
+  assert.match(wizard, /Listed by name, not a ranking/);
+  assert.match(wizard, /Other companies outside/);
   assert.match(wizard, /Continue to shortlist/);
   assert.match(wizard, /disabled=\{!fromPlace\}/);
   assert.doesNotMatch(wizard, /safer choice/i);
+});
+
+const orlando: UsZipPlace = {
+  zip: '32801',
+  lat: 28.5383,
+  lng: -81.3792,
+  city: 'Orlando',
+  stateCode: 'FL',
+  stateName: 'Florida',
+  stateSlug: 'florida',
+};
+
+const orangeFl: LocalCounty = {
+  slug: 'orange',
+  name: 'Orange',
+  stateCode: 'FL',
+  stateSlug: 'florida',
+  seat: 'Orlando',
+};
+
+test('Orange Park and Port Orange are not local to Orange County', () => {
+  const park = company({
+    id: 'park',
+    slug: 'ambassador',
+    name: 'Ambassador Van Lines INC',
+    headquarters: 'ORANGE PARK, FL',
+    serviceScope: 'interstate',
+    usdotNumber: '295758',
+  });
+  const port = company({
+    id: 'port',
+    slug: 'cassady',
+    name: 'Cassadys Moving Company',
+    headquarters: 'PORT ORANGE, FL',
+    serviceScope: 'interstate',
+    usdotNumber: '862275',
+  });
+  const local = company({
+    id: 'local',
+    slug: '1776',
+    name: '1776 Moving And Storage INC',
+    headquarters: 'ORLANDO, FL',
+    serviceScope: 'interstate',
+    usdotNumber: '2303737',
+  });
+  assert.equal(classifyMoverCoverage(park, orlando, orangeFl), 'state');
+  assert.equal(classifyMoverCoverage(port, orlando, orangeFl), 'state');
+  assert.equal(classifyMoverCoverage(local, orlando, orangeFl), 'local');
+  const parkMiles = pickupDistance(park, orlando);
+  const portMiles = pickupDistance(port, orlando);
+  assert.equal(typeof parkMiles?.miles, 'number');
+  assert.equal(typeof portMiles?.miles, 'number');
+  assert.ok((parkMiles?.miles ?? 0) > 50);
+  assert.ok((portMiles?.miles ?? 0) > 20);
+});
+
+test('national is the reviewed van-line list, in name order, with no pickup-state company', () => {
+  const united = company({
+    id: 'united',
+    slug: 'united-van-lines',
+    name: 'United Van Lines',
+    headquarters: 'Fenton, MO',
+    usdotNumber: '077949',
+    coverage: 'Northeast',
+  });
+  const atlas = company({
+    id: 'atlas',
+    slug: 'atlas-van-lines',
+    name: 'Atlas Van Lines',
+    headquarters: 'Evansville, IN',
+    usdotNumber: '125550',
+    coverage: 'Northeast',
+  });
+  const college = company({
+    id: 'college',
+    slug: '2-college-brothers',
+    name: '2 College Brothers INC',
+    headquarters: 'Gainesville, FL',
+    coverage: 'All 50 States',
+    usdotNumber: '222',
+  });
+  const nilson = company({
+    id: 'nilson',
+    slug: 'nilson',
+    name: 'Nilson Van and Storage',
+    headquarters: 'Savannah, GA',
+    coverage: 'All 50 States',
+    usdotNumber: '333',
+  });
+  const ranked = rankMoversForPickup(
+    [united, nilson, college, atlas],
+    orlando,
+    orangeFl,
+    { interstate: true, limit: 20 }
+  );
+  assert.deepEqual(
+    ranked.filter((mover) => mover.coverageTier === 'national').map((mover) => mover.slug),
+    ['atlas-van-lines', 'united-van-lines']
+  );
+  assert.equal(ranked.find((mover) => mover.slug === '2-college-brothers')?.coverageTier, 'state');
+  assert.equal(ranked.find((mover) => mover.slug === 'nilson')?.coverageTier, 'outside');
+  const bare = company({
+    id: 'college-bare',
+    slug: '2-college-brothers-bare',
+    name: '2 College Brothers INC',
+    headquarters: 'Gainesville',
+    coverage: 'Northeast',
+    usdotNumber: '444',
+  });
+  const bareRanked = rankMoversForPickup([bare], orlando, orangeFl, { interstate: true, limit: 5 });
+  assert.equal(bareRanked[0]?.coverageTier, 'state');
+  assert.equal(typeof bareRanked[0]?.pickupMiles, 'number');
 });

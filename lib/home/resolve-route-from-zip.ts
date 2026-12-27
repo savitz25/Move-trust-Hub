@@ -12,6 +12,7 @@ import {
   resolveLocalMoversHref,
   type CountyMatchMethod,
 } from '@/lib/home/resolve-local-movers-href';
+import { applyShopperBrand } from '@/lib/companies/shopper-brand';
 import { hasBackfilledHouseholdGoodsMotorCarrier } from '@/lib/fmcsa/hhg-authority-backfill';
 import {
   fmcsaComplaintsOnFile,
@@ -87,9 +88,10 @@ export function toHomeRouteMover(
   company: Company,
   coverageTier?: MoverCoverageTier
 ): HomeRouteMover {
+  const shown = applyShopperBrand(company);
   return {
-    slug: company.slug,
-    name: company.name,
+    slug: shown.slug,
+    name: shown.name,
     headquarters: company.headquarters,
     overallRating: company.overallRating,
     reviewCount: company.reviewCount,
@@ -119,7 +121,7 @@ export function toRouteShortlistMover(
       company.householdGoodsEvidence === 'reviewed_safer' ||
       hasBackfilledHouseholdGoodsMotorCarrier(company.usdotNumber),
     pickupMiles:
-      company.pickupDistanceBasis === 'city' && typeof company.pickupMiles === 'number'
+      typeof company.pickupMiles === 'number' && Number.isFinite(company.pickupMiles)
         ? Math.round(company.pickupMiles * 10) / 10
         : null,
     servesDestinationState: to?.stateCode ? servesStateOnFile(company, to.stateCode) : null,
