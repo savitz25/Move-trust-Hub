@@ -58,6 +58,17 @@ export default function AboutPage() {
             <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mb-8">
               We make it easy to research and compare interstate movers and auto transport companies using real data — no paid placements, no hidden agendas.
             </p>
+            <p className="text-base text-muted-foreground max-w-3xl mb-8">
+              The{' '}
+              <Link href="/evidence" className="text-primary font-medium hover:underline">
+                evidence inventory
+              </Link>{' '}
+              lists the official records behind the state pages. The{' '}
+              <Link href="/about/methodology" className="text-primary font-medium hover:underline">
+                methodology
+              </Link>{' '}
+              explains what we show, what we do not score, and how corrections work.
+            </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/companies">
                 <Button size="lg" className="gap-2">

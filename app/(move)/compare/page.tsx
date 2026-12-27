@@ -8,6 +8,8 @@ import {
 import { getAllCompanies } from '@/lib/data-server';
 import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
+import { JsonLd } from '@/lib/seo/json-ld';
+import { SITE_URL } from '@/lib/seo/site-metadata';
 import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
 
 const COMPARE_NEXT: ResearchNextLink[] = [
@@ -58,6 +60,20 @@ export default async function ComparePage() {
 
   return (
     <div className="container mx-auto px-4 py-8">
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          name: 'Move Trust Hub Compare',
+          applicationCategory: 'UtilitiesApplication',
+          operatingSystem: 'Web',
+          url: `${SITE_URL}/compare`,
+          description:
+            'Side-by-side research comparison of up to four interstate moving companies. Not a ranking and not a score.',
+          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+          provider: { '@id': `${SITE_URL}/#organization` },
+        }}
+      />
       <h1 className="text-4xl font-semibold tracking-tight mb-1">Compare Movers</h1>
       <p className="text-muted-foreground mb-4 max-w-2xl">
         Select up to four companies from the{' '}
