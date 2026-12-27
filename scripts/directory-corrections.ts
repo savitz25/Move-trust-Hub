@@ -16,6 +16,10 @@ import {
   extractDisplayFieldsFromSnapshot,
 } from '@/lib/fmcsa/refresh/batch-fields';
 import { fetchFmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/fetch-carrier-core';
+import {
+  fmcsaRawWithComplaintEvidence,
+  verifiedComplaintCount,
+} from '@/lib/fmcsa/complaint-evidence';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import type { CompanyRefreshRow } from '@/lib/fmcsa/refresh/types';
 import { buildVerificationSourcesFromOnboarding } from '@/lib/suggestions/build-verification-sources';
@@ -104,20 +108,22 @@ async function refreshJkMovingFmcsa(
     publicScrape: null,
   });
 
+  const verifiedComplaints = verifiedComplaintCount(snapshot);
   const updatePayload = {
     usdot_number: JK_NEW_DOT,
     mc_number: nextMc,
     fmcsa_safety_rating: snapshot.safetyRating,
-    fmcsa_complaints: snapshot.complaintsLast12m,
+    ...(verifiedComplaints != null
+      ? { fmcsa_complaints: verifiedComplaints, complaints_last_12m: verifiedComplaints }
+      : {}),
     fmcsa_shipments: snapshot.shipments,
-    complaints_last_12m: snapshot.complaintsLast12m,
     authority_active: snapshot.authorityActive,
     out_of_service: snapshot.outOfService,
     revocation_date: snapshot.revocationDate,
     data_hash: dataHash,
     fmcsa_last_checked: new Date().toISOString(),
     fmcsa_legal_name: snapshot.legalName ?? null,
-    fmcsa_raw: snapshot.raw,
+    fmcsa_raw: fmcsaRawWithComplaintEvidence(company.fmcsa_raw, snapshot),
     services,
     reputation_score: reputationScore,
     verification_sources: verificationSources,

@@ -8,7 +8,7 @@ test('a removed catalog rating stays unavailable instead of looking like no revi
   const allied = seedCompanies.find((company) => company.usdotNumber === '76235');
   assert.ok(allied);
   assert.ok(allied.overallRating > 0);
-  assert.ok(allied.reviewCount > 0);
+  assert.ok((allied.reviewCount ?? 0) > 0);
   const omitted = omitUnsourcedSeedFields({ ...allied });
   assert.equal(omitted.overallRating, 0);
   assert.equal(omitted.reviewCount, 0);

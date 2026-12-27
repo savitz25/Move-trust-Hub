@@ -36,7 +36,8 @@ export type HomeRouteMover = {
   name: string;
   headquarters: string;
   overallRating: number;
-  reviewCount: number;
+  /** Null when no review count is on file. Zero is an explicit zero. */
+  reviewCount: number | null;
   reputationScore: number;
   isVerified: boolean;
   usdotNumber: string;

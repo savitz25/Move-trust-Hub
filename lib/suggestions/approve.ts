@@ -2,6 +2,7 @@ import 'server-only';
 
 import { computeReputationScore } from '@/data/seed-companies';
 import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
+import { mergeStoredFmcsaRaw } from '@/lib/fmcsa/complaint-evidence';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import { fetchFmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/fetch-carrier';
 import { logger } from '@/lib/logging/logger';
@@ -318,6 +319,11 @@ export async function approveSuggestionToCompany(
     publicScrape,
   });
 
+  const publishedFmcsaRaw = mergeStoredFmcsaRaw(
+    suggestion.fmcsa_raw,
+    snapshot?.raw ?? null
+  ) as Json | null;
+
   const enrichmentInput = {
     googleData,
     publicScrape,
@@ -328,7 +334,7 @@ export async function approveSuggestionToCompany(
     bbbAccredited: Boolean(publicScrape?.bbb_accredited),
     reputationScore,
     coverage: coverageLabel,
-    fmcsaRaw: (snapshot?.raw ?? suggestion.fmcsa_raw) as Json | null,
+    fmcsaRaw: publishedFmcsaRaw,
     fmcsaLastChecked: snapshot ? new Date().toISOString() : null,
     fmcsaLegalName: snapshot?.legalName ?? legalNameForStorage,
     fmcsaSafetyRating: snapshot?.safetyRating ?? 'Not Rated',
@@ -370,7 +376,7 @@ export async function approveSuggestionToCompany(
     data_hash: dataHash,
     fmcsa_last_checked: snapshot ? new Date().toISOString() : null,
     fmcsa_legal_name: snapshot?.legalName ?? legalNameForStorage,
-    fmcsa_raw: snapshot?.raw ?? suggestion.fmcsa_raw,
+    fmcsa_raw: publishedFmcsaRaw,
     bbb_rating: bbbRating,
     bbb_accredited: Boolean(publicScrape?.bbb_accredited),
     // Prefer resolved enrichment objects (not only raw suggestion columns).

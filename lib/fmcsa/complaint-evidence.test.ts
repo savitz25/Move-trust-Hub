@@ -1,10 +1,14 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { complaintCountFromApiPayload } from '@/lib/fmcsa/refresh/fetch-carrier-core';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 import {
   complaintEvidencePersistPatch,
+  directoryComplaintEvidence,
   fmcsaRawWithComplaintEvidence,
+  mergeStoredFmcsaRaw,
+  readFmcsaComplaintCheckFailure,
   readFmcsaComplaintEvidence,
   mergeComplaintEvidence,
   unavailableComplaintEvidence,
@@ -136,17 +140,30 @@ test('an unchanged complaint count still saves evidence when the stored row has 
   assertOtherRawKeys(zeroPatch.fmcsa_raw as Record<string, unknown>, zeroStored);
 });
 
-test('an unchanged verified zero does not rewrite the stored evidence', () => {
+test('a successful lookup saves the new retrieval time even when the verified count is unchanged', () => {
   const stored = {
     ...storedCensus(),
     _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, earlier),
+    _fmcsaComplaintCheckFailure: { source: 'fmcsa_complaints_api', retrievedAt: '2026-12-26T18:00:00.000Z' },
   };
   const incoming = snapshotFor(0, verifiedComplaintEvidence(0, later));
   const alreadyHashed = snapshotFor(0, verifiedComplaintEvidence(0, earlier));
   assert.equal(computeFmcsaDataHash(incoming), computeFmcsaDataHash(alreadyHashed));
-  assert.equal(complaintEvidencePersistPatch(stored, incoming), null);
+  const patch = complaintEvidencePersistPatch(stored, incoming);
+  assert.ok(patch);
+  const raw = patch.fmcsa_raw as Record<string, unknown>;
+  assert.deepEqual(readFmcsaComplaintEvidence(raw), verifiedComplaintEvidence(0, later));
+  assert.equal(readFmcsaComplaintCheckFailure(raw), null);
+  assert.equal(patch.fmcsa_complaints, 0);
+  assert.equal(patch.complaints_last_12m, 0);
+  assertOtherRawKeys(raw, stored);
   assert.equal(readFmcsaComplaintEvidence(stored)?.retrievedAt, earlier);
-  assert.deepEqual(stored._safer_hhg_audit, saferAudit);
+
+  const sameTime = complaintEvidencePersistPatch(
+    raw,
+    snapshotFor(0, verifiedComplaintEvidence(0, later))
+  );
+  assert.equal(sameTime, null);
 });
 
 test('a failed lookup is saved as unavailable and a repeat is left alone', () => {
@@ -173,10 +190,30 @@ test('a failed lookup is saved as unavailable and a repeat is left alone', () =>
   const patch = complaintEvidencePersistPatch(stored, incoming);
   assert.ok(patch);
   const raw = patch.fmcsa_raw as Record<string, unknown>;
-  assert.deepEqual(readFmcsaComplaintEvidence(raw), unavailableComplaintEvidence(later));
+  assert.deepEqual(readFmcsaComplaintEvidence(raw), verifiedComplaintEvidence(4, earlier));
+  assert.deepEqual(readFmcsaComplaintCheckFailure(raw), {
+    source: 'fmcsa_complaints_api',
+    retrievedAt: later,
+  });
   assert.equal(Object.hasOwn(patch, 'fmcsa_complaints'), false);
   assert.equal(Object.hasOwn(patch, 'complaints_last_12m'), false);
   assertOtherRawKeys(raw, stored);
+  assert.equal(readFmcsaComplaintEvidence(stored)?.retrievedAt, earlier);
+
+  const zeroRetained = complaintEvidencePersistPatch(
+    {
+      ...storedCensus(),
+      _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, earlier),
+    },
+    snapshotFor(null, unavailableComplaintEvidence(later))
+  );
+  assert.ok(zeroRetained);
+  assert.deepEqual(
+    readFmcsaComplaintEvidence(zeroRetained.fmcsa_raw),
+    verifiedComplaintEvidence(0, earlier)
+  );
+  assert.equal(readFmcsaComplaintCheckFailure(zeroRetained.fmcsa_raw)?.retrievedAt, later);
+  assert.equal(Object.hasOwn(zeroRetained, 'fmcsa_complaints'), false);
 
   const unavailableStored = {
     ...storedCensus(),
@@ -187,7 +224,13 @@ test('a failed lookup is saved as unavailable and a repeat is left alone', () =>
     computeFmcsaDataHash(repeat),
     computeFmcsaDataHash(snapshotFor(null, unavailableComplaintEvidence(earlier)))
   );
-  assert.equal(complaintEvidencePersistPatch(unavailableStored, repeat), null);
+  const repeatPatch = complaintEvidencePersistPatch(unavailableStored, repeat);
+  assert.ok(repeatPatch);
+  assert.deepEqual(
+    readFmcsaComplaintEvidence(repeatPatch.fmcsa_raw),
+    unavailableComplaintEvidence(later)
+  );
+  assert.equal(Object.hasOwn(repeatPatch, 'fmcsa_complaints'), false);
   assert.equal(readFmcsaComplaintEvidence(unavailableStored)?.retrievedAt, earlier);
 });
 
@@ -231,6 +274,89 @@ test('refresh merges keep stored fmcsa_raw keys the new census object does not h
     },
     snapshotFor(null, unavailableComplaintEvidence(later))
   );
-  assert.deepEqual(readFmcsaComplaintEvidence(failed), unavailableComplaintEvidence(later));
+  assert.deepEqual(readFmcsaComplaintEvidence(failed), verifiedComplaintEvidence(4, earlier));
+  assert.equal(readFmcsaComplaintCheckFailure(failed)?.retrievedAt, later);
   assertOtherRawKeys(failed, stored);
+  assert.deepEqual(directoryComplaintEvidence(failed), {
+    count: 4,
+    source: 'fmcsa_complaints_api',
+    retrievedAt: earlier,
+    failedCheck: true,
+  });
+});
+
+test('publishing keeps stored complaint evidence unless the writer supplies a newer verified count', () => {
+  const stored = {
+    ...storedCensus(),
+    _fmcsaComplaintEvidence: verifiedComplaintEvidence(4, later),
+    _fmcsaComplaintCheckFailure: { source: 'fmcsa_complaints_api', retrievedAt: '2026-12-27T20:00:00.000Z' },
+  };
+  const censusOnly = { legalName: 'American Van Lines', totalPowerUnits: 40, complaintCount: 99 };
+  const kept = mergeStoredFmcsaRaw(stored, censusOnly);
+  assert.ok(kept);
+  assert.deepEqual(readFmcsaComplaintEvidence(kept), verifiedComplaintEvidence(4, later));
+  assert.equal(readFmcsaComplaintCheckFailure(kept)?.retrievedAt, '2026-12-27T20:00:00.000Z');
+  assert.deepEqual(kept._safer_hhg_audit, saferAudit);
+  assert.equal(kept.censusNote, 'kept');
+
+  const older = mergeStoredFmcsaRaw(stored, {
+    ...censusOnly,
+    _fmcsaComplaintEvidence: verifiedComplaintEvidence(1, earlier),
+  });
+  assert.ok(older);
+  assert.deepEqual(readFmcsaComplaintEvidence(older), verifiedComplaintEvidence(4, later));
+
+  const newer = mergeStoredFmcsaRaw(stored, {
+    ...censusOnly,
+    _fmcsaComplaintEvidence: verifiedComplaintEvidence(2, '2026-12-28T00:00:00.000Z'),
+  });
+  assert.ok(newer);
+  assert.deepEqual(
+    readFmcsaComplaintEvidence(newer),
+    verifiedComplaintEvidence(2, '2026-12-28T00:00:00.000Z')
+  );
+  assert.equal(readFmcsaComplaintCheckFailure(newer), null);
+  assert.deepEqual(newer._safer_hhg_audit, saferAudit);
+
+  const untouched = mergeStoredFmcsaRaw(stored, null);
+  assert.deepEqual(untouched, stored);
+});
+
+test('a complaints array entry without a valid count makes the lookup unavailable', () => {
+  assert.equal(complaintCountFromApiPayload({ complaintCount: 0 }), 0);
+  assert.equal(
+    complaintCountFromApiPayload({
+      content: { complaints: [{ complaintCount: 0 }, { total: 2 }] },
+    }),
+    2
+  );
+  assert.equal(
+    complaintCountFromApiPayload({
+      content: { complaints: [{ complaintCount: 4 }, {}] },
+    }),
+    null
+  );
+  assert.equal(
+    complaintCountFromApiPayload({
+      content: { complaints: [{ total: 3 }, { complaintCount: -1 }] },
+    }),
+    null
+  );
+  assert.equal(complaintCountFromApiPayload({ complaintCount: -2 }), null);
+  assert.equal(
+    complaintCountFromApiPayload({
+      complaintCount: -2,
+      content: { complaints: [{ complaintCount: 3 }] },
+    }),
+    null
+  );
+  assert.equal(
+    complaintCountFromApiPayload({
+      complaintCount: 0,
+      content: { complaints: [{ complaintCount: 5 }] },
+    }),
+    0
+  );
+  assert.equal(complaintCountFromApiPayload({ content: { complaints: [] } }), null);
+  assert.equal(complaintCountFromApiPayload(null), null);
 });

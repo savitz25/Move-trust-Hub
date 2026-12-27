@@ -605,10 +605,16 @@ export function yearsOnFile(company: Company, currentYear: number): number | nul
   return null;
 }
 
-/** Verified FMCSA complaints-API count. Null when the count is missing or unverified. */
+/**
+ * Verified FMCSA complaints-API count confirmed by the latest lookup.
+ * Null when the count is missing, unverified, or the latest check failed.
+ * A failed check keeps the previous count for display and stays out of the
+ * "No complaints" filter until a later lookup confirms zero.
+ */
 export function fmcsaComplaintsOnFile(company: Company): number | null {
   const evidence = getComplaintEvidence(company);
-  return evidence.status === 'recorded' ? evidence.complaints : null;
+  if (evidence.status !== 'recorded' || evidence.latestCheckFailed) return null;
+  return evidence.complaints;
 }
 
 export function tierLabel(

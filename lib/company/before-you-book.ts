@@ -1,5 +1,5 @@
 import type { Company } from '@/types';
-import { getComplaintEvidence } from '@/lib/trust/profile-metrics';
+import { formatComplaintEvidenceLabel, getComplaintEvidence } from '@/lib/trust/profile-metrics';
 import { assessLicense, buildFmcsaSaferUrl, normalizeUsdot } from '@/lib/trust/license-verification';
 import { buildVerifyDotHref } from '@/lib/directory/verify-dot-link';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
@@ -126,7 +126,7 @@ function complaintsRow(company: Company): BeforeYouBookRow {
     id: 'complaints',
     label: 'Complaints (24-month or available period)',
     value: String(evidence.complaints),
-    detail: `Available period: ${regulatory.complaintPeriodLabel}.${fleet || ' Fleet size is not on this record.'}`,
+    detail: `${formatComplaintEvidenceLabel(evidence)} Available period: ${regulatory.complaintPeriodLabel}.${fleet || ' Fleet size is not on this record.'}`,
     href,
     hrefLabel: href ? 'Official record' : null,
   };

@@ -29,7 +29,8 @@ export function getCompanyAttributableReviewCount(companyId: string): number {
   return getAttributableReviewsForCompany(companyId, 100).length;
 }
 
-export function formatEditorialReviewVolume(count: number): string {
+export function formatEditorialReviewVolume(count: number | null | undefined): string {
+  if (count == null || !Number.isFinite(count)) return 'Rating not available';
   if (count <= 0) return 'No reviews yet';
   return `${count.toLocaleString()} industry-reported`;
 }
@@ -83,7 +84,7 @@ export function buildGoogleAttributionSearchUrl(companyName: string): string {
  */
 export function companyProfileReviewMeta(params: {
   companyId: string;
-  editorialReviewCount: number;
+  editorialReviewCount: number | null;
   editorialRating: number;
 }): { headline: string; detail: string } {
   const attributable = getCompanyAttributableReviewCount(params.companyId);

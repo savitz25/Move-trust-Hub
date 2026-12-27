@@ -189,6 +189,43 @@ async function fetchSupplementalCarrierData(
   };
 }
 
+type ComplaintsApiPayload = {
+  content?: { complaints?: Array<{ complaintCount?: unknown; total?: unknown } | null> };
+  complaintCount?: unknown;
+};
+
+function nonNegativeCount(value: unknown): number | null {
+  if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) return null;
+  return value;
+}
+
+function complaintRowCount(row: { complaintCount?: unknown; total?: unknown } | null): number | null {
+  if (!row || typeof row !== 'object') return null;
+  if (row.complaintCount != null && row.complaintCount !== '') return nonNegativeCount(row.complaintCount);
+  if (row.total != null && row.total !== '') return nonNegativeCount(row.total);
+  return null;
+}
+
+/**
+ * Explicit zero is a count. A missing or invalid count on any array entry
+ * makes the whole lookup unavailable. A top-level count is used as-is.
+ */
+export function complaintCountFromApiPayload(json: ComplaintsApiPayload | null | undefined): number | null {
+  if (!json || typeof json !== 'object') return null;
+  if (json.complaintCount != null && json.complaintCount !== '') {
+    return nonNegativeCount(json.complaintCount);
+  }
+  const complaints = json.content?.complaints;
+  if (!Array.isArray(complaints) || complaints.length === 0) return null;
+  let sum = 0;
+  for (const row of complaints) {
+    const count = complaintRowCount(row);
+    if (count == null) return null;
+    sum += count;
+  }
+  return sum;
+}
+
 async function fetchComplaintsByDot(
   dot: string,
   webKey: string,
@@ -196,22 +233,8 @@ async function fetchComplaintsByDot(
 ): Promise<number | null> {
   const base = 'https://mobile.fmcsa.dot.gov/qc/services/carriers';
   const url = `${base}/${encodeURIComponent(dot)}/complaints?webKey=${encodeURIComponent(webKey)}`;
-  const json = await fetchJson<{
-    content?: { complaints?: { complaintCount?: number; total?: number }[] };
-    complaintCount?: number;
-  }>(url, signal);
-
-  if (typeof json?.complaintCount === 'number') return json.complaintCount;
-
-  const complaints = json?.content?.complaints;
-  if (Array.isArray(complaints) && complaints.length) {
-    const sum = complaints.reduce(
-      (acc, row) => acc + (row.complaintCount ?? row.total ?? 0),
-      0
-    );
-    return sum;
-  }
-  return null;
+  const json = await fetchJson<ComplaintsApiPayload>(url, signal);
+  return complaintCountFromApiPayload(json);
 }
 
 function snapshotFromCarrier(

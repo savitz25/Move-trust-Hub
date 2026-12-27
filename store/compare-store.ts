@@ -161,7 +161,10 @@ export function ensureCompany(input: Partial<Company> & { slug: string }): Compa
     slug: safeStr(input.slug, base.slug),
     name: safeStr(input.name, base.name),
     overallRating: safeNum(input.overallRating, base.overallRating),
-    reviewCount: safeNum(input.reviewCount, base.reviewCount),
+    reviewCount:
+      typeof input.reviewCount === 'number' && Number.isFinite(input.reviewCount)
+        ? input.reviewCount
+        : null,
     reputationScore: safeNum(input.reputationScore, base.reputationScore),
     avgPricePerMove: safeNum(input.avgPricePerMove, base.avgPricePerMove),
     priceRange: safeStr(input.priceRange, base.priceRange),

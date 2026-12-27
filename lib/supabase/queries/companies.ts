@@ -29,7 +29,7 @@ import {
   decodeSafetyRating,
 } from '@/lib/fmcsa/regulatory-evidence';
 import { householdGoodsCargoListedFromRaw } from '@/lib/fmcsa/household-goods-cargo';
-import { readFmcsaComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
+import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
 import {
   fmcsaRawBelongsToCanonicalUsdot,
@@ -286,7 +286,12 @@ export function mapCompanyRow(
   const googleData = resolveGoogleDataFromRow(row);
   const publicScrapeData = resolvePublicScrapeFromRow(row);
   const dbRating = Number(row.overall_rating) || 0;
-  const dbReviews = Number(row.review_count) || 0;
+  const dbReviews =
+    row.review_count == null || row.review_count === ''
+      ? null
+      : Number.isFinite(Number(row.review_count)) && Number(row.review_count) >= 0
+        ? Number(row.review_count)
+        : null;
   const googleOk =
     (googleData?.status === 'ok' || googleData?.status == null) &&
     googleData != null &&
@@ -332,9 +337,8 @@ export function mapCompanyRow(
     fmcsaAddr ||
     null;
 
-  const complaintEvidence = readFmcsaComplaintEvidence(matchedRaw);
-  const verifiedComplaints =
-    complaintEvidence?.status === 'verified' ? complaintEvidence.count : null;
+  const complaintEvidence = directoryComplaintEvidence(matchedRaw);
+  const verifiedComplaints = complaintEvidence?.count ?? null;
   const mapped = normalizeCompanyForDisplay({
     id: row.id as string,
     slug: row.slug as string,
@@ -364,6 +368,7 @@ export function mapCompanyRow(
     identifierIntegrity: associationIntegrity({id:String(row.id),usdot:row.usdot_number as string,mc:row.mc_number as string,checkedAt:row.fmcsa_last_checked as string,fingerprint:row.data_hash as string}),
     fmcsaLegalName: publicNames.legalName,
     fmcsaRaw: matchedRaw,
+    complaintEvidence,
     fmcsaSafetyRating,
     fmcsaComplaints: verifiedComplaints ?? 0,
     fmcsaComplaintsRecorded: verifiedComplaints != null,

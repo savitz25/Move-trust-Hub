@@ -28,8 +28,13 @@ test('getComplaintEvidence: a verified complaints-API count is recorded, includi
       _fmcsaComplaintEvidence: verifiedComplaintEvidence(4, retrievedAt),
     },
   });
-  assert.deepEqual(positive, { status: 'recorded', complaints: 4 });
-  assert.equal(formatComplaintEvidenceLabel(positive), '4 complaints recorded');
+  assert.deepEqual(positive, {
+    status: 'recorded',
+    complaints: 4,
+    retrievedAt,
+    latestCheckFailed: false,
+  });
+  assert.equal(formatComplaintEvidenceLabel(positive), '4 complaints recorded on Dec 27, 2026');
 
   const verifiedZero = getComplaintEvidence({
     fmcsaComplaints: 0,
@@ -40,8 +45,55 @@ test('getComplaintEvidence: a verified complaints-API count is recorded, includi
       _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, retrievedAt),
     },
   });
-  assert.deepEqual(verifiedZero, { status: 'recorded', complaints: 0 });
-  assert.equal(formatComplaintEvidenceLabel(verifiedZero), '0 complaints recorded');
+  assert.deepEqual(verifiedZero, {
+    status: 'recorded',
+    complaints: 0,
+    retrievedAt,
+    latestCheckFailed: false,
+  });
+  assert.equal(formatComplaintEvidenceLabel(verifiedZero), '0 complaints recorded on Dec 27, 2026');
+});
+
+test('getComplaintEvidence: a failed check keeps the previous count and its original date', () => {
+  const earlier = '2026-12-26T12:00:00.000Z';
+  const later = '2026-12-27T18:30:00.000Z';
+  const retained = getComplaintEvidence({
+    fmcsaComplaints: 4,
+    usdotNumber: '123456',
+    fmcsaLastChecked: later,
+    fmcsaRaw: {
+      complaintCount: 0,
+      _fmcsaComplaintEvidence: verifiedComplaintEvidence(4, earlier),
+      _fmcsaComplaintCheckFailure: { source: 'fmcsa_complaints_api', retrievedAt: later },
+    },
+  });
+  assert.deepEqual(retained, {
+    status: 'recorded',
+    complaints: 4,
+    retrievedAt: earlier,
+    latestCheckFailed: true,
+  });
+  assert.equal(
+    formatComplaintEvidenceLabel(retained),
+    '4 complaints recorded on Dec 26, 2026. The latest check failed.'
+  );
+
+  const fromDirectory = getComplaintEvidence({
+    fmcsaComplaints: 0,
+    usdotNumber: '123456',
+    fmcsaLastChecked: later,
+    complaintEvidence: {
+      count: 0,
+      source: 'fmcsa_complaints_api',
+      retrievedAt: earlier,
+      failedCheck: true,
+    },
+  });
+  assert.equal(fromDirectory.status, 'recorded');
+  assert.equal(
+    formatComplaintEvidenceLabel(fromDirectory),
+    '0 complaints recorded on Dec 26, 2026. The latest check failed.'
+  );
 });
 
 test('getComplaintEvidence: default zero, bare census keys, and catalog numbers are not a count', () => {

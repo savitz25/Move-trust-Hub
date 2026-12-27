@@ -19,6 +19,10 @@ import { portableContainerCompanies } from '../data/portable-container-companies
 import { seedAutoTransportCompanies } from '../data/seed-auto-transport';
 import type { Company } from '../types';
 import { extractContactFromFmcsaRaw } from '../lib/fmcsa/company-from-row';
+import {
+  fmcsaRawWithComplaintEvidence,
+  verifiedComplaintCount,
+} from '../lib/fmcsa/complaint-evidence';
 import { fetchFmcsaCarrierForCompany } from '../lib/fmcsa/refresh/fetch-company';
 import { computeFmcsaDataHash } from '../lib/fmcsa/refresh/hash';
 import {
@@ -299,13 +303,16 @@ async function main() {
             console.log('  fmcsa: skipped (fresh)');
           } else if (fetchResult.snapshot) {
             const snap = fetchResult.snapshot;
-            patch.fmcsa_raw = snap.raw;
+            const verifiedComplaints = verifiedComplaintCount(snap);
+            patch.fmcsa_raw = fmcsaRawWithComplaintEvidence(current?.fmcsa_raw, snap);
             patch.fmcsa_last_checked = new Date().toISOString();
             patch.fmcsa_legal_name = snap.legalName ?? company.fmcsaLegalName;
             patch.fmcsa_safety_rating = snap.safetyRating;
-            patch.fmcsa_complaints = snap.complaintsLast12m;
+            if (verifiedComplaints != null) {
+              patch.fmcsa_complaints = verifiedComplaints;
+              patch.complaints_last_12m = verifiedComplaints;
+            }
             patch.fmcsa_shipments = snap.shipments;
-            patch.complaints_last_12m = snap.complaintsLast12m;
             patch.authority_active = snap.authorityActive;
             patch.out_of_service = snap.outOfService;
             patch.revocation_date = snap.revocationDate;

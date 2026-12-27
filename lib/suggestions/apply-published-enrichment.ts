@@ -9,6 +9,7 @@ import {
   publicScrapeFromVerificationSources,
   type VerificationSources,
 } from '@/lib/verification/backfill-helpers';
+import { mergeStoredFmcsaRaw } from '@/lib/fmcsa/complaint-evidence';
 import { toJsonbColumn } from '@/lib/suggestions/jsonb-payload';
 import { logger } from '@/lib/logging/logger';
 import type { Database } from '@/types/supabase';
@@ -173,6 +174,8 @@ export async function applyPublishedEnrichment(
   );
 
   const verificationSourcesJson = toJsonbColumn(sources, { label: 'verification_sources' });
+  const existingRecord = (existingRow as Record<string, unknown> | null) ?? null;
+  const mergedFmcsaRaw = mergeStoredFmcsaRaw(existingRecord?.fmcsa_raw, input.fmcsaRaw);
 
   const verificationSourcesPatch: Record<string, unknown> = {
     verification_sources: verificationSourcesJson,
@@ -183,7 +186,7 @@ export async function applyPublishedEnrichment(
     bbb_accredited: scrape?.bbb_accredited ?? input.bbbAccredited,
     reputation_score: input.reputationScore,
     coverage: input.coverage,
-    fmcsa_raw: input.fmcsaRaw,
+    fmcsa_raw: mergedFmcsaRaw,
     fmcsa_last_checked: input.fmcsaLastChecked,
     fmcsa_legal_name: input.fmcsaLegalName,
     fmcsa_safety_rating: input.fmcsaSafetyRating,

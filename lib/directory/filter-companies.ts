@@ -60,7 +60,7 @@ function compareBySort(
     case 'rating':
       return b.overallRating - a.overallRating;
     case 'reviews':
-      return b.reviewCount - a.reviewCount;
+      return (b.reviewCount ?? 0) - (a.reviewCount ?? 0);
     case 'price-low':
       return compareObserved(hasObservedPrice(a), hasObservedPrice(b), () => {
         return a.avgPricePerMove - b.avgPricePerMove;

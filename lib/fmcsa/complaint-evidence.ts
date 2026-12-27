@@ -7,7 +7,26 @@
  */
 export const FMCSA_COMPLAINT_EVIDENCE_KEY = '_fmcsaComplaintEvidence';
 
+/** A failed complaints lookup recorded beside a retained verified count. */
+export const FMCSA_COMPLAINT_CHECK_FAILURE_KEY = '_fmcsaComplaintCheckFailure';
+
 export const FMCSA_COMPLAINT_SOURCE = 'fmcsa_complaints_api' as const;
+
+export type FmcsaComplaintCheckFailure = {
+  source: typeof FMCSA_COMPLAINT_SOURCE;
+  retrievedAt: string;
+};
+
+/**
+ * Minimal complaints fact for a directory or shortlist payload.
+ * This is not the census blob.
+ */
+export type DirectoryComplaintEvidence = {
+  count: number | null;
+  source: typeof FMCSA_COMPLAINT_SOURCE;
+  retrievedAt: string;
+  failedCheck: boolean;
+};
 
 export type FmcsaComplaintEvidence =
   | {
@@ -89,6 +108,27 @@ function asRawRecord(raw: unknown): Record<string, unknown> {
   return { ...(raw as Record<string, unknown>) };
 }
 
+function isCheckFailure(value: unknown): value is FmcsaComplaintCheckFailure {
+  if (!value || typeof value !== 'object') return false;
+  const row = value as Record<string, unknown>;
+  return (
+    row.source === FMCSA_COMPLAINT_SOURCE &&
+    typeof row.retrievedAt === 'string' &&
+    row.retrievedAt.trim().length > 0
+  );
+}
+
+export function readFmcsaComplaintCheckFailure(raw: unknown): FmcsaComplaintCheckFailure | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const value = (raw as Record<string, unknown>)[FMCSA_COMPLAINT_CHECK_FAILURE_KEY];
+  return isCheckFailure(value) ? value : null;
+}
+
+function verifiedOnRaw(raw: unknown): Extract<FmcsaComplaintEvidence, { status: 'verified' }> | null {
+  const evidence = readFmcsaComplaintEvidence(raw);
+  return evidence?.status === 'verified' ? evidence : null;
+}
+
 function evidenceOnSnapshot(snapshot: {
   complaintEvidence?: FmcsaComplaintEvidence | null;
   raw?: unknown;
@@ -96,26 +136,101 @@ function evidenceOnSnapshot(snapshot: {
   return snapshot.complaintEvidence ?? readFmcsaComplaintEvidence(snapshot.raw);
 }
 
+function isNewerVerified(
+  incoming: Extract<FmcsaComplaintEvidence, { status: 'verified' }>,
+  stored: Extract<FmcsaComplaintEvidence, { status: 'verified' }> | null
+): boolean {
+  if (!stored) return true;
+  const incomingTime = Date.parse(incoming.retrievedAt);
+  const storedTime = Date.parse(stored.retrievedAt);
+  if (!Number.isFinite(incomingTime) || !Number.isFinite(storedTime)) return true;
+  return incomingTime >= storedTime;
+}
+
+/**
+ * Census merge. Stored-only keys such as `_safer_hhg_audit` stay.
+ * A newer verified complaints lookup replaces the retained count and clears
+ * a failed attempt. A failed lookup keeps the previous verified count and
+ * its original retrieval time, and records the failure separately. With no
+ * previous verified count, the failure is stored as unavailable.
+ */
+export function mergeFmcsaRawWithLookup(
+  storedRaw: unknown,
+  incomingRaw: unknown,
+  incomingEvidence: FmcsaComplaintEvidence | null
+): Record<string, unknown> {
+  const stored = asRawRecord(storedRaw);
+  const merged = { ...stored, ...asRawRecord(incomingRaw) };
+  delete merged[FMCSA_COMPLAINT_EVIDENCE_KEY];
+  delete merged[FMCSA_COMPLAINT_CHECK_FAILURE_KEY];
+
+  const storedEvidence = readFmcsaComplaintEvidence(stored);
+  const storedVerified = storedEvidence?.status === 'verified' ? storedEvidence : null;
+  const storedFailure = storedVerified ? readFmcsaComplaintCheckFailure(stored) : null;
+
+  if (!incomingEvidence) {
+    if (storedEvidence) merged[FMCSA_COMPLAINT_EVIDENCE_KEY] = storedEvidence;
+    if (storedFailure) merged[FMCSA_COMPLAINT_CHECK_FAILURE_KEY] = storedFailure;
+    return merged;
+  }
+
+  if (incomingEvidence.status === 'verified') {
+    if (isNewerVerified(incomingEvidence, storedVerified)) {
+      merged[FMCSA_COMPLAINT_EVIDENCE_KEY] = incomingEvidence;
+      return merged;
+    }
+    if (storedVerified) merged[FMCSA_COMPLAINT_EVIDENCE_KEY] = storedVerified;
+    if (storedFailure) merged[FMCSA_COMPLAINT_CHECK_FAILURE_KEY] = storedFailure;
+    return merged;
+  }
+
+  if (storedVerified) {
+    merged[FMCSA_COMPLAINT_EVIDENCE_KEY] = storedVerified;
+    merged[FMCSA_COMPLAINT_CHECK_FAILURE_KEY] = {
+      source: FMCSA_COMPLAINT_SOURCE,
+      retrievedAt: incomingEvidence.retrievedAt,
+    };
+    return merged;
+  }
+
+  merged[FMCSA_COMPLAINT_EVIDENCE_KEY] = incomingEvidence;
+  return merged;
+}
+
+/** Keep stored complaint evidence and other census keys when a writer replaces fmcsa_raw. */
+export function mergeStoredFmcsaRaw(
+  storedRaw: unknown,
+  incomingRaw: unknown
+): Record<string, unknown> | null {
+  if (incomingRaw == null) {
+    const stored = asRawRecord(storedRaw);
+    return Object.keys(stored).length ? stored : null;
+  }
+  return mergeFmcsaRawWithLookup(storedRaw, incomingRaw, readFmcsaComplaintEvidence(incomingRaw));
+}
+
 /**
  * Stored census plus the new carrier snapshot. Keys that exist only on the
- * stored row, including `_safer_hhg_audit`, stay. The complaints-API record
- * on the snapshot replaces any older evidence.
+ * stored row, including `_safer_hhg_audit`, stay.
  */
 export function fmcsaRawWithComplaintEvidence(
   storedRaw: unknown,
   snapshot: { complaintEvidence?: FmcsaComplaintEvidence | null; raw?: unknown }
 ): Record<string, unknown> {
-  const evidence = evidenceOnSnapshot(snapshot);
-  const merged = { ...asRawRecord(storedRaw), ...asRawRecord(snapshot.raw) };
-  if (evidence) merged[FMCSA_COMPLAINT_EVIDENCE_KEY] = evidence;
-  return merged;
+  return mergeFmcsaRawWithLookup(storedRaw, snapshot.raw, evidenceOnSnapshot(snapshot));
+}
+
+function complaintState(raw: unknown): string {
+  return JSON.stringify({
+    evidence: readFmcsaComplaintEvidence(raw),
+    failure: readFmcsaComplaintCheckFailure(raw),
+  });
 }
 
 /**
- * Write complaint evidence when the stored row has none, the status changes,
- * or a verified count changes. The same verified count, including zero, and
- * the same unavailable status do not need another write. Retrieval time is
- * the snapshot's time.
+ * Save complaint evidence even when the carrier hash is unchanged.
+ * Every successful lookup stores its retrieval time. A failed lookup keeps
+ * a previous verified count and records the failure beside it.
  */
 export function complaintEvidencePersistPatch(
   storedRaw: unknown,
@@ -123,19 +238,36 @@ export function complaintEvidencePersistPatch(
 ): Record<string, unknown> | null {
   const incoming = evidenceOnSnapshot(snapshot);
   if (!incoming) return null;
-  const stored = readFmcsaComplaintEvidence(storedRaw);
-  if (stored && stored.status === incoming.status) {
-    if (stored.status === 'unavailable') return null;
-    if (stored.status === 'verified' && stored.count === incoming.count) return null;
-  }
-  const patch: Record<string, unknown> = {
-    fmcsa_raw: fmcsaRawWithComplaintEvidence(storedRaw, snapshot),
-  };
-  if (incoming.status === 'verified') {
-    patch.fmcsa_complaints = incoming.count;
-    patch.complaints_last_12m = incoming.count;
+  const nextRaw = fmcsaRawWithComplaintEvidence(storedRaw, snapshot);
+  if (complaintState(storedRaw) === complaintState(nextRaw)) return null;
+  const patch: Record<string, unknown> = { fmcsa_raw: nextRaw };
+  const verified = verifiedOnRaw(nextRaw);
+  const failure = readFmcsaComplaintCheckFailure(nextRaw);
+  if (verified && !failure) {
+    patch.fmcsa_complaints = verified.count;
+    patch.complaints_last_12m = verified.count;
   }
   return patch;
+}
+
+/** Count, source, retrieval time, and whether the latest check failed. */
+export function directoryComplaintEvidence(raw: unknown): DirectoryComplaintEvidence | null {
+  const evidence = readFmcsaComplaintEvidence(raw);
+  if (!evidence) return null;
+  if (evidence.status === 'unavailable') {
+    return {
+      count: null,
+      source: evidence.source,
+      retrievedAt: evidence.retrievedAt,
+      failedCheck: true,
+    };
+  }
+  return {
+    count: evidence.count,
+    source: evidence.source,
+    retrievedAt: evidence.retrievedAt,
+    failedCheck: readFmcsaComplaintCheckFailure(raw) != null,
+  };
 }
 
 /** Count to write on the complaint columns. Null unless the API lookup was verified. */

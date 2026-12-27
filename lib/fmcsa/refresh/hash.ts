@@ -10,9 +10,9 @@ import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 
 /**
  * Deterministic hash of FMCSA carrier fields used for change detection.
- * Complaint-evidence provenance is compared separately. A new retrieval time
- * for the same verified count, or the same unavailable lookup, does not
- * change this hash.
+ * Complaint-evidence provenance is stored separately. A new retrieval time
+ * for the same verified count does not change this hash, and the refresh
+ * still saves that retrieval time.
  */
 export function computeFmcsaDataHash(snapshot: FmcsaCarrierSnapshot): string {
   const carrier = snapshot.raw;

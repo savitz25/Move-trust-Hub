@@ -50,7 +50,12 @@ export function normalizeCompanyForDisplay(company: Company): Company {
     fmcsaShipments: Math.max(Number(company.fmcsaShipments) || 0, 1),
     bbbRating: company.bbbRating || 'NR',
     overallRating: Number(company.overallRating) || 0,
-    reviewCount: Number(company.reviewCount) || 0,
+    reviewCount:
+      typeof company.reviewCount === 'number' &&
+      Number.isFinite(company.reviewCount) &&
+      company.reviewCount >= 0
+        ? company.reviewCount
+        : null,
     reputationScore: Number(company.reputationScore) || 0,
     yearsInBusiness: Number(company.yearsInBusiness) || 0,
     avgPricePerMove: Number(company.avgPricePerMove) || 0,

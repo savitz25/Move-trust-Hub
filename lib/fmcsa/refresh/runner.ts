@@ -580,9 +580,9 @@ export async function runFmcsaRefresh(
             break;
           }
           const checkedAt = new Date(now()).toISOString();
-          // Same carrier hash can still be the first verified complaint record,
-          // or a change between verified and unavailable. A matching status and
-          // count keeps the stored retrieval time.
+          // The carrier hash ignores complaint provenance. Every successful
+          // complaints lookup still stores its retrieval time. A failed lookup
+          // keeps a previous verified count and records the failure separately.
           const evidencePatch = complaintEvidencePersistPatch(company.fmcsa_raw, snapshot);
           await supabase
             .from('companies')
