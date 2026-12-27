@@ -1,4 +1,4 @@
-import { retainFetchedSupplemental } from '@/lib/fmcsa/refresh/fetch-carrier-core';
+import { retainFetchedSupplemental } from './supplemental-retain.ts';
 
 /**
  * Provenance for an FMCSA complaints-API count.
