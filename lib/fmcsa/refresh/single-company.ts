@@ -49,11 +49,10 @@ function buildFmcsaUpdatePayload(
   const services = mergeServicesWithEntityType(existingServices, display.entityType);
   const contact = contactFieldsFromSnapshot(snapshot);
 
-  const nextDotEarly = normalizeFmcsaUsdot(snapshot.dotNumber);
-  const prevDotEarly = normalizeFmcsaUsdot(company.usdot_number);
+  const companyDot = normalizeFmcsaUsdot(company.usdot_number);
   const rawPlan = planSnapshotRaw(company.fmcsa_raw, snapshot, {
-    currentUsdot: prevDotEarly,
-    resultingUsdot: nextDotEarly || prevDotEarly,
+    currentUsdot: companyDot,
+    resultingUsdot: companyDot,
   });
   if (!rawPlan.writeRaw) return null;
 
@@ -116,9 +115,28 @@ function buildFmcsaUpdatePayload(
 
   if (nextMc) payload.mc_number = nextMc;
 
-  if (nextDotEarly && nextDotEarly !== prevDotEarly) payload.usdot_number = nextDotEarly;
-
   return payload;
+}
+
+async function persistLookupFailure(
+  supabase: ReturnType<typeof createAdminClient>,
+  company: CompanyRefreshRow
+): Promise<string | null> {
+  const checkedAt = new Date().toISOString();
+  const recorded = recordCarrierLookupFailure(company.fmcsa_raw, checkedAt, {
+    currentUsdot: company.usdot_number,
+    resultingUsdot: company.usdot_number,
+  });
+  const failurePatch: Record<string, unknown> = {
+    fmcsa_last_checked: checkedAt,
+    updated_at: checkedAt,
+  };
+  if (recorded.writeRaw) failurePatch.fmcsa_raw = recorded.raw;
+  const { error } = await supabase
+    .from('companies')
+    .update(failurePatch as never)
+    .eq('id', company.id);
+  return error ? error.message : null;
 }
 
 export type SingleFmcsaRefreshResult = {
@@ -182,22 +200,9 @@ export async function refreshSingleCompanyFmcsa(
         message: `Company removed — ${fetchResult.removalReason ?? INACTIVE_DOT_NO_MATCH_REASON}`,
       };
     }
-    const checkedAt = new Date().toISOString();
-    const recorded = recordCarrierLookupFailure(row.fmcsa_raw, checkedAt, {
-      currentUsdot: row.usdot_number,
-      resultingUsdot: row.usdot_number,
-    });
-    const failurePatch: Record<string, unknown> = {
-      fmcsa_last_checked: checkedAt,
-      updated_at: checkedAt,
-    };
-    if (recorded.writeRaw) failurePatch.fmcsa_raw = recorded.raw;
-    const { error: failureError } = await supabase
-      .from('companies')
-      .update(failurePatch as never)
-      .eq('id', companyId);
+    const failureError = await persistLookupFailure(supabase, row);
     if (failureError) {
-      return { success: false, error: failureError.message };
+      return { success: false, error: failureError };
     }
     return {
       success: false,
@@ -205,6 +210,19 @@ export async function refreshSingleCompanyFmcsa(
         fetchResult.skippedReason ??
         fetchResult.error ??
         `FMCSA lookup failed for DOT ${dot}`,
+    };
+  }
+
+  const returnedDot = normalizeFmcsaUsdot(snapshot.dotNumber);
+  const companyDot = normalizeFmcsaUsdot(row.usdot_number);
+  if (returnedDot && companyDot && returnedDot !== companyDot) {
+    const failureError = await persistLookupFailure(supabase, row);
+    if (failureError) {
+      return { success: false, error: failureError };
+    }
+    return {
+      success: false,
+      error: `FMCSA lookup returned USDOT ${returnedDot}, which does not match company USDOT ${companyDot}`,
     };
   }
 

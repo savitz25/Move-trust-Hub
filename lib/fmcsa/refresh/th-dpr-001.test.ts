@@ -13,9 +13,14 @@ import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
+import {
+  readFmcsaComplaintCheckFailure,
+  readFmcsaComplaintEvidence,
+} from '@/lib/fmcsa/complaint-evidence';
 import { FMCSA_REFRESH_BUDGET } from '@/lib/fmcsa/refresh/budget';
 import { evaluateCanaryRequest } from '@/lib/fmcsa/refresh/canary';
 import { FMCSA_REFRESH_PAUSE_REASON, fmcsaRefreshPause } from '@/lib/fmcsa/refresh/pause';
+import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import { FMCSA_REFRESH_CONFIG } from '@/lib/fmcsa/refresh/rate-limit';
 import { runFmcsaRefresh, type FmcsaRefreshDb } from '@/lib/fmcsa/refresh/runner';
 import type { CompanyRefreshRow, FmcsaCarrierSnapshot, RefreshOptions } from '@/lib/fmcsa/refresh/types';
@@ -1247,6 +1252,162 @@ test('a failed company and a failed skipped_existing lookup both bump fmcsa_last
     (skippedRaw?._fmcsaComplaintEvidence as { status?: string } | undefined)?.status,
     'unavailable'
   );
+});
+
+function savedCarrierRaw(): Record<string, unknown> {
+  return {
+    dotNumber: '1000001',
+    legalName: 'Saved Carrier',
+    allowedToOperate: 'Y',
+    censusNote: 'keep-me',
+    _fmcsaComplaintEvidence: {
+      status: 'verified',
+      count: 0,
+      source: 'fmcsa_complaints_api',
+      retrievedAt: '2026-12-01T00:00:00.000Z',
+    },
+  };
+}
+
+function nameSearchForOtherCarrier(): FmcsaCarrierSnapshot {
+  return {
+    dotNumber: '2000002',
+    legalName: 'Other Carrier',
+    allowedToOperate: true,
+    authorityActive: true,
+    outOfService: false,
+    safetyRating: 'Satisfactory',
+    complaintsLast12m: 4,
+    shipments: 50,
+    revocationDate: null,
+    raw: {
+      dotNumber: '2000002',
+      legalName: 'Other Carrier',
+      allowedToOperate: 'Y',
+      censusNote: 'do-not-copy',
+    },
+  };
+}
+
+test('a failed lookup for 1000001 whose name search finds 2000002 keeps the saved carrier', async () => {
+  const start = Date.parse('2026-10-09T23:40:00.000Z');
+  const foreign = nameSearchForOtherCarrier();
+  const fetchOther = async (input: { usdot: string }) => {
+    assert.equal(input.usdot, '1000001');
+    return {
+      snapshot: foreign,
+      lookupMethod: 'name_search' as const,
+      nameMatch: {
+        query: 'Saved Mover',
+        matchedLegalName: 'Other Carrier',
+        matchedDot: '2000002',
+        confidence: 0.91,
+        score: 0.91,
+        runnerUpScore: 0.4,
+      },
+      dotCorrected: true,
+      previousDot: '1000001',
+    };
+  };
+
+  for (const dataHash of [computeFmcsaDataHash(foreign), null]) {
+    const harness = createHarness({
+      companies: [
+        {
+          ...company(1),
+          name: 'Saved Mover',
+          usdot_number: '1000001',
+          data_hash: dataHash,
+          fmcsa_last_checked: '2020-01-01T00:00:00.000Z',
+          fmcsa_raw: savedCarrierRaw(),
+          fmcsa_complaints: 0,
+          complaints_last_12m: 0,
+        },
+      ],
+    });
+    const result = await runFmcsaRefresh(baseOptions({ limit: 1 }), {
+      supabase: harness.supabase,
+      now: () => start,
+      budget: quietBudget,
+      revalidate() {},
+      notify: async () => ({ emailSent: false, smsSent: false }),
+      fetchCompany: fetchOther,
+    });
+    assert.equal(result.companiesFailed, 1);
+    assert.equal(result.companiesUpdated, 0);
+    assert.match(result.errors.join('\n'), /2000002/);
+    const row = harness.companies[0];
+    assert.equal(row?.usdot_number, '1000001');
+    assert.equal(row?.fmcsa_complaints, 0);
+    assert.equal(row?.complaints_last_12m, 0);
+    const raw = row?.fmcsa_raw as Record<string, unknown>;
+    assert.equal(raw.legalName, 'Saved Carrier');
+    assert.equal(raw.dotNumber, '1000001');
+    assert.equal(raw.censusNote, 'keep-me');
+    assert.equal(JSON.stringify(raw).includes('2000002'), false);
+    assert.equal(JSON.stringify(raw).includes('Other Carrier'), false);
+    assert.equal(readFmcsaComplaintEvidence(raw)?.count, 0);
+    assert.equal(readFmcsaComplaintEvidence(raw)?.retrievedAt, '2026-12-01T00:00:00.000Z');
+    assert.equal(readFmcsaComplaintCheckFailure(raw)?.source, 'fmcsa_complaints_api');
+  }
+});
+
+test('a same-USDOT refresh still saves, including equivalent USDOT formatting', async () => {
+  const start = Date.parse('2026-10-09T23:45:00.000Z');
+  const harness = createHarness({
+    companies: [
+      {
+        ...company(1),
+        name: 'Saved Mover',
+        usdot_number: 'USDOT 01000001',
+        data_hash: null,
+        fmcsa_last_checked: '2020-01-01T00:00:00.000Z',
+        fmcsa_raw: {
+          dotNumber: '1000001',
+          legalName: 'Saved Carrier',
+          allowedToOperate: 'Y',
+          censusNote: 'old-note',
+        },
+      },
+    ],
+  });
+  const result = await runFmcsaRefresh(baseOptions({ limit: 1 }), {
+    supabase: harness.supabase,
+    now: () => start,
+    budget: quietBudget,
+    revalidate() {},
+    notify: async () => ({ emailSent: false, smsSent: false }),
+    fetchCompany: async (input) => {
+      assert.equal(input.usdot, '01000001');
+      return {
+        snapshot: {
+          dotNumber: '1000001',
+          legalName: 'Saved Carrier Updated',
+          allowedToOperate: true,
+          authorityActive: true,
+          outOfService: false,
+          safetyRating: 'Satisfactory',
+          complaintsLast12m: 0,
+          shipments: 20,
+          revocationDate: null,
+          raw: {
+            dotNumber: '1000001',
+            legalName: 'Saved Carrier Updated',
+            allowedToOperate: 'Y',
+          },
+        },
+        lookupMethod: 'dot',
+      };
+    },
+  });
+  assert.equal(result.companiesFailed, 0);
+  assert.equal(result.companiesUpdated, 1);
+  const row = harness.companies[0];
+  assert.equal(row?.usdot_number, 'USDOT 01000001');
+  const raw = row?.fmcsa_raw as Record<string, unknown>;
+  assert.equal(raw.legalName, 'Saved Carrier Updated');
+  assert.equal(raw.dotNumber, '1000001');
+  assert.equal(Object.hasOwn(raw, 'censusNote'), false);
 });
 
 test('the admin refresh action pauses every call before the runner', () => {

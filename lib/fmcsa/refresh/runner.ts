@@ -585,6 +585,19 @@ export async function runFmcsaRefresh(
           continue;
         }
 
+        const returnedDot = normalizeFmcsaUsdot(snapshot.dotNumber);
+        const companyDot = normalizeFmcsaUsdot(company.usdot_number);
+        if (returnedDot && companyDot && returnedDot !== companyDot) {
+          processed++;
+          failed++;
+          errors.push(
+            `${company.slug}: FMCSA lookup returned USDOT ${returnedDot}, which does not match company USDOT ${companyDot}`
+          );
+          await persistLookupFailure(company);
+          await checkpoint(false);
+          continue;
+        }
+
         if (fetchResult.lookupMethod === 'name_search' && fetchResult.nameMatch) {
           console.log('[fmcsa-refresh] recovered via name search', {
             slug: company.slug,
@@ -607,18 +620,15 @@ export async function runFmcsaRefresh(
           // The carrier hash ignores complaint provenance. Every successful
           // complaints lookup still stores its retrieval time. A failed lookup
           // keeps a previous verified count and records the failure separately.
-          const nextDot = normalizeFmcsaUsdot(snapshot.dotNumber);
-          const prevDot = normalizeFmcsaUsdot(company.usdot_number);
+          // A different USDOT was already rejected above, so this write stays
+          // on the company's existing carrier.
           const evidencePatch = complaintEvidencePersistPatch(company.fmcsa_raw, snapshot, {
-            currentUsdot: prevDot,
-            resultingUsdot: nextDot || prevDot,
+            currentUsdot: companyDot,
+            resultingUsdot: companyDot,
           });
           const unchangedPatch: Record<string, unknown> = evidencePatch
             ? { fmcsa_last_checked: checkedAt, updated_at: checkedAt, ...evidencePatch }
             : { fmcsa_last_checked: checkedAt };
-          if (evidencePatch && nextDot && prevDot && nextDot !== prevDot) {
-            unchangedPatch.usdot_number = nextDot;
-          }
           const { error: unchangedError } = await supabase
             .from('companies')
             .update(unchangedPatch)
@@ -641,17 +651,15 @@ export async function runFmcsaRefresh(
         const existingServices = (company.services ?? []) as import('@/types').ServiceType[];
         const services = mergeServicesWithEntityType(existingServices, display.entityType);
 
-        const nextDot = normalizeFmcsaUsdot(snapshot.dotNumber);
-        const prevDot = normalizeFmcsaUsdot(company.usdot_number);
         const rawPlan = planSnapshotRaw(company.fmcsa_raw, snapshot, {
-          currentUsdot: prevDot,
-          resultingUsdot: nextDot || prevDot,
+          currentUsdot: companyDot,
+          resultingUsdot: companyDot,
         });
         if (!rawPlan.writeRaw) {
           processed++;
           failed++;
           errors.push(
-            `${company.slug}: FMCSA record USDOT does not match company USDOT ${prevDot ?? dot}`
+            `${company.slug}: FMCSA record USDOT does not match company USDOT ${companyDot ?? dot}`
           );
           await bumpLastChecked(company.id);
           await checkpoint(false);
@@ -692,7 +700,6 @@ export async function runFmcsaRefresh(
                 complaints_last_12m: rawPlan.complaintCount,
               }
             : {}),
-          ...(nextDot && nextDot !== prevDot ? { usdot_number: nextDot } : {}),
         };
         const publicNames = resolvePublicCompanyNameFromSources({
           storedName: company.name,

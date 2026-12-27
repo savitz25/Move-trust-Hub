@@ -77,11 +77,10 @@ function buildFmcsaUpdatePayload(
     display.entityType
   );
 
-  const nextDot = normalizeFmcsaUsdot(snapshot.dotNumber);
-  const prevDot = normalizeFmcsaUsdot(company.usdot_number);
+  const companyDot = normalizeFmcsaUsdot(company.usdot_number);
   const rawPlan = planSnapshotRaw(company.fmcsa_raw, snapshot, {
-    currentUsdot: prevDot,
-    resultingUsdot: nextDot || prevDot,
+    currentUsdot: companyDot,
+    resultingUsdot: companyDot,
   });
   if (!rawPlan.writeRaw) return null;
 
@@ -142,10 +141,6 @@ function buildFmcsaUpdatePayload(
 
   if (nextMc) {
     payload.mc_number = nextMc;
-  }
-
-  if (nextDot && nextDot !== prevDot) {
-    payload.usdot_number = nextDot;
   }
 
   return payload;
@@ -403,6 +398,28 @@ export async function runFmcsaBatchRefresh(
           confidence: fetchResult.nameMatch.confidence,
         }
       : undefined;
+
+    const returnedDot = normalizeFmcsaUsdot(snapshot.dotNumber);
+    const companyDot = normalizeFmcsaUsdot(company.usdot_number);
+    if (returnedDot && companyDot && returnedDot !== companyDot) {
+      const error = `FMCSA lookup returned USDOT ${returnedDot}, which does not match company USDOT ${companyDot}`;
+      failed++;
+      errors.push(`${company.slug}: ${error}`);
+      if (!dryRun) {
+        const writeError = await persistLookupFailure(supabase, company);
+        if (writeError) errors.push(`${company.slug}: DB update failed — ${writeError}`);
+      }
+      outcomes.push({
+        index: offset + i + 1,
+        company,
+        status: 'failed',
+        lookupMethod: fetchResult.lookupMethod,
+        nameMatch: nameMatchSummary,
+        changes: [],
+        error,
+      });
+      continue;
+    }
 
     const dataHash = computeFmcsaDataHash(snapshot);
     const fieldChanges = detectBatchFieldChanges(company, snapshot);
