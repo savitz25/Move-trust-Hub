@@ -1,5 +1,6 @@
 'use client';
 
+import React from 'react';
 import { useEffect, useState, useTransition } from 'react';
 import { Loader2, PlusCircle } from 'lucide-react';
 import { previewEnrichedCompanySuggestion } from '@/actions/suggest-company';

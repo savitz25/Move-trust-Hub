@@ -1,5 +1,6 @@
 'use client';
 
+import React from 'react';
 import Link from 'next/link';
 import { AssociationDisclosure } from '@/components/company/association-disclosure';
 import {
@@ -18,12 +19,10 @@ import { FmcsaStructuredPreview } from '@/components/suggestions/fmcsa-structure
 import { SuggestCompanyCta } from '@/components/suggestions/suggest-company-cta';
 import { DotVerifierNotListedCta } from '@/components/verify-dot/dot-verifier-not-listed-cta';
 import { fmcsaPreviewFromVerifyResult } from '@/lib/suggestions/from-verify';
-import {
-  activeBrokerInterstateUserMessage,
-  isActiveBrokerInterstatePath,
-  shouldForceIntrastateFromAuthority,
-} from '@/lib/fmcsa/authority-routing';
+import { activeBrokerInterstateUserMessage } from '@/lib/fmcsa/authority-routing';
+import { resolveVerifyDotBannerState } from '@/lib/verify-dot/banner-state';
 import { parseCarrierNumber } from '@/lib/verify-dot/schema';
+import { safetyRatingLabel } from '@/lib/verify-dot/authority-load';
 import { buildReviewPageUrl } from '@/lib/reviews/review-url';
 import { slugFromCarrier } from '@/lib/reviews/schema';
 
@@ -71,25 +70,43 @@ export function DotVerifierResults({
     preview?.addressState?.trim().toUpperCase().slice(0, 2) ||
     '';
 
-  const authorityRouting = {
+  const banner = resolveVerifyDotBannerState({
     usdotStatus: preview?.usdotStatus ?? null,
+    statusCode: preview?.statusCode ?? null,
     allowedToOperate: preview?.allowedToOperate ?? null,
+    commonAuthorityStatus: preview?.commonAuthorityStatus ?? null,
+    contractAuthorityStatus: preview?.contractAuthorityStatus ?? null,
+    brokerAuthorityStatus: preview?.brokerAuthorityStatus ?? null,
     authorityStatus: preview?.authorityStatus ?? null,
+    supplementalAuthorityStatus: preview?.supplementalAuthorityStatus ?? null,
+    supplementalAuthorityType: preview?.supplementalAuthorityType ?? null,
     entityType: preview?.entityType ?? null,
-  };
+    outOfService: preview?.outOfService ?? null,
+    authorityRecordMissing: result.authorityLookup?.status === 'missing',
+  });
+  const authorityUnavailable = banner.kind === 'authority_unavailable';
+  const safetyLabel = safetyRatingLabel(preview?.safetyRating);
 
   /** ACTIVE pure broker → interstate (ignore OA Not Authorized) */
-  const activeBrokerPath =
-    hasPreview && Boolean(preview) && isActiveBrokerInterstatePath(authorityRouting);
+  const activeBrokerPath = hasPreview && Boolean(preview) && banner.kind === 'active_broker';
 
   /** USDOT active carrier without interstate OA → local only (not brokers) */
+  const directoryShowsInterstate =
+    inDirectory &&
+    Boolean(preview?.authorityStatus) &&
+    /common:\s*active|contract:\s*active|broker:\s*active|household goods|authorized for/i.test(
+      preview?.authorityStatus ?? '',
+    );
+  const inactiveUsdotWarning = hasPreview && Boolean(preview) && banner.inactiveWarning;
   const forceLocalFromAuthority =
     hasPreview &&
     Boolean(preview) &&
     !activeBrokerPath &&
-    shouldForceIntrastateFromAuthority(authorityRouting);
+    !directoryShowsInterstate &&
+    !inactiveUsdotWarning &&
+    banner.forceLocalFromAuthority;
 
-  const statusBanner = inDirectory ? (
+  const statusBanner = authorityUnavailable ? null : inDirectory ? (
     <div
       className="flex items-start gap-3 rounded-lg border border-primary/25 bg-primary/10 p-4"
       role="status"
@@ -177,6 +194,71 @@ export function DotVerifierResults({
             ) : preview?.authorityStatus ? (
               <p className="text-xs font-mono text-sky-900/70 dark:text-sky-100/70">
                 Authority: {preview.authorityStatus}
+              </p>
+            ) : null}
+          </div>
+        </div>
+      ) : null}
+
+      {inactiveUsdotWarning ? (
+        <div
+          className="flex items-start gap-3 rounded-lg border border-destructive/40 bg-destructive/5 p-4"
+          role="status"
+        >
+          <AlertTriangle
+            className="h-5 w-5 shrink-0 text-destructive mt-0.5"
+            aria-hidden="true"
+          />
+          <div className="space-y-1.5 min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="font-medium text-foreground">
+                {banner.headline}
+              </p>
+              {banner.badge ? (
+                <Badge variant="outline">{banner.badge}</Badge>
+              ) : null}
+            </div>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              {banner.detail}
+            </p>
+            {preview?.authorityStatus ? (
+              <p className="text-xs font-mono text-muted-foreground">
+                Authority: {preview.authorityStatus}
+              </p>
+            ) : null}
+          </div>
+        </div>
+      ) : null}
+
+      {authorityUnavailable ? (
+        <div
+          className="flex items-start gap-3 rounded-lg border border-sky-300/90 bg-sky-50 p-4 dark:border-sky-800/60 dark:bg-sky-950/40"
+          role="status"
+        >
+          <SearchX
+            className="h-5 w-5 shrink-0 text-sky-800 dark:text-sky-300 mt-0.5"
+            aria-hidden="true"
+          />
+          <div className="space-y-2 min-w-0">
+            <p className="text-sm text-sky-950 dark:text-sky-50 leading-relaxed">
+              We couldn't load the current FMCSA authority record right now. This is not a finding about the company.{' '}
+              {saferUrl ? (
+                <a
+                  href={saferUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold underline underline-offset-2"
+                >
+                  Open the official FMCSA SAFER record.
+                </a>
+              ) : (
+                'Open the official FMCSA SAFER record.'
+              )}
+            </p>
+            {result.storedAuthority ? (
+              <p className="text-sm text-sky-950/90 dark:text-sky-50/90 leading-relaxed">
+                <span className="font-semibold">Stored record as of {result.storedAuthority.asOfLabel}.</span>{' '}
+                {result.storedAuthority.text}
               </p>
             ) : null}
           </div>

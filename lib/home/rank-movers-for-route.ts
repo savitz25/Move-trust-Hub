@@ -1,7 +1,17 @@
+import { companyResolvesAsLocalMover } from '@/lib/companies/is-local-mover';
 import { haversineMiles } from '@/lib/destinations/hub-proximity';
+import { extractStateCodeFromHeadquarters, stateCodeToSlug } from '@/lib/directory/coverage-filter';
 import { markets } from '@/lib/destinations/markets';
+import { reviewedSaferSnapshots } from '@/lib/fmcsa/reviewed-safer-snapshots';
+import { countyCentroid } from '@/lib/geo/county-centroids';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
+import { getUsPlaceIndex, normalizePlaceQuery } from '@/lib/geo/us-place-index';
 import type { LocalCounty } from '@/lib/local-movers/types';
+import {
+  ALL_US_STATE_SLUGS,
+  CONTINENTAL_US_STATE_SLUGS,
+  REGION_STATE_SLUGS,
+} from '@/lib/map/coverage-regions';
 import type { Company } from '@/types';
 
 export type MoverCoverageTier = 'local' | 'state' | 'national';
@@ -75,7 +85,15 @@ export function classifyMoverCoverage(
   return 'national';
 }
 
-export type RankedCompany = Company & { coverageTier: MoverCoverageTier };
+export type RankedCompany = Company & {
+  coverageTier: MoverCoverageTier;
+  /** Fact that confirmed household-goods eligibility. */
+  householdGoodsEvidence: HouseholdGoodsEvidence;
+  /** Approximate miles from the pickup point to the headquarters. Null when unknown. */
+  pickupMiles: number | null;
+  /** How pickupMiles was measured. Null when unknown. */
+  pickupDistanceBasis: PickupDistanceBasis | null;
+};
 
 /** Federal interstate authority signal stored on the company. Not a quality score. */
 export function hasInterstateAuthority(company: Company): boolean {
@@ -114,6 +132,95 @@ export function isHouseholdGoodsShortlistEntity(company: Company): boolean {
   return true;
 }
 
+/**
+ * The fact that puts a company on a shortlist as a household-goods mover.
+ * fmcsa_cargo: the FMCSA cargo-carried list names Household Goods.
+ * reviewed_safer: a reviewed SAFER snapshot shows household-goods carrier authority.
+ * active_operating_authority: TEMPORARY fallback while live fmcsa_raw cargo-carried
+ *   is unpopulated. No cargo list on file, interstate authority on file, and the
+ *   USDOT is not inactive, out of service, or authority-off. Remove once the SAFER
+ *   HHG backfill lands, to tighten to strict SAFER/cargo HHG only.
+ * state_listed_local: an in-state (intrastate) mover record. Same-state routes only.
+ * county_assignment: listed for the pickup county. Same-state routes only.
+ */
+export type HouseholdGoodsEvidence =
+  | 'fmcsa_cargo'
+  | 'reviewed_safer'
+  | 'active_operating_authority'
+  | 'state_listed_local'
+  | 'county_assignment';
+
+function normalizeUsdot(value: string | null | undefined): string {
+  return String(value ?? '').replace(/\D+/g, '').replace(/^0+/, '');
+}
+
+let saferHhgUsdots: Set<string> | null = null;
+
+function hasReviewedSaferHouseholdGoodsAuthority(company: Company): boolean {
+  if (!saferHhgUsdots) {
+    saferHhgUsdots = new Set(
+      reviewedSaferSnapshots
+        .filter((snapshot) => snapshot.householdGoodsMotorCarrier)
+        .map((snapshot) => normalizeUsdot(snapshot.usdot))
+    );
+  }
+  const usdot = normalizeUsdot(company.usdotNumber);
+  return Boolean(usdot) && saferHhgUsdots.has(usdot);
+}
+
+/**
+ * In-state mover record: stored as intrastate, or tagged Local Mover. A record
+ * that is only missing a USDOT number does not count.
+ */
+function isStateListedLocalMover(company: Company): boolean {
+  if (company.serviceScope === 'intrastate') return true;
+  return (company.services ?? []).some((service) => /^local\s*mover$/i.test(String(service).trim()));
+}
+
+/** Out of service or inactive USDOT never lists, whatever else is on file. */
+export function isOutOfServiceOrInactive(company: Company): boolean {
+  if (company.outOfService === true) return true;
+  return company.usdotStatus === 'OUT OF SERVICE' || company.usdotStatus === 'INACTIVE';
+}
+
+/**
+ * Household-goods mover eligibility for the Move Plan shortlist.
+ * 1. Inactive or out-of-service USDOT, or a non-mover business: never listed.
+ * 2. Reviewed SAFER HHG snapshot: listed.
+ * 3. A non-empty FMCSA cargo-carried list: listed only when it names Household Goods.
+ * 4. No cargo list on file: falls back to active interstate operating authority
+ *    (temporary, see active_operating_authority).
+ * 5. Same-state routes also keep pickup-county assignments and in-state mover records.
+ * Returns null when nothing on file supports household goods.
+ */
+export function householdGoodsEvidence(
+  company: Company,
+  options?: { interstate?: boolean; localSlugs?: ReadonlySet<string> }
+): HouseholdGoodsEvidence | null {
+  if (isOutOfServiceOrInactive(company)) return null;
+  if (!isHouseholdGoodsShortlistEntity(company)) return null;
+
+  const federalAuthorityOff = company.authorityActive === false;
+  if (!federalAuthorityOff && hasReviewedSaferHouseholdGoodsAuthority(company)) {
+    return 'reviewed_safer';
+  }
+
+  // A captured cargo list without Household Goods is a confirmed non-HHG carrier.
+  if (company.householdGoodsCargoListed === false) return null;
+
+  if (!federalAuthorityOff && company.householdGoodsCargoListed === true) return 'fmcsa_cargo';
+
+  if (!options?.interstate) {
+    if (options?.localSlugs?.has(company.slug)) return 'county_assignment';
+    if (isStateListedLocalMover(company)) return 'state_listed_local';
+  }
+
+  if (!federalAuthorityOff && !isStateListedLocalMover(company) && hasInterstateAuthority(company)) {
+    return 'active_operating_authority';
+  }
+  return null;
+}
+
 function normalizeCity(value: string): string {
   return value
     .toLowerCase()
@@ -129,8 +236,9 @@ function parseHeadquarters(headquarters: string): { city: string; stateCode: str
 }
 
 let cityPoints: Map<string, { lat: number; lng: number }> | null = null;
+let cityCounties: Map<string, string> | null = null;
 
-function pointForCity(city: string, stateCode: string): { lat: number; lng: number } | null {
+function marketPoint(city: string, stateCode: string): { lat: number; lng: number } | null {
   if (!cityPoints) {
     cityPoints = new Map();
     for (const market of markets) {
@@ -145,8 +253,28 @@ function pointForCity(city: string, stateCode: string): { lat: number; lng: numb
   return cityPoints.get(`${normalizeCity(city)}|${stateCode.toUpperCase()}`) ?? null;
 }
 
-/** Miles from the pickup place to the company's headquarters city. Null when unknown. */
-export function pickupDistanceMiles(company: Company, place: UsZipPlace): number | null {
+function countyForCity(city: string, stateCode: string): string | null {
+  if (!cityCounties) {
+    cityCounties = new Map();
+    for (const place of getUsPlaceIndex()) {
+      if (!place.countyName) continue;
+      cityCounties.set(`${place.cityNorm}|${place.stateCode.toUpperCase()}`, place.countyName);
+    }
+  }
+  return cityCounties.get(`${normalizePlaceQuery(city)}|${stateCode.toUpperCase()}`) ?? null;
+}
+
+/**
+ * city: same city as the pickup, or the headquarters city is a known market point.
+ * county: only the centroid of the headquarters county is known. Good enough to
+ * order movers, too coarse to show as a distance.
+ */
+export type PickupDistanceBasis = 'city' | 'county';
+
+export type PickupDistance = { miles: number; basis: PickupDistanceBasis };
+
+/** Distance from the pickup point to the headquarters, with its basis. Null when unknown. */
+export function pickupDistance(company: Company, place: UsZipPlace): PickupDistance | null {
   if (!Number.isFinite(place.lat) || !Number.isFinite(place.lng) || !place.city?.trim()) return null;
   const parsed = parseHeadquarters(company.headquarters || '');
   if (!parsed) return null;
@@ -154,17 +282,26 @@ export function pickupDistanceMiles(company: Company, place: UsZipPlace): number
     normalizeCity(parsed.city) === normalizeCity(place.city) &&
     parsed.stateCode === place.stateCode.toUpperCase()
   ) {
-    return 0;
+    return { miles: 0, basis: 'city' };
   }
-  const point = pointForCity(parsed.city, parsed.stateCode);
-  if (!point) return null;
-  return haversineMiles(place, point);
+  const market = marketPoint(parsed.city, parsed.stateCode);
+  if (market) return { miles: haversineMiles(place, market), basis: 'city' };
+  const county = countyForCity(parsed.city, parsed.stateCode);
+  const centroid = county ? countyCentroid(parsed.stateCode, county) : null;
+  if (centroid) return { miles: haversineMiles(place, centroid), basis: 'county' };
+  return null;
+}
+
+/** Miles from the pickup place to the company's headquarters. Null when unknown. */
+export function pickupDistanceMiles(company: Company, place: UsZipPlace): number | null {
+  return pickupDistance(company, place)?.miles ?? null;
 }
 
 /**
  * Pickup-state companies stay. Other states stay only when they publish
  * national coverage. Interstate routes also require interstate authority,
  * so a neighboring intrastate mover is not listed as if it served the pickup.
+ * Household-goods eligibility is checked separately (householdGoodsEvidence).
  */
 export function servesPickupShortlist(
   company: Company,
@@ -180,10 +317,13 @@ export function servesPickupShortlist(
 
 /**
  * Order movers for a shortlist. This is not a ranking and not a score.
+ * Only confirmed household-goods movers are listed (householdGoodsEvidence).
  * ZIP and city routes: local, then statewide, then national, and closest to
- * the pickup area first inside each group.
- * State-only routes: pickup-state movers, then national carriers, by name
- * inside each group.
+ * the pickup point first inside each group. Movers whose headquarters has no
+ * known point follow the ones that do, in name order.
+ * State-only routes (no pickup coordinates): pickup-state movers, then
+ * national carriers, by name inside each group.
+ * Ties and unknowns always fall back to name, then id, so the order is stable.
  * Returns up to `limit` unique household-goods movers.
  */
 export function rankMoversForPickup(
@@ -203,26 +343,31 @@ export function rankMoversForPickup(
   const limit = options?.limit ?? 10;
   const localSlugs = options?.localSlugs;
   const interstate = options?.interstate === true;
-  const byProximity =
-    options?.order === 'proximity' ||
-    (options?.order !== 'name' &&
-      Boolean(place.city?.trim()) &&
-      Number.isFinite(place.lat) &&
-      Number.isFinite(place.lng));
+  const hasPickupPoint =
+    Boolean(place.city?.trim()) && Number.isFinite(place.lat) && Number.isFinite(place.lng);
+  const byProximity = hasPickupPoint && options?.order !== 'name';
 
-  const ranked: RankedCompany[] = companies
-    .filter((c) => isHouseholdGoodsShortlistEntity(c) && servesPickupShortlist(c, place, interstate))
-    .map((c) => ({
-    ...c,
-    coverageTier: classifyMoverCoverage(c, place, county, localSlugs),
-  }));
+  const ranked: RankedCompany[] = [];
+  for (const c of companies) {
+    if (!servesPickupShortlist(c, place, interstate)) continue;
+    const evidence = householdGoodsEvidence(c, { interstate, localSlugs });
+    if (!evidence) continue;
+    const distance = hasPickupPoint ? pickupDistance(c, place) : null;
+    ranked.push({
+      ...c,
+      coverageTier: classifyMoverCoverage(c, place, county, localSlugs),
+      householdGoodsEvidence: evidence,
+      pickupMiles: distance?.miles ?? null,
+      pickupDistanceBasis: distance?.basis ?? null,
+    });
+  }
 
   ranked.sort((a, b) => {
     const tierDiff = TIER_ORDER[a.coverageTier] - TIER_ORDER[b.coverageTier];
     if (tierDiff !== 0) return tierDiff;
     if (byProximity) {
-      const left = pickupDistanceMiles(a, place);
-      const right = pickupDistanceMiles(b, place);
+      const left = a.pickupMiles;
+      const right = b.pickupMiles;
       if (left != null && right != null && Math.abs(left - right) > 0.05) return left - right;
       if (left != null && right == null) return -1;
       if (left == null && right != null) return 1;
@@ -239,6 +384,51 @@ export function rankMoversForPickup(
     if (out.length >= limit) break;
   }
   return out;
+}
+
+/**
+ * Whether the company's own record says it serves a state.
+ * true: headquarters in that state, a listed county there, or a stated coverage
+ * region that includes it. false: the record states coverage that excludes it.
+ * null: nothing on file says either way (for example a default coverage value).
+ */
+export function servesStateOnFile(company: Company, stateCode: string): boolean | null {
+  const code = stateCode.trim().toUpperCase();
+  const slug = stateCodeToSlug(code);
+  if (!slug) return null;
+
+  if (extractStateCodeFromHeadquarters(company.headquarters) === code) return true;
+  if ((company.coverageCounties ?? []).some((county) => county?.stateSlug === slug)) return true;
+
+  if (companyResolvesAsLocalMover(company)) return false;
+  if (company.coverageListed === false) return null;
+
+  const coverage = String(company.coverage || '');
+  if (coverage === 'All 50 States') return (ALL_US_STATE_SLUGS as readonly string[]).includes(slug);
+  if (coverage === 'Continental US') {
+    return (CONTINENTAL_US_STATE_SLUGS as readonly string[]).includes(slug);
+  }
+  const regional = REGION_STATE_SLUGS[coverage as keyof typeof REGION_STATE_SLUGS];
+  if (regional) return regional.includes(slug);
+  return null;
+}
+
+/** Years in business on file. Null when the record has neither a count nor a founding year. */
+export function yearsOnFile(company: Company, currentYear: number): number | null {
+  const stored = Number(company.yearsInBusiness);
+  if (Number.isFinite(stored) && stored > 0) return Math.floor(stored);
+  const founded = Number(company.foundedYear);
+  if (Number.isInteger(founded) && founded >= 1800 && founded <= currentYear) {
+    return currentYear - founded;
+  }
+  return null;
+}
+
+/** FMCSA complaint count on file. Null when FMCSA data was never checked for this record. */
+export function fmcsaComplaintsOnFile(company: Company): number | null {
+  if (!company.fmcsaLastChecked) return null;
+  const count = Number(company.fmcsaComplaints);
+  return Number.isFinite(count) && count >= 0 ? count : null;
 }
 
 export function tierLabel(

@@ -97,6 +97,10 @@ import {
   resolveGooglePlacesForCompany,
 } from '@/lib/verification/display-enrichment';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
+import {
+  coverageCopyForRegulatoryEvidence,
+  resolveRegulatoryEvidenceFromCompany,
+} from '@/lib/fmcsa/regulatory-evidence';
 
 
 /** Keep aligned with directory ISR + CDN s-maxage (tag revalidation on publish). */
@@ -198,8 +202,8 @@ export default async function CompanyProfilePage({ params }: Props) {
   );
 
   const displayCompany = finalizeCompanyEnrichmentForDisplay(company);
-  const authority = authorityFieldsForDisplay(company);
-  const roleCompany = companyForRoleDisplay(company);
+  const authority = authorityFieldsForDisplay(displayCompany);
+  const roleCompany = companyForRoleDisplay(displayCompany);
   const verification = getCompanyVerificationStatus(displayCompany);
   const verifiedLabel = directoryVerifiedLabel(displayCompany);
   // Single source of truth: Places from googleData / verification_sources; BBB only when confirmed.
@@ -239,11 +243,21 @@ export default async function CompanyProfilePage({ params }: Props) {
     ...company,
     capabilityEvidenceState: evidenceState,
   };
-  const regulatoryCopy = regulatoryCopyForProvider(roleCompany, {
-    evidenceState,
-    networkKind: isVanLineNetworkCompany(company.id) ? 'van_line' : undefined,
-    historicalAuthority: company.id === 'graebel',
-  });
+  const profileEvidence = resolveRegulatoryEvidenceFromCompany(displayCompany);
+  const regulatoryCopy =
+    profileEvidence.interstateHhgAuthority === 'inactive'
+      ? {
+          headline: profileEvidence.roleHeadline ?? 'USDOT registration inactive',
+          badgeLabel: 'USDOT registration inactive',
+          detail:
+            profileEvidence.roleDetail ??
+            'Matched FMCSA census evidence shows this USDOT is inactive or not allowed to operate.',
+        }
+      : regulatoryCopyForProvider(roleCompany, {
+          evidenceState,
+          networkKind: isVanLineNetworkCompany(company.id) ? 'van_line' : undefined,
+          historicalAuthority: company.id === 'graebel',
+        });
   const waveChrome = shouldRenderFloridaStateWaveChrome({
     id: company.id,
     publicationState: company.publicationState,
@@ -456,7 +470,7 @@ export default async function CompanyProfilePage({ params }: Props) {
             </CardHeader>
             <CardContent className="grid sm:grid-cols-2 gap-x-8 gap-y-4 text-sm">
               <div className="sm:col-span-2">
-                <FmcsaDotCompliance company={company} />
+                <FmcsaDotCompliance company={company} fmcsaRaw={company.fmcsaRaw ?? null} />
               </div>
               <div className="sm:col-span-2">
                 <MetricLabel
@@ -647,7 +661,7 @@ export default async function CompanyProfilePage({ params }: Props) {
 
           <CoverageAreaCard
             companyName={company.name}
-            coverage={company.coverage}
+            coverage={coverageCopyForRegulatoryEvidence(displayCompany.coverage, profileEvidence)}
             headquarters={company.headquarters}
             assignmentStateSlugs={assignmentStateSlugs}
           />

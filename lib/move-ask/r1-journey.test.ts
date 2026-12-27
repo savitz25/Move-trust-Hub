@@ -208,15 +208,18 @@ test("role, auto transport, filters and pagination cannot lose scope", async () 
   assert.equal(a.query.journey!.moveType, "auto_transport");
   assert.match(a.query.journey!.checklist[1]!, /vehicle/);
   const q = "brokers in Austin Texas";
-  assert.throws(() =>
-    planMoveRequest({
-      q,
-      page: 2,
-      authority: "current",
-      research: "recorded_state",
-      consent: journeyConsent(q),
-    }),
-  );
+  const p = planMoveRequest({
+    q,
+    page: 2,
+    authority: "current",
+    research: "recorded_state",
+    consent: journeyConsent(q),
+  });
+  assert.equal(p.query.role, "broker");
+  assert.equal(p.query.authorityCurrent, true);
+  assert.equal(p.query.journey!.locality?.city, "Austin");
+  assert.equal(p.query.jurisdiction?.state, "TX");
+  assert.equal(p.query.page, 2);
   assert.throws(() =>
     planMoveRequest({ q: "broker from Florida to Texas", role: "carrier" }),
   );
@@ -355,7 +358,7 @@ test('legal-name signals are not converted to locality requests',()=>{
 
 test('natural-language authority and unsupported route counts stay visible through broadening',()=>{
  const q='current carriers in Austin Texas';
- assert.throws(()=>planMoveRequest({q,research:'recorded_state',consent:journeyConsent(q)}));
+ const p=planMoveRequest({q,research:'recorded_state',consent:journeyConsent(q)});assert.equal(p.query.authorityCurrent,true);assert.equal(p.query.role,'carrier');assert.equal(p.query.jurisdiction?.state,'TX');
  const conflict = planMoveRequest({q,authority:'not_current'});
  assert.equal(conflict.query.mode,'fail_closed');
  assert.match(conflict.query.failReason??'',/authority filter conflicts/);

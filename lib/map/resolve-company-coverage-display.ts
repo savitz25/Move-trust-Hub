@@ -65,12 +65,30 @@ export function resolveCompanyCoverageDisplay(input: {
   coverage?: string | null;
   headquarters?: string | null;
   assignmentStateSlugs?: string[] | null;
+  entityType?: string | null;
+  role?: string | null;
+  interstateHhgAuthority?: string | null;
 }): CompanyCoverageDisplay {
-  const coverageRaw = (input.coverage ?? '').trim();
+  let coverageRaw = (input.coverage ?? '').trim();
+  const brokerOnly =
+    input.role === 'Broker' ||
+    input.interstateHhgAuthority === 'broker_record' ||
+    /^broker$/i.test((input.entityType ?? '').trim());
+  if (input.interstateHhgAuthority === 'inactive') {
+    coverageRaw =
+      'USDOT registration inactive — confirm current operating authority with FMCSA';
+  } else if (brokerOnly && (!coverageRaw || /interstate household-goods authority/i.test(coverageRaw))) {
+    coverageRaw = 'Broker authority only — arranges moves; does not operate trucks directly';
+  }
 
   // Federal Wave 1 profiles store authority language, not a service-area list.
   // Do not paint headquarters or the continental US as served.
-  if (/interstate household-goods authority/i.test(coverageRaw)) {
+  if (
+    /interstate household-goods authority/i.test(coverageRaw) ||
+    /usdot registration inactive|usdot not authorized to operate|no active operating authority|broker authority only/i.test(
+      coverageRaw,
+    )
+  ) {
     return {
       coveredStateSlugs: new Set(),
       description: coverageRaw,

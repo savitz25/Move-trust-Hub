@@ -22,6 +22,7 @@ import {
 } from '@/lib/my-move-plan/shortlist-mover-card';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 import type { Company } from '@/types';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 
 export const runtime = 'nodejs';
 
@@ -49,9 +50,13 @@ function resolveRecipientName(user: {
 }
 
 function authorityLabel(company: Company): string | null {
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
   if (company.outOfService) return 'Out of service';
-  if (company.authorityActive === true) return 'Active authority';
-  if (company.authorityActive === false) return 'Inactive authority';
+  if (evidence.authorityStatusText && evidence.authorityStatusText !== 'Authority status unknown') {
+    return evidence.authorityStatusText;
+  }
+  if (evidence.authorityActive === true) return 'Active authority';
+  if (evidence.authorityActive === false) return 'Inactive authority';
   if (company.usdotStatus) return company.usdotStatus;
   return null;
 }
@@ -123,6 +128,7 @@ function companyToShortlistCard(
         : null
     );
 
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
   return {
     name: company.name,
     slug: company.slug,
@@ -132,11 +138,11 @@ function companyToShortlistCard(
     reputationScore: company.reputationScore || null,
     googleRating: google?.rating ?? null,
     googleReviewCount: google?.review_count ?? null,
-    fmcsaSafetyRating: company.fmcsaSafetyRating || null,
-    entityType: company.entityType ?? null,
-    usdotNumber: company.usdotNumber || null,
-    mcNumber: company.mcNumber || null,
-    powerUnits: company.powerUnits ?? null,
+    fmcsaSafetyRating: evidence.safetyRating || company.fmcsaSafetyRating || null,
+    entityType: evidence.entityType ?? company.entityType ?? null,
+    usdotNumber: evidence.usdot || company.usdotNumber || null,
+    mcNumber: evidence.mcFormatted || evidence.mcDigits || company.mcNumber || null,
+    powerUnits: evidence.powerUnits ?? company.powerUnits ?? null,
     authorityLabel: authorityLabel(company),
     address,
     phone,

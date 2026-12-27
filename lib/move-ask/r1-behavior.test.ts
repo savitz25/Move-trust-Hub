@@ -139,6 +139,12 @@ test('NJ current carrier count preserves operation, role, source boolean and rec
   assert.equal(miami.query.directoryRequest?.geography?.stateCode, 'FL');
   const miamiText = JSON.stringify(miami.interpretation) + JSON.stringify(miami.query.constraints);
   assert.doesNotMatch(miamiText, /NJ licensing/);
+  // TH-DISCOVERY-RESET-001 (production certification fix): "Dallas" is a recognized
+  // KNOWN_CITY_STATE city (parse-directory-research-query.ts), and executeMoveSpecialist's
+  // recordedHqCity filter (PR #142) genuinely supports any recognized city -- this is not
+  // Florida-specific. The two premature "city filtering is not supported" gates that used to
+  // block every recognized city unconditionally (including this pre-existing Dallas fixture) are
+  // gone. Miami is recognized and applies Florida. Broward County is still unsupported.
   const dallas = planMoveRequest({q: 'movers in Dallas, Texas'});
   assert.equal(dallas.query.mode, 'entity');
   assert.equal(dallas.query.directoryRequest?.geography?.stateCode, 'TX');

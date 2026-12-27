@@ -132,7 +132,10 @@ export function journeyHref(
 }
 
 /** Structural consumer tasks precede the ordinary name fallback, never labelled IDs. */
-export function parseJourney(raw: string): Journey | null {
+export function parseJourney(
+  raw: string,
+  options: { retainKnownLocality?: boolean } = {},
+): Journey | null {
   const text = tidy(raw);
   // Route words inside an explicitly quoted source name are identity content.
   // A real route or booking outside that name still uses the journey boundary.
@@ -204,7 +207,8 @@ export function parseJourney(raw: string): Journey | null {
     locality?.state &&
     locality.resolution === "EXACT" &&
     (!locality.city || knownLocalityCity) &&
-    !/serving|serve|near|within/i.test(text)
+    !/serving|serve|near|within/i.test(text) &&
+    !options.retainKnownLocality
   )
     return null;
   const moveType =

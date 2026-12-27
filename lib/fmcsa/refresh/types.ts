@@ -11,7 +11,7 @@ export type FmcsaCarrierSnapshot = {
   mcNumber?: string;
   legalName?: string;
   dbaName?: string;
-  allowedToOperate: boolean;
+  allowedToOperate: boolean | null;
   authorityActive: boolean;
   outOfService: boolean;
   safetyRating: 'Satisfactory' | 'Conditional' | 'Unsatisfactory' | 'Not Rated';

@@ -18,8 +18,12 @@ import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
 import { X } from 'lucide-react';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
-import { authorityFieldsForDisplay } from '@/lib/fmcsa/authority-display';
 import { getLicenseDisplay, LICENSE_PENDING_MESSAGE } from '@/lib/trust/company-display-policy';
+import {
+  coverageCopyForRegulatoryEvidence,
+  resolveRegulatoryEvidenceFromCompany,
+} from '@/lib/fmcsa/regulatory-evidence';
+import { resolveCompanyCoverageDisplay } from '@/lib/map/resolve-company-coverage-display';
 import { SaveComparisonButton } from '@/components/save-my-move/save-comparison-button';
 import { resolveYearsInBusiness } from '@/lib/directory/normalize-company';
 import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
@@ -35,8 +39,8 @@ function safeJoin(arr: unknown, sep: string): string {
 }
 
 function shownMcLabel(company: Company): string {
-  const auth = authorityFieldsForDisplay(company);
-  if (auth.citeSnapshot && auth.mcFormatted) return auth.mcFormatted;
+  const evidence = resolveRegulatoryEvidenceFromCompany(company);
+  if (evidence.mcFormatted) return evidence.mcFormatted;
   return company.mcNumber?.trim() || '';
 }
 
@@ -277,7 +281,7 @@ export function CompareClient({ allCompanies }: Props) {
     {
       label: 'FMCSA Safety',
       get: (c) => {
-        const r = c.fmcsaSafetyRating || 'Not Rated';
+        const r = resolveRegulatoryEvidenceFromCompany(c).safetyRating || 'Not Rated';
         return (
           <Badge variant={r === 'Satisfactory' ? 'success' : 'warning'}>{r}</Badge>
         );
@@ -311,7 +315,22 @@ export function CompareClient({ allCompanies }: Props) {
         return `${grade}${c.bbbAccredited ? ' (Accredited)' : ''}`;
       },
     },
-    { label: 'Coverage', get: (c) => String(c.coverage || '—') },
+    {
+      label: 'Coverage',
+      get: (c) => {
+        const evidence = resolveRegulatoryEvidenceFromCompany(c);
+        const coverage = coverageCopyForRegulatoryEvidence(c.coverage, evidence);
+        return (
+          resolveCompanyCoverageDisplay({
+            coverage,
+            headquarters: c.headquarters,
+            entityType: evidence.entityType,
+            role: evidence.role,
+            interstateHhgAuthority: evidence.interstateHhgAuthority,
+          }).description || '—'
+        );
+      },
+    },
     { label: 'Services', get: (c) => safeJoin(c.services, ', ') },
     { label: 'Specialties', get: (c) => safeJoin(c.specialties, ' • ') },
     {
@@ -444,10 +463,14 @@ export function CompareClient({ allCompanies }: Props) {
           summaryLines={selected.flatMap((c) => {
             try {
               const lic = getLicenseDisplay(c);
+              const evidence = resolveRegulatoryEvidenceFromCompany(c);
+              const mc = evidence.mcFormatted || lic.mc;
               const id =
                 lic.status === 'verified'
-                  ? `USDOT ${lic.usdot}${lic.mc ? ` / ${lic.mc}` : ''}`
-                  : 'License: verify on FMCSA';
+                  ? `USDOT ${lic.usdot}${mc ? ` / ${mc}` : ''}`
+                  : evidence.usdot
+                    ? `USDOT ${evidence.usdot}${mc ? ` / ${mc}` : ''}`
+                    : 'License: verify on FMCSA';
               return [
                 `${c.name} — ${id}`,
                 `https://www.movetrusthub.com/companies/${c.slug}`,

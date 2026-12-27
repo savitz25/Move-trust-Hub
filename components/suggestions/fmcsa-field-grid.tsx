@@ -1,3 +1,5 @@
+import React from 'react';
+
 type FieldSource = {
   entityType?: string | null;
   usdotStatus?: string | null;
@@ -17,6 +19,11 @@ type FieldSource = {
   cargoCarried?: string | null;
   mcs150Mileage?: string | null;
   authorityStatus?: string | null;
+  storedAuthorityStatus?: string | null;
+  storedAuthorityAsOf?: string | null;
+  storedUsdotStatus?: string | null;
+  storedAllowedToOperate?: string | null;
+  storedOutOfService?: string | null;
   safetyRating?: string | null;
 };
 
@@ -67,6 +74,7 @@ export function buildFmcsaFieldRows(
   return [
     { label: 'Entity type', value: source.entityType ?? null },
     { label: 'USDOT status', value: source.usdotStatus ?? null },
+    { label: 'Stored USDOT status', value: source.storedUsdotStatus ?? null },
     { label: 'USDOT', value: formatUsdot(source.usdot ?? null) },
     { label: 'MC number', value: formatMc(source.mcNumber ?? null) },
     { label: 'Legal name', value: source.legalName ?? null },
@@ -82,6 +90,16 @@ export function buildFmcsaFieldRows(
     { label: 'Cargo carried', value: source.cargoCarried ?? null, colSpan: true },
     { label: 'MCS-150 mileage / year', value: source.mcs150Mileage ?? null },
     { label: 'Authority status', value: source.authorityStatus ?? null, colSpan: true },
+    {
+      label: 'Stored authority',
+      value:
+        source.storedAuthorityStatus
+          ? `${source.storedAuthorityStatus}${source.storedAuthorityAsOf ? ` (as of ${source.storedAuthorityAsOf})` : ''}`
+          : null,
+      colSpan: true,
+    },
+    { label: 'Stored operating permission', value: source.storedAllowedToOperate ?? null },
+    { label: 'Stored out-of-service status', value: source.storedOutOfService ?? null },
     { label: 'Safety rating', value: source.safetyRating ?? null },
   ].filter(
     (row) =>

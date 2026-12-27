@@ -45,7 +45,15 @@ export function planMoveRequest(raw: MoveRequestInput): ParsedMoveAsk {
     choices[key] = value.trim();
   }
   const askPlace = classifyAskLocality(input.q);
-  const j = parseJourney(input.q);
+  // A recognized city normally executes directly. Retain its journey locality only when the
+  // carrier/broker request carries an explicit journey refinement so the consent-bound
+  // recorded-state option can be validated and applied without silently broadening a generic
+  // mover search that already has a supported direct city execution path.
+  const j = parseJourney(input.q, {
+    retainKnownLocality:
+      Boolean(choices.research || choices.consent) &&
+      /\b(?:carriers?|brokers?)\b/i.test(input.q),
+  });
   if (askPlace.kind === 'place' && j?.task === 'UNSUPPORTED_LOCALITY' && !Object.keys(choices).length) {
     return planLegacyMoveRequest(raw);
   }

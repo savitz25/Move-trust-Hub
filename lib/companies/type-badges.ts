@@ -21,7 +21,8 @@ import {
   isLocalMover,
   type LocalMoverInput,
 } from '@/lib/companies/is-local-mover';
-import { findReviewedSaferSnapshot } from '@/lib/fmcsa/authority-display';
+import { findReviewedSaferSnapshot } from '@/lib/fmcsa/reviewed-safer-snapshots';
+import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 import { classifyProvider } from '@/lib/provider/classification';
 import { mergeServicesWithEntityType } from '@/lib/fmcsa/derive-directory-services';
 import {
@@ -221,24 +222,48 @@ function resolveInterstateTypeBadge(input: TypeBadgeInput): CompanyTypeBadge {
  * Carrier + Broker is derived from independent capabilities, not a single stored type.
  */
 export function resolveCompanyTypeBadges(input: TypeBadgeInput): CompanyTypeBadge[] {
+  const evidence = resolveRegulatoryEvidence({
+    usdotNumber: input.usdotNumber,
+    mcNumber: input.mcNumber,
+    entityType: input.entityType,
+    services: input.services,
+    serviceScope: input.serviceScope === 'intrastate' || input.serviceScope === 'interstate'
+      ? input.serviceScope
+      : null,
+    fmcsaRaw: input.fmcsaRaw ?? null,
+  });
   const snapshot = findReviewedSaferSnapshot(input.usdotNumber);
-  if (snapshot) {
+  if (snapshot || evidence.source === 'fmcsa_raw') {
     const badges: CompanyTypeBadge[] = [];
-    if (snapshot.entityType === 'Carrier/Broker') badges.push(CARRIER_BROKER_BADGE);
-    else if (snapshot.entityType === 'Broker') badges.push(BROKER_BADGE);
-    else badges.push(CARRIER_BADGE);
+    const interstateAuthorityActive =
+      evidence.interstateHhgAuthority === 'current' ||
+      (evidence.authorityActive === true && evidence.serviceScope !== 'intrastate');
+    const inactiveUsdot = evidence.interstateHhgAuthority === 'inactive';
+    if (!inactiveUsdot && evidence.serviceScope === 'intrastate' && !interstateAuthorityActive) {
+      badges.push(LOCAL_MOVER_BADGE);
+    } else if (!inactiveUsdot && evidence.role === 'Carrier / Broker') badges.push(CARRIER_BROKER_BADGE);
+    else if (!inactiveUsdot && evidence.role === 'Broker') badges.push(BROKER_BADGE);
+    else if (!inactiveUsdot && evidence.role === 'Carrier') badges.push(CARRIER_BADGE);
+    else if (!inactiveUsdot && snapshot) {
+      if (snapshot.entityType === 'Carrier/Broker') badges.push(CARRIER_BROKER_BADGE);
+      else if (snapshot.entityType === 'Broker') badges.push(BROKER_BADGE);
+      else badges.push(CARRIER_BADGE);
+    }
     const classified = classifyProvider({
       ...input,
-      serviceScope: 'interstate',
-      entityType: snapshot.entityType,
-      services: (input.services ?? []).filter((item) => !/^local\s*mover$/i.test(String(item))),
+      serviceScope: evidence.serviceScope ?? input.serviceScope,
+      entityType: evidence.entityType ?? input.entityType,
+      services: (input.services ?? []).filter((item) =>
+        evidence.suppressIntrastate ? !/^local\s*mover$/i.test(String(item)) : true,
+      ),
     });
     for (const role of classified.roles) {
       if (role === 'auto_carrier') badges.push(AUTO_CARRIER_BADGE);
       if (role === 'auto_broker') badges.push(AUTO_BROKER_BADGE);
       if (role === 'auto_carrier_broker') badges.push(AUTO_CARRIER_BROKER_BADGE);
     }
-    return badges;
+    if (inactiveUsdot) return badges;
+    if (badges.length) return badges;
   }
   const classified = classifyProvider(input);
   const badges: CompanyTypeBadge[] = [];
@@ -262,6 +287,8 @@ export function resolveCompanyTypeBadgesFromCompany(
     'serviceScope' | 'entityType' | 'services' | 'usdotNumber' | 'mcNumber'
   > & {
     fmcsaRaw?: Record<string, unknown> | null;
+    authorityActive?: boolean | null;
+    fmcsaLastChecked?: string | null;
   }
 ): CompanyTypeBadge[] {
   return resolveCompanyTypeBadges({

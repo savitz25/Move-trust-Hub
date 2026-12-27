@@ -8,6 +8,7 @@ import {
   formatCompanyHeadquarters,
   formatFoundedLabel,
 } from '@/lib/directory/normalize-company';
+import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 
 export type MoverDetailsEmailData = {
   recipientName?: string | null;
@@ -155,11 +156,19 @@ export function companyToMoverEmailData(
     fmcsaSafetyRating: string;
     avgPricePerMove: number;
     website: string;
+    fmcsaRaw?: Record<string, unknown> | null;
+    fmcsaLastChecked?: string | null;
+    entityType?: string | null;
+    serviceScope?: 'interstate' | 'intrastate' | null;
+    authorityActive?: boolean | null;
+    powerUnits?: number | null;
+    fmcsaLegalName?: string | null;
   },
   recipientName?: string | null
 ): MoverDetailsEmailData {
   const profileUrl = `https://www.movetrusthub.com/companies/${company.slug}`;
   const website = company.website?.trim() || null;
+  const evidence = resolveRegulatoryEvidence(company);
 
   return {
     recipientName,
@@ -170,10 +179,10 @@ export function companyToMoverEmailData(
     reviewCount: company.reviewCount,
     headquarters: company.headquarters,
     foundedLabel: formatFoundedLabel(company.foundedYear),
-    usdotNumber: company.usdotNumber,
-    mcNumber: company.mcNumber,
+    usdotNumber: evidence.usdot || company.usdotNumber,
+    mcNumber: evidence.mcFormatted || evidence.mcDigits || company.mcNumber,
     shortDescription: company.shortDescription,
-    fmcsaSafetyRating: company.fmcsaSafetyRating,
+    fmcsaSafetyRating: evidence.safetyRating,
     avgPriceLabel: formatAvgPricePerMove(company.avgPricePerMove),
     website: website && /^https?:\/\//i.test(website) ? website : website ? `https://${website}` : null,
   };

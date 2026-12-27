@@ -14,6 +14,8 @@ import type {
   MyMoveDashboardPayload,
 } from '@/lib/save-my-move/dashboard-types';
 import { logMyMoveActivity } from '@/lib/save-my-move/activity-log';
+import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
+import { fmcsaRawBelongsToCanonicalUsdot } from '@/lib/companies/public-display-name';
 import { inventoryToJson, type SavedInventoryPayload } from '@/lib/save-my-move/types';
 import type { MoveAccountCounts } from '@/lib/save-my-move/account-activity';
 import {
@@ -697,7 +699,7 @@ export async function getCompanySummariesBySlugs(
   const { data, error } = await supabase
     .from('companies')
     .select(
-      'slug, name, overall_rating, review_count, reputation_score, avg_price_per_move, fmcsa_safety_rating, is_verified, usdot_number'
+      'slug, name, overall_rating, review_count, reputation_score, avg_price_per_move, fmcsa_safety_rating, is_verified, usdot_number, mc_number, service_scope, authority_active, fmcsa_last_checked, fmcsa_raw, fmcsa_legal_name'
     )
     .in('slug', unique);
 
@@ -715,7 +717,21 @@ export async function getCompanySummariesBySlugs(
       reviewCount: Number(row.review_count) || 0,
       reputationScore: Number(row.reputation_score) || 0,
       avgPricePerMove: Number(row.avg_price_per_move) || 0,
-      fmcsaSafetyRating: row.fmcsa_safety_rating ?? 'Not Rated',
+      fmcsaSafetyRating: resolveRegulatoryEvidence({
+        usdotNumber: row.usdot_number,
+        mcNumber: row.mc_number,
+        serviceScope:
+          row.service_scope === 'intrastate' || row.service_scope === 'interstate'
+            ? row.service_scope
+            : null,
+        authorityActive: row.authority_active,
+        fmcsaLastChecked: row.fmcsa_last_checked,
+        fmcsaSafetyRating: row.fmcsa_safety_rating,
+        fmcsaLegalName: row.fmcsa_legal_name,
+        fmcsaRaw: fmcsaRawBelongsToCanonicalUsdot(row.fmcsa_raw, row.usdot_number)
+          ? (row.fmcsa_raw as Record<string, unknown> | null)
+          : null,
+      }).safetyRating,
       isVerified: Boolean(row.is_verified),
       usdotNumber: row.usdot_number ?? '',
     };

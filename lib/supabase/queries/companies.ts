@@ -24,6 +24,11 @@ import {
   resolvePublicScrapeFromRow,
 } from '@/lib/verification/display-enrichment';
 import { extractFmcsaFieldsFromRow } from '@/lib/fmcsa/company-from-row';
+import {
+  applyRegulatoryEvidenceToCompany,
+  decodeSafetyRating,
+} from '@/lib/fmcsa/regulatory-evidence';
+import { householdGoodsCargoListedFromRaw } from '@/lib/fmcsa/household-goods-cargo';
 import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
 import {
   fmcsaRawBelongsToCanonicalUsdot,
@@ -296,31 +301,12 @@ export function mapCompanyRow(
     row.bbb_accredited as boolean | null | undefined
   );
 
-  // FMCSA safety: column first, then fmcsa_raw aliases (QCMobile often nests rating)
-  const safetyFromCol = (row.fmcsa_safety_rating as string | null | undefined)?.trim();
-  const raw = row.fmcsa_raw && typeof row.fmcsa_raw === 'object'
-    ? (row.fmcsa_raw as Record<string, unknown>)
-    : null;
-  const nestedCarrier =
-    raw && typeof raw.carrier === 'object'
-      ? (raw.carrier as Record<string, unknown>)
-      : raw && typeof (raw as { content?: { carrier?: unknown } }).content === 'object'
-        ? (((raw as { content?: { carrier?: unknown } }).content?.carrier as Record<string, unknown>) ?? null)
-        : null;
-  const safetyFromRaw = (
-    (raw?.safetyRating as string) ||
-    (raw?.safety_rating as string) ||
-    (nestedCarrier?.safetyRating as string) ||
-    (nestedCarrier?.safety_rating as string) ||
-    ''
-  ).trim();
-  const fmcsaSafetyRating = ((): Company['fmcsaSafetyRating'] => {
-    const cand = safetyFromCol && safetyFromCol !== 'Not Rated' ? safetyFromCol : safetyFromRaw || safetyFromCol || 'Not Rated';
-    if (/satisfactory/i.test(cand)) return 'Satisfactory';
-    if (/conditional/i.test(cand)) return 'Conditional';
-    if (/unsatisfactory/i.test(cand)) return 'Unsatisfactory';
-    return 'Not Rated';
-  })();
+  const matchedRaw =
+    rawMatchesCanonical && row.fmcsa_raw && typeof row.fmcsa_raw === 'object'
+      ? (row.fmcsa_raw as Record<string, unknown>)
+      : null;
+  const fmcsaSafetyRating =
+    decodeSafetyRating(row.fmcsa_safety_rating as string | null | undefined) ?? 'Not Rated';
 
   // Prefer street-level Places address when FMCSA/physical is empty or city-only.
   const fmcsaAddr = (fmcsaFields.physicalAddress || '').trim();
@@ -372,6 +358,7 @@ export function mapCompanyRow(
     mcNumber: (row.mc_number as string) || '',
     identifierIntegrity: associationIntegrity({id:String(row.id),usdot:row.usdot_number as string,mc:row.mc_number as string,checkedAt:row.fmcsa_last_checked as string,fingerprint:row.data_hash as string}),
     fmcsaLegalName: publicNames.legalName,
+    fmcsaRaw: matchedRaw,
     fmcsaSafetyRating,
     fmcsaComplaints: (row.fmcsa_complaints as number) || 0,
     fmcsaShipments: (row.fmcsa_shipments as number) || 0,
@@ -396,6 +383,8 @@ export function mapCompanyRow(
     avgPricePerMove: (row.avg_price_per_move as number) || 0,
     priceRange: (row.price_range as string) || '',
     coverage: (row.coverage as Company['coverage']) || 'Continental US',
+    coverageListed: typeof row.coverage === 'string' && row.coverage.trim().length > 0,
+    householdGoodsCargoListed: householdGoodsCargoListedFromRaw(rowForFmcsa.fmcsa_raw),
     services: fmcsaFields.services,
     entityType: fmcsaFields.entityType,
     usdotStatus: fmcsaFields.usdotStatus,
@@ -426,7 +415,7 @@ export function mapCompanyRow(
           },
         }
       : mapped;
-  return applyRatingProvenance(finalizeCompanyEnrichmentForDisplay(withHolders), {
+  return applyRatingProvenance(finalizeCompanyEnrichmentForDisplay(applyRegulatoryEvidenceToCompany(withHolders)), {
     storedRating: dbRating,
     storedReviewCount: dbReviews,
     realBusiness: true,

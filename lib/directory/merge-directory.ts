@@ -141,6 +141,20 @@ export function mergeEnrichmentOntoProfile(base: Company, enrichment: Company): 
     services: (enrichment.services && enrichment.services.length > 0)
       ? enrichment.services
       : base.services,
+    fmcsaLastChecked: enrichment.fmcsaLastChecked ?? base.fmcsaLastChecked ?? null,
+    authorityActive:
+      enrichment.authorityActive === true || enrichment.authorityActive === false
+        ? enrichment.authorityActive
+        : base.authorityActive,
+    outOfService: enrichment.outOfService ?? base.outOfService,
+    usdotStatus: enrichment.usdotStatus ?? base.usdotStatus,
+    powerUnits: enrichment.powerUnits ?? base.powerUnits ?? null,
+    fmcsaRaw: enrichment.fmcsaRaw ?? base.fmcsaRaw ?? null,
+    fmcsaLegalName: enrichment.fmcsaLegalName ?? base.fmcsaLegalName,
+    dbaName: enrichment.dbaName ?? base.dbaName ?? null,
+    fmcsaSafetyRating: enrichment.fmcsaSafetyRating || base.fmcsaSafetyRating,
+    complaintsLast12m: enrichment.complaintsLast12m ?? base.complaintsLast12m,
+    identifierIntegrity: enrichment.identifierIntegrity ?? base.identifierIntegrity,
   });
   // Second argument is the live company. Catalog/seed ratings stay on `base`
   // and are not eligible when this business has its own row.
@@ -187,6 +201,21 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
     // Keep live scope/type from DB when catalog snapshot is the richer base.
     serviceScope: directory.serviceScope ?? catalog.serviceScope ?? merged.serviceScope,
     entityType: directory.entityType ?? catalog.entityType ?? merged.entityType,
+    fmcsaLastChecked: directory.fmcsaLastChecked ?? merged.fmcsaLastChecked ?? catalog.fmcsaLastChecked ?? null,
+    authorityActive:
+      directory.authorityActive === true || directory.authorityActive === false
+        ? directory.authorityActive
+        : merged.authorityActive ?? catalog.authorityActive,
+    powerUnits: directory.powerUnits ?? merged.powerUnits ?? catalog.powerUnits ?? null,
+    fmcsaRaw: directory.fmcsaRaw ?? merged.fmcsaRaw ?? catalog.fmcsaRaw ?? null,
+    dbaName: directory.dbaName ?? merged.dbaName ?? catalog.dbaName ?? null,
+    usdotStatus: directory.usdotStatus ?? merged.usdotStatus ?? catalog.usdotStatus,
+    outOfService: directory.outOfService ?? merged.outOfService ?? catalog.outOfService,
+    // FMCSA cargo-carried comes only from the live row's fmcsa_raw.
+    householdGoodsCargoListed:
+      directory.householdGoodsCargoListed ??
+      catalog.householdGoodsCargoListed ??
+      merged.householdGoodsCargoListed,
     publicationState:
       directory.publicationState ?? catalog.publicationState ?? merged.publicationState,
     indexable: directory.indexable ?? catalog.indexable ?? merged.indexable,

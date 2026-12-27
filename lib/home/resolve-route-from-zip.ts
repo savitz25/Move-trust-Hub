@@ -12,7 +12,14 @@ import {
   resolveLocalMoversHref,
   type CountyMatchMethod,
 } from '@/lib/home/resolve-local-movers-href';
-import type { MoverCoverageTier } from '@/lib/home/rank-movers-for-route';
+import {
+  fmcsaComplaintsOnFile,
+  servesStateOnFile,
+  yearsOnFile,
+  type HouseholdGoodsEvidence,
+  type MoverCoverageTier,
+  type RankedCompany,
+} from '@/lib/home/rank-movers-for-route';
 import type { Company } from '@/types';
 
 export type { CountyMatchMethod };
@@ -35,7 +42,23 @@ export type HomeRouteMover = {
   services: string[];
   /** local (county) → state → national for shortlist ranking UI */
   coverageTier?: MoverCoverageTier;
+  /** Fact that confirmed household-goods eligibility for this shortlist. */
+  householdGoodsEvidence?: HouseholdGoodsEvidence;
+  /**
+   * Miles from the pickup point to the headquarters city, for display. Null when
+   * unknown or only county-level (the list is still ordered by the county estimate).
+   */
+  pickupMiles?: number | null;
+  /** Record says it serves the destination state. Null when not on file or no destination. */
+  servesDestinationState?: boolean | null;
+  /** Years in business on file. Null when not on file. */
+  yearsOnFile?: number | null;
+  /** FMCSA complaints on file (last 2 years). Null when FMCSA was never checked. */
+  fmcsaComplaints?: number | null;
 };
+
+/** Movers sent per route. The wizard filters this pool on the page. */
+export const ROUTE_MOVER_POOL = 30;
 
 export type HomeRouteResult = {
   from: UsZipPlace;
@@ -69,6 +92,25 @@ export function toHomeRouteMover(
   };
 }
 
+/** Shortlist mover with the facts the wizard filters on. */
+export function toRouteShortlistMover(
+  company: RankedCompany,
+  to: UsZipPlace | null,
+  currentYear: number
+): HomeRouteMover {
+  return {
+    ...toHomeRouteMover(company, company.coverageTier),
+    householdGoodsEvidence: company.householdGoodsEvidence,
+    pickupMiles:
+      company.pickupDistanceBasis === 'city' && typeof company.pickupMiles === 'number'
+        ? Math.round(company.pickupMiles * 10) / 10
+        : null,
+    servesDestinationState: to?.stateCode ? servesStateOnFile(company, to.stateCode) : null,
+    yearsOnFile: yearsOnFile(company, currentYear),
+    fmcsaComplaints: fmcsaComplaintsOnFile(company),
+  };
+}
+
 /**
  * Shortlist for a state-only pickup (no ZIP, city, or county). Movers are the
  * same set the ZIP route uses, minus the county tier: pickup-state movers, then
@@ -82,10 +124,12 @@ export async function buildStateRouteResult(
   const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
   const ranked = rankMoversForPickup(all, from, null, {
-    limit: 10,
+    limit: ROUTE_MOVER_POOL,
     interstate,
     order: 'name',
   });
+  const year = new Date().getFullYear();
+  const topMovers = ranked.map((c) => toRouteShortlistMover(c, to, year));
 
   return {
     from,
@@ -94,7 +138,7 @@ export async function buildStateRouteResult(
     directoryHref: `/companies?search=${encodeURIComponent(from.stateName)}`,
     calculatorHref: '/moving-calculator',
     localAreaLabel: from.stateName,
-    topMovers: ranked.map((c) => toHomeRouteMover(c, c.coverageTier)),
+    topMovers,
   };
 }
 
@@ -150,13 +194,14 @@ export async function buildHomeRouteResult(
   const { rankMoversForPickup } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
   const ranked = rankMoversForPickup(all, from, local.county, {
-    limit: 10,
+    limit: ROUTE_MOVER_POOL,
     localSlugs,
     interstate,
     order: 'proximity',
   });
 
-  const topMovers = ranked.map((c) => toHomeRouteMover(c, c.coverageTier));
+  const year = new Date().getFullYear();
+  const topMovers = ranked.map((c) => toRouteShortlistMover(c, to, year));
 
   return {
     from,
