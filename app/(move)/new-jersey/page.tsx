@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { NewJerseyMoveIntelligence } from '@/components/intelligence/NewJerseyMoveIntelligence';
 import { getNjMoveIntelligenceSnapshot } from '@/lib/intelligence/nj-snapshot';
@@ -20,6 +21,7 @@ export default async function NewJerseyMoveIntelligencePage() {
   return (
     <>
       <NewJerseyMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="new-jersey" stateName="New Jersey" />
       <StateCountyLinks stateSlug="new-jersey" stateName="New Jersey" />
     </>
   );

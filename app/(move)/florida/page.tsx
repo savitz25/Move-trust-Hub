@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { FloridaMoveIntelligence } from '@/components/intelligence/FloridaMoveIntelligence';
 import { getFloridaMoveIntelligenceSnapshot } from '@/lib/intelligence/florida-snapshot';
@@ -26,6 +27,7 @@ export default async function FloridaMoveIntelligencePage() {
   return (
     <>
       <FloridaMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="florida" stateName="Florida" />
       <StateCountyLinks stateSlug="florida" stateName="Florida" />
     </>
   );

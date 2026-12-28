@@ -237,6 +237,7 @@ import { CountyResearchIntelligence } from '@/components/intelligence/CountyRese
 import { isFloridaResearchCounty } from '@/lib/intelligence/coverage';
 import { getFloridaCountyIntelligenceSnapshot } from '@/lib/intelligence/county-snapshot';
 import { CountyZoneMoverFilter } from '@/components/local-movers/county-zone-mover-filter';
+import { CountyMoverLinks } from '@/components/seo/mover-links';
 import { ssgParams } from '@/lib/ssg/ssg-params';
 import {
   buildCountyCostGuide,
@@ -678,6 +679,12 @@ export default async function LocalMoversCountyPage({ params }: Props) {
             </p>
           ) : null}
         </section>
+
+        <CountyMoverLinks
+          stateCode={county.stateCode}
+          countySlug={countySlug}
+          countyLabel={countyLabel}
+        />
 
         <div className="mb-8">
           <CountyPageHeroCta

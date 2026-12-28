@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CompareLoader } from '@/components/compare/compare-loader';
+import { isFirstScreenMover, parameterUrlRobots } from '@/components/seo/mover-link-rules';
 import {
   ResearchNextSteps,
   type ResearchNextLink,
@@ -43,17 +44,25 @@ const COMPARE_NEXT: ResearchNextLink[] = [
 export const dynamic = 'force-dynamic';
 export const revalidate = 60;
 
-export const metadata: Metadata = buildMovePageMetadata({
-  title: 'Compare Movers Side-by-Side',
-  description:
-    'Select up to 4 interstate moving companies and compare FMCSA authority, attributed reviews, pricing, licensing, services, and complaint records in one table. No proprietary score.',
-  path: '/compare',
-});
+type PageProps = {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+};
+
+/** `?add=` URLs keep the /compare canonical and are noindex,follow. */
+export async function generateMetadata({ searchParams }: PageProps): Promise<Metadata> {
+  return buildMovePageMetadata({
+    title: 'Compare Movers Side-by-Side',
+    description:
+      'Select up to 4 interstate moving companies and compare FMCSA authority, attributed reviews, pricing, licensing, services, and complaint records in one table. No proprietary score.',
+    path: '/compare',
+    ...parameterUrlRobots(await searchParams),
+  });
+}
 
 export default async function ComparePage() {
   const companies = (await getAllCompanies()).filter(isPubliclyDisplayableCompany);
   const featured = companies
-    .slice()
+    .filter(isFirstScreenMover)
     .sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug))
     .slice(0, 12)
     .map(stripPublicReputationScore);

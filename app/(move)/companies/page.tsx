@@ -1,7 +1,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { isDefaultBrowse } from '@/components/directory/directory-browse';
 import { DirectoryLoader } from '@/components/directory/directory-loader';
+import { loadDirectoryBrowsePage } from '@/components/directory/load-directory-browse-page';
 import { InternalLinkHub } from '@/components/seo/internal-link-hub';
+import { BrowseMoversByState, UnplacedMoverLinks } from '@/components/seo/mover-links';
 import { ReviewHighlights } from '@/components/trust/review-highlights';
 import { HowWeScorePanel } from '@/components/trust/how-we-score-panel';
 import { VerificationTransparency } from '@/components/trust/verification-transparency';
@@ -65,12 +68,19 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
   const engineRaw = params.engine;
   const engine = Array.isArray(engineRaw) ? engineRaw[0] : engineRaw;
 
-  const firstPage = await queryDirectoryPage({
-    offset: 0,
-    limit: DIRECTORY_PAGE_SIZE,
-    filters,
-    engine,
-  });
+  // Default browse lists shortlist-eligible movers with a USDOT. Search reaches every record.
+  const browsePage =
+    !researchMode && isDefaultBrowse(filters)
+      ? await loadDirectoryBrowsePage({ cursor: 0, sort: filters.sort, engine })
+      : null;
+  const firstPage = browsePage
+    ? { companies: browsePage.companies, total: browsePage.companies.length }
+    : await queryDirectoryPage({
+        offset: 0,
+        limit: DIRECTORY_PAGE_SIZE,
+        filters,
+        engine,
+      });
 
   const directorySchema = buildCompaniesDirectorySchemaGraph(firstPage.companies, {
     limit: 24,
@@ -111,12 +121,12 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
                   <Link href="/resources/fmcsa" className="text-primary underline underline-offset-2">
                     FMCSA licensing
                   </Link>{' '}
-                  context and attributed customer reviews. This is a curated directory —{' '}
+                  context and attributed customer reviews. This is a curated directory. See{' '}
                   <Link
                     href="/about/methodology#how-we-vet"
                     className="text-primary underline underline-offset-2"
                   >
-                    see how we vet our movers
+                    How we check
                   </Link>
                   .
                 </>
@@ -131,8 +141,12 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
         <DirectoryLoader
           initialCompanies={firstPage.companies}
           initialTotal={firstPage.total}
+          initialNextCursor={browsePage?.nextCursor}
           pageSize={DIRECTORY_PAGE_SIZE}
         />
+
+        <BrowseMoversByState className="mt-12" />
+        <UnplacedMoverLinks />
 
         <VerificationTransparency className="mt-10" />
 

@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { PennsylvaniaMoveIntelligence } from '@/components/intelligence/PennsylvaniaMoveIntelligence';
 import { getPennsylvaniaMoveIntelligence } from '@/lib/pennsylvania-intelligence/load';
@@ -20,6 +21,7 @@ export default async function PennsylvaniaMoveIntelligencePage() {
   return (
     <>
       <PennsylvaniaMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="pennsylvania" stateName="Pennsylvania" />
       <StateCountyLinks stateSlug="pennsylvania" stateName="Pennsylvania" />
     </>
   );

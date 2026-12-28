@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { NorthCarolinaMoveIntelligence } from '@/components/intelligence/NorthCarolinaMoveIntelligence';
 import { getNorthCarolinaMoveIntelligence } from '@/lib/north-carolina-intelligence/load';
@@ -20,6 +21,7 @@ export default async function NorthCarolinaMoveIntelligencePage() {
   return (
     <>
       <NorthCarolinaMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="north-carolina" stateName="North Carolina" />
       <StateCountyLinks stateSlug="north-carolina" stateName="North Carolina" />
     </>
   );

@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { OregonMoveIntelligence } from '@/components/intelligence/OregonMoveIntelligence';
 import { getOregonMoveIntelligence } from '@/lib/oregon-intelligence/load';
@@ -20,6 +21,7 @@ export default async function OregonMoveIntelligencePage() {
   return (
     <>
       <OregonMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="oregon" stateName="Oregon" />
       <StateCountyLinks stateSlug="oregon" stateName="Oregon" />
     </>
   );

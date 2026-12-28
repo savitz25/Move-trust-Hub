@@ -11,6 +11,7 @@ import { LocalMoversSchema } from '@/components/local-movers/local-movers-schema
 import { StateHubTier1Links } from '@/components/local-movers/state-hub-tier1-links';
 import { StateResourceHub } from '@/components/local-movers/state-hub/state-resource-hub';
 import { StateCountyMap } from '@/components/map/StateCountyMap';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildCountyLabel } from '@/lib/local-movers/schema-helpers';
 import { getLocalState, localStates } from '@/lib/local-movers/states';
@@ -336,6 +337,7 @@ export default async function LocalMoversStatePage({ params }: Props) {
             <LocalMoversCta countyName={state.name} stateSlug={state.slug} />
           </>
         )}
+        <StateMoverLinks stateSlug={state.slug} stateName={state.name} />
       </div>
     </>
   );

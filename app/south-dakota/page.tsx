@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { SITE_URL } from '@/lib/seo/site-metadata';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 
 const SOURCES = {
   statutes: 'https://sdlegislature.gov/Statutes/49',
@@ -59,5 +60,6 @@ export default function SouthDakotaMoveEvidencePage() {
     </section>
 
     <p className="mt-8 rounded-xl bg-slate-50 p-5 text-sm text-slate-700">This page reports source availability and regulatory structure. It does not rank movers, combine state and federal records, assign a Trust Score, or make a claim about any company's current authority or insurance.</p>
+    <StateMoverLinks stateSlug="south-dakota" stateName="South Dakota" />
   </main>;
 }

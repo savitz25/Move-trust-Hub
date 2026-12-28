@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { LocalMoversBreadcrumbs } from '@/components/local-movers/local-movers-breadcrumbs';
 import { INDIANA_MOVE_SNAPSHOT as s } from '@/lib/indiana-intelligence/snapshot';
@@ -57,6 +58,7 @@ export default function IndianaMovePage() {
         <li>Indianapolis, Fort Wayne, Evansville and South Bend are search context only. This page publishes no city or county research routes.</li>
       </ul>
     </section>
+  <StateMoverLinks stateSlug="indiana" stateName="Indiana" />
   <StateCountyLinks stateSlug="indiana" stateName="Indiana" />
     </main>;
 }

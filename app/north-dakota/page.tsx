@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { SITE_URL } from '@/lib/seo/site-metadata';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 
 const NDDOT_FORM = 'https://www.dot.nd.gov/forms/sfn10539.pdf';
 const NDDOT_FORMS = 'https://www.dot.nd.gov/dot/view/forms.aspx';
@@ -52,5 +53,6 @@ export default function NorthDakotaMoveEvidencePage() {
       </ul>
       <p className="mt-3 text-sm text-slate-600">Source pages checked October 14, 2026. No permit roster rows, distinct permit holders, active-status totals, insurance observations, complaint rows, or order rows were acquired.</p>
     </section>
+    <StateMoverLinks stateSlug="north-dakota" stateName="North Dakota" />
   </main>;
 }

@@ -11,6 +11,8 @@ type DirectoryClientProps = {
   initialCompanies: Company[];
   /** Total matches for the SSR query; defaults to initialCompanies.length. */
   initialTotal?: number;
+  /** Set when the first page is the default browse. */
+  initialNextCursor?: number | null;
   pageSize?: number;
   sourcePage?: string;
   scope?: DirectorySearchScope;
@@ -36,6 +38,7 @@ type LoaderProps = DirectoryClientProps;
 export function DirectoryLoader({
   initialCompanies,
   initialTotal,
+  initialNextCursor,
   pageSize = DIRECTORY_PAGE_SIZE,
   sourcePage,
   scope,
@@ -51,6 +54,7 @@ export function DirectoryLoader({
         <DirectoryClient
           initialCompanies={initialCompanies}
           initialTotal={total}
+          initialNextCursor={initialNextCursor}
           pageSize={pageSize}
           sourcePage={sourcePage}
           scope={scope}

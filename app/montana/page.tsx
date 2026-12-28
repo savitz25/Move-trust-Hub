@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { SITE_URL } from '@/lib/seo/site-metadata';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 
 const PSC = 'https://psc.mt.gov/motorcarriers';
 const AUTHORITY_LIST = 'https://psc.mt.gov/_docs/3_5_26_INTRABOOK.pdf';
@@ -55,6 +56,7 @@ export default function MontanaMoveEvidencePage() {
           <li><Source href={ANNUAL_REPORT}>Motor-carrier annual-report form</Source> — blank form, not annual-report filing observations.</li>
         </ul>
       </section>
+      <StateMoverLinks stateSlug="montana" stateName="Montana" />
     </main>
   );
 }

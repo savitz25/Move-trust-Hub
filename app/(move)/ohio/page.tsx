@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { OhioMoveIntelligence } from '@/components/intelligence/OhioMoveIntelligence';
 import { getOhioMoveIntelligence } from '@/lib/ohio-intelligence/load';
@@ -20,6 +21,7 @@ export default async function OhioMoveIntelligencePage() {
   return (
     <>
       <OhioMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="ohio" stateName="Ohio" />
       <StateCountyLinks stateSlug="ohio" stateName="Ohio" />
     </>
   );

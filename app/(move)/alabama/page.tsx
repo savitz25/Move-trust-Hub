@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { LocalMoversBreadcrumbs } from '@/components/local-movers/local-movers-breadcrumbs';
 import { ALABAMA_MOVE_SNAPSHOT as s } from '@/lib/alabama-intelligence/snapshot';
@@ -58,6 +59,7 @@ export default function AlabamaMovePage() {
         <li>Birmingham, Montgomery, Huntsville and Mobile are search context only. This page publishes no city or county research routes.</li>
       </ul>
     </section>
+  <StateMoverLinks stateSlug="alabama" stateName="Alabama" />
   <StateCountyLinks stateSlug="alabama" stateName="Alabama" />
     </main>;
 }

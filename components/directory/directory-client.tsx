@@ -8,7 +8,12 @@ import {
   SortOption,
   ServiceType,
 } from '@/types';
-import { buildDirectoryApiQuery } from '@/lib/directory/build-directory-api-query';
+import {
+  buildDirectoryApiQuery,
+  directoryFiltersFromSearchParams,
+} from '@/lib/directory/build-directory-api-query';
+import { isDefaultBrowse } from '@/components/directory/directory-browse';
+import { loadDirectoryBrowsePage } from '@/components/directory/load-directory-browse-page';
 import { normalizeCoverageFilter } from '@/lib/directory/coverage-filter';
 import { DIRECTORY_PAGE_SIZE } from '@/lib/directory/page-size';
 import type { DirectorySearchScope } from '@/lib/directory/search-scope';
@@ -163,6 +168,8 @@ interface Props {
   initialCompanies: Company[];
   /** Total matches for the SSR query (filtered when URL params present). */
   initialTotal?: number;
+  /** Set when the first page is the default browse. Null means there is no next page. */
+  initialNextCursor?: number | null;
   pageSize?: number;
   sourcePage?: string;
   scope?: DirectorySearchScope;
@@ -179,6 +186,7 @@ type DirectoryPageResponse = {
 export function DirectoryClient({
   initialCompanies,
   initialTotal = initialCompanies.length,
+  initialNextCursor,
   pageSize = DIRECTORY_PAGE_SIZE,
   sourcePage = '/companies',
   scope: _scope,
@@ -224,7 +232,12 @@ export function DirectoryClient({
     normalizeCompaniesForDisplay(initialCompanies)
   );
   const [totalMatches, setTotalMatches] = useState(initialTotal);
-  const [hasMore, setHasMore] = useState(initialCompanies.length < initialTotal);
+  const [hasMore, setHasMore] = useState(
+    initialNextCursor === undefined ? initialCompanies.length < initialTotal : initialNextCursor !== null
+  );
+  /** Default browse has no exact total: it lists only movers the shortlist rule accepts. */
+  const [browsing, setBrowsing] = useState(initialNextCursor !== undefined);
+  const browseCursor = useRef(initialNextCursor ?? 0);
   const [loadingMore, setLoadingMore] = useState(false);
   const [loadingFilter, setLoadingFilter] = useState(false);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -251,6 +264,28 @@ export function DirectoryClient({
       setLoadError(null);
 
       try {
+        const browse = isDefaultBrowse(
+          directoryFiltersFromSearchParams(Object.fromEntries(new URLSearchParams(qs)))
+        );
+        if (browse) {
+          const page = await loadDirectoryBrowsePage({
+            cursor: append ? browseCursor.current : 0,
+            sort: filters.sort,
+          });
+          if (seq !== fetchSeq.current) return;
+          const next = normalizeCompaniesForDisplay(page.companies);
+          setCompanies((prev) => {
+            if (!append) return next;
+            const shown = new Set(prev.map((company) => company.slug));
+            return [...prev, ...next.filter((company) => !shown.has(company.slug))];
+          });
+          browseCursor.current = page.nextCursor ?? 0;
+          setTotalMatches(next.length);
+          setHasMore(page.nextCursor !== null);
+          setBrowsing(true);
+          return;
+        }
+
         const res = await fetch(`/api/directory/companies?${qs}`, {
           headers: { Accept: 'application/json' },
         });
@@ -262,6 +297,7 @@ export function DirectoryClient({
         setCompanies((prev) => (append ? [...prev, ...next] : next));
         setTotalMatches(data.total ?? 0);
         setHasMore(Boolean(data.hasMore));
+        setBrowsing(false);
       } catch {
         if (seq !== fetchSeq.current) return;
         setLoadError('Could not load more companies. Please try again.');
@@ -659,6 +695,12 @@ export function DirectoryClient({
                 ? `No interstate name match — see local movers in ${placeMatch.placeLabel}`
                 : 'No companies match your criteria'}
             </span>
+          ) : browsing ? (
+            <span>
+              Showing{' '}
+              <span className="font-medium text-foreground tabular-nums">{companies.length}</span>{' '}
+              movers with active carrier authority on file. Search to find any other company.
+            </span>
           ) : (
             <>
               Showing{' '}
@@ -897,14 +939,16 @@ export function DirectoryClient({
                 </>
               )}
             </Button>
-            <button
-              type="button"
-              className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline disabled:opacity-50"
-              disabled={loadingMore || loadingFilter}
-              onClick={showAll}
-            >
-              Show all remaining ({Math.max(totalMatches - companies.length, 0)})
-            </button>
+            {browsing ? null : (
+              <button
+                type="button"
+                className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline disabled:opacity-50"
+                disabled={loadingMore || loadingFilter}
+                onClick={showAll}
+              >
+                Show all remaining ({Math.max(totalMatches - companies.length, 0)})
+              </button>
+            )}
           </div>
         ) : null}
 

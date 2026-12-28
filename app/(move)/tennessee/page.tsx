@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { TennesseeMoveIntelligence } from '@/components/intelligence/TennesseeMoveIntelligence';
 import { getTennesseeMoveIntelligence } from '@/lib/tennessee-intelligence/load';
@@ -20,6 +21,7 @@ export default async function TennesseeMoveIntelligencePage() {
   return (
     <>
       <TennesseeMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="tennessee" stateName="Tennessee" />
       <StateCountyLinks stateSlug="tennessee" stateName="Tennessee" />
     </>
   );

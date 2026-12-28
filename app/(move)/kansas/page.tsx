@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from "next";
 import { LocalMoversBreadcrumbs } from "@/components/local-movers/local-movers-breadcrumbs";
 import { KANSAS_MOVE_SNAPSHOT as s } from "@/lib/kansas-intelligence/snapshot";
@@ -253,6 +254,7 @@ export default function KansasMovePage() {
           </li>
         </ul>
       </section>
+    <StateMoverLinks stateSlug="kansas" stateName="Kansas" />
     <StateCountyLinks stateSlug="kansas" stateName="Kansas" />
     </main>
   );
