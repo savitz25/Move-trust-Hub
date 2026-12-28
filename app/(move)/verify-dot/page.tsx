@@ -1,10 +1,12 @@
 import Link from 'next/link';
 import { Badge } from '@/components/ui/badge';
 import { NetworkBelongingLine } from '@/components/network/network-belonging-line';
+import { SuggestCompanyCta } from '@/components/suggestions/suggest-company-cta';
 import { DotVerifier } from '@/components/verify-dot/dot-verifier';
 import { FaqSection } from '@/components/seo/faq-section';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
+import { hasAnySearchParam } from '@/lib/seo/search-params';
 import {
   VERIFY_DOT_CANONICAL,
   VERIFY_DOT_DESCRIPTION,
@@ -13,11 +15,16 @@ import {
   verifyDotHowToSteps,
 } from '@/lib/verify-dot/seo';
 
-export const metadata = buildResourceMetadata(
-  '/verify-dot',
-  VERIFY_DOT_TITLE,
-  VERIFY_DOT_DESCRIPTION
-);
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const params = await searchParams;
+  const base = buildResourceMetadata('/verify-dot', VERIFY_DOT_TITLE, VERIFY_DOT_DESCRIPTION);
+  if (!hasAnySearchParam(params)) return base;
+  return { ...base, robots: { index: false, follow: true } };
+}
 
 const verifyDotSchemaGraph = {
   '@context': 'https://schema.org',
@@ -107,10 +114,14 @@ export default function VerifyDotPage() {
           </p>
           <p className="text-sm text-muted-foreground not-prose">
             This tool focuses on <strong className="text-foreground">interstate</strong> carriers
-            (USDOT required). Local / in-state movers that never cross state lines can be added via{' '}
-            <Link href="/suggest" className="text-primary underline underline-offset-2">
-              Add Company
-            </Link>
+            (USDOT required). Local / in-state movers that never cross state lines can be added with{' '}
+            <SuggestCompanyCta
+              sourcePage="/verify-dot"
+              label="Add Company"
+              variant="link"
+              size="sm"
+              className="h-auto px-1 align-baseline font-normal"
+            />
             .
           </p>
         </section>

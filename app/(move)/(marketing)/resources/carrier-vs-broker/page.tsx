@@ -18,6 +18,7 @@ import { CarrierCheckForm } from '@/components/resources/carrier-check-form';
 import { GuideFooter } from '@/components/resources/guide-footer';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
+import { hasAnySearchParam } from '@/lib/seo/search-params';
 
 const TITLE = 'Carrier vs Broker vs Carrier-Broker: Key Differences for Interstate Moves';
 const DESCRIPTION =
@@ -248,11 +249,16 @@ const colorMap = {
   },
 };
 
-export const metadata = buildResourceMetadata(
-  '/resources/carrier-vs-broker',
-  TITLE,
-  DESCRIPTION
-);
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const params = searchParams ? await searchParams : {};
+  const base = buildResourceMetadata('/resources/carrier-vs-broker', TITLE, DESCRIPTION);
+  if (!hasAnySearchParam(params)) return base;
+  return { ...base, robots: { index: false, follow: true } };
+}
 
 export default async function CarrierVsBrokerPage({
   searchParams,

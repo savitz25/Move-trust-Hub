@@ -1,8 +1,4 @@
-import { organizationSchema } from '@/lib/seo/schemas';
-import {
-  buildEditorPersonSchema,
-  getPrimaryEditorForContent,
-} from '@/lib/trust/editorial-team';
+import { moveOrganizationRef } from '@/lib/seo/schemas';
 import type { CityHubContent } from '@/lib/destinations/types';
 import type { Market } from '@/lib/destinations/types';
 import type { MarketMoverEntry } from '@/lib/destinations/get-movers-for-market';
@@ -92,12 +88,7 @@ export function buildCityHubSchemaGraph(
     },
   ];
 
-  const editor = getPrimaryEditorForContent('city-hub');
-  const editorSchema = buildEditorPersonSchema(editor);
-
   const graph: Record<string, unknown>[] = [
-    organizationSchema,
-    editorSchema,
     {
       '@type': 'BreadcrumbList',
       '@id': `${canonical}#breadcrumbs`,
@@ -111,7 +102,7 @@ export function buildCityHubSchemaGraph(
       url: canonical,
       inLanguage: 'en-US',
       dateModified: CITY_HUBS_CONTENT_UPDATED.toISOString().split('T')[0],
-      author: { '@id': editorSchema['@id'] as string },
+      author: moveOrganizationRef,
       about: { '@id': `${canonical}#place` },
       mainEntity: { '@id': `${canonical}#faq` },
     },
@@ -138,7 +129,7 @@ export function buildCityHubSchemaGraph(
       '@id': `${canonical}#directory-service`,
       name: `Interstate Moving Research for ${destinationLabel}`,
       serviceType: 'Interstate moving mover research',
-      provider: { '@id': `${organizationSchema['@id']}` },
+      provider: moveOrganizationRef,
       areaServed: { '@id': `${canonical}#place` },
       offers: {
         '@type': 'Offer',
