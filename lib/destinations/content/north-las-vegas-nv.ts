@@ -7,7 +7,7 @@ export const northLasVegasNvContent: CityHubContent = {
     title:
       'Moving to North Las Vegas, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to North Las Vegas in Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. First-time buyer value, Aliante, Centennial Hills spillover, master-planned growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to North Las Vegas in Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. First-time buyer value, Aliante, Centennial Hills spillover, master-planned growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to north las vegas nv',
       'north las vegas movers',
@@ -182,7 +182,7 @@ export const northLasVegasNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const northLasVegasNvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to North Las Vegas?',
       answer:
-        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Aliante or Centennial Hills accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Aliante or Centennial Hills accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does North Las Vegas compare to Henderson or Summerlin for moving costs?',

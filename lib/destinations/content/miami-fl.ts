@@ -7,7 +7,7 @@ export const miamiFlContent: CityHubContent = {
     title:
       'Moving to Miami, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Miami? Compare FMCSA-verified movers serving Miami-Dade County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Brickell, Miami Beach, and Coral Gables neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Miami? Compare movers’ FMCSA records for Miami-Dade County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Brickell, Miami Beach, and Coral Gables neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to miami fl',
       'miami movers',
@@ -173,7 +173,7 @@ export const miamiFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

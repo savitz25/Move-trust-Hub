@@ -7,7 +7,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     title:
       'Moving to Tucson & Marana, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Tucson, Marana, or greater Pima County? Compare FMCSA-verified movers, estimate costs with our free calculator (ZIP 85701 prefill), and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Tucson, Marana, or greater Pima County? Compare movers’ FMCSA records, estimate costs with our free calculator (ZIP 85701 prefill), and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tucson az',
       'tucson marana movers',
@@ -28,7 +28,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     'Tucson and Marana continue to attract California, Illinois, Washington, and Texas households drawn to southern Arizona\'s relaxed pace, Santa Catalina mountain backdrops, a cooler climate than Phoenix, lower cost of living, and the University of Arizona\'s university-town energy — with fast-growing Marana adding northwest-suburb options along the I-10 corridor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Pima County. Use our free calculator below (prefilled for ZIP 85701), then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Tucson and Marana remain one of the highest-intent inbound moving markets in southern Arizona for 2026. Whether you are relocating from Los Angeles, Chicago, Seattle, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Tucson, Marana, Oro Valley, Catalina Foothills, and surrounding Pima County communities. Interstate shipments into southern Arizona often involve summer heat loading restrictions, monsoon-season delivery contingency windows, foothills driveway access, and northwest-corridor new-build shuttle requirements — all of which affect your final price if they are not disclosed upfront. For statewide context and Phoenix metro comparisons, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -117,7 +117,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
       heading: 'County-level mover coverage across the Tucson metro and Marana corridor',
       paragraphs: [
         'Pima County covers Tucson, Marana, Oro Valley, and southern suburbs from desert floor to Catalina Foothills elevations. Marana\'s northwest I-10 corridor adds fast-growing master-planned options for families seeking newer construction below Phoenix price tags.',
-        'Our county directories list vetted movers with FMCSA licensing, Google ratings, and cost guides. Compare Tucson against Phoenix, Scottsdale, and Gilbert guides at /moving-to/arizona — Tucson wins on mountain scenery and lower costs; Phoenix wins on job density. Interstate shipments crossing state lines require FMCSA-licensed carriers; verify licensing before deposit.',
+        'Our county directories list checked movers with FMCSA licensing, Google ratings, and cost guides. Compare Tucson against Phoenix, Scottsdale, and Gilbert guides at /moving-to/arizona — Tucson wins on mountain scenery and lower costs; Phoenix wins on job density. Interstate shipments crossing state lines require FMCSA-licensed carriers; verify licensing before deposit.',
       ],
     },
   ],
@@ -153,12 +153,12 @@ export const tucsonMaranaAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Pima County local movers',
-      description: 'Tucson, Marana, and southern Arizona vetted companies with ratings and county cost data.',
+      description: 'Tucson, Marana, and southern Arizona checked companies with ratings and county cost data.',
       href: '/local-movers/arizona/pima',
     },
     {
@@ -180,7 +180,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,400 comparing three FMCSA-verified carriers on the same inventory. The Marana shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,400 comparing three carriers’ FMCSA records on the same inventory. The Marana shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Jennifer & Mark T.',
       detail: 'Relocated from San Diego to Marana · June 2026',
     },
@@ -216,7 +216,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Tucson?',
       answer:
-        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, summer heat accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, summer heat accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Tucson compare to Phoenix for movers and lifestyle?',

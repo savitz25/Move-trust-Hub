@@ -7,7 +7,7 @@ export const elPasoTxContent: CityHubContent = {
     title:
       'Moving to El Paso, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to El Paso? Compare FMCSA-verified movers serving El Paso County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to El Paso? Compare movers’ FMCSA records for El Paso County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to el paso tx',
       'el paso movers',
@@ -25,7 +25,7 @@ export const elPasoTxContent: CityHubContent = {
       '2026 interstate moving costs to El Paso TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'El Paso — West Texas\'s border metro and the civilian hub for Fort Bliss — combines military PCS volume, desert affordability relative to California and Arizona coastal markets, and a distinct tri-state lifestyle anchored by Franklin Mountains views and cross-border commerce. California, Arizona, New Mexico, and Colorado consistently rank among the largest origin states for military families, veterans, and households seeking lower housing costs without leaving the Southwest. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted El Paso County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'El Paso — West Texas\'s border metro and the civilian hub for Fort Bliss — combines military PCS volume, desert affordability relative to California and Arizona coastal markets, and a distinct tri-state lifestyle anchored by Franklin Mountains views and cross-border commerce. California, Arizona, New Mexico, and Colorado consistently rank among the largest origin states for military families, veterans, and households seeking lower housing costs without leaving the Southwest. Our independent directory lets you compare FMCSA-licensed interstate movers and checked El Paso County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are executing a PCS order to Fort Bliss with household goods in transit, relocating from Southern California for border-metro affordability, or moving a family from Albuquerque into a West Side subdivision with room to grow, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. El Paso moves involve West Texas logistics that generic state guides overlook: summer heat affecting loading schedules, I-10 corridor distance from California origins, Fort Bliss PCS season delivery windows, and mountain-desert driveway access on hillside homes — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const elPasoTxContent: CityHubContent = {
     },
     {
       title: 'Browse El Paso County local movers',
-      description: '10+ vetted companies with Fort Bliss PCS, desert, and suburban move experience.',
+      description: '10+ checked companies with Fort Bliss PCS, desert, and suburban move experience.',
       href: '/local-movers/texas/el-paso',
     },
     {
@@ -172,7 +172,7 @@ export const elPasoTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

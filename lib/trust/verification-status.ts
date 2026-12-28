@@ -15,7 +15,7 @@ export type FmcsaVerificationStatus = 'verified' | 'warning' | 'critical' | 'unk
 export type BbbVerificationStatus = 'verified' | 'unverified';
 
 export type CompanyVerificationSnapshot = {
-  /** Verifiable USDOT/MC with active operating authority from DOT/FMCSA data */
+  /** Displayable USDOT/MC with active operating authority from DOT/FMCSA data */
   directoryVerified: boolean;
   /** FMCSA badge to render — null when carrier should not show FMCSA badge */
   fmcsa: FmcsaVerificationStatus | null;
@@ -50,7 +50,7 @@ export type DotLicenseFields = Pick<
   'usdotNumber' | 'mcNumber' | 'authorityActive' | 'outOfService' | 'usdotStatus'
 >;
 
-/** Active interstate authority from DOT/FMCSA sync — basis for Directory Verified. */
+/** Active interstate authority from DOT/FMCSA sync — basis for the factual directory badge. */
 export function hasActiveDotLicense(company: DotLicenseFields): boolean {
   if (!hasDisplayableDotRecord(company)) return false;
   if (company.outOfService) return false;
@@ -67,7 +67,7 @@ export function hasActiveDotLicense(company: DotLicenseFields): boolean {
  * FMCSA badge status for public directory UI.
  * - Active DOT carriers → verified (never "unverified" when listed)
  * - Safety issues → warning; authority issues → critical
- * - Incomplete refresh data → null (badge hidden; Directory Verified still covers DOT/MC)
+ * - Incomplete refresh data → null (badge hidden; the directory badge still covers DOT/MC)
  *
  * Public listings must never show "FMCSA Unverified" — that contradicts site-wide
  * "DOT/MC verification on every interstate carrier" claims.
@@ -142,7 +142,7 @@ export function getCompanyVerificationStatus(
   const directoryVerified = hasActiveDotLicense(company);
   let fmcsa = deriveFmcsaVerificationStatus(company);
 
-  // Never pair Directory Verified with a missing/unknown FMCSA state — show verified.
+  // Never pair the directory badge with a missing/unknown FMCSA state.
   if (directoryVerified && (fmcsa === null || fmcsa === 'unknown')) {
     fmcsa = 'verified';
   }

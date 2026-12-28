@@ -7,7 +7,7 @@ export const johnstownPaContent: CityHubContent = {
     title:
       'Moving to Johnstown, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Johnstown in Cambria County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Extremely affordable housing, riverfront living, resilient community spirit. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Johnstown in Cambria County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Extremely affordable housing, riverfront living, resilient community spirit. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to johnstown pa',
       'johnstown pa movers',
@@ -172,7 +172,7 @@ export const johnstownPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const johnstownPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Johnstown?',
       answer:
-        'From Pittsburgh, Ohio, New York, Florida, Pennsylvania, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or rural accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Pittsburgh, Ohio, New York, Florida, Pennsylvania, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or rural accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Johnstown compare to Pittsburgh for moving costs?',

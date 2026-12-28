@@ -3,9 +3,9 @@ import { ArticleSchema } from '@/components/resources/article-schema';
 import { GuideFooter } from '@/components/resources/guide-footer';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 
-const TITLE = 'Understanding FMCSA Safety Ratings & Complaint Data';
+const TITLE = 'Understanding FMCSA Safety Ratings & Complaint Counts';
 const DESCRIPTION =
-  'Learn exactly what USDOT numbers, safety ratings, and complaint ratios mean when choosing an interstate mover. Includes how to look up data yourself and what to watch for.';
+  'Learn what USDOT numbers, safety ratings, and FMCSA complaint counts mean when researching an interstate mover, including how to look up each record yourself.';
 
 export const metadata = buildResourceMetadata('/resources/fmcsa', TITLE, DESCRIPTION);
 
@@ -13,14 +13,14 @@ export default function FmcsaPage() {
   return (
     <>
     <ArticleSchema
-      title="Understanding FMCSA Safety Ratings & Complaint Data"
-      description="What USDOT numbers, safety ratings, and complaint ratios mean when choosing an interstate mover."
+      title="Understanding FMCSA Safety Ratings & Complaint Counts"
+      description="What USDOT numbers, safety ratings, and FMCSA complaint counts mean when researching an interstate mover."
       path="/resources/fmcsa"
     />
     <div className="container mx-auto px-4 py-10 max-w-3xl prose prose-neutral">
       <Link href="/resources" className="text-sm hover:underline">← Back to all resources</Link>
 
-      <h1>Understanding FMCSA Safety Ratings &amp; Complaint Data</h1>
+      <h1>Understanding FMCSA Safety Ratings &amp; Complaint Counts</h1>
       
       <p className="text-lg text-muted-foreground">
         Before you trust any interstate moving company with your belongings, you need to understand the official government data that actually matters. The Federal Motor Carrier Safety Administration (FMCSA) tracks every licensed mover. Here’s exactly what those numbers mean and how to use them.
@@ -81,7 +81,7 @@ export default function FmcsaPage() {
         On our <Link href="/companies">Mover Directory</Link>, we display the current safety rating for every company so you don’t have to look it up manually.
       </p>
 
-      <h2>How to Read Complaint Data</h2>
+      <h2>How to Read Complaint Counts</h2>
       <p>
         Raw complaint numbers can be misleading. A company with 200 shipments and 10 complaints is very different from a company with 5,000 shipments and 10 complaints.
       </p>
@@ -99,7 +99,7 @@ export default function FmcsaPage() {
 
       <h2>How We Use This Data at Move Trust Hub</h2>
       <p>
-        We show official FMCSA authority, safety rating, and complaint records next to attributed reviews, BBB status when a public listing is confirmed, and years on file. We do not calculate a Reputation Score or a safer-choice rank.
+        We show official FMCSA authority, safety rating, and complaint records next to attributed reviews, BBB status when a public listing is confirmed, and years on file. We do not calculate a Reputation Score or a safer-choice rank. You decide how to weigh the evidence.
       </p>
 
       <div className="not-prose bg-muted/50 border rounded-lg p-4 my-6 text-sm">
@@ -113,7 +113,7 @@ export default function FmcsaPage() {
       <ul>
         <li>Confirm the company has an active USDOT and MC number</li>
         <li>Check that the safety rating is Satisfactory (or at worst Conditional with explanation)</li>
-        <li>Review complaint ratio relative to shipment volume</li>
+        <li>Review the FMCSA complaint count when a real count exists</li>
         <li>Look at the nature of recent complaints</li>
         <li>Read the same records on the company profile, including the as-of date when we have one</li>
       </ul>

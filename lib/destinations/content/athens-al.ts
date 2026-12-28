@@ -7,7 +7,7 @@ export const athensAlContent: CityHubContent = {
     title:
       'Moving to Athens, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Athens, Alabama? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic charm, Huntsville spillover, affordable subdivisions. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Athens, Alabama? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic charm, Huntsville spillover, affordable subdivisions. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to athens al',
       'athens alabama movers',
@@ -35,22 +35,22 @@ export const athensAlContent: CityHubContent = {
   routeLinks: [
     {
       label: 'California → Athens',
-      href: '/from-california-to-athens',
+      href: '/moving-to/alabama/athens-al',
       miles: '≈2,100 miles',
     },
     {
       label: 'Texas → Athens',
-      href: '/from-texas-to-athens',
+      href: '/moving-to/alabama/athens-al',
       miles: '≈650 miles',
     },
     {
       label: 'Florida → Athens',
-      href: '/from-florida-to-athens',
+      href: '/moving-to/alabama/athens-al',
       miles: '≈550 miles',
     },
     {
       label: 'Georgia → Athens',
-      href: '/from-georgia-to-athens',
+      href: '/moving-to/alabama/athens-al',
       miles: '≈190 miles',
     },
   ],
@@ -161,7 +161,7 @@ export const athensAlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -183,7 +183,7 @@ export const athensAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We were priced out of Madison but still commuted to Cummings Research Park. Comparing four FMCSA-verified carriers on identical inventory saved us $1,600 on our California-to-Athens move — and the subdivision shuttle fee on US-72 was quoted upfront.',
+        'We were priced out of Madison but still commuted to Cummings Research Park. Comparing four carriers’ FMCSA records on identical inventory saved us $1,600 on our California-to-Athens move — and the subdivision shuttle fee on US-72 was quoted upfront.',
       name: 'Rachel & David M.',
       detail: 'Engineer relocation from California to Athens · June 2026',
     },
@@ -219,7 +219,7 @@ export const athensAlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Athens?',
       answer:
-        'From California, Texas, Florida, and Georgia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Texas, Florida, and Georgia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Athens compare to Madison for moving costs?',

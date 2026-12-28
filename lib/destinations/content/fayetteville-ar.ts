@@ -7,7 +7,7 @@ export const fayettevilleArContent: CityHubContent = {
     title:
       'Moving to Fayetteville, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fayetteville or Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. U of A college town, Dickson Street, historic square. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fayetteville or Washington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. U of A college town, Dickson Street, historic square. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fayetteville ar',
       'fayetteville arkansas movers',
@@ -28,7 +28,7 @@ export const fayettevilleArContent: CityHubContent = {
     'Fayetteville brings University of Arkansas energy, Dickson Street\'s live-music and restaurant scene, a progressive college-town culture, and a walkable historic square — all within one of Northwest Arkansas\'s fastest-growing metros. Texas, California, Tennessee, and Missouri households relocate here for research-university jobs, arts and outdoor lifestyle, and affordability that undercuts Nashville and Austin while staying minutes from Bentonville\'s corporate corridor on I-49. Our independent directory lets you compare FMCSA-licensed interstate movers serving Washington County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fayetteville ranks among the highest-intent inbound moving destinations in Washington County and the broader NWA corridor for 2026. Whether you are joining University of Arkansas faculty or staff, relocating from Dallas or Nashville for quality of life, or moving a family into a Johnson or east Fayetteville subdivision, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Fayetteville, the historic square, Dickson Street corridor, Johnson, and surrounding Washington County communities. Interstate shipments into Fayetteville often involve college-town lease turnover peaks in late summer, historic-district narrow access, and shared NWA carrier lanes with Bentonville and Rogers — factors that affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -154,7 +154,7 @@ export const fayettevilleArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const fayettevilleArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,400 comparing four FMCSA-verified carriers on the same inventory for our faculty relocation. The historic-square-area long carry was quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
+        'We saved $1,400 comparing four carriers’ FMCSA records on the same inventory for our faculty relocation. The historic-square-area long carry was quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
       name: 'Dr. Elena & Tom R.',
       detail: 'University relocation from Tennessee to Fayetteville · August 2026',
     },
@@ -212,7 +212,7 @@ export const fayettevilleArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fayetteville?',
       answer:
-        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

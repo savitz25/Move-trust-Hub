@@ -7,7 +7,7 @@ export const seattleWaContent: CityHubContent = {
     title:
       'Moving to Seattle, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Seattle? Compare FMCSA-verified movers serving King County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Capitol Hill, Ballard, South Lake Union & Puget Sound guides. Independent directory.',
+      'Planning a move to Seattle? Compare movers’ FMCSA records for King County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Capitol Hill, Ballard, South Lake Union & Puget Sound guides. Independent directory.',
     keywords: [
       'moving to seattle wa',
       'seattle movers',
@@ -162,12 +162,12 @@ export const seattleWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse King County local movers',
-      description: 'Seattle and King County vetted companies with hillside and urban move experience.',
+      description: 'Seattle and King County checked companies with hillside and urban move experience.',
       href: '/local-movers/washington/king',
     },
     {
@@ -196,7 +196,7 @@ export const seattleWaContent: CityHubContent = {
     },
     {
       quote:
-        'We compared four FMCSA-verified carriers on identical cubic feet. Our winner had Satisfactory safety ratings and Puget Sound final-mile experience — the Ballard narrow-street shuttle was handled without a rescheduling fee.',
+        'We compared four carriers’ FMCSA records on identical cubic feet. Our winner had Satisfactory safety ratings and Puget Sound final-mile experience — the Ballard narrow-street shuttle was handled without a rescheduling fee.',
       name: 'Kenji & Maria H.',
       detail: 'Relocated from Illinois to Ballard Seattle · May 2026',
     },
@@ -220,7 +220,7 @@ export const seattleWaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Seattle?',
       answer:
-        'From California, Texas, Illinois, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside accessorials, season, and origin distance. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Texas, Illinois, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside accessorials, season, and origin distance. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect Seattle condo moves?',

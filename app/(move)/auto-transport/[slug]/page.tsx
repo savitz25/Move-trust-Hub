@@ -3,7 +3,7 @@ import { getAutoTransportBySlugAsync } from '@/lib/data-server';
 import { directoryVerifiedLabel } from '@/lib/trust/company-display-policy';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import { CompanyVerificationBadges } from '@/components/trust/company-verification-badges';
-import { VerificationBadgeLegend } from '@/components/trust/verification-badge-legend';
+import { BadgeLegendLink } from '@/components/company/company-facts-answer';
 import { FmcsaDotCompliance } from '@/components/trust/fmcsa-dot-compliance';
 import { LicenseMetadataDescription } from '@/components/trust/license-display';
 import { ReviewTransparencyNote } from '@/components/trust/review-transparency-note';
@@ -99,7 +99,7 @@ export default async function AutoTransportProfilePage({ params }: Props) {
           {tenureLine ? (
             <div className="text-muted-foreground">{tenureLine}</div>
           ) : null}
-          <VerificationBadgeLegend className="mt-4" />
+          <BadgeLegendLink className="mt-4" />
         </div>
         <div className="flex flex-wrap items-center gap-3">
           <a href={company.website} target="_blank" rel="noopener" className="flex items-center gap-1 text-sm text-primary hover:underline">

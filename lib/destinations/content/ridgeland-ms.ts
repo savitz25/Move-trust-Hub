@@ -7,7 +7,7 @@ export const ridgelandMsContent: CityHubContent = {
     title:
       'Moving to Ridgeland, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ridgeland in Madison County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale reservoir suburb with luxury developments and premier shopping. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ridgeland in Madison County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Upscale reservoir suburb with luxury developments and premier shopping. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ridgeland ms',
       'ridgeland ms movers',
@@ -178,7 +178,7 @@ export const ridgelandMsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const ridgelandMsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Ridgeland?',
       answer:
-        'From Louisiana, Alabama, Tennessee, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, gated or luxury accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Louisiana, Alabama, Tennessee, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, gated or luxury accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Ridgeland compare to Madison for moving costs?',

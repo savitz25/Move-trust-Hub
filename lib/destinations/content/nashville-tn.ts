@@ -7,7 +7,7 @@ export const nashvilleTnContent: CityHubContent = {
     title:
       'Moving to Nashville, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Nashville? Compare FMCSA-verified movers serving Davidson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. East Nashville, The Gulch, and Green Hills neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Nashville? Compare movers’ FMCSA records for Davidson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. East Nashville, The Gulch, and Green Hills neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to nashville tn',
       'nashville movers',
@@ -25,7 +25,7 @@ export const nashvilleTnContent: CityHubContent = {
       '2026 interstate moving costs to Nashville TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Nashville — Music City and one of the Southeast\'s hottest inbound metros in 2026 — combines a booming job market in tech, healthcare, and finance with live-music culture, no state income tax, and neighborhoods from downtown The Gulch towers to East Nashville bungalows and Green Hills estates. California, Illinois, New York, and Florida consistently rank among the largest origin states for corporate transferees, remote workers, and young families priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Davidson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Nashville — Music City and one of the Southeast\'s hottest inbound metros in 2026 — combines a booming job market in tech, healthcare, and finance with live-music culture, no state income tax, and neighborhoods from downtown The Gulch towers to East Nashville bungalows and Green Hills estates. California, Illinois, New York, and Florida consistently rank among the largest origin states for corporate transferees, remote workers, and young families priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Davidson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into Nashville\'s tech-and-finance corridor, relocating from Los Angeles or Chicago for lower taxes and stronger purchasing power, or moving a young family from New York into a Williamson County spillover suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Nashville moves involve Middle Tennessee logistics that generic state guides overlook: I-40 and I-65 merge congestion, downtown high-rise COI requirements, historic-district shuttle trucks in Germantown and East Nashville, and corporate relocation season (May–August) that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -157,7 +157,7 @@ export const nashvilleTnContent: CityHubContent = {
     },
     {
       title: 'Browse Davidson County local movers',
-      description: '10+ vetted companies with downtown, historic-district, and suburban move experience.',
+      description: '10+ checked companies with downtown, historic-district, and suburban move experience.',
       href: '/local-movers/tennessee/davidson',
     },
     {
@@ -192,7 +192,7 @@ export const nashvilleTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

@@ -7,7 +7,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     title:
       'Moving to Arlington & Alexandria, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Arlington or Alexandria in Northern Virginia? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban D.C. suburbs, top schools, Metro transit, Amazon HQ2, federal contractors. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Arlington or Alexandria in Northern Virginia? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Urban D.C. suburbs, top schools, Metro transit, Amazon HQ2, federal contractors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to arlington va',
       'moving to alexandria va',
@@ -31,7 +31,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     'Arlington and Alexandria anchor Northern Virginia\'s urban D.C. suburbs — a Pentagon-corridor employment belt where top-ranked public schools, Metro-accessible neighborhoods, federal contractor and intelligence-community jobs, and Amazon HQ2 spillover in Crystal City and National Landing draw households from New York, California, Texas, and the Midwest at salaries that still stretch further than downtown D.C. housing math. Rosslyn high-rises, Clarendon walkability, Ballston transit villages, and Old Town Alexandria\'s waterfront charm make ZIP 22201 one of the nation\'s highest-intent inbound relocation markets for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers serving Arlington County and the City of Alexandria. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Arlington and Alexandria continue to attract federal contractors, defense professionals, tech workers, young families, and corporate transferees relocating from New York, California, Texas, and the Midwest into Northern Virginia\'s most walkable, Metro-connected urban corridors. Whether you are accepting a Pentagon-adjacent contractor role in Crystal City, joining Amazon HQ2\'s National Landing ecosystem, moving into a Rosslyn high-rise with Potomac views, or settling an Old Town Alexandria rowhouse within walking distance of King Street, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why NoVA households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why NoVA households use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Arlington (ZIP 22201), Rosslyn, Clarendon, Ballston, Crystal City, Pentagon City, Shirlington, and Alexandria\'s Old Town, Del Ray, and West End corridors — with Fairfax County spillover context for households still comparing Dulles corridor suburbs. Interstate deliveries into the Arlington–Alexandria urban core often involve high-rise COI filings, freight elevator reservations, Metro-adjacent parking limits, historic-district shuttle trucks, and federal fiscal-year relocation season (May–September) that compresses carrier schedules — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -169,7 +169,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     },
     {
       title: 'Browse Arlington County local movers',
-      description: '10+ vetted companies with high-rise, Metro-adjacent, and Pentagon-corridor experience.',
+      description: '10+ checked companies with high-rise, Metro-adjacent, and Pentagon-corridor experience.',
       href: '/local-movers/virginia/arlington',
     },
     {
@@ -189,7 +189,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -242,7 +242,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Arlington or Alexandria?',
       answer:
-        'From New York, California, Texas, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,600 to $13,500 for full-service interstate transport in 2026 under NoVA premium pricing. Final price depends on exact volume, packing services, high-rise or historic accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, California, Texas, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,600 to $13,500 for full-service interstate transport in 2026 under NoVA premium pricing. Final price depends on exact volume, packing services, high-rise or historic accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Arlington compare to Leesburg and Fairfax County for moving costs?',

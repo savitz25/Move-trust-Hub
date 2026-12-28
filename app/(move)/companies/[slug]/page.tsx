@@ -13,17 +13,14 @@ import { AttributedReviewsPanel } from '@/components/reviews/attributed-reviews-
 import { CompanyProfileStats } from '@/components/company/company-profile-stats';
 import { ExternalReputationHeader } from '@/components/company/external-reputation-header';
 import { CompanyProfileIdentity } from '@/components/company/company-profile-identity';
-import {
-  ResearchNextSteps,
-  profileResearchLinks,
-} from '@/components/research/research-next-steps';
 import { shopperBrandFor } from '@/lib/companies/shopper-brand';
 import { getCompanyAttributableReviewCount } from '@/lib/trust/review-display-policy';
 import { countAttributedReviewsForCompany } from '@/lib/trust/attributed-review-count';
 import { LegacyCompanyUserReviews } from '@/components/reviews/legacy-company-user-reviews';
-import { CoverageAreaCard } from '@/components/map/coverage-area-card';
 import { CompanyLocalCountyLinks } from '@/components/company/company-local-county-links';
-import { InternalLinkHub } from '@/components/seo/internal-link-hub';
+import { CompanyProfilePlaceLinks } from '@/components/company/profile-place-links';
+import { BadgeLegendLink } from '@/components/company/company-facts-answer';
+import { buildProfileFactsModel } from '@/components/company/profile-facts-copy';
 import { getCompanyAssignmentStateSlugs } from '@/lib/map/company-assignment-state-slugs';
 import { CompanyProfileBack } from '@/components/directory/company-profile-back-link';
 import {
@@ -40,7 +37,6 @@ import {
 import { bbbProfileMatchesCompany } from '@/lib/fmcsa/bbb-entity-match';
 import { normalizeBbbPublicDisplay } from '@/lib/verification/bbb-public-display';
 
-import { directoryVerifiedLabel } from '@/lib/trust/company-display-policy';
 import { getCompanyVerificationStatus } from '@/lib/trust/verification-status';
 import { CompanyContactCard } from '@/components/company/company-contact-card';
 import { FmcsaDotCompliance } from '@/components/trust/fmcsa-dot-compliance';
@@ -52,13 +48,9 @@ import { GoogleReviewsSection } from '@/components/verification/google-reviews-s
 import { PublicScrapeBadges } from '@/components/verification/public-scrape-badges';
 import { AdminRefreshVerificationShell } from '@/components/verification/admin-refresh-verification-shell';
 
-import { VerificationBadgeLegend } from '@/components/trust/verification-badge-legend';
-import { ProfileDataFreshness } from '@/components/trust/profile-data-freshness';
 import { CompanyResearchHero } from '@/components/company/company-research-hero';
 import { profileSeoDescription, profileSeoTitle } from '@/lib/company/research-profile';
 import { countExactPublicDisplayName } from '@/lib/search/query';
-import { SeeHowWeVetLink } from '@/components/trust/see-how-we-vet-link';
-import { regulatoryCopyForProvider } from '@/lib/provider/copy';
 import { isAnonymousCompanyNotFound } from '@/lib/provider/anonymous-company-route';
 import { FloridaFdacsEvidenceBlock } from '@/components/company/florida-fdacs-evidence-block';
 import { NjPmwEvidenceBlock } from '@/components/company/nj-pmw-evidence-block';
@@ -78,14 +70,11 @@ import {
   shouldRenderFloridaStateWaveChrome,
 } from '@/lib/state-hhg/fl/wave-1';
 import {
-  isVanLineNetworkCompany,
-  loadCapabilityEvidenceState,
-} from '@/lib/provider/capability-evidence';
-import {
   formatCompanyTenureLine,
   isValidFoundedYear,
 } from '@/lib/directory/normalize-company';
 import { BeforeYouReachOut } from '@/components/research/before-you-reach-out';
+import { MOVE_CALL_QUESTIONS } from '@/lib/research/soft-next-steps';
 import { ProfileCustomerLayer } from '@/components/customer-integration/profile-customer-layer';
 import { ProfileViewed } from '@/components/analytics/posthog-beacons';
 import { claimCtaEnabledFor, moveClaimProfile } from '@/lib/customer-integration/eligibility';
@@ -96,10 +85,7 @@ import {
   resolveGooglePlacesForCompany,
 } from '@/lib/verification/display-enrichment';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
-import {
-  coverageCopyForRegulatoryEvidence,
-  resolveRegulatoryEvidenceFromCompany,
-} from '@/lib/fmcsa/regulatory-evidence';
+
 
 
 /** Keep aligned with directory ISR + CDN s-maxage (tag revalidation on publish). */
@@ -231,7 +217,6 @@ export default async function CompanyProfilePage({ params }: Props) {
   const authority = authorityFieldsForDisplay(displayCompany);
   const roleCompany = companyForRoleDisplay(displayCompany);
   const verification = getCompanyVerificationStatus(displayCompany);
-  const verifiedLabel = directoryVerifiedLabel(displayCompany);
   // Single source of truth: Places from googleData / verification_sources; BBB only when confirmed.
   const googlePlaces =
     resolveGooglePlacesForCompany(displayCompany) ?? displayCompany.googleData ?? null;
@@ -254,9 +239,8 @@ export default async function CompanyProfilePage({ params }: Props) {
       : null;
 
   const trustSignals = [
-    company.fmcsaSafetyRating === 'Satisfactory' && verifiedLabel && 'FMCSA Satisfactory',
+    company.fmcsaSafetyRating === 'Satisfactory' && 'FMCSA Satisfactory',
     bbbTrustSignal,
-    verifiedLabel,
   ].filter(Boolean);
 
   const tenureLine = formatCompanyTenureLine({
@@ -264,26 +248,16 @@ export default async function CompanyProfilePage({ params }: Props) {
     foundedYear: company.foundedYear,
     yearsInBusiness: company.yearsInBusiness,
   });
-  const evidenceState = await loadCapabilityEvidenceState(company.id);
-  const displayCompanyForTrust = {
-    ...company,
-    capabilityEvidenceState: evidenceState,
-  };
-  const profileEvidence = resolveRegulatoryEvidenceFromCompany(displayCompany);
-  const regulatoryCopy =
-    profileEvidence.interstateHhgAuthority === 'inactive'
-      ? {
-          headline: profileEvidence.roleHeadline ?? 'USDOT registration inactive',
-          badgeLabel: 'USDOT registration inactive',
-          detail:
-            profileEvidence.roleDetail ??
-            'Matched FMCSA census evidence shows this USDOT is inactive or not allowed to operate.',
-        }
-      : regulatoryCopyForProvider(roleCompany, {
-          evidenceState,
-          networkKind: isVanLineNetworkCompany(company.id) ? 'van_line' : undefined,
-          historicalAuthority: company.id === 'graebel',
-        });
+  const { profileHouseholdGoodsEvidence, profileIndexDecision } = await import(
+    '@/lib/seo/profile-index-policy'
+  );
+  const indexDecision = profileIndexDecision(company);
+  const householdGoodsEvidence = profileHouseholdGoodsEvidence(roleCompany);
+  const facts = buildProfileFactsModel({
+    company: roleCompany,
+    householdGoodsEvidence,
+    group: indexDecision.group,
+  });
   const waveChrome = shouldRenderFloridaStateWaveChrome({
     id: company.id,
     publicationState: company.publicationState,
@@ -311,7 +285,9 @@ export default async function CompanyProfilePage({ params }: Props) {
         fdacsNumber: waveMember?.fdacsIm ?? '',
         usdot: company.usdotNumber ?? null,
       }).graph
-    : buildCompanyDirectorySchemaGraph(roleCompany);
+    : buildCompanyDirectorySchemaGraph(roleCompany, {
+        description: facts.schemaDescription,
+      });
 
   // Fail-closed: only PUBLISHED county credentials for anonymously public companies.
   // Not included in JSON-LD / OG (HOLD_FROM_STRUCTURED_DATA_V1).
@@ -340,9 +316,9 @@ export default async function CompanyProfilePage({ params }: Props) {
       <CompanyResearchHero
         company={company}
         duplicateNameCount={await countExactPublicDisplayName(company.name)}
+        facts={facts}
       />
 
-      {/* Vertical detail under shell */}
       <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
         <div>
           {company.publicScrapeData ? (
@@ -353,31 +329,9 @@ export default async function CompanyProfilePage({ params }: Props) {
           {tenureLine ? (
             <div className="text-sm text-muted-foreground">{tenureLine}</div>
           ) : null}
-          <div className="mt-3 space-y-2">
-            <p className="text-xs text-muted-foreground max-w-xl leading-relaxed">
-              <strong className="text-foreground">
-                {waveChromeCopy?.headline ?? authority.roleHeadline ?? regulatoryCopy.headline}
-              </strong>{' '}
-              — {waveChromeCopy?.detail ?? authority.roleDetail ?? regulatoryCopy.detail}
-              {authority.citeSnapshot && authority.snapshotAsOfLabel
-                ? ` This role follows the FMCSA SAFER snapshot as of ${authority.snapshotAsOfLabel}.`
-                : ''}
-            </p>
-            {verification.directoryVerified || verification.fmcsa || verification.bbb === 'verified' ? (
-              <SeeHowWeVetLink className="text-xs" label="How we check" />
-            ) : null}
-            <VerificationBadgeLegend className="mt-2" />
-          </div>
+          <BadgeLegendLink className="mt-3" />
         </div>
       </div>
-
-      <ProfileDataFreshness
-        fmcsaLastChecked={company.fmcsaLastChecked}
-        bbbLastChecked={company.bbbLastChecked}
-        lastUpdated={company.lastUpdated}
-        saferHref={authority.saferUrl}
-        className="mb-6"
-      />
 
       {waveMember && waveChromeCopy ? (
         <FloridaFdacsEvidenceBlock
@@ -413,6 +367,7 @@ export default async function CompanyProfilePage({ params }: Props) {
         <div className="lg:col-span-1">
           <CompanyContactCard
             company={company}
+            className="scroll-mt-24"
             sourceNote={
               waveChrome
                 ? 'Contact details below are shown as reported in Florida FDACS registration and are not independently confirmed by the company on this page.'
@@ -425,8 +380,21 @@ export default async function CompanyProfilePage({ params }: Props) {
         </div>
         <div className="lg:col-span-2 flex flex-col justify-center text-sm text-muted-foreground">
           <p className="leading-relaxed">
-            Reach this mover using the contact details on the left. Licensing and safety details are
-            in the section below — always confirm USDOT authority on FMCSA before you book.
+            Use the contact details on this page.{' '}
+            {authority.saferUrl ? (
+              <a
+                href={authority.saferUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary underline underline-offset-2"
+              >
+                Official FMCSA SAFER record
+              </a>
+            ) : (
+              <a href="#company-contact" className="text-primary underline underline-offset-2">
+                Company contact
+              </a>
+            )}
           </p>
         </div>
       </div>
@@ -482,6 +450,7 @@ export default async function CompanyProfilePage({ params }: Props) {
             </Card>
           ) : null}
 
+          <CompanyProfilePlaceLinks company={company} />
           <CompanyLocalCountyLinks
             companyName={company.name}
             coverageCounties={company.coverageCounties}
@@ -587,9 +556,10 @@ export default async function CompanyProfilePage({ params }: Props) {
             <CardHeader><CardTitle>Services &amp; Specialties</CardTitle></CardHeader>
             <CardContent>
               <p className="mb-4 text-xs leading-relaxed text-muted-foreground">
-                Service and specialty labels on this profile may be company-supplied directory
-                categories. They are not by themselves interstate authority, packing expertise, or a
-                regulatory claim.
+                Service labels may be company supplied.{' '}
+                <a href="/resources/how-to-choose" className="text-primary underline underline-offset-2">
+                  How to choose a mover
+                </a>
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm">
                 <div>
@@ -650,12 +620,6 @@ export default async function CompanyProfilePage({ params }: Props) {
             usdotNumber={company.usdotNumber}
             mcNumber={company.mcNumber}
           />
-
-          <ResearchNextSteps
-            title="Next research steps for this mover"
-            subtitle="Independent tools — no lead fees, no paid placements."
-            links={profileResearchLinks(company.slug)}
-          />
         </div>
 
         {/* Sidebar */}
@@ -669,42 +633,12 @@ export default async function CompanyProfilePage({ params }: Props) {
                   <span className="min-w-0 break-words text-right">{company.headquarters}</span>
                 </div>
               ) : null}
-              <p className="text-[11px] leading-relaxed text-muted-foreground">
-                Headquarters is not service territory.
-              </p>
               {isValidFoundedYear(company.foundedYear) ? (
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Founded</span>
                   <span>{company.foundedYear}</span>
                 </div>
               ) : null}
-              {company.fmcsaLastChecked ? (
-                <div className="pt-2 border-t text-xs text-muted-foreground">
-                  FMCSA record checked{' '}
-                  <time dateTime={company.fmcsaLastChecked}>
-                    {formatFmcsaCheckedDate(company.fmcsaLastChecked)}
-                  </time>
-                </div>
-              ) : company.lastUpdated ? (
-                <div className="pt-2 border-t text-xs text-muted-foreground">
-                  Profile record updated:{' '}
-                  <time dateTime={company.lastUpdated}>{company.lastUpdated}</time>
-                </div>
-              ) : null}
-            </CardContent>
-          </Card>
-
-          <CoverageAreaCard
-            companyName={company.name}
-            coverage={coverageCopyForRegulatoryEvidence(displayCompany.coverage, profileEvidence)}
-            headquarters={company.headquarters}
-            assignmentStateSlugs={assignmentStateSlugs}
-          />
-
-          <Card className="bg-muted/30">
-            <CardContent className="pt-5 text-xs leading-relaxed text-muted-foreground">
-              This profile is for informational purposes only. Move Trust Hub is not affiliated with {company.name}. 
-              Always obtain multiple in-home or virtual estimates and verify current licensing directly with FMCSA and your state authorities.
             </CardContent>
           </Card>
 
@@ -729,6 +663,7 @@ export default async function CompanyProfilePage({ params }: Props) {
 
       <div className="mt-10 max-w-3xl">
         <BeforeYouReachOut
+          questions={MOVE_CALL_QUESTIONS.slice(0, 3)}
           summaryLines={[
             company.name,
             company.usdotNumber ? `USDOT ${company.usdotNumber}` : undefined,
@@ -738,9 +673,12 @@ export default async function CompanyProfilePage({ params }: Props) {
           ].filter(Boolean) as string[]}
           mailtoSubject={`${company.name} — Move Trust Hub research notes`}
         />
+        <p className="mt-2 text-sm">
+          <a href="/resources/how-to-choose" className="text-primary underline underline-offset-2">
+            More questions to ask a mover
+          </a>
+        </p>
       </div>
-
-      <InternalLinkHub className="mt-12" />
     </div>
     </>
   );

@@ -7,7 +7,7 @@ export const hooverAlContent: CityHubContent = {
     title:
       'Moving to Hoover, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hoover or the Birmingham metro? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Riverchase Galleria, master-planned suburbs, top safety. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hoover or the Birmingham metro? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Riverchase Galleria, master-planned suburbs, top safety. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hoover al',
       'hoover alabama movers',
@@ -28,7 +28,7 @@ export const hooverAlContent: CityHubContent = {
     'Hoover anchors the Birmingham metro\'s most sought-after suburban corridor — a master-planned community with Riverchase Galleria retail and dining, nationally ranked safety, among Alabama\'s highest household incomes, and top-rated Hoover City Schools that draw Georgia, Florida, Texas, Tennessee, and California families seeking upscale living without downtown Birmingham constraints. Ross Bridge, Greystone, and Bluff Park neighborhoods combine HOA-managed amenities with hilly Jefferson and Shelby county lots where delivery logistics differ from flat inland subdivisions. Our independent directory lets you compare FMCSA-licensed interstate movers serving Hoover and the greater Birmingham metro. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Hoover and its Birmingham-metro suburbs rank among the most stable affluent inbound moving destinations in Central Alabama for 2026. Whether you are relocating on a UAB Health, Regions Bank, or Shipt corporate transfer from Atlanta, Dallas, Nashville, Tampa, or Southern California, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Hoover, Riverchase, Greystone, Ross Bridge, Bluff Park, and surrounding Jefferson and Shelby County communities, with corridor context for Vestavia Hills and Homewood deliveries on shared I-65 and I-459 lanes. Interstate shipments into Hoover often involve hillside driveway access, HOA move-in certificate requirements, summer humidity loading windows, and peak-season demand on I-20/I-59 cross-country lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -154,7 +154,7 @@ export const hooverAlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const hooverAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our UAB residency relocation from Atlanta required a tight July closing window. Comparing four FMCSA-verified carriers on identical inventory saved us $1,600 — and the Greystone HOA move-in fee and shuttle truck requirement were quoted upfront instead of surprising us on delivery day.',
+        'Our UAB residency relocation from Atlanta required a tight July closing window. Comparing four carriers’ FMCSA records on identical inventory saved us $1,600 — and the Greystone HOA move-in fee and shuttle truck requirement were quoted upfront instead of surprising us on delivery day.',
       name: 'Dr. Priya & James H.',
       detail: 'Medical relocation from Georgia to Hoover · July 2026',
     },
@@ -212,7 +212,7 @@ export const hooverAlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hoover?',
       answer:
-        'From Georgia, Florida, Texas, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Georgia, Florida, Texas, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Alabama?',

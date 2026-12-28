@@ -114,7 +114,7 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
           </h2>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
             USDOT, MC, Florida registration, and the legal business name stay distinct unless a
-            verified link exists. A company can hold more than one authority.
+            source link exists. A company can hold more than one authority.
           </p>
           <ul className="mt-6 space-y-3 text-sm leading-relaxed">
             <li>
@@ -130,15 +130,14 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
             <li>
               <strong className="font-medium">Florida IM registrations:</strong>{' '}
               <span className="tabular-nums">{formatIntelNumber(im?.value ?? null, payload.timedOut)}</span>{' '}
-              active rows. Verified company links:{' '}
+              active rows. Company source links:{' '}
               <span className="tabular-nums">{formatIntelNumber(links?.value ?? null, payload.timedOut)}</span>
               . A registration is not automatically a public profile.
             </li>
             <li>
               <strong className="font-medium">Florida moving-broker registrations:</strong>{' '}
               <span className="tabular-nums">{formatIntelNumber(mb?.value ?? null, payload.timedOut)}</span>{' '}
-              active rows. Broker chrome is not claimed as a consumer directory facet beyond these
-              registrations.
+              active rows.
             </li>
           </ul>
         </section>
@@ -311,13 +310,11 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
         </section>
       </div>
 
-      <p className="mt-12 text-xs text-muted-foreground">
-        Intelligence aggregation {payload.version}
-        {payload.generatedAt
-          ? ` · generated ${payload.generatedAt.slice(0, 16).replace('T', ' ')} UTC`
-          : ''}
-        . Regenerating the payload updates these figures without changing page copy.
-      </p>
+      {payload.generatedAt ? (
+        <p className="mt-12 text-xs text-muted-foreground">
+          Florida public-record data generated {payload.generatedAt.slice(0, 16).replace('T', ' ')} UTC.
+        </p>
+      ) : null}
     </main>
   );
 }

@@ -7,7 +7,7 @@ export const conwayArContent: CityHubContent = {
     title:
       'Moving to Conway, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Conway, the City of Colleges? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Conway, the City of Colleges? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to conway ar',
       'conway arkansas movers',
@@ -28,7 +28,7 @@ export const conwayArContent: CityHubContent = {
     'Conway — Arkansas\'s City of Colleges and one of the fastest-growing communities outside Northwest Arkansas — draws Texas, Missouri, Tennessee, and California households with tech employment, top-rated schools, low crime, and a community-oriented lifestyle anchored by UCA, Hendrix College, and Central Baptist College. Our independent directory lets you compare FMCSA-licensed interstate movers serving Conway, Greenbrier, Mayflower, and Faulkner County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Conway ranks among the highest-intent central Arkansas relocation destinations for 2026 — a rare combination of college-town culture, suburban family safety, and professional job growth without Northwest Arkansas housing premiums. Whether you are relocating from Dallas, Houston, Memphis, Kansas City, or coastal metros for tech transfers, healthcare hiring, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Conway, Greenbrier, Mayflower, and surrounding Faulkner County communities along the I-40 corridor between Little Rock and Northwest Arkansas. Interstate shipments into Conway frequently involve college-town lease turnover peaks in late summer, new-build subdivision shuttle requirements, Ozark foothill driveway access on expanding west-side developments, and fewer dedicated Arkansas carrier lanes than Texas or Florida routes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -153,12 +153,12 @@ export const conwayArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Faulkner County local movers',
-      description: 'Conway City of Colleges vetted movers with FMCSA data and ratings.',
+      description: 'Conway City of Colleges checked movers with FMCSA data and ratings.',
       href: '/local-movers/arkansas/faulkner',
     },
     {
@@ -175,7 +175,7 @@ export const conwayArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,400 comparing four FMCSA-verified carriers on the same inventory. The west Conway shuttle truck requirement for our new subdivision was quoted upfront instead of surprising us on delivery day.',
+        'We saved $1,400 comparing four carriers’ FMCSA records on the same inventory. The west Conway shuttle truck requirement for our new subdivision was quoted upfront instead of surprising us on delivery day.',
       name: 'Ashley & Marcus W.',
       detail: 'Relocated from Dallas to Conway · July 2026',
     },
@@ -211,7 +211,7 @@ export const conwayArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Conway?',
       answer:
-        'From Texas, Missouri, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Missouri, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

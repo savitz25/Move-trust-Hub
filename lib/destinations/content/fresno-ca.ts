@@ -7,7 +7,7 @@ export const fresnoCaContent: CityHubContent = {
     title:
       'Moving to Fresno, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fresno or the Central Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Agriculture hub, growing metro, affordable family living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fresno or the Central Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Agriculture hub, growing metro, affordable family living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fresno ca',
       'fresno movers',
@@ -29,7 +29,7 @@ export const fresnoCaContent: CityHubContent = {
     'Fresno anchors California\'s San Joaquin Valley — an agriculture powerhouse drawing Bay Area, Los Angeles, and out-of-state households seeking affordable family living, growing healthcare and logistics employment, and Central Valley lifestyle without coastal housing premiums. Clovis, North Fresno, and Fig Garden suburbs expand daily as spillover buyers trade San Francisco and San Jose price tags for four-bedroom yards and short drives to Sierra foothills recreation. Our independent directory lets you compare FMCSA-licensed interstate and intrastate movers serving Fresno County and the greater Central Valley corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fresno and its Clovis suburbs rank among the fastest-growing affordable California inbound destinations for 2026. Whether you are relocating intrastate from Oakland, San Jose, or Los Angeles on a remote-work or family budget shift, or moving interstate from Texas, Arizona, Washington, or Nevada, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Fresno, Clovis, Sanger, Selma, and surrounding Fresno County communities, with corridor context for Madera, Kings, and Tulare counties on shared Highway 99 and I-5 lanes. Shipments into the Central Valley often involve summer heat loading windows above 100°F, agricultural-property long carries, new-build subdivision shuttle requirements, and peak-season demand on I-5 and Highway 99 — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -161,7 +161,7 @@ export const fresnoCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -183,7 +183,7 @@ export const fresnoCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our San Jose-to-Clovis relocation needed a tight summer closing window. Comparing four FMCSA-verified carriers on identical inventory saved us $1,400 — and the early-morning heat scheduling was confirmed in writing instead of surprising us on a 105-degree loading day.',
+        'Our San Jose-to-Clovis relocation needed a tight summer closing window. Comparing four carriers’ FMCSA records on identical inventory saved us $1,400 — and the early-morning heat scheduling was confirmed in writing instead of surprising us on a 105-degree loading day.',
       name: 'Maria & James R.',
       detail: 'Intra-California move from San Jose to Clovis · July 2026',
     },
@@ -219,7 +219,7 @@ export const fresnoCaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fresno?',
       answer:
-        'From Bay Area and Los Angeles intrastate origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $4,800 to $7,500 for full-service transport in 2026. From Texas, Arizona, and out-of-state origins, expect $6,500 to $9,200. Final price depends on exact volume, packing services, heat scheduling, shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Bay Area and Los Angeles intrastate origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $4,800 to $7,500 for full-service transport in 2026. From Texas, Arizona, and out-of-state origins, expect $6,500 to $9,200. Final price depends on exact volume, packing services, heat scheduling, shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Central Valley heat affect moving logistics?',

@@ -7,7 +7,7 @@ export const brokenArrowOkContent: CityHubContent = {
     title:
       'Moving to Broken Arrow, OK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Broken Arrow or the greater Tulsa metro? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Broken Arrow or the greater Tulsa metro? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to broken arrow ok',
       'broken arrow movers',
@@ -28,7 +28,7 @@ export const brokenArrowOkContent: CityHubContent = {
     'Broken Arrow continues to attract Texas, California, Colorado, and Missouri households drawn to one of Oklahoma\'s safest suburban cities, the revitalized Rose District, strong manufacturing and aerospace hiring across the Tulsa metro, and family affordability that undercuts Dallas and Denver on both housing and moving costs. Our independent directory lets you compare FMCSA-licensed interstate movers serving Tulsa, Wagoner, and Creek counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Broken Arrow and the eastern Tulsa metro remain one of the highest-intent inbound moving markets in northeast Oklahoma for 2026. Whether you are relocating from Dallas–Fort Worth, Houston, Denver, Kansas City, or Southern California, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Broken Arrow, the Rose District, south Tulsa commute corridors, and surrounding Wagoner and Creek county communities. Interstate shipments into Broken Arrow often involve new-build subdivision access, summer heat loading windows, tornado-season contingency planning, and I-44 corridor scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -149,12 +149,12 @@ export const brokenArrowOkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Tulsa County local movers',
-      description: 'Broken Arrow and Tulsa metro vetted movers with FMCSA data.',
+      description: 'Broken Arrow and Tulsa metro checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/tulsa',
     },
     {
@@ -176,7 +176,7 @@ export const brokenArrowOkContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,800 comparing four FMCSA-verified carriers on the same inventory. The Rose District long-carry fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $1,800 comparing four carriers’ FMCSA records on the same inventory. The Rose District long-carry fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Rachel & Marcus T.',
       detail: 'Relocated from Dallas to Broken Arrow · June 2026',
     },
@@ -212,7 +212,7 @@ export const brokenArrowOkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Broken Arrow?',
       answer:
-        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Texas-origin moves often fall toward the lower end given shorter linehaul distances. Final price depends on exact volume, packing services, accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Texas-origin moves often fall toward the lower end given shorter linehaul distances. Final price depends on exact volume, packing services, accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Oklahoma?',

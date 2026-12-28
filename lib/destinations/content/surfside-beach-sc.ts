@@ -7,7 +7,7 @@ export const surfsideBeachScContent: CityHubContent = {
     title:
       'Moving to Surfside Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Surfside Beach? Compare FMCSA-verified movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Surfside Beach? Compare movers’ FMCSA records for Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to surfside beach sc',
       'surfside beach movers',
@@ -24,7 +24,7 @@ export const surfsideBeachScContent: CityHubContent = {
       '2026 interstate moving costs to Surfside Beach SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Surfside Beach — officially nicknamed the Family Beach — offers a quieter Grand Strand alternative with a beloved fishing pier, walkable residential streets, and a town council that prioritizes family-friendly coastal living between Myrtle Beach and Garden City. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers serving Surfside Pier, the oceanfront grid, and inland neighborhoods along US-17 Business. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Surfside Beach — officially nicknamed the Family Beach — offers a quieter Grand Strand alternative with a beloved fishing pier, walkable residential streets, and a town council that prioritizes family-friendly coastal living between Myrtle Beach and Garden City. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers serving Surfside Pier, the oceanfront grid, and inland neighborhoods along US-17 Business. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from a Northeast suburban home into a Surfside Beach ranch near the pier, moving a rental turnover inventory for a vacation property, or delivering a full household from the Midwest into a canal-adjacent neighborhood, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where compact beach-town streets, summer parking restrictions near Surfside Pier, and Myrtle Beach spillover traffic can affect delivery logistics if your carrier has not scoped the route in advance.',
@@ -130,7 +130,7 @@ export const surfsideBeachScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and Family Beach delivery experience.',
+      description: '10+ checked companies with ratings, services, and Family Beach delivery experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {
@@ -150,7 +150,7 @@ export const surfsideBeachScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,7 +218,7 @@ export const surfsideBeachScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Surfside Beach?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle and stair accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle and stair accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Why do Surfside Beach moves often require shuttle trucks?',

@@ -45,7 +45,7 @@ export function buildCompanyReviewItemReviewed(params: {
   website?: string | null;
 }): Record<string, unknown> {
   const name = params.companyName.replace(/\s+/g, ' ').trim();
-  const canonical = `${SITE_URL}/company/${params.slug}`;
+  const canonical = `${SITE_URL}/companies/${params.slug}`;
   const item: Record<string, unknown> = {
     // LocalBusiness first — Google Review allow-list; MovingCompany alone fails GSC.
     '@type': 'LocalBusiness',
@@ -151,7 +151,7 @@ export function buildAggregateRatingSchema(params: AggregateRatingSchemaParams) 
     phone,
     website,
   } = params;
-  const canonical = `${SITE_URL}/company/${slug}`;
+  const canonical = `${SITE_URL}/companies/${slug}`;
   const safeName = companyName.replace(/\s+/g, ' ').trim() || 'Moving company';
 
   const itemReviewedBase = buildCompanyReviewItemReviewed({

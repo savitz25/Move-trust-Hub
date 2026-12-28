@@ -7,7 +7,7 @@ export const bristolRiContent: CityHubContent = {
     title:
       'Moving to Bristol, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bristol in Bristol County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic patriotic waterfront town, Roger Williams University, charming harbor community. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bristol in Bristol County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic patriotic waterfront town, Roger Williams University, charming harbor community. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bristol ri',
       'bristol ri movers',
@@ -26,7 +26,7 @@ export const bristolRiContent: CityHubContent = {
       '2026 interstate moving costs to Bristol RI by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Bristol anchors Bristol County as Rhode Island\'s historic patriotic waterfront town — an East Bay community where America\'s oldest Fourth of July celebration, charming downtown harbor corridors, Roger Williams University campus energy, and Mount Hope Bay access draw households from New York, New Jersey, Massachusetts, and Florida in 2026. Buyers trading Westchester or Cape Cod premiums discover Bristol as a heritage-coastal play: Hope Street village walkability, waterfront dining along the harbor, Colt State Park trails, and housing that keeps Providence employment, East Bay sailing culture, and Newport spillover within a refined small-town routine. Our independent directory lets you compare FMCSA-verified interstate movers serving Bristol (ZIP 02809), downtown waterfront, and surrounding Bristol County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Bristol anchors Bristol County as Rhode Island\'s historic patriotic waterfront town — an East Bay community where America\'s oldest Fourth of July celebration, charming downtown harbor corridors, Roger Williams University campus energy, and Mount Hope Bay access draw households from New York, New Jersey, Massachusetts, and Florida in 2026. Buyers trading Westchester or Cape Cod premiums discover Bristol as a heritage-coastal play: Hope Street village walkability, waterfront dining along the harbor, Colt State Park trails, and housing that keeps Providence employment, East Bay sailing culture, and Newport spillover within a refined small-town routine. Our independent directory lets you compare interstate movers’ FMCSA records for Bristol (ZIP 02809), downtown waterfront, and surrounding Bristol County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Bristol has emerged as Bristol County\'s highest-intent historic-waterfront inbound market — a patriotic harbor destination where Roger Williams University hiring, downtown revitalization, and consistent spillover from New York, New Jersey, and Massachusetts metros converge for households seeking East Bay character without Newport resort extremes in 2026. Whether you are relocating from Westchester into a Hope Street village colonial, moving from North Jersey into a downtown waterfront condo, accepting a university faculty role near RWU campus, or downsizing from a Brooklyn apartment into a Mount Hope corridor cape with genuine harbor access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Bristol moves involve Bristol County logistics that generic Providence-metro guides overlook: narrow downtown harbor streets, Hope Street village parking constraints, Roger Williams University campus-area access, and summer closing clusters along Route 114 and the East Bay — all legitimate cost drivers that should appear in writing before you book.',
@@ -177,7 +177,7 @@ export const bristolRiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const bristolRiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bristol?',
       answer:
-        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, harbor or village accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, harbor or village accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bristol compare to Barrington for moving costs?',

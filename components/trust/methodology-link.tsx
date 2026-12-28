@@ -16,7 +16,7 @@ type MethodologyLinkProps = {
   returnContext?: MethodologyReturnContext;
 };
 
-/** Links a metric or badge to the canonical scoring methodology page. */
+/** Links a metric or badge to the canonical evidence methodology page. */
 export function MethodologyLink({
   children,
   anchor,

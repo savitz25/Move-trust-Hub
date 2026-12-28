@@ -7,7 +7,7 @@ export const corvallisOrContent: CityHubContent = {
     title:
       'Moving to Corvallis, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Corvallis or Benton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Corvallis or Benton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to corvallis or',
       'corvallis movers',
@@ -29,7 +29,7 @@ export const corvallisOrContent: CityHubContent = {
     'Corvallis continues to attract California, Washington, Colorado, and Texas households drawn to Oregon State University research culture, one of the nation\'s most educated metro populations, exceptional bikeability, low crime, and agribusiness and forestry employment across the central Willamette Valley. Our independent directory lets you compare FMCSA-licensed interstate movers serving Corvallis, Philomath, and Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Corvallis and Benton County rank among the most stable university-town inbound markets in Oregon for 2026. Whether you are relocating from California, Washington, Colorado, or Texas for OSU faculty roles, HP and semiconductor supply-chain employment, agribusiness research, or a safe bikeable community with strong schools, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Corvallis, Philomath, Adair Village, and surrounding Benton County communities. Interstate shipments into Corvallis often involve rainy-season loading windows, OSU-area lease turnover peaks, narrow historic-home staircases, and I-5 corridor routing through the central Willamette Valley — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -150,12 +150,12 @@ export const corvallisOrContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Benton County local movers',
-      description: 'Corvallis vetted movers with ratings, services, and county cost data.',
+      description: 'Corvallis checked movers with ratings, services, and county cost data.',
       href: '/local-movers/oregon/benton',
     },
     {
@@ -172,7 +172,7 @@ export const corvallisOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We compared three FMCSA-verified carriers and saved $2,400 on our Bay Area-to-Corvallis move. The OSU-area elevator reservation requirement was flagged before we signed.',
+        'We compared three carriers’ FMCSA records and saved $2,400 on our Bay Area-to-Corvallis move. The OSU-area elevator reservation requirement was flagged before we signed.',
       name: 'Dr. Anita & Mark W.',
       detail: 'Relocated from Oakland to Corvallis · July 2026',
     },
@@ -208,7 +208,7 @@ export const corvallisOrContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Corvallis?',
       answer:
-        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Corvallis compare to Eugene for movers?',

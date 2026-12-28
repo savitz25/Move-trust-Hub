@@ -314,7 +314,7 @@ export function buildCountyReviewBlock(
     reviews: selected,
     hasLocalSource: false,
     title: `External rating references for carriers that may serve ${countyLabel}`,
-    summary: `Company-level external rating references — not ${countyLabel}-specific verified reviews, and not structured as schema.org Review.`,
+    summary: `Company-level external rating references — not ${countyLabel}-specific attributed reviews, and not structured as schema.org Review.`,
   };
 }
 

@@ -7,7 +7,7 @@ export const arvadaCoContent: CityHubContent = {
     title:
       'Moving to Arvada, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Arvada in Jefferson and Adams counties? Compare FMCSA-verified movers serving Olde Town Square, G-Line RTD corridors, and foothills neighborhoods, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Arvada in Jefferson and Adams counties? Compare movers’ FMCSA records for Olde Town Square, G-Line RTD corridors, and foothills neighborhoods, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to arvada co',
       'arvada colorado movers',
@@ -174,7 +174,7 @@ export const arvadaCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

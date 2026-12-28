@@ -7,7 +7,7 @@ export const laCrosseWiContent: CityHubContent = {
     title:
       'Moving to La Crosse, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to La Crosse in La Crosse County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Mississippi jewel, UW-La Crosse, Grandad Bluff, bluff homes. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to La Crosse in La Crosse County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Mississippi jewel, UW-La Crosse, Grandad Bluff, bluff homes. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to la crosse wi',
       'la crosse wisconsin movers',
@@ -182,7 +182,7 @@ export const laCrosseWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const laCrosseWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to La Crosse?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Grandad Bluff or riverfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Grandad Bluff or riverfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does La Crosse compare to Rochester for moving costs?',

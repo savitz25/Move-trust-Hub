@@ -7,7 +7,7 @@ export const cheektowagaNyContent: CityHubContent = {
     title:
       'Moving to Cheektowaga, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cheektowaga in Erie County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Budget-friendly Buffalo suburb, low cost of living, family-friendly parks. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cheektowaga in Erie County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Budget-friendly Buffalo suburb, low cost of living, family-friendly parks. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cheektowaga ny',
       'cheektowaga ny movers',
@@ -162,7 +162,7 @@ export const cheektowagaNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,7 +215,7 @@ export const cheektowagaNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Cheektowaga?',
       answer:
-        'From New Jersey, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New Jersey, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Cheektowaga compare to Greece for moving costs?',

@@ -7,7 +7,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     title:
       'Moving to Hatfield & Spring City, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hatfield or Spring City in the Philadelphia orbit? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Philly-orbit suburban growth in Montgomery and Chester counties. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hatfield or Spring City in the Philadelphia orbit? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Philly-orbit suburban growth in Montgomery and Chester counties. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hatfield pa',
       'moving to spring city pa',
@@ -208,7 +208,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -261,7 +261,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hatfield?',
       answer:
-        'From Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or borough accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or borough accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hatfield compare to King of Prussia for moving costs?',

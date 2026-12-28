@@ -11,14 +11,14 @@ export function neutralizeRankingCopy(input: string): string {
   text = text.replace(/\bBest Movers\b/gi, 'Movers');
   text = text.replace(/\bTop Movers Serving\b/gi, 'Movers serving');
   text = text.replace(/\bTop Movers\b/gi, 'Movers');
-  text = text.replace(/\bvetted companies\b/gi, 'listed companies');
+  text = text.replace(/\bvetted companies\b/gi, 'checked companies');
   text = text.replace(
     /\bvetted local and regional movers\b/gi,
-    'listed local and regional movers'
+    'checked local and regional movers'
   );
-  text = text.replace(/\bvetted local\b/gi, 'listed local');
-  text = text.replace(/\bvetted movers\b/gi, 'listed movers');
-  text = text.replace(/\bvetted\b/gi, 'listed');
+  text = text.replace(/\bvetted local\b/gi, 'checked local');
+  text = text.replace(/\bvetted movers\b/gi, 'checked movers');
+  text = text.replace(/\bvetted\b/gi, 'checked');
   text = text.replace(/compare reputation scores/gi, 'compare licensing records');
   text = text.replace(
     /compare reputation, reviews, and/gi,

@@ -7,7 +7,7 @@ export const leawoodKsContent: CityHubContent = {
     title:
       'Moving to Leawood, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Leawood in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Premium Johnson County enclave, high-end estates, Town Center Plaza, Hallbrook and Mission Farms. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Leawood in Johnson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Premium Johnson County enclave, high-end estates, Town Center Plaza, Hallbrook and Mission Farms. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to leawood ks',
       'leawood ks movers',
@@ -172,7 +172,7 @@ export const leawoodKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const leawoodKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Leawood?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Hallbrook or Town Center Plaza accessorials, and season. Estate properties with above-average inventory may exceed these ranges — use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Hallbrook or Town Center Plaza accessorials, and season. Estate properties with above-average inventory may exceed these ranges — use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Leawood compare to Overland Park for moving costs?',

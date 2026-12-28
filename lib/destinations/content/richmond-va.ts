@@ -7,7 +7,7 @@ export const richmondVaContent: CityHubContent = {
     title:
       'Moving to Richmond, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Richmond, Virginia\'s state capital? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Revitalized downtown, arts and food scene, healthcare and finance employment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Richmond, Virginia\'s state capital? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Revitalized downtown, arts and food scene, healthcare and finance employment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to richmond va',
       'richmond va movers',
@@ -29,7 +29,7 @@ export const richmondVaContent: CityHubContent = {
     'Richmond — Virginia\'s state capital and a Central Virginia economic anchor — combines a revitalized downtown along the James River, nationally recognized arts and restaurant corridors from the Fan District to Scott\'s Addition, and diversified healthcare, finance, and state-government employment that draws households from New York, New Jersey, Florida, North Carolina, and closer Northern Virginia at housing costs below the D.C. orbit. VCU\'s urban campus, Fortune 500 regional headquarters, and I-95 and I-64 interchange logistics make ZIP 23219 one of the Mid-Atlantic\'s strongest inbound city markets for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers serving Richmond city and the greater metro footprint. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Richmond and the greater Central Virginia metro continue to attract young professionals, healthcare workers, state-government employees, remote workers, and families relocating from the Northeast, Florida, North Carolina, and Northern Virginia spillover corridors. Whether you are accepting a finance or healthcare role in the West End, moving into a Shockoe Bottom loft near the riverfront, or trading a D.C. commute for a Fan District rowhouse with walkable Carytown access, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Richmond households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Richmond households use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Richmond (ZIP 23219), the Fan and Museum Districts, Carytown, Scott\'s Addition, Shockoe Bottom, Church Hill, Short Pump, and the city\'s full urban and suburban footprint — with Henrico and Chesterfield county spillover and cross-links to Fredericksburg, other Virginia hubs, and North Carolina and South Carolina corridors for households still comparing Mid-Atlantic and Southeast relocation markets. Interstate deliveries into Richmond often involve historic-rowhouse shuttle trucks, downtown loft elevator reservations, and legislative-session turnover that compresses spring schedules — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -161,7 +161,7 @@ export const richmondVaContent: CityHubContent = {
     },
     {
       title: 'Browse Richmond local movers',
-      description: '10+ vetted companies with downtown, Fan District, and suburban move experience.',
+      description: '10+ checked companies with downtown, Fan District, and suburban move experience.',
       href: '/local-movers/virginia/richmond',
     },
     {
@@ -176,7 +176,7 @@ export const richmondVaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -229,7 +229,7 @@ export const richmondVaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Richmond?',
       answer:
-        'From New York, New Jersey, Florida, North Carolina, and Northern Virginia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, North Carolina, and Northern Virginia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Richmond compare to Charlotte for moving costs?',

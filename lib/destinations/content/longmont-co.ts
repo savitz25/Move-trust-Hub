@@ -7,7 +7,7 @@ export const longmontCoContent: CityHubContent = {
     title:
       'Moving to Longmont, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Longmont in Boulder and Weld counties? Compare FMCSA-verified movers serving the St Vrain corridor, NextLight fiber neighborhoods, and craft brewery districts, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Longmont in Boulder and Weld counties? Compare movers’ FMCSA records for the St Vrain corridor, NextLight fiber neighborhoods, and craft brewery districts, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to longmont co',
       'longmont colorado movers',
@@ -174,7 +174,7 @@ export const longmontCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

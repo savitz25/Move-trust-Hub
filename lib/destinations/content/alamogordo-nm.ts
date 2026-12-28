@@ -7,7 +7,7 @@ export const alamogordoNmContent: CityHubContent = {
     title:
       'Moving to Alamogordo, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Alamogordo in Otero County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Military families, White Sands National Park, desert scenery, Holloman AFB corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Alamogordo in Otero County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Military families, White Sands National Park, desert scenery, Holloman AFB corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to alamogordo nm',
       'alamogordo nm movers',
@@ -172,7 +172,7 @@ export const alamogordoNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const alamogordoNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Alamogordo?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, desert or military-housing accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, desert or military-housing accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Alamogordo compare to Las Cruces for moving costs?',

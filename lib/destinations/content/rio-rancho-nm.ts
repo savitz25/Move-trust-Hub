@@ -7,7 +7,7 @@ export const rioRanchoNmContent: CityHubContent = {
     title:
       'Moving to Rio Rancho, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Rio Rancho in Sandoval County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked city in New Mexico, Intel expansion, affordable master-planned communities. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Rio Rancho in Sandoval County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked city in New Mexico, Intel expansion, affordable master-planned communities. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to rio rancho nm',
       'rio rancho nm movers',
@@ -172,7 +172,7 @@ export const rioRanchoNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const rioRanchoNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Rio Rancho?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or acreage accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or acreage accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Rio Rancho compare to Albuquerque for moving costs?',

@@ -7,7 +7,7 @@ export const sammamishWaContent: CityHubContent = {
     title:
       'Moving to Sammamish, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sammamish in King County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Safe family King County living, Lake Sammamish, plateau neighborhoods, top schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sammamish in King County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Safe family King County living, Lake Sammamish, plateau neighborhoods, top schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sammamish wa',
       'sammamish washington movers',
@@ -182,7 +182,7 @@ export const sammamishWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const sammamishWaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Sammamish?',
       answer:
-        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Sahalee or Klahanie accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Sahalee or Klahanie accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Sammamish compare to Seattle for moving costs?',

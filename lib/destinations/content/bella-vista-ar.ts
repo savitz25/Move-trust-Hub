@@ -7,7 +7,7 @@ export const bellaVistaArContent: CityHubContent = {
     title:
       'Moving to Bella Vista, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bella Vista or Benton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Master-planned golf, lakes, trails, retiree and family appeal. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bella Vista or Benton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Master-planned golf, lakes, trails, retiree and family appeal. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bella vista ar',
       'bella vista arkansas movers',
@@ -28,7 +28,7 @@ export const bellaVistaArContent: CityHubContent = {
     'Bella Vista is Northwest Arkansas\'s master-planned recreation destination — seven championship golf courses, seven lakes, 50+ miles of hiking and biking trails, and a community designed for both active retirees and families who want Ozark beauty minutes from Bentonville corporate jobs. Texas, California, Tennessee, and Missouri households relocate here for lakefront living, low crime, and a lifestyle that blends outdoor recreation with I-49 access to the full NWA employment corridor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bella Vista, Bentonville, and surrounding Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Bella Vista remains one of the most distinctive inbound moving markets in Northwest Arkansas for 2026 — a purpose-built recreational community that attracts retirees, remote workers, and families seeking lake-and-trail living without sacrificing Benton County school access and corporate commute options. Whether you are relocating from Dallas, Houston, Nashville, Kansas City, or Southern California for lifestyle quality, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Bella Vista, the POA-managed golf-and-lake neighborhoods, Lake Windsor and Loch Lomond areas, and the Highway 71 and US-71B corridors connecting to Bentonville and Rogers. Interstate shipments into Bella Vista often involve POA gate access, lake-area narrow roads, golf-course community HOA rules, and summer peak-season demand on shared NWA carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -160,7 +160,7 @@ export const bellaVistaArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -182,7 +182,7 @@ export const bellaVistaArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,700 comparing four FMCSA-verified carriers on the same inventory for our Lake Windsor closing. The POA gate access and shuttle truck from Highway 71 were handled smoothly — our carrier had done Bella Vista lake deliveries before.',
+        'We saved $1,700 comparing four carriers’ FMCSA records on the same inventory for our Lake Windsor closing. The POA gate access and shuttle truck from Highway 71 were handled smoothly — our carrier had done Bella Vista lake deliveries before.',
       name: 'Robert & Susan T.',
       detail: 'Relocated from Texas to Bella Vista · June 2026',
     },
@@ -218,7 +218,7 @@ export const bellaVistaArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bella Vista?',
       answer:
-        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lake-area shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lake-area shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

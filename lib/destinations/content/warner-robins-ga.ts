@@ -7,7 +7,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     title:
       'Moving to Warner Robins, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Warner Robins in Houston County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Robins Air Force Base, defense/aerospace hub, affordability, PCS relocations. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Warner Robins in Houston County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Robins Air Force Base, defense/aerospace hub, affordability, PCS relocations. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to warner robins ga',
       'warner robins ga movers',
@@ -173,7 +173,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Warner Robins?',
       answer:
-        'From Florida, Texas, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, base-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Florida, Texas, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, base-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Warner Robins compare to Atlanta for moving costs?',

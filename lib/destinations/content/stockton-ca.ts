@@ -7,7 +7,7 @@ export const stocktonCaContent: CityHubContent = {
     title:
       'Moving to Stockton, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Stockton or San Joaquin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Port logistics, Delta waterways, Bay Area spillover affordability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Stockton or San Joaquin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Port logistics, Delta waterways, Bay Area spillover affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to stockton ca',
       'stockton movers',
@@ -29,7 +29,7 @@ export const stocktonCaContent: CityHubContent = {
     'Stockton sits at the crossroads of California\'s inland waterways and logistics economy — a San Joaquin County hub where Port of Stockton freight corridors, Delta boating lifestyle, and Bay Area spillover affordability converge for households priced out of Oakland, San Francisco, and San Jose. Manteca, Tracy, and Lodi suburbs capture commuters who want Central Valley housing costs with reasonable drives to Silicon Valley and East Bay employers. Our independent directory lets you compare FMCSA-licensed interstate and intrastate movers serving San Joaquin County and the greater Delta corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Stockton and its Manteca–Tracy suburbs rank among the highest-volume Bay Area spillover destinations in California for 2026. Whether you are relocating intrastate from Oakland, Fremont, or San Jose to escape coastal housing premiums, or moving interstate from Texas, Arizona, Nevada, or the Pacific Northwest, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Stockton, Lodi, Manteca, Tracy, and surrounding San Joaquin County communities, with corridor context for Sacramento and Stanislaus counties on shared I-5 and Highway 99 lanes. Shipments into the Stockton metro often involve Altamont Pass congestion from Bay Area origins, port-adjacent logistics scheduling, Delta waterfront property access, and summer Central Valley heat — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -161,7 +161,7 @@ export const stocktonCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -183,7 +183,7 @@ export const stocktonCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our Oakland-to-Tracy relocation needed a tight summer closing window. Comparing four FMCSA-verified carriers on identical inventory saved us $1,200 — and the Altamont Pass pickup timing was coordinated upfront instead of delaying our load behind commuter traffic.',
+        'Our Oakland-to-Tracy relocation needed a tight summer closing window. Comparing four carriers’ FMCSA records on identical inventory saved us $1,200 — and the Altamont Pass pickup timing was coordinated upfront instead of delaying our load behind commuter traffic.',
       name: 'Priya & Daniel L.',
       detail: 'Intra-California move from Oakland to Tracy · August 2026',
     },
@@ -219,7 +219,7 @@ export const stocktonCaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Stockton?',
       answer:
-        'From Bay Area intrastate origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $4,600 to $7,200 for full-service transport in 2026. From Texas, Arizona, and out-of-state origins, expect $6,200 to $8,800. Final price depends on exact volume, packing services, Altamont Pass scheduling, shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Bay Area intrastate origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $4,600 to $7,200 for full-service transport in 2026. From Texas, Arizona, and out-of-state origins, expect $6,200 to $8,800. Final price depends on exact volume, packing services, Altamont Pass scheduling, shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bay Area spillover affect Stockton moving demand?',

@@ -7,7 +7,7 @@ export const wahpetonNdContent: CityHubContent = {
     title:
       'Moving to Wahpeton, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wahpeton in Richland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable tech-ed capital, NDSCS, Red River Valley, Breckenridge MN twin city. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wahpeton in Richland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable tech-ed capital, NDSCS, Red River Valley, Breckenridge MN twin city. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wahpeton nd',
       'wahpeton north dakota movers',
@@ -187,7 +187,7 @@ export const wahpetonNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -230,7 +230,7 @@ export const wahpetonNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Wahpeton?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Chahinkapa Park or rural valley accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Chahinkapa Park or rural valley accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Wahpeton compare to Fargo for moving costs?',
