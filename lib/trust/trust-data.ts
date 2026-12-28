@@ -19,13 +19,12 @@ export type TrustBadgeItem = {
 export type DirectoryTrustStats = {
   verifiedMovers: number;
   attributableReviews: number;
-  averageRating: number;
   fmcsaLicensed: number;
 };
 
 /** Build trust badges from stats — never freeze counts at import time for live UI. */
-export function buildTrustBadges(stats: DirectoryTrustStats): TrustBadgeItem[] {
-  return [
+export function buildTrustBadges(stats: DirectoryTrustStats | null): TrustBadgeItem[] {
+  const badges: TrustBadgeItem[] = [
     {
       id: 'fmcsa',
       label: 'FMCSA DOT/MC Checked',
@@ -35,15 +34,9 @@ export function buildTrustBadges(stats: DirectoryTrustStats): TrustBadgeItem[] {
     },
     {
       id: 'licensed',
-      label: `${stats.verifiedMovers.toLocaleString()} Directory Movers`,
+      label: `${stats?.verifiedMovers.toLocaleString()} Directory Movers`,
       description: 'Interstate carriers with verifiable USDOT records in our curated directory',
       href: '/companies',
-    },
-    {
-      id: 'rating',
-      label: `${stats.averageRating}★ Directory Avg`,
-      description: 'Across FMCSA-licensed interstate listings we publish',
-      href: methodologyHref('reputationScore'),
     },
     {
       id: 'vetting',
@@ -58,6 +51,8 @@ export function buildTrustBadges(stats: DirectoryTrustStats): TrustBadgeItem[] {
       href: methodologyHref('reputationScore'),
     },
   ];
+  // Without live figures the counted badges are left out rather than filled with sample numbers.
+  return stats ? badges : badges.filter((badge) => badge.id !== 'licensed');
 }
 
 const verifiedDirectoryCompanies = getVerifiedDirectoryCompaniesSeed();

@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { LocalMoversBreadcrumbs } from '@/components/local-movers/local-movers-breadcrumbs';
 import { CONNECTICUT_MOVE_SNAPSHOT as s } from '@/lib/connecticut-intelligence/snapshot';
@@ -69,6 +70,7 @@ export default function ConnecticutMovePage() {
           </table>
         </div>
       </section>
+    <StateMoverLinks stateSlug="connecticut" stateName="Connecticut" />
     <StateCountyLinks stateSlug="connecticut" stateName="Connecticut" />
     </main>
   );

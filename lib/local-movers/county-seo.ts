@@ -1,6 +1,6 @@
 import { getDeepCountyFaqExtras } from '@/data/deep-county-research';
 import { sanitizeCountyResearchText } from '@/lib/local-movers/county-research-sanitizer';
-import { buildCountyPageTitle } from '@/lib/local-movers/county-display-copy';
+import { basedMoversPhrase, buildCountyPageTitle } from '@/lib/local-movers/county-display-copy';
 import { getCountyResearch } from '@/lib/local-movers/county-research';
 import { getCaliforniaCountyResearch } from '@/data/california-county-research';
 import { getFloridaCountyResearch } from '@/data/florida-county-research';
@@ -108,20 +108,23 @@ export function buildCountyTitle(county: LocalCounty, _stateName: string): strin
 export function buildCountyDescription(
   county: LocalCounty,
   stateName: string,
-  moverCount: number
+  moverCount: number,
+  basedMoverCount = 0
 ): string {
   const seat = county.seat ? ` near ${county.seat}` : '';
   const countyLabel = buildCountyLabel(county);
   const listingLine =
     moverCount > 0
       ? `Compare ${moverCount} FMCSA-licensed movers serving ${countyLabel}`
-      : `No movers are listed for ${countyLabel}`;
+      : basedMoverCount > 0
+        ? basedMoversPhrase(countyLabel, basedMoverCount)
+        : `No movers are listed for ${countyLabel}`;
   const marketSnippet = sanitizeCountyResearchText(buildCountyMarketNotes(county));
   const localContext = marketSnippet
     ? `${marketSnippet.split('.')[0]}. `
     : '';
 
-  return `${listingLine}, ${county.stateCode}${seat}. ${localContext}Independent directory — FMCSA licensing, industry-reported ratings, and moving tips for ${SEO_YEAR}.`;
+  return `${listingLine}, ${county.stateCode}${seat}. ${localContext}Independent directory — FMCSA licensing and moving tips for ${SEO_YEAR}.`;
 }
 
 export function buildStateTitle(stateName: string, countyCount: number): string {
@@ -366,7 +369,8 @@ export function stateIntrastateCredentialPhrase(stateSlug: string): string {
 export function buildCountyFaqItems(
   county: LocalCounty,
   stateName: string,
-  movers: LocalMover[]
+  movers: LocalMover[],
+  basedMoverCount = 0
 ): CountyFaqItem[] {
   const countyLabel = buildCountyLabel(county);
   const location = county.seat ?? countyLabel;
@@ -386,7 +390,7 @@ export function buildCountyFaqItems(
 
   const bestMoversAnswer =
     movers.length === 0
-      ? `No movers are listed for ${countyLabel}. This page does not name a best local mover. Search the mover directory, or confirm credentials on FMCSA.gov (and ${stateCredPhrase}).`
+      ? `${basedMoverCount > 0 ? `This page lists ${basedMoversPhrase(countyLabel, basedMoverCount)}, A to Z` : `No movers are listed for ${countyLabel}`}. This page does not name a best local mover. Search the mover directory, or confirm credentials on FMCSA.gov (and ${stateCredPhrase}).`
       : localNames.length > 0
         ? `Move Trust Hub does not rank a best local mover in ${countyLabel}, and there is no TrustHub score. Local-headquarters listings include ${localNameList}. That list is name order, not a quality ranking. Compare FMCSA authority, complaint records, and attributed reviews, then confirm credentials on FMCSA.gov (and ${stateCredPhrase}).`
         : `${LOCALITY_POLICY.emptyLocalCopy} We do not name a best local mover. Compare the carriers on this page by licensing and complaint records — then confirm credentials on FMCSA.gov (and ${stateCredPhrase}).`;

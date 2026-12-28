@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import {
   Shield,
-  Award,
   Users,
   BarChart3,
   Clock,
@@ -9,7 +8,6 @@ import {
   ArrowRight,
   Target,
   Zap,
-  TrendingUp,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -35,8 +33,6 @@ const FACTOR_ICONS: Record<(typeof REPUTATION_SCORE_FACTORS)[number]['id'], Luci
   reviews: BarChart3,
   fmcsa: Shield,
   longevity: Clock,
-  bbb: Award,
-  trend: TrendingUp,
 };
 
 export default function AboutPage() {

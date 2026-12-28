@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { LocalMoversBreadcrumbs } from '@/components/local-movers/local-movers-breadcrumbs';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
@@ -45,6 +46,7 @@ export default function IowaMovePage() {
         <li>No city or county research was added in this sprint.</li>
       </ul>
     </section>
+  <StateMoverLinks stateSlug="iowa" stateName="Iowa" />
   <StateCountyLinks stateSlug="iowa" stateName="Iowa" />
     </main>;
 }

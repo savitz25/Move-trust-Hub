@@ -7,6 +7,7 @@ import 'server-only';
 import { unstable_cache } from 'next/cache';
 import { createClient } from '@supabase/supabase-js';
 import { getServiceRoleSupabaseTarget } from '@/lib/supabase/config';
+import { loadProfileFacts } from '@/lib/local-movers/approved-county-movers';
 import { companyToLocalMover } from '@/lib/local-movers/company-to-local-mover';
 import { isPublishableCountyCompany } from '@/lib/local-movers/county-publication';
 import type { LocalMover } from '@/lib/local-movers/types';
@@ -93,8 +94,12 @@ async function fetchCanaryMoversForCounty(
     throw new Error(`canary_county_error:${stateSlug}/${countySlug}:${error.message}`);
   }
 
-  const rows = (data ?? []) as RpcRow[];
-  return rows.filter((row) => isPublishableCountyCompany(row.publication_state)).map((row) =>
+  const rows = ((data ?? []) as RpcRow[]).filter((row) =>
+    isPublishableCountyCompany(row.publication_state)
+  );
+  // The RPC does not return the SAFER HHG audit. A failed lookup throws, like a failed RPC.
+  const facts = await loadProfileFacts(rows.map((row) => row.slug));
+  return rows.filter((row) => facts.get(row.slug)?.auditAllowsListing !== false).map((row) =>
     companyToLocalMover({
       slug: row.slug,
       name: row.name,
@@ -105,9 +110,6 @@ async function fetchCanaryMoversForCounty(
       usdot_number: null,
       mc_number: null,
       fmcsa_safety_rating: 'Not Rated',
-      bbb_rating: null,
-      overall_rating: 0,
-      review_count: 0,
       services: ['Local Mover'],
       specialties: [],
       service_scope: 'intrastate',
@@ -123,6 +125,6 @@ async function fetchCanaryMoversForCounty(
 export const getCanaryMoversForCounty = unstable_cache(
   async (stateSlug: string, countySlug: string) =>
     fetchCanaryMoversForCounty(stateSlug, countySlug),
-  ['local-canary-county-movers-v2'],
+  ['local-canary-county-movers-v4-audited'],
   { revalidate: 300, tags: ['local-hhg-canary'] }
 );

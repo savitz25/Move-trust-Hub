@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { WashingtonMoveIntelligence } from '@/components/intelligence/WashingtonMoveIntelligence';
 import { getWashingtonMoveIntelligenceSnapshot } from '@/lib/washington-intelligence/load';
@@ -20,6 +21,7 @@ export default async function WashingtonMoveIntelligencePage() {
   return (
     <>
       <WashingtonMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="washington" stateName="Washington" />
       <StateCountyLinks stateSlug="washington" stateName="Washington" />
     </>
   );

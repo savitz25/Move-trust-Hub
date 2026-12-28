@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { LocalMoversBreadcrumbs } from '@/components/local-movers/local-movers-breadcrumbs';
 import { SOUTH_CAROLINA_MOVE_SNAPSHOT as s } from '@/lib/south-carolina-intelligence/snapshot';
@@ -63,6 +64,7 @@ export default function SouthCarolinaMovePage() {
         <li>Charleston, Columbia, and Greenville are search context only. This page publishes no city or county research routes.</li>
       </ul>
     </section>
+  <StateMoverLinks stateSlug="south-carolina" stateName="South Carolina" />
   <StateCountyLinks stateSlug="south-carolina" stateName="South Carolina" />
     </main>;
 }

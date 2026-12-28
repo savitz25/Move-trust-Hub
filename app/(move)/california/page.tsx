@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { CaliforniaMoveIntelligence } from '@/components/intelligence/CaliforniaMoveIntelligence';
 import { getCaliforniaMoveIntelligenceSnapshot } from '@/lib/california-intelligence/load';
@@ -20,6 +21,7 @@ export default async function CaliforniaMoveIntelligencePage() {
   return (
     <>
       <CaliforniaMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="california" stateName="California" />
       <StateCountyLinks stateSlug="california" stateName="California" />
     </>
   );

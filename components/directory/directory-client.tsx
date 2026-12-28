@@ -8,7 +8,12 @@ import {
   SortOption,
   ServiceType,
 } from '@/types';
-import { buildDirectoryApiQuery } from '@/lib/directory/build-directory-api-query';
+import {
+  buildDirectoryApiQuery,
+  directoryFiltersFromSearchParams,
+} from '@/lib/directory/build-directory-api-query';
+import { isDefaultBrowse } from '@/components/directory/directory-browse';
+import { loadDirectoryBrowsePage } from '@/components/directory/load-directory-browse-page';
 import { normalizeCoverageFilter } from '@/lib/directory/coverage-filter';
 import { DIRECTORY_PAGE_SIZE } from '@/lib/directory/page-size';
 import type { DirectorySearchScope } from '@/lib/directory/search-scope';
@@ -18,11 +23,9 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Select } from '@/components/ui/select';
 import { Badge } from '@/components/ui/badge';
-import { StarRating } from '@/components/ui/star-rating';
 import Link from 'next/link';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { ChevronDown, Filter, Loader2, X } from 'lucide-react';
-import { EditorialReviewVolume } from '@/components/trust/editorial-review-volume';
 import { CompanyCard } from '@/components/directory/company-card';
 import { IdentityResultCard } from '@/components/search/identity-result-card';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
@@ -39,7 +42,6 @@ import {
 import { parseCarrierNumber } from '@/lib/verify-dot/schema';
 import { shouldShowComplaintRatio } from '@/lib/data-quality/metrics';
 import { getAutoTransportEvidence } from '@/lib/directory/auto-transport-evidence';
-import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
 import { parseDirectoryResearchQuery, queryPlanServices } from '@/lib/directory/parse-directory-research-query';
 import { stateCodeToName } from '@/lib/directory/coverage-filter';
 
@@ -148,21 +150,22 @@ function coverageFilterFromUrl(searchParams: URLSearchParams): DirectoryCoverage
 const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'name', label: 'Name (A → Z)' },
   { value: 'relevance', label: 'Identity match' },
-  { value: 'rating', label: 'Attributed rating' },
-  { value: 'reviews', label: 'Number of Reviews' },
   { value: 'price-low', label: 'Price: Low to High' },
   { value: 'price-high', label: 'Price: High to Low' },
   { value: 'years', label: 'Years in Business' },
   { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
 
-const BBB_OPTIONS = ['A+', 'A', 'A-', 'B+', 'B', 'B-'];
+/** Stored ratings are not shown, so an old link that sorts by them uses name order. */
+const isRatingSort = (value: string) => value === 'rating' || value === 'reviews';
 
 interface Props {
   /** First page of results (server-side offset 0). */
   initialCompanies: Company[];
   /** Total matches for the SSR query (filtered when URL params present). */
   initialTotal?: number;
+  /** Set when the first page is the default browse. Null means there is no next page. */
+  initialNextCursor?: number | null;
   pageSize?: number;
   sourcePage?: string;
   scope?: DirectorySearchScope;
@@ -179,6 +182,7 @@ type DirectoryPageResponse = {
 export function DirectoryClient({
   initialCompanies,
   initialTotal = initialCompanies.length,
+  initialNextCursor,
   pageSize = DIRECTORY_PAGE_SIZE,
   sourcePage = '/companies',
   scope: _scope,
@@ -198,15 +202,14 @@ export function DirectoryClient({
       if (!requested || requested === 'reputation') {
         return initialSearch.trim() ? 'relevance' : 'name';
       }
-      return requested;
+      return isRatingSort(requested) ? 'name' : requested;
     })(),
-    minRating: Number(searchParams.get('minRating')) || 0,
+    minRating: 0,
     maxPrice: Number(searchParams.get('maxPrice')) || 12000,
     coverage: (searchParams.get('coverage') as DirectoryFilters['coverage']) || 'Any',
     coverageFilter: coverageFilterFromUrl(searchParams),
     onlyFullService: searchParams.get('full') === 'true',
     onlyVerified: searchParams.get('verified') === 'true',
-    bbbMin: searchParams.get('bbbMin') || undefined,
   });
 
   const [showFilters, setShowFilters] = useState(true);
@@ -224,7 +227,12 @@ export function DirectoryClient({
     normalizeCompaniesForDisplay(initialCompanies)
   );
   const [totalMatches, setTotalMatches] = useState(initialTotal);
-  const [hasMore, setHasMore] = useState(initialCompanies.length < initialTotal);
+  const [hasMore, setHasMore] = useState(
+    initialNextCursor === undefined ? initialCompanies.length < initialTotal : initialNextCursor !== null
+  );
+  /** Default browse has no exact total: it lists only movers the shortlist rule accepts. */
+  const [browsing, setBrowsing] = useState(initialNextCursor !== undefined);
+  const browseCursor = useRef(initialNextCursor ?? 0);
   const [loadingMore, setLoadingMore] = useState(false);
   const [loadingFilter, setLoadingFilter] = useState(false);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -251,6 +259,28 @@ export function DirectoryClient({
       setLoadError(null);
 
       try {
+        const browse = isDefaultBrowse(
+          directoryFiltersFromSearchParams(Object.fromEntries(new URLSearchParams(qs)))
+        );
+        if (browse) {
+          const page = await loadDirectoryBrowsePage({
+            cursor: append ? browseCursor.current : 0,
+            sort: filters.sort,
+          });
+          if (seq !== fetchSeq.current) return;
+          const next = normalizeCompaniesForDisplay(page.companies);
+          setCompanies((prev) => {
+            if (!append) return next;
+            const shown = new Set(prev.map((company) => company.slug));
+            return [...prev, ...next.filter((company) => !shown.has(company.slug))];
+          });
+          browseCursor.current = page.nextCursor ?? 0;
+          setTotalMatches(next.length);
+          setHasMore(page.nextCursor !== null);
+          setBrowsing(true);
+          return;
+        }
+
         const res = await fetch(`/api/directory/companies?${qs}`, {
           headers: { Accept: 'application/json' },
         });
@@ -262,6 +292,7 @@ export function DirectoryClient({
         setCompanies((prev) => (append ? [...prev, ...next] : next));
         setTotalMatches(data.total ?? 0);
         setHasMore(Boolean(data.hasMore));
+        setBrowsing(false);
       } catch {
         if (seq !== fetchSeq.current) return;
         setLoadError('Could not load more companies. Please try again.');
@@ -334,11 +365,9 @@ export function DirectoryClient({
       if (filters.sort && filters.sort !== 'name' && filters.sort !== 'reputation') {
         params.set('sort', filters.sort);
       }
-      if (filters.minRating) params.set('minRating', String(filters.minRating));
       if (filters.maxPrice && filters.maxPrice < 12000) params.set('maxPrice', String(filters.maxPrice));
       if (filters.onlyFullService) params.set('full', 'true');
       if (filters.onlyVerified) params.set('verified', 'true');
-      if (filters.bbbMin) params.set('bbbMin', filters.bbbMin);
       if (selectedServices.length) params.set('services', selectedServices.join(','));
 
       const cf = normalizeCoverageFilter(filters);
@@ -415,7 +444,6 @@ export function DirectoryClient({
       coverageFilter: { mode: 'any' },
       onlyFullService: false,
       onlyVerified: false,
-      bbbMin: undefined,
     });
     setSelectedServices([]);
   };
@@ -437,13 +465,11 @@ export function DirectoryClient({
   const coverageFilter = normalizeCoverageFilter(filters);
   const activeFilterCount = [
     debouncedSearch.trim().length > 0,
-    filters.minRating && filters.minRating > 0,
     filters.maxPrice && filters.maxPrice < 12000,
     selectedServices.length,
     coverageFilter.mode !== 'any',
     filters.onlyFullService,
     filters.onlyVerified,
-    Boolean(filters.bbbMin),
   ].filter(Boolean).length;
 
   const hasActiveFilters = activeFilterCount > 0;
@@ -548,22 +574,6 @@ export function DirectoryClient({
           />
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 pt-1 border-t border-border/60">
-            <div>
-              <div className="text-xs font-medium mb-1.5 text-muted-foreground">MINIMUM RATING</div>
-              <div className="flex gap-2 items-center">
-                {[3.5, 4, 4.5].map((r) => (
-                  <Button
-                    key={r}
-                    size="sm"
-                    variant={filters.minRating === r ? 'default' : 'outline'}
-                    onClick={() => updateFilter('minRating', filters.minRating === r ? 0 : r)}
-                  >
-                    {r}+
-                  </Button>
-                ))}
-              </div>
-            </div>
-
             <div className="min-w-0">
               <div className="text-xs font-medium mb-1.5 text-muted-foreground">MAX AVG. PRICE</div>
               <div className="flex items-center gap-2">
@@ -579,22 +589,6 @@ export function DirectoryClient({
                 <div className="text-sm font-medium tabular-nums whitespace-nowrap w-16 text-right">
                   ${(filters.maxPrice || 12000).toLocaleString()}
                 </div>
-              </div>
-            </div>
-
-            <div>
-              <div className="text-xs font-medium mb-1.5 text-muted-foreground">MIN BBB RATING</div>
-              <div className="flex flex-wrap gap-1.5">
-                {BBB_OPTIONS.map((b) => (
-                  <button
-                    key={b}
-                    type="button"
-                    onClick={() => updateFilter('bbbMin', filters.bbbMin === b ? undefined : b)}
-                    className={`filter-chip text-xs ${filters.bbbMin === b ? 'filter-chip-active' : ''}`}
-                  >
-                    {b}
-                  </button>
-                ))}
               </div>
             </div>
 
@@ -658,6 +652,12 @@ export function DirectoryClient({
                 : placeMatch
                 ? `No interstate name match — see local movers in ${placeMatch.placeLabel}`
                 : 'No companies match your criteria'}
+            </span>
+          ) : browsing ? (
+            <span>
+              Showing{' '}
+              <span className="font-medium text-foreground tabular-nums">{companies.length}</span>{' '}
+              movers with active carrier authority on file. Search to find any other company.
             </span>
           ) : (
             <>
@@ -748,8 +748,6 @@ export function DirectoryClient({
               <thead>
                 <tr>
                   <th className="text-left pl-5">Company</th>
-                  <th>Rating</th>
-                  <th>Industry volume</th>
                   <th>Avg Price</th>
                   <th>Years</th>
                   <th>Complaints /1k</th>
@@ -771,7 +769,6 @@ export function DirectoryClient({
                         1000
                       ).toFixed(1)
                     : null;
-                  const showRating = displayedRatingValue(c) != null && (Number(c.reviewCount) || 0) > 0;
                   const selected = compareStore.isSelected(c.slug);
                   return (
                     <tr key={c.id || c.slug} className="hover:bg-muted/40 border-b last:border-0">
@@ -803,31 +800,6 @@ export function DirectoryClient({
                             </Badge>
                           ) : null}
                         </div>
-                      </td>
-                      <td>
-                        {c.ratingProvenance?.withheldReason ? (
-                          <span className="text-xs text-muted-foreground">
-                            {withheldRatingLabel(c.ratingProvenance)}
-                          </span>
-                        ) : showRating ? (
-                          <div>
-                            <StarRating rating={displayedRatingValue(c) ?? 0} size="sm" showNumber />
-                            {c.ratingProvenance ? (
-                              <div className="text-[11px] text-muted-foreground mt-1">
-                                {c.ratingProvenance.sourceLabel} · {c.ratingProvenance.scopeLabel}
-                              </div>
-                            ) : null}
-                          </div>
-                        ) : (
-                          <span className="text-muted-foreground">—</span>
-                        )}
-                      </td>
-                      <td className="text-center tabular-nums text-xs">
-                        {showRating ? (
-                          <EditorialReviewVolume count={Number(c.reviewCount) || 0} />
-                        ) : (
-                          '—'
-                        )}
                       </td>
                       <td className="text-center tabular-nums">
                         —
@@ -897,14 +869,16 @@ export function DirectoryClient({
                 </>
               )}
             </Button>
-            <button
-              type="button"
-              className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline disabled:opacity-50"
-              disabled={loadingMore || loadingFilter}
-              onClick={showAll}
-            >
-              Show all remaining ({Math.max(totalMatches - companies.length, 0)})
-            </button>
+            {browsing ? null : (
+              <button
+                type="button"
+                className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline disabled:opacity-50"
+                disabled={loadingMore || loadingFilter}
+                onClick={showAll}
+              >
+                Show all remaining ({Math.max(totalMatches - companies.length, 0)})
+              </button>
+            )}
           </div>
         ) : null}
 

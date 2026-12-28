@@ -2,6 +2,7 @@ import 'server-only';
 
 import { resolveCompanyFromList } from '@/lib/directory/slug-resolution';
 import { seedCompanies } from '@/data/seed-companies';
+import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 import { isSupabaseConfigured } from '@/lib/supabase/config';
 import { getCompanyByCarrierFromDb } from '@/lib/supabase/queries/companies';
 import { normalizeMc, normalizeUsdot } from '@/lib/trust/license-verification';
@@ -98,9 +99,11 @@ export async function findCompanyByCarrierNumber(
     };
   }
 
-  const fromList = isSupabaseConfigured()
-    ? undefined
-    : companyFromListMatch(seedCompanies, parsed);
+  // Sample companies answer only in explicit seed mode, never because the database is missing.
+  const fromList =
+    !isSupabaseConfigured() && seedDataEnabled()
+      ? companyFromListMatch(seedCompanies, parsed)
+      : undefined;
   if (!fromList) return { preview: null };
 
   const preview = companyToPreview(fromList);

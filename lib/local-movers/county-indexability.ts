@@ -100,6 +100,42 @@ export function evaluateCountyIndexabilityFromResult(
   };
 }
 
+/** The county shows no mover card. Its list of movers based there may still have some. */
+export function hasNoMoverCards(decision: CountyIndexDecision): boolean {
+  return (
+    decision.tier === 'noindex' &&
+    (decision.reason === 'no_qualifying_publishable_movers' || decision.reason === 'no_listed_movers')
+  );
+}
+
+/** One entry of the page's list of movers based in the county. */
+export type BasedMover = { slug: string; name: string; city: string | null; state: string | null };
+
+/**
+ * For a county with no mover card: the movers based there count as its movers. The page must
+ * still pass the same research and score checks, so a template page stays noindex.
+ */
+export function evaluateWithBasedMovers(
+  stateSlug: string,
+  countySlug: string,
+  county: LocalCounty,
+  based: readonly BasedMover[]
+): CountyIndexDecision {
+  const movers: LocalMover[] = based.map((mover) => ({
+    id: mover.slug,
+    name: mover.name,
+    shortDescription: '',
+    services: [],
+    city: mover.city ?? '',
+    headquartersState: mover.state ?? undefined,
+  }));
+  return evaluateCountyIndexabilityFromResult(stateSlug, countySlug, {
+    county,
+    movers,
+    isRegionalFallback: false,
+  });
+}
+
 /** Sync evaluator — uses seed/assignment catalog only (no Supabase approved movers). */
 export function evaluateCountyIndexability(
   stateSlug: string,

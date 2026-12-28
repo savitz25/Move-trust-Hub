@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { SITE_URL } from '@/lib/seo/site-metadata';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 
 const authority = 'https://dot.state.wy.us/home/trucking_commercial_vehicles/operating_authority.html';
 const application = 'https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Motor%20Vehicle%20Services/IRP_IFTA/MC-100%20Wyoming%20Operating%20Authority%20Application%202026-01.pdf';
@@ -48,5 +49,6 @@ export default function WyomingMoveEvidencePage() {
         <li><Source href={fmcsa}>FMCSA operating-authority types</Source> — federal interstate context only.</li>
       </ul>
     </section>
+    <StateMoverLinks stateSlug="wyoming" stateName="Wyoming" />
   </main>;
 }

@@ -1,6 +1,7 @@
 import 'server-only';
 
 import { getCompanyBySlug } from '@/data/seed-companies';
+import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 import {
   companyProfilePath,
   predictCompanyProfileSlug,
@@ -20,5 +21,7 @@ export async function resolveCompanyBySlug(
 ): Promise<Company | undefined> {
   const fromList = resolveCompanyFromList(companies, slugOrAlias);
   if (fromList) return fromList;
-  return getCompanyBySlug(slugOrAlias);
+  // A slug missing from the live list is not found. A seed record never stands in for it,
+  // except with seed data explicitly enabled (local development, tests).
+  return seedDataEnabled() ? getCompanyBySlug(slugOrAlias) : undefined;
 }

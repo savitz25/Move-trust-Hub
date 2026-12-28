@@ -14,9 +14,6 @@ type CompanyMoverSource = {
   usdot_number?: string | null;
   mc_number?: string | null;
   fmcsa_safety_rating?: string | null;
-  bbb_rating?: string | null;
-  overall_rating?: number | null;
-  review_count?: number | null;
   services?: unknown;
   specialties?: unknown;
   service_scope?: string | null;
@@ -103,8 +100,6 @@ export function companyToLocalMover(company: CompanyMoverSource): LocalMover {
     id: `directory-${company.slug}`,
     name: company.name,
     profileSlug: company.slug,
-    rating: Number(company.overall_rating) || 0,
-    reviewCount: company.review_count || 0,
     shortDescription: company.short_description || '',
     services: mapServices(company.services),
     specialties: Array.isArray(company.specialties) ? (company.specialties as string[]) : [],
@@ -112,7 +107,6 @@ export function companyToLocalMover(company: CompanyMoverSource): LocalMover {
     mcNumber: company.mc_number || undefined,
     fmcsaSafetyRating:
       (company.fmcsa_safety_rating as LocalMover['fmcsaSafetyRating']) || 'Not Rated',
-    bbbRating: company.bbb_rating || undefined,
     city: hq.city,
     headquartersState: hq.stateCode,
     listingSource: 'directory',

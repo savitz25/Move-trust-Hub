@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { SITE_URL } from "@/lib/seo/site-metadata";
+import { StateMoverLinks } from '@/components/seo/mover-links';
 
 const carrier = "https://dmv.vermont.gov/CVO";
 const statute = "https://legislature.vermont.gov/statutes/fullchapter/05/024";
@@ -108,6 +109,7 @@ export default function VermontMoveEvidencePage() {
           </li>
         </ul>
       </section>
+      <StateMoverLinks stateSlug="vermont" stateName="Vermont" />
     </main>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { SITE_URL } from '@/lib/seo/site-metadata';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 
 const PUC = 'https://puc.hawaii.gov/motor_carriers/';
 const REPORT = 'https://hpuc.my.site.com/cdms/s/reports?report=Active%20Motor%20Carriers%20Report';
@@ -47,5 +48,6 @@ export default function HawaiiMoveEvidencePage() {
         <li><Source href={ANNUAL}>FY2025 PUC annual report</Source> — annual activity totals described above.</li>
       </ul>
     </section>
+    <StateMoverLinks stateSlug="hawaii" stateName="Hawaii" />
   </main>;
 }

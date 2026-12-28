@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { IllinoisMoveIntelligence } from '@/components/intelligence/IllinoisMoveIntelligence';
 import { getIllinoisMoveIntelligence } from '@/lib/illinois-intelligence/load';
@@ -20,6 +21,7 @@ export default async function IllinoisMoveIntelligencePage() {
   return (
     <>
       <IllinoisMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="illinois" stateName="Illinois" />
       <StateCountyLinks stateSlug="illinois" stateName="Illinois" />
     </>
   );

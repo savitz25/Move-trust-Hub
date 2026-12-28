@@ -14,8 +14,11 @@ import {
   deliverCountyLoadVisibility,
   type CountyLoadVisibilityInput,
 } from '@/lib/local-movers/county-load-visibility';
+import { getMoversBasedInCounty } from '@/components/seo/mover-links-data';
 import {
   evaluateCountyIndexabilityFromResult,
+  evaluateWithBasedMovers,
+  hasNoMoverCards,
   type CountyIndexDecision,
 } from '@/lib/local-movers/county-indexability';
 import {
@@ -59,11 +62,19 @@ export async function publishedCountyIndexDecision(
   result: CountyMoversResult | null
 ): Promise<CountyIndexDecision> {
   if (result?.loadStatus === 'failed') return FAILED_DECISION;
-  return capCountyIndexDecision(
-    stateSlug,
-    countySlug,
-    evaluateCountyIndexabilityFromResult(stateSlug, countySlug, result)
-  );
+  let decision = evaluateCountyIndexabilityFromResult(stateSlug, countySlug, result);
+  if (result && hasNoMoverCards(decision)) {
+    const based = await getMoversBasedInCounty(stateSlug, countySlug);
+    if (based === null) {
+      // Same as a failed county load: do not store a decision made without the list.
+      unstable_noStore();
+      return FAILED_DECISION;
+    }
+    if (based.length > 0) {
+      decision = evaluateWithBasedMovers(stateSlug, countySlug, result.county, based);
+    }
+  }
+  return capCountyIndexDecision(stateSlug, countySlug, decision);
 }
 
 function countyKey(stateSlug: string, countySlug: string) {

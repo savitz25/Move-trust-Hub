@@ -8,12 +8,16 @@ import { localMoversCatalog, metroMoverPools } from '@/data/local-movers-seed';
 import { sanitizeMoverDescription } from '@/lib/local-movers/sanitize-mover-description';
 import type { LocalMover } from '@/lib/local-movers/types';
 
-/** Scrub placeholder / scrape descriptions before any page can render them. */
-function scrubCatalogDescriptions(
+/**
+ * Scrub placeholder / scrape descriptions, and drop catalog ratings and BBB grades,
+ * before any page can render or send them.
+ */
+function scrubCatalog(
   catalog: Record<string, LocalMover>
 ): Record<string, LocalMover> {
   const out: Record<string, LocalMover> = {};
-  for (const [id, mover] of Object.entries(catalog)) {
+  for (const [id, entry] of Object.entries(catalog)) {
+    const { rating: _rating, reviewCount: _reviewCount, bbbRating: _bbbRating, ...mover } = entry;
     out[id] = {
       ...mover,
       shortDescription: sanitizeMoverDescription(
@@ -37,7 +41,7 @@ const mergedCatalog: Record<string, LocalMover> = {
 };
 
 export const fullMoversCatalog: Record<string, LocalMover> =
-  scrubCatalogDescriptions(mergedCatalog);
+  scrubCatalog(mergedCatalog);
 
 export const fullMetroPools: Record<string, string[]> = {
   ...Object.fromEntries(

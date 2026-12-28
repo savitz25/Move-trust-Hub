@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Star, ShieldCheck, ExternalLink } from 'lucide-react';
+import { ShieldCheck, ExternalLink } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import type { LocalMover } from '@/lib/local-movers/types';
@@ -56,9 +56,6 @@ export function LocalMoverCard({
   ]
     .filter(Boolean)
     .join(' · ');
-
-  const hasReviewBasis = (mover.reviewCount ?? 0) > 0 && (mover.rating ?? 0) > 0;
-  const isUnratedVerified = !hasReviewBasis && license.status === 'verified';
 
   return (
     <article
@@ -162,26 +159,6 @@ export function LocalMoverCard({
             ) : null}
           </div>
         </div>
-        {hasReviewBasis ? (
-          <div className="flex items-center gap-1.5 rounded-full bg-amber-500/10 px-2.5 py-1 text-sm font-semibold text-amber-700">
-            <Star className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
-            {mover.rating.toFixed(1)}
-            <span
-              className="text-xs font-normal text-muted-foreground"
-              title="Industry-reported volume from third-party platforms — not verified on Move Trust Hub"
-            >
-              ({mover.reviewCount.toLocaleString()} industry-reported)
-            </span>
-          </div>
-        ) : isUnratedVerified ? (
-          <div className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600">
-            Verified — awaiting reviews
-          </div>
-        ) : (
-          <div className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600">
-            No public rating yet
-          </div>
-        )}
       </div>
 
       <p className="text-sm text-muted-foreground leading-relaxed mb-4">
@@ -222,11 +199,6 @@ export function LocalMoverCard({
             FMCSA: {mover.fmcsaSafetyRating}
           </div>
         ) : null}
-        {mover.bbbRating && (
-          <div>
-            <span className="font-medium text-foreground">BBB:</span> {mover.bbbRating}
-          </div>
-        )}
       </div>
 
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">

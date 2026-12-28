@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { NevadaMoveIntelligence } from '@/components/intelligence/NevadaMoveIntelligence';
 import { getNevadaMoveIntelligence } from '@/lib/nevada-intelligence/load';
@@ -20,6 +21,7 @@ export default async function NevadaMoveIntelligencePage() {
   return (
     <>
       <NevadaMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="nevada" stateName="Nevada" />
       <StateCountyLinks stateSlug="nevada" stateName="Nevada" />
     </>
   );

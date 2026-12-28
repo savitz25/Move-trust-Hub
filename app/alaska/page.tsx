@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { SITE_URL } from '@/lib/seo/site-metadata';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 
 const DOT = 'https://dot.alaska.gov/mscvc/pages/cve.shtml';
 const CARRIER_RULES = 'https://dot.alaska.gov/mscvc/webdocs/17AAC25.pdf';
@@ -44,5 +45,6 @@ export default function AlaskaMoveEvidencePage() {
         <li><Source href={FMCSA}>FMCSA operating-authority types</Source> — federal interstate authority context, kept separate from Alaska state requirements.</li>
       </ul>
     </section>
+    <StateMoverLinks stateSlug="alaska" stateName="Alaska" />
   </main>;
 }

@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { LocalMoversBreadcrumbs } from '@/components/local-movers/local-movers-breadcrumbs';
 import { MICHIGAN_MOVE_SNAPSHOT as s } from '@/lib/michigan-intelligence/snapshot';
@@ -63,6 +64,7 @@ export default function MichiganMoveIntelligencePage() {
           <li>No ratings or recommendations.</li>
         </ul>
       </section>
+    <StateMoverLinks stateSlug="michigan" stateName="Michigan" />
     <StateCountyLinks stateSlug="michigan" stateName="Michigan" />
     </main>
   );

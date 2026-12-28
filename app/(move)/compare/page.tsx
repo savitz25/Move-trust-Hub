@@ -1,16 +1,17 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CompareLoader } from '@/components/compare/compare-loader';
+import { parameterUrlRobots } from '@/components/seo/mover-link-rules';
 import {
   ResearchNextSteps,
   type ResearchNextLink,
 } from '@/components/research/research-next-steps';
-import { getAllCompanies } from '@/lib/data-server';
+import { getCompareFirstScreen } from '@/lib/compare/first-screen';
+import { CATALOG_UNAVAILABLE_MESSAGE } from '@/lib/companies/seed-data-mode';
 import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { SITE_URL } from '@/lib/seo/site-metadata';
-import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
 
 const COMPARE_NEXT: ResearchNextLink[] = [
   {
@@ -43,20 +44,25 @@ const COMPARE_NEXT: ResearchNextLink[] = [
 export const dynamic = 'force-dynamic';
 export const revalidate = 60;
 
-export const metadata: Metadata = buildMovePageMetadata({
-  title: 'Compare Movers Side-by-Side',
-  description:
-    'Select up to 4 interstate moving companies and compare FMCSA authority, attributed reviews, pricing, licensing, services, and complaint records in one table. No proprietary score.',
-  path: '/compare',
-});
+type PageProps = {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+};
+
+/** `?add=` URLs keep the /compare canonical and are noindex,follow. */
+export async function generateMetadata({ searchParams }: PageProps): Promise<Metadata> {
+  return buildMovePageMetadata({
+    title: 'Compare Movers Side-by-Side',
+    description:
+      'Select up to 4 interstate moving companies and compare FMCSA authority, pricing, licensing, services, and complaint records in one table. No proprietary score.',
+    path: '/compare',
+    ...parameterUrlRobots(await searchParams),
+  });
+}
 
 export default async function ComparePage() {
-  const companies = (await getAllCompanies()).filter(isPubliclyDisplayableCompany);
-  const featured = companies
-    .slice()
-    .sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug))
-    .slice(0, 12)
-    .map(stripPublicReputationScore);
+  const firstScreen = await getCompareFirstScreen();
+  const featured =
+    firstScreen.status === 'ok' ? firstScreen.companies.map(stripPublicReputationScore) : [];
 
   return (
     <div className="container mx-auto px-4 py-8">
@@ -104,6 +110,16 @@ export default async function ComparePage() {
       </p>
 
       {/* Server-rendered discovery list — indexable without client JS */}
+      {firstScreen.status === 'unavailable' ? (
+        <p
+          role="status"
+          data-catalog-status="unavailable"
+          className="mb-8 rounded-xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-900"
+        >
+          {CATALOG_UNAVAILABLE_MESSAGE}
+        </p>
+      ) : null}
+
       {featured.length > 0 ? (
         <section className="mb-8 rounded-xl border bg-muted/20 p-5" aria-labelledby="compare-featured-heading">
           <h2 id="compare-featured-heading" className="text-lg font-semibold tracking-tight mb-2">

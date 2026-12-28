@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { MinnesotaMoveIntelligence } from '@/components/intelligence/MinnesotaMoveIntelligence';
 import { getMinnesotaMoveIntelligence } from '@/lib/minnesota-intelligence/load';
@@ -20,6 +21,7 @@ export default async function MinnesotaMoveIntelligencePage() {
   return (
     <>
       <MinnesotaMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="minnesota" stateName="Minnesota" />
       <StateCountyLinks stateSlug="minnesota" stateName="Minnesota" />
     </>
   );

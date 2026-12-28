@@ -108,8 +108,8 @@ export function CountyEditorialTrust({
         >
           FMCSA SAFER
         </a>
-        . Structured Review schema is reserved for moderated community reviews we host — not
-        third-party Google/BBB body text. Full policy:{' '}
+        . Structured Review schema is reserved for moderated community reviews we host. Full
+        policy:{' '}
         <Link href="/about/methodology" className="text-primary font-medium hover:underline">
           Trust Center methodology
         </Link>

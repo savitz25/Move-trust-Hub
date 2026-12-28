@@ -1,4 +1,5 @@
 import { StateCountyLinks } from '@/components/local-movers/state-county-links';
+import { StateMoverLinks } from '@/components/seo/mover-links';
 import type { Metadata } from 'next';
 import { TexasMoveIntelligence } from '@/components/intelligence/TexasMoveIntelligence';
 import { getTexasMoveIntelligenceSnapshot } from '@/lib/texas-intelligence/load';
@@ -20,6 +21,7 @@ export default async function TexasMoveIntelligencePage() {
   return (
     <>
       <TexasMoveIntelligence payload={payload} />
+      <StateMoverLinks stateSlug="texas" stateName="Texas" />
       <StateCountyLinks stateSlug="texas" stateName="Texas" />
     </>
   );
