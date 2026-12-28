@@ -213,13 +213,10 @@ export function DirectoryClient({
   const [filters, setFilters] = useState<Partial<DirectoryFilters>>({
     sort: ((): SortOption => {
       const requested = searchParams.get('sort') as SortOption | null;
-      if (
-        !requested ||
-        requested === 'reputation' ||
-        (!SHOW_STORED_GOOGLE_PLACES_CONTENT && isRatingSort(requested))
-      ) {
+      if (!requested || requested === 'reputation') {
         return initialSearch.trim() ? 'relevance' : 'name';
       }
+      if (!SHOW_STORED_GOOGLE_PLACES_CONTENT && isRatingSort(requested)) return 'name';
       return requested;
     })(),
     minRating: SHOW_STORED_GOOGLE_PLACES_CONTENT ? Number(searchParams.get('minRating')) || 0 : 0,
