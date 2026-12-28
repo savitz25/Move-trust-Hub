@@ -3,6 +3,10 @@ import { Star, ShieldCheck, ExternalLink } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import type { LocalMover } from '@/lib/local-movers/types';
+import {
+  SHOW_SCRAPED_BBB_CONTENT,
+  SHOW_STORED_GOOGLE_PLACES_CONTENT,
+} from '@/lib/verification/third-party-content';
 import { buildCompanyProfileHref } from '@/lib/directory/profile-back-link';
 import { CompanyProfileLink } from '@/components/directory/company-profile-link';
 import {
@@ -162,7 +166,7 @@ export function LocalMoverCard({
             ) : null}
           </div>
         </div>
-        {hasReviewBasis ? (
+        {!SHOW_STORED_GOOGLE_PLACES_CONTENT ? null : hasReviewBasis ? (
           <div className="flex items-center gap-1.5 rounded-full bg-amber-500/10 px-2.5 py-1 text-sm font-semibold text-amber-700">
             <Star className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
             {mover.rating.toFixed(1)}
@@ -222,7 +226,7 @@ export function LocalMoverCard({
             FMCSA: {mover.fmcsaSafetyRating}
           </div>
         ) : null}
-        {mover.bbbRating && (
+        {SHOW_SCRAPED_BBB_CONTENT && mover.bbbRating && (
           <div>
             <span className="font-medium text-foreground">BBB:</span> {mover.bbbRating}
           </div>

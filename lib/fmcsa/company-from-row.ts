@@ -7,6 +7,7 @@ import {
 import { formatEntityTypeLabel } from '@/lib/fmcsa/entity-type-display';
 import { mergeServicesWithEntityType } from '@/lib/fmcsa/derive-directory-services';
 import type { UsdotStatusLabel } from '@/lib/fmcsa/preview-types';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 import type { Company, ServiceType } from '@/types';
 
 type CarrierLike = Record<string, unknown>;
@@ -105,10 +106,13 @@ export function extractFmcsaFieldsFromRow(
     physicalAddress:
       stringOrNull(row.physical_address) ||
       fromRawContact.physicalAddress ||
-      googleAddress ||
+      (SHOW_STORED_GOOGLE_PLACES_CONTENT ? googleAddress : null) ||
       stringOrNull(row.headquarters),
-    // Prefer column → FMCSA raw → Google Places (verification_sources or google_data)
-    phone: stringOrNull(row.phone) || fromRawContact.phone || googlePhone,
+    // Prefer column → FMCSA raw. Google Places only while stored Places content is shown.
+    phone:
+      stringOrNull(row.phone) ||
+      fromRawContact.phone ||
+      (SHOW_STORED_GOOGLE_PLACES_CONTENT ? googlePhone : null),
   };
 }
 

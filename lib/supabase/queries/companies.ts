@@ -44,6 +44,7 @@ import { normalizeCompanyWebsiteUrl } from '@/lib/verification/normalize-website
 import type { Company } from '@/types';
 import { isMissingEnrichmentColumnError } from '@/lib/suggestions/jsonb-payload';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 import {
   applyRatingProvenance,
   attributeListedCompanies,
@@ -300,7 +301,7 @@ export function mapCompanyRow(
   const phoneResolved =
     fmcsaFields.phone ||
     (typeof row.phone === 'string' ? row.phone.trim() : '') ||
-    googleFromSources?.phone ||
+    (SHOW_STORED_GOOGLE_PLACES_CONTENT ? googleFromSources?.phone : null) ||
     null;
   const websiteRaw =
     (typeof row.website === 'string' ? row.website.trim() : '') ||
@@ -345,6 +346,7 @@ export function mapCompanyRow(
   // Prefer street-level Places address when FMCSA/physical is empty or city-only.
   const fmcsaAddr = (fmcsaFields.physicalAddress || '').trim();
   const googleAddr =
+    SHOW_STORED_GOOGLE_PLACES_CONTENT &&
     googleOk &&
     googleData?.formatted_address?.trim() &&
     !isRejectedGoogleListing(googleData, {

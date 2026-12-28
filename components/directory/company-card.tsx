@@ -27,6 +27,7 @@ import {
   googleFetchLabel,
   withheldRatingLabel,
 } from '@/lib/verification/rating-provenance';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 
 type CompareStore = {
   isSelected: (slug: string) => boolean;
@@ -117,6 +118,7 @@ export function CompanyCard({ company: rawCompany, compareStore, profileReturnPa
 
         <div className="text-sm text-muted-foreground mt-1">{locationLine}</div>
 
+        {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
         <div className="mt-3 flex flex-wrap items-baseline gap-2">
           {company.ratingProvenance?.withheldReason ? (
             <span className="text-xs text-muted-foreground">
@@ -142,6 +144,7 @@ export function CompanyCard({ company: rawCompany, compareStore, profileReturnPa
             <span className="text-xs text-muted-foreground">Rating not available yet</span>
           )}
         </div>
+        ) : null}
 
         {company.shortDescription?.trim() ? (
           <div className="mt-2 text-sm line-clamp-2 text-muted-foreground">
