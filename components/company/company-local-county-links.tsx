@@ -49,9 +49,7 @@ export function CompanyLocalCountyLinks({
       </CardHeader>
       <CardContent className="text-sm space-y-3">
         <p className="text-muted-foreground leading-relaxed">
-          Service area stated by the business. {companyName} supplied these counties.
-          They are not verified coverage, and a stated county is not evidence that
-          the company serves that county.
+          Counties {companyName} named. Not confirmed coverage.
         </p>
         {shownCounties.length > 0 ? (
           <ul className="flex flex-wrap gap-2">
@@ -96,23 +94,7 @@ export function CompanyLocalCountyLinks({
         ) : null}
         <p className="text-xs text-muted-foreground">
           <Link href="/local-movers" className="underline underline-offset-2">
-            Browse all local mover states
-          </Link>
-          {' · '}
-          <Link href="/moving-calculator" className="underline underline-offset-2">
-            Moving calculator
-          </Link>
-          {' · '}
-          <Link href="/verify-dot" className="underline underline-offset-2">
-            Verify DOT
-          </Link>
-          {' · '}
-          <Link href="/compare" className="underline underline-offset-2">
-            Compare movers
-          </Link>
-          {' · '}
-          <Link href="/about/methodology" className="underline underline-offset-2">
-            Trust Center
+            Browse local mover states
           </Link>
         </p>
       </CardContent>

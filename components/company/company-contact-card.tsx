@@ -115,6 +115,7 @@ export function CompanyContactCard({
 
   return (
     <Card
+      id="company-contact"
       className={cn(
         'border-primary/20 bg-gradient-to-br from-primary/[0.04] to-background shadow-sm',
         className
@@ -123,8 +124,7 @@ export function CompanyContactCard({
       <CardHeader className="pb-2">
         <CardTitle className="text-lg">Company contact</CardTitle>
         <p className="text-xs text-muted-foreground font-normal">
-          {sourceNote ||
-            'Best available public contact details from FMCSA, Google Places, and the company website.'}
+          {sourceNote || 'Public contact details on this record.'}
         </p>
       </CardHeader>
       <CardContent>

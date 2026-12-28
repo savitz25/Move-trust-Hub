@@ -149,6 +149,13 @@ test('page graph references the shared organization and does not repeat it', () 
   assert.ok((business!.address as Record<string, unknown>)?.addressLocality === 'Boise');
 });
 
+test('canonical URLs use the directory profile path /companies/{slug}', () => {
+  const schema = buildAggregateRatingSchema(baseParams([makeReview()], 5));
+  const serialized = JSON.stringify(schema);
+  assert.match(serialized, /\/companies\/acme-moving-llc/);
+  assert.equal(serialized.includes('/company/acme-moving-llc'), false);
+});
+
 test('no site-level aggregate star score renders — no ratingValue/bestRating/worstRating outside nested Review nodes', () => {
   const reviews = [makeReview({ id: 'r1', rating: 5 })];
   const schema = buildAggregateRatingSchema(baseParams(reviews, 5));
