@@ -49,7 +49,7 @@ export type LocalMover = {
   lastUpdated?: string;
   /** Highlight newly published local movers on county pages. */
   recentlyAdded?: boolean;
-  /** FMCSA out-of-service flag when known from directory sync. */
+  /** FMCSA out-of-service flag when known from directory sync. Unset when unknown. */
   outOfService?: boolean;
   /** Stored for-hire authority flag. Not a USDOT registration status. */
   authorityActive?: boolean | null;

@@ -4,6 +4,7 @@ import 'server-only';
 import { createClient as createSupabaseClient } from '@supabase/supabase-js';
 import {
   normalizeCoverageFilter,
+  stateCodeToSlug,
   companyMatchesCoverageFilter,
   extractStateCodeFromHeadquarters,
   extractCityFromHeadquarters,
@@ -11,7 +12,8 @@ import {
 } from '@/lib/directory/coverage-filter';
 import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
 import type { DirectoryFilterInput } from '@/lib/directory/filter-companies';
-import { filterCompanies } from '@/lib/directory/filter-companies';
+import { effectiveDirectorySort, filterCompanies } from '@/lib/directory/filter-companies';
+import { canShowVerifiedBadge } from '@/lib/trust/company-display-policy';
 import {
   DIRECTORY_MAX_PAGE_LIMIT,
   DIRECTORY_PAGE_SIZE,
@@ -101,6 +103,31 @@ function recordedHqRoleTypes(services: ServiceType[] | undefined): string[] | nu
   if (role === 'Broker') return [...DIRECTORY_BROKER_ENTITY_TYPES, ...DIRECTORY_DUAL_ENTITY_TYPES];
   if (role === 'Carrier / Broker') return [...DIRECTORY_DUAL_ENTITY_TYPES];
   return null;
+}
+
+const NOT_OUT_OF_SERVICE = 'out_of_service.is.null,out_of_service.eq.false';
+
+/** One role per chip, as in directory_query_page: Carrier leaves out Carrier + Broker. */
+function exactRoleTypes(role: string): string[] {
+  if (role === 'Carrier') return [...DIRECTORY_CARRIER_ENTITY_TYPES];
+  if (role === 'Broker') return [...DIRECTORY_BROKER_ENTITY_TYPES];
+  return [...DIRECTORY_DUAL_ENTITY_TYPES];
+}
+
+/** REST form of directory_query_page's p_state test. */
+export function stateCoverageOr(state: string | null | undefined): string | null {
+  const code = state?.trim().toUpperCase() ?? '';
+  if (!/^[A-Z]{2}$/.test(code)) return null;
+  const slug = stateCodeToSlug(code);
+  return [
+    'coverage.is.null',
+    'coverage.eq.""',
+    ...['national', 'nationwide', 'continental', 'all 50', 'united states', code].map(
+      (text) => `coverage.ilike."*${text}*"`
+    ),
+    `headquarters.ilike."* ${code}*"`,
+    ...(slug ? [`coverage_counties.cs."[{\\"stateSlug\\":\\"${slug}\\"}]"`] : []),
+  ].join(',');
 }
 
 function nonRoleServices(services: ServiceType[] | undefined): ServiceType[] {
@@ -273,6 +300,9 @@ async function queryRecordedHqPage(options: {
     .range(0, 999);
   const types = recordedHqRoleTypes(options.filters.services);
   if (types?.length) query = query.in('entity_type', types);
+  if (options.filters.onlyVerified) {
+    query = query.eq('authority_active', true).or(NOT_OUT_OF_SERVICE);
+  }
 
   const { data, count, error } = await query;
   if (error) {
@@ -403,7 +433,7 @@ async function queryViaPg(options: {
           isTextSearch ? 0 : offset,
           isTextSearch ? Math.max(limit, 250) : limit,
           isTextSearch ? search : null,
-          !filters.sort || filters.sort === 'reputation' ? 'name' : filters.sort,
+          effectiveDirectorySort(filters.sort),
           filters.minRating && filters.minRating > 0 ? filters.minRating : null,
           filters.maxPrice && filters.maxPrice < 12000 ? filters.maxPrice : null,
           excludeLocal,
@@ -444,6 +474,10 @@ async function queryViaRpc(options: {
   usdot: string | null;
   mc: string | null;
 }): Promise<DirectoryIdPage | null> {
+  // directory_query_page's p_only_verified also accepts a USDOT with unknown authority. The REST
+  // page requires the stored flag, so counts and pages match the rows shown.
+  if (options.filters.onlyVerified) return null;
+
   // Prefer direct SQL when available (scripts / local / Preview with DATABASE_URL).
   const viaPg = await queryViaPg(options);
   if (viaPg) return viaPg;
@@ -468,7 +502,7 @@ async function queryViaRpc(options: {
     p_offset: isTextSearch ? 0 : offset,
     p_limit: isTextSearch ? Math.max(limit, 250) : limit,
     p_search: isTextSearch ? search : null,
-    p_sort: !filters.sort || filters.sort === 'reputation' ? 'name' : filters.sort,
+    p_sort: effectiveDirectorySort(filters.sort),
     p_min_rating: filters.minRating && filters.minRating > 0 ? filters.minRating : null,
     p_max_price:
       filters.maxPrice && filters.maxPrice < 12000 ? filters.maxPrice : null,
@@ -545,7 +579,7 @@ async function queryPlainReputationViaPostgrest(options: {
 
 /**
  * PostgREST fallback when RPC is not yet migrated.
- * Handles default browse + simple filters; price/complaint sparse sorts are best-effort.
+ * Handles default browse + simple filters; price sorts are best-effort.
  */
 async function queryViaPostgrest(options: {
   offset: number;
@@ -596,11 +630,16 @@ async function queryViaPostgrest(options: {
     query = query
       .not('usdot_number', 'is', null)
       .neq('usdot_number', '')
-      .or('out_of_service.is.null,out_of_service.eq.false')
-      .or('authority_active.is.null,authority_active.eq.true');
+      .or(NOT_OUT_OF_SERVICE)
+      .eq('authority_active', true);
   }
+  const role = pickRoleFilter(filters.services);
+  if (role === 'Local Mover') query = query.eq('service_scope', 'intrastate');
+  else if (role) query = query.in('entity_type', exactRoleTypes(role));
+  const stateOr = stateCoverageOr(filters.state);
+  if (stateOr) query = query.or(stateOr);
 
-  const sort = !filters.sort || filters.sort === 'reputation' ? 'name' : filters.sort;
+  const sort = effectiveDirectorySort(filters.sort);
   switch (sort) {
     case 'name':
     case 'relevance':
@@ -620,9 +659,6 @@ async function queryViaPostgrest(options: {
       break;
     case 'years':
       query = query.order('years_in_business', { ascending: false }).order('id', { ascending: true });
-      break;
-    case 'complaints':
-      query = query.order('fmcsa_complaints', { ascending: true }).order('id', { ascending: true });
       break;
     default:
       query = query.order('name', { ascending: true }).order('id', { ascending: true });
@@ -690,7 +726,7 @@ function refineClientFilters(
   companies: Company[],
   filters: DirectoryFilterInput
 ): Company[] {
-  let result = companies;
+  let result = filters.onlyVerified ? companies.filter(canShowVerifiedBadge) : companies;
   const extras = nonRoleServices(filters.services);
   if (extras.length) {
     result = result.filter((c) =>

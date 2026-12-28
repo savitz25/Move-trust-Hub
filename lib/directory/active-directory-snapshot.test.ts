@@ -179,13 +179,14 @@ describe('bundled active directory snapshot', () => {
       assert.equal(company.reviewCount, null, mover.id);
       assert.equal(company.bbbRating, 'NR', mover.id);
       assert.equal(company.bbbAccredited, false, mover.id);
-      assert.equal(company.fmcsaShipments, 0, mover.id);
+      assert.equal(company.fmcsaShipments, null, mover.id);
       assert.equal(company.fmcsaComplaintsRecorded, false, mover.id);
       assert.equal(company.authorityActive, null, mover.id);
       assert.equal(company.usdotStatus, null, mover.id);
       assert.equal(company.isVerified, false, mover.id);
       assert.doesNotMatch(company.headquarters, /^\s*\d/, `${mover.id}: street fragment as city`);
-      if (!mover.usdotNumber) assert.equal(company.serviceScope, null, `${mover.id}: interstate without USDOT`);
+      assert.equal(company.outOfService, null, mover.id);
+      assert.equal(company.serviceScope, null, `${mover.id}: interstate from a listed number`);
       // The listing itself is kept.
       assert.equal(company.name, mover.name);
       assert.ok(company.slug);
@@ -229,7 +230,7 @@ describe('bundled active directory snapshot', () => {
     assert.equal(zoom.reviewCount, null);
     assert.equal(zoom.headquarters, '');
 
-    const entry = stored.find((item) => item.key === 'unified-movers-directory-v28-snapshot-claims');
+    const entry = stored.find((item) => item.key === 'unified-movers-directory-v29-authority-evidence');
     assert.ok(entry, 'stored under the new key');
     assertNoWithheldValues(entry.value, 'stored unified directory');
     assert.doesNotMatch(JSON.stringify(entry.value), /"reviewCount":2880/);
@@ -253,9 +254,10 @@ describe('cache keys', () => {
     for (const old of [
       "'unified-movers-directory-v26-no-seed'",
       "'unified-movers-directory-v27-no-third-party'",
+      "'unified-movers-directory-v28-snapshot-claims'",
     ]) {
       assert.equal(source.includes(old), false, old);
     }
-    assert.ok(source.includes("'unified-movers-directory-v28-snapshot-claims'"));
+    assert.ok(source.includes("'unified-movers-directory-v29-authority-evidence'"));
   });
 });

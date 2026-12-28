@@ -117,11 +117,12 @@ export function enrichDirectoryWithStaticCountyCoverage(companies: Company[]): C
 
     injected.push({
       ...company,
-      authorityActive: true,
-      outOfService: false,
-      usdotStatus: 'ACTIVE',
-      isVerified: Boolean(company.usdotNumber) || company.isVerified,
-      serviceScope: mover.isLocalOnly ? 'intrastate' : 'interstate',
+      // The county catalog holds a name, services and listed numbers. It has no FMCSA check.
+      authorityActive: null,
+      outOfService: null,
+      usdotStatus: null,
+      isVerified: false,
+      serviceScope: mover.isLocalOnly ? 'intrastate' : null,
       coverageCounties: mergeCoverageWithAssignments(
         company.coverageCounties,
         staticCounties

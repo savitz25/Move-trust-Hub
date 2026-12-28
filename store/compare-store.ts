@@ -19,7 +19,7 @@ export type CompareSnapshot = {
   foundedYear: number;
   fmcsaSafetyRating: Company['fmcsaSafetyRating'];
   fmcsaComplaints: number;
-  fmcsaShipments: number;
+  fmcsaShipments: number | null;
   bbbRating: Company['bbbRating'];
   bbbAccredited: boolean;
   coverage: Region | string;
@@ -78,7 +78,7 @@ export function placeholderCompanyFromSlug(slug: string): Company {
     mcNumber: '',
     fmcsaSafetyRating: 'Not Rated',
     fmcsaComplaints: 0,
-    fmcsaShipments: 0,
+    fmcsaShipments: null,
     bbbRating: 'NR',
     bbbAccredited: false,
     overallRating: 0,
@@ -116,7 +116,7 @@ export function toSnapshot(company: Company): CompareSnapshot {
     foundedYear: safeNum(company.foundedYear),
     fmcsaSafetyRating: company.fmcsaSafetyRating || 'Not Rated',
     fmcsaComplaints: safeNum(company.fmcsaComplaints),
-    fmcsaShipments: safeNum(company.fmcsaShipments),
+    fmcsaShipments: null,
     bbbRating: company.bbbRating || 'NR',
     bbbAccredited: Boolean(company.bbbAccredited),
     coverage: (company.coverage as Region) || 'Continental US',
@@ -143,6 +143,10 @@ export function toSnapshot(company: Company): CompareSnapshot {
     ...(company.usdotStatus ? { usdotStatus: company.usdotStatus } : {}),
     ...(company.authorityActive != null
       ? { authorityActive: company.authorityActive }
+      : {}),
+    ...(typeof company.outOfService === 'boolean' ? { outOfService: company.outOfService } : {}),
+    ...(company.saferHhgAuditCategory
+      ? { saferHhgAuditCategory: company.saferHhgAuditCategory }
       : {}),
     ...(company.fmcsaLastChecked ? { fmcsaLastChecked: company.fmcsaLastChecked } : {}),
     ...(company.powerUnits != null ? { powerUnits: company.powerUnits } : {}),
@@ -172,7 +176,8 @@ export function ensureCompany(input: Partial<Company> & { slug: string }): Compa
     foundedYear: safeNum(input.foundedYear, base.foundedYear),
     fmcsaSafetyRating: input.fmcsaSafetyRating || base.fmcsaSafetyRating,
     fmcsaComplaints: safeNum(input.fmcsaComplaints, base.fmcsaComplaints),
-    fmcsaShipments: safeNum(input.fmcsaShipments, base.fmcsaShipments),
+    // Older saved lists hold an estimate here. It was never a reported count.
+    fmcsaShipments: null,
     bbbRating: input.bbbRating || base.bbbRating,
     bbbAccredited: Boolean(input.bbbAccredited),
     coverage: (input.coverage as Region) || base.coverage,

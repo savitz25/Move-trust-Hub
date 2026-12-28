@@ -6,6 +6,7 @@ import type { LocalMover } from '@/lib/local-movers/types';
 import { buildCompanyProfileHref } from '@/lib/directory/profile-back-link';
 import { CompanyProfileLink } from '@/components/directory/company-profile-link';
 import {
+  countyCardAuthorityConfirmed,
   countyCardTypeScope,
   listedMoverProfileSlug,
 } from '@/lib/local-movers/county-card-authority';
@@ -151,6 +152,9 @@ export function LocalMoverCard({
                   usdotNumber: stateOnly ? undefined : mover.usdotNumber,
                   mcNumber: stateOnly ? undefined : mover.mcNumber,
                   services: mover.services,
+                  authorityActive: !stateOnly && countyCardAuthorityConfirmed(mover) ? true : mover.authorityActive,
+                  outOfService: mover.outOfService,
+                  usdotStatus: mover.usdotStatus,
                 }}
               />
             </div>

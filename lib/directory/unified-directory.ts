@@ -81,7 +81,7 @@ const getUnifiedDirectoryCompaniesCached = unstable_cache(
   () => buildUnifiedDirectory(getCompaniesStrict),
   // v26: a failed company read throws inside the cache instead of storing the seed list.
   // v28: snapshot records carry no authority, verified or interstate claim of their own.
-  ['unified-movers-directory-v28-snapshot-claims'],
+  ['unified-movers-directory-v29-authority-evidence'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

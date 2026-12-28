@@ -24,7 +24,6 @@ const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'price-low', label: 'Price: Low to High (per vehicle)' },
   { value: 'price-high', label: 'Price: High to Low (per vehicle)' },
   { value: 'years', label: 'Years in Business' },
-  { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
 
 function autoSortFromQuery(value: string | null): SortOption {
@@ -32,8 +31,7 @@ function autoSortFromQuery(value: string | null): SortOption {
     value === 'name' ||
     value === 'price-low' ||
     value === 'price-high' ||
-    value === 'years' ||
-    value === 'complaints'
+    value === 'years'
   ) {
     return value;
   }
@@ -105,11 +103,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
           return b.avgPricePerMove - a.avgPricePerMove;
         case 'years':
           return b.yearsInBusiness - a.yearsInBusiness;
-        case 'complaints': {
-          const ratioA = a.fmcsaComplaints / Math.max(a.fmcsaShipments, 1);
-          const ratioB = b.fmcsaComplaints / Math.max(b.fmcsaShipments, 1);
-          return ratioA - ratioB;
-        }
         default:
           return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
       }
@@ -138,10 +131,9 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
     setFilters({ sort: 'name', maxPrice: 3000, coverage: 'Any', onlyVerified: false, search: '' });
   };
 
-  const getComplaintRatio = (company: Company) => {
-    if (!company.fmcsaShipments) return 0;
-    return Number(((company.fmcsaComplaints / company.fmcsaShipments) * 1000).toFixed(2));
-  };
+  // A recorded count only. No source reports shipments, so there is no rate.
+  const complaintsLabel = (company: Company) =>
+    company.fmcsaComplaintsRecorded === true ? String(company.fmcsaComplaints) : 'Not available';
 
   return (
     <div>
@@ -281,8 +273,8 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                     <div className="font-semibold">${company.avgPricePerMove.toLocaleString()}</div>
                   </div>
                   <div>
-                    <div className="text-xs text-muted-foreground">COMPLAINT RATIO</div>
-                    <div className="font-semibold">{(company.fmcsaComplaints / Math.max(company.fmcsaShipments, 1) * 1000).toFixed(1)}</div>
+                    <div className="text-xs text-muted-foreground">FMCSA COMPLAINTS (2YR)</div>
+                    <div className="font-semibold">{complaintsLabel(company)}</div>
                   </div>
                 </div>
 
@@ -336,7 +328,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
               <tr className="border-b bg-muted/30">
                 <th className="text-left p-3">Company</th>
                 <th className="text-left p-3">Avg Price</th>
-                <th className="text-left p-3">Complaints/1k</th>
+                <th className="text-left p-3">FMCSA complaints (2yr)</th>
                 <th className="text-left p-3">Years</th>
                 <th className="p-3"></th>
               </tr>
@@ -357,7 +349,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                     </div>
                   </td>
                   <td className="p-3">${c.avgPricePerMove.toLocaleString()}</td>
-                  <td className="p-3">{(c.fmcsaComplaints / Math.max(c.fmcsaShipments, 1) * 1000).toFixed(1)}</td>
+                  <td className="p-3">{complaintsLabel(c)}</td>
                   <td className="p-3">
                     {resolveYearsInBusiness(c.yearsInBusiness, c.foundedYear) ?? '—'}
                   </td>

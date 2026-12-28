@@ -35,7 +35,6 @@ import {
   normalizeCompaniesForDisplay,
 } from '@/lib/directory/normalize-company';
 import { parseCarrierNumber } from '@/lib/verify-dot/schema';
-import { shouldShowComplaintRatio } from '@/lib/data-quality/metrics';
 import { getAutoTransportEvidence } from '@/lib/directory/auto-transport-evidence';
 import { parseDirectoryResearchQuery, queryPlanServices } from '@/lib/directory/parse-directory-research-query';
 import { stateCodeToName } from '@/lib/directory/coverage-filter';
@@ -148,11 +147,11 @@ const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'price-low', label: 'Price: Low to High' },
   { value: 'price-high', label: 'Price: High to Low' },
   { value: 'years', label: 'Years in Business' },
-  { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
 
-/** Stored ratings are not shown, so an old link that sorts by them uses name order. */
-const isRatingSort = (value: string) => value === 'rating' || value === 'reviews';
+/** Ratings and complaint ratios are not shown, so an old link that sorts by them uses name order. */
+const isRetiredSort = (value: string) =>
+  value === 'rating' || value === 'reviews' || value === 'complaints';
 
 interface Props {
   /** First page of results (server-side offset 0). */
@@ -194,7 +193,7 @@ export function DirectoryClient({
       if (!requested || requested === 'reputation') {
         return initialSearch.trim() ? 'relevance' : 'name';
       }
-      return isRatingSort(requested) ? 'name' : requested;
+      return isRetiredSort(requested) ? 'name' : requested;
     })(),
     minRating: 0,
     maxPrice: Number(searchParams.get('maxPrice')) || 12000,
@@ -708,25 +707,15 @@ export function DirectoryClient({
                   <th className="text-left pl-5">Company</th>
                   <th>Avg Price</th>
                   <th>Years</th>
-                  <th>Complaints /1k</th>
+                  <th>Complaints (2yr)</th>
                   <th className="text-right pr-4">Actions</th>
                 </tr>
               </thead>
               <tbody>
                 {companies.map((c) => {
-                  const showComplaints =
-                    c.fmcsaComplaintsRecorded === true &&
-                    shouldShowComplaintRatio({
-                      complaints: Number(c.fmcsaComplaints) || 0,
-                      shipments: Number(c.fmcsaShipments) || 0,
-                    });
-                  const shipments = Math.max(Number(c.fmcsaShipments) || 0, 1);
-                  const ratio = showComplaints
-                    ? (
-                        ((Number(c.fmcsaComplaints) || 0) / shipments) *
-                        1000
-                      ).toFixed(1)
-                    : null;
+                  // A recorded count only. No source reports shipments, so there is no rate.
+                  const complaints =
+                    c.fmcsaComplaintsRecorded === true ? String(c.fmcsaComplaints) : 'Not available';
                   const selected = compareStore.isSelected(c.slug);
                   return (
                     <tr key={c.id || c.slug} className="hover:bg-muted/40 border-b last:border-0">
@@ -765,7 +754,7 @@ export function DirectoryClient({
                       <td className="text-center">
                         —
                       </td>
-                      <td className="text-center text-xs">{ratio ?? '—'}</td>
+                      <td className="text-center text-xs">{complaints}</td>
                       <td className="text-right pr-4">
                         <div
                           className="flex justify-end gap-2"

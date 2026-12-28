@@ -17,6 +17,11 @@ export type LocalMoverInput = {
   usdotNumber?: string | null;
   mcNumber?: string | null;
   isLocalOnly?: boolean;
+  /** Authority facts on file. Omitted or null means unknown, never active. */
+  authorityActive?: boolean | null;
+  outOfService?: boolean | null;
+  usdotStatus?: string | null;
+  saferHhgAuditCategory?: string | null;
 };
 
 function usdotDigits(value: string | null | undefined): string {

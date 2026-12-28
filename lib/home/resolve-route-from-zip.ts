@@ -1,5 +1,6 @@
 import 'server-only';
 
+import { hasConfirmedInterstateAuthority } from '@/lib/fmcsa/interstate-authority';
 import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
 import { getUnifiedDirectoryCompanies } from '@/lib/directory/unified-directory';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
@@ -51,7 +52,7 @@ export type HomeRouteMover = {
   /** local (county) → state → national for shortlist ranking UI */
   coverageTier?: MoverCoverageTier;
   /** Fact that confirmed household-goods eligibility for this shortlist. */
-  householdGoodsEvidence?: HouseholdGoodsEvidence;
+  householdGoodsEvidence?: HouseholdGoodsEvidence | null;
   /** SAFER HHG audit, cargo, reviewed SAFER, or the FL/NJ SAFER licensing backfill. Not the default gate. */
   householdGoodsAuthorityOnFile?: boolean;
   /** Named review source. A catalog rating without this stays off the card. */
@@ -125,7 +126,8 @@ export function householdGoodsAuthorityOnFile(company: RankedCompany): boolean {
     );
   }
   return (
-    company.householdGoodsEvidence === 'fmcsa_cargo' ||
+    // A cargo listing is not authority, so it counts only with active authority on file.
+    (company.householdGoodsEvidence === 'fmcsa_cargo' && hasConfirmedInterstateAuthority(company)) ||
     company.householdGoodsEvidence === 'reviewed_safer' ||
     hasBackfilledHouseholdGoodsMotorCarrier(company.usdotNumber)
   );

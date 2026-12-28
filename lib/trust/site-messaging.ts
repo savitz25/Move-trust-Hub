@@ -74,7 +74,7 @@ export const VERIFICATION_BADGE_LEGEND = [
     id: 'fmcsa',
     label: 'FMCSA record checked',
     description:
-      'Licensed by the U.S. Department of Transportation for interstate (state-to-state) moves. We confirmed active operating authority and a satisfactory FMCSA safety rating on our most recent public SAFER check.',
+      'Active operating authority was on file at our most recent FMCSA check. A USDOT or MC number alone does not earn this badge. The FMCSA safety rating is shown separately.',
   },
   {
     id: 'fmcsa-warning',

@@ -50,7 +50,10 @@ export type DotLicenseFields = Pick<
   'usdotNumber' | 'mcNumber' | 'authorityActive' | 'outOfService' | 'usdotStatus'
 >;
 
-/** Active interstate authority from DOT/FMCSA sync — basis for the factual directory badge. */
+/**
+ * Active operating authority on file from an FMCSA check — basis for the factual directory
+ * badge. A USDOT or MC number, or an ACTIVE USDOT registration, is not operating authority.
+ */
 export function hasActiveDotLicense(company: DotLicenseFields): boolean {
   if (!hasDisplayableDotRecord(company)) return false;
   if (company.outOfService) return false;
@@ -58,19 +61,14 @@ export function hasActiveDotLicense(company: DotLicenseFields): boolean {
   if (company.usdotStatus === 'OUT OF SERVICE' || company.usdotStatus === 'INACTIVE') {
     return false;
   }
-  if (company.authorityActive === true || company.usdotStatus === 'ACTIVE') return true;
-  // Displayable DOT on file without inactive/OOS flags
-  return true;
+  return company.authorityActive === true;
 }
 
 /**
  * FMCSA badge status for public directory UI.
- * - Active DOT carriers → verified (never "unverified" when listed)
+ * - Active operating authority on file → verified
  * - Safety issues → warning; authority issues → critical
- * - Incomplete refresh data → null (badge hidden; the directory badge still covers DOT/MC)
- *
- * Public listings must never show "FMCSA Unverified" — that contradicts site-wide
- * "DOT/MC verification on every interstate carrier" claims.
+ * - Authority unknown → null (no badge; a USDOT or MC number alone earns none)
  */
 export function deriveFmcsaVerificationStatus(
   company: CompanyVerificationFields
@@ -93,7 +91,7 @@ export function deriveFmcsaVerificationStatus(
     return 'warning';
   }
 
-  // Displayable DOT with active/unknown-but-not-revoked authority → verified
+  // Active operating authority on file → verified
   if (hasActiveDotLicense(company)) {
     return 'verified';
   }

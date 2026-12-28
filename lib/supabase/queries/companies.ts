@@ -327,11 +327,19 @@ export function mapCompanyRow(
     fmcsaSafetyRating,
     fmcsaComplaints: verifiedComplaints ?? 0,
     fmcsaComplaintsRecorded: verifiedComplaints != null,
-    fmcsaShipments: (row.fmcsa_shipments as number) || 0,
+    // The column is an internal estimate (floor 1,000), not a count FMCSA reported.
+    fmcsaShipments: null,
     fmcsaLastChecked: (row.fmcsa_last_checked as string) || null,
     authorityActive: row.authority_active as boolean | null | undefined,
-    outOfService: Boolean(row.out_of_service),
-    complaintsLast12m: (row.complaints_last_12m as number) ?? (row.fmcsa_complaints as number) ?? 0,
+    // False is the column's default, so it means "no order" only after an FMCSA check.
+    outOfService:
+      row.out_of_service === true
+        ? true
+        : row.out_of_service === false && row.fmcsa_last_checked
+          ? false
+          : null,
+    // Only a complaints-API count. The columns default to 0 when FMCSA was never asked.
+    complaintsLast12m: verifiedComplaints ?? undefined,
     revocationDate: (row.revocation_date as string) || null,
     fmcsaDataHash: (row.data_hash as string) || null,
     bbbRating: 'NR',
@@ -566,7 +574,7 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
 const getCompaniesDataCached = unstable_cache(
   fetchCompaniesFromDatabase,
   // v11: display-enrichment resolver + strict BBB grades + progressive legacy columns
-  ['companies-directory-v22-no-third-party'],
+  ['companies-directory-v23-authority-evidence'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

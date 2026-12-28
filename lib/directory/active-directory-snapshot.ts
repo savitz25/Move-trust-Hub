@@ -23,7 +23,7 @@ import type { Company } from '@/types';
  * - complaint counts and shipments (the converter used to set 1,000 shipments);
  * - authority, out-of-service, USDOT status and the verified flag. The directory used to
  *   mark every snapshot record ACTIVE and verified, including 308 with no USDOT;
- * - interstate scope for a record with no USDOT;
+ * - interstate scope: a listed USDOT or MC number does not show interstate authority;
  * - a city that is a street fragment ("1743 US-9"): an address piece, not a city.
  */
 
@@ -46,7 +46,6 @@ export function snapshotMoverToDirectoryCompany(mover: LocalMover): Company {
     ...mover,
     city: city && !isStreetFragment(city) ? city : '',
   });
-  const hasUsdot = Boolean((mover.usdotNumber || '').replace(/\D/g, ''));
   return {
     ...base,
     overallRating: 0,
@@ -56,12 +55,12 @@ export function snapshotMoverToDirectoryCompany(mover: LocalMover): Company {
     bbbAccredited: false,
     fmcsaComplaints: 0,
     fmcsaComplaintsRecorded: false,
-    fmcsaShipments: 0,
+    fmcsaShipments: null,
     fmcsaSafetyRating: 'Not Rated',
     authorityActive: null,
-    outOfService: undefined,
+    outOfService: null,
     usdotStatus: null,
     isVerified: false,
-    serviceScope: hasUsdot ? 'interstate' : null,
+    serviceScope: null,
   };
 }

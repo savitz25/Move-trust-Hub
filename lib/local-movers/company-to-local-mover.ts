@@ -115,7 +115,8 @@ export function companyToLocalMover(company: CompanyMoverSource): LocalMover {
     entityType: company.entity_type ?? null,
     lastUpdated: lastUpdated || undefined,
     recentlyAdded: isRecentlyAdded(lastUpdated),
-    outOfService: regulatoryStanding.outOfServiceOrder,
+    outOfService:
+      regulatoryStanding.outOfServiceOrder || (company.out_of_service === false ? false : undefined),
     authorityActive:
       company.authority_active === undefined ? null : company.authority_active,
     usdotStatus: resolveUsdotStatus(regulatoryStanding),

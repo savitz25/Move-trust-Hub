@@ -295,11 +295,11 @@ describe('unified directory cache', () => {
     mod = load<Unified>('../directory/unified-directory');
     await mod.getUnifiedDirectoryCompanies();
     const keys = stored.map((entry) => entry.key);
-    assert.ok(keys.includes('companies-directory-v22-no-third-party'));
-    assert.ok(keys.includes('unified-movers-directory-v28-snapshot-claims'));
-    const unified = stored.find((entry) => entry.key === 'unified-movers-directory-v28-snapshot-claims')!.value as { slug: string }[];
+    assert.ok(keys.includes('companies-directory-v23-authority-evidence'));
+    assert.ok(keys.includes('unified-movers-directory-v29-authority-evidence'));
+    const unified = stored.find((entry) => entry.key === 'unified-movers-directory-v29-authority-evidence')!.value as { slug: string }[];
     assert.ok(unified.some((company) => company.slug === 'live-mover'));
-    const live = stored.find((entry) => entry.key === 'companies-directory-v22-no-third-party')!.value as { slug: string }[];
+    const live = stored.find((entry) => entry.key === 'companies-directory-v23-authority-evidence')!.value as { slug: string }[];
     assert.deepEqual(live.map((company) => company.slug), ['live-mover']);
   });
 });

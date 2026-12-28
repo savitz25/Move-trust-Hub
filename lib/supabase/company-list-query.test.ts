@@ -74,7 +74,7 @@ describe('legacy company list query shape', () => {
       companiesSource.indexOf('const getCompaniesDataCached'),
       companiesSource.indexOf('export const getCompaniesCached')
     );
-    assert.match(cache, /companies-directory-v22-no-third-party/);
+    assert.match(cache, /companies-directory-v23-authority-evidence/);
     assert.match(cache, /revalidate: 300/);
   });
 

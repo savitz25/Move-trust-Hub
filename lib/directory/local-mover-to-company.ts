@@ -37,7 +37,8 @@ export function localMoverToCompany(mover: LocalMover): Company {
     mcNumber: mover.mcNumber || '',
     fmcsaSafetyRating: mover.fmcsaSafetyRating || 'Not Rated',
     fmcsaComplaints: 0,
-    fmcsaShipments: 1000,
+    fmcsaComplaintsRecorded: false,
+    fmcsaShipments: null,
     bbbRating: 'NR',
     bbbAccredited: false,
     overallRating: 0,
@@ -47,6 +48,8 @@ export function localMoverToCompany(mover: LocalMover): Company {
     avgPricePerMove: 0,
     priceRange: '$$',
     coverage: 'Continental US',
+    // The value above is a default, not a coverage statement.
+    coverageListed: false,
     services: mapServices(mover.services),
     specialties: mover.specialties || [],
     ratingBreakdown: {
@@ -56,7 +59,8 @@ export function localMoverToCompany(mover: LocalMover): Company {
       twoStar: 0,
       oneStar: 0,
     },
-    isVerified: Boolean(mover.usdotNumber),
+    // A listed USDOT number is not a verification.
+    isVerified: false,
     lastUpdated: '',
   });
 }

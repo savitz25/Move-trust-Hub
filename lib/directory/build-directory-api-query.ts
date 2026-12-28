@@ -15,7 +15,6 @@ const SORT_OPTIONS = new Set<SortOption>([
   'price-low',
   'price-high',
   'years',
-  'complaints',
 ]);
 
 function firstParam(

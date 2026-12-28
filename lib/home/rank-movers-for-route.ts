@@ -1,4 +1,5 @@
 import { SAFER_HHG_CONFIRMED_NON_MOVER } from '@/lib/fmcsa/household-goods-cargo';
+import { hasConfirmedInterstateAuthority } from '@/lib/fmcsa/interstate-authority';
 import { companyResolvesAsLocalMover } from '@/lib/companies/is-local-mover';
 import { haversineMiles } from '@/lib/destinations/hub-proximity';
 import { extractStateCodeFromHeadquarters, stateCodeToSlug } from '@/lib/directory/coverage-filter';
@@ -100,16 +101,27 @@ export function classifyMoverCoverage(
 
 export type RankedCompany = Company & {
   coverageTier: MoverCoverageTier;
-  /** Fact that confirmed household-goods eligibility. */
-  householdGoodsEvidence: HouseholdGoodsEvidence;
+  /** Fact that confirmed household-goods eligibility. Null for companies that are only on file. */
+  householdGoodsEvidence: HouseholdGoodsEvidence | null;
   /** Approximate miles from the pickup point to the headquarters. Null when unknown. */
   pickupMiles: number | null;
   /** How pickupMiles was measured. Null when unknown. */
   pickupDistanceBasis: PickupDistanceBasis | null;
 };
 
-/** Federal interstate authority signal stored on the company. Not a quality score. */
+/**
+ * Active interstate authority confirmed by a record on file. A USDOT or MC number, or an
+ * "interstate" label, does not count. Not a quality score.
+ */
 export function hasInterstateAuthority(company: Company): boolean {
+  return hasConfirmedInterstateAuthority(company);
+}
+
+/**
+ * Listed as interstate, or carries a federal number. This only keeps the company behind
+ * "Show all companies on file". It never makes it a confirmed mover.
+ */
+function isInterstateListingOnFile(company: Company): boolean {
   if (company.serviceScope === 'intrastate') return false;
   if (company.serviceScope === 'interstate') return true;
   return Boolean(company.usdotNumber?.trim() || company.mcNumber?.trim());
@@ -440,8 +452,9 @@ export function pickupDistanceMiles(company: Company, place: UsZipPlace): number
 
 /**
  * Pickup-state companies stay. Other states stay only when they publish
- * national coverage. Interstate routes also require interstate authority,
- * so a neighboring intrastate mover is not listed as if it served the pickup.
+ * national coverage. Interstate routes also require confirmed interstate
+ * authority, so a neighboring intrastate mover, or one with only a USDOT or MC
+ * number, is not listed as if it could make the move.
  * Household-goods eligibility is checked separately (householdGoodsEvidence).
  */
 export function servesPickupShortlist(
@@ -449,14 +462,16 @@ export function servesPickupShortlist(
   place: UsZipPlace,
   interstate: boolean
 ): boolean {
+  if (!isInPickupArea(company, place)) return false;
+  return !interstate || hasInterstateAuthority(company);
+}
+
+function isInPickupArea(company: Company, place: UsZipPlace): boolean {
   const resolved = resolveHeadquarters(company, place);
   const inPickup = resolved
     ? resolved.stateCode === place.stateCode.toUpperCase()
     : hqInState(company.headquarters || '', place);
-  const national = isNationalCarrier(company) || isReviewedNationalVanLine(company);
-  if (!inPickup && !national) return false;
-  if (!interstate) return true;
-  return hasInterstateAuthority(company);
+  return inPickup || isNationalCarrier(company) || isReviewedNationalVanLine(company);
 }
 
 /**
@@ -524,7 +539,8 @@ export function collectShortlist(
   const confirmed: RankedCompany[] = [];
   const hidden: RankedCompany[] = [];
   for (const c of companies) {
-    if (!servesPickupShortlist(c, place, interstate)) continue;
+    if (!isInPickupArea(c, place)) continue;
+    if (interstate && !isInterstateListingOnFile(c) && !hasInterstateAuthority(c)) continue;
     if (isOutOfServiceOrInactive(c)) continue;
     const evidence = householdGoodsEvidence(c, { interstate, localSlugs });
     // An audit that does not support this route keeps the company out of every section,
@@ -536,12 +552,15 @@ export function collectShortlist(
       evidence === 'reviewed_safer' ||
       evidence === 'state_listed_local' ||
       evidence === 'county_assignment';
-    const confirmedMover = proven || isDefaultActiveAuthorityCarrier(c);
+    const confirmedMover =
+      servesPickupShortlist(c, place, interstate) &&
+      (proven || isDefaultActiveAuthorityCarrier(c));
     const distance = hasPickupPoint ? pickupDistance(c, place) : null;
     const row: RankedCompany = {
       ...c,
       coverageTier: classifyMoverCoverage(c, place, county, localSlugs),
-      householdGoodsEvidence: evidence ?? 'active_operating_authority',
+      householdGoodsEvidence:
+        evidence ?? (isDefaultActiveAuthorityCarrier(c) ? 'active_operating_authority' : null),
       pickupMiles: distance?.miles ?? null,
       pickupDistanceBasis: distance?.basis ?? null,
     };
