@@ -6,10 +6,13 @@ import type { Company } from '@/types';
 
 /**
  * Directory company profile schema — FMCSA identifiers, no fabricated AggregateRating.
- * Community ratings live on /company/[slug] with moderated Supabase reviews only.
+ * Community ratings live on /companies/[slug] with moderated Supabase reviews only.
  * Google/BBB snapshots are never emitted as Review / AggregateRating.
  */
-export function buildCompanyDirectorySchemaGraph(company: Company) {
+export function buildCompanyDirectorySchemaGraph(
+  company: Company,
+  options?: { description?: string },
+) {
   const canonical = `${SITE_URL}/companies/${company.slug}`;
   const publicName = (company.name || '').replace(/\s+/g, ' ').trim() || 'Moving company';
   const typeBadges = resolveCompanyTypeBadgesFromCompany(company);
@@ -22,16 +25,21 @@ export function buildCompanyDirectorySchemaGraph(company: Company) {
     ? (['Organization', 'ProfessionalService'] as const)
     : (['LocalBusiness', 'MovingCompany'] as const);
 
+  const supplied = options?.description?.replace(/\s+/g, ' ').trim();
   const baseDescription =
+    supplied ||
     company.shortDescription?.trim() ||
     company.description?.trim() ||
     `${publicName} research profile on Move Trust Hub.`;
 
-  const roleNote = isBrokerOnly
-    ? ' Household goods broker — arranges transportation with motor carriers; does not itself operate as the hauling carrier unless carrier authority is also held.'
-    : isCarrierBroker
-      ? ' Holds both motor carrier and broker authority — confirm in writing who will physically transport the shipment.'
-      : '';
+  const roleNote =
+    supplied
+      ? ''
+      : isBrokerOnly
+        ? ' Household goods broker — arranges transportation with motor carriers; does not itself operate as the hauling carrier unless carrier authority is also held.'
+        : isCarrierBroker
+          ? ' Holds both motor carrier and broker authority — confirm in writing who will physically transport the shipment.'
+          : '';
 
   const hq = parseHeadquarters(company.headquarters);
   const additionalProperty: Array<Record<string, unknown>> = [];
