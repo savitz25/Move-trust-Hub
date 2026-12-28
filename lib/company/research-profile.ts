@@ -70,7 +70,26 @@ export function formatObservedRefresh(iso: string | null | undefined): string | 
   return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 }
 
-const PROFILE_TITLE_LIMIT = 65;
+/** Brand suffix added by the document-title helper. Dropped first when a title is long. */
+const BRAND_SUFFIX = ' | Move Trust Hub';
+/**
+ * The old cap was 65 characters and it cut the company name. The cap now covers
+ * that page title plus the brand suffix. Past the cap, drop the brand, then
+ * " · USDOT {n}", then the role phrase. The name stays whole.
+ */
+const PROFILE_DOCUMENT_TITLE_LIMIT = 65 + BRAND_SUFFIX.length;
+
+const CONFIRMED_HHG_EVIDENCE = new Set([
+  'safer_hhg_audit',
+  'reviewed_safer',
+  'fmcsa_cargo',
+]);
+
+const UNCONFIRMED_EVIDENCE = new Set([
+  'active_operating_authority',
+  'county_assignment',
+  'state_listed_local',
+]);
 
 type ProfileSeoCompany = Pick<Company, 'name' | 'usdotNumber'> &
   Partial<
@@ -97,37 +116,63 @@ type ProfileSeoCompany = Pick<Company, 'name' | 'usdotNumber'> &
     >
   >;
 
-function profileRolePhrase(company: ProfileSeoCompany): string {
+type ProfileTitleGroup = 'A' | 'B' | 'C';
+
+/**
+ * "Licensed", "Mover" as a role, and "household-goods" are used only when
+ * household goods is confirmed. "Broker, Not a Mover" is the broker phrase.
+ */
+function profileTitleParts(
+  company: ProfileSeoCompany,
+  evidence: string | null,
+  group: ProfileTitleGroup | undefined,
+): { phrase: string; usdotAfterRole: boolean } {
   const role = researchRole(company);
-  const usdot = company.usdotNumber?.trim();
-  if (role === 'Broker') return 'Broker, Not a Mover';
-  if (role === 'Carrier / Broker') return 'Mover and Broker';
-  if (role === 'Carrier') {
-    if (company.serviceScope === 'intrastate') return 'In-State Mover';
-    return usdot ? 'Licensed Interstate Mover' : 'Interstate Mover';
+  const confirmed = CONFIRMED_HHG_EVIDENCE.has(evidence ?? '');
+  if (group === 'C') return { phrase: 'FMCSA Record', usdotAfterRole: false };
+  if (group === 'B' || (role === 'Broker' && !(group === 'A' && confirmed))) {
+    return { phrase: 'Broker, Not a Mover', usdotAfterRole: true };
   }
-  return 'Moving Company';
+  if (confirmed && role === 'Carrier / Broker') {
+    return { phrase: 'Mover and Broker', usdotAfterRole: true };
+  }
+  if (confirmed && (role === 'Carrier' || group === 'A')) {
+    return { phrase: 'Licensed Interstate Mover', usdotAfterRole: true };
+  }
+  if (UNCONFIRMED_EVIDENCE.has(evidence ?? '') || group === 'A') {
+    return { phrase: 'License & FMCSA Record', usdotAfterRole: false };
+  }
+  return { phrase: 'FMCSA Record', usdotAfterRole: false };
 }
 
-function fitProfileTitle(name: string, suffix: string): string {
-  const clean = name.replace(/\s+/g, ' ').trim() || 'Moving company';
-  if (clean.length + suffix.length <= PROFILE_TITLE_LIMIT) return `${clean}${suffix}`;
-  const room = PROFILE_TITLE_LIMIT - suffix.length - 1;
-  if (room < 12) return `${clean}${suffix}`;
-  let cut = clean.slice(0, room).trimEnd();
-  const cutMidWord = room < clean.length && clean[room] !== ' ';
-  if (cutMidWord) {
-    const lastSpace = cut.lastIndexOf(' ');
-    if (lastSpace >= 12) cut = cut.slice(0, lastSpace);
-  }
-  return `${cut}…${suffix}`;
+function fitProfileDocumentTitle(
+  name: string,
+  phrase: string,
+  usdot: string,
+  usdotAfterRole: boolean,
+): string {
+  const withUsdot = !usdot
+    ? `${name}: ${phrase}`
+    : usdotAfterRole
+      ? `${name}: ${phrase} · USDOT ${usdot}`
+      : `${name} · USDOT ${usdot}: ${phrase}`;
+  const branded = `${withUsdot}${BRAND_SUFFIX}`;
+  if (branded.length <= PROFILE_DOCUMENT_TITLE_LIMIT) return branded;
+  if (withUsdot.length <= PROFILE_DOCUMENT_TITLE_LIMIT) return withUsdot;
+  const noUsdot = `${name}: ${phrase}`;
+  if (noUsdot.length <= PROFILE_DOCUMENT_TITLE_LIMIT) return noUsdot;
+  return name;
 }
 
-export function profileSeoTitle(company: ProfileSeoCompany): string {
-  const phrase = profileRolePhrase(company);
-  const usdot = company.usdotNumber?.trim();
-  const suffix = usdot ? `: ${phrase} · USDOT ${usdot}` : `: ${phrase}`;
-  return fitProfileTitle(company.name || 'Moving company', suffix);
+export function profileSeoTitle(
+  company: ProfileSeoCompany,
+  evidence: string | null = null,
+  group?: ProfileTitleGroup,
+): string {
+  const name = (company.name || 'Moving company').replace(/\s+/g, ' ').trim() || 'Moving company';
+  const usdot = company.usdotNumber?.trim() ?? '';
+  const parts = profileTitleParts(company, evidence, group);
+  return fitProfileDocumentTitle(name, parts.phrase, usdot, parts.usdotAfterRole);
 }
 
 function formatRecordChecked(iso: string | null | undefined): string | null {

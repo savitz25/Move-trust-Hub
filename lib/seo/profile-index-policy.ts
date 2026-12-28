@@ -84,23 +84,66 @@ function isActiveAuthorityCode(code: unknown): boolean {
   return normalized === 'A' || normalized === 'ACTIVE';
 }
 
-function activeBrokerAuthority(company: Company): boolean {
-  const raw = company.fmcsaRaw;
-  if (!raw) return false;
-  return (
-    isActiveAuthorityCode(raw.brokerAuthorityStatus) ||
-    isActiveAuthorityCode(raw.brokerAuthority)
-  );
+/** An audit is on file and it names a company that is not a household-goods mover. */
+const AUDIT_NON_MOVER_C = new Set([
+  'general_freight_only',
+  'hhg_freight_forwarder',
+  'not_authorized_or_oos',
+  'unknown_inactive_record',
+  'unclassified',
+  'unverified',
+]);
+
+const CONFIRMED_HHG_EVIDENCE = new Set<HouseholdGoodsEvidence>([
+  'safer_hhg_audit',
+  'reviewed_safer',
+  'fmcsa_cargo',
+]);
+
+function auditCategory(company: Company): string | null {
+  const category = company.saferHhgAuditCategory;
+  if (category == null) return null;
+  const trimmed = String(category).trim();
+  return trimmed || null;
 }
 
-function householdGoodsBrokerSignal(company: Company): boolean {
-  if (company.saferHhgAuditCategory === 'broker_hhg_only') return true;
-  if (company.householdGoodsCargoListed === true) return true;
-  const rawEntity = company.fmcsaRaw
-    ? String(company.fmcsaRaw.entityType ?? company.fmcsaRaw.entity_type ?? '')
-    : '';
-  const text = [company.entityType, ...(company.services ?? []), rawEntity].filter(Boolean).join(' ');
-  return /\bhhg\b|household\s*goods/i.test(text) && /broker/i.test(text);
+function storedCarrierSide(company: Company): boolean {
+  const entity = String(company.entityType ?? '');
+  if (/carrier/i.test(entity)) return true;
+  return (company.services ?? []).some((service) => /carrier/i.test(String(service)));
+}
+
+function hasActiveUsdot(company: Company, indexOutOfService: boolean): boolean {
+  const digits = String(company.usdotNumber ?? '').replace(/\D+/g, '').replace(/^0+/, '');
+  if (!digits) return false;
+  if (!indexOutOfService && isOutOfServiceOrInactive(company)) return false;
+  return true;
+}
+
+/**
+ * FMCSA's own listing, not the stored entity column. The stored column can say
+ * Carrier while the census or authority flags say broker.
+ */
+function fmcsaListsAsBroker(company: Company): 'broker' | 'carrier_broker' | null {
+  const role = profileResearchRole(company);
+  if (role === 'Broker') return 'broker';
+  if (role === 'Carrier / Broker') return 'carrier_broker';
+  const raw = company.fmcsaRaw;
+  if (!raw) return null;
+  const censusRecord =
+    raw.censusTypeId && typeof raw.censusTypeId === 'object'
+      ? (raw.censusTypeId as Record<string, unknown>)
+      : null;
+  const census = String(
+    censusRecord?.censusTypeDesc ??
+      censusRecord?.censusType ??
+      raw.entityType ??
+      raw.entity_type ??
+      '',
+  ).trim();
+  if (/carrier\s*\/\s*broker/i.test(census)) return 'carrier_broker';
+  if (/^broker$/i.test(census)) return 'broker';
+  return null;
 }
 
 /**
@@ -137,13 +180,25 @@ function shortlistWouldConfirm(company: Company, flags?: ProfileIndexFlags): Hou
   return null;
 }
 
-function isActiveHouseholdGoodsBroker(company: Company): boolean {
-  if (company.authorityActive === false) return false;
-  if (!householdGoodsBrokerSignal(company)) return false;
-  const role = profileResearchRole(company);
-  if (role === 'Broker') return true;
-  if (role === 'Carrier / Broker') return activeBrokerAuthority(company);
-  return false;
+/**
+ * Active broker authority. A pure broker with current authority and no inactive
+ * broker code counts: many rows store that on authority_active, not a second flag.
+ * Carrier/broker needs the broker authority code, because authority_active can
+ * be the carrier side only.
+ */
+function brokerAuthorityIsActive(company: Company, listed: 'broker' | 'carrier_broker'): boolean {
+  const raw = company.fmcsaRaw;
+  if (
+    raw &&
+    (isActiveAuthorityCode(raw.brokerAuthorityStatus) || isActiveAuthorityCode(raw.brokerAuthority))
+  ) {
+    return true;
+  }
+  if (listed !== 'broker' || company.authorityActive !== true) return false;
+  if (!raw) return true;
+  const status = String(raw.brokerAuthorityStatus ?? raw.brokerAuthority ?? '').trim();
+  if (!status) return true;
+  return isActiveAuthorityCode(status);
 }
 
 function decide(group: ProfileIndexGroup, reason: string): ProfileIndexDecision {
@@ -151,10 +206,12 @@ function decide(group: ProfileIndexGroup, reason: string): ProfileIndexDecision 
 }
 
 /**
- * Group A: a company the Move Plan shortlist would confirm (proven household-goods
- * evidence, or the active-authority carrier default). Group B: an active
- * household-goods broker. Group C: noindex,follow. The page still loads.
- * A known role and a dated FMCSA check are required before A or B.
+ * Group A: household goods is confirmed, or the active-authority carrier default
+ * when no audit is on file. Group B: FMCSA lists the company as a broker.
+ * After the SAFER backfill, broker_hhg_only is B and every other non-mover
+ * audit category is C. Until a row has an audit, an active broker with an
+ * active USDOT is B without a household-goods confirmation. A broker is never A.
+ * Group C: noindex,follow. The page still loads.
  */
 export function profileIndexDecision(
   company: Company,
@@ -176,28 +233,51 @@ export function profileIndexDecision(
   if (!isSeoIndexableCompany(company)) {
     return decide('C', company.indexable === false ? 'indexable_false' : 'publication_blocked');
   }
-  if (company.saferHhgAuditCategory === 'unverified') {
-    return decide('C', 'safer_audit_other_usdot');
+
+  const category = auditCategory(company);
+  if (category && AUDIT_NON_MOVER_C.has(category)) {
+    return decide(
+      'C',
+      category === 'unverified' ? 'safer_audit_other_usdot' : `safer_audit:${category}`,
+    );
   }
   if (!indexOutOfService && isOutOfServiceOrInactive(company)) {
     return decide('C', 'out_of_service_or_inactive');
-  }
-
-  if (profileResearchRole(company) === 'Unknown') {
-    return decide('C', 'unknown_role');
   }
   if (!hasDatedFmcsaCheck(company)) {
     return decide('C', 'missing_fmcsa_check');
   }
 
+  // The audit names a household-goods broker. Stored entity type does not matter.
+  if (category === 'broker_hhg_only') {
+    if (!hasActiveUsdot(company, indexOutOfService)) return decide('C', 'broker_usdot_inactive');
+    if (!indexHhgBrokers) return decide('C', 'brokers_disabled');
+    return decide('B', 'hhg_broker');
+  }
+
+  const listed = fmcsaListsAsBroker(company);
+  // No audit yet: active brokers are B. Confirmed household goods on a carrier
+  // record stays A. A stored Carrier column alone must not put a broker in A.
+  if (!category && listed && brokerAuthorityIsActive(company, listed) && hasActiveUsdot(company, indexOutOfService)) {
+    const evidence = profileHouseholdGoodsEvidence(company, flags);
+    if (evidence && CONFIRMED_HHG_EVIDENCE.has(evidence) && storedCarrierSide(company)) {
+      return decide('A', `shortlist:${evidence}`);
+    }
+    if (!indexHhgBrokers) return decide('C', 'brokers_disabled');
+    return decide('B', 'active_broker');
+  }
+  // A pure broker is never a household-goods mover in group A.
+  if (listed === 'broker' && category !== 'authorized_hhg_mover') {
+    return decide('C', 'broker_not_group_a');
+  }
+
+  if (profileResearchRole(company) === 'Unknown') {
+    return decide('C', 'unknown_role');
+  }
+
   const confirmed = shortlistWouldConfirm(company, flags);
   if (confirmed) {
     return decide('A', `shortlist:${confirmed}`);
-  }
-
-  if (isActiveHouseholdGoodsBroker(company)) {
-    if (!indexHhgBrokers) return decide('C', 'brokers_disabled');
-    return decide('B', 'hhg_broker');
   }
 
   return decide('C', 'not_confirmed_hhg');

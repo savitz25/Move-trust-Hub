@@ -3,10 +3,12 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import type { Company } from '@/types';
 import { loadWave1Manifest } from '@/lib/state-hhg/fl/wave-1';
+import { profileSeoTitle } from '@/lib/company/research-profile';
 import {
   INDEX_HHG_BROKERS,
   INDEX_OUT_OF_SERVICE,
   canonicalProfileSlug,
+  profileHouseholdGoodsEvidence,
   profileIndexDecision,
   profileSitemapCompanies,
 } from '@/lib/seo/profile-index-policy';
@@ -153,7 +155,7 @@ test('a household-goods carrier who also brokers stays in group A', () => {
   assert.equal(decision.index, true);
 });
 
-test('group C noindexes general freight, property brokers, and missing USDOT records', () => {
+test('group C noindexes general freight and missing USDOT records; an active broker with no audit is B', () => {
   const freight = profileIndexDecision(
     company({
       slug: 'freight-only',
@@ -167,7 +169,7 @@ test('group C noindexes general freight, property brokers, and missing USDOT rec
   );
   assert.equal(freight.group, 'C');
   assert.equal(freight.index, false);
-  assert.equal(freight.reason, 'not_confirmed_hhg');
+  assert.equal(freight.reason, 'safer_audit:general_freight_only');
 
   const propertyBroker = profileIndexDecision(
     company({
@@ -180,8 +182,22 @@ test('group C noindexes general freight, property brokers, and missing USDOT rec
       serviceScope: 'intrastate',
     }),
   );
-  assert.equal(propertyBroker.group, 'C');
-  assert.equal(propertyBroker.index, false);
+  assert.equal(propertyBroker.group, 'B');
+  assert.equal(propertyBroker.index, true);
+  assert.equal(propertyBroker.reason, 'active_broker');
+
+  const inactiveBroker = profileIndexDecision(
+    company({
+      slug: 'inactive-broker',
+      name: 'Inactive Broker LLC',
+      usdotNumber: '1000011',
+      entityType: 'Broker',
+      services: ['Broker'],
+      authorityActive: false,
+    }),
+  );
+  assert.equal(inactiveBroker.group, 'C');
+  assert.equal(inactiveBroker.index, false);
 
   const noDot = profileIndexDecision(
     company({
@@ -324,11 +340,92 @@ test('index flags can include out-of-service carriers and exclude brokers', () =
 test('profile page says How we check and labels the FMCSA date', () => {
   const page = readFileSync('app/(move)/companies/[slug]/page.tsx', 'utf8');
   assert.match(page, /label="How we check"/);
-  assert.match(page, /profileSeoDescription\(roleCompany, profileHouseholdGoodsEvidence\(roleCompany\)\)/);
+  assert.match(page, /const evidence = profileHouseholdGoodsEvidence\(roleCompany\)/);
+  assert.match(page, /profileSeoTitle\(roleCompany, evidence, indexDecision\.group\)/);
+  assert.match(page, /profileSeoDescription\(roleCompany, evidence\)/);
   assert.match(page, /FMCSA record checked/);
   assert.equal(page.includes('FmcsaLastVerified'), false);
   assert.equal(page.includes('Regulatory data refreshed'), false);
   assert.equal(page.includes('how we vet'), false);
+});
+
+test('SAFER backfill categories pick the group and an honest title', () => {
+  function audited(category: string | null, extra: Partial<Company> = {}) {
+    return company({
+      slug: `audit-${category ?? 'none'}`,
+      name: 'Audit Fixture Movers',
+      usdotNumber: '3000001',
+      entityType: 'Carrier',
+      services: ['Carrier'],
+      authorityActive: true,
+      householdGoodsCargoListed: null,
+      saferHhgAuditCategory: category,
+      ...extra,
+    });
+  }
+
+  const mover = audited('authorized_hhg_mover');
+  const moverDecision = profileIndexDecision(mover);
+  assert.equal(moverDecision.group, 'A');
+  assert.match(
+    profileSeoTitle(mover, profileHouseholdGoodsEvidence(mover), moverDecision.group),
+    /Audit Fixture Movers: Licensed Interstate Mover · USDOT 3000001/,
+  );
+
+  const broker = audited('broker_hhg_only', { entityType: 'Broker', services: ['Broker'] });
+  const brokerDecision = profileIndexDecision(broker);
+  assert.equal(brokerDecision.group, 'B');
+  assert.match(
+    profileSeoTitle(broker, profileHouseholdGoodsEvidence(broker), brokerDecision.group),
+    /Audit Fixture Movers: Broker, Not a Mover · USDOT 3000001/,
+  );
+
+  for (const category of [
+    'general_freight_only',
+    'hhg_freight_forwarder',
+    'not_authorized_or_oos',
+    'unknown_inactive_record',
+    'unverified',
+  ]) {
+    const row = audited(category);
+    const decision = profileIndexDecision(row);
+    assert.equal(decision.group, 'C', category);
+    assert.equal(decision.index, false, category);
+    const title = profileSeoTitle(row, profileHouseholdGoodsEvidence(row), decision.group);
+    assert.match(title, /Audit Fixture Movers · USDOT 3000001: FMCSA Record/, category);
+    assert.doesNotMatch(title, /Licensed|\bMover\b|household-goods/i, category);
+  }
+
+  const fallback = audited(null);
+  const fallbackDecision = profileIndexDecision(fallback);
+  assert.equal(fallbackDecision.group, 'A');
+  const fallbackTitle = profileSeoTitle(
+    fallback,
+    profileHouseholdGoodsEvidence(fallback),
+    fallbackDecision.group,
+  );
+  assert.match(fallbackTitle, /Audit Fixture Movers · USDOT 3000001: License & FMCSA Record/);
+  assert.doesNotMatch(fallbackTitle, /Licensed|\bMover\b|household-goods/i);
+});
+
+test('a stored carrier that FMCSA lists as a broker is group B, not A', () => {
+  const row = company({
+    slug: 'stored-carrier-fmcsa-broker',
+    name: 'Pilo Services LLC',
+    usdotNumber: '3000002',
+    entityType: 'Carrier',
+    services: ['Carrier'],
+    authorityActive: true,
+    householdGoodsCargoListed: null,
+    fmcsaRaw: { entityType: 'BROKER', brokerAuthorityStatus: 'A' },
+  });
+  const decision = profileIndexDecision(row);
+  assert.equal(decision.group, 'B');
+  assert.equal(decision.index, true);
+  assert.match(
+    profileSeoTitle(row, profileHouseholdGoodsEvidence(row), decision.group),
+    /Pilo Services LLC: Broker, Not a Mover · USDOT 3000002/,
+  );
 });
 
 test('sitemap companies are groups A and B, canonical, and deduped', () => {

@@ -160,16 +160,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   );
   const indexDecision = profileIndexDecision(company);
   const roleCompany = companyForRoleDisplay(company);
-  // Absolute self-canonical to clean /companies/{slug} (no query params).
-  // Group C: noindex,follow — the page still loads for a direct URL.
-  return buildMovePageMetadata({
-    title: profileSeoTitle(roleCompany),
-    description: profileSeoDescription(roleCompany, profileHouseholdGoodsEvidence(roleCompany)),
+  const evidence = profileHouseholdGoodsEvidence(roleCompany);
+  // The title already drops "| Move Trust Hub", then USDOT, then the role
+  // phrase when it is long. Pass it through as an absolute title so the
+  // document-title helper does not add the brand back.
+  const title = profileSeoTitle(roleCompany, evidence, indexDecision.group);
+  const metadata = buildMovePageMetadata({
+    title,
+    description: profileSeoDescription(roleCompany, evidence),
     path: `/companies/${company.slug}`,
     noIndex: !indexDecision.index,
     contextualImage: true,
     imageAlt: `${company.name} — moving company research on MoveTrustHub`,
   });
+  return {
+    ...metadata,
+    title: { absolute: title },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, title } : metadata.openGraph,
+    twitter: metadata.twitter ? { ...metadata.twitter, title } : metadata.twitter,
+  };
 }
 
 export default async function CompanyProfilePage({ params }: Props) {

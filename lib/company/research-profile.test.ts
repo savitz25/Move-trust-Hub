@@ -33,34 +33,62 @@ test('authority labels are regulatory not endorsement', () => {
   assert.doesNotMatch(authorityLabel({ authorityActive: true }), /approved|trusted|safe|recommended/i);
 });
 
-test('SEO title leads with the name, states the role, and stays near 60 characters', () => {
-  const carrier = profileSeoTitle({
-    name: 'SHIFL INC',
-    usdotNumber: '3244649',
-    entityType: 'Carrier',
-    services: ['Carrier'],
-  });
-  assert.match(carrier, /^SHIFL INC: Licensed Interstate Mover · USDOT 3244649$/);
-  assert.ok(carrier.length <= 65);
-  const broker = profileSeoTitle({
-    name: 'Perpetuum Moving',
-    usdotNumber: '3022145',
-    entityType: 'Broker',
-    services: ['Broker'],
-  });
-  assert.match(broker, /^Perpetuum Moving: Broker, Not a Mover · USDOT 3022145$/);
-  assert.ok(broker.length <= 65);
-  const unknown = profileSeoTitle({ name: 'SHIFL INC', usdotNumber: '3244649' });
-  assert.match(unknown, /USDOT 3244649/);
-  assert.doesNotMatch(unknown, /best|top|trusted|recommended|safest|legit|reviews/i);
-  const longName = profileSeoTitle({
-    name: 'North American Van Lines of the Greater Midwest',
-    usdotNumber: '9990001',
-    entityType: 'Carrier',
-    services: ['Carrier'],
-  });
-  assert.ok(longName.length <= 65, longName);
-  assert.match(longName, /Licensed Interstate Mover · USDOT 9990001$/);
+test('SEO title follows household-goods evidence and keeps the full name', () => {
+  const confirmed = profileSeoTitle(
+    {
+      name: 'SHIFL INC',
+      usdotNumber: '3244649',
+      entityType: 'Carrier',
+      services: ['Carrier'],
+    },
+    'fmcsa_cargo',
+    'A',
+  );
+  assert.match(confirmed, /^SHIFL INC: Licensed Interstate Mover · USDOT 3244649/);
+  const unconfirmed = profileSeoTitle(
+    {
+      name: 'Freedom Delivery',
+      usdotNumber: '2048484',
+      entityType: 'Carrier',
+      services: ['Carrier'],
+    },
+    'active_operating_authority',
+    'A',
+  );
+  assert.match(unconfirmed, /^Freedom Delivery · USDOT 2048484: License & FMCSA Record/);
+  assert.doesNotMatch(unconfirmed, /Licensed|\bMover\b|household-goods/i);
+  const broker = profileSeoTitle(
+    {
+      name: 'Perpetuum Moving',
+      usdotNumber: '3022145',
+      entityType: 'Broker',
+      services: ['Broker'],
+    },
+    null,
+    'B',
+  );
+  assert.match(broker, /^Perpetuum Moving: Broker, Not a Mover · USDOT 3022145/);
+  const withheld = profileSeoTitle(
+    { name: 'SHIFL INC', usdotNumber: '3244649' },
+    null,
+    'C',
+  );
+  assert.match(withheld, /^SHIFL INC · USDOT 3244649: FMCSA Record/);
+  assert.doesNotMatch(withheld, /Licensed|\bMover\b|household-goods/i);
+  const fullName = 'North American Van Lines of the Greater Midwest';
+  const longName = profileSeoTitle(
+    {
+      name: fullName,
+      usdotNumber: '9990001',
+      entityType: 'Carrier',
+      services: ['Carrier'],
+    },
+    'fmcsa_cargo',
+    'A',
+  );
+  assert.ok(longName.startsWith(fullName), longName);
+  assert.equal(longName.includes('…'), false);
+  assert.equal(longName.includes('...'), false);
   assert.doesNotMatch(longName, /best|top|trusted|recommended|safest|legit|reviews/i);
 });
 
