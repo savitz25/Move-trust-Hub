@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Backfill Google Places + BBB for Local Movers missing enrichment.
  *

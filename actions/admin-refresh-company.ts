@@ -8,6 +8,10 @@ import { refreshSingleCompanyFmcsa } from '@/lib/fmcsa/refresh/single-company';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
 import { fetchGooglePlacesData } from '@/lib/verification/google-places';
+import {
+  GOOGLE_PLACES_INGESTION_DISABLED_REASON,
+  isGooglePlacesIngestionEnabled,
+} from '@/lib/verification/third-party-content';
 import { fetchBbbPublicScrape } from '@/lib/verification/bbb-public-scrape';
 import type { PublicScrapeData } from '@/lib/verification/types';
 import { logger } from '@/lib/logging/logger';
@@ -76,6 +80,14 @@ export async function refreshCompanyGoogleAction(companyId: string): Promise<Adm
 
   const row = await fetchCompanyRow(companyId);
   if (!row) return { success: false, error: 'Company not found' };
+
+  if (!isGooglePlacesIngestionEnabled()) {
+    return {
+      success: true,
+      fieldsUpdated: 0,
+      message: GOOGLE_PLACES_INGESTION_DISABLED_REASON,
+    };
+  }
 
   const displayName = String(row.name ?? '').trim();
   const fmcsaLegal = String(row.fmcsa_legal_name ?? '').trim();

@@ -27,5 +27,5 @@ test('a record that already shows zero reviews is not marked withheld', () => {
     reputationScore: 0,
   });
   assert.equal(realZero.ratingProvenance, undefined);
-  assert.equal(shortlistRatingLabel(realZero), 'No reviews yet');
+  assert.equal(shortlistRatingLabel(realZero), 'Rating not available');
 });

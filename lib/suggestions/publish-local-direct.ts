@@ -12,6 +12,7 @@ import { createAdminClient } from '@/lib/supabase/admin';
 import { ensurePublishableCompanySlug } from '@/lib/utils/company-slug';
 import { resolveUniqueCompanySlug } from '@/lib/suggestions/slug';
 import { parseGoogleData, parsePublicScrapeData } from '@/lib/verification/backfill-helpers';
+import { placeIdOnlyGoogleData } from '@/lib/verification/third-party-content';
 import type { GooglePlacesData, PublicScrapeData } from '@/lib/verification/types';
 import type { Json } from '@/types/supabase';
 import type { Company } from '@/types';
@@ -30,16 +31,10 @@ export type DirectLocalPublishInput = {
   suggestionId?: string | null;
 };
 
-function ratingsFromGoogleSnapshot(google: GooglePlacesData | null): {
+function ratingsFromGoogleSnapshot(_google: GooglePlacesData | null): {
   overallRating: number;
   reviewCount: number;
 } {
-  if (google?.status === 'ok' && google.rating != null && google.rating > 0) {
-    return {
-      overallRating: google.rating,
-      reviewCount: google.review_count ?? 0,
-    };
-  }
   return { overallRating: 0, reviewCount: 0 };
 }
 
@@ -83,7 +78,7 @@ export async function publishLocalCompanyDirect(
       (input.stateCode ? `${name}, ${input.stateCode}` : name);
 
     // Persist onboard enrichment into the same display fields the directory reads.
-    const googleData = parseGoogleData(input.googleData);
+    const googleData = placeIdOnlyGoogleData(parseGoogleData(input.googleData));
     const publicScrape = parsePublicScrapeData(input.publicScrapeData);
     const { overallRating, reviewCount } = ratingsFromGoogleSnapshot(googleData);
     const bbbRating =
@@ -152,7 +147,7 @@ export async function publishLocalCompanyDirect(
       service_scope: 'intrastate',
       coverage_counties: counties as unknown as Json,
       entity_type: null,
-      google_data: input.googleData ?? null,
+      google_data: googleData,
       public_scrape_data: input.publicScrapeData ?? null,
       verification_sources: verificationSources,
       verification_last_synced_at: now,

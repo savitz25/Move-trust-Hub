@@ -656,7 +656,7 @@ test('zero-review companies do not get a star block', () => {
   };
   assert.equal(hasDisplayableStarRating(sourced), true);
   assert.equal(formatSourcedRating(sourced), '4.6 on Google Places, Nov 2, 2026');
-  assert.equal(shortlistRatingLabel({ overallRating: 0, reviewCount: 0 }), 'No reviews yet');
+  assert.equal(shortlistRatingLabel({ overallRating: 0, reviewCount: 0 }), 'Rating not available');
   assert.equal(shortlistRatingLabel({ overallRating: 4.3, reviewCount: 6510 }), 'Rating not available');
   assert.equal(shortlistRatingLabel({ overallRating: null, reviewCount: null }), 'Rating not available');
   assert.equal(

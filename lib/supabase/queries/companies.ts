@@ -39,7 +39,6 @@ import {
   fmcsaRawBelongsToCanonicalUsdot,
   resolvePublicCompanyNameFromSources,
 } from '@/lib/companies/public-display-name';
-import { normalizeCompanyWebsiteUrl } from '@/lib/verification/normalize-website-url';
 import type { Company } from '@/types';
 import { isMissingEnrichmentColumnError } from '@/lib/suggestions/jsonb-payload';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
@@ -49,7 +48,6 @@ import {
   directoryHolderLookupBound,
   googleObservationTimestamp,
   hasSharedLocationEvidence,
-  isRejectedGoogleListing,
   PLACE_HOLDER_READ_LIMIT,
   type HolderEnumeration,
   type PlaceHolder,
@@ -287,25 +285,8 @@ export function mapCompanyRow(
     canonicalUsdot: row.usdot_number as string | null | undefined,
   });
 
-  const vs =
-    row.verification_sources && typeof row.verification_sources === 'object'
-      ? (row.verification_sources as Record<string, unknown>)
-      : null;
-  const googleFromSources =
-    vs?.google && typeof vs.google === 'object'
-      ? (vs.google as { website_url?: string | null; phone?: string | null })
-      : null;
-
-  const phoneResolved =
-    fmcsaFields.phone ||
-    (typeof row.phone === 'string' ? row.phone.trim() : '') ||
-    googleFromSources?.phone ||
-    null;
-  const websiteRaw =
-    (typeof row.website === 'string' ? row.website.trim() : '') ||
-    googleFromSources?.website_url?.trim() ||
-    '';
-  const websiteResolved = normalizeCompanyWebsiteUrl(websiteRaw) || websiteRaw;
+  const phoneResolved = fmcsaFields.phone || null;
+  const websiteResolved = '';
 
   // Keep the stored Google snapshot intact. Do not copy overall_rating
   // into a synthetic Places record; card and profile select one observation later.
@@ -318,11 +299,6 @@ export function mapCompanyRow(
       : Number.isFinite(Number(row.review_count)) && Number(row.review_count) >= 0
         ? Number(row.review_count)
         : null;
-  const googleOk =
-    (googleData?.status === 'ok' || googleData?.status == null) &&
-    googleData != null &&
-    ((googleData.rating != null && googleData.rating > 0) ||
-      (googleData.review_count != null && googleData.review_count > 0));
   // Strict BBB: never surface letter grades from companies.bbb_rating alone
   // when public scrape did not confirm a real bbb.org profile match.
   const bbbRating = resolveDisplayBbbRating(
@@ -343,23 +319,8 @@ export function mapCompanyRow(
 
   // Prefer street-level Places address when FMCSA/physical is empty or city-only.
   const fmcsaAddr = (fmcsaFields.physicalAddress || '').trim();
-  const googleAddr =
-    googleOk &&
-    googleData?.formatted_address?.trim() &&
-    !isRejectedGoogleListing(googleData, {
-      id: String(row.id ?? ''),
-      name: publicNames.publicName,
-      legalName: publicNames.legalName,
-      usdotNumber: typeof row.usdot_number === 'string' ? row.usdot_number : '',
-      website: websiteResolved,
-      phone: phoneResolved,
-      headquarters: typeof row.headquarters === 'string' ? row.headquarters : '',
-    })
-      ? googleData.formatted_address.trim()
-      : '';
   const physicalAddressResolved =
     (fmcsaAddr.length > 12 && /\d/.test(fmcsaAddr) ? fmcsaAddr : '') ||
-    googleAddr ||
     fmcsaAddr ||
     null;
 
@@ -378,7 +339,7 @@ export function mapCompanyRow(
     website: websiteResolved,
     physicalAddress: physicalAddressResolved,
     phone: phoneResolved || null,
-    email: (typeof row.email === 'string' ? row.email.trim() : null) || null,
+    email: null,
     serviceScope:
       row.service_scope === 'intrastate'
         ? 'intrastate'
@@ -481,7 +442,7 @@ async function selectCompanyList(
     const page = await supabase
       .from('companies')
       .select(columns)
-      .order('reputation_score', { ascending: false })
+      .order('name', { ascending: true })
       .order('id', { ascending: true })
       .range(from, to);
     if (page.error) {

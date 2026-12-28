@@ -38,7 +38,7 @@ export function googleMapsSearchUrl(
   company: Pick<Company, 'name' | 'googleData'>
 ): string | null {
   const g = company.googleData;
-  return googleMapsReviewsUrl(g?.name?.trim() || company.name || 'moving company', g?.place_id);
+  return googleMapsReviewsUrl(company.name, g?.place_id);
 }
 
 /** Retired. Column numbers are not a Google Places observation. */

@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Methodical full re-enrichment of ALL active companies.
  *

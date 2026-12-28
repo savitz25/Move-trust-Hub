@@ -44,7 +44,7 @@ describe('listing field projection', () => {
     }
   });
 
-  it('a row without legacy JSON still exposes Google and BBB from verification_sources', () => {
+  it('a row without legacy JSON keeps the Google snapshot and withholds the BBB letter', () => {
     const company = mapCompanyRow({
       id: 'co-1',
       slug: 'example-mover',
@@ -67,11 +67,12 @@ describe('listing field projection', () => {
     assert.equal(company.googleData?.rating, 4.6);
     assert.equal(company.googleData?.review_count, 12);
     assert.equal(company.reputationScore, 70);
-    assert.equal(company.bbbRating, 'A+');
+    assert.equal(company.bbbRating, 'NR');
+    assert.equal(company.publicScrapeData?.bbb_rating, null);
     assert.equal(company.id, 'co-1');
   });
 
-  it('Google and BBB that exist only in legacy JSON stay on the directory card', () => {
+  it('legacy JSON keeps the Google snapshot rating and withholds the BBB letter', () => {
     const company = mapCompanyRow({
       id: 'legacy-1',
       slug: 'legacy-mover',
@@ -98,14 +99,15 @@ describe('listing field projection', () => {
     });
     assert.equal(company.overallRating, 4.2);
     assert.equal(company.reviewCount, 8);
-    assert.equal(company.bbbRating, 'A');
+    assert.equal(company.bbbRating, 'NR');
     assert.equal(company.googleData?.rating, 4.2);
+    assert.equal(company.publicScrapeData?.bbb_rating, null);
     const [card] = prepareCompaniesForDirectoryClient([company]);
     assert.ok(card);
     assert.equal(card?.overallRating, 4.2);
     assert.equal(card?.reviewCount, 8);
-    assert.equal(card?.bbbRating, 'A');
-    assert.equal(card?.publicScrapeData?.bbb_rating, 'A');
+    assert.equal(card?.bbbRating, 'NR');
+    assert.equal(card?.publicScrapeData?.bbb_rating, null);
     const hydration = companyListProjectionCandidates(true)[0] ?? '';
     assert.equal(hydration.includes('google_data'), true);
     assert.equal(hydration.includes('public_scrape_data'), true);

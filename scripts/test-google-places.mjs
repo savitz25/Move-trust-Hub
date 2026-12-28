@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled.mjs';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 

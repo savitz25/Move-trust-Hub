@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Live probe: Otterly Elite Movers LLC (Oregon) Google Places matching.
  * Run: npx tsx scripts/probe-otterly-google.ts

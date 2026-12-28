@@ -22,7 +22,11 @@ import type { GooglePlacesData } from '@/lib/verification/types';
 import { toJsonbColumn } from '@/lib/suggestions/jsonb-payload';
 import { logger } from '@/lib/logging/logger';
 import type { Database } from '@/types/supabase';
-import { isGooglePlacesPersistAllowed } from '@/lib/verification/third-party-content';
+import {
+  GOOGLE_PLACES_INGESTION_DISABLED_REASON,
+  isGooglePlacesIngestionEnabled,
+  isGooglePlacesPersistAllowed,
+} from '@/lib/verification/third-party-content';
 
 export async function loadOtherPlaceHolders(
   admin: SupabaseClient<Database>,
@@ -123,6 +127,14 @@ export async function persistGoogleSnapshot(
   review?: RatingReview | null;
   merged: GooglePlacesData | null;
 }> {
+  if (!isGooglePlacesIngestionEnabled()) {
+    return {
+      ok: true,
+      applied: false,
+      error: GOOGLE_PLACES_INGESTION_DISABLED_REASON,
+      merged: null,
+    };
+  }
   let row = options?.existingRow ?? null;
   if (!row) {
     const { data } = await admin

@@ -64,8 +64,6 @@ export function localRelevanceScore(mover: LocalMover, county: LocalCounty): num
  */
 export function moverQualityScore(mover: LocalMover): number {
   let score = 0;
-  score += (mover.rating || 0) * 20;
-  score += Math.min(mover.reviewCount || 0, 500) / 5;
   if (mover.usdotNumber) score += 15;
   if (mover.mcNumber) score += 5;
   if (mover.fmcsaSafetyRating === 'Satisfactory') score += 12;

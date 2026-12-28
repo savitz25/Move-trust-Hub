@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
 
 loadEnvLocal();

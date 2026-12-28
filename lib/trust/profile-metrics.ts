@@ -152,9 +152,9 @@ function complaintRetrievedDate(retrievedAt: string): string {
 export function formatComplaintEvidenceLabel(evidence: ComplaintEvidence): string {
   if (evidence.status === 'no_record') return 'No FMCSA complaint record on file';
   if (evidence.status === 'not_available') return 'Not available';
+  if (evidence.latestCheckFailed) return 'FMCSA complaint count is not available. The latest check failed.';
   const word = evidence.complaints === 1 ? 'complaint' : 'complaints';
-  const recorded = `${evidence.complaints.toLocaleString()} ${word} recorded on ${complaintRetrievedDate(evidence.retrievedAt)}`;
-  return evidence.latestCheckFailed ? `${recorded}. The latest check failed.` : recorded;
+  return `${evidence.complaints.toLocaleString()} ${word} recorded on ${complaintRetrievedDate(evidence.retrievedAt)}`;
 }
 
 export function formatFmcsaSafetyLabel(rating: Company['fmcsaSafetyRating']): string {

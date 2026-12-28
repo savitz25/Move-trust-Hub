@@ -10,7 +10,7 @@ import {
 import { getUnifiedDirectoryCompanies } from '@/lib/directory/unified-directory';
 import { isSupabaseConfigured } from '@/lib/supabase/config';
 import { resolveCompanyBySlug } from '@/lib/directory/resolve-company';
-import { getReviewsForCompany } from '@/data/seed-reviews';
+import { publicReviewsFromLegacyRead } from '@/lib/trust/seed-review-quarantine';
 import { getCompanyBySlug as getSeedCompanyBySlug } from '@/data/seed-companies';
 import {
   seedAutoTransportCompanies,
@@ -148,17 +148,15 @@ function preferCanonicalSlugIdentity(company: Company, _requestedSlug: string): 
 }
 
 export const getReviews = cache(async (companyId: string, limit = 12): Promise<Review[]> => {
-  if (isSupabaseConfigured()) {
-    const supabase = await createClient();
-    const { data } = await supabase
-      .from('reviews')
-      .select('*')
-      .eq('company_id', companyId)
-      .order('date', { ascending: false })
-      .limit(limit);
-    if (data) return data as unknown as Review[];
-  }
-  return getReviewsForCompany(companyId, limit);
+  if (!isSupabaseConfigured()) return publicReviewsFromLegacyRead(false, true, null);
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .from('reviews')
+    .select('*')
+    .eq('company_id', companyId)
+    .order('date', { ascending: false })
+    .limit(limit);
+  return publicReviewsFromLegacyRead(true, Boolean(error), (data as Review[] | null) ?? null);
 });
 
 export const getAllReviewsForCompany = cache(async (companyId: string): Promise<Review[]> => {

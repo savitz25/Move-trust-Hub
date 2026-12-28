@@ -66,8 +66,9 @@ describe('legacy company list query shape', () => {
       'async function selectCompanyList',
       'async function withTimeout'
     );
-    assert.match(scan, /\.order\('reputation_score', \{ ascending: false \}\)/);
+    assert.match(scan, /\.order\('name', \{ ascending: true \}\)/);
     assert.match(scan, /\.order\('id', \{ ascending: true \}\)/);
+    assert.doesNotMatch(scan, /reputation_score/);
     assert.equal(scan.includes('google_data'), false);
 
     const cache = companiesSource.slice(

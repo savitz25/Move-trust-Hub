@@ -10,6 +10,10 @@ import {
 } from '@/lib/verification/google-places-name-queries';
 import { normalizeCompanyWebsiteUrl } from '@/lib/verification/normalize-website-url';
 import { logger } from '@/lib/logging/logger';
+import {
+  GOOGLE_PLACES_INGESTION_DISABLED_REASON,
+  isGooglePlacesIngestionEnabled,
+} from '@/lib/verification/third-party-content';
 
 const SEARCH_FIELD_MASK = [
   'places.id',
@@ -350,6 +354,9 @@ export async function fetchGooglePlacesData(
   input: CompanyEnrichmentInput
 ): Promise<GooglePlacesData> {
   const now = new Date().toISOString();
+  if (!isGooglePlacesIngestionEnabled()) {
+    return emptyGoogleData(now, 'skipped', GOOGLE_PLACES_INGESTION_DISABLED_REASON);
+  }
   const apiKey = getGooglePlacesApiKey();
 
   if (!apiKey) {

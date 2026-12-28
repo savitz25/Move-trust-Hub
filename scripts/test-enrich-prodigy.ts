@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * One-off manual enrichment test — Prodigy Moving & Storage, LLC
  *

@@ -102,7 +102,7 @@ export const neutralTrustSignals = [
   },
   {
     title: 'Attributed customer reviews only',
-    body: 'We publish named Google customer reviews where available — not reviews written by the movers. Pages without sourced reviews use neutral trust signals.',
+    body: 'Moderated community reviews appear on company profiles. Third-party review text is not republished.',
     href: methodologyHref('reviewAttribution'),
   },
   {

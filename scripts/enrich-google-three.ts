@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Google Places enrichment for service-area businesses that text search misses.
  *
