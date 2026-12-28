@@ -22,7 +22,14 @@ import {
   stateBrowseLinks,
   StateMoverLinkList,
 } from '@/components/seo/mover-links';
+import { MOVER_LINK_COLUMNS, MOVER_LINK_RAW_PATHS, moverLinkRow } from '@/components/seo/mover-link-rows';
 import { directoryFiltersFromSearchParams } from '@/lib/directory/build-directory-api-query';
+import { buildCountyFaqItems } from '@/lib/local-movers/county-seo';
+import { buildCountyHeroIntro } from '@/lib/local-movers/county-display-copy';
+import { applyBasedMovers, type CountyIndexDecision } from '@/lib/local-movers/county-indexability';
+import { getCounty } from '@/lib/local-movers/geography';
+import { buildCountyPageMetadata } from '@/lib/local-movers/seo-metadata';
+import { mapCompanyRow } from '@/lib/supabase/queries/companies';
 import { STATEWIDE_ROUTES } from '@/lib/seo/statewide-routes';
 import { applyProfilePublicationMap } from '@/lib/local-movers/approved-county-movers';
 import { saferAuditAllowsListing } from '@/lib/local-movers/county-audit-gate';
@@ -209,10 +216,13 @@ test('parameter URLs keep the clean canonical and are noindex,follow', async () 
 test('only an unsearched, unfiltered directory is the default browse', () => {
   const browse = (query: string) =>
     isDefaultBrowse(directoryFiltersFromSearchParams(Object.fromEntries(new URLSearchParams(query))));
-  for (const query of ['', 'offset=0&limit=24&sort=name', 'sort=rating']) assert.equal(browse(query), true, query);
+  // Rating and BBB links from before are ignored, so they show the default list.
   for (const query of [
-    'search=fargo', 'services=Local%20Mover', 'state=TX', 'coverage=national', 'minRating=4',
-    'maxPrice=5000', 'verified=true', 'full=true', 'bbbMin=A', 'hqState=TX',
+    '', 'offset=0&limit=24&sort=name', 'sort=rating', 'minRating=4', 'bbbMin=A',
+  ]) assert.equal(browse(query), true, query);
+  for (const query of [
+    'search=fargo', 'services=Local%20Mover', 'state=TX', 'coverage=national',
+    'maxPrice=5000', 'verified=true', 'full=true', 'hqState=TX',
   ]) assert.equal(browse(query), false, query);
 });
 
@@ -282,4 +292,96 @@ test('county sections drop audited companies that are not authorized movers', ()
     ])
   );
   assert.deepEqual(listed.map((mover) => mover.profileSlug), ['kept']);
+});
+
+/** What PostgREST returns for MOVER_LINK_COLUMNS, from a full stored row. */
+function selectNarrow(full: Record<string, unknown>): Record<string, unknown> {
+  const selected: Record<string, unknown> = {};
+  for (const column of MOVER_LINK_COLUMNS.split(', ')) {
+    if (!column.includes(':')) selected[column] = full[column] ?? null;
+  }
+  MOVER_LINK_RAW_PATHS.forEach((path, index) => {
+    let value: unknown = full.fmcsa_raw;
+    for (const key of path) value = (value as Record<string, unknown> | null | undefined)?.[key];
+    selected[`r${index}`] = value ?? null;
+  });
+  return selected;
+}
+
+test('the narrow read lists the same movers as the full rows', () => {
+  const base = {
+    headquarters: 'HOUSTON, TX',
+    entity_type: 'CARRIER',
+    services: ['Carrier'],
+    authority_active: true,
+    out_of_service: false,
+    fmcsa_last_checked: '2026-12-17T06:00:32.339+00:00',
+    service_scope: 'interstate',
+    description: 'A long description the list never needs.',
+    verification_sources: { google_data: { place_id: 'x', rating: 4.2 } },
+  };
+  const active = { commonAuthorityStatus: 'A', contractAuthorityStatus: 'N', brokerAuthorityStatus: 'N', allowedToOperate: 'Y', statusCode: 'A' };
+  const audit = (category: string, usdot: string) => ({
+    _safer_hhg_audit: { category, usdot, usdot_status: 'ACTIVE', looked_up_at: '2026-12-23T00:00:00Z' },
+  });
+  const raws: (Record<string, unknown> | null)[] = [
+    null,
+    { dotNumber: 1000001, legalName: 'BLUE HARBOR LLC', dbaName: 'BLUE HARBOR MOVING', ...active },
+    { dotNumber: 1000002, ...active, ...audit('authorized_hhg_mover', '1000002') },
+    { dotNumber: 1000003, ...active, ...audit('general_freight_only', '1000003') },
+    { dotNumber: 9999999, ...active, ...audit('authorized_hhg_mover', '9999999') },
+    { dotNumber: 1000005, ...active, _supplemental: { cargoCarried: [{ cargoClassDesc: 'Household Goods' }], basics: [1] } },
+    { dotNumber: 1000006, ...active, _supplemental: { cargoCarried: [{ cargoClassDesc: 'Logs' }] } },
+    { dotNumber: 1000007, ...active, statusCode: 'I', allowedToOperate: 'N' },
+    { dotNumber: 1000008, commonAuthorityStatus: 'N', brokerAuthorityStatus: 'A', allowedToOperate: 'Y' },
+    { carrier: { dotNumber: 1000009, ...active } },
+    { content: { carrier: { dotNumber: 1000010, ...active } } },
+    { dotNumber: 1000011, ...active, phyStreet: '1 Main St', phyCity: 'DALLAS', phyState: 'TX', phyZipcode: '75201' },
+    { dotNumber: 1000012, ...active, _supplemental: { oos: [{ oos: { oosDate: '2026-01-01' } }] } },
+  ];
+  const rows = raws.map((raw, index) => ({
+    ...base,
+    id: `id-${index}`,
+    slug: `mover-${index}`,
+    name: `Mover ${index}`,
+    usdot_number: String(1000000 + index),
+    entity_type: index === 8 ? null : base.entity_type,
+    headquarters: index === 11 ? 'DALLAS' : base.headquarters,
+    ['fmcsa_raw']: raw,
+  }));
+  const full = buildMoverLinks(rows.map((row) => mapCompanyRow(row)));
+  const narrow = buildMoverLinks(rows.map((row) => mapCompanyRow(moverLinkRow(selectNarrow(row)))));
+  assert.deepEqual(narrow, full);
+  assert.ok(full.length >= 5 && full.length < rows.length);
+  assert.equal(full.some((mover) => mover.countySlug === 'dallas'), true);
+  assert.doesNotMatch(MOVER_LINK_COLUMNS, /description|google|bbb|review|rating_|verification_sources/);
+});
+
+test('a county without cards is indexed when movers are based there, and noindex when none are', () => {
+  const noCards = (reason: string): CountyIndexDecision => ({ tier: 'noindex', reason, seoTier: 3, qualityScore: 20 });
+  for (const reason of ['no_qualifying_publishable_movers', 'no_listed_movers']) {
+    assert.equal(applyBasedMovers(noCards(reason), 3).tier, 'index');
+    assert.equal(applyBasedMovers(noCards(reason), 0).tier, 'noindex');
+    assert.equal(applyBasedMovers(noCards(reason), null).tier, 'index', 'a failed read is not an empty county');
+  }
+  for (const reason of ['county_load_failed', 'missing_county', 'uncited_research']) {
+    assert.equal(applyBasedMovers(noCards(reason), 3).tier, 'noindex', reason);
+  }
+  const indexed: CountyIndexDecision = { tier: 'index', reason: 'standard_quality_bar', seoTier: 2 };
+  assert.deepEqual(applyBasedMovers(indexed, 0), indexed);
+});
+
+test('a county listing only movers based there does not say it lists none', () => {
+  const county = getCounty('washington', 'king')!;
+  const index: CountyIndexDecision = { tier: 'index', reason: 'movers_based_in_county', seoTier: 2 };
+  const say = (based: number) =>
+    JSON.stringify([
+      buildCountyPageMetadata(county, 'Washington', [], '/local-movers/washington/king', index, based).description,
+      buildCountyHeroIntro('King County', 0, false, null, based),
+      buildCountyHeroIntro('King County', 0, false, 'Port notes.', based),
+      buildCountyFaqItems(county, 'Washington', [], based),
+    ]);
+  assert.doesNotMatch(say(12), /No movers are listed/);
+  assert.match(say(12), /12 movers with a recorded headquarters in King County/);
+  assert.match(say(0), /No movers are listed/);
 });

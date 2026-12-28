@@ -100,6 +100,32 @@ export function evaluateCountyIndexabilityFromResult(
   };
 }
 
+/** The county shows no mover card. Its list of movers based there may still have some. */
+export function hasNoMoverCards(decision: CountyIndexDecision): boolean {
+  return (
+    decision.tier === 'noindex' &&
+    (decision.reason === 'no_qualifying_publishable_movers' || decision.reason === 'no_listed_movers')
+  );
+}
+
+/**
+ * Movers based in the county, from the page's own list, count as the county's movers.
+ * A county without cards is noindex only when that list is empty too. When the list could
+ * not be read (null) the county stays in the index: a failed read is not an empty county.
+ */
+export function applyBasedMovers(
+  decision: CountyIndexDecision,
+  basedMovers: number | null
+): CountyIndexDecision {
+  if (!hasNoMoverCards(decision) || basedMovers === 0) return decision;
+  return {
+    ...decision,
+    tier: 'index',
+    seoTier: 2,
+    reason: basedMovers === null ? 'based_movers_unread' : 'movers_based_in_county',
+  };
+}
+
 /** Sync evaluator — uses seed/assignment catalog only (no Supabase approved movers). */
 export function evaluateCountyIndexability(
   stateSlug: string,

@@ -3,7 +3,8 @@ import {
   evaluateCountyIndexability,
   type CountyIndexDecision,
 } from '@/lib/local-movers/county-indexability';
-import { buildCountyPageTitle } from '@/lib/local-movers/county-display-copy';
+import { basedMoversPhrase, buildCountyPageTitle } from '@/lib/local-movers/county-display-copy';
+import { buildCountyLabel } from '@/lib/local-movers/schema-helpers';
 import { getCountyIntelligencePack } from '@/lib/local-movers/county-intelligence/registry';
 import type { LocalCounty, LocalMover } from '@/lib/local-movers/types';
 import {
@@ -26,7 +27,9 @@ export function buildCountyPageMetadata(
   stateName: string,
   movers: LocalMover[],
   path: string,
-  indexDecision?: CountyIndexDecision
+  indexDecision?: CountyIndexDecision,
+  /** Movers based in the county. Used in the copy only when the page has no mover card. */
+  basedMoverCount = 0
 ): Metadata {
   const intelligence = getCountyIntelligencePack(county.stateSlug, county.slug);
   const title = intelligence?.h1
@@ -36,9 +39,9 @@ export function buildCountyPageMetadata(
   const listedCount = listedCountyMovers(movers, county).length;
   const descriptionFinal = intelligence
     ? listedCount === 0
-      ? `Moving in ${county.name} County, ${stateName}? Zone-by-zone access tips, cost drivers, seasonal timing, and parking/COI notes — the ${intelligence.hubTitle}. No movers are listed for this county.`
+      ? `Moving in ${county.name} County, ${stateName}? Zone-by-zone access tips, cost drivers, seasonal timing, and parking/COI notes — the ${intelligence.hubTitle}. ${basedMoverCount > 0 ? `${basedMoversPhrase(buildCountyLabel(county), basedMoverCount)}.` : 'No movers are listed for this county.'}`
       : `Moving in ${county.name} County, ${stateName}? Zone-by-zone access tips, cost drivers, seasonal timing, parking/COI notes, and ${movers.length || 'verified'} movers — the ${intelligence.hubTitle}.`
-    : buildCountyDescription(county, stateName, listedCount === 0 ? 0 : movers.length);
+    : buildCountyDescription(county, stateName, listedCount === 0 ? 0 : movers.length, basedMoverCount);
   const url = `${SITE_URL}${path}`;
   const documentTitle = formatDocumentTitle(title);
   const resolvedIndexDecision =

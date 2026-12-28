@@ -291,6 +291,7 @@ export default async function LocalMoversCountyPage({ params }: Props) {
     path,
     indexDecision,
     sourceMode,
+    basedMoverCount,
   } = seo;
   const countyLabel = buildCountyLabel(county);
   const intelligence = getCountyIntelligencePack(stateSlug, countySlug);
@@ -300,7 +301,9 @@ export default async function LocalMoversCountyPage({ params }: Props) {
       : null;
   const listedMovers = listedCountyMovers(movers, county);
   const removedOutOfState = movers.some((mover) => isCountyListOutOfState(mover, county));
-  const faqItems = buildCountyFaqItems(county, state.name, listedMovers);
+  /** No mover card, but movers in the list of movers based here. That list is then the mover section. */
+  const basedOnly = listedMovers.length === 0 && (basedMoverCount ?? 0) > 0;
+  const faqItems = buildCountyFaqItems(county, state.name, listedMovers, basedMoverCount ?? 0);
   const costs = buildCountyCostGuide(county, state.name);
   const tips = buildCountyTips(county, state.name);
   const segments = segmentCountyMovers(listedMovers, county);
@@ -531,7 +534,8 @@ export default async function LocalMoversCountyPage({ params }: Props) {
               countyLabel,
               listedMovers.length,
               isRegionalFallback,
-              intelligence?.heroOpener
+              intelligence?.heroOpener,
+              basedMoverCount ?? 0
             )}{' '}
             {listedMovers.length > 0 && !intelligence && !removedOutOfState ? (
               <>
@@ -611,7 +615,7 @@ export default async function LocalMoversCountyPage({ params }: Props) {
           <div className="mt-6">
             <CountyJumpToMovers
               countyLabel={countyLabel}
-              moverCount={listedMovers.length}
+              moverCount={basedOnly ? basedMoverCount ?? 0 : listedMovers.length}
               targetId="movers"
             />
           </div>
@@ -626,6 +630,7 @@ export default async function LocalMoversCountyPage({ params }: Props) {
           Hyper-local intelligence packs (e.g. LA) and generic educational sections
           live below in collapsible county guide panels — content preserved, not deleted.
         */}
+        {basedOnly ? null : (
         <section
           className="mb-10 scroll-mt-28"
           id="movers"
@@ -679,12 +684,11 @@ export default async function LocalMoversCountyPage({ params }: Props) {
             </p>
           ) : null}
         </section>
+        )}
 
-        <CountyMoverLinks
-          stateCode={county.stateCode}
-          countySlug={countySlug}
-          countyLabel={countyLabel}
-        />
+        <div id={basedOnly ? 'movers' : undefined} className="scroll-mt-28">
+          <CountyMoverLinks stateSlug={stateSlug} countySlug={countySlug} countyLabel={countyLabel} />
+        </div>
 
         <div className="mb-8">
           <CountyPageHeroCta

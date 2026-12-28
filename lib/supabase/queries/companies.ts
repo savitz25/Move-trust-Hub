@@ -397,12 +397,13 @@ const COMPANIES_FETCH_TIMEOUT_MS = 20_000;
 
 async function selectCompanyList(
   supabase: NonNullable<ReturnType<typeof createAnonSupabaseClient>>,
-  columns: string
+  columns: string,
+  pageSize: number = COMPANIES_LIST_PAGE_SIZE
 ) {
   const rows: unknown[] = [];
   let from = 0;
   while (from < 20_000) {
-    const to = from + COMPANIES_LIST_PAGE_SIZE - 1;
+    const to = from + pageSize - 1;
     const page = await supabase
       .from('companies')
       .select(columns)
@@ -415,10 +416,10 @@ async function selectCompanyList(
     }
     const data = page.data ?? [];
     rows.push(...data);
-    if (data.length < COMPANIES_LIST_PAGE_SIZE) {
+    if (data.length < pageSize) {
       return { ...page, data: rows };
     }
-    from += COMPANIES_LIST_PAGE_SIZE;
+    from += pageSize;
   }
   return {
     data: rows,
@@ -721,6 +722,48 @@ export async function readFirstCompaniesByName(options: {
   }
   if (!found.length) throw new Error('company name index returned no companies');
   return found.slice(0, options.limit);
+}
+
+/** JSON paths cost more per row than plain columns, so these pages are smaller. */
+const NARROW_READ_PAGE_SIZE = 500;
+
+/**
+ * Every company from a chosen set of columns, in the same order as the full list.
+ * `toRow` puts selected JSON paths back where the mapper reads them. Throws when the read
+ * fails or is empty: call it inside unstable_cache and fall back outside.
+ */
+export async function readCompaniesNarrow(
+  columns: string,
+  toRow: (selected: Record<string, unknown>) => Record<string, unknown>
+): Promise<Company[]> {
+  const supabase = createAnonSupabaseClient();
+  if (!supabase) throw new Error('companies narrow read: no database client');
+  const started = Date.now();
+  const result = await withTimeout(
+    selectCompanyList(supabase, columns, NARROW_READ_PAGE_SIZE),
+    COMPANIES_FETCH_TIMEOUT_MS,
+    'narrow'
+  );
+  if (!result) throw new Error('companies narrow read timed out');
+  if (result.error) throw new Error(`companies narrow read failed: ${result.error.code ?? 'unknown'}`);
+  const rows = (result.data ?? []) as unknown as Record<string, unknown>[];
+  if (!rows.length) throw new Error('companies narrow read returned no rows');
+  logger.info('companies.narrow_read', {
+    rows: rows.length,
+    kilobytes: Math.round(JSON.stringify(rows).length / 1024),
+    durationMs: Date.now() - started,
+  });
+  return rows.flatMap((row) => {
+    try {
+      return [projectCompanyAssociation(mapCompanyRow(toRow(row)))];
+    } catch (err) {
+      logger.warn('companies.map_row_failed', {
+        id: row.id,
+        message: err instanceof Error ? err.message : String(err),
+      });
+      return [];
+    }
+  });
 }
 
 /** One slug for a directory id. Does not load the catalog or Google JSON. */

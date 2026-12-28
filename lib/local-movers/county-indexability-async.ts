@@ -14,8 +14,11 @@ import {
   deliverCountyLoadVisibility,
   type CountyLoadVisibilityInput,
 } from '@/lib/local-movers/county-load-visibility';
+import { getMoversBasedInCounty } from '@/components/seo/mover-links-data';
 import {
+  applyBasedMovers,
   evaluateCountyIndexabilityFromResult,
+  hasNoMoverCards,
   type CountyIndexDecision,
 } from '@/lib/local-movers/county-indexability';
 import {
@@ -59,11 +62,14 @@ export async function publishedCountyIndexDecision(
   result: CountyMoversResult | null
 ): Promise<CountyIndexDecision> {
   if (result?.loadStatus === 'failed') return FAILED_DECISION;
-  return capCountyIndexDecision(
+  const decision = await capCountyIndexDecision(
     stateSlug,
     countySlug,
     evaluateCountyIndexabilityFromResult(stateSlug, countySlug, result)
   );
+  if (!result || !hasNoMoverCards(decision)) return decision;
+  const based = await getMoversBasedInCounty(stateSlug, countySlug);
+  return applyBasedMovers(decision, based && based.length);
 }
 
 function countyKey(stateSlug: string, countySlug: string) {

@@ -3,34 +3,30 @@ import 'server-only';
 import { cache } from 'react';
 import { unstable_cache } from 'next/cache';
 import { buildMoverLinks, type MoverLink } from '@/components/seo/mover-link-rules';
-import { seedCompanies } from '@/data/seed-companies';
+import { MOVER_LINK_COLUMNS, moverLinkRow } from '@/components/seo/mover-link-rows';
+import { localStates } from '@/lib/local-movers/states';
 import { logger } from '@/lib/logging/logger';
 import { isSupabaseConfigured } from '@/lib/supabase/config';
-import { getCompaniesCached } from '@/lib/supabase/queries/companies';
+import { getCompaniesCached, readCompaniesNarrow } from '@/lib/supabase/queries/companies';
 
-const seedIds = new Set(seedCompanies.map((company) => company.id));
-
-/** Throws instead of caching the seed list that a failed catalog read returns. */
+/** Throws when the read fails or is empty, so neither is ever stored as the list. */
 async function loadMoverLinks(): Promise<MoverLink[]> {
-  const companies = await getCompaniesCached();
-  if (isSupabaseConfigured() && companies.every((company) => seedIds.has(company.id))) {
-    throw new Error('company catalog unavailable');
-  }
-  return buildMoverLinks(companies);
+  if (!isSupabaseConfigured()) return buildMoverLinks(await getCompaniesCached());
+  return buildMoverLinks(await readCompaniesNarrow(MOVER_LINK_COLUMNS, moverLinkRow));
 }
 
 /**
  * No `companies-directory` tag on purpose. A tag here would attach to every state and
  * county page, and publishing one company would then purge all of them.
  */
-const loadMoverLinksCached = unstable_cache(loadMoverLinks, ['seo-mover-links-v2-audited'], {
+const loadMoverLinksCached = unstable_cache(loadMoverLinks, ['seo-mover-links-v3-narrow'], {
   revalidate: 3600,
 });
 
 const RETRY_AFTER_MS = 60_000;
 let failedAt = 0;
 
-/** Every listed mover, or null when the catalog could not be read. Never throws. */
+/** Every listed mover, or null when the list could not be read. Never throws. */
 export const getMoverLinks = cache(async (): Promise<MoverLink[] | null> => {
   if (Date.now() - failedAt < RETRY_AFTER_MS) return null;
   try {
@@ -43,3 +39,13 @@ export const getMoverLinks = cache(async (): Promise<MoverLink[] | null> => {
     return null;
   }
 });
+
+/** Listed movers whose recorded headquarters is in this county. Null when the list is unread. */
+export async function getMoversBasedInCounty(
+  stateSlug: string,
+  countySlug: string
+): Promise<MoverLink[] | null> {
+  const code = localStates.find((state) => state.slug === stateSlug)?.code;
+  const links = await getMoverLinks();
+  return links && links.filter((mover) => mover.state === code && mover.countySlug === countySlug);
+}

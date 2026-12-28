@@ -1,5 +1,5 @@
 import { groupMoversByCity, type MoverLink } from '@/components/seo/mover-link-rules';
-import { getMoverLinks } from '@/components/seo/mover-links-data';
+import { getMoverLinks, getMoversBasedInCounty } from '@/components/seo/mover-links-data';
 import { localStates } from '@/lib/local-movers/states';
 import { STATEWIDE_ROUTES } from '@/lib/seo/statewide-routes';
 
@@ -81,18 +81,15 @@ export function CountyMoverLinkList({ countyLabel, movers }: { countyLabel: stri
 
 /** Listed movers whose recorded headquarters is in this county. */
 export async function CountyMoverLinks({
-  stateCode,
+  stateSlug,
   countySlug,
   countyLabel,
 }: {
-  stateCode: string;
+  stateSlug: string;
   countySlug: string;
   countyLabel: string;
 }) {
-  const movers =
-    (await getMoverLinks())?.filter(
-      (mover) => mover.state === stateCode && mover.countySlug === countySlug
-    ) ?? [];
+  const movers = (await getMoversBasedInCounty(stateSlug, countySlug)) ?? [];
   return <CountyMoverLinkList countyLabel={countyLabel} movers={movers} />;
 }
 

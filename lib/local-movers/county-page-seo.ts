@@ -1,5 +1,6 @@
 import 'server-only';
 
+import { getMoversBasedInCounty } from '@/components/seo/mover-links-data';
 import { type CountyIndexDecision } from '@/lib/local-movers/county-indexability';
 import { publishedCountyEvaluation } from '@/lib/local-movers/county-indexability-async';
 import { buildCountyPageMetadata } from '@/lib/local-movers/seo-metadata';
@@ -22,6 +23,8 @@ export type CountyPageSeoContext = {
   description: string;
   sourceMode: 'db' | 'seed' | 'hybrid' | 'degraded';
   approvedCount: number;
+  /** Movers in the page's list of movers based in the county. Null when it was not read. */
+  basedMoverCount: number | null;
 };
 
 /** Single canonical SEO resolver — used by generateMetadata and county page body. */
@@ -36,12 +39,14 @@ export async function resolveCountyPageSeo(
 
   const path = getCountyPath(stateSlug, countySlug);
   const indexDecision = evaluated.decision;
+  const basedMoverCount = (await getMoversBasedInCounty(stateSlug, countySlug))?.length ?? null;
   const metadata = buildCountyPageMetadata(
     result.county,
     state.name,
     result.movers,
     path,
-    indexDecision
+    indexDecision,
+    basedMoverCount ?? 0
   );
 
   const title = typeof metadata.title === 'string' ? metadata.title : '';
@@ -61,5 +66,6 @@ export async function resolveCountyPageSeo(
     description,
     sourceMode: result.sourceMode,
     approvedCount: result.approvedCount,
+    basedMoverCount,
   };
 }
