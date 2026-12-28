@@ -14,7 +14,7 @@
 --   unknown_inactive_record: 522
 --   unclassified: 1
 --
--- Expected PUBLISHABLE matches: NOT SET. This draft refuses to run until it is regenerated with --expected-matches=N, N taken from READONLY-COUNT-mth-safer-hhg-backfill-20261223.sql.
+-- Expected PUBLISHABLE matches: 4601
 --
 -- Writes one additive top-level key, fmcsa_raw._safer_hhg_audit, on companies whose
 -- publication_state is 'PUBLISHABLE' and whose normalized usdot_number (digits only,
@@ -4658,7 +4658,7 @@ FROM (
 
 DO $apply$
 DECLARE
-  expected_matches constant integer := NULL;
+  expected_matches constant integer := 4601;
   matched integer;
   identical integer;
   conflicting integer;
