@@ -13,8 +13,7 @@ import {
   verifyDotHowToSteps,
 } from '@/lib/verify-dot/seo';
 
-/** Names the lookup this page runs. Safety ratings and complaints are on the SAFER record it links to. */
-const VERIFY_PAGE_TITLE = 'FMCSA Complaint & DOT Lookup';
+const VERIFY_PAGE_TITLE = "USDOT Lookup: Check a Mover's FMCSA License";
 const VERIFY_PAGE_DESCRIPTION =
   'Look up an interstate mover by USDOT, MC number, or company name and state. Free. You get public FMCSA authority data and a link to the SAFER snapshot for the safety rating and complaint history. You decide.';
 
@@ -86,7 +85,7 @@ export default function VerifyDotPage() {
             FREE TOOL · OFFICIAL FMCSA LINK
           </Badge>
           <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight leading-tight">
-            FMCSA Complaint & DOT Lookup
+            USDOT Lookup for Movers
           </h1>
           <NetworkBelongingLine align="left" className="mt-2 max-w-2xl" />
           <p className="mt-3 text-base text-muted-foreground leading-relaxed max-w-2xl">
