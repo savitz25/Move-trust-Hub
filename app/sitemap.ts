@@ -1,6 +1,12 @@
 import { STATEWIDE_ROUTES } from '@/lib/seo/statewide-routes';
 import { MetadataRoute } from 'next';
+import { createClient } from '@supabase/supabase-js';
 import { getAllAutoTransportCompanies } from '@/lib/data-server';
+import { projectCompanyAssociation } from '@/lib/fmcsa/association-integrity';
+import { mapCompanyRow } from '@/lib/supabase/queries/companies';
+import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
+import { getSupabaseAnonKey, getSupabaseUrl } from '@/lib/supabase/config';
+import type { Company } from '@/types';
 import { getPublishedCityHubSlugs } from '@/lib/destinations/content';
 import {
   getClusterParentMarkets,
@@ -51,20 +57,72 @@ const PRIORITY_ROUTE_SLUGS = new Set([
 // read can hang on Supabase and fail the deploy. Same URLs are built
 // on request. Profiles stay in this sitemap: generateSitemaps on this
 // route exhausted the preview build's memory.
+// The full directory cache is about 22MB, over the 2MB data-cache limit, so
+// profile URLs are read page by page and not cached.
 export const dynamic = 'force-dynamic';
+export const maxDuration = 60;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [pages, profiles] = await Promise.all([pageSitemap(), profileSitemap()]);
   return [...pages, ...profiles];
 }
 
+const PROFILE_SITEMAP_COLUMNS = [
+  'id',
+  'slug',
+  'name',
+  'headquarters',
+  'usdot_number',
+  'mc_number',
+  'fmcsa_legal_name',
+  'fmcsa_safety_rating',
+  'fmcsa_last_checked',
+  'authority_active',
+  'out_of_service',
+  'entity_type',
+  'fmcsa_raw',
+  'services',
+  'service_scope',
+  'coverage_counties',
+  'last_updated',
+  'publication_state',
+  'indexable',
+  'data_hash',
+].join(', ');
+
+async function loadProfileSitemapCompanies(): Promise<Company[]> {
+  const url = getSupabaseUrl();
+  const anonKey = getSupabaseAnonKey();
+  if (!url || !anonKey) return [];
+  const supabase = createClient(url, anonKey, {
+    auth: { persistSession: false, autoRefreshToken: false },
+  });
+  const companies: Company[] = [];
+  let from = 0;
+  while (from < 20_000) {
+    const page = await supabase
+      .from('companies')
+      .select(PROFILE_SITEMAP_COLUMNS)
+      .order('id', { ascending: true })
+      .range(from, from + COMPANIES_LIST_PAGE_SIZE - 1);
+    if (page.error) throw new Error(page.error.message);
+    const rows = page.data ?? [];
+    for (const row of rows) {
+      companies.push(projectCompanyAssociation(mapCompanyRow(row as Record<string, unknown>)));
+    }
+    if (rows.length < COMPANIES_LIST_PAGE_SIZE) break;
+    from += COMPANIES_LIST_PAGE_SIZE;
+  }
+  return companies;
+}
+
 async function profileSitemap(): Promise<MetadataRoute.Sitemap> {
-  const { getAllCompanies } = await import('@/lib/data-server');
   const { profileSitemapCompanies } = await import('@/lib/seo/profile-index-policy');
-  let companies: Awaited<ReturnType<typeof getAllCompanies>> = [];
+  let companies: Company[] = [];
   try {
-    companies = await getAllCompanies();
-  } catch {
+    companies = await loadProfileSitemapCompanies();
+  } catch (error) {
+    console.error('profile sitemap read failed', error instanceof Error ? error.message : error);
     companies = [];
   }
   return profileSitemapCompanies(
