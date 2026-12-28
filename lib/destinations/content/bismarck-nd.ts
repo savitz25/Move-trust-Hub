@@ -7,7 +7,7 @@ export const bismarckNdContent: CityHubContent = {
     title:
       'Moving to Bismarck, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bismarck in Burleigh County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital stability, Missouri River corridor, downtown, Cathedral District, North Hills, Lincoln Road. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bismarck in Burleigh County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. State capital stability, Missouri River corridor, downtown, Cathedral District, North Hills, Lincoln Road. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bismarck nd',
       'bismarck north dakota movers',
@@ -182,7 +182,7 @@ export const bismarckNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const bismarckNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bismarck?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, North Hills or Lincoln Road accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, North Hills or Lincoln Road accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bismarck compare to Mandan for moving costs?',

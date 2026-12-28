@@ -84,7 +84,7 @@ export default async function DestinationGuidePage({ params }: Props) {
         ))}
 
         <section className="mb-10 rounded-xl border bg-muted/20 p-6">
-          <h2 className="text-xl font-semibold tracking-tight mb-4">Mover vetting checklist</h2>
+          <h2 className="text-xl font-semibold tracking-tight mb-4">Mover checking checklist</h2>
           <ul className="space-y-3">
             {guide.checklist.map((item) => (
               <li key={item} className="flex items-start gap-2 text-sm text-muted-foreground">

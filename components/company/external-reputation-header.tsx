@@ -3,6 +3,7 @@ import { isAttributableReview } from '@/lib/trust/verified-reviews';
 import { isVerifiedGoogleEvidence, type RatingProvenance } from '@/lib/verification/rating-provenance';
 import type { GooglePlacesData } from '@/lib/verification/types';
 import type { Review } from '@/types';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 
 /**
  * MOVE-PROFILE-V3-001A: section header for the "External Reputation
@@ -27,9 +28,14 @@ export function ExternalReputationHeader({
   provenance?: RatingProvenance | null;
 }) {
   const googleVerified = provenance == null || isVerifiedGoogleEvidence(provenance);
-  const showGoogle = googleVerified && hasGoogleReputationSnapshot(googleData);
+  const showGoogle =
+    SHOW_STORED_GOOGLE_PLACES_CONTENT &&
+    googleVerified &&
+    hasGoogleReputationSnapshot(googleData);
   const showReviews =
-    googleVerified && reviews.some((review) => isAttributableReview(review) && review.source === 'Google');
+    SHOW_STORED_GOOGLE_PLACES_CONTENT &&
+    googleVerified &&
+    reviews.some((review) => isAttributableReview(review) && review.source === 'Google');
   // BBB remains in Regulatory & Trust Evidence; only count items rendered here.
   if (!showGoogle && !showReviews) {
     return null;
@@ -39,10 +45,7 @@ export function ExternalReputationHeader({
     <div className="mb-3">
       <h2 className="text-xl font-semibold tracking-tight">External Reputation Snapshots</h2>
       <p className="text-xs text-muted-foreground mt-1 leading-relaxed max-w-2xl">
-        Third-party ratings shown below are labeled snapshots with a source, a check date, and an
-        outbound link — never a Move Trust Hub rating, and never added together or mixed into
-        schema.org AggregateRating. Move Trust Hub community reviews (moderated, hosted here) are
-        shown separately below.
+        Third-party ratings below are snapshots, not a Move Trust Hub rating.
       </p>
     </div>
   );

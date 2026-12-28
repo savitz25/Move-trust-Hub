@@ -7,7 +7,7 @@ export const carlisleMechanicsburgPaContent: CityHubContent = {
     title:
       'Moving to Carlisle & Mechanicsburg, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Carlisle or Mechanicsburg in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cumberland County growth, top schools, government and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Carlisle or Mechanicsburg in Cumberland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Cumberland County growth, top schools, government and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to carlisle pa',
       'moving to mechanicsburg pa',
@@ -203,7 +203,7 @@ export const carlisleMechanicsburgPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -256,7 +256,7 @@ export const carlisleMechanicsburgPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Mechanicsburg?',
       answer:
-        'From Virginia, Maryland, New Jersey, New York, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or historic accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Maryland, New Jersey, New York, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or historic accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Mechanicsburg compare to Harrisburg for moving costs?',

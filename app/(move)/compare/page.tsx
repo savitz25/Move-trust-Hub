@@ -7,6 +7,7 @@ import {
   type ResearchNextLink,
 } from '@/components/research/research-next-steps';
 import { getCompareFirstScreen } from '@/lib/compare/first-screen';
+import { CATALOG_UNAVAILABLE_MESSAGE } from '@/lib/companies/seed-data-mode';
 import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
 import { JsonLd } from '@/lib/seo/json-ld';
@@ -59,7 +60,9 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
 }
 
 export default async function ComparePage() {
-  const featured = (await getCompareFirstScreen()).map(stripPublicReputationScore);
+  const firstScreen = await getCompareFirstScreen();
+  const featured =
+    firstScreen.status === 'ok' ? firstScreen.companies.map(stripPublicReputationScore) : [];
 
   return (
     <div className="container mx-auto px-4 py-8">
@@ -107,6 +110,16 @@ export default async function ComparePage() {
       </p>
 
       {/* Server-rendered discovery list — indexable without client JS */}
+      {firstScreen.status === 'unavailable' ? (
+        <p
+          role="status"
+          data-catalog-status="unavailable"
+          className="mb-8 rounded-xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-900"
+        >
+          {CATALOG_UNAVAILABLE_MESSAGE}
+        </p>
+      ) : null}
+
       {featured.length > 0 ? (
         <section className="mb-8 rounded-xl border bg-muted/20 p-5" aria-labelledby="compare-featured-heading">
           <h2 id="compare-featured-heading" className="text-lg font-semibold tracking-tight mb-2">

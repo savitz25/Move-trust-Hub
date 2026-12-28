@@ -7,7 +7,7 @@ export const triCitiesTnContent: CityHubContent = {
     title:
       'Moving to Johnson City / Kingsport, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to the Tri-Cities? Compare FMCSA-verified movers serving Washington and Sullivan counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to the Tri-Cities? Compare movers’ FMCSA records for Washington and Sullivan counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tri cities tn',
       'johnson city movers',
@@ -25,7 +25,7 @@ export const triCitiesTnContent: CityHubContent = {
       '2026 interstate moving costs to Tri-Cities TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'The Tri-Cities — Johnson City, Kingsport, and Bristol at the Tennessee–Virginia–North Carolina border — combine Appalachian mountain scenery, regional healthcare employment, East Tennessee State University, and pricing well below the Nashville metro in 2026. Florida, North Carolina, Virginia, and Ohio households increasingly choose the Tri-Cities for retirement, remote work, and healthcare careers without surrendering four-season outdoor access. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Washington and Sullivan County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'The Tri-Cities — Johnson City, Kingsport, and Bristol at the Tennessee–Virginia–North Carolina border — combine Appalachian mountain scenery, regional healthcare employment, East Tennessee State University, and pricing well below the Nashville metro in 2026. Florida, North Carolina, Virginia, and Ohio households increasingly choose the Tri-Cities for retirement, remote work, and healthcare careers without surrendering four-season outdoor access. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Washington and Sullivan County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Florida into a Johnson City hillside home with mountain views, moving for an ETSU affiliation in Johnson City, accepting a healthcare transfer into Kingsport\'s regional medical corridor, or downsizing from Ohio into a Sullivan County retirement community, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Tri-Cities moves involve East Tennessee logistics that generic statewide guides overlook: mountain-grade driveways, rural gravel access roads, I-26 and I-81 interchange traffic, and historic downtown streets in Johnson City and Kingsport that may not accommodate full-size trailers — all legitimate cost drivers that should appear in writing before you book.',
@@ -34,22 +34,22 @@ export const triCitiesTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Florida → Tri-Cities',
-      href: '/from-florida-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈680 miles',
     },
     {
       label: 'North Carolina → Tri-Cities',
-      href: '/from-north-carolina-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈120 miles',
     },
     {
       label: 'Virginia → Tri-Cities',
-      href: '/from-virginia-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈90 miles',
     },
     {
       label: 'Ohio → Tri-Cities',
-      href: '/from-ohio-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈420 miles',
     },
   ],
@@ -167,7 +167,7 @@ export const triCitiesTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

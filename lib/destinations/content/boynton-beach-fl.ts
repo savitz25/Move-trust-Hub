@@ -7,7 +7,7 @@ export const boyntonBeachFlContent: CityHubContent = {
     title:
       'Moving to Boynton Beach, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boynton Beach? Compare FMCSA-verified movers serving Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Boynton Beach? Compare movers’ FMCSA records for Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to boynton beach fl',
       'boynton beach movers',
@@ -128,7 +128,7 @@ export const boyntonBeachFlContent: CityHubContent = {
     },
     {
       title: 'Browse Palm Beach County local movers',
-      description: '10+ vetted companies with ratings, services, and county cost data.',
+      description: '10+ checked companies with ratings, services, and county cost data.',
       href: '/local-movers/florida/palm-beach',
     },
     {
@@ -143,7 +143,7 @@ export const boyntonBeachFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

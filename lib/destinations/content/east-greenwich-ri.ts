@@ -7,7 +7,7 @@ export const eastGreenwichRiContent: CityHubContent = {
     title:
       'Moving to East Greenwich, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to East Greenwich in Kent County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale historic town, vibrant Main Street, strong schools, Greenwich Bay access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to East Greenwich in Kent County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Upscale historic town, vibrant Main Street, strong schools, Greenwich Bay access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to east greenwich ri',
       'east greenwich ri movers',
@@ -177,7 +177,7 @@ export const eastGreenwichRiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const eastGreenwichRiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to East Greenwich?',
       answer:
-        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, village or estate accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $13,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, village or estate accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does East Greenwich compare to Warwick for moving costs?',

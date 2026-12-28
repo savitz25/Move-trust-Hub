@@ -30,7 +30,7 @@ export const oregonClusterContent: OregonClusterContent = {
     title:
       'Moving to Oregon (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Oregon inbound moving guides for Portland, Bend, Hillsboro, Beaverton, Eugene, Corvallis, and Salem. Tech growth, outdoor lifestyle, FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Oregon inbound moving guides for Portland, Bend, Hillsboro, Beaverton, Eugene, Corvallis, and Salem. Tech growth, outdoor lifestyle, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to oregon',
       'oregon movers',
@@ -44,7 +44,7 @@ export const oregonClusterContent: OregonClusterContent = {
     canonicalPath: '/moving-to/oregon',
   },
   heroSubheadline:
-    'Oregon ranks among the top Pacific Northwest inbound destinations in 2026 — drawing California, Washington, and Colorado households with outdoor lifestyle access, Silicon Forest tech employment, progressive culture, and diverse climates from the coast through the Willamette Valley to Bend\'s high desert. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Oregon ranks among the top Pacific Northwest inbound destinations in 2026 — drawing California, Washington, and Colorado households with outdoor lifestyle access, Silicon Forest tech employment, progressive culture, and diverse climates from the coast through the Willamette Valley to Bend\'s high desert. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Portland\'s creative urban neighborhoods, Hillsboro and Beaverton\'s Silicon Forest suburbs, Bend\'s outdoor capital lifestyle, Eugene and Corvallis university corridors, or affordable Salem state-capital living, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Oregon moves involve Pacific Northwest logistics that generic guides overlook: rainy-season loading windows, narrow Portland street access and elevator protocols, Cascade Pass winter delays for Central Oregon deliveries, and HOA move-day scheduling in fast-growing Washington County suburbs — factors our city guides surface so you can plan with confidence.',
@@ -127,12 +127,12 @@ export const oregonClusterContent: OregonClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Multnomah County local movers',
-      description: 'Portland vetted movers with FMCSA data.',
+      description: 'Portland checked movers with FMCSA data.',
       href: '/local-movers/oregon/multnomah',
     },
     {

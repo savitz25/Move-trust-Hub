@@ -1,5 +1,5 @@
 /**
- * Public mover vetting criteria — what we actually check before listing.
+ * Public mover checking criteria — what we actually check before listing.
  * Keep factual; only claim filters the product applies.
  */
 export type VettingCriterion = {
@@ -22,7 +22,7 @@ export const MOVER_VETTING_CRITERIA: readonly VettingCriterion[] = [
     id: 'authority',
     title: 'Active operating authority',
     detail:
-      'For verified listings we confirm the carrier shows active interstate authority in public FMCSA SAFER data (not revoked or inactive).',
+      'For directory listings we confirm the carrier shows active interstate authority in public FMCSA SAFER data (not revoked or inactive).',
   },
   {
     id: 'insurance',
@@ -34,7 +34,7 @@ export const MOVER_VETTING_CRITERIA: readonly VettingCriterion[] = [
     id: 'out-of-service',
     title: 'No active federal out-of-service order',
     detail:
-      'Carriers flagged out of service or with critical authority alerts are not presented as “FMCSA Verified.” Serious SAFER flags are highlighted when we detect them. Out-of-service status stays visible in the public record. We do not rank movers.',
+      'Carriers flagged out of service or with critical authority alerts are not presented as having a current FMCSA record check. Serious SAFER flags are highlighted when we detect them. Out-of-service status stays visible in the public record. We do not rank movers.',
   },
   {
     id: 'locality',
@@ -56,7 +56,7 @@ export const MOVER_VETTING_CRITERIA: readonly VettingCriterion[] = [
   },
 ] as const;
 
-export const HOW_WE_VET_LABEL = 'See how we vet our movers';
+export const HOW_WE_VET_LABEL = 'See how we check movers';
 
 export const HOW_WE_VET_INTRO =
-  'Move Trust Hub is a curated research directory. Before a mover earns a verified listing, we apply the checks below using public FMCSA data and editorial filters.';
+  'Move Trust Hub is a curated research directory. Before a mover appears in the directory, we apply the checks below using public FMCSA data and editorial filters.';

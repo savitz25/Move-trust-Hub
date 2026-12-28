@@ -11,6 +11,7 @@ import {
   type VerificationSources,
 } from '@/lib/verification/backfill-helpers';
 import { fetchGooglePlacesData, isGooglePlacesConfigured } from '@/lib/verification/google-places';
+import { isGooglePlacesPersistAllowed } from '@/lib/verification/third-party-content';
 import type { CompanyEnrichmentInput } from '@/lib/verification/types';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { loadEnvLocal } from '../lib/verification/load-env-local';
@@ -110,6 +111,13 @@ function parseArgs(argv: string[]) {
 }
 
 async function main() {
+  if (!isGooglePlacesPersistAllowed()) {
+    console.error(
+      'Refusing to run: set ALLOW_GOOGLE_PLACES_PERSIST=true to fetch or persist Google Places content. Place ID storage is allowed; rating, reviews, address, and phone are not written without that flag.'
+    );
+    process.exit(1);
+  }
+
   const { dryRun } = parseArgs(process.argv.slice(2));
   const admin = createAdminClient();
 

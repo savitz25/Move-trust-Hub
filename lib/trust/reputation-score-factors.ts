@@ -11,7 +11,7 @@ export const REPUTATION_SCORE_FACTORS = [
     id: 'fmcsa',
     label: 'FMCSA safety & complaints',
     detail:
-      'USDOT authority status, safety rating, and complaint-to-shipment ratio from public FMCSA records. Presented as source evidence — not a pass/fail grade.',
+      'USDOT authority status, safety rating, and the FMCSA complaint count when a real count exists. Presented as separate source evidence — not a pass/fail grade.',
   },
   {
     id: 'longevity',

@@ -7,7 +7,7 @@ export const naplesFlContent: CityHubContent = {
     title:
       'Moving to Naples, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Naples? Compare FMCSA-verified movers serving Collier County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Naples? Compare movers’ FMCSA records for Collier County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to naples fl',
       'naples movers',
@@ -25,7 +25,7 @@ export const naplesFlContent: CityHubContent = {
       '2026 interstate moving costs to Naples FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Naples — one of America\'s most affluent small-city markets — draws Northeast retirees, seasonal snowbirds, and luxury homebuyers to Gulf Coast beaches, championship golf communities, and white-tablecloth dining along 5th Avenue South and Third Street South. Collier County\'s premium coastal lifestyle commands higher moving budgets than most Florida metros, but delivers walkable downtown elegance, powder-sand shores, and gated estates unmatched on the southwest coast. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Collier County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Naples — one of America\'s most affluent small-city markets — draws Northeast retirees, seasonal snowbirds, and luxury homebuyers to Gulf Coast beaches, championship golf communities, and white-tablecloth dining along 5th Avenue South and Third Street South. Collier County\'s premium coastal lifestyle commands higher moving budgets than most Florida metros, but delivers walkable downtown elegance, powder-sand shores, and gated estates unmatched on the southwest coast. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Collier County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a Massachusetts estate into a Pelican Bay high-rise, relocating a Chicago household into a Grey Oaks golf community home, or moving art, wine, and antiques into a 5th Avenue South penthouse, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Naples moves involve southwest Florida logistics that inland guides overlook: gated-community shuttle requirements, golf-course-path restrictions, snowbird-season scheduling that books premium carriers months ahead, and white-glove expectations for high-value household goods — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const naplesFlContent: CityHubContent = {
     },
     {
       title: 'Browse Collier County local movers',
-      description: '10+ vetted companies with luxury, gated-community, and high-rise move experience.',
+      description: '10+ checked companies with luxury, gated-community, and high-rise move experience.',
       href: '/local-movers/florida/collier',
     },
     {
@@ -172,7 +172,7 @@ export const naplesFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const naplesFlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Naples?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,500 to $13,200 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, gated-community accessorials, and snowbird-season timing. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,500 to $13,200 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, gated-community accessorials, and snowbird-season timing. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect Naples gated-community moves?',

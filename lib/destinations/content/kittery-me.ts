@@ -7,7 +7,7 @@ export const kitteryMeContent: CityHubContent = {
     title:
       'Moving to Kittery, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kittery in York County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Border town, Portsmouth Naval Shipyard, outlet shopping, coastal access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kittery in York County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Border town, Portsmouth Naval Shipyard, outlet shopping, coastal access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kittery me',
       'kittery maine movers',
@@ -187,7 +187,7 @@ export const kitteryMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -240,7 +240,7 @@ export const kitteryMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kittery?',
       answer:
-        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or coastal accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or coastal accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kittery compare to Portland for moving costs?',

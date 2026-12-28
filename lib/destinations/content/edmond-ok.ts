@@ -7,7 +7,7 @@ export const edmondOkContent: CityHubContent = {
     title:
       'Moving to Edmond, OK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Edmond or the north OKC metro? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Edmond or the north OKC metro? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to edmond ok',
       'edmond oklahoma movers',
@@ -28,7 +28,7 @@ export const edmondOkContent: CityHubContent = {
     'Edmond — consistently ranked among Oklahoma\'s safest communities with top-rated public schools, family-oriented neighborhoods, and a walkable downtown filled with public art and local dining — draws Texas, California, Colorado, and Missouri households seeking OKC metro employment without inner-city trade-offs. Our independent directory lets you compare FMCSA-licensed interstate movers serving Edmond, north Oklahoma City, and Oklahoma County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Edmond and the north OKC corridor rank among the highest-intent suburban relocation destinations in the South Central United States for 2026. Whether you are relocating from Dallas, Houston, Denver, Kansas City, or coastal metros for aerospace, energy, healthcare, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Edmond, Deer Creek, Oak Tree, Coffee Creek, and surrounding Oklahoma County communities north of the state capital. Interstate shipments into Edmond frequently involve HOA-governed subdivision access, new-build streets that restrict full-size trailers, summer peak-season demand on the I-35 corridor, and tornado-season contingency planning — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -155,12 +155,12 @@ export const edmondOkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Oklahoma County local movers',
-      description: 'Edmond and OKC metro vetted movers with FMCSA data and ratings.',
+      description: 'Edmond and OKC metro checked movers with FMCSA data and ratings.',
       href: '/local-movers/oklahoma/oklahoma',
     },
     {
@@ -177,7 +177,7 @@ export const edmondOkContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,800 comparing four FMCSA-verified carriers on the same inventory. The Oak Tree HOA move-in fee and shuttle truck requirement were quoted upfront instead of surprising us on delivery day.',
+        'We saved $1,800 comparing four carriers’ FMCSA records on the same inventory. The Oak Tree HOA move-in fee and shuttle truck requirement were quoted upfront instead of surprising us on delivery day.',
       name: 'Jennifer & Ryan T.',
       detail: 'Relocated from Dallas to Edmond · July 2026',
     },
@@ -213,7 +213,7 @@ export const edmondOkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Edmond?',
       answer:
-        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Edmond?',

@@ -7,7 +7,7 @@ export const centennialCoContent: CityHubContent = {
     title:
       'Moving to Centennial, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Centennial in Arapahoe County? Compare FMCSA-verified movers serving the Denver Tech Center corridor, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Centennial in Arapahoe County? Compare movers’ FMCSA records for the Denver Tech Center corridor, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to centennial co',
       'centennial colorado movers',
@@ -174,7 +174,7 @@ export const centennialCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

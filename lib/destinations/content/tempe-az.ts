@@ -7,7 +7,7 @@ export const tempeAzContent: CityHubContent = {
     title:
       'Moving to Tempe, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Tempe or the ASU corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Tempe or the ASU corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tempe az',
       'tempe movers',
@@ -158,12 +158,12 @@ export const tempeAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Tempe and Phoenix metro vetted companies with ratings and services.',
+      description: 'Tempe and Phoenix metro checked companies with ratings and services.',
       href: '/local-movers/arizona/maricopa',
     },
     {
@@ -186,7 +186,7 @@ export const tempeAzContent: CityHubContent = {
     },
     {
       quote:
-        'We compared three FMCSA-verified carriers on identical inventory for our California-to-Tempe move. The one with the carrier whose FMCSA record we checked included apartment elevator reservation coordination — saved us a $350 rescheduling fee.',
+        'We compared three carriers’ FMCSA records on identical inventory for our California-to-Tempe move. The one with the carrier whose FMCSA record we checked included apartment elevator reservation coordination — saved us a $350 rescheduling fee.',
       name: 'Priya N.',
       detail: 'Moved from San Jose to South Tempe · June 2026',
     },
@@ -216,7 +216,7 @@ export const tempeAzContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Tempe?',
       answer:
-        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,300 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, apartment or HOA accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,300 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, apartment or HOA accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Tempe?',

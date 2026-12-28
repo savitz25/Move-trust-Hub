@@ -7,7 +7,7 @@ export const republicNixaMoContent: CityHubContent = {
     title:
       'Moving to Republic & Nixa, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Republic or Nixa in Christian County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive southwest Ozark sprawl, new-build subdivisions, Springfield proximity, Ozark hillsides. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Republic or Nixa in Christian County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Explosive southwest Ozark sprawl, new-build subdivisions, Springfield proximity, Ozark hillsides. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to republic mo',
       'moving to nixa mo',
@@ -172,7 +172,7 @@ export const republicNixaMoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const republicNixaMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Republic or Nixa?',
       answer:
-        'From Arkansas, Texas, Kansas, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Ozark hillside or new-build accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Arkansas, Texas, Kansas, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Ozark hillside or new-build accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Republic/Nixa compare to Springfield for moving costs?',

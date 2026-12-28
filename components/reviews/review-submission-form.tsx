@@ -122,7 +122,7 @@ export function ReviewSubmissionForm({
               <li>
                 After approval, your review appears on the company profile under{' '}
                 <strong className="text-foreground">Customer Reviews</strong> with a{' '}
-                &ldquo;Verified by Move Trust Hub&rdquo; badge
+                &ldquo;Moderated by Move Trust Hub&rdquo; badge
               </li>
               <li>Your email stays private — we never publish it or sell your data</li>
               <li>Independent directory — no paid placements or ranking boosts</li>

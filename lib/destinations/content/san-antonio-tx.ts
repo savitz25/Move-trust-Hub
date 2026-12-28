@@ -7,7 +7,7 @@ export const sanAntonioTxContent: CityHubContent = {
     title:
       'Moving to San Antonio, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to San Antonio? Compare FMCSA-verified movers serving Bexar County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to San Antonio? Compare movers’ FMCSA records for Bexar County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to san antonio tx',
       'san antonio movers',
@@ -25,7 +25,7 @@ export const sanAntonioTxContent: CityHubContent = {
       '2026 interstate moving costs to San Antonio TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'San Antonio — home of the Alamo, the River Walk, and Joint Base San Antonio — combines military PCS volume, family-friendly affordability, and historic charm south of the Austin–DFW price curve with no state income tax in 2026. California, Illinois, Florida, and Colorado consistently rank among the largest origin states for military families, retirees, and households seeking Texas lifestyle at lower housing costs than coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Bexar County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'San Antonio — home of the Alamo, the River Walk, and Joint Base San Antonio — combines military PCS volume, family-friendly affordability, and historic charm south of the Austin–DFW price curve with no state income tax in 2026. California, Illinois, Florida, and Colorado consistently rank among the largest origin states for military families, retirees, and households seeking Texas lifestyle at lower housing costs than coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Bexar County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are reporting for a Joint Base San Antonio PCS assignment, relocating from Los Angeles or Chicago for lower taxes and family-friendly neighborhoods, or moving a multigenerational household from Florida into a Stone Oak or Alamo Heights suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. San Antonio moves involve South Texas logistics that generic state guides overlook: I-35 and I-10 corridor congestion, military PCS season peaks May through August, historic-district access constraints near the River Walk and King William, and summer family relocation volume — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const sanAntonioTxContent: CityHubContent = {
     },
     {
       title: 'Browse Bexar County local movers',
-      description: '10+ vetted companies with River Walk, military PCS, and suburban move experience.',
+      description: '10+ checked companies with River Walk, military PCS, and suburban move experience.',
       href: '/local-movers/texas/bexar',
     },
     {
@@ -172,7 +172,7 @@ export const sanAntonioTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

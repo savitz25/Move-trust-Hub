@@ -17,6 +17,7 @@ import { buildCompaniesDirectorySchemaGraph } from '@/lib/seo/build-directory-li
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
 import { parseDirectoryResearchQuery } from '@/lib/directory/parse-directory-research-query';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 /**
  * ISR TTL for directory HTML — keep aligned with middleware, vercel.json,
  * and `unstable_cache` revalidate in companies / unified-directory queries.
@@ -153,12 +154,15 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
 
         <VerificationTransparency className="mt-10" />
 
-        <ReviewHighlights
-          className="py-16 mt-8 border-t"
-          compact
-          title="Movers with attributed reviews"
-          subtitle="Alphabetical sample of movers with an attributed on-site review. Not a score and not a ranking."
-        />
+        {/* Its ratings and quotes are Google reviews copied into the site. */}
+        {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
+          <ReviewHighlights
+            className="py-16 mt-8 border-t"
+            compact
+            title="Movers with attributed reviews"
+            subtitle="Alphabetical sample of movers with an attributed on-site review. Not a score and not a ranking."
+          />
+        ) : null}
 
         <InternalLinkHub className="mt-12" />
       </div>

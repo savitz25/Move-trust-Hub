@@ -9,6 +9,7 @@ import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy
 import { getUnifiedDirectoryCompanies } from '@/lib/directory/unified-directory';
 import { countAttributableReviews } from '@/lib/trust/verified-reviews';
 import { getVerifiedDirectoryCompaniesSeed } from '@/lib/trust/verified-directory-seed';
+import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 
 export {
   METHODOLOGY_PAGE_PATH,
@@ -76,7 +77,7 @@ export function getDirectoryTrustStats(): DirectoryTrustStats {
  * Live directory metrics for trust badges, methodology, homepage.
  * Revalidated with the companies directory cache (~5 min + tag on publish).
  */
-export async function getDirectoryTrustStatsAsync(): Promise<DirectoryTrustStats> {
+export async function getDirectoryTrustStatsAsync(): Promise<DirectoryTrustStats | null> {
   try {
     const [companies, attributableReviews] = await Promise.all([
       getUnifiedDirectoryCompanies().then((rows) => rows.filter(isPubliclyDisplayableCompany)),
@@ -88,7 +89,8 @@ export async function getDirectoryTrustStatsAsync(): Promise<DirectoryTrustStats
   } catch {
     // fall through
   }
-  return getDirectoryTrustStats();
+  // No live figures: show none. Seed figures (sample ratings) only with seed data enabled.
+  return seedDataEnabled() ? getDirectoryTrustStats() : null;
 }
 
 export const ATTRIBUTED_REVIEWS_EXPLANATION =

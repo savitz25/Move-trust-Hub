@@ -37,10 +37,10 @@ export function deriveFmcsaBadgeStatus(
 }
 
 const LABELS: Record<FmcsaBadgeStatus, string> = {
-  verified: 'FMCSA Verified',
+  verified: 'FMCSA record checked',
   warning: 'FMCSA Warning',
   critical: 'Authority Alert',
-  unknown: 'FMCSA Unverified',
+  unknown: 'FMCSA record not checked',
 };
 
 function verifiedLabel(
@@ -50,7 +50,10 @@ function verifiedLabel(
   if (company.outOfService || company.usdotStatus === 'INACTIVE' || company.authorityActive === false) {
     return LABELS.critical;
   }
-  return regulatoryCopyForProvider(company, { evidenceState }).badgeLabel;
+  return regulatoryCopyForProvider(company, { evidenceState }).badgeLabel.replace(
+    /\bVerified\b/g,
+    'record checked'
+  );
 }
 
 const LEGEND_IDS: Record<FmcsaBadgeStatus, string> = {
@@ -70,9 +73,7 @@ const TOOLTIPS: Record<FmcsaBadgeStatus, string> = {
   critical:
     VERIFICATION_BADGE_LEGEND.find((item) => item.id === 'fmcsa-critical')?.description ??
     LABELS.critical,
-  unknown:
-    VERIFICATION_BADGE_LEGEND.find((item) => item.id === 'fmcsa-unknown')?.description ??
-    LABELS.unknown,
+  unknown: LABELS.unknown,
 };
 
 const TONE: Record<FmcsaBadgeStatus, 'success' | 'warning' | 'critical' | 'muted'> = {
@@ -106,7 +107,7 @@ export function FmcsaVerificationBadge({
   linkToLegend?: boolean;
 }) {
   const rawStatus = statusOverride ?? deriveFmcsaVerificationStatus(company);
-  // Never render “FMCSA Unverified” on public surfaces
+  // Never render a negative unknown-state badge on public surfaces.
   if (!rawStatus || rawStatus === 'unknown') return null;
   const status = rawStatus;
   const evidenceState = company.capabilityEvidenceState ?? 'INFERRED';
@@ -161,7 +162,7 @@ export function FmcsaVerificationBadge({
 
   if (!linkToLegend) return badge;
 
-  // Profile legend + full vetting explainer
+  // Profile legend + full checking explainer
   const href =
     size === 'profile' ? badgeLegendHref(legendId, true) : methodologyHref('vetting');
 
@@ -169,8 +170,8 @@ export function FmcsaVerificationBadge({
     <Link
       href={href}
       className={cn(verificationBadgeLinkClass(), 'hover:ring-1 hover:ring-primary/20 transition-shadow')}
-      title={`${accessibleTitle} — see how we vet movers`}
-      aria-label={`${status === 'verified' ? verifiedText : LABELS[status]}: ${tooltip}. See how we vet movers.`}
+      title={`${accessibleTitle} — see how we check movers`}
+      aria-label={`${status === 'verified' ? verifiedText : LABELS[status]}: ${tooltip}. See how we check movers.`}
     >
       {badge}
     </Link>

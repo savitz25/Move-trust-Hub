@@ -7,7 +7,7 @@ export const centertonArContent: CityHubContent = {
     title:
       'Moving to Centerton, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Centerton or Benton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing NWA city, affordable new construction near Bentonville. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Centerton or Benton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing NWA city, affordable new construction near Bentonville. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to centerton ar',
       'centerton arkansas movers',
@@ -28,7 +28,7 @@ export const centertonArContent: CityHubContent = {
     'Centerton has become Northwest Arkansas\'s fastest-growing affordable entry point — a Benton County city where new construction subdivisions, family-friendly streets, and I-49 access to Bentonville corporate jobs attract Texas, California, Tennessee, and Missouri households priced out of closer-in NWA neighborhoods. Minutes from Walmart headquarters and Rogers employment corridors, Centerton delivers spillover value without sacrificing school quality or suburban safety. Our independent directory lets you compare FMCSA-licensed interstate movers serving Centerton, Decatur, and surrounding Benton County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Centerton ranks among the highest-growth inbound moving markets in Arkansas for 2026 — a direct result of Northwest Arkansas corporate expansion pushing buyers north and west into affordable new-build communities. Whether you are relocating from Dallas, Houston, Nashville, Kansas City, or Southern California for a Bentonville-area job, remote-work flexibility, or lower effective housing costs, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Centerton, Decatur, Highfill, and the expanding Highway 102 and Main Street corridors that connect the city to Bentonville, Rogers, and Cave Springs. Interstate shipments into Centerton almost always involve active construction zones, unfinished subdivision streets, HOA move-in paperwork, and summer peak-season demand on shared NWA carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -160,7 +160,7 @@ export const centertonArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -182,7 +182,7 @@ export const centertonArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,500 comparing four FMCSA-verified carriers on the same inventory for our Centerton new-build closing. The shuttle truck from I-49 was quoted upfront — our subdivision still had gravel streets and the carrier had done NWA construction deliveries before.',
+        'We saved $1,500 comparing four carriers’ FMCSA records on the same inventory for our Centerton new-build closing. The shuttle truck from I-49 was quoted upfront — our subdivision still had gravel streets and the carrier had done NWA construction deliveries before.',
       name: 'Jennifer & Ryan M.',
       detail: 'Relocated from Texas to Centerton · June 2026',
     },
@@ -218,7 +218,7 @@ export const centertonArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Centerton?',
       answer:
-        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or stair fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or stair fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

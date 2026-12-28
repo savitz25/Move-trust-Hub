@@ -45,6 +45,10 @@ import { parseCarrierNumber } from '@/lib/verify-dot/schema';
 import { shouldShowComplaintRatio } from '@/lib/data-quality/metrics';
 import { getAutoTransportEvidence } from '@/lib/directory/auto-transport-evidence';
 import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
+import {
+  SHOW_SCRAPED_BBB_CONTENT,
+  SHOW_STORED_GOOGLE_PLACES_CONTENT,
+} from '@/lib/verification/third-party-content';
 import { parseDirectoryResearchQuery, queryPlanServices } from '@/lib/directory/parse-directory-research-query';
 import { stateCodeToName } from '@/lib/directory/coverage-filter';
 
@@ -150,7 +154,7 @@ function coverageFilterFromUrl(searchParams: URLSearchParams): DirectoryCoverage
     },
   });
 }
-const SORT_OPTIONS: { value: SortOption; label: string }[] = [
+const ALL_SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'name', label: 'Name (A → Z)' },
   { value: 'relevance', label: 'Identity match' },
   { value: 'rating', label: 'Attributed rating' },
@@ -160,6 +164,12 @@ const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'years', label: 'Years in Business' },
   { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
+
+/** Hidden ratings must not order or filter the list either. */
+const isRatingSort = (value: string) => value === 'rating' || value === 'reviews';
+const SORT_OPTIONS = ALL_SORT_OPTIONS.filter(
+  (option) => SHOW_STORED_GOOGLE_PLACES_CONTENT || !isRatingSort(option.value)
+);
 
 const BBB_OPTIONS = ['A+', 'A', 'A-', 'B+', 'B', 'B-'];
 
@@ -203,18 +213,22 @@ export function DirectoryClient({
   const [filters, setFilters] = useState<Partial<DirectoryFilters>>({
     sort: ((): SortOption => {
       const requested = searchParams.get('sort') as SortOption | null;
-      if (!requested || requested === 'reputation') {
+      if (
+        !requested ||
+        requested === 'reputation' ||
+        (!SHOW_STORED_GOOGLE_PLACES_CONTENT && isRatingSort(requested))
+      ) {
         return initialSearch.trim() ? 'relevance' : 'name';
       }
       return requested;
     })(),
-    minRating: Number(searchParams.get('minRating')) || 0,
+    minRating: SHOW_STORED_GOOGLE_PLACES_CONTENT ? Number(searchParams.get('minRating')) || 0 : 0,
     maxPrice: Number(searchParams.get('maxPrice')) || 12000,
     coverage: (searchParams.get('coverage') as DirectoryFilters['coverage']) || 'Any',
     coverageFilter: coverageFilterFromUrl(searchParams),
     onlyFullService: searchParams.get('full') === 'true',
     onlyVerified: searchParams.get('verified') === 'true',
-    bbbMin: searchParams.get('bbbMin') || undefined,
+    bbbMin: SHOW_SCRAPED_BBB_CONTENT ? searchParams.get('bbbMin') || undefined : undefined,
   });
 
   const [showFilters, setShowFilters] = useState(true);
@@ -584,6 +598,7 @@ export function DirectoryClient({
           />
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 pt-1 border-t border-border/60">
+            {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
             <div>
               <div className="text-xs font-medium mb-1.5 text-muted-foreground">MINIMUM RATING</div>
               <div className="flex gap-2 items-center">
@@ -599,6 +614,7 @@ export function DirectoryClient({
                 ))}
               </div>
             </div>
+            ) : null}
 
             <div className="min-w-0">
               <div className="text-xs font-medium mb-1.5 text-muted-foreground">MAX AVG. PRICE</div>
@@ -618,6 +634,7 @@ export function DirectoryClient({
               </div>
             </div>
 
+            {SHOW_SCRAPED_BBB_CONTENT ? (
             <div>
               <div className="text-xs font-medium mb-1.5 text-muted-foreground">MIN BBB RATING</div>
               <div className="flex flex-wrap gap-1.5">
@@ -633,6 +650,7 @@ export function DirectoryClient({
                 ))}
               </div>
             </div>
+            ) : null}
 
             <div className="space-y-2 pt-1">
               <label className="flex items-center gap-2 text-sm cursor-pointer">
@@ -790,8 +808,12 @@ export function DirectoryClient({
               <thead>
                 <tr>
                   <th className="text-left pl-5">Company</th>
-                  <th>Rating</th>
-                  <th>Industry volume</th>
+                  {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
+                    <>
+                      <th>Rating</th>
+                      <th>Industry volume</th>
+                    </>
+                  ) : null}
                   <th>Avg Price</th>
                   <th>Years</th>
                   <th>Complaints /1k</th>
@@ -846,6 +868,8 @@ export function DirectoryClient({
                           ) : null}
                         </div>
                       </td>
+                      {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
+                      <>
                       <td>
                         {c.ratingProvenance?.withheldReason ? (
                           <span className="text-xs text-muted-foreground">
@@ -871,6 +895,8 @@ export function DirectoryClient({
                           '—'
                         )}
                       </td>
+                      </>
+                      ) : null}
                       <td className="text-center tabular-nums">
                         —
                       </td>

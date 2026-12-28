@@ -1,7 +1,9 @@
 import { GoogleRatingBadge } from '@/components/verification/google-rating-badge';
 import type { GooglePlacesData } from '@/lib/verification/types';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 
 export function GooglePlacesPanel({ data }: { data: GooglePlacesData }) {
+  if (!SHOW_STORED_GOOGLE_PLACES_CONTENT) return null;
   if (data.status !== 'ok') return null;
 
   return (

@@ -59,11 +59,11 @@ export default function HowToChoose() {
       <ul>
         <li>Active USDOT and MC numbers</li>
         <li>“Satisfactory” or “Conditional” safety rating (avoid “Unsatisfactory”)</li>
-        <li>Low complaint-to-shipment ratio (our directory shows this clearly)</li>
+        <li>The FMCSA complaint count, when a real count exists</li>
         <li>Proof of insurance on file</li>
       </ul>
       <p>
-        Our <Link href="/companies">Mover Directory</Link> already pulls and displays this data so you don’t have to hunt through government websites.
+        Our <Link href="/companies">Mover Directory</Link> shows these records when available and links you back to official sources for your own check.
       </p>
 
       <h2 id="reputation-score">3. Look at the Evidence, Not Just Star Ratings</h2>
@@ -88,7 +88,7 @@ export default function HowToChoose() {
       <p>
         Reputable movers will never give you a final price over the phone without seeing your inventory.
       </p>
-      <p><strong>Best practices in 2026:</strong></p>
+      <p><strong>Practical steps in 2026:</strong></p>
       <ul>
         <li>Request at least 3 in-home or virtual video surveys</li>
         <li>Ask for <strong>binding</strong> or <strong>not-to-exceed</strong> estimates</li>
@@ -109,7 +109,7 @@ export default function HowToChoose() {
       <ul>
         <li><strong>Released Value Protection</strong> (default): Only 60 cents per pound per article. A 50 lb TV is worth $30 if destroyed.</li>
         <li><strong>Full Value Protection</strong>: Mover is liable for the replacement value of your goods.</li>
-        <li><strong>Third-party insurance</strong>: Often the best value for high-value items.</li>
+        <li><strong>Third-party insurance</strong>: One option to compare for high-value items.</li>
       </ul>
       <p>
         Always ask for the valuation options in writing and compare the deductibles.

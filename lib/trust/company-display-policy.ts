@@ -7,7 +7,7 @@ import {
 import { hasActiveDotLicense } from '@/lib/trust/verification-status';
 import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 
-export const LICENSE_PENDING_MESSAGE = 'Licensing details pending verification';
+export const LICENSE_PENDING_MESSAGE = 'Licensing details pending review';
 
 export type LicenseDisplayStatus = 'verified' | 'pending' | 'marketplace';
 
@@ -104,5 +104,5 @@ export function directoryVerifiedLabel(
     | 'usdotStatus'
   >
 ): string | null {
-  return canShowVerifiedBadge(company) ? 'Directory Verified' : null;
+  return canShowVerifiedBadge(company) ? 'In directory · FMCSA record checked' : null;
 }

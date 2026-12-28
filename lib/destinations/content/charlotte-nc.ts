@@ -7,7 +7,7 @@ export const charlotteNcContent: CityHubContent = {
     title:
       'Moving to Charlotte, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Charlotte? Compare FMCSA-verified movers serving Mecklenburg County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Charlotte? Compare movers’ FMCSA records for Mecklenburg County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to charlotte nc',
       'charlotte movers',
@@ -25,7 +25,7 @@ export const charlotteNcContent: CityHubContent = {
       '2026 interstate moving costs to Charlotte NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Charlotte — North Carolina\'s largest city and the nation\'s second-largest banking center — combines corporate headquarters relocations, fintech and finance employment, and lakefront suburban communities from Uptown high-rises to SouthPark estates and Union County master-plans. New York, New Jersey, Florida, and California consistently rank among the largest origin states for corporate transferees, remote workers, and young families seeking Southeast growth without Northeast cost premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Mecklenburg County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Charlotte — North Carolina\'s largest city and the nation\'s second-largest banking center — combines corporate headquarters relocations, fintech and finance employment, and lakefront suburban communities from Uptown high-rises to SouthPark estates and Union County master-plans. New York, New Jersey, Florida, and California consistently rank among the largest origin states for corporate transferees, remote workers, and young families seeking Southeast growth without Northeast cost premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Mecklenburg County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into Charlotte\'s banking and fintech corridor, relocating from New York or New Jersey for lower housing costs and strong job growth, or moving a young family from California into a Union County suburban community, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Charlotte moves involve Piedmont logistics that generic state guides overlook: I-77 and I-485 beltway congestion, Uptown high-rise COI requirements, South End historic-district shuttle trucks, and banking-sector relocation season (May–August) that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const charlotteNcContent: CityHubContent = {
     },
     {
       title: 'Browse Mecklenburg County local movers',
-      description: '10+ vetted companies with Uptown, historic-district, and suburban move experience.',
+      description: '10+ checked companies with Uptown, historic-district, and suburban move experience.',
       href: '/local-movers/north-carolina/mecklenburg',
     },
     {
@@ -172,7 +172,7 @@ export const charlotteNcContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

@@ -7,7 +7,7 @@ export const martinsburgWvContent: CityHubContent = {
     title:
       'Moving to Martinsburg, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Martinsburg in Berkeley County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Eastern Panhandle, DC commuter, affordable housing. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Martinsburg in Berkeley County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Eastern Panhandle, DC commuter, affordable housing. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to martinsburg wv',
       'martinsburg wv movers',
@@ -162,7 +162,7 @@ export const martinsburgWvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,7 +215,7 @@ export const martinsburgWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Martinsburg?',
       answer:
-        'From Maryland, Virginia, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural or subdivision accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Maryland, Virginia, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural or subdivision accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Martinsburg compare to Winchester, VA for moving costs?',

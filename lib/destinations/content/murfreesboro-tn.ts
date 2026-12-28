@@ -7,7 +7,7 @@ export const murfreesboroTnContent: CityHubContent = {
     title:
       'Moving to Murfreesboro, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Murfreesboro? Compare FMCSA-verified movers serving Rutherford County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Murfreesboro? Compare movers’ FMCSA records for Rutherford County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to murfreesboro tn',
       'murfreesboro movers',
@@ -25,7 +25,7 @@ export const murfreesboroTnContent: CityHubContent = {
       '2026 interstate moving costs to Murfreesboro TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Murfreesboro — Rutherford County\'s fast-growing hub and home to Middle Tennessee State University — captures Nashville metro spillover with a younger demographic, strong I-24 corridor access, and housing costs below Davidson and Williamson counties. Illinois, California, Georgia, and Ohio consistently rank among the largest origin states for families, MTSU affiliates, and remote workers seeking suburban space without downtown Nashville premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Rutherford County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Murfreesboro — Rutherford County\'s fast-growing hub and home to Middle Tennessee State University — captures Nashville metro spillover with a younger demographic, strong I-24 corridor access, and housing costs below Davidson and Williamson counties. Illinois, California, Georgia, and Ohio consistently rank among the largest origin states for families, MTSU affiliates, and remote workers seeking suburban space without downtown Nashville premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Rutherford County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating for an MTSU faculty appointment, moving a young family from Illinois into a Blackman corridor subdivision, or accepting a Nashville-area corporate transfer while targeting more affordable Rutherford County inventory, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Murfreesboro moves involve Nashville suburban logistics that generic guides overlook: I-24 rush-hour congestion between Murfreesboro and Nashville, university turnover peaks May through August, new-construction subdivision shuttle requirements, and Historic Downtown Square access constraints — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const murfreesboroTnContent: CityHubContent = {
     },
     {
       title: 'Browse Rutherford County local movers',
-      description: '10+ vetted companies with suburban new-build, MTSU, and downtown move experience.',
+      description: '10+ checked companies with suburban new-build, MTSU, and downtown move experience.',
       href: '/local-movers/tennessee/rutherford',
     },
     {
@@ -172,7 +172,7 @@ export const murfreesboroTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

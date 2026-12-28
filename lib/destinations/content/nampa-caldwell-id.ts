@@ -7,7 +7,7 @@ export const nampaCaldwellIdContent: CityHubContent = {
     title:
       'Moving to Nampa & Caldwell, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Nampa, Caldwell, or the affordable Treasure Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Nampa, Caldwell, or the affordable Treasure Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to nampa id',
       'moving to caldwell idaho',
@@ -114,7 +114,7 @@ export const nampaCaldwellIdContent: CityHubContent = {
     {
       heading: 'Canyon, Owyhee, and Gem County mover coverage',
       paragraphs: [
-        'Canyon County is the primary jurisdiction for Nampa and Caldwell local mover searches — browse /local-movers/idaho/canyon for vetted companies with FMCSA data and ratings. Owyhee County to the south covers rural and agricultural properties that some Canyon County commuters maintain. Gem County to the east includes Emmett and river-corridor parcels within reach of Treasure Valley employment.',
+        'Canyon County is the primary jurisdiction for Nampa and Caldwell local mover searches — browse /local-movers/idaho/canyon for checked companies with FMCSA data and ratings. Owyhee County to the south covers rural and agricultural properties that some Canyon County commuters maintain. Gem County to the east includes Emmett and river-corridor parcels within reach of Treasure Valley employment.',
         'Interstate carriers serving Nampa–Caldwell run the same western lanes as Boise — California, Pacific Northwest, and Texas — often at slightly lower last-mile complexity than foothills Eagle deliveries. Summer remains the tightest season across the entire valley. Link back to /moving-to/idaho for Panhandle and eastern Idaho alternatives if you are still comparing regions statewide.',
       ],
     },
@@ -142,12 +142,12 @@ export const nampaCaldwellIdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Canyon County local movers',
-      description: 'Nampa and Caldwell vetted movers with FMCSA data.',
+      description: 'Nampa and Caldwell checked movers with FMCSA data.',
       href: '/local-movers/idaho/canyon',
     },
     {

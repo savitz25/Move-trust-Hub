@@ -26,6 +26,10 @@ import {
 import { resolveCompanyCoverageDisplay } from '@/lib/map/resolve-company-coverage-display';
 import { SaveComparisonButton } from '@/components/save-my-move/save-comparison-button';
 import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
+import {
+  SHOW_SCRAPED_BBB_CONTENT,
+  SHOW_STORED_GOOGLE_PLACES_CONTENT,
+} from '@/lib/verification/third-party-content';
 import { BeforeYouReachOut } from '@/components/research/before-you-reach-out';
 
 interface Props {
@@ -217,9 +221,10 @@ export function CompareClient({ allCompanies }: Props) {
     );
   }
 
-  const fields: { label: string; get: (c: Company) => React.ReactNode }[] = [
+  const allFields: { label: string; get: (c: Company) => React.ReactNode; hidden?: boolean }[] = [
     {
       label: 'Customer Rating',
+      hidden: !SHOW_STORED_GOOGLE_PLACES_CONTENT,
       get: (c) => {
         if (c.ratingProvenance?.withheldReason) {
           return (
@@ -251,6 +256,7 @@ export function CompareClient({ allCompanies }: Props) {
     },
     {
       label: 'Review Count',
+      hidden: !SHOW_STORED_GOOGLE_PLACES_CONTENT,
       get: (c) => {
         const g = c.googleData;
         const googleOk =
@@ -290,6 +296,7 @@ export function CompareClient({ allCompanies }: Props) {
     },
     {
       label: 'BBB Rating',
+      hidden: !SHOW_SCRAPED_BBB_CONTENT,
       get: (c) => {
         // Only surface a grade when column has a real value (not NR) —
         // confirmed scrape grades are merged into bbbRating in mapRow.
@@ -352,6 +359,7 @@ export function CompareClient({ allCompanies }: Props) {
       },
     },
   ];
+  const fields = allFields.filter((field) => !field.hidden);
 
   return (
     <div>

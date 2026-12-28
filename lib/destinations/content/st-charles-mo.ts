@@ -7,7 +7,7 @@ export const stCharlesMoContent: CityHubContent = {
     title:
       'Moving to St. Charles, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to St. Charles on the Missouri River? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Main Street, Katy Trail access, French colonial heritage, First Missouri State Capitol. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to St. Charles on the Missouri River? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic Main Street, Katy Trail access, French colonial heritage, First Missouri State Capitol. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to st charles mo',
       'st charles mo movers',
@@ -172,7 +172,7 @@ export const stCharlesMoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const stCharlesMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to St. Charles?',
       answer:
-        'From Illinois, Kansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic Main Street or Katy Trail accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic Main Street or Katy Trail accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does St. Charles compare to O\'Fallon for moving costs?',

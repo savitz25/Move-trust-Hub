@@ -7,7 +7,7 @@ export const libertyMoContent: CityHubContent = {
     title:
       'Moving to Liberty, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Liberty in Clay County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. KC Northland hidden gem, historic square, William Jewell College, Shoal Creek Living History Museum. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Liberty in Clay County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. KC Northland hidden gem, historic square, William Jewell College, Shoal Creek Living History Museum. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to liberty mo',
       'liberty mo movers',
@@ -172,7 +172,7 @@ export const libertyMoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const libertyMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Liberty?',
       answer:
-        'From Kansas, Illinois, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic square or Northland accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Kansas, Illinois, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic square or Northland accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Liberty compare to Lee\'s Summit for moving costs?',

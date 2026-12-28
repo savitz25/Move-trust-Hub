@@ -16,7 +16,7 @@ type CompanyVerificationBadgesProps = {
 };
 
 /**
- * Renders positive verification badges only (Directory / FMCSA / BBB Verified).
+ * Renders factual directory, FMCSA, and BBB record badges.
  * Never shows “Unverified” on listed carriers — that contradicts directory trust claims.
  */
 export function CompanyVerificationBadges({

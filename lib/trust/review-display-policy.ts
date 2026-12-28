@@ -4,13 +4,13 @@ import {
   isAttributableReview,
 } from '@/lib/trust/verified-reviews';
 
-export const NATIVE_REVIEW_VERIFIED_LABEL = 'Verified by Move Trust Hub';
+export const NATIVE_REVIEW_VERIFIED_LABEL = 'Moderated by Move Trust Hub';
 
 export const REVIEW_TRANSPARENCY_DISCLAIMER =
   'Move Trust Hub shows third-party ratings only as labeled external references with outbound links, and hosts moderated community submissions separately. Industry-reported volumes are never mixed into schema.org AggregateRating or Review markup.';
 
 export const EDITORIAL_REVIEW_VOLUME_NOTE =
-  'Industry-reported volume from third-party platforms — not verified on Move Trust Hub.';
+  'Industry-reported volume from third-party platforms — not independently checked by Move Trust Hub.';
 
 export const EXTERNAL_REVIEW_ATTRIBUTION_NOTE =
   'External rating references with named reviewers where available. We do not republish full third-party review body text (Google, Trustpilot, BBB, etc.).';
@@ -66,7 +66,7 @@ export function getReviewSourceDisplay(review: Review): ReviewSourceDisplay {
     shortLabel: review.source,
     isAttributable: false,
     isNative: false,
-    disclaimer: 'Third-party reference — not attributed or verified on Move Trust Hub.',
+    disclaimer: 'Third-party reference — not attributed or independently checked by Move Trust Hub.',
   };
 }
 

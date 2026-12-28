@@ -1,12 +1,12 @@
 /** Generic header pill (finance subpaths). */
-export const HEADER_TRUST_BADGE = 'INDEPENDENT & VERIFIED DIRECTORY';
+export const HEADER_TRUST_BADGE = 'INDEPENDENT DIRECTORY';
 
 /** Move hub header — makes moving authority obvious in chrome. */
 export const MOVE_HEADER_TRUST_BADGE = 'INDEPENDENT FMCSA MOVER DIRECTORY';
 
 /** Insurance specialist header pill. */
 export const INSURANCE_HEADER_TRUST_BADGE =
-  'INDEPENDENT DOI-VERIFIED DIRECTORY · NO PAID PLACEMENTS';
+  'INDEPENDENT DIRECTORY · DOI RECORDS CHECKED · NO PAID PLACEMENTS';
 
 /** Hero eyebrow — same core message with transparency qualifiers. */
 export const HERO_TRUST_EYEBROW =
@@ -14,9 +14,9 @@ export const HERO_TRUST_EYEBROW =
 
 /** Insurance homepage hero eyebrow. */
 export const INSURANCE_HERO_TRUST_EYEBROW =
-  'INDEPENDENT DOI-VERIFIED DIRECTORY · NO PAID PLACEMENTS · NO PAY-TO-RANK';
+  'INDEPENDENT DIRECTORY · DOI RECORDS CHECKED · NO PAID PLACEMENTS · NO PAY-TO-RANK';
 
-export const CTA_BROWSE_VERIFIED_MOVERS = 'Browse Verified Movers';
+export const CTA_BROWSE_VERIFIED_MOVERS = 'Browse the mover directory';
 export const CTA_COMPARE_MOVERS = 'Compare Movers';
 export const CTA_COMPARE_TRUSTED_MOVERS = 'Compare Movers';
 
@@ -66,13 +66,13 @@ export const TYPE_BADGE_LEGEND = [
 export const VERIFICATION_BADGE_LEGEND = [
   {
     id: 'directory',
-    label: 'Directory Verified',
+    label: 'In directory · FMCSA record checked',
     description:
-      'Listed after our license checks on public FMCSA data (USDOT/MC). Not a paid placement. FMCSA licenses movers for interstate (state-to-state) moves under the U.S. Department of Transportation.',
+      'Listed after checks of public FMCSA data (USDOT/MC). Not a paid placement or endorsement. FMCSA licenses movers for interstate (state-to-state) moves under the U.S. Department of Transportation.',
   },
   {
     id: 'fmcsa',
-    label: 'FMCSA Verified',
+    label: 'FMCSA record checked',
     description:
       'Licensed by the U.S. Department of Transportation for interstate (state-to-state) moves. We confirmed active operating authority and a satisfactory FMCSA safety rating on our most recent public SAFER check.',
   },
@@ -90,7 +90,7 @@ export const VERIFICATION_BADGE_LEGEND = [
   },
   {
     id: 'bbb-verified',
-    label: 'BBB Verified',
+    label: 'BBB listing checked',
     description:
       'Confirmed BBB business listing from our most recent public scrape or BBB API check — includes rating when available. When no BBB listing is confirmed, no BBB badge is shown.',
   },

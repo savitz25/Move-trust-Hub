@@ -92,8 +92,8 @@ export function CompanyProfileIdentity({
         </CardTitle>
         <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
           {stateOnly
-            ? 'Public research identity from Florida FDACS registration records. Confirm the current registration with FDACS before you book.'
-            : 'Public research identity from directory records and FMCSA-oriented fields. Confirm every license number on official sources before you book.'}
+            ? 'Public identity from Florida FDACS records.'
+            : 'Public identity from directory and FMCSA records.'}
         </p>
       </CardHeader>
       <CardContent className="space-y-4 px-4 sm:px-6">
@@ -132,14 +132,13 @@ export function CompanyProfileIdentity({
           </p>
         ) : null}
         <p className="text-xs sm:text-sm rounded-lg border border-primary/20 bg-primary/5 px-3 py-2.5 leading-relaxed">
-          Already have a quote from this company?{' '}
+          Already have a quote?{' '}
           <Link
             href="/tools/move-quote-check"
             className="font-semibold text-primary underline-offset-2 hover:underline"
           >
-            Run Move Quote Check
-          </Link>{' '}
-          before you sign or pay a deposit — research only, no lead form.
+            Move Quote Check
+          </Link>
         </p>
       </CardContent>
     </Card>

@@ -7,7 +7,7 @@ export const philadelphiaPaContent: CityHubContent = {
     title:
       'Moving to Philadelphia, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Philadelphia? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Major East Coast city, walkable neighborhoods, cheaper than NY/Boston, young professional growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Philadelphia? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Major East Coast city, walkable neighborhoods, cheaper than NY/Boston, young professional growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to philadelphia pa',
       'philadelphia pa movers',
@@ -177,7 +177,7 @@ export const philadelphiaPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const philadelphiaPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Philadelphia?',
       answer:
-        'From New York, New Jersey, Boston, California, Maryland, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,800 for full-service interstate transport in 2026 — reflecting Philadelphia premium pricing relative to other Pennsylvania destinations. Final price depends on exact volume, packing services, rowhome or high-rise accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Boston, California, Maryland, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,800 for full-service interstate transport in 2026 — reflecting Philadelphia premium pricing relative to other Pennsylvania destinations. Final price depends on exact volume, packing services, rowhome or high-rise accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Philadelphia compare to New York for moving costs?',

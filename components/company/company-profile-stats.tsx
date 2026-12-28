@@ -5,7 +5,6 @@ import {
   formatComplaintEvidenceLabel,
   formatFmcsaSafetyLabel,
   getComplaintEvidence,
-  NORMALIZED_COMPLAINT_RATE_UNAVAILABLE_NOTE,
   PROFILE_METRIC_TOOLTIPS,
 } from '@/lib/trust/profile-metrics';
 import { normalizeServiceTags } from '@/lib/data-quality/display-normalize';
@@ -68,11 +67,6 @@ export function CompanyProfileStats({ company }: CompanyProfileStatsProps) {
           </p>
           <p className="text-[11px] text-muted-foreground leading-snug">
             {formatComplaintEvidenceLabel(complaintEvidence)}
-          </p>
-          <p className="text-[11px] text-muted-foreground leading-snug mt-2 pt-2 border-t">
-            <span className="font-medium text-foreground">Normalized complaint rate</span>
-            <br />
-            {NORMALIZED_COMPLAINT_RATE_UNAVAILABLE_NOTE}
           </p>
         </Card>
       ) : null}

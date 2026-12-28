@@ -7,7 +7,7 @@ export const flowoodMsContent: CityHubContent = {
     title:
       'Moving to Flowood, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Flowood in Rankin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Healthcare and commercial suburb convenient to Jackson. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Flowood in Rankin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Healthcare and commercial suburb convenient to Jackson. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to flowood ms',
       'flowood ms movers',
@@ -178,7 +178,7 @@ export const flowoodMsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const flowoodMsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Flowood?',
       answer:
-        'From Louisiana, Alabama, Tennessee, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Louisiana, Alabama, Tennessee, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Flowood compare to Brandon for moving costs?',

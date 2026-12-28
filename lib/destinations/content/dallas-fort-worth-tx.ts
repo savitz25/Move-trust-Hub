@@ -7,7 +7,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
     title:
       'Moving to Dallas–Fort Worth, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Dallas–Fort Worth? Compare FMCSA-verified movers serving Dallas, Tarrant, and Collin counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Dallas–Fort Worth? Compare movers’ FMCSA records for Dallas, Tarrant, and Collin counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to dallas fort worth tx',
       'dfw movers',
@@ -25,7 +25,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
       '2026 interstate moving costs to Dallas–Fort Worth TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Dallas–Fort Worth — America\'s fourth-largest metro and Texas\'s highest-volume inbound corridor in 2026 — combines corporate headquarters density, DFW International Airport logistics, Cowboys and Rangers sports culture, and explosive suburban growth in Frisco, Plano, and McKinney with no state income tax. California, Illinois, New York, and Florida consistently rank among the largest origin states for finance professionals, tech transferees, and families seeking Collin County master-planned communities. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Dallas, Tarrant, and Collin County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Dallas–Fort Worth — America\'s fourth-largest metro and Texas\'s highest-volume inbound corridor in 2026 — combines corporate headquarters density, DFW International Airport logistics, Cowboys and Rangers sports culture, and explosive suburban growth in Frisco, Plano, and McKinney with no state income tax. California, Illinois, New York, and Florida consistently rank among the largest origin states for finance professionals, tech transferees, and families seeking Collin County master-planned communities. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Dallas, Tarrant, and Collin County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into Dallas\'s finance-and-tech corridor, relocating from Los Angeles or Chicago for lower taxes and stronger purchasing power in a Plano or Frisco suburb, or moving a young family from New York into a McKinney new-build, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. DFW moves involve north Texas logistics that generic state guides overlook: I-35E and I-35W merge congestion, DFW Airport-adjacent high-rise COI requirements in Irving and Las Colinas, narrow new-build streets in Collin County, and corporate relocation season (May–August) that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -116,7 +116,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Dallas–Fort Worth metro',
       paragraphs: [
-        'Dallas County is the primary jurisdiction for Dallas, Irving, Garland, and the urban core\'s full footprint. Tarrant County to the west serves Fort Worth, Arlington, and the entertainment-district corridor for households prioritizing western metro access and lower suburban price points. Collin County to the north covers Frisco, Plano, McKinney, and Allen — the fastest-growing suburban ring for California and Illinois transferees seeking new-build inventory. Denton County to the northwest serves Lewisville, Flower Mound, and spillover for families comparing Collin County premiums against more affordable north-metro alternatives. Our Dallas, Tarrant, and Collin County directories list vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Dallas County is the primary jurisdiction for Dallas, Irving, Garland, and the urban core\'s full footprint. Tarrant County to the west serves Fort Worth, Arlington, and the entertainment-district corridor for households prioritizing western metro access and lower suburban price points. Collin County to the north covers Frisco, Plano, McKinney, and Allen — the fastest-growing suburban ring for California and Illinois transferees seeking new-build inventory. Denton County to the northwest serves Lewisville, Flower Mound, and spillover for families comparing Collin County premiums against more affordable north-metro alternatives. Our Dallas, Tarrant, and Collin County directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, New York, and Florida into north Texas. Pair a reputable interstate linehaul carrier with a Collin or Dallas County local crew for final-mile shuttle service when your Frisco cul-de-sac, gated community, or Uptown loft requires it. Cross-link to our Austin and Houston guides if you are still deciding between DFW corporate density and other Texas metros.',
       ],
     },
@@ -137,7 +137,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
     },
     {
       title: 'Browse Dallas County local movers',
-      description: '10+ vetted companies with downtown, Uptown, and Irving move experience.',
+      description: '10+ checked companies with downtown, Uptown, and Irving move experience.',
       href: '/local-movers/texas/dallas',
     },
     {
@@ -172,7 +172,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

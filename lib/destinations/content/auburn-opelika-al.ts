@@ -7,7 +7,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     title:
       'Moving to Auburn & Opelika, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Auburn, Opelika, or Lee County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Auburn University, manufacturing growth, strong schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Auburn, Opelika, or Lee County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Auburn University, manufacturing growth, strong schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to auburn al',
       'auburn opelika movers',
@@ -28,7 +28,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     'Auburn and Opelika form one of Alabama\'s most dynamic dual-city corridors — Auburn University\'s SEC campus energy, Opelika\'s revitalized historic downtown, Kia and supplier manufacturing growth along the I-85 spine, and Lee County schools that consistently outperform peer university metros draw Georgia, Florida, Texas, Tennessee, and California households seeking college-town culture with manufacturing-job stability. Tiger Walk traditions, Toomer\'s Corner weekends, and Opelika\'s Rail District breweries give the corridor a lifestyle blend rare for a market this size. Our independent directory lets you compare FMCSA-licensed interstate movers serving Auburn, Opelika, and greater Lee County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Auburn, Opelika, and Lee County rank among the fastest-growing university-manufacturing inbound markets in East Alabama for 2026. Whether you are relocating from Georgia, Florida, Texas, Tennessee, or California for Auburn University faculty roles, Kia supplier engineering, Opelika healthcare employment, or a deliberately affordable community with strong schools and SEC sports culture, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Auburn, Opelika, Auburn University campus-adjacent neighborhoods, and surrounding Lee County communities including Notasulga and Smiths Station spillover along the I-85 corridor. Interstate shipments into the Auburn–Opelika market often involve August academic-calendar turnover peaks, summer humidity loading windows, new-build subdivision shuttle requirements, and I-85 routing from Atlanta and Montgomery origins — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -154,7 +154,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,400 comparing four FMCSA-verified carriers on the same inventory for our Auburn faculty relocation. The campus-adjacent long carry and August delivery window were quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
+        'We saved $1,400 comparing four carriers’ FMCSA records on the same inventory for our Auburn faculty relocation. The campus-adjacent long carry and August delivery window were quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
       name: 'Dr. Elena & Tom R.',
       detail: 'University relocation from Georgia to Auburn · August 2026',
     },
@@ -212,7 +212,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Auburn or Opelika?',
       answer:
-        'From Georgia, Florida, Texas, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, campus or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Georgia, Florida, Texas, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, campus or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Alabama?',

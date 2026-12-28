@@ -150,7 +150,7 @@ export default function MoveSizeWeightGuide() {
             <div>
               <h2 className="text-2xl font-semibold tracking-tight">Knowledge is power</h2>
               <p className="mt-2 text-muted-foreground leading-relaxed">
-                The best way to protect yourself is simple:{' '}
+                One way to protect yourself is simple:{' '}
                 <strong className="text-foreground font-medium">
                   know your move before you talk to any mover
                 </strong>
@@ -223,7 +223,7 @@ export default function MoveSizeWeightGuide() {
               <Link href="/companies">Compare Movers</Link>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <Link href="/companies">Browse Trusted Movers</Link>
+              <Link href="/companies">Browse the Mover Directory</Link>
             </Button>
           </div>
         </section>
@@ -231,7 +231,7 @@ export default function MoveSizeWeightGuide() {
         <RelatedGuides slugs={['interstate-moving-costs', 'how-to-choose', 'packing-checklist', 'routes', 'scams', 'checklist']} />
 
         <p className="text-xs text-muted-foreground text-center pb-4">
-          Move Trust Hub — Trusted Directory &amp; Reviews for Interstate Movers
+          Move Trust Hub — Independent Directory &amp; Reviews for Interstate Movers
         </p>
       </div>
     </div>

@@ -7,7 +7,7 @@ export const chicagoIlContent: CityHubContent = {
     title:
       'Moving to Chicago, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Chicago? Compare FMCSA-verified movers serving Cook County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Loop, Lincoln Park, Lakeview & South Side guides. Independent directory.',
+      'Planning a move to Chicago? Compare movers’ FMCSA records for Cook County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Loop, Lincoln Park, Lakeview & South Side guides. Independent directory.',
     keywords: [
       'moving to chicago il',
       'chicago movers',
@@ -168,12 +168,12 @@ export const chicagoIlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Cook County local movers',
-      description: 'Chicago and Cook County vetted companies with urban and high-rise move experience.',
+      description: 'Chicago and Cook County checked companies with urban and high-rise move experience.',
       href: '/local-movers/illinois/cook',
     },
     {
@@ -196,7 +196,7 @@ export const chicagoIlContent: CityHubContent = {
     },
     {
       quote:
-        'We saved $1,800 comparing four FMCSA-verified carriers on the same inventory. The Lincoln Park brownstone stair carry was documented before booking — no surprise long-carry charges when the crew arrived.',
+        'We saved $1,800 comparing four carriers’ FMCSA records on the same inventory. The Lincoln Park brownstone stair carry was documented before booking — no surprise long-carry charges when the crew arrived.',
       name: 'James T.',
       detail: 'Moved from California to Lincoln Park Chicago · June 2026',
     },
@@ -226,7 +226,7 @@ export const chicagoIlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Chicago?',
       answer:
-        'From California, New York, Wisconsin, and Michigan origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $15,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise accessorials, season, and origin distance. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, New York, Wisconsin, and Michigan origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $15,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise accessorials, season, and origin distance. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect Chicago high-rise moves?',

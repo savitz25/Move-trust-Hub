@@ -7,7 +7,7 @@ export const cumberlandRiContent: CityHubContent = {
     title:
       'Moving to Cumberland, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cumberland in Providence County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-growth MA border suburb, Blackstone Valley heritage, strong commuter value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cumberland in Providence County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-growth MA border suburb, Blackstone Valley heritage, strong commuter value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cumberland ri',
       'cumberland ri movers',
@@ -26,7 +26,7 @@ export const cumberlandRiContent: CityHubContent = {
       '2026 interstate moving costs to Cumberland RI by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Cumberland anchors Providence County as Rhode Island\'s high-growth Massachusetts-border relocation market — a Blackstone Valley community where Valley Falls mill-village character, Ashton historic corridors, Cumberland Hill suburban inventory, and commuter value toward Providence and Greater Boston draw households from New York, New Jersey, Massachusetts, and Florida in 2026. Buyers trading Cambridge or Worcester premiums discover Cumberland as a border-commute value play: Diamond Hill State Park trails, I-295 and Route 146 corridor access, affordable colonials versus eastern Massachusetts pricing, and neighborhoods that keep Providence employment and Attleboro-line rail connections within a practical daily routine. Our independent directory lets you compare FMCSA-verified interstate movers serving Cumberland (ZIP 02864), Valley Falls, and surrounding Providence County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Cumberland anchors Providence County as Rhode Island\'s high-growth Massachusetts-border relocation market — a Blackstone Valley community where Valley Falls mill-village character, Ashton historic corridors, Cumberland Hill suburban inventory, and commuter value toward Providence and Greater Boston draw households from New York, New Jersey, Massachusetts, and Florida in 2026. Buyers trading Cambridge or Worcester premiums discover Cumberland as a border-commute value play: Diamond Hill State Park trails, I-295 and Route 146 corridor access, affordable colonials versus eastern Massachusetts pricing, and neighborhoods that keep Providence employment and Attleboro-line rail connections within a practical daily routine. Our independent directory lets you compare interstate movers’ FMCSA records for Cumberland (ZIP 02864), Valley Falls, and surrounding Providence County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Cumberland has emerged as Providence County\'s highest-intent commuter-value inbound market — a Massachusetts-border destination where Blackstone Valley heritage, I-295 corridor growth, and consistent spillover from New York, New Jersey, and Massachusetts metros converge for households seeking Providence-and-Boston access without eastern Massachusetts housing extremes in 2026. Whether you are relocating from Worcester into a Cumberland Hill colonial, moving from North Jersey into a Valley Falls village home, accepting a Providence healthcare role while targeting border-suburb inventory, or downsizing from a Queens apartment into an Ashton corridor ranch at meaningful tri-state discounts, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Cumberland moves involve Providence County logistics that generic Rhode Island guides overlook: narrow Valley Falls mill-village streets, Cumberland Hill hillside driveways, Route 146 and I-295 corridor traffic, and summer closing clusters along the MA border — all legitimate cost drivers that should appear in writing before you book.',
@@ -177,7 +177,7 @@ export const cumberlandRiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const cumberlandRiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Cumberland?',
       answer:
-        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, village or hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, village or hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Cumberland compare to Lincoln for moving costs?',

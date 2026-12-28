@@ -7,7 +7,7 @@ export const parkerCoContent: CityHubContent = {
     title:
       'Moving to Parker, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Parker in Douglas County? Compare FMCSA-verified movers serving Mainstreet Parker, Stonegate, and the Pinery, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Parker in Douglas County? Compare movers’ FMCSA records for Mainstreet Parker, Stonegate, and the Pinery, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to parker co',
       'parker colorado movers',
@@ -174,7 +174,7 @@ export const parkerCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

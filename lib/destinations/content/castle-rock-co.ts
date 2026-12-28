@@ -7,7 +7,7 @@ export const castleRockCoContent: CityHubContent = {
     title:
       'Moving to Castle Rock, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Castle Rock? Compare FMCSA-verified movers serving Douglas County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Master-planned communities, The Meadows, family-safe suburb on I-25. Independent directory.',
+      'Planning a move to Castle Rock? Compare movers’ FMCSA records for Douglas County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Master-planned communities, The Meadows, family-safe suburb on I-25. Independent directory.',
     keywords: [
       'moving to castle rock co',
       'castle rock movers',
@@ -172,7 +172,7 @@ export const castleRockCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

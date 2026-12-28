@@ -7,7 +7,7 @@ export const metairieLaContent: CityHubContent = {
     title:
       'Moving to Metairie, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Metairie in Jefferson Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked city in Louisiana, family-first NOLA suburb, strong value, transit access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Metairie in Jefferson Parish? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked city in Louisiana, family-first NOLA suburb, strong value, transit access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to metairie la',
       'metairie la movers',
@@ -172,7 +172,7 @@ export const metairieLaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const metairieLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Metairie?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, elevated-home or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, elevated-home or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Metairie compare to Kenner for moving costs?',

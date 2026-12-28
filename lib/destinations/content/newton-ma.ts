@@ -7,7 +7,7 @@ export const newtonMaContent: CityHubContent = {
     title:
       'Moving to Newton, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Newton in Middlesex County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite Garden City schools, Green Line villages, interconnected neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Newton in Middlesex County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Elite Garden City schools, Green Line villages, interconnected neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to newton ma',
       'newton ma movers',
@@ -172,7 +172,7 @@ export const newtonMaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const newtonMaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Newton?',
       answer:
-        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or village accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or village accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Newton compare to Brookline for moving costs?',

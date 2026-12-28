@@ -22,6 +22,7 @@ import type { GooglePlacesData } from '@/lib/verification/types';
 import { toJsonbColumn } from '@/lib/suggestions/jsonb-payload';
 import { logger } from '@/lib/logging/logger';
 import type { Database } from '@/types/supabase';
+import { isGooglePlacesPersistAllowed } from '@/lib/verification/third-party-content';
 
 export async function loadOtherPlaceHolders(
   admin: SupabaseClient<Database>,
@@ -230,6 +231,19 @@ export async function persistGoogleSnapshot(
   if (isUsableGoogleSnapshot(merged) && merged.rating != null && merged.rating > 0) {
     patch.overall_rating = merged.rating;
     if (merged.review_count != null) patch.review_count = merged.review_count;
+  }
+
+  if (!isGooglePlacesPersistAllowed()) {
+    logger.info('google_places.persist_refused', {
+      companyId,
+      reason: 'ALLOW_GOOGLE_PLACES_PERSIST is not true',
+    });
+    return {
+      ok: true,
+      applied: false,
+      error: 'ALLOW_GOOGLE_PLACES_PERSIST is not true',
+      merged,
+    };
   }
 
   // Try with google_data column first; fall back without it.

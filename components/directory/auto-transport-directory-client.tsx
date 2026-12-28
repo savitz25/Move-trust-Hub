@@ -17,12 +17,13 @@ import { CompanyVerificationBadges } from '@/components/trust/company-verificati
 import { EditorialReviewVolume } from '@/components/trust/editorial-review-volume';
 import { resolveYearsInBusiness } from '@/lib/directory/normalize-company';
 import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 import {
   EmptyCoveragePanel,
   FMCSA_SAFER_SEARCH_URL,
 } from '@/components/research/empty-coverage-panel';
 
-const SORT_OPTIONS: { value: SortOption; label: string }[] = [
+const ALL_SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'name', label: 'Name (A → Z)' },
   { value: 'rating', label: 'Attributed rating' },
   { value: 'reviews', label: 'Number of Reviews' },
@@ -31,6 +32,12 @@ const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'years', label: 'Years in Business' },
   { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
+
+/** Hidden ratings must not order or filter the list either. */
+const isRatingSort = (value: string) => value === 'rating' || value === 'reviews';
+const SORT_OPTIONS = ALL_SORT_OPTIONS.filter(
+  (option) => SHOW_STORED_GOOGLE_PLACES_CONTENT || !isRatingSort(option.value)
+);
 
 function autoSortFromQuery(value: string | null): SortOption {
   if (
@@ -62,9 +69,10 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
     sort: ((): SortOption => {
       const requested = searchParams.get('sort') as SortOption | null;
       if (!requested || requested === 'reputation') return 'name';
+      if (!SHOW_STORED_GOOGLE_PLACES_CONTENT && isRatingSort(requested)) return 'name';
       return requested;
     })(),
-    minRating: Number(searchParams.get('minRating')) || 0,
+    minRating: SHOW_STORED_GOOGLE_PLACES_CONTENT ? Number(searchParams.get('minRating')) || 0 : 0,
     maxPrice: Number(searchParams.get('maxPrice')) || 3000,
     coverage: (searchParams.get('coverage') as any) || 'Any',
     onlyVerified: searchParams.get('verified') === 'true',
@@ -89,7 +97,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
       );
     }
 
-    if (filters.minRating > 0) {
+    if (SHOW_STORED_GOOGLE_PLACES_CONTENT && filters.minRating > 0) {
       result = result.filter(c => c.overallRating >= filters.minRating);
     }
 
@@ -225,6 +233,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
             />
           </div>
 
+          {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
           <div>
             <div className="text-xs font-medium mb-1.5 text-muted-foreground">MIN RATING</div>
             <Input
@@ -237,6 +246,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
               className="w-full"
             />
           </div>
+          ) : null}
 
           <div>
             <div className="text-xs font-medium mb-1.5 text-muted-foreground">MAX PRICE (per vehicle cross-country)</div>
@@ -295,6 +305,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                       <CompanyVerificationBadges company={company} size="compact" className="justify-start" />
                     </div>
                   </div>
+                  {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
                   <div className="text-right">
                     {company.ratingProvenance?.withheldReason ? (
                       <span className="text-xs text-muted-foreground">
@@ -311,6 +322,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                       <span className="text-xs text-muted-foreground">Rating not available yet</span>
                     )}
                   </div>
+                  ) : null}
                 </div>
 
                 <p className="text-sm text-muted-foreground mt-3 line-clamp-2">{company.shortDescription}</p>
@@ -381,7 +393,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
             <thead>
               <tr className="border-b bg-muted/30">
                 <th className="text-left p-3">Company</th>
-                <th className="text-left p-3">Rating</th>
+                {SHOW_STORED_GOOGLE_PLACES_CONTENT ? <th className="text-left p-3">Rating</th> : null}
 
                 <th className="text-left p-3">Avg Price</th>
                 <th className="text-left p-3">Complaints/1k</th>
@@ -404,6 +416,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                       />
                     </div>
                   </td>
+                  {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
                   <td className="p-3">
                     {c.ratingProvenance?.withheldReason ? (
                       <span className="text-xs text-muted-foreground">
@@ -418,6 +431,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                       <span className="text-muted-foreground">—</span>
                     )}
                   </td>
+                  ) : null}
                   <td className="p-3">${c.avgPricePerMove.toLocaleString()}</td>
                   <td className="p-3">{(c.fmcsaComplaints / Math.max(c.fmcsaShipments, 1) * 1000).toFixed(1)}</td>
                   <td className="p-3">

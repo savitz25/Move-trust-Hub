@@ -7,7 +7,7 @@ export const charlesTownRansonWvContent: CityHubContent = {
     title:
       'Moving to Charles Town & Ranson, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Charles Town or Ranson in Jefferson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Rapid VA/MD border growth, new construction. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Charles Town or Ranson in Jefferson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Rapid VA/MD border growth, new construction. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to charles town wv',
       'charles town wv movers',
@@ -162,7 +162,7 @@ export const charlesTownRansonWvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,7 +215,7 @@ export const charlesTownRansonWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Charles Town?',
       answer:
-        'From Virginia, Maryland, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,900 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, new-construction or historic accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Maryland, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,900 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, new-construction or historic accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Charles Town compare to Leesburg for moving costs?',

@@ -234,7 +234,7 @@ function coverageItems() {
       id: 'county',
       label: 'County-level local credentials',
       status: 'expanding' as const,
-      note: 'Palm Beach and Miami-Dade have internal research rows. No county is Enhanced.',
+      note: 'County-level credential coverage is expanding.',
     },
   ];
 }
