@@ -303,6 +303,7 @@ function factsFromEmail(row: Company): Pick<SurfaceFacts, 'mc' | 'safety'> {
 
 function factsFromAsk(row: Company): Pick<SurfaceFacts, 'mc' | 'role' | 'authority'> {
   const evidence = resolveRegulatoryEvidence({
+    name: row.name,
     usdotNumber: row.usdotNumber,
     mcNumber: row.mcNumber,
     entityType: row.entityType,

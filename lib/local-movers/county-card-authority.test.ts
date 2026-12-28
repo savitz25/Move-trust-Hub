@@ -62,7 +62,7 @@ test('an interstate carrier with census evidence keeps a federal type scope', ()
     service_scope: 'interstate',
     usdot_number: '1234567',
     authority_active: true,
-    fmcsa_raw: { statusCode: 'A', commonAuthorityStatus: 'A' },
+    fmcsa_raw: { dotNumber: '1234567', statusCode: 'A', commonAuthorityStatus: 'A' },
     entity_type: 'Carrier',
   });
   assert.equal(mover.regulatoryStanding?.basis, 'federal');

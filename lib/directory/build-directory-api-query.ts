@@ -148,9 +148,10 @@ export function directoryFiltersFromSearchParams(
     onlyFullService:
       firstParam(searchParams.full) === 'true' ||
       firstParam(searchParams.full) === '1',
-    onlyVerified:
-      firstParam(searchParams.verified) === 'true' ||
-      firstParam(searchParams.verified) === '1',
+    // Withheld (001E): the database query cannot check that a stored FMCSA record names the
+    // row's own USDOT, so its results and counts would not match the evidence contract.
+    // Old ?verified=true links show the unfiltered directory.
+    onlyVerified: false,
     services,
     recordedHqState:
       firstParam(searchParams.hqState)?.trim().toUpperCase() ||

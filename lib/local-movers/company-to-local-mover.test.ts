@@ -16,6 +16,7 @@ test('USDOT registration active stays active when for-hire authority is inactive
     authority_active: false,
     out_of_service: false,
     fmcsa_raw: {
+      dotNumber: '1234567',
       statusCode: 'A',
       allowedToOperate: 'N',
       commonAuthorityStatus: 'I',
@@ -42,6 +43,7 @@ test('inactive USDOT registration is not overwritten by active for-hire authorit
     authority_active: true,
     out_of_service: false,
     fmcsa_raw: {
+      dotNumber: '1234567',
       statusCode: 'I',
       allowedToOperate: 'Y',
       commonAuthorityStatus: 'A',
@@ -54,7 +56,8 @@ test('inactive USDOT registration is not overwritten by active for-hire authorit
   assert.equal(mover.usdotStatus, 'INACTIVE');
   assert.equal(mover.regulatoryStanding?.usdotRegistration, 'INACTIVE');
   assert.equal(mover.regulatoryStanding?.operatingAuthority, 'ACTIVE');
-  assert.equal(mover.authorityActive, true);
+  // 001E: an inactive registration means no current authority, whatever the stored flag says.
+  assert.equal(mover.authorityActive, false);
   assert.equal(mover.regulatoryStanding?.basis, 'federal');
 });
 
@@ -65,6 +68,7 @@ test('for-hire authority with no codes is none, distinct from inactive registrat
     usdot_number: '1234567',
     authority_active: false,
     fmcsa_raw: {
+      dotNumber: '1234567',
       statusCode: 'A',
       allowedToOperate: 'Y',
       commonAuthorityStatus: 'N',
@@ -88,8 +92,8 @@ test('no authority record and no registration evidence stays unknown', () => {
     out_of_service: false,
     usdot_status: 'INACTIVE',
     fmcsa_raw: {
-      allowedToOperate: 'N',
       dotNumber: '1234567',
+      allowedToOperate: 'N',
     },
   });
 
@@ -110,6 +114,7 @@ test('an out-of-service order stays separate from USDOT registration', () => {
     authority_active: true,
     out_of_service: false,
     fmcsa_raw: {
+      dotNumber: '1234567',
       statusCode: 'A',
       allowedToOperate: 'N',
       commonAuthorityStatus: 'A',
@@ -130,6 +135,7 @@ test('an out-of-service order stays separate from USDOT registration', () => {
     usdot_number: '1234567',
     authority_active: false,
     fmcsa_raw: {
+      dotNumber: '1234567',
       statusCode: 'A',
       oosDate: null,
       commonAuthorityStatus: 'I',
@@ -150,6 +156,7 @@ test('an out-of-service order stays separate from USDOT registration', () => {
     authority_active: true,
     out_of_service: true,
     fmcsa_raw: {
+      dotNumber: '1234567',
       statusCode: 'I',
       allowedToOperate: 'Y',
       commonAuthorityStatus: 'A',
@@ -194,6 +201,7 @@ test('a census Pending status is not an active or inactive USDOT registration', 
     usdot_number: '1234567',
     authority_active: true,
     fmcsa_raw: {
+      dotNumber: '1234567',
       statusCode: 'Pending',
       allowedToOperate: 'Y',
       commonAuthorityStatus: 'A',

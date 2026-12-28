@@ -23,7 +23,7 @@ import {
   type LocalMoverInput,
 } from '@/lib/companies/is-local-mover';
 import { hasConfirmedInterstateAuthority } from '@/lib/fmcsa/interstate-authority';
-import { findReviewedSaferSnapshot } from '@/lib/fmcsa/reviewed-safer-snapshots';
+import { findReviewedSaferSnapshotForListing } from '@/lib/fmcsa/reviewed-safer-snapshots';
 import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 import { classifyProvider } from '@/lib/provider/classification';
 import { mergeServicesWithEntityType } from '@/lib/fmcsa/derive-directory-services';
@@ -237,6 +237,7 @@ function resolveRoleBadge(input: TypeBadgeInput): CompanyTypeBadge | null {
  */
 export function resolveCompanyTypeBadges(input: TypeBadgeInput): CompanyTypeBadge[] {
   const evidence = resolveRegulatoryEvidence({
+    name: input.name,
     usdotNumber: input.usdotNumber,
     mcNumber: input.mcNumber,
     entityType: input.entityType,
@@ -246,7 +247,7 @@ export function resolveCompanyTypeBadges(input: TypeBadgeInput): CompanyTypeBadg
       : null,
     fmcsaRaw: input.fmcsaRaw ?? null,
   });
-  const snapshot = findReviewedSaferSnapshot(input.usdotNumber);
+  const snapshot = findReviewedSaferSnapshotForListing(input);
   let confirmed = hasConfirmedInterstateAuthority(input);
   if (snapshot || evidence.source === 'fmcsa_raw') {
     const badges: CompanyTypeBadge[] = [];
@@ -308,6 +309,7 @@ export function resolveCompanyTypeBadgesFromCompany(
     Company,
     'serviceScope' | 'entityType' | 'services' | 'usdotNumber' | 'mcNumber'
   > & {
+    name?: string | null;
     fmcsaRaw?: Record<string, unknown> | null;
     authorityActive?: boolean | null;
     outOfService?: boolean | null;
@@ -320,6 +322,7 @@ export function resolveCompanyTypeBadgesFromCompany(
   // An unmatched catalog listing has no record to take a role or scope from.
   if (company.catalogListingOnly === true) return [];
   return resolveCompanyTypeBadges({
+    name: company.name,
     serviceScope: company.serviceScope,
     entityType: company.entityType,
     services: company.services,

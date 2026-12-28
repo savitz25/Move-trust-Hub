@@ -25,7 +25,7 @@ const readFirstScreenCached = unstable_cache(
       limit: COMPARE_FIRST_SCREEN_SIZE,
       keep: isCompareFirstScreenCompany,
     }),
-  ['compare-first-screen-v5-authority-evidence'],
+  ['compare-first-screen-v6-authority-contract'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

@@ -162,7 +162,7 @@ async function readDirectoryFirstScreen(): Promise<DirectoryPageResult> {
 
 const readDirectoryFirstScreenCached = unstable_cache(
   readDirectoryFirstScreen,
-  ['directory-first-screen-v5-authority-evidence'],
+  ['directory-first-screen-v6-authority-contract'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

@@ -3,7 +3,7 @@ import {
   deriveUsdotRegistrationStatus,
   hasFmcsaOutOfServiceOrder,
 } from '@/lib/fmcsa/carrier-fields';
-import { storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
+import { matchedFmcsaCarrierRecord, storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
 import type { LocalMover, RegulatoryStanding } from '@/lib/local-movers/types';
 
@@ -30,12 +30,6 @@ type CompanyMoverSource = {
 
 const RECENT_MS = 1000 * 60 * 60 * 24 * 30; // 30 days
 
-function asCarrier(value: unknown): Record<string, unknown> | null {
-  return value && typeof value === 'object' && !Array.isArray(value)
-    ? (value as Record<string, unknown>)
-    : null;
-}
-
 /**
  * public.companies has no usdot_status column.
  * USDOT registration comes only from fmcsa_raw.statusCode.
@@ -43,7 +37,8 @@ function asCarrier(value: unknown): Record<string, unknown> | null {
  * state licenses stay separate and are never collapsed into that label.
  */
 export function resolveRegulatoryStanding(company: CompanyMoverSource): RegulatoryStanding {
-  const carrier = asCarrier(company.fmcsa_raw);
+  // Only a carrier record for this USDOT. A failed lookup or another USDOT's record says nothing.
+  const carrier = matchedFmcsaCarrierRecord(company.fmcsa_raw, company.usdot_number);
   const registration = deriveUsdotRegistrationStatus(carrier);
   const hasRegistrationEvidence =
     carrier != null && Object.prototype.hasOwnProperty.call(carrier, 'statusCode');

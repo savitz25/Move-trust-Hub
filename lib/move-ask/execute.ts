@@ -1,3 +1,4 @@
+import { storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import { associationIntegrity, associationAllowsMc, type AssociationIntegrity } from '../fmcsa/association-integrity';
 import { distinctiveTokens, matchSourceName, NAME_CANDIDATE_LIMIT, NAME_RETRIEVAL_LIMIT, type NameEvidence } from './name';
 import 'server-only';
@@ -196,6 +197,7 @@ function evidenceFromAskRow(row: CompanyRow) {
   const rawMatches = fmcsaRawBelongsToCanonicalUsdot(row.fmcsa_raw, row.usdot_number);
   return resolveRegulatoryEvidence({
     id: row.id,
+    name: row.name,
     usdotNumber: row.usdot_number,
     mcNumber: row.mc_number,
     fmcsaLegalName: row.fmcsa_legal_name,
@@ -205,7 +207,8 @@ function evidenceFromAskRow(row: CompanyRow) {
       row.service_scope === 'intrastate' || row.service_scope === 'interstate'
         ? row.service_scope
         : null,
-    authorityActive: row.authority_active,
+    // The stored flag counts only through the matched FMCSA record.
+    authorityActive: storedAuthorityActive(row),
     outOfService: row.out_of_service ?? null,
     fmcsaLastChecked: row.fmcsa_last_checked,
     fmcsaSafetyRating: row.fmcsa_safety_rating,
@@ -421,7 +424,7 @@ async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise
       constraint.detail = 'The requested MC association is under review; company evidence cannot satisfy this condition through that disputed relationship.';
       continue;
     }
-    const satisfied = rows.every((row) => constraint.field === 'authority' ? row.authority_active === (constraint.value === 'current') : constraint.field === 'recorded headquarters state' ? extractStateCodeFromHeadquarters(row.headquarters ?? '') === constraint.value : roleTypes(constraint.value, true).includes(row.entity_type ?? ''));
+    const satisfied = rows.every((row) => constraint.field === 'authority' ? resolvedAuthorityActive(row) === (constraint.value === 'current') : constraint.field === 'recorded headquarters state' ? extractStateCodeFromHeadquarters(row.headquarters ?? '') === constraint.value : roleTypes(constraint.value, true).includes(row.entity_type ?? ''));
     constraint.outcome = satisfied ? 'APPLIED' : 'CONFLICT';
     constraint.detail = satisfied ? 'The stored identity evidence satisfies this criterion.' : 'The exact identity was resolved, but its stored evidence does not establish this criterion.';
   }

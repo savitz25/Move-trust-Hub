@@ -10,6 +10,8 @@ import {
 import type { Company, ServiceType } from '@/types';
 
 export type LocalMoverInput = {
+  /** Listing name. A reviewed SAFER snapshot counts only for the business it names. */
+  name?: string | null;
   serviceScope?: string | null;
   entityType?: string | null;
   services?: Array<string | ServiceType> | null;

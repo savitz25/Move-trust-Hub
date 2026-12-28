@@ -1,4 +1,5 @@
 import { isDistinctUsableDba } from '@/lib/companies/public-display-name';
+import { normalizedBusinessName } from '@/lib/fmcsa/reviewed-safer-snapshots';
 import { normalizeCompanyForDisplay } from '@/lib/directory/normalize-company';
 import {
   isDisplayableGoogleForUi,
@@ -15,14 +16,6 @@ import { GOOGLE_PLACES_MIN_ACCEPT_SCORE } from '@/lib/verification/google-places
 import { displayUsdotNumber } from '@/lib/trust/license-verification';
 import type { GooglePlacesData } from '@/lib/verification/types';
 import type { Company } from '@/types';
-
-function dedupeKey(company: Company): string {
-  const dot = company.usdotNumber?.replace(/\D/g, '').replace(/^0+/, '');
-  if (dot && dot.length >= 5) return `dot:${dot}`;
-  const slug = (company.slug || company.id || '').trim().toLowerCase();
-  if (slug) return `slug:${slug}`;
-  return `name:${company.name.trim().toLowerCase()}`;
-}
 
 function profileRichnessScore(company: Company): number {
   return (
@@ -138,11 +131,13 @@ export function mergeEnrichmentOntoProfile(base: Company, enrichment: Company): 
       ? enrichment.services
       : base.services,
     fmcsaLastChecked: enrichment.fmcsaLastChecked ?? base.fmcsaLastChecked ?? null,
+    // Authority and out-of-service come from the live row only. A profile or seed base never
+    // supplies them: unknown on the live row stays unknown.
     authorityActive:
       enrichment.authorityActive === true || enrichment.authorityActive === false
         ? enrichment.authorityActive
-        : base.authorityActive,
-    outOfService: enrichment.outOfService ?? base.outOfService,
+        : null,
+    outOfService: enrichment.outOfService ?? null,
     usdotStatus: enrichment.usdotStatus ?? base.usdotStatus,
     powerUnits: enrichment.powerUnits ?? base.powerUnits ?? null,
     fmcsaRaw: enrichment.fmcsaRaw ?? base.fmcsaRaw ?? null,
@@ -260,29 +255,111 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
   });
 }
 
+function usdotKey(company: Company): string {
+  const dot = company.usdotNumber?.replace(/\D/g, '').replace(/^0+/, '');
+  return dot && dot.length >= 5 ? dot : '';
+}
+
+function slugKey(company: Company): string {
+  return (company.slug || company.id || '').trim().toLowerCase().replace(/^directory-/, '');
+}
+
+function identityNames(company: Company): string[] {
+  return [company.name, company.fmcsaLegalName, company.dbaName]
+    .map(normalizedBusinessName)
+    .filter(Boolean);
+}
+
+/**
+ * Whether two records are the same business. The same slug is; a shared USDOT is only when a
+ * name matches too (listing name, FMCSA legal name or DBA). Agents and affiliates list their van
+ * line's USDOT, so the number alone never joins two businesses.
+ */
+export function sameDirectoryBusiness(a: Company, b: Company): boolean {
+  const slugA = slugKey(a);
+  if (slugA && slugA === slugKey(b)) return true;
+  const dot = usdotKey(a);
+  if (!dot || dot !== usdotKey(b)) return false;
+  const namesB = new Set(identityNames(b));
+  return identityNames(a).some((name) => namesB.has(name));
+}
+
 /**
  * Merge interstate directory companies with supplemental catalog movers.
- * On duplicate USDOT/slug, keeps the richer profile and overlays verification enrichment.
+ *
+ * A catalog record joins a live row only when it is the same business (sameDirectoryBusiness);
+ * the live row's identity and evidence then win. A catalog record that joins no live row is an
+ * unmatched listing and goes through `unmatchedCatalog`, whatever it was merged with: two
+ * catalog records of one business stay one unmatched listing. Live rows are never dropped for
+ * sharing a USDOT with another business.
  */
 export function mergeDirectoryCompanies(
   directoryCompanies: Company[],
-  catalogCompanies: Company[]
+  catalogCompanies: Company[],
+  options?: { unmatchedCatalog?: (company: Company) => Company }
 ): Company[] {
-  const map = new Map<string, Company>();
+  const live = new BusinessIndex();
+  for (const company of directoryCompanies) live.upsert(company, (_existing, next) => next);
 
-  for (const company of directoryCompanies) {
-    map.set(dedupeKey(company), company);
-  }
-
+  const unmatched = new BusinessIndex();
   for (const company of catalogCompanies) {
-    const key = dedupeKey(company);
-    const existing = map.get(key);
-    if (!existing) {
-      map.set(key, company);
-      continue;
-    }
-    map.set(key, pickMergedProfile(existing, company));
+    if (live.mergeInto(company, (row, catalog) => pickMergedProfile(row, catalog))) continue;
+    // Another catalog record of the same business: keep the first, still unmatched.
+    unmatched.upsert(company, (existing) => existing);
   }
 
-  return [...map.values()];
+  const asListing = options?.unmatchedCatalog ?? ((company: Company) => company);
+  return [...live.values(), ...unmatched.values().map(asListing)];
+}
+
+/** Rows looked up by slug and by USDOT, so a merge is not a scan per record. */
+class BusinessIndex {
+  private rows: Company[] = [];
+  private bySlug = new Map<string, number>();
+  private byDot = new Map<string, number[]>();
+
+  private find(company: Company): number {
+    const slug = slugKey(company);
+    const hit = slug ? this.bySlug.get(slug) : undefined;
+    if (hit !== undefined) return hit;
+    const dot = usdotKey(company);
+    for (const index of (dot && this.byDot.get(dot)) || []) {
+      if (sameDirectoryBusiness(this.rows[index]!, company)) return index;
+    }
+    return -1;
+  }
+
+  private keys(index: number): void {
+    const row = this.rows[index]!;
+    const slug = slugKey(row);
+    if (slug && !this.bySlug.has(slug)) this.bySlug.set(slug, index);
+    const dot = usdotKey(row);
+    if (dot) {
+      const list = this.byDot.get(dot) ?? [];
+      if (!list.includes(index)) list.push(index);
+      this.byDot.set(dot, list);
+    }
+  }
+
+  upsert(company: Company, resolve: (existing: Company, next: Company) => Company): void {
+    const index = this.find(company);
+    if (index < 0) {
+      this.rows.push(company);
+      this.keys(this.rows.length - 1);
+      return;
+    }
+    this.rows[index] = resolve(this.rows[index]!, company);
+    this.keys(index);
+  }
+
+  mergeInto(company: Company, merge: (existing: Company, next: Company) => Company): boolean {
+    const index = this.find(company);
+    if (index < 0) return false;
+    this.rows[index] = merge(this.rows[index]!, company);
+    return true;
+  }
+
+  values(): Company[] {
+    return [...this.rows];
+  }
 }

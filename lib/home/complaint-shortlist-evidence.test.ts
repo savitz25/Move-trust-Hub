@@ -342,7 +342,8 @@ test('an audit that names another USDOT is unverified, not missing', () => {
       row('9003002', carrierRaw('9009999', authorized('9009999'))),
       row('9003003', carrierRaw('9009999', authorized())),
       row('9003004', carrierRaw('9003004', authorized('9009999')), { service_scope: 'intrastate' }),
-      row('9003005', carrierRaw('9003005', { _safer_hhg_audit: undefined })),
+      // 001E: confirmed by an active authority code on its own record, not by the stored flag.
+      row('9003005', carrierRaw('9003005', { _safer_hhg_audit: undefined, commonAuthorityStatus: 'A' })),
     ].map((item) => mapCompanyRow(item))
   );
   const all = [mismatched, foreignRecord, unlabelled, local, noAudit];

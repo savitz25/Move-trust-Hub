@@ -1110,7 +1110,7 @@ async function fetchApprovedMoversForState(stateSlug: string): Promise<Record<st
 function getApprovedMoversForStateCached(stateSlug: string) {
   return unstable_cache(
     () => fetchApprovedMoversForState(stateSlug),
-    ['approved-county-movers-state-v13', stateSlug],
+    ['approved-county-movers-state-v14-authority-contract', stateSlug],
     { tags: [APPROVED_COUNTY_MOVERS_TAG], revalidate: 60 }
   )();
 }

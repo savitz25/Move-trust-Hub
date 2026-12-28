@@ -792,7 +792,10 @@ export async function queryDbDirectoryPage(options: {
     DIRECTORY_MAX_PAGE_LIMIT
   );
   const offset = Math.max(options.offset ?? 0, 0);
-  const filters = options.filters ?? {};
+  // The verified filter is withheld at this boundary: PostgREST cannot compare the stored FMCSA
+  // record's USDOT with the row's, so a verified page and count would include rows the evidence
+  // contract does not confirm (interstate-authority.ts). Any caller's flag is ignored.
+  const filters: DirectoryFilterInput = { ...(options.filters ?? {}), onlyVerified: false };
 
   if (filters.services?.includes('Auto Transport')) {
     const startedAt = Date.now();

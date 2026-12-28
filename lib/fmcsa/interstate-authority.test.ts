@@ -71,8 +71,10 @@ test('a USDOT, an MC, an active registration, a scope or an entity type is not a
 test('active authority on file is confirmed; contrary evidence always wins', () => {
   assert.equal(hasConfirmedInterstateAuthority(company({ authorityActive: true })), true);
   assert.equal(hasConfirmedInterstateAuthority(company({ saferHhgAuditCategory: 'authorized_hhg_mover' })), true);
-  // American Van Lines, reviewed SAFER snapshot.
-  assert.equal(hasConfirmedInterstateAuthority({ usdotNumber: '614506' }), true);
+  // American Van Lines, reviewed SAFER snapshot: the listing must be that business (001E).
+  assert.equal(hasConfirmedInterstateAuthority({ usdotNumber: '614506', name: 'American Van Lines' }), true);
+  assert.equal(hasConfirmedInterstateAuthority({ usdotNumber: '614506' }), false);
+  assert.equal(hasConfirmedInterstateAuthority({ usdotNumber: '614506', name: 'Some Agent Moving' }), false);
   for (const against of [
     { outOfService: true },
     { usdotStatus: 'INACTIVE' as const },
@@ -174,14 +176,19 @@ test('out-of-service status is yes, no, or unknown, through every directory step
   }
 });
 
-test('a stored authority flag with no FMCSA check behind it is unknown', () => {
+test('a stored authority flag never establishes authority alone (001E)', () => {
   // As state-register imports write it: true, never checked, no FMCSA record.
   assert.equal(mapCompanyRow(row({ authority_active: true })).authorityActive, null);
-  assert.equal(mapCompanyRow(row({ authority_active: true, fmcsa_last_checked: '2026-12-01T00:00:00Z' })).authorityActive, true);
+  // A check date is not a record (a failed lookup writes one too).
+  assert.equal(mapCompanyRow(row({ authority_active: true, fmcsa_last_checked: '2026-12-01T00:00:00Z' })).authorityActive, null);
   assert.equal(mapCompanyRow(row({ authority_active: false })).authorityActive, false);
+  const active = { dotNumber: 3999991, statusCode: 'A', allowedToOperate: 'Y', commonAuthorityStatus: 'A' };
+  assert.equal(mapCompanyRow(row({ authority_active: true, fmcsa_raw: active })).authorityActive, true);
   const local = { slug: 'x', name: 'X Movers', usdot_number: '3999991', authority_active: true };
   assert.equal(companyToLocalMover(local).authorityActive, null);
-  assert.equal(companyToLocalMover({ ...local, fmcsa_raw: { dotNumber: 3999991 } }).authorityActive, true);
+  // A record with this USDOT but no authority code does not confirm the stored flag.
+  assert.equal(companyToLocalMover({ ...local, fmcsa_raw: { dotNumber: 3999991 } }).authorityActive, null);
+  assert.equal(companyToLocalMover({ ...local, fmcsa_raw: active }).authorityActive, true);
 });
 
 test('shipments and complaints stay unknown when no source reports them', () => {

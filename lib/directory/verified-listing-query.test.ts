@@ -30,39 +30,41 @@ async function requestsFor(filters: Record<string, unknown>) {
   }
 }
 
-test('a verified listing requires the stored authority flag in the database query', async () => {
-  for (const filters of [
-    { onlyVerified: true },
-    { onlyVerified: true, services: ['Carrier'] },
-    { onlyVerified: true, state: 'FL' },
-    { onlyVerified: true, recordedHqState: 'FL' },
-  ]) {
-    const { urls, page } = await requestsFor(filters);
-    const label = JSON.stringify(filters);
-    assert.equal(urls.some((url) => url.pathname.includes('/rpc/')), false, label);
-    assert.equal(urls[0]!.searchParams.get('authority_active'), 'eq.true', label);
-    assert.ok(urls[0]!.searchParams.getAll('or').includes('(out_of_service.is.null,out_of_service.eq.false)'), label);
-    assert.ok(
-      urls[0]!.searchParams.getAll('or').some((value) => value.includes('fmcsa_raw->>statusCode.not.in.(I,INACTIVE)')),
+// 001E: the verified filter is withheld at the database boundary. PostgREST cannot compare the
+// stored FMCSA record's USDOT with the row's, so a verified page and count would include rows the
+// evidence contract does not confirm (lib/fmcsa/interstate-authority.ts).
+test('the verified flag is ignored: the query is the unfiltered one', async () => {
+  for (const extra of [{}, { services: ['Carrier'] }, { state: 'FL' }, { recordedHqState: 'FL' }]) {
+    const verified = await requestsFor({ ...extra, onlyVerified: true });
+    const plain = await requestsFor(extra);
+    const label = JSON.stringify(extra);
+    assert.deepEqual(
+      verified.urls.map((url) => url.pathname + url.search),
+      plain.urls.map((url) => url.pathname + url.search),
       label
     );
-    assert.ok(
-      urls[0]!.searchParams.getAll('or').includes('(fmcsa_last_checked.not.is.null,fmcsa_raw.not.is.null)'),
-      label
-    );
-    assert.ok(urls[0]!.searchParams.getAll('usdot_number').includes('not.is.null'), label);
-    assert.equal(page.companies.length, 1, label);
-    assert.equal(page.total, 1, label);
-    assert.equal(page.hasMore, false, label);
+    for (const url of verified.urls) {
+      assert.equal(url.searchParams.get('authority_active'), null, label);
+    }
   }
 });
 
-test('role and state stay in the database query, so totals and pages are exact', async () => {
-  const carrier = await requestsFor({ onlyVerified: true, services: ['Carrier'] });
-  assert.equal(carrier.urls[0]!.searchParams.get('entity_type'), 'in.(CARRIER,Carrier,carrier)');
-  const florida = await requestsFor({ onlyVerified: true, state: 'FL' });
-  const state = florida.urls[0]!.searchParams.getAll('or').find((value) => value.includes('headquarters'));
-  assert.ok(state);
-  assert.match(state, /headquarters\.ilike\."\* FL\*"/);
-  assert.ok(state.includes('coverage_counties.cs."[{\\"stateSlug\\":\\"florida\\"}]"'));
+test('a stored flag and a check date do not make a listed row confirmed', async () => {
+  const { page } = await requestsFor({ recordedHqState: 'FL' });
+  for (const company of page.companies) {
+    assert.notEqual(company.authorityActive, true, company.slug);
+  }
+});
+
+test('old ?verified=true links parse to the unfiltered directory', async () => {
+  const { directoryFiltersFromSearchParams } = await import('@/lib/directory/build-directory-api-query');
+  assert.equal(directoryFiltersFromSearchParams({ verified: 'true' }).onlyVerified, false);
+  assert.equal(directoryFiltersFromSearchParams({ verified: '1' }).onlyVerified, false);
+});
+
+test('the directory client offers no verified-only control', async () => {
+  const { readFileSync } = await import('node:fs');
+  const source = readFileSync('components/directory/directory-client.tsx', 'utf8');
+  assert.doesNotMatch(source, /Show only verified listings/);
+  assert.doesNotMatch(source, /searchParams\.get\('verified'\)/);
 });

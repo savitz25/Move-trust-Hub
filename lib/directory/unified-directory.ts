@@ -50,11 +50,12 @@ async function buildUnifiedDirectory(
     snapshotMoverToDirectoryCompany
   );
 
-  const snapshotOnly = new Set(activeCatalogCompanies);
-  // A snapshot record still standing as itself after the merge matched no live row.
-  const merged = mergeDirectoryCompanies(directoryCompanies, activeCatalogCompanies).map(
-    (company) => (snapshotOnly.has(company) ? withholdUnmatchedListing(company) : company)
-  );
+  // A snapshot record that is not the same business as a live row (same slug, or same USDOT
+  // and name) is published as a listing only. The merge decides this explicitly, so it holds
+  // for catalog duplicates and conflicting USDOTs too.
+  const merged = mergeDirectoryCompanies(directoryCompanies, activeCatalogCompanies, {
+    unmatchedCatalog: withholdUnmatchedListing,
+  });
 
   const withDbAssignments = merged.map((company) => {
     let assigned = assignmentMap.get((company.slug || '').toLowerCase());
@@ -90,7 +91,7 @@ const getUnifiedDirectoryCompaniesCached = unstable_cache(
   // v28: snapshot records carry no authority, verified or interstate claim of their own.
   // v30: unmatched catalog listings carry no identifiers, role or coverage, and a live
   // match takes no evidence field from the snapshot.
-  ['unified-movers-directory-v30-listing-evidence'],
+  ['unified-movers-directory-v31-authority-contract'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 
