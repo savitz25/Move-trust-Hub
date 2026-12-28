@@ -9,11 +9,13 @@ import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 import { hasAnySearchParam } from '@/lib/seo/search-params';
 import {
   VERIFY_DOT_CANONICAL,
-  VERIFY_DOT_DESCRIPTION,
-  VERIFY_DOT_TITLE,
   verifyDotFaqItems,
   verifyDotHowToSteps,
 } from '@/lib/verify-dot/seo';
+
+const VERIFY_PAGE_TITLE = "USDOT Lookup: Check a Mover's FMCSA License";
+const VERIFY_PAGE_DESCRIPTION =
+  'Look up an interstate mover by USDOT, MC number, or company name and state. Free. You get public FMCSA authority data and a link to the SAFER snapshot for the safety rating and complaint history. You decide.';
 
 export async function generateMetadata({
   searchParams,
@@ -21,7 +23,7 @@ export async function generateMetadata({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const params = await searchParams;
-  const base = buildResourceMetadata('/verify-dot', VERIFY_DOT_TITLE, VERIFY_DOT_DESCRIPTION);
+  const base = buildResourceMetadata('/verify-dot', VERIFY_PAGE_TITLE, VERIFY_PAGE_DESCRIPTION);
   if (!hasAnySearchParam(params)) return base;
   return { ...base, robots: { index: false, follow: true } };
 }
@@ -32,8 +34,8 @@ const verifyDotSchemaGraph = {
     {
       '@type': 'WebPage',
       '@id': VERIFY_DOT_CANONICAL,
-      name: VERIFY_DOT_TITLE,
-      description: VERIFY_DOT_DESCRIPTION,
+      name: VERIFY_PAGE_TITLE,
+      description: VERIFY_PAGE_DESCRIPTION,
       url: VERIFY_DOT_CANONICAL,
       isPartOf: {
         '@type': 'WebSite',
@@ -52,7 +54,7 @@ const verifyDotSchemaGraph = {
       '@type': 'HowTo',
       '@id': `${VERIFY_DOT_CANONICAL}#howto`,
       name: 'How to verify a moving company DOT number',
-      description: VERIFY_DOT_DESCRIPTION,
+      description: VERIFY_PAGE_DESCRIPTION,
       step: verifyDotHowToSteps.map((step, index) => ({
         '@type': 'HowToStep',
         position: index + 1,
@@ -83,7 +85,7 @@ export default function VerifyDotPage() {
             FREE TOOL · OFFICIAL FMCSA LINK
           </Badge>
           <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight leading-tight">
-            Verify a Moving Company
+            USDOT Lookup for Movers
           </h1>
           <NetworkBelongingLine align="left" className="mt-2 max-w-2xl" />
           <p className="mt-3 text-base text-muted-foreground leading-relaxed max-w-2xl">

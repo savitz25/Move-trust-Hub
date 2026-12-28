@@ -50,8 +50,8 @@ export default async function MovingCalculatorPage({
   return (
     <CalculatorPageShell
       wide
-      title="Free Moving Calculator — Cubic Feet, Weight & Truck Size"
-      description="Build a room-by-room moving inventory and instantly estimate total cubic footage, household-goods weight, and recommended truck size before you compare FMCSA-licensed interstate movers."
+      title="Moving Truck Size & Cost Calculator"
+      description="Estimate cubic feet, weight, a truck size, and an optional interstate cost range from a room-by-room inventory. Free. This is an estimate, not a quote."
       methodology={METHODOLOGY}
       faq={calculatorFaqItems}
       breadcrumbs={[
