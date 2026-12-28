@@ -107,6 +107,18 @@ function recordedHqRoleTypes(services: ServiceType[] | undefined): string[] | nu
 
 const NOT_OUT_OF_SERVICE = 'out_of_service.is.null,out_of_service.eq.false';
 
+/**
+ * The stored authority flag can outlive the FMCSA record behind it. These match the record facts
+ * deriveUsdotStatus reads as inactive or out of service, so the query leaves those rows out
+ * instead of the page dropping them after it is counted.
+ */
+const FMCSA_RECORD_NOT_AGAINST = [
+  'fmcsa_raw->>statusCode.is.null,fmcsa_raw->>statusCode.not.in.(I,INACTIVE)',
+  'fmcsa_raw->>allowedToOperate.is.null,fmcsa_raw->>allowedToOperate.neq.N',
+  'fmcsa_raw->>outOfService.is.null,fmcsa_raw->>outOfService.neq.Y',
+  'fmcsa_raw->>oosDate.is.null,fmcsa_raw->>oosDate.eq.""',
+];
+
 /** One role per chip, as in directory_query_page: Carrier leaves out Carrier + Broker. */
 function exactRoleTypes(role: string): string[] {
   if (role === 'Carrier') return [...DIRECTORY_CARRIER_ENTITY_TYPES];
@@ -302,6 +314,7 @@ async function queryRecordedHqPage(options: {
   if (types?.length) query = query.in('entity_type', types);
   if (options.filters.onlyVerified) {
     query = query.eq('authority_active', true).or(NOT_OUT_OF_SERVICE);
+    for (const condition of FMCSA_RECORD_NOT_AGAINST) query = query.or(condition);
   }
 
   const { data, count, error } = await query;
@@ -632,6 +645,7 @@ async function queryViaPostgrest(options: {
       .neq('usdot_number', '')
       .or(NOT_OUT_OF_SERVICE)
       .eq('authority_active', true);
+    for (const condition of FMCSA_RECORD_NOT_AGAINST) query = query.or(condition);
   }
   const role = pickRoleFilter(filters.services);
   if (role === 'Local Mover') query = query.eq('service_scope', 'intrastate');

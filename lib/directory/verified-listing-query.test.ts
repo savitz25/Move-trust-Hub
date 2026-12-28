@@ -42,6 +42,10 @@ test('a verified listing requires the stored authority flag in the database quer
     assert.equal(urls.some((url) => url.pathname.includes('/rpc/')), false, label);
     assert.equal(urls[0]!.searchParams.get('authority_active'), 'eq.true', label);
     assert.ok(urls[0]!.searchParams.getAll('or').includes('(out_of_service.is.null,out_of_service.eq.false)'), label);
+    assert.ok(
+      urls[0]!.searchParams.getAll('or').some((value) => value.includes('fmcsa_raw->>statusCode.not.in.(I,INACTIVE)')),
+      label
+    );
     assert.equal(page.companies.length, 1, label);
     assert.equal(page.total, 1, label);
     assert.equal(page.hasMore, false, label);
