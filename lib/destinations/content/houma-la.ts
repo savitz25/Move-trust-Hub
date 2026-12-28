@@ -7,12 +7,12 @@ export const houmaLaContent: CityHubContent = {
     title:
       'Moving to Houma, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Houma in Terrebonne Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Authentic bayou city, affordable deep Louisiana lifestyle, offshore energy and seafood industry jobs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Houma in Terrebonne Parish? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Authentic bayou city, affordable deep Louisiana lifestyle, offshore energy and seafood industry jobs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to houma la',
       'houma la movers',
       'cost to move to houma louisiana',
-      'best moving companies houma la',
+      'moving companies houma la',
       'relocating to terrebonne parish la',
       'houma la interstate moving cost 2026',
       'moving from texas to houma la',
@@ -81,15 +81,15 @@ export const houmaLaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Terrebonne Parish as Texas and Florida corporate transfer clusters, summer family relocations before the school year, and offshore-industry hiring windows compress US-90 and LA-311 corridor carrier availability. Texas origins benefit from moderate Gulf Coast distances; California relocations involve longer transit windows. Houma elevated-home long carries, bayou-road shuttle staging, and hurricane-season scheduling constraints can add $350–$2,600 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 70360 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Terrebonne Parish as Texas and Florida corporate transfer clusters, summer family relocations before the school year, and offshore-industry hiring windows compress US-90 and LA-311 corridor carrier availability. Texas origins benefit from moderate Gulf Coast distances; California relocations involve longer transit windows. Houma elevated-home long carries, bayou-road shuttle staging, and hurricane-season scheduling constraints can add $350–$2,600 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 70360 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas spillover closings, offshore-industry transferee windows, and family moves before fall enrollment across Terrebonne Parish. Spring and fall offer more flexible carrier windows outside peak hurricane windows. Book 6–10 weeks ahead for Bayou Cane and Gray closings during peak windows, and confirm elevated-home accessorials in writing.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Florida, California, and Mississippi consistently rank among the largest origin states for Houma relocations, driven by offshore energy employment, seafood-industry stability, among-the-lowest Louisiana housing costs, and households trading New Orleans or Florida Gulf Coast premiums for authentic bayou-country lifestyle.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Florida, California, and Mississippi are consistently among the largest origin states for Houma relocations, driven by offshore energy employment, seafood-industry stability, among-the-lowest Louisiana housing costs, and households trading New Orleans or Florida Gulf Coast premiums for authentic bayou-country lifestyle.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const houmaLaContent: CityHubContent = {
       paragraphs: [
         'Terrebonne Parish is the primary jurisdiction for Houma (ZIP 70360), Bayou Cane, Gray, Bourg, and surrounding bayou communities. Our Terrebonne Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with elevated-home shuttle deliveries, bayou-road accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Houma US-90 corridor. Pair a reputable interstate linehaul carrier with a Terrebonne Parish local crew for final-mile shuttle service when your elevated bayou home, narrow parish road, or downtown Houma block requires it. Households still weighing Louisiana corridors should cross-link to our Lafayette guide for Cajun Country comparison, our Lake Charles guide for energy-boom employment, our Baton Rouge guide for capital-region jobs, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70360.',
-        'Offshore energy employment, seafood-industry heritage, and bayou-country affordability shape neighborhood preferences across Houma. Families often target Bayou Cane and Gray for Terrebonne Parish school access and suburban curb convenience. Energy-sector professionals gravitate toward Houma and Gray for offshore-support corridor proximity. Households prioritizing authentic Louisiana character frequently choose Bourg and east-parish bayou communities. Wherever you land in Houma, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Offshore energy employment, seafood-industry heritage, and bayou-country affordability shape neighborhood preferences across Houma. Families often target Bayou Cane and Gray for Terrebonne Parish school access and suburban curb convenience. Energy-sector professionals gravitate toward Houma and Gray for offshore-support corridor proximity. Households prioritizing authentic Louisiana character frequently choose Bourg and east-parish bayou communities. Wherever you land in Houma, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const houmaLaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const houmaLaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, outdoor and boat gear, and patio furniture. Adjust expectations upward for elevated-home long carries, bayou-road shuttle staging, and peak-season US-90 corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Houma?',
+      question: 'When should I plan a move to Houma?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Terrebonne Parish outside peak hurricane windows. Summer aligns with Texas and Florida corporate transfer clusters and offshore-industry hiring (May–September) — book 6–10 weeks ahead during peak windows. Confirm written hurricane-season rescheduling policies before you sign.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Terrebonne Parish outside peak hurricane windows. Summer aligns with Texas and Florida corporate transfer clusters and offshore-industry hiring (May–September) — book 6–10 weeks ahead during peak windows. Confirm written hurricane-season rescheduling policies before you sign.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -219,7 +219,7 @@ export const houmaLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Houma?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Mississippi and Texas origins often fall toward the lower end due to shorter Gulf Coast distances. Final price depends on exact volume, packing services, elevated-home or bayou accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Mississippi and Texas origins often fall toward the lower end due to shorter Gulf Coast distances. Final price depends on exact volume, packing services, elevated-home or bayou accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Houma compare to Metairie for moving costs?',

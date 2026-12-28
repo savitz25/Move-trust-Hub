@@ -7,12 +7,12 @@ export const greeceNyContent: CityHubContent = {
     title:
       'Moving to Greece, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Greece in Monroe County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Rochester suburb, spacious homes, Lake Ontario proximity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Greece in Monroe County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Rochester suburb, spacious homes, Lake Ontario proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to greece ny',
       'greece ny movers',
       'cost to move to greece new york',
-      'best moving companies greece ny',
+      'moving companies greece ny',
       'relocating to monroe county ny',
       'greece ny interstate moving cost 2026',
       'rochester suburb movers greece ny',
@@ -81,15 +81,15 @@ export const greeceNyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Monroe County as summer family moves and university-adjacent relocations compress Rochester-area schedules. New Jersey and Pennsylvania origins benefit from shorter I-90 corridor distances; California and Florida relocations involve longer transit windows. Greece suburban cul-de-sac shuttle staging and winter-weather delivery buffers can add $300–$1,500 at destination. Ranges reflect New Jersey, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 14626 deliveries.',
+    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Monroe County as summer family moves and university-adjacent relocations compress Rochester-area schedules. New Jersey and Pennsylvania origins benefit from shorter I-90 corridor distances; California and Florida relocations involve longer transit windows. Greece suburban cul-de-sac shuttle staging and winter-weather delivery buffers can add $300–$1,500 at destination. Ranges reflect New Jersey, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 14626 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Rochester-area family relocations, university hiring cycles, and summer home purchases before the school year. Spring and fall offer more flexible carrier windows on I-90 corridor routes. Book 5–8 weeks ahead for Greece closings; allow extra buffer November–March for lake-effect snow delivery windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New Jersey, Florida, Pennsylvania, and California consistently rank among the largest origin states for Greece relocations, driven by affordable spacious housing, Lake Ontario waterfront access, Rochester healthcare and optics employment, strong school districts, and buyers trading Downstate or coastal premiums for Monroe County four-season value.',
+      title: 'Prominent Inbound States',
+      body: 'New Jersey, Florida, Pennsylvania, and California are consistently among the largest origin states for Greece relocations, driven by affordable spacious housing, Lake Ontario waterfront access, Rochester healthcare and optics employment, strong school districts, and buyers trading Downstate or coastal premiums for Monroe County four-season value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const greeceNyContent: CityHubContent = {
       paragraphs: [
         'Monroe County is the primary jurisdiction for Greece (ZIP 14626), Rochester, Brighton, and the greater western Finger Lakes employment corridor. Our Monroe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and spacious-home final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Rochester I-90 corridor. Pair a reputable interstate linehaul carrier with a Monroe County local crew for final-mile shuttle service when your cul-de-sac, extended driveway, or tight park development requires it. Households still weighing Upstate corridors should cross-link to our Cheektowaga guide for Buffalo-metro comparison, our Tonawanda guide for Niagara waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14626.',
-        'Greece\'s Lake Ontario proximity, Greece Ridge commercial corridor, and Monroe County\'s position as Rochester\'s primary affordable suburban market shape neighborhood demand across the county. Healthcare professionals often target Greece Ridge and central Greece inventory. Space-seeking families from Florida and California cluster in North Greece and Barnard subdivisions. Remote workers frequently choose lakefront-adjacent properties with home-office capacity. Wherever you land in Monroe County, equal cubic-footage quotes and written shuttle and winter-weather disclosure remain the best defense against delivery-day disputes.',
+        'Greece\'s Lake Ontario proximity, Greece Ridge commercial corridor, and Monroe County\'s position as Rochester\'s primary affordable suburban market shape neighborhood demand across the county. Healthcare professionals often target Greece Ridge and central Greece inventory. Space-seeking families from Florida and California cluster in North Greece and Barnard subdivisions. Remote workers frequently choose lakefront-adjacent properties with home-office capacity. Wherever you land in Monroe County, equal cubic-footage quotes and written shuttle and winter-weather disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -162,7 +162,7 @@ export const greeceNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const greeceNyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include basement storage, garage contents, and patio furniture. Adjust expectations upward for suburban shuttle trucks, extended driveway long carries, and winter-weather scheduling buffers November–March.',
     },
     {
-      question: 'What is the best time of year to move to Greece?',
+      question: 'When should I plan a move to Greece?',
       answer:
-        'Late spring (April–June) and early fall (September–October) typically offer the best carrier availability into Monroe County on I-90 corridor routes with milder weather. Summer aligns with family relocation season — book 5–8 weeks ahead during peak windows. Winter moves are feasible but require lake-effect snow contingency planning; confirm delivery spread windows with your carrier.',
+        'Late spring (April–June) and early fall (September–October) typically offer greater carrier availability into Monroe County on I-90 corridor routes with milder weather. Summer aligns with family relocation season — book 5–8 weeks ahead during peak windows. Winter moves are feasible but require lake-effect snow contingency planning; confirm delivery spread windows with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -215,7 +215,7 @@ export const greeceNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Greece?',
       answer:
-        'From New Jersey, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New Jersey, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Greece compare to Cheektowaga for moving costs?',

@@ -7,12 +7,12 @@ export const essexVtContent: CityHubContent = {
     title:
       'Moving to Essex, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Essex in Chittenden County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Family-friendly, strong schools, growing employment corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Essex in Chittenden County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Family-friendly, strong schools, growing employment corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to essex vt',
       'essex vt movers',
       'cost to move to essex vermont',
-      'best moving companies essex vt',
+      'moving companies essex vt',
       'relocating to chittenden county vt',
       'essex vt interstate moving cost 2026',
       'essex junction vt relocation',
@@ -81,15 +81,15 @@ export const essexVtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Chittenden County as Massachusetts and New York spillover closings, school-year transitions, and summer family relocations compress I-89 schedules. New York origins benefit from shorter Champlain Valley distances; Massachusetts and Rhode Island relocations involve moderate Northeast corridor transit windows. Essex Junction village shuttle staging, subdivision long carries, and winter accessorials can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 05452 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Chittenden County as Massachusetts and New York spillover closings, school-year transitions, and summer family relocations compress I-89 schedules. New York origins benefit from shorter Champlain Valley distances; Massachusetts and Rhode Island relocations involve moderate Northeast corridor transit windows. Essex Junction village shuttle staging, subdivision long carries, and winter accessorials can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 05452 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with school-year transitions, Massachusetts and New York spillover closings, and family relocations before the academic calendar. Spring and fall offer more flexible carrier windows on I-89 corridor routes. Book 6–10 weeks ahead for Essex Junction closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, Rhode Island, Florida, and California consistently rank among the largest origin states for Essex relocations, driven by strong school demand, GlobalFoundries corridor employment, Amtrak connectivity, and households trading Boston and Albany premiums for Champlain Valley family living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, Rhode Island, Florida, and California are consistently among the largest origin states for Essex relocations, driven by strong school demand, GlobalFoundries corridor employment, Amtrak connectivity, and households trading Boston and Albany premiums for Champlain Valley family living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const essexVtContent: CityHubContent = {
       paragraphs: [
         'Chittenden County is the primary jurisdiction for Essex town (ZIP 05452), Essex Junction village, South Burlington, Burlington, Colchester, and Williston. Our Chittenden County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with village shuttle deliveries, subdivision accessorial protocols, and rail-corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Champlain Valley corridor. Pair a reputable interstate linehaul carrier with a Chittenden County local crew for final-mile shuttle service when your village home, subdivision, or narrow corridor street requires it. Households still weighing Vermont corridors should cross-link to our South Burlington guide for suburban school comparison, our Burlington guide for college-town living, our Colchester guide for lakeside suburban value, our Williston guide for upscale school corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05452.',
-        'Strong school demand, GlobalFoundries corridor hiring, and Massachusetts-New York family spillover shape neighborhood preferences across Essex. Families with school-age children often target Saxon Hill and Center Road corridors for district access. Tech professionals frequently choose Essex Junction and Susie Wilson inventory for commute convenience. Rail-connected buyers gravitate toward Essex Junction village walkable streets. Wherever you land in Essex, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Strong school demand, GlobalFoundries corridor hiring, and Massachusetts-New York family spillover shape neighborhood preferences across Essex. Families with school-age children often target Saxon Hill and Center Road corridors for district access. Tech professionals frequently choose Essex Junction and Susie Wilson inventory for commute convenience. Rail-connected buyers gravitate toward Essex Junction village walkable streets. Wherever you land in Essex, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const essexVtContent: CityHubContent = {
     },
     {
       title: 'Moving to South Burlington guide',
-      description: 'Top-ranked schools and Lake Champlain suburban comparison.',
+      description: 'Broadly recognized schools and Lake Champlain suburban comparison.',
       href: '/moving-to/vermont/south-burlington-vt',
     },
     {
@@ -147,7 +147,7 @@ export const essexVtContent: CityHubContent = {
     },
     {
       title: 'Moving to Williston guide',
-      description: 'Upscale high-income suburb and top-school comparison.',
+      description: 'Upscale high-income suburb and prominent-school comparison.',
       href: '/moving-to/vermont/williston-vt',
     },
     {
@@ -177,7 +177,7 @@ export const essexVtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const essexVtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, ski equipment, patio furniture, and home-office setups. Adjust expectations upward for Essex Junction village shuttle staging, subdivision long carries, and winter accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Essex?',
+      question: 'When should I plan a move to Essex?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Chittenden County on I-89 routes. Summer aligns with school-year transitions and family moves before the academic calendar (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers, though snow-related accessorials may apply.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Chittenden County on I-89 routes. Summer aligns with school-year transitions and family moves before the academic calendar (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers, though snow-related accessorials may apply.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const essexVtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Essex?',
       answer:
-        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, village or subdivision accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, village or subdivision accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Essex compare to Williston for moving costs?',

@@ -7,12 +7,12 @@ export const ketchikanAkContent: CityHubContent = {
     title:
       'Moving to Ketchikan, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ketchikan in Southeast Alaska? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Rainforest coastal lifestyle, Inside Passage, tourism and maritime economy. Barge logistics. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ketchikan in Southeast Alaska? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Rainforest coastal lifestyle, Inside Passage, tourism and maritime economy. Barge logistics. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ketchikan ak',
       'ketchikan ak movers',
       'cost to move to ketchikan alaska',
-      'best moving companies ketchikan ak',
+      'moving companies ketchikan ak',
       'relocating to ketchikan gateway borough ak',
       'ketchikan ak interstate moving cost 2026',
       'inside passage alaska relocation',
@@ -81,15 +81,15 @@ export const ketchikanAkContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Ketchikan Gateway Borough as Washington and California corporate transfer clusters, summer family relocations before the school year, cruise-season harbor traffic, and Southeast marine shipping windows compress carrier and barge availability. Washington origins benefit from shorter Inside Passage marine distances; California, Texas, and Colorado relocations involve longer transit and marine coordination. Ketchikan barge final-mile fees, hillside long carries above Tongass Narrows, waterfront driveway staging, and Alaska Marine Highway scheduling accessorials can add $800–$4,500 at destination beyond Road System deliveries. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 99901 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Ketchikan Gateway Borough as Washington and California corporate transfer clusters, summer family relocations before the school year, cruise-season harbor traffic, and Southeast marine shipping windows compress carrier and barge availability. Washington origins benefit from shorter Inside Passage marine distances; California, Texas, and Colorado relocations involve longer transit and marine coordination. Ketchikan barge final-mile fees, hillside long carries above Tongass Narrows, waterfront driveway staging, and Alaska Marine Highway scheduling accessorials can add $800–$4,500 at destination beyond Road System deliveries. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 99901 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Washington and California corporate transfer clusters, Ketchikan School District year-end closings, cruise-season harbor activity, and summer marine shipping schedules when barge and ferry windows are most reliable. Winter moves face compressed daylight, storm-delayed marine schedules, and reduced carrier availability. Book 8–12 weeks ahead for Ketchikan closings during peak windows, and confirm barge departure dates from Pacific Northwest ports before locking your closing date.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Washington, California, Texas, and Colorado consistently rank among the largest origin states for Ketchikan relocations, driven by Inside Passage rainforest coastal lifestyle, tourism and maritime employment, Tongass National Forest access, and households trading Lower 48 density for Southeast Alaska harbor and trail culture.',
+      title: 'Prominent Inbound States',
+      body: 'Washington, California, Texas, and Colorado are consistently among the largest origin states for Ketchikan relocations, driven by Inside Passage rainforest coastal lifestyle, tourism and maritime employment, Tongass National Forest access, and households trading Lower 48 density for Southeast Alaska harbor and trail culture.',
     },
     {
       title: 'Local vs. Interstate',
@@ -101,7 +101,7 @@ export const ketchikanAkContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Ketchikan in 2026',
       paragraphs: [
         'Ketchikan has posted among Southeast Alaska\'s strongest inbound profiles for tourism and maritime households — an Inside Passage gateway story powered by cruise-ship harbor economy, timber and fishing employment, Tongass National Forest rainforest access, and Creek Street heritage culture that attracts a specific coastal-outdoor lifestyle profile. Buyers priced out of Pacific Northwest rainforest metros, California coastal markets, Texas suburbs seeking character upgrades, or Colorado households trading altitude for Inside Passage living discover they can target downtown waterfront inventory, South Tongass Highway hillside neighborhoods, or established blocks near Ketchikan International Airport while keeping tourism, maritime, healthcare, and timber careers within a genuine small-city footprint on Revillagigedo Island.',
-        'The inbound mix reflects that premium Inside Passage lifestyle proposition. Washington spillover households from Seattle, Bellingham, and coastal communities target Ketchikan at meaningful quality-of-life upgrades with the shortest Inside Passage marine shipping distances from Pacific Northwest ports. California buyers from coastal metros trade density premiums for Tongass rainforest stability with harbor and trail culture nearby. Texas and Colorado professionals cross country for Inside Passage homes with tourism and maritime employment and frontier outdoor lifestyle math. Compared to Juneau\'s state-capital government concentration or Sitka\'s #1 safest maritime heritage character, Ketchikan skews toward tourism-maritime economy with the strongest cruise-ship harbor identity and rainforest coastal appeal.',
+        'The inbound mix reflects that premium Inside Passage lifestyle proposition. Washington spillover households from Seattle, Bellingham, and coastal communities target Ketchikan at meaningful quality-of-life upgrades with the shortest Inside Passage marine shipping distances from Pacific Northwest ports. California buyers from coastal metros trade density premiums for Tongass rainforest stability with harbor and trail culture nearby. Texas and Colorado professionals cross country for Inside Passage homes with tourism and maritime employment and frontier outdoor lifestyle math. Compared to Juneau\'s state-capital government concentration or Sitka\'s statewide safest maritime heritage character, Ketchikan skews toward tourism-maritime economy with the strongest cruise-ship harbor identity and rainforest coastal appeal.',
         'Ketchikan Gateway Borough\'s footprint extends well beyond ZIP 99901. Downtown and Creek Street corridor neighborhoods deliver walkable harbor access with historic boardwalk character. South Tongass Highway hillside areas attract households wanting rainforest views and Tongass Narrows panoramas. North Tongass and airport-adjacent blocks serve professionals needing Alaska Airlines connectivity to Seattle. Pennock Island and nearby island communities capture maritime lifestyle without Road System commutes. Each address type creates different final-mile logistics — a downtown walk-up flat, a hillside steep-driveway home, and a waterfront long-carry property should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Ketchikan against Sitka, Juneau, Anchorage, or Kenai Peninsula cities, factor in marine shipping timelines, barge versus ferry final-mile options, tourism and maritime employment priorities, school-district considerations, Washington and California closing-date pressure, and whether your carrier maintains direct Southeast Alaska experience from Pacific Northwest ports. Ketchikan\'s mix of downtown heritage homes, hillside properties, and waterfront inventory means delivery logistics vary dramatically — document your exact address type, driveway grade, marine-terminal coordination requirements, and any HOA move-in rules when requesting quotes.',
       ],
@@ -119,8 +119,8 @@ export const ketchikanAkContent: CityHubContent = {
       heading: 'Borough-level mover coverage across the Ketchikan corridor',
       paragraphs: [
         'Ketchikan Gateway Borough is the primary jurisdiction for Ketchikan city (ZIP 99901) and surrounding Revillagigedo Island communities. Our Ketchikan Gateway Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with barge final-mile coordination, hillside long carries, and cross-state marine closing coordination from Washington and California origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate Pacific Northwest lanes into Southeast Alaska with barge partners for Inside Passage final-mile delivery. Pair a reputable interstate linehaul carrier with a Ketchikan Gateway Borough local crew for final-mile shuttle service when your property, steep driveway, or cruise-season harbor traffic window requires it. Households still weighing Alaska corridors should cross-link to our Sitka guide for #1 safest maritime heritage living, our Juneau guide for state-capital government employment, our Anchorage guide for Road System urban hub access, our Homer guide for Kenai Peninsula End-of-the-Road recreation, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99901.',
-        'Rainforest coastal lifestyle, Inside Passage harbor culture, and tourism-maritime employment shape neighborhood preferences across Ketchikan. Families often target established South Tongass Highway neighborhoods for school access and community character. Tourism and maritime professionals gravitate toward downtown and harbor-adjacent blocks for commute flexibility. Remote workers frequently choose hillside inventory with trail and Tongass Narrows culture a short drive away. Wherever you land in Ketchikan, equal cubic-footage quotes and written barge final-mile disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate Pacific Northwest lanes into Southeast Alaska with barge partners for Inside Passage final-mile delivery. Pair a reputable interstate linehaul carrier with a Ketchikan Gateway Borough local crew for final-mile shuttle service when your property, steep driveway, or cruise-season harbor traffic window requires it. Households still weighing Alaska corridors should cross-link to our Sitka guide for statewide safest maritime heritage living, our Juneau guide for state-capital government employment, our Anchorage guide for Road System urban hub access, our Homer guide for Kenai Peninsula End-of-the-Road recreation, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99901.',
+        'Rainforest coastal lifestyle, Inside Passage harbor culture, and tourism-maritime employment shape neighborhood preferences across Ketchikan. Families often target established South Tongass Highway neighborhoods for school access and community character. Tourism and maritime professionals gravitate toward downtown and harbor-adjacent blocks for commute flexibility. Remote workers frequently choose hillside inventory with trail and Tongass Narrows culture a short drive away. Wherever you land in Ketchikan, equal cubic-footage quotes and written barge final-mile disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const ketchikanAkContent: CityHubContent = {
     },
     {
       title: 'Moving to Sitka guide',
-      description: '#1 safest Alaska city, maritime heritage, and Southeast island comparison.',
+      description: 'statewide safest Alaska city, maritime heritage, and Southeast island comparison.',
       href: '/moving-to/alaska/sitka-ak',
     },
     {
@@ -172,7 +172,7 @@ export const ketchikanAkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,7 +207,7 @@ export const ketchikanAkContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, fishing gear, and home-office setups. Adjust expectations upward for barge final-mile fees, hillside long carries, and peak-season Inside Passage marine shipping schedules that add cost beyond standard Road System Alaska deliveries.',
     },
     {
-      question: 'What is the best time of year to move to Ketchikan?',
+      question: 'When should I plan a move to Ketchikan?',
       answer:
         'Late spring through early fall (May–September) typically offers the most reliable marine shipping windows into Ketchikan Gateway Borough on barge and Alaska Marine Highway schedules. Summer aligns with Washington and California corporate transfer clusters and family moves before the school year — book 8–12 weeks ahead during peak windows. Winter moves face storm-delayed marine schedules and compressed daylight that can extend delivery spreads.',
     },
@@ -219,7 +219,7 @@ export const ketchikanAkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Ketchikan?',
       answer:
-        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $10,500 to $20,000 for full-service interstate transport with marine final-mile coordination in 2026. Final price depends on exact volume, packing services, barge fees, hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $10,500 to $20,000 for full-service interstate transport with marine final-mile coordination in 2026. Final price depends on exact volume, packing services, barge fees, hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Ketchikan compare to Sitka for moving costs?',

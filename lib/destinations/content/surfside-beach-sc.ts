@@ -7,12 +7,12 @@ export const surfsideBeachScContent: CityHubContent = {
     title:
       'Moving to Surfside Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Surfside Beach? Compare FMCSA-verified movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Surfside Beach? Compare FMCSA-licensed movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to surfside beach sc',
       'surfside beach movers',
       'cost to move to surfside beach',
-      'best moving companies surfside beach',
+      'moving companies surfside beach',
       'relocating to family beach sc',
       'surfside beach interstate moving cost 2026',
       'horry county movers',
@@ -79,15 +79,15 @@ export const surfsideBeachScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Horry County. Surfside Beach\'s narrower residential streets may require shuttle trucks from US-17 or Kings Highway — budget $250–$900 for final-mile accessorials. Ranges reflect 2026–2027 quote patterns from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified inbound Grand Strand shipments.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Horry County. Surfside Beach\'s narrower residential streets may require shuttle trucks from US-17 or Kings Highway — budget $250–$900 for final-mile accessorials. Ranges reflect 2026–2027 quote patterns from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and checked inbound Grand Strand shipments.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September sees the highest inbound volume to Surfside Beach, when rental turnovers and vacation-home closings peak. Book 8–12 weeks ahead for summer delivery windows. Smaller beach-town streets fill quickly on pier-adjacent blocks during holiday weekends.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, and Ohio consistently rank among the largest origin states for Surfside Beach relocations, driven by retirees, remote workers, and families seeking the Family Beach\'s residential charm without central Myrtle Beach high-rise density.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, and Ohio are consistently among the largest origin states for Surfside Beach relocations, driven by retirees, remote workers, and families seeking the Family Beach\'s residential charm without central Myrtle Beach high-rise density.',
     },
     {
       title: 'Local vs. Interstate',
@@ -150,7 +150,7 @@ export const surfsideBeachScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -206,7 +206,7 @@ export const surfsideBeachScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include porch furniture, beach gear, and garage contents. Adjust expectations upward for shuttle trucks on narrow Family Beach streets, stair carries at raised cottages, and long carries from US-17 staging areas.',
     },
     {
-      question: 'What is the best time of year to move to Surfside Beach?',
+      question: 'When should I plan a move to Surfside Beach?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows, though winter coastal storms can occasionally delay transit. May through September is peak season with 15–25% higher pricing and tighter crew availability — especially during summer rental turnover near the pier. Book 8–12 weeks ahead for summer closings and confirm hurricane contingency clauses in your bill of lading.',
     },
@@ -218,7 +218,7 @@ export const surfsideBeachScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Surfside Beach?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle and stair accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle and stair accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Why do Surfside Beach moves often require shuttle trucks?',

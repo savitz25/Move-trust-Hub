@@ -7,12 +7,12 @@ export const sarasotaFlContent: CityHubContent = {
     title:
       'Moving to Sarasota, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sarasota? Compare FMCSA-verified movers serving Sarasota County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sarasota? Compare FMCSA-licensed movers serving Sarasota County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sarasota fl',
       'sarasota movers',
       'cost to move to sarasota',
-      'best moving companies sarasota',
+      'moving companies sarasota',
       'relocating to sarasota county',
       'sarasota interstate moving cost 2026',
       'siesta key movers',
@@ -81,15 +81,15 @@ export const sarasotaFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates into Sarasota County. Gulf Coast condo and Siesta Key accessorials — sand protection, HOA move windows, COI processing, elevator fees, and shuttle service — can add $400–$1,800 at destination. Ranges reflect 2026–2027 quote patterns from Northeast, Midwest, and Michigan origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates into Sarasota County. Gulf Coast condo and Siesta Key accessorials — sand protection, HOA move windows, COI processing, elevator fees, and shuttle service — can add $400–$1,800 at destination. Ranges reflect 2026–2027 quote patterns from Northeast, Midwest, and Michigan origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April is snowbird peak for Sarasota, Siesta Key, and downtown condo towers. Book 8–12 weeks ahead for winter closings. Summer offers more carrier flexibility but overlaps with hurricane season — confirm contingency clauses in your contract. Arts festival weekends can restrict downtown truck access.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Illinois, and Michigan consistently rank among the largest origin states for Sarasota relocations, driven by Gulf Coast retirees, remote professionals drawn to downtown walkability, and Midwest families seeking Florida\'s tax environment alongside opera, museum, and beach culture.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Illinois, and Michigan are consistently among the largest origin states for Sarasota relocations, driven by Gulf Coast retirees, remote professionals drawn to downtown walkability, and Midwest families seeking Florida\'s tax environment alongside opera, museum, and beach culture.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const sarasotaFlContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Sarasota in 2026',
       paragraphs: [
-        'Sarasota County occupies a distinctive position on Florida\'s Gulf Coast — affluent enough to support the Ringling Museum, Sarasota Opera, and a revitalized downtown dining scene, yet still drawing a balanced inbound mix of retirees and younger professionals who want coastal living without the density premiums of Miami or Naples. Bayfront Park, the Rosemary District, and the Gillespie Park corridor offer walkable urban amenities, while Siesta Key consistently ranks among the nation\'s top beaches and anchors the lifestyle marketing that fuels interstate relocation searches.',
+        'Sarasota County occupies a distinctive position on Florida\'s Gulf Coast — affluent enough to support the Ringling Museum, Sarasota Opera, and a revitalized downtown dining scene, yet still drawing a balanced inbound mix of retirees and younger professionals who want coastal living without the density premiums of Miami or Naples. Bayfront Park, the Rosemary District, and the Gillespie Park corridor offer walkable urban amenities, while Siesta Key consistently is among the nation\'s prominent beaches and anchors the lifestyle marketing that fuels interstate relocation searches.',
         'Neighborhoods range from downtown high-rises and waterfront condos along Sarasota Bay to established bungalows in Southgate, luxury estates on Casey Key, and master-planned Lakewood Ranch communities across the Manatee County line. The metro benefits from Sarasota-Bradenton International Airport, a growing healthcare sector, and cultural institutions that differentiate Sarasota from generic Florida retirement destinations. Compared to Ocala\'s horse country inland or Boca Raton\'s Atlantic corridor, Sarasota skews toward arts-and-culture appeal, barrier-island logistics, and a dual demographic of downsizing retirees and remote workers in their thirties and forties.',
         'Inbound growth in 2026 reflects sustained Midwest and Northeast interest — particularly Illinois and Michigan households familiar with seasonal Florida travel — alongside New York and New Jersey transplants seeking Gulf Coast beaches and a robust performing-arts calendar. If you are comparing Sarasota against Naples to the south or Tampa Bay to the north, factor in Siesta Key bridge traffic, island shuttle requirements, downtown elevator protocols, and whether your carrier maintains direct Gulf Coast linehaul or uses a warehouse transfer at the destination.',
         'Younger professional households increasingly target downtown Sarasota and the Rosemary District for remote-work flexibility, while retirees concentrate on Siesta Key, Palmer Ranch, and Lakewood Ranch\'s active-adult villages. Both groups benefit from the same moving discipline: equal cubic-footage quotes, FMCSA verification, and written disclosure of island and high-rise accessorials before booking. Sarasota\'s reputation for arts and opera culture means many inbound shipments include artwork, instruments, and specialty collections that require explicit inventory documentation.',
@@ -161,7 +161,7 @@ export const sarasotaFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -197,7 +197,7 @@ export const sarasotaFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include lanai furniture, garage storage, artwork, and specialty collections. Adjust expectations upward for Siesta Key shuttle trucks, sand-protection materials, downtown elevator fees, COI processing, and Lakewood Ranch HOA move-window restrictions.',
     },
     {
-      question: 'What is the best time of year to move to Sarasota?',
+      question: 'When should I plan a move to Sarasota?',
       answer:
         'May through September offers lower snowbird-season demand and more flexible delivery windows, though it overlaps with Gulf hurricane season — confirm contingency clauses in your bill of lading. October through April is peak snowbird season with tighter southbound carrier schedules and 10–20% higher pricing. Book 8–12 weeks ahead for winter closings on Siesta Key and downtown towers.',
     },
@@ -209,7 +209,7 @@ export const sarasotaFlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Sarasota?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,000 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, island or high-rise accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $12,000 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, island or high-rise accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect Siesta Key and downtown Sarasota moves?',

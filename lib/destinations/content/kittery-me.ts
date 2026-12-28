@@ -7,12 +7,12 @@ export const kitteryMeContent: CityHubContent = {
     title:
       'Moving to Kittery, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kittery in York County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Border town, Portsmouth Naval Shipyard, outlet shopping, coastal access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kittery in York County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Border town, Portsmouth Naval Shipyard, outlet shopping, coastal access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kittery me',
       'kittery maine movers',
       'cost to move to kittery maine',
-      'best moving companies kittery me',
+      'moving companies kittery me',
       'relocating to york county me',
       'kittery me interstate moving cost 2026',
       'portsmouth naval shipyard kittery relocation',
@@ -81,15 +81,15 @@ export const kitteryMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into York County as Massachusetts and New Hampshire spillover closings, summer tourism relocations, and naval shipyard hiring compress I-95 Seacoast schedules. Massachusetts and New Hampshire origins benefit from shorter border-corridor distances; California and Florida relocations involve longer transit windows. Kittery Point waterfront driveway long carries, Route 1 shuttle staging, and coastal accessorials can add $400–$3,000 at destination. Ranges reflect Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 03904 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into York County as Massachusetts and New Hampshire spillover closings, summer tourism relocations, and naval shipyard hiring compress I-95 Seacoast schedules. Massachusetts and New Hampshire origins benefit from shorter border-corridor distances; California and Florida relocations involve longer transit windows. Kittery Point waterfront driveway long carries, Route 1 shuttle staging, and coastal accessorials can add $400–$3,000 at destination. Ranges reflect Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 03904 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and New Hampshire spillover closings, summer tourism relocations, and naval shipyard hiring cycles. Spring and fall offer more flexible carrier windows on I-95 Seacoast routes. Book 6–10 weeks ahead for Kittery Point closings and August peak windows when border-coastal relocations compress carrier availability.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New Hampshire, New York, Rhode Island, and California consistently rank among the largest origin states for Kittery relocations, driven by Portsmouth Naval Shipyard employment, outlet shopping corridor access, coastal recreation, and households trading Boston and Portsmouth premiums for Kittery border-town living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New Hampshire, New York, Rhode Island, and California are consistently among the largest origin states for Kittery relocations, driven by Portsmouth Naval Shipyard employment, outlet shopping corridor access, coastal recreation, and households trading Boston and Portsmouth premiums for Kittery border-town living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const kitteryMeContent: CityHubContent = {
       paragraphs: [
         'York County is the primary jurisdiction for Kittery (ZIP 03904) and surrounding Seacoast Maine communities. Our York County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kittery Point waterfront deliveries, Route 1 shuttle accessorial protocols, and coastal staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and Rhode Island into the Kittery Seacoast corridor. Pair a reputable interstate linehaul carrier with a York County local crew for final-mile shuttle service when your waterfront home, coastal property, or narrow access road requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Brunswick guide for Bowdoin college-town living, our South Portland guide for waterfront commercial corridors, our Bangor guide for central Maine value, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 03904.',
-        'Naval shipyard hiring, outlet shopping corridor growth, and Massachusetts-New Hampshire Seacoast spillover shape neighborhood preferences across Kittery. Shipyard professionals often target Route 1 and Kittery Point for employment proximity. Coastal recreation buyers gravitate toward Gerrish Island and Fort Foster waterfront inventory. Commuters frequently choose border-town colonials for Portsmouth and Boston corridor access. Wherever you land in Kittery, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Naval shipyard hiring, outlet shopping corridor growth, and Massachusetts-New Hampshire Seacoast spillover shape neighborhood preferences across Kittery. Shipyard professionals often target Route 1 and Kittery Point for employment proximity. Coastal recreation buyers gravitate toward Gerrish Island and Fort Foster waterfront inventory. Commuters frequently choose border-town colonials for Portsmouth and Boston corridor access. Wherever you land in Kittery, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const kitteryMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const kitteryMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, outdoor recreation gear, and home-office setups. Adjust expectations upward for Kittery Point waterfront driveway long carries, Route 1 shuttle staging, and coastal accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Kittery?',
+      question: 'When should I plan a move to Kittery?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into York County on I-95 Seacoast routes. Summer aligns with Massachusetts spillover closings and summer tourism relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into York County on I-95 Seacoast routes. Summer aligns with Massachusetts spillover closings and summer tourism relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -240,7 +240,7 @@ export const kitteryMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kittery?',
       answer:
-        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or coastal accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, waterfront or coastal accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kittery compare to Portland for moving costs?',

@@ -30,14 +30,14 @@ export const northDakotaClusterContent: NorthDakotaClusterContent = {
     title:
       'Moving to North Dakota (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore North Dakota inbound moving guides for Fargo, Bismarck, West Fargo, Grand Forks, Horace, Williston, Mandan, Dickinson, Wahpeton, and Minot. Low unemployment, open spaces, strong economy. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore North Dakota inbound moving guides for Fargo, Bismarck, West Fargo, Grand Forks, Horace, Williston, Mandan, Dickinson, Wahpeton, and Minot. Low unemployment, open spaces, strong economy. FMCSA-licensed movers, free calculator. Independent directory.',
     keywords: [
       'moving to north dakota',
       'north dakota movers',
       'fargo nd relocation',
       'bismarck north dakota moving',
       'grand forks nd movers',
-      'best cities to move to in north dakota 2026',
+      'cities to consider to move to in north dakota 2026',
       'north dakota interstate moving costs',
       'moving from minnesota to north dakota',
       'moving from south dakota to north dakota',
@@ -46,7 +46,7 @@ export const northDakotaClusterContent: NorthDakotaClusterContent = {
     canonicalPath: '/moving-to/north-dakota',
   },
   heroSubheadline:
-    'North Dakota ranks among the Northern Plains\' most strategically attractive inbound states for 2026 — the Peace Garden State where low unemployment, wide-open horizons, a resilient energy-and-agriculture economy, and genuinely distinct regional corridors coexist without coastal carrying costs. Fargo anchors Cass County as an economic and cultural pioneer through NDSU research energy and Silicon Prairie tech momentum. Bismarck delivers a polished capital core along the Missouri River with government stability and western polish. West Fargo powers rapidly growing family inventory through safe suburban neighborhoods and builder pipelines. Grand Forks serves as an academic and aerospace oasis anchored by UND and Grand Sky innovation. Horace captures explosive growth phenomenon status with luxury-lot subdivisions south of Fargo. Williston remains the resilient energy king of the Bakken formation. Mandan offers a historic western alternative across the Missouri from Bismarck. Dickinson gates the Badlands with energy-sector employment density. Wahpeton delivers affordable tech-ed capital living in the Red River Valley. Minot rises as the resilient Magic City anchored by Minot Air Force Base. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and trusted mover research tools.',
+    'North Dakota is among the Northern Plains\' most strategically attractive inbound states for 2026 — the Peace Garden State where low unemployment, wide-open horizons, a resilient energy-and-agriculture economy, and genuinely distinct regional corridors coexist without coastal carrying costs. Fargo anchors Cass County as an economic and cultural pioneer through NDSU research energy and Silicon Prairie tech momentum. Bismarck delivers a polished capital core along the Missouri River with government stability and western polish. West Fargo powers rapidly growing family inventory through safe suburban neighborhoods and builder pipelines. Grand Forks serves as an academic and aerospace oasis anchored by UND and Grand Sky innovation. Horace captures explosive growth phenomenon status with luxury-lot subdivisions south of Fargo. Williston remains the resilient energy king of the Bakken formation. Mandan offers a historic western alternative across the Missouri from Bismarck. Dickinson gates the Badlands with energy-sector employment density. Wahpeton delivers affordable tech-ed capital living in the Red River Valley. Minot rises as the resilient Magic City anchored by Minot Air Force Base. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and listed mover research tools.',
   introParagraphs: [
     'Whether you are relocating from Minnesota into Fargo\'s downtown-and-NDSU corridors, accepting a state-agency transfer into Bismarck\'s Missouri River capital core, settling West Fargo\'s family-suburb builder inventory, joining Grand Forks\' UND academic ecosystem, targeting Horace\'s luxury-lot growth, moving into Williston\'s Bakken energy employment, embracing Mandan\'s historic western character, choosing Dickinson\'s Badlands gateway lifestyle, downsizing into Wahpeton\'s Red River Valley affordability, or accepting a Minot AFB assignment in the Magic City, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. North Dakota moves involve Peace Garden State logistics that generic Plains guides overlook: Red River Valley winter delivery windows, I-29 and I-94 corridor scheduling, Bakken energy-transfer closing clusters, NDSU and UND semester peaks, Horace and West Fargo HOA move-day rules, Minot AFB housing coordination, and rural western long carries — factors our city guides surface so you can plan with confidence.',
@@ -124,7 +124,7 @@ export const northDakotaClusterContent: NorthDakotaClusterContent = {
       paragraphs: [
         'North Dakota\'s inbound appeal rests on a combination that coastal and Sun Belt metros struggle to replicate: among the nation\'s lowest unemployment rates, a diversified economy spanning agriculture, energy, technology, higher education, and military employment, housing inventory that remains meaningfully affordable relative to household income, and a quality-of-life proposition built on community scale rather than congestion. Fargo and Bismarck anchor the state\'s two largest metros with distinct personalities — Fargo as a Silicon Prairie tech-and-culture pioneer, Bismarck as a polished riverfront capital — while West Fargo, Horace, and Grand Forks capture suburban and academic growth corridors that families and professionals increasingly prioritize.',
         'The Red River Valley corridor along I-29 connects Fargo, West Fargo, Horace, Grand Forks, and Wahpeton in a north-south chain that Minnesota and South Dakota spillover households know intimately. Short regional hauls from Minneapolis-St. Paul, Sioux Falls, and eastern Montana keep linehaul costs moderate compared with cross-country coastal moves. Western energy corridors — Williston, Dickinson, and Minot — attract Bakken employment transfers, Air Force assignments, and households seeking Badlands-adjacent outdoor recreation with energy-sector wage support.',
-        'Inbound origin patterns reflect these corridors. Minnesota consistently ranks among the largest source states for Fargo and Grand Forks relocations, driven by I-94 adjacency and Red River Valley economic integration. South Dakota and Montana spillover targets Bismarck, Dickinson, and Minot on I-94 western routes. California, Texas, New York, and Florida households increasingly choose North Dakota when remote-work flexibility, military orders, or energy-sector employment allow Northern Plains stability without sacrificing career momentum.',
+        'Inbound origin patterns reflect these corridors. Minnesota consistently is among the largest source states for Fargo and Grand Forks relocations, driven by I-94 adjacency and Red River Valley economic integration. South Dakota and Montana spillover targets Bismarck, Dickinson, and Minot on I-94 western routes. California, Texas, New York, and Florida households increasingly choose North Dakota when remote-work flexibility, military orders, or energy-sector employment allow Northern Plains stability without sacrificing career momentum.',
         'Every North Dakota corridor shares relocation fundamentals that our city guides address individually: winter delivery scheduling from November through March, Red River flood-season awareness in valley communities, Bakken housing turnover peaks in Williston and Dickinson, and semester-aligned closing windows around NDSU and UND. Document your inventory accurately, compare equal cubic-footage quotes, and verify FMCSA licensing before booking.',
       ],
     },
@@ -134,7 +134,7 @@ export const northDakotaClusterContent: NorthDakotaClusterContent = {
         'Northern Plains linehaul economics generally favor inbound movers from adjacent states. Regional moves from Minnesota, South Dakota, and eastern Montana into Fargo or Grand Forks often fall in the $2,200–$5,000 studio range and $4,000–$7,600 for two-bedroom households because distance and fuel surcharges stay moderate on I-29 and I-94 corridors. Cross-country shipments from California, Texas, New York, and Florida involve longer transit windows and higher linehaul — typically $3,800–$7,400 for two-bedroom deliveries into metro Fargo or Bismarck and $5,500–$10,000 for three-bedroom households depending on origin ZIP and season.',
         'Peak season (May through September) adds 10–20% to interstate rates as school-year closing clusters, NDSU and UND semester peaks, Bakken energy-transfer windows, and summer construction inventory compress carrier availability across Cass, Burleigh, and Ward counties. Winter moves (November through March) require cold-weather handling protocols and occasionally face weather-delay spreads on I-94 and western routes — book flexible delivery windows and confirm carrier experience with North Dakota winter logistics.',
         'Destination accessorials vary by neighborhood type. West Fargo and Horace master-planned subdivisions frequently require HOA move-day reservations and cul-de-sac shuttle staging. Downtown Fargo loft deliveries may need elevator COI coordination. Williston and Dickinson energy-corridor apartments often involve third-floor walk-ups and tight parking. Minot AFB-adjacent housing may require base housing office coordination. Each factor should appear as a line item on your estimate, not a surprise on delivery day.',
-        'Use our free calculator with your destination ZIP — Fargo (58102), Bismarck (58501), West Fargo (58078), Grand Forks (58201), Horace (58047), Williston (58801), Mandan (58554), Dickinson (58601), Wahpeton (58075), or Minot (58701) — then compare trusted movers in our directory on identical inventory before signing.',
+        'Use our free calculator with your destination ZIP — Fargo (58102), Bismarck (58501), West Fargo (58078), Grand Forks (58201), Horace (58047), Williston (58801), Mandan (58554), Dickinson (58601), Wahpeton (58075), or Minot (58701) — then compare listed movers in our directory on identical inventory before signing.',
       ],
     },
     {
@@ -190,12 +190,12 @@ export const northDakotaClusterContent: NorthDakotaClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Free moving cost calculator',
-      description: 'Estimate cubic footage and weight before comparing trusted movers.',
+      description: 'Estimate cubic footage and weight before comparing listed movers.',
       href: '/moving-calculator',
     },
   ],

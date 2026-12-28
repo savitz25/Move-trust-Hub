@@ -7,12 +7,12 @@ export const desPlainesIlContent: CityHubContent = {
     title:
       'Moving to Des Plaines, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Des Plaines in Cook County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. O\'Hare proximity, Metra and CTA transit hub, diverse community, northwest Chicagoland commuter access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Des Plaines in Cook County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. O\'Hare proximity, Metra and CTA transit hub, diverse community, northwest Chicagoland commuter access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to des plaines il',
       'des plaines il movers',
       'cost to move to des plaines illinois',
-      'best moving companies des plaines il',
+      'moving companies des plaines il',
       'relocating to cook county il',
       'des plaines il interstate moving cost 2026',
       'ohare proximity des plaines relocation movers',
@@ -81,15 +81,15 @@ export const desPlainesIlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cook County as Wisconsin and Indiana cross-border closing clusters, O\'Hare-corridor employment relocations, and summer family moves compress I-90 and I-294 schedules. Wisconsin origins benefit from moderate northwest-lakefront distances; Michigan, California, and Florida relocations involve longer transit windows. Des Plaines condo elevator reservations, Milwaukee Avenue shuttle staging, and Big Bend cul-de-sac long carries can add $450–$3,000 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 60016 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cook County as Wisconsin and Indiana cross-border closing clusters, O\'Hare-corridor employment relocations, and summer family moves compress I-90 and I-294 schedules. Wisconsin origins benefit from moderate northwest-lakefront distances; Michigan, California, and Florida relocations involve longer transit windows. Des Plaines condo elevator reservations, Milwaukee Avenue shuttle staging, and Big Bend cul-de-sac long carries can add $450–$3,000 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 60016 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Cook County closing clusters, O\'Hare-corridor employment relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-90 and Metra corridor routes. Book 6–10 weeks ahead for Big Bend and downtown closings during peak windows when transit-suburb inventory turns quickly.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Wisconsin, Indiana, Michigan, California, and Florida consistently rank among the largest origin states for Des Plaines relocations, driven by O\'Hare proximity, Metra and CTA transit connectivity, diverse community character, northwest Chicagoland employment access, and households trading north-shore or downtown premiums for transit-first suburban value.',
+      title: 'Prominent Inbound States',
+      body: 'Wisconsin, Indiana, Michigan, California, and Florida are consistently among the largest origin states for Des Plaines relocations, driven by O\'Hare proximity, Metra and CTA transit connectivity, diverse community character, northwest Chicagoland employment access, and households trading north-shore or downtown premiums for transit-first suburban value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const desPlainesIlContent: CityHubContent = {
       paragraphs: [
         'Cook County is the primary jurisdiction for Des Plaines city (ZIP 60016), Park Ridge, and northwest suburban communities along the O\'Hare corridor. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Des Plaines condo elevator deliveries, Big Bend suburban accessorial protocols, and Milwaukee Avenue shuttle coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Des Plaines O\'Hare-corridor market. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your condo, walk-up, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Elgin guide for affordable Kane County comparison, our Schaumburg guide for corporate-retail suburb living, our Skokie guide for CTA-accessible north-shore character, our Bloomington guide for central-Illinois hub comparison, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60016.',
-        'O\'Hare-corridor employment, Metra and CTA transit access, and diverse community character shape neighborhood preferences across Des Plaines. Transit commuters often target downtown and Milwaukee Avenue inventory for station proximity. Big Bend families gravitate toward established colonial blocks near Maine West corridor schools. River Road buyers choose trail-adjacent properties with expressway convenience. Wherever you land in Des Plaines, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'O\'Hare-corridor employment, Metra and CTA transit access, and diverse community character shape neighborhood preferences across Des Plaines. Transit commuters often target downtown and Milwaukee Avenue inventory for station proximity. Big Bend families gravitate toward established colonial blocks near Maine West corridor schools. River Road buyers choose trail-adjacent properties with expressway convenience. Wherever you land in Des Plaines, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const desPlainesIlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -222,9 +222,9 @@ export const desPlainesIlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for condo elevator reservations, Milwaukee Avenue shuttle staging, and Big Bend cul-de-sac long carries.',
     },
     {
-      question: 'What is the best time of year to move to Des Plaines?',
+      question: 'When should I plan a move to Des Plaines?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cook County on I-90 routes. Summer aligns with Wisconsin and Indiana cross-border closing clusters, O\'Hare employment relocations, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Midwest origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cook County on I-90 routes. Summer aligns with Wisconsin and Indiana cross-border closing clusters, O\'Hare employment relocations, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Midwest origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -234,7 +234,7 @@ export const desPlainesIlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Des Plaines?',
       answer:
-        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,300 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, condo or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,300 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, condo or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Des Plaines compare to Skokie for moving costs?',

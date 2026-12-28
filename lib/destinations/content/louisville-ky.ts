@@ -7,12 +7,12 @@ export const louisvilleKyContent: CityHubContent = {
     title:
       'Moving to Louisville, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Louisville in Jefferson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural heavyweight, Highlands, Old Louisville, UPS Worldport. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Louisville in Jefferson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural heavyweight, Highlands, Old Louisville, UPS Worldport. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to louisville ky',
       'louisville ky movers',
       'cost to move to louisville kentucky',
-      'best moving companies louisville ky',
+      'moving companies louisville ky',
       'relocating to jefferson county ky',
       'louisville ky interstate moving cost 2026',
       'highlands louisville relocation',
@@ -81,15 +81,15 @@ export const louisvilleKyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Jefferson County as Louisville builder closing clusters, Kentucky Derby season event traffic, and school-district move-in windows compress I-65 and I-64 schedules. Indiana origins benefit from short cross-river distances — many Louisville inbound moves are regional rather than cross-country. Highlands shuttle staging, Old Louisville Victorian long carries, and NuLu elevator reservations can add $450–$3,000 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 40202 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Jefferson County as Louisville builder closing clusters, Kentucky Derby season event traffic, and school-district move-in windows compress I-65 and I-64 schedules. Indiana origins benefit from short cross-river distances — many Louisville inbound moves are regional rather than cross-country. Highlands shuttle staging, Old Louisville Victorian long carries, and NuLu elevator reservations can add $450–$3,000 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 40202 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Louisville builder closing clusters, Jefferson County school-district move-in dates, and Kentucky Derby corridor event season. Spring and fall offer more flexible carrier windows on I-65 and I-64 corridors. Book 6–10 weeks ahead for Highlands closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida consistently rank among the largest origin states for Louisville relocations, driven by UPS Worldport employment, bourbon-industry hiring, Highlands walkability demand, and households trading Nashville, Indianapolis, and coastal premiums for Jefferson County cultural-heavyweight inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida are consistently among the largest origin states for Louisville relocations, driven by UPS Worldport employment, bourbon-industry hiring, Highlands walkability demand, and households trading Nashville, Indianapolis, and coastal premiums for Jefferson County cultural-heavyweight inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const louisvilleKyContent: CityHubContent = {
       paragraphs: [
         'Jefferson County is the primary jurisdiction for Louisville (ZIP 40202), the Highlands, NuLu, Old Louisville, St. Matthews, and surrounding Ohio River communities. Our Jefferson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Highlands narrow-street protocols, Old Louisville Victorian long carries, and NuLu mixed-use elevator scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Ohio Valley and Upper South lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Jefferson County. Pair a reputable interstate linehaul carrier with a Jefferson County local crew for final-mile shuttle service when your Highlands bungalow, Old Louisville Victorian, NuLu loft, or St. Matthews cul-de-sac requires it. Households still weighing Kentucky destinations should cross-link to our Lexington guide for UK intellectual culture and horse-farm inventory, our Covington guide for Cincinnati riverfront alternatives, our Georgetown guide for Toyota manufacturing stability, our Bowling Green guide for WKU and Corvette plant growth, our Florence guide for CVG airport corridor logistics, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40202.',
-        'UPS Worldport employment, bourbon-industry hiring, and Indiana spillover volume shape neighborhood preferences across Louisville. Logistics and healthcare professionals often target St. Matthews and eastern Jefferson County for UPS corridor proximity. Young professionals frequently choose NuLu and the Highlands for restaurant density with short commutes to downtown. Families prioritizing historic character gravitate toward Old Louisville while preserving Jefferson County school access. Illinois and California spillover buyers gravitate toward Highlands bungalows for walkable living at lower per-square-foot costs than coastal metros. Wherever you land in Louisville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'UPS Worldport employment, bourbon-industry hiring, and Indiana spillover volume shape neighborhood preferences across Louisville. Logistics and healthcare professionals often target St. Matthews and eastern Jefferson County for UPS corridor proximity. Young professionals frequently choose NuLu and the Highlands for restaurant density with short commutes to downtown. Families prioritizing historic character gravitate toward Old Louisville while preserving Jefferson County school access. Illinois and California spillover buyers gravitate toward Highlands bungalows for walkable living at lower per-square-foot costs than coastal metros. Wherever you land in Louisville, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const louisvilleKyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const louisvilleKyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Highlands shuttle staging, Old Louisville Victorian long carries, and NuLu elevator accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Louisville?',
+      question: 'When should I plan a move to Louisville?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Jefferson County on I-65 and I-64 routes. Summer aligns with builder closing season and Jefferson County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Avoid Kentucky Derby week (early May) unless your carrier confirms event-traffic routing in writing.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Jefferson County on I-65 and I-64 routes. Summer aligns with builder closing season and Jefferson County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Avoid Kentucky Derby week (early May) unless your carrier confirms event-traffic routing in writing.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const louisvilleKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Louisville?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Highlands or Old Louisville accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Highlands or Old Louisville accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Louisville compare to Lexington for moving costs?',

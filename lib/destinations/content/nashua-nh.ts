@@ -7,12 +7,12 @@ export const nashuaNhContent: CityHubContent = {
     title:
       'Moving to Nashua, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Nashua in Hillsborough County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked NH city, MA border, Boston commuter, historic downtown, manufacturing/retail hub. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Nashua in Hillsborough County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. widely known NH city, MA border, Boston commuter, historic downtown, manufacturing/retail hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to nashua nh',
       'nashua nh movers',
       'cost to move to nashua new hampshire',
-      'best moving companies nashua nh',
+      'moving companies nashua nh',
       'relocating to hillsborough county nh',
       'nashua nh interstate moving cost 2026',
       'boston commuter nashua relocation',
@@ -26,9 +26,9 @@ export const nashuaNhContent: CityHubContent = {
       '2026 interstate moving costs to Nashua NH by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Nashua anchors Hillsborough County as New Hampshire\'s #1 ranked inbound city — a Massachusetts-border destination where historic downtown character, Everett Turnpike Boston-commuter access, strong manufacturing and retail employment, and no state income tax draw households from Massachusetts, New York, Connecticut, and California in 2026. Buyers trading Lowell or Cambridge premiums discover Nashua as a southern-border relocation play: Main Street dining corridors, Millyard-adjacent spillover energy, tree-lined suburban inventory, and housing costs that keep Greater Boston employment within a practical daily commute. Our independent directory lets you compare FMCSA-licensed interstate movers serving Nashua (ZIP 03060), downtown, North End, South Nashua, and surrounding Hillsborough County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Nashua anchors Hillsborough County as New Hampshire\'s widely known inbound city — a Massachusetts-border destination where historic downtown character, Everett Turnpike Boston-commuter access, strong manufacturing and retail employment, and no state income tax draw households from Massachusetts, New York, Connecticut, and California in 2026. Buyers trading Lowell or Cambridge premiums discover Nashua as a southern-border relocation play: Main Street dining corridors, Millyard-adjacent spillover energy, tree-lined suburban inventory, and housing costs that keep Greater Boston employment within a practical daily commute. Our independent directory lets you compare FMCSA-licensed interstate movers serving Nashua (ZIP 03060), downtown, North End, South Nashua, and surrounding Hillsborough County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Nashua has emerged as Hillsborough County\'s highest-intent Massachusetts-border inbound market — a consistently top-ranked New Hampshire city where Boston-commuter spillover, manufacturing and retail employment, historic downtown walkability, and tax-advantaged living converge for households relocating from Massachusetts, New York, Connecticut, and California in 2026. Whether you are moving from Cambridge into a North End colonial, accepting a tech role along the Everett Turnpike corridor while targeting downtown condo inventory, relocating from Fairfield County into a South Nashua subdivision, or downsizing from a California metro into a Main Street-adjacent unit with genuine historic-district dining access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Nashua has emerged as Hillsborough County\'s highest-intent Massachusetts-border inbound market — a consistently broadly recognized New Hampshire city where Boston-commuter spillover, manufacturing and retail employment, historic downtown walkability, and tax-advantaged living converge for households relocating from Massachusetts, New York, Connecticut, and California in 2026. Whether you are moving from Cambridge into a North End colonial, accepting a tech role along the Everett Turnpike corridor while targeting downtown condo inventory, relocating from Fairfield County into a South Nashua subdivision, or downsizing from a California metro into a Main Street-adjacent unit with genuine historic-district dining access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Nashua moves involve Hillsborough County logistics that generic New England guides overlook: Everett Turnpike commuter peak congestion, historic downtown narrow-street shuttle constraints, Massachusetts-border closing-date clusters, triple-decker and walk-up stairwell long carries, and I-93 corridor scheduling windows — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Nashua (ZIP 03060), downtown Main Street, North End, South Nashua, Mine Falls Park corridor, and surrounding Hillsborough County neighborhoods — with cross-links to Bedford, Manchester, and Portsmouth for households still comparing New Hampshire corridors. Interstate deliveries into historic walk-ups, suburban colonials, and downtown condos frequently require shuttle trucks, long carries, and closing-date alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/new-hampshire.',
   ],
@@ -81,15 +81,15 @@ export const nashuaNhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hillsborough County as Massachusetts-border closing clusters, Everett Turnpike commuter relocations, and summer family moves compress I-93 and Route 3 schedules. Massachusetts origins benefit from short southern-border distances; New York, Connecticut, and California relocations involve longer transit windows. Nashua historic-downtown shuttle staging, walk-up stairwell carries, and suburban cul-de-sac accessorials can add $400–$2,800 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 03060 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hillsborough County as Massachusetts-border closing clusters, Everett Turnpike commuter relocations, and summer family moves compress I-93 and Route 3 schedules. Massachusetts origins benefit from short southern-border distances; New York, Connecticut, and California relocations involve longer transit windows. Nashua historic-downtown shuttle staging, walk-up stairwell carries, and suburban cul-de-sac accessorials can add $400–$2,800 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 03060 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts-border closing clusters, Everett Turnpike commuter relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-93 and Route 3 corridor routes. Book 6–10 weeks ahead for downtown and North End closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, Connecticut, and California consistently rank among the largest origin states for Nashua relocations, driven by Boston-commuter tax advantage, #1-ranked livability reputation, historic downtown character, manufacturing and retail employment, and households trading Greater Boston housing premiums for southern-border value.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, Connecticut, and California are consistently among the largest origin states for Nashua relocations, driven by Boston-commuter tax advantage, widely known livability reputation, historic downtown character, manufacturing and retail employment, and households trading Greater Boston housing premiums for southern-border value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const nashuaNhContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Nashua in 2026',
       paragraphs: [
-        'Nashua has posted among New Hampshire\'s strongest border-commuter inbound profiles — a #1-ranked growth story powered by Massachusetts spillover, Everett Turnpike connectivity, historic downtown revitalization, and tax-advantaged living that makes Greater Boston employment practical without Massachusetts income-tax burden. Buyers priced out of Cambridge, Lowell, and North Shore Massachusetts discover they can target North End colonials, South Nashua subdivisions, or downtown condos while keeping Boston and Route 128 employment within a manageable daily commute.',
+        'Nashua has posted among New Hampshire\'s strongest border-commuter inbound profiles — a widely known growth story powered by Massachusetts spillover, Everett Turnpike connectivity, historic downtown revitalization, and tax-advantaged living that makes Greater Boston employment practical without Massachusetts income-tax burden. Buyers priced out of Cambridge, Lowell, and North Shore Massachusetts discover they can target North End colonials, South Nashua subdivisions, or downtown condos while keeping Boston and Route 128 employment within a manageable daily commute.',
         'The inbound mix reflects that southern-border value proposition. Massachusetts spillover households from Cambridge, Somerville, and the North Shore target Nashua at meaningful housing discounts with genuine tax savings. New York buyers from Westchester and Fairfield County cross state lines for I-93-connected suburban homes with Boston corridor access. Connecticut professionals join southern New Hampshire employment while choosing Hillsborough County inventory. California remote workers trade sun-belt metros for four-season New England suburban living with Boston proximity. Compared to Bedford\'s affluent school-district prestige or Manchester\'s urban Millyard energy, Nashua skews toward balanced border-commuter identity with historic downtown walkability.',
         'Hillsborough County\'s Nashua footprint extends well beyond ZIP 03060. Downtown Main Street delivers historic dining corridors and walkable urban density. The North End attracts families wanting established suburban character near Mine Falls Park trails. South Nashua captures Massachusetts-border subdivision inventory with Turnpike access. Each address type creates different final-mile logistics — a downtown walk-up, a North End colonial, and a South Nashua cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Nashua against Bedford, Manchester, or Portsmouth, factor in Everett Turnpike commute math, historic downtown walkability, Massachusetts-border closing-date pressure, and whether your carrier maintains direct linehaul from your origin state on I-93 and Route 3 corridors. Nashua\'s mix of walk-ups, colonials, and suburban inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
@@ -120,7 +120,7 @@ export const nashuaNhContent: CityHubContent = {
       paragraphs: [
         'Hillsborough County is the primary jurisdiction for Nashua city (ZIP 03060), Manchester, and Bedford. Our Hillsborough County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Nashua historic-downtown shuttle deliveries, suburban cul-de-sac accessorial protocols, and Massachusetts-border closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Nashua southern-border corridor. Pair a reputable interstate linehaul carrier with a Hillsborough County local crew for final-mile shuttle service when your walk-up, narrow historic street, or cul-de-sac requires it. Households still weighing New Hampshire corridors should cross-link to our Bedford guide for affluent-suburb comparison, our Manchester guide for urban Millyard living, our Portsmouth guide for Seacoast prestige, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03060.',
-        'Massachusetts-border commuting, manufacturing and retail hiring, and tax-advantaged living shape neighborhood preferences across Nashua. Boston-commuter households often target South Nashua and North End inventory for Turnpike access. Downtown buyers gravitate toward Main Street walkable condos and mixed-use corridors. Families frequently choose established suburban blocks near top-rated school zones. Wherever you land in Nashua, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Massachusetts-border commuting, manufacturing and retail hiring, and tax-advantaged living shape neighborhood preferences across Nashua. Boston-commuter households often target South Nashua and North End inventory for Turnpike access. Downtown buyers gravitate toward Main Street walkable condos and mixed-use corridors. Families frequently choose established suburban blocks near well-regarded school zones. Wherever you land in Nashua, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const nashuaNhContent: CityHubContent = {
     },
     {
       title: 'Moving to Bedford guide',
-      description: 'Affluent suburb and top-school comparison along the southern border.',
+      description: 'Affluent suburb and prominent-school comparison along the southern border.',
       href: '/moving-to/new-hampshire/bedford-nh',
     },
     {
@@ -167,7 +167,7 @@ export const nashuaNhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const nashuaNhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for historic-downtown shuttle staging, walk-up stairwell carries, and suburban cul-de-sac long carries.',
     },
     {
-      question: 'What is the best time of year to move to Nashua?',
+      question: 'When should I plan a move to Nashua?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hillsborough County on I-93 routes. Summer aligns with Massachusetts-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hillsborough County on I-93 routes. Summer aligns with Massachusetts-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -214,7 +214,7 @@ export const nashuaNhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Nashua?',
       answer:
-        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Nashua compare to Lowell for moving costs?',

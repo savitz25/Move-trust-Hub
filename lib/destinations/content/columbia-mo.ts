@@ -7,12 +7,12 @@ export const columbiaMoContent: CityHubContent = {
     title:
       'Moving to Columbia, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbia in Boone County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-value consensus king, Mizzou intellectual culture, Farmers Market downtown energy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbia in Boone County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. High-value consensus king, Mizzou intellectual culture, Farmers Market downtown energy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbia mo',
       'columbia missouri movers',
       'cost to move to columbia missouri',
-      'best moving companies columbia mo',
+      'moving companies columbia mo',
       'relocating to boone county mo',
       'columbia mo interstate moving cost 2026',
       'mizzou columbia relocation',
@@ -81,15 +81,15 @@ export const columbiaMoContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Boone County as Mizzou semester closing clusters, summer family relocations, and Illinois spillover closings compress I-70 schedules. Illinois and Kansas origins benefit from moderate Midwest corridor distances — many Columbia inbound moves are regional rather than cross-country. East Campus walk-up stairwell carries, Old Southwest shuttle truck staging, and Scott Boulevard corridor long carries can add $350–$2,600 at destination. Ranges reflect Illinois, Kansas, Arkansas, Texas, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 65201 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Boone County as Mizzou semester closing clusters, summer family relocations, and Illinois spillover closings compress I-70 schedules. Illinois and Kansas origins benefit from moderate Midwest corridor distances — many Columbia inbound moves are regional rather than cross-country. East Campus walk-up stairwell carries, Old Southwest shuttle truck staging, and Scott Boulevard corridor long carries can add $350–$2,600 at destination. Ranges reflect Illinois, Kansas, Arkansas, Texas, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 65201 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Mizzou academic calendar move-in windows, Boone County school-district closing clusters, and Illinois-Kansas spillover family relocations. August semester peaks compress carrier availability on I-70 and Broadway corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for East Campus closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Kansas, Arkansas, Texas, California, and Florida consistently rank among the largest origin states for Columbia relocations, driven by Mizzou employment density, Farmers Market downtown culture, central Missouri affordability, and households trading Chicagoland, Kansas City, and coastal premiums for Boone County\'s high-value consensus inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Kansas, Arkansas, Texas, California, and Florida are consistently among the largest origin states for Columbia relocations, driven by Mizzou employment density, Farmers Market downtown culture, central Missouri affordability, and households trading Chicagoland, Kansas City, and coastal premiums for Boone County\'s high-value consensus inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const columbiaMoContent: CityHubContent = {
       paragraphs: [
         'Boone County is the primary jurisdiction for Columbia (ZIP 65201) and surrounding central Missouri communities along the Mizzou and I-70 corridors. Our Boone County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with East Campus walk-up deliveries, Old Southwest shuttle staging, and Scott Boulevard corridor suburban accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Midwest lanes from Illinois, Kansas, Arkansas, and Texas into the Columbia central Missouri corridor. Pair a reputable interstate linehaul carrier with a Boone County local crew for final-mile shuttle service when your East Campus walk-up, Old Southwest narrow street, or Scott Boulevard cul-de-sac requires it. Households still weighing Missouri destinations should cross-link to our Lee\'s Summit guide for premier Kansas City suburb comparison, our Kansas City guide for riverfront-and-Northland cultural scale, our O\'Fallon guide for St. Louis master-planned family corridors, our Springfield guide for Ozark urban affordability, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 65201.',
-        'Mizzou employment density, Veterans United and Boone Hospital hiring, and Illinois-Kansas affordable-housing spillover shape neighborhood preferences across Columbia. University professionals often target East Campus and Old Southwest for walk-to-campus proximity and Farmers Market downtown access. Families prioritizing suburban inventory gravitate toward the Scott Boulevard corridor and Stephens Lake Park neighborhoods while preserving Boone County school catchments. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Columbia, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Mizzou employment density, Veterans United and Boone Hospital hiring, and Illinois-Kansas affordable-housing spillover shape neighborhood preferences across Columbia. University professionals often target East Campus and Old Southwest for walk-to-campus proximity and Farmers Market downtown access. Families prioritizing suburban inventory gravitate toward the Scott Boulevard corridor and Stephens Lake Park neighborhoods while preserving Boone County school catchments. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Columbia, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const columbiaMoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const columbiaMoContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for East Campus walk-up stairwell carries, Old Southwest shuttle truck staging, and Scott Boulevard corridor long carries.',
     },
     {
-      question: 'What is the best time of year to move to Columbia?',
+      question: 'When should I plan a move to Columbia?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Boone County on I-70 routes. Summer aligns with Mizzou semester move-in windows and Boone County school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. August semester peaks compress carrier schedules from Illinois and Kansas origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Boone County on I-70 routes. Summer aligns with Mizzou semester move-in windows and Boone County school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. August semester peaks compress carrier schedules from Illinois and Kansas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const columbiaMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Columbia?',
       answer:
-        'From Illinois, Kansas, Arkansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Campus or Scott Boulevard accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kansas, Arkansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Campus or Scott Boulevard accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Columbia compare to Lee\'s Summit for moving costs?',

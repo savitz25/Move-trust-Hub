@@ -7,12 +7,12 @@ export const maldenMaContent: CityHubContent = {
     title:
       'Moving to Malden, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Malden in Middlesex County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse transit-oriented city, Orange Line access, vibrant culinary scene. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Malden in Middlesex County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse transit-oriented city, Orange Line access, vibrant culinary scene. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to malden ma',
       'malden ma movers',
       'cost to move to malden massachusetts',
-      'best moving companies malden ma',
+      'moving companies malden ma',
       'relocating to middlesex county ma',
       'malden ma interstate moving cost 2026',
       'orange line malden relocation',
@@ -81,15 +81,15 @@ export const maldenMaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Middlesex County as Orange Line corridor lease turnover, downtown Boston commuter relocations, and summer family moves compress Malden Center schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Malden triple-decker stairwell fees, Malden Center shuttle staging, and Pleasant Street long carries can add $350–$2,200 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02148 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Middlesex County as Orange Line corridor lease turnover, downtown Boston commuter relocations, and summer family moves compress Malden Center schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Malden triple-decker stairwell fees, Malden Center shuttle staging, and Pleasant Street long carries can add $350–$2,200 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02148 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Orange Line corridor lease turnover, downtown Boston commuter relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-93 routes. Book 6–10 weeks ahead for Malden Center closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, California, and Florida consistently rank among the largest origin states for Malden relocations, driven by Orange Line transit value, diverse culinary scene reputation, housing affordability versus Cambridge and Somerville, downtown Boston commuter access, and households trading outer-borough rents for transit-oriented Malden living.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, California, and Florida are consistently among the largest origin states for Malden relocations, driven by Orange Line transit value, diverse culinary scene reputation, housing affordability versus Cambridge and Somerville, downtown Boston commuter access, and households trading outer-borough rents for transit-oriented Malden living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const maldenMaContent: CityHubContent = {
       paragraphs: [
         'Middlesex County is the primary jurisdiction for Malden city (ZIP 02148), Medford, Everett, and surrounding inner-ring Boston communities. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with triple-decker stairwell deliveries, Malden Center shuttle staging, and Orange Line corridor accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the I-93 Malden corridor. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your walk-up, triple-decker, or narrow street property requires it. Households still weighing inner-ring Boston corridors should cross-link to our Somerville guide for GLX urban comparison, our Cambridge guide for Kendall Square innovation, our Quincy guide for Red Line South Shore value, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02148.',
-        'Orange Line commuter demand, diverse culinary corridor appeal, and New York-New Jersey spillover volume shape neighborhood preferences across Malden. Downtown Boston commuters often target Malden Center and Pleasant Street for T access and walkability. New York and New Jersey spillover buyers frequently choose Bellrock triple-decker inventory at accessible price points. Families gravitate toward Oak Grove single-family parcels with transit proximity. Wherever you land in Malden, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Orange Line commuter demand, diverse culinary corridor appeal, and New York-New Jersey spillover volume shape neighborhood preferences across Malden. Downtown Boston commuters often target Malden Center and Pleasant Street for T access and walkability. New York and New Jersey spillover buyers frequently choose Bellrock triple-decker inventory at accessible price points. Families gravitate toward Oak Grove single-family parcels with transit proximity. Wherever you land in Malden, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const maldenMaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const maldenMaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Bellrock triple-decker stairwell carries, Malden Center shuttle staging, and Pleasant Street long carries.',
     },
     {
-      question: 'What is the best time of year to move to Malden?',
+      question: 'When should I plan a move to Malden?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Middlesex County on I-93 routes. Summer aligns with Orange Line corridor lease turnover and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Middlesex County on I-93 routes. Summer aligns with Orange Line corridor lease turnover and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const maldenMaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Malden?',
       answer:
-        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, triple-decker or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, triple-decker or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Malden compare to Somerville for moving costs?',

@@ -7,13 +7,13 @@ export const raleighDurhamNcContent: CityHubContent = {
     title:
       'Moving to Raleigh & Durham, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Raleigh or Durham? Compare FMCSA-verified movers serving Wake and Durham counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Raleigh or Durham? Compare FMCSA-licensed movers serving Wake and Durham counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to raleigh durham nc',
       'raleigh movers',
       'durham movers',
       'cost to move to research triangle',
-      'best moving companies raleigh nc',
+      'moving companies raleigh nc',
       'relocating to wake county',
       'research triangle moving cost 2026',
       'tech biotech relocation nc',
@@ -25,7 +25,7 @@ export const raleighDurhamNcContent: CityHubContent = {
       '2026 interstate moving costs to Raleigh & Durham NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Raleigh and Durham — anchors of North Carolina\'s Research Triangle — combine tech and biotech employment, university-driven talent pipelines, top-rated Wake County schools, and neighborhoods from downtown Raleigh towers to Durham\'s revitalized warehouse district and Cary\'s family suburbs. New York, New Jersey, California, and Florida consistently rank among the largest origin states for corporate transferees, young professionals, and families priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wake and Durham County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Raleigh and Durham — anchors of North Carolina\'s Research Triangle — combine tech and biotech employment, university-driven talent pipelines, well-regarded Wake County schools, and neighborhoods from downtown Raleigh towers to Durham\'s revitalized warehouse district and Cary\'s family suburbs. New York, New Jersey, California, and Florida are consistently among the largest origin states for corporate transferees, young professionals, and families priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wake and Durham County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a tech or biotech transfer into the Research Triangle, relocating from California or New York for lower housing costs and highly rated schools, or moving a young family from New Jersey into a Cary or North Hills suburban community, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Research Triangle moves involve Piedmont logistics that generic state guides overlook: I-40 and I-540 beltway congestion, downtown Raleigh high-rise COI requirements, Durham historic-district shuttle trucks, and university-and-tech hiring cycles (May–August) that compress delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const raleighDurhamNcContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'University and tech hiring cycles peak late spring, tightening carrier availability into Wake and Durham counties May through August — book 8–10 weeks ahead during peak windows. Downtown Raleigh high-rise elevator fees, Durham historic-district shuttle trucks, and new-build HOA accessorials can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from New York, New Jersey, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'University and tech hiring cycles peak late spring, tightening carrier availability into Wake and Durham counties May through August — book 8–10 weeks ahead during peak windows. Downtown Raleigh high-rise elevator fees, Durham historic-district shuttle trucks, and new-build HOA accessorials can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from New York, New Jersey, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with university turnover, tech hiring cycles, and family moves before the school year. Spring and fall offer the most flexible carrier windows on Research Triangle routes. Late-spring corporate transfers can still compress schedules — book early when your employer sets a fixed start date.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, California, and Florida consistently rank among the largest origin states for Research Triangle relocations, driven by tech and biotech job growth, top-rated Wake County schools, university employment pipelines, and young professionals seeking space relative to coastal metros.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, California, and Florida are consistently among the largest origin states for Research Triangle relocations, driven by tech and biotech job growth, well-regarded Wake County schools, university employment pipelines, and young professionals seeking space relative to coastal metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const raleighDurhamNcContent: CityHubContent = {
     {
       heading: 'Why families and young professionals are moving to the Research Triangle in 2026',
       paragraphs: [
-        'Wake, Durham, and Orange counties anchor one of America\'s most dynamic mid-size tech metros — a region that absorbed major biotech campus expansions, software and life-sciences hiring, and university-driven talent pipelines while preserving highly rated public schools and suburban green space. Downtown Raleigh and North Hills draw young professionals into walkable urban cores; Durham\'s American Tobacco Campus corridor offers revitalized warehouse inventory; Cary, Apex, and Morrisville serve families with top Wake County schools and master-planned subdivisions. For California and New York transplants, the combination of lower housing costs than San Francisco or Manhattan, diversified tech-and-biotech employment, and nationally ranked school districts makes the Research Triangle a top-three North Carolina inbound destination in 2026 migration data.',
+        'Wake, Durham, and Orange counties anchor one of America\'s most dynamic mid-size tech metros — a region that absorbed major biotech campus expansions, software and life-sciences hiring, and university-driven talent pipelines while preserving highly rated public schools and suburban green space. Downtown Raleigh and North Hills draw young professionals into walkable urban cores; Durham\'s American Tobacco Campus corridor offers revitalized warehouse inventory; Cary, Apex, and Morrisville serve families with prominent Wake County schools and master-planned subdivisions. For California and New York transplants, the combination of lower housing costs than San Francisco or Manhattan, diversified tech-and-biotech employment, and nationally recognized school districts makes the Research Triangle a prominent-three North Carolina inbound destination in 2026 migration data.',
         'The inbound mix reflects that value proposition. Corporate transferees from New Jersey and California discover they can afford a three-bedroom home in Cary or North Hills for what a coastal condo costs. Florida households move north seeking four-season living with strong job markets. Compared to Charlotte\'s banking corridor or Mooresville\'s Lake Norman lifestyle, the Research Triangle skews toward tech, biotech, university employment, and young-professional demographics with the highest education-attainment inbound profile in North Carolina.',
         'If you are comparing Raleigh–Durham against Charlotte or eastern Wake spillover markets like Wendell, factor in stronger late-spring hiring cycles (and tighter May–August schedules), more new-build HOA accessorials, and whether your carrier maintains direct Piedmont linehaul from your origin state. Triangle delivery logistics vary dramatically between a downtown Raleigh loft, a Durham bungalow, and a Cary estate — document your exact address type when requesting quotes.',
       ],
@@ -125,7 +125,7 @@ export const raleighDurhamNcContent: CityHubContent = {
       paragraphs: [
         'Downtown Raleigh, Glenwood South, and North Hills form the Triangle\'s urban inbound corridor — high-rise condos, walkable dining, and a younger demographic that skews toward tech professionals and remote workers. Moving here means planning around elevator reservations, building COI filings, and I-440 rush-hour delays. Carriers experienced with downtown Raleigh shuttle logistics save delivery-day disputes.',
         'Durham\'s downtown and American Tobacco Campus corridor concentrate revitalized warehouse conversions, biotech-adjacent housing, and walkable amenities along the Bull City\'s creative economy. Historic West Durham and Trinity Park neighborhoods may require shuttle trucks on oak-canopied blocks despite suburban norms elsewhere in the metro.',
-        'Cary, Apex, and Morrisville serve established and growing families with top-rated Wake County schools, master-planned subdivisions, and straightforward I-540 beltway access popular with first-time buyers relocating from California and New Jersey. Whichever Triangle neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our North Carolina statewide hub to compare Raleigh–Durham with Charlotte, Mooresville, and Wilmington before finalizing your destination.',
+        'Cary, Apex, and Morrisville serve established and growing families with well-regarded Wake County schools, master-planned subdivisions, and straightforward I-540 beltway access popular with first-time buyers relocating from California and New Jersey. Whichever Triangle neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our North Carolina statewide hub to compare Raleigh–Durham with Charlotte, Mooresville, and Wilmington before finalizing your destination.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const raleighDurhamNcContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const raleighDurhamNcContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, home-office equipment, and patio furniture. Adjust expectations upward for downtown Raleigh high-rise elevator fees, Durham historic-district shuttle trucks, and Cary or Apex HOA accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Raleigh or Durham?',
+      question: 'When should I plan a move to Raleigh or Durham?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Wake and Durham counties. Summer aligns with university turnover and tech hiring cycles (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak late-spring transfer periods. Winter generally offers more flexible scheduling except around year-end corporate moves.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Wake and Durham counties. Summer aligns with university turnover and tech hiring cycles (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak late-spring transfer periods. Winter generally offers more flexible scheduling except around year-end corporate moves.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

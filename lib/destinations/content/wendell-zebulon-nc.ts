@@ -7,13 +7,13 @@ export const wendellZebulonNcContent: CityHubContent = {
     title:
       'Moving to Wendell & Zebulon, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wendell or Zebulon? Compare FMCSA-verified movers serving Wake and Johnston counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wendell or Zebulon? Compare FMCSA-licensed movers serving Wake and Johnston counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wendell nc',
       'moving to zebulon nc',
       'wendell zebulon movers',
       'cost to move to wendell falls',
-      'best moving companies wendell nc',
+      'moving companies wendell nc',
       'eastern wake county movers',
       'wendell falls relocation 2026',
       'zebulon nc interstate moving cost',
@@ -25,7 +25,7 @@ export const wendellZebulonNcContent: CityHubContent = {
       '2026 interstate moving costs to Wendell and Zebulon NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Wendell and Zebulon — among Wake County\'s fastest-growing municipalities in 2026 — capture Research Triangle spillover with mega-developments like Wendell Falls, new-build inventory at prices below closer-in Raleigh, and eastern Wake County access to RTP employment and RDU airport. New York, New Jersey, Florida, and California consistently rank among the largest origin states for young families, remote workers, and corporate transferees priced out of inner-Triangle neighborhoods. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wake and Johnston County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Wendell and Zebulon — among Wake County\'s fastest-growing municipalities in 2026 — capture Research Triangle spillover with mega-developments like Wendell Falls, new-build inventory at prices below closer-in Raleigh, and eastern Wake County access to RTP employment and RDU airport. New York, New Jersey, Florida, and California are consistently among the largest origin states for young families, remote workers, and corporate transferees priced out of inner-Triangle neighborhoods. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wake and Johnston County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from New Jersey into a Wendell Falls townhome, moving a young family from Florida into a Zebulon new-build subdivision, or accepting a Research Triangle corporate transfer while targeting eastern Wake County affordability, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Wendell and Zebulon moves involve eastern Wake County logistics that generic Raleigh guides overlook: Wendell Falls and master-planned community narrow-street shuttle trucks, new-construction HOA move-day scheduling, US-64 and I-540 corridor congestion, and late-spring tech hiring peaks that compress May–August delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const wendellZebulonNcContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Late-spring tech and university hiring cycles (May–August) tighten carrier availability into eastern Wake County — book 8–10 weeks ahead during peak windows. Wendell Falls and new-build community shuttle trucks, narrow collector-road staging, and HOA move-day scheduling can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Late-spring tech and university hiring cycles (May–August) tighten carrier availability into eastern Wake County — book 8–10 weeks ahead during peak windows. Wendell Falls and new-build community shuttle trucks, narrow collector-road staging, and HOA move-day scheduling can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with Research Triangle corporate relocation season, new-home closings in Wendell Falls, and family moves before the school year. Spring and fall offer the most flexible carrier windows on eastern Wake County routes. Book early when your builder or employer sets a fixed move-in date.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Florida, and California consistently rank among the largest origin states for Wendell and Zebulon relocations, driven by Research Triangle job growth spillover, Wendell Falls mega-development appeal, lower housing costs than closer-in Raleigh, and young families seeking highly rated Wake County schools.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Florida, and California are consistently among the largest origin states for Wendell and Zebulon relocations, driven by Research Triangle job growth spillover, Wendell Falls mega-development appeal, lower housing costs than closer-in Raleigh, and young families seeking highly rated Wake County schools.',
     },
     {
       title: 'Local vs. Interstate',
@@ -125,7 +125,7 @@ export const wendellZebulonNcContent: CityHubContent = {
       paragraphs: [
         'Wendell Falls forms eastern Wake County\'s signature inbound corridor — a mixed-use mega-development with townhomes, single-family homes, retail, and trail networks that draws young families from Northeast and West Coast metros. Moving here means planning around community-managed move-in scheduling, shuttle trucks on interior streets designed for residential scale rather than interstate trailers, and peak closing seasons that align with spring and summer family relocations.',
         'Downtown Wendell and Zebulon\'s historic main streets offer smaller-lot homes and walkable small-town character popular with buyers who want Triangle proximity without master-planned density. Knightdale to the west provides additional eastern Wake spillover with established subdivisions and straightforward suburban trailer access along US-64. Carriers experienced with eastern Wake new-build logistics save delivery-day disputes.',
-        'Johnston County spillover south of Zebulon adds rural lots, acreage properties, and Clayton-area subdivisions at price points below Wake County averages — though longer driveways and gravel access roads may require shuttle coordination. Whichever eastern Wake address you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our North Carolina statewide hub to compare Wendell/Zebulon with Apex, Raleigh, and Wilmington before finalizing your destination.',
+        'Johnston County spillover south of Zebulon adds rural lots, acreage properties, and Clayton-area subdivisions at price points below Wake County averages — though longer driveways and gravel access roads may require shuttle coordination. Whichever eastern Wake address you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our North Carolina statewide hub to compare Wendell/Zebulon with Apex, Raleigh, and Wilmington before finalizing your destination.',
       ],
     },
   ],
@@ -152,7 +152,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     },
     {
       title: 'Moving to Apex & Fuquay-Varina guide',
-      description: 'Southwest Wake family suburbs with top-rated schools.',
+      description: 'Southwest Wake family suburbs with well-regarded schools.',
       href: '/moving-to/north-carolina/apex-fuquay-varina-nc',
     },
     {
@@ -167,7 +167,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const wendellZebulonNcContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, and home-office equipment. Adjust expectations upward for Wendell Falls shuttle trucks, new-build HOA move-day fees, and narrow-street staging common in eastern Wake County mega-developments.',
     },
     {
-      question: 'What is the best time of year to move to Wendell or Zebulon?',
+      question: 'When should I plan a move to Wendell or Zebulon?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into eastern Wake County. Summer aligns with Research Triangle hiring cycles and new-home closing peaks (May–August) — book 8–10 weeks ahead during peak corporate transfer and family-moving windows.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into eastern Wake County. Summer aligns with Research Triangle hiring cycles and new-home closing peaks (May–August) — book 8–10 weeks ahead during peak corporate transfer and family-moving windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const parkCityUtContent: CityHubContent = {
     title:
       'Moving to Park City, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Park City in Summit County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-luxury alpine resort living, Sundance, Deer Valley, Old Town, Canyons Village. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Park City in Summit County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-luxury alpine resort living, Sundance, Deer Valley, Old Town, Canyons Village. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to park city ut',
       'park city utah movers',
       'cost to move to park city utah',
-      'best moving companies park city',
+      'moving companies park city',
       'relocating to summit county ut',
       'park city interstate moving cost 2026',
       'deer valley park city movers',
@@ -83,15 +83,15 @@ export const parkCityUtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Summit County as school-year closing clusters, Sundance-adjacent festival restrictions, Canyons Village builder move-in windows, and California-Colorado luxury spillover relocations compress I-80 and Parleys Canyon schedules. Park City commands Utah\'s luxury-tier pricing — linehaul and destination accessorials exceed Provo-Orem metro and Ogden value tiers from the same origin. Deer Valley gated-community shuttle staging, Old Town narrow-block long carries, hillside steep-driveway accessorials, and resort HOA move-day reservations can add $600–$4,500 at destination. Winter deliveries require mountain-pass experience and flexible spread windows. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 84060 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Summit County as school-year closing clusters, Sundance-adjacent festival restrictions, Canyons Village builder move-in windows, and California-Colorado luxury spillover relocations compress I-80 and Parleys Canyon schedules. Park City commands Utah\'s luxury-tier pricing — linehaul and destination accessorials exceed Provo-Orem metro and Ogden value tiers from the same origin. Deer Valley gated-community shuttle staging, Old Town narrow-block long carries, hillside steep-driveway accessorials, and resort HOA move-day reservations can add $600–$4,500 at destination. Winter deliveries require mountain-pass experience and flexible spread windows. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 84060 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Summit County school-district closing clusters, Canyons Village builder move-in windows, and summer resort-season demand. January Sundance festival weeks restrict Old Town and Main Street access — avoid delivery dates overlapping festival parking embargoes unless your carrier has documented Sundance logistics experience. Winter mountain-pass closures on Parleys Canyon can extend transit spreads — book carriers with Utah alpine experience and confirm contingency language.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Park City relocations, driven by ultra-luxury alpine resort lifestyle appeal, Sundance cultural prestige, Deer Valley ski-resort inventory, remote-work second-home demand, and households trading coastal and Front Range premiums for Summit County\'s highest-tier mountain living.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Park City relocations, driven by ultra-luxury alpine resort lifestyle appeal, Sundance cultural prestige, Deer Valley ski-resort inventory, remote-work second-home demand, and households trading coastal and Front Range premiums for Summit County\'s highest-tier mountain living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -122,7 +122,7 @@ export const parkCityUtContent: CityHubContent = {
       paragraphs: [
         'Summit County is the primary jurisdiction for Park City (ZIP 84060), Snyderville Basin, Coalville, Kamas, and surrounding Wasatch Back resort communities. Our Summit County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Deer Valley gated-community shuttle deliveries, Old Town narrow-street protocols, and Canyons Village resort-elevator accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Park City Summit County corridor via I-80 and US-40. Pair a reputable interstate linehaul carrier with a Summit County local crew for final-mile shuttle service when your Deer Valley gated home, Old Town walk-up, or Canyons Village resort residence requires it. Households still weighing Utah destinations should cross-link to our Salt Lake City guide for urban basecamp comparison, our Draper guide for Wasatch Front foothill luxury, our Provo-Orem guide for Utah County brainy valley inventory, our Ogden guide for northern Weber County value, our St. George guide for southern desert oasis alternatives, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84060.',
-        'Resort employment density, Sundance cultural demand, and California-Colorado luxury spillover shape neighborhood preferences across Park City. Hospitality and resort professionals often target Deer Valley and Canyons Village for ski-in proximity and deliberate resort-corridor commute alignment. Affluent families prioritizing Old Town walkability gravitate toward Main Street corridors while preserving Summit County school catchments. California, Texas, Colorado, New York, and Florida remote workers and second-home buyers frequently choose Park Meadows and Summit Park hillside inventory for trailhead access at lower carrying costs than coastal estate markets — though at Utah\'s highest luxury-tier premiums. Wherever you land in Park City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Resort employment density, Sundance cultural demand, and California-Colorado luxury spillover shape neighborhood preferences across Park City. Hospitality and resort professionals often target Deer Valley and Canyons Village for ski-in proximity and deliberate resort-corridor commute alignment. Affluent families prioritizing Old Town walkability gravitate toward Main Street corridors while preserving Summit County school catchments. California, Texas, Colorado, New York, and Florida remote workers and second-home buyers frequently choose Park Meadows and Summit Park hillside inventory for trailhead access at lower carrying costs than coastal estate markets — though at Utah\'s highest luxury-tier premiums. Wherever you land in Park City, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -184,7 +184,7 @@ export const parkCityUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -215,9 +215,9 @@ export const parkCityUtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, ski equipment, wine collections, home-office setups, and patio furniture. Adjust expectations upward for Deer Valley gated-community shuttle staging, Old Town narrow-block long carries, hillside steep-driveway accessorials, and resort HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Park City?',
+      question: 'When should I plan a move to Park City?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into Summit County on I-80 routes outside peak resort and festival windows. Summer aligns with school-year closing clusters and Canyons Village builder move-in dates (May–September) — book 8–10 weeks ahead during peak windows. Avoid January Sundance festival weeks for Old Town deliveries unless your carrier has documented festival logistics experience. Winter mountain-pass closures may extend transit spreads — confirm contingency language for November through March.',
+        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into Summit County on I-80 routes outside peak resort and festival windows. Summer aligns with school-year closing clusters and Canyons Village builder move-in dates (May–September) — book 8–10 weeks ahead during peak windows. Avoid January Sundance festival weeks for Old Town deliveries unless your carrier has documented festival logistics experience. Winter mountain-pass closures may extend transit spreads — confirm contingency language for November through March.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -227,7 +227,7 @@ export const parkCityUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Park City?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $15,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Deer Valley or Old Town accessorials, season, and mountain-pass logistics. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $15,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Deer Valley or Old Town accessorials, season, and mountain-pass logistics. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Park City compare to Salt Lake City for moving costs?',

@@ -7,12 +7,12 @@ export const conwayArContent: CityHubContent = {
     title:
       'Moving to Conway, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Conway, the City of Colleges? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Conway, the City of Colleges? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to conway ar',
       'conway arkansas movers',
       'cost to move to conway',
-      'best moving companies conway ar',
+      'moving companies conway ar',
       'relocating to city of colleges',
       'conway ar tech jobs moving',
       'texas to conway arkansas moving',
@@ -25,10 +25,10 @@ export const conwayArContent: CityHubContent = {
       '2026 interstate moving costs to Conway AR by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Conway — Arkansas\'s City of Colleges and one of the fastest-growing communities outside Northwest Arkansas — draws Texas, Missouri, Tennessee, and California households with tech employment, top-rated schools, low crime, and a community-oriented lifestyle anchored by UCA, Hendrix College, and Central Baptist College. Our independent directory lets you compare FMCSA-licensed interstate movers serving Conway, Greenbrier, Mayflower, and Faulkner County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Conway — Arkansas\'s City of Colleges and one of the fastest-growing communities outside Northwest Arkansas — draws Texas, Missouri, Tennessee, and California households with tech employment, well-regarded schools, low crime, and a community-oriented lifestyle anchored by UCA, Hendrix College, and Central Baptist College. Our independent directory lets you compare FMCSA-licensed interstate movers serving Conway, Greenbrier, Mayflower, and Faulkner County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Conway ranks among the highest-intent central Arkansas relocation destinations for 2026 — a rare combination of college-town culture, suburban family safety, and professional job growth without Northwest Arkansas housing premiums. Whether you are relocating from Dallas, Houston, Memphis, Kansas City, or coastal metros for tech transfers, healthcare hiring, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Conway is among the highest-intent central Arkansas relocation destinations for 2026 — a rare combination of college-town culture, suburban family safety, and professional job growth without Northwest Arkansas housing premiums. Whether you are relocating from Dallas, Houston, Memphis, Kansas City, or coastal metros for tech transfers, healthcare hiring, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Conway, Greenbrier, Mayflower, and surrounding Faulkner County communities along the I-40 corridor between Little Rock and Northwest Arkansas. Interstate shipments into Conway frequently involve college-town lease turnover peaks in late summer, new-build subdivision shuttle requirements, Ozark foothill driveway access on expanding west-side developments, and fewer dedicated Arkansas carrier lanes than Texas or Florida routes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const conwayArContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to South Central corridor linehaul rates into Faulkner County. Conway\'s college-town lease turnover and family school-calendar demand tighten late-summer availability. New-build subdivision shuttle trucks and long carries on foothill driveways can add $200–$1,000 at destination. Ranges reflect Texas, Missouri, Tennessee, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to South Central corridor linehaul rates into Faulkner County. Conway\'s college-town lease turnover and family school-calendar demand tighten late-summer availability. New-build subdivision shuttle trucks and long carries on foothill driveways can add $200–$1,000 at destination. Ranges reflect Texas, Missouri, Tennessee, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Conway as families align closings with the school year and college students rotate leases. Book 8–12 weeks ahead for summer moves. Late August through early September is especially tight as UCA, Hendrix, and Central Baptist calendars overlap — shoulder-season scheduling in October–April can improve carrier availability.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Missouri, Tennessee, and California consistently rank among the largest origin states for Conway relocations, driven by tech and healthcare job growth, top-rated Conway Public Schools, low crime relative to national averages, and housing affordability compared to Dallas, Nashville, and coastal metros.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Missouri, Tennessee, and California are consistently among the largest origin states for Conway relocations, driven by tech and healthcare job growth, well-regarded Conway Public Schools, low crime relative to national averages, and housing affordability compared to Dallas, Nashville, and coastal metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,8 +99,8 @@ export const conwayArContent: CityHubContent = {
     {
       heading: 'Why families are moving to Conway in 2026',
       paragraphs: [
-        'Conway has earned its City of Colleges nickname for good reason — the University of Central Arkansas, Hendrix College, and Central Baptist College anchor a stable employment base while feeding a walkable downtown, arts programming, and a restaurant scene that punches above its population. Beyond academia, Conway ranks among the fastest-growing communities in Arkansas outside the Northwest Arkansas corporate corridor, with tech employers, healthcare systems, and professional services firms drawing households who want central Arkansas access without Little Rock or Bentonville price curves.',
-        'Safety and schools drive much of the inbound narrative. Conway Public Schools consistently rank among the best in the state, crime rates remain well below national averages for a city of its size, and neighborhoods from Conway Commons and Round Mountain to west-side subdivisions near Lake Conway attract families relocating from Texas, Missouri, and Tennessee who want room to grow in a community-oriented environment. Downtown Conway\'s revitalized core — with local retail, brewery culture, and community events — gives the city a cohesive identity that feels more intentional than typical interstate-exit suburbia.',
+        'Conway has earned its City of Colleges nickname for good reason — the University of Central Arkansas, Hendrix College, and Central Baptist College anchor a stable employment base while feeding a walkable downtown, arts programming, and a restaurant scene that punches above its population. Beyond academia, Conway is among the fastest-growing communities in Arkansas outside the Northwest Arkansas corporate corridor, with tech employers, healthcare systems, and professional services firms drawing households who want central Arkansas access without Little Rock or Bentonville price curves.',
+        'Safety and schools drive much of the inbound narrative. Conway Public Schools are consistently among the stronger options in the state, crime rates remain well below national averages for a city of its size, and neighborhoods from Conway Commons and Round Mountain to west-side subdivisions near Lake Conway attract families relocating from Texas, Missouri, and Tennessee who want room to grow in a community-oriented environment. Downtown Conway\'s revitalized core — with local retail, brewery culture, and community events — gives the city a cohesive identity that feels more intentional than typical interstate-exit suburbia.',
         'Tech job growth has added a professional layer to Conway\'s college-town foundation. Employers in software, data services, and healthcare IT recruit nationally, and remote workers from California and Colorado increasingly target Conway for lower effective housing costs while maintaining I-40 connectivity to Little Rock employers and weekend access to Northwest Arkansas trails and Crystal Bridges culture. Compared to Bentonville\'s corporate premium or Little Rock\'s capital-city density, Conway delivers a balanced middle ground: strong schools, low crime, and genuine community engagement without NWA bidding wars. Factor peak-season premiums, college lease turnover windows, and whether your carrier runs direct central Arkansas lanes or consolidates through a regional warehouse.',
       ],
     },
@@ -117,7 +117,7 @@ export const conwayArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Conway area',
       paragraphs: [
         'Conway sits in Faulkner County — the primary jurisdiction for Conway, Greenbrier, Mayflower, Vilonia, and Enola-area deliveries. Many Conway commuters work in Little Rock along I-40, Northwest Arkansas along US-65, or at regional healthcare and tech campuses within Faulkner County itself, making dual-location planning common for households storing goods between closings.',
-        'Our Faulkner County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Missouri, Tennessee, and California into central Arkansas on I-40 and I-30. Compare Conway against Little Rock for state-capital riverfront employment, Springdale for affordable Northwest Arkansas entry, and Rogers for #1-ranked NWA family living — each linked from /moving-to/arkansas. Confirm Greenbrier and Mayflower addresses explicitly when quoting, and disclose driveway grade or gate access on acreage properties.',
+        'Our Faulkner County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Missouri, Tennessee, and California into central Arkansas on I-40 and I-30. Compare Conway against Little Rock for state-capital riverfront employment, Springdale for affordable Northwest Arkansas entry, and Rogers for widely known NWA family living — each linked from /moving-to/arkansas. Confirm Greenbrier and Mayflower addresses explicitly when quoting, and disclose driveway grade or gate access on acreage properties.',
       ],
     },
   ],
@@ -153,7 +153,7 @@ export const conwayArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -175,7 +175,7 @@ export const conwayArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,400 comparing four FMCSA-verified carriers on the same inventory. The west Conway shuttle truck requirement for our new subdivision was quoted upfront instead of surprising us on delivery day.',
+        'We saved $1,400 comparing four FMCSA-licensed carriers on the same inventory. The west Conway shuttle truck requirement for our new subdivision was quoted upfront instead of surprising us on delivery day.',
       name: 'Ashley & Marcus W.',
       detail: 'Relocated from Dallas to Conway · July 2026',
     },
@@ -199,7 +199,7 @@ export const conwayArContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and backyard play structures common in Conway family homes. Adjust expectations upward for subdivision shuttle trucks, college-area elevator reservations, or Ozark foothill long carries on custom-home driveways.',
     },
     {
-      question: 'What is the best time of year to move to Conway?',
+      question: 'When should I plan a move to Conway?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows outside the college lease turnover crunch. May through September is peak season with 15–25% higher pricing and tighter crew availability as families align with the school calendar. Late August through early September is especially competitive near UCA and Hendrix — book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },
@@ -211,7 +211,7 @@ export const conwayArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Conway?',
       answer:
-        'From Texas, Missouri, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Missouri, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

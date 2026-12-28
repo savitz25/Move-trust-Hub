@@ -7,12 +7,12 @@ export const denverCoContent: CityHubContent = {
     title:
       'Moving to Denver, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Denver? Compare FMCSA-verified movers serving Denver, Jefferson, and Arapahoe counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Denver? Compare FMCSA-licensed movers serving Denver, Jefferson, and Arapahoe counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to denver co',
       'denver movers',
       'cost to move to denver colorado',
-      'best moving companies denver',
+      'moving companies denver',
       'relocating to denver county',
       'denver interstate moving cost 2026',
       'rino capitol hill movers',
@@ -80,15 +80,15 @@ export const denverCoContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) tightens carrier availability on I-25 and I-70 corridors as California and Texas corporate transfer clusters converge on Denver metro closings. LoDo elevator fees, RiNo loading-dock reservations, Capitol Hill shuttle trucks, and Jefferson County foothill long carries can add $400–$2,200 at destination. Ranges reflect 2026–2027 quote patterns from California, New York, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 80202 deliveries.',
+    'Peak season (May–September) tightens carrier availability on I-25 and I-70 corridors as California and Texas corporate transfer clusters converge on Denver metro closings. LoDo elevator fees, RiNo loading-dock reservations, Capitol Hill shuttle trucks, and Jefferson County foothill long carries can add $400–$2,200 at destination. Ranges reflect 2026–2027 quote patterns from California, New York, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 80202 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with corporate relocation season, university housing turnover, and family moves before Denver Public Schools enrollment. Spring and fall offer more flexible carrier windows on Front Range routes. Winter I-70 pass delays can extend transit spreads — confirm contingency language if your delivery falls November through March.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, New York, Texas, and Florida consistently rank among the largest origin states for Denver relocations, driven by tech and finance employment, outdoor lifestyle appeal, remote-work flexibility, and households seeking four-season mountain access without coastal housing premiums.',
+      title: 'Prominent Inbound States',
+      body: 'California, New York, Texas, and Florida are consistently among the largest origin states for Denver relocations, driven by tech and finance employment, outdoor lifestyle appeal, remote-work flexibility, and households seeking four-season mountain access without coastal housing premiums.',
     },
     {
       title: 'Local vs. Interstate',
@@ -115,7 +115,7 @@ export const denverCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Denver metro',
       paragraphs: [
-        'Denver County covers the city proper — RiNo, Capitol Hill, Highlands, LoDo, Cherry Creek, and the full urban footprint within ZIP 80202 and surrounding city ZIP codes. Jefferson County to the west serves Golden, Lakewood, Wheat Ridge, and foothill communities where California transplants often land for mountain proximity. Arapahoe County to the southeast covers Aurora, Greenwood Village, Centennial, and Denver Tech Center spillover for corporate transferees prioritizing top-rated schools and newer suburban inventory.',
+        'Denver County covers the city proper — RiNo, Capitol Hill, Highlands, LoDo, Cherry Creek, and the full urban footprint within ZIP 80202 and surrounding city ZIP codes. Jefferson County to the west serves Golden, Lakewood, Wheat Ridge, and foothill communities where California transplants often land for mountain proximity. Arapahoe County to the southeast covers Aurora, Greenwood Village, Centennial, and Denver Tech Center spillover for corporate transferees prioritizing well-regarded schools and newer suburban inventory.',
         'Our county directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols, historic-district shuttle logistics, and foothill driveway deliveries. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, New York, Texas, and Florida into the Front Range.',
         'Pair a reputable interstate linehaul carrier with a Denver-area local crew for final-mile shuttle service when your RiNo alley, Capitol Hill block, or Jefferson County cul-de-sac requires it. Cross-link to our Boulder, Colorado Springs, and Castle Rock guides if you are still deciding between urban Denver energy and suburban or mountain-adjacent alternatives along I-25.',
       ],
@@ -125,7 +125,7 @@ export const denverCoContent: CityHubContent = {
       paragraphs: [
         'RiNo and LoDo form Denver\'s creative and corporate inbound corridor — converted warehouses, brewery districts, and high-rise condos along the South Platte River. Moving here means planning around loading-dock windows, building COI filings, and parking restrictions during Rockies games and convention weekends. Carriers experienced with downtown Denver shuttle logistics save delivery-day disputes.',
         'Capitol Hill, Highlands, and Baker serve walkable urban living with historic bungalows, porch culture, and restaurant density that rivals coastal neighborhoods at lower price points — though narrow blocks may require shuttle trucks despite their central location. Cherry Creek and Hilltop attract established families with strong schools, upscale retail, and straightforward delivery access compared to historic districts.',
-        'Jefferson and Arapahoe County spillover communities extend Denver\'s commute shed west toward the foothills and south toward DTC and Centennial. Whichever Denver neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Colorado statewide hub to compare Denver with Boulder, Fort Collins, Colorado Springs, and Castle Rock before finalizing your destination.',
+        'Jefferson and Arapahoe County spillover communities extend Denver\'s commute shed west toward the foothills and south toward DTC and Centennial. Whichever Denver neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Colorado statewide hub to compare Denver with Boulder, Fort Collins, Colorado Springs, and Castle Rock before finalizing your destination.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const denverCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const denverCoContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, ski equipment, patio furniture, and home-office setups. Adjust expectations upward for LoDo elevator fees, RiNo loading-dock accessorials, Capitol Hill shuttle trucks, and Jefferson County foothill long carries.',
     },
     {
-      question: 'What is the best time of year to move to Denver?',
+      question: 'When should I plan a move to Denver?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into the Denver metro on I-25 routes. Summer aligns with corporate relocation season (May–September) and can tighten delivery windows — book 8–10 weeks ahead during peak transfer periods. Winter deliveries may face I-70 pass delays; confirm contingency language for November through March.',
+        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into the Denver metro on I-25 routes. Summer aligns with corporate relocation season (May–September) and can tighten delivery windows — book 8–10 weeks ahead during peak transfer periods. Winter deliveries may face I-70 pass delays; confirm contingency language for November through March.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

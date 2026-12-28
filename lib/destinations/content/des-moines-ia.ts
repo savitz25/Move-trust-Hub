@@ -7,12 +7,12 @@ export const desMoinesIaContent: CityHubContent = {
     title:
       'Moving to Des Moines, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Des Moines in Polk County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Iowa capital, insurance & finance hub, Principal Riverwalk, Downtown Farmers Market. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Des Moines in Polk County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Iowa capital, insurance & finance hub, Principal Riverwalk, Downtown Farmers Market. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to des moines ia',
       'des moines ia movers',
       'cost to move to des moines iowa',
-      'best moving companies des moines ia',
+      'moving companies des moines ia',
       'relocating to polk county ia',
       'des moines ia interstate moving cost 2026',
       'east village des moines relocation',
@@ -81,15 +81,15 @@ export const desMoinesIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Polk County as Des Moines insurance-sector transfer cycles, capital-city closing clusters, and summer family relocations compress I-80 and I-35 schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many Des Moines inbound moves are regional rather than cross-country. Downtown high-rise COI fees, East Village long carries, and Sherman Hill historic-accessorials can add $400–$2,800 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 50309 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Polk County as Des Moines insurance-sector transfer cycles, capital-city closing clusters, and summer family relocations compress I-80 and I-35 schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many Des Moines inbound moves are regional rather than cross-country. Downtown high-rise COI fees, East Village long carries, and Sherman Hill historic-accessorials can add $400–$2,800 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 50309 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Des Moines insurance-sector transfer clusters, capital-city hiring cycles, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-80 and I-35 corridors. Book 6–10 weeks ahead for Downtown closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Wisconsin, California, and Texas consistently rank among the largest origin states for Des Moines relocations, driven by insurance-and-finance corporate hiring, Principal Riverwalk tower living, capital-city riverwalk culture, and households trading Chicagoland and coastal premiums for Polk County urban inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Wisconsin, California, and Texas are consistently among the largest origin states for Des Moines relocations, driven by insurance-and-finance corporate hiring, Principal Riverwalk tower living, capital-city riverwalk culture, and households trading Chicagoland and coastal premiums for Polk County urban inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const desMoinesIaContent: CityHubContent = {
       heading: 'County-level mover coverage across the Des Moines corridor',
       paragraphs: [
         'Polk County is the primary jurisdiction for Des Moines (ZIP 50309), West Des Moines, Ankeny, and surrounding metro communities. Our Polk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown tower protocols, East Village street-access constraints, and Sherman Hill historic-district carries.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Downtown tower, East Village loft, or Sherman Hill Victorian requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Ankeny guide for nationally ranked school-suburb growth, our Waukee guide for Dallas County trail inventory, our Iowa City guide for university-town culture, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50309.',
-        'Insurance-sector transfer volume, capital-city commuter demand, and Illinois spillover buying shape neighborhood preferences across Des Moines. Finance professionals often target Downtown and the Riverwalk for walkable tower living. Young professionals frequently choose the East Village for loft density and Farmers Market walkability. Families prioritizing neighborhood character gravitate toward Sherman Hill and Beaverdale inventory. Wherever you land in Des Moines, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Downtown tower, East Village loft, or Sherman Hill Victorian requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Ankeny guide for nationally recognized school-suburb growth, our Waukee guide for Dallas County trail inventory, our Iowa City guide for university-town culture, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50309.',
+        'Insurance-sector transfer volume, capital-city commuter demand, and Illinois spillover buying shape neighborhood preferences across Des Moines. Finance professionals often target Downtown and the Riverwalk for walkable tower living. Young professionals frequently choose the East Village for loft density and Farmers Market walkability. Families prioritizing neighborhood character gravitate toward Sherman Hill and Beaverdale inventory. Wherever you land in Des Moines, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const desMoinesIaContent: CityHubContent = {
     },
     {
       title: 'Moving to Ankeny guide',
-      description: 'Prairie Trail growth and nationally ranked school-suburb comparison.',
+      description: 'Prairie Trail growth and nationally recognized school-suburb comparison.',
       href: '/moving-to/iowa/ankeny-ia',
     },
     {
@@ -172,7 +172,7 @@ export const desMoinesIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const desMoinesIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Downtown COI and elevator fees, East Village street-accessorials, and Sherman Hill historic-district carries.',
     },
     {
-      question: 'What is the best time of year to move to Des Moines?',
+      question: 'When should I plan a move to Des Moines?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Polk County on I-80 and I-35 routes. Summer aligns with insurance-sector transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate hiring from Illinois and California origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Polk County on I-80 and I-35 routes. Summer aligns with insurance-sector transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate hiring from Illinois and California origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const desMoinesIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Des Moines?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown or Sherman Hill accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown or Sherman Hill accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Des Moines compare to West Des Moines for moving costs?',

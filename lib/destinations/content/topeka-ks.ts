@@ -7,12 +7,12 @@ export const topekaKsContent: CityHubContent = {
     title:
       'Moving to Topeka, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Topeka in Shawnee County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Stable state capital, government jobs, revitalized downtown and NOTO Arts. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Topeka in Shawnee County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Stable state capital, government jobs, revitalized downtown and NOTO Arts. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to topeka ks',
       'topeka ks movers',
       'cost to move to topeka kansas',
-      'best moving companies topeka ks',
+      'moving companies topeka ks',
       'relocating to shawnee county ks',
       'topeka ks interstate moving cost 2026',
       'kansas state capital relocation movers',
@@ -81,15 +81,15 @@ export const topekaKsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Shawnee County as Topeka builder closing clusters, state agency summer transfer windows, and family relocations compress I-70 and I-470 schedules. Missouri origins benefit from short regional corridor distances — many Topeka inbound moves are Kansas City metro spillover rather than cross-country. NOTO Arts District long carries, Potwin historic-lane accessorials, and capital corridor parking restrictions can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 66603 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Shawnee County as Topeka builder closing clusters, state agency summer transfer windows, and family relocations compress I-70 and I-470 schedules. Missouri origins benefit from short regional corridor distances — many Topeka inbound moves are Kansas City metro spillover rather than cross-country. NOTO Arts District long carries, Potwin historic-lane accessorials, and capital corridor parking restrictions can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 66603 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Topeka builder closing clusters, state agency transfer season, and family relocations before the academic year. January legislative-session starts create a secondary demand spike on capital corridor streets. Book 6–10 weeks ahead for NOTO Arts District closings and summer government transfer windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Missouri, Illinois, Texas, California, and Florida consistently rank among the largest origin states for Topeka relocations, driven by state government employment stability, NOTO Arts District revitalization appeal, Kansas City metro spillover seeking lower carrying costs, and households trading coastal volatility for Shawnee County predictability.',
+      title: 'Prominent Inbound States',
+      body: 'Missouri, Illinois, Texas, California, and Florida are consistently among the largest origin states for Topeka relocations, driven by state government employment stability, NOTO Arts District revitalization appeal, Kansas City metro spillover seeking lower carrying costs, and households trading coastal volatility for Shawnee County predictability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const topekaKsContent: CityHubContent = {
       paragraphs: [
         'Shawnee County is the primary jurisdiction for Topeka (ZIP 66603) and surrounding capital-region communities — distinct from Johnson County\'s city of Shawnee near Kansas City. Our Shawnee County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NOTO Arts District loading-zone protocols, Potwin historic-lane accessorials, and capital corridor government-campus deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Shawnee County. Pair a reputable interstate linehaul carrier with a Shawnee County local crew for final-mile shuttle service when your NOTO loft, Potwin bungalow, or College Hill Topeka cul-de-sac requires it. Households still weighing Kansas destinations should cross-link to our Lawrence guide for KU cultural capital comparison, our Manhattan guide for KSU campus-town living, our Wichita guide for aerospace hub alternatives, our Andover guide for Butler County school options, our Overland Park guide for Johnson County corporate corridors, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66603.',
-        'State agency hiring cycles, Kansas City metro spillover, and NOTO Arts District urban demand shape neighborhood preferences across Topeka. Government professionals often target the capital corridor for campus proximity and predictable commutes. Young professionals and creatives frequently choose NOTO and Potwin for walkable arts programming. Missouri spillover families gravitate toward College Hill Topeka for school districts and established neighborhood character. Wherever you land in Topeka, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'State agency hiring cycles, Kansas City metro spillover, and NOTO Arts District urban demand shape neighborhood preferences across Topeka. Government professionals often target the capital corridor for campus proximity and predictable commutes. Young professionals and creatives frequently choose NOTO and Potwin for walkable arts programming. Missouri spillover families gravitate toward College Hill Topeka for school districts and established neighborhood character. Wherever you land in Topeka, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const topekaKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const topekaKsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and studio storage. Adjust expectations upward for NOTO Arts District accessorials, Potwin historic-lane long carries, and capital corridor parking restrictions.',
     },
     {
-      question: 'What is the best time of year to move to Topeka?',
+      question: 'When should I plan a move to Topeka?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Shawnee County on I-70 routes. Summer aligns with builder closing season and state agency transfer windows (May–September) — book 6–10 weeks ahead during peak windows. January legislative-session starts create secondary demand on capital corridor streets; winter otherwise offers flexible scheduling.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Shawnee County on I-70 routes. Summer aligns with builder closing season and state agency transfer windows (May–September) — book 6–10 weeks ahead during peak windows. January legislative-session starts create secondary demand on capital corridor streets; winter otherwise offers flexible scheduling.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const topekaKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Topeka?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, NOTO or College Hill Topeka accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, NOTO or College Hill Topeka accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Topeka compare to Overland Park for moving costs?',

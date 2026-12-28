@@ -7,12 +7,12 @@ export const missoulaMtContent: CityHubContent = {
     title:
       'Moving to Missoula, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Missoula in Missoula County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural & creative capital, Clark Fork River trails, University of Montana campus energy, Rattlesnake and Hip Strip neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Missoula in Missoula County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural & creative capital, Clark Fork River trails, University of Montana campus energy, Rattlesnake and Hip Strip neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to missoula mt',
       'missoula montana movers',
       'cost to move to missoula montana',
-      'best moving companies missoula mt',
+      'moving companies missoula mt',
       'relocating to missoula county mt',
       'missoula mt interstate moving cost 2026',
       'clark fork river missoula relocation',
@@ -81,15 +81,15 @@ export const missoulaMtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Missoula County as UM semester peaks, Clark Fork corridor family relocations, and Pacific Northwest spillover closings compress I-90 schedules. Washington and Idaho origins benefit from moderate Mountain West corridor distances — many Missoula inbound moves are regional rather than cross-country. Rattlesnake canyon shuttle truck staging, South Hills hillside long carries, and University District walk-up stairwell fees can add $350–$2,800 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 59801 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Missoula County as UM semester peaks, Clark Fork corridor family relocations, and Pacific Northwest spillover closings compress I-90 schedules. Washington and Idaho origins benefit from moderate Mountain West corridor distances — many Missoula inbound moves are regional rather than cross-country. Rattlesnake canyon shuttle truck staging, South Hills hillside long carries, and University District walk-up stairwell fees can add $350–$2,800 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 59801 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with University of Montana academic calendar move-in windows, Missoula County school-district closing clusters, and Pacific Northwest spillover family relocations. August semester peaks and downtown festival-season weekends compress carrier availability on Higgins Avenue and I-90 corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Rattlesnake closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Missoula relocations, driven by Clark Fork cultural capital, University of Montana employment density, brewery-and-festival downtown energy, and households trading Seattle, Portland, Boise, and coastal premiums for Missoula County\'s creative mountain-town inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Missoula relocations, driven by Clark Fork cultural capital, University of Montana employment density, brewery-and-festival downtown energy, and households trading Seattle, Portland, Boise, and coastal premiums for Missoula County\'s creative mountain-town inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const missoulaMtContent: CityHubContent = {
       paragraphs: [
         'Missoula County is the primary jurisdiction for Missoula (ZIP 59801), Rattlesnake, South Hills, University District, Hip Strip adjacency, and surrounding Clark Fork corridor communities. Our Missoula County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Rattlesnake canyon shuttle deliveries, University District walk-up protocols, and South Hills hillside accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, Idaho, California, and Colorado into the Missoula Clark Fork corridor. Pair a reputable interstate linehaul carrier with a Missoula County local crew for final-mile shuttle service when your Rattlesnake canyon home, University District walk-up, or South Hills cul-de-sac requires it. Households still weighing Montana destinations should cross-link to our Bozeman guide for Gallatin tech-and-outdoor comparison, our Billings guide for eastern Montana economic powerhouse inventory, our Hamilton guide for Bitterroot ranch-country sanctuary, our Kalispell guide for Glacier gateway living, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59801.',
-        'UM employment density, healthcare hiring, and Pacific Northwest affordable-housing spillover shape neighborhood preferences across Missoula. University professionals often target University District and Hip Strip adjacency for walk-to-campus proximity and downtown festival culture. Families prioritizing trail access gravitate toward Rattlesnake while preserving Missoula County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose South Hills corridor ranches for suburban inventory at lower carrying costs than coastal metros. Wherever you land in Missoula, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'UM employment density, healthcare hiring, and Pacific Northwest affordable-housing spillover shape neighborhood preferences across Missoula. University professionals often target University District and Hip Strip adjacency for walk-to-campus proximity and downtown festival culture. Families prioritizing trail access gravitate toward Rattlesnake while preserving Missoula County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose South Hills corridor ranches for suburban inventory at lower carrying costs than coastal metros. Wherever you land in Missoula, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const missoulaMtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const missoulaMtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, outdoor recreation gear, and patio furniture. Adjust expectations upward for Rattlesnake canyon shuttle truck staging, University District stairwell carries, and South Hills hillside long carries.',
     },
     {
-      question: 'What is the best time of year to move to Missoula?',
+      question: 'When should I plan a move to Missoula?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Missoula County on I-90 routes. Summer aligns with UM semester move-in windows and county school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. August semester peaks and downtown festival weekends compress carrier schedules from Washington and Idaho origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Missoula County on I-90 routes. Summer aligns with UM semester move-in windows and county school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. August semester peaks and downtown festival weekends compress carrier schedules from Washington and Idaho origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const missoulaMtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Missoula?',
       answer:
-        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Rattlesnake or South Hills accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Rattlesnake or South Hills accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Missoula compare to Bozeman for moving costs?',

@@ -7,12 +7,12 @@ export const wayzataMnContent: CityHubContent = {
     title:
       'Moving to Wayzata, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wayzata in Hennepin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Minnetonka luxury, yacht clubs, upscale boutiques, Lafayette Bay waterfront. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wayzata in Hennepin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Minnetonka luxury, yacht clubs, upscale boutiques, Lafayette Bay waterfront. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wayzata mn',
       'wayzata mn movers',
       'cost to move to wayzata minnesota',
-      'best moving companies wayzata mn',
+      'moving companies wayzata mn',
       'relocating to hennepin county mn',
       'wayzata mn interstate moving cost 2026',
       'lake minnetonka wayzata relocation',
@@ -81,15 +81,15 @@ export const wayzataMnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hennepin County as Wayzata lake-season closing clusters, yacht-club adjacency move-in windows, and summer shoreline inbound volume compress I-35, I-94, and I-494 schedules. Lafayette Bay estate shuttle staging, seasonal driveway coordination, downtown parking permits, and fine-art or wine-cellar handling can add $600–$4,500 at destination — higher than standard west-metro suburbs. Ranges reflect Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 55391 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hennepin County as Wayzata lake-season closing clusters, yacht-club adjacency move-in windows, and summer shoreline inbound volume compress I-35, I-94, and I-494 schedules. Lafayette Bay estate shuttle staging, seasonal driveway coordination, downtown parking permits, and fine-art or wine-cellar handling can add $600–$4,500 at destination — higher than standard west-metro suburbs. Ranges reflect Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 55391 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Lake Minnetonka boating season, yacht-club adjacency move-in dates, Lafayette Bay waterfront closing clusters, and downtown boutique lease turnover. Spring and fall offer more flexible carrier windows on I-35 and I-494 corridors. Book 10–12 weeks ahead for June lake-season closings and August school-start dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida consistently rank among the largest origin states for Wayzata relocations, driven by Lake Minnetonka luxury inventory, Lafayette Bay waterfront prestige, yacht-club lifestyle density, and households trading coastal and Chicagoland lake premiums for Minnesota\'s definitive upscale lake-country market.',
+      title: 'Prominent Inbound States',
+      body: 'Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida are consistently among the largest origin states for Wayzata relocations, driven by Lake Minnetonka luxury inventory, Lafayette Bay waterfront prestige, yacht-club lifestyle density, and households trading coastal and Chicagoland lake premiums for Minnesota\'s definitive upscale lake-country market.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const wayzataMnContent: CityHubContent = {
       paragraphs: [
         'Hennepin County is the primary jurisdiction for Wayzata (ZIP 55391), Plymouth, Eden Prairie, Maple Grove, Edina, and surrounding Twin Cities west-metro lake communities. Our Hennepin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lafayette Bay estate shuttle staging, downtown Wayzata parking-permit deliveries, and Lake Minnetonka shoreline seasonal access coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Hennepin County. Pair a reputable interstate linehaul carrier with a Hennepin County local crew for final-mile shuttle service when your Lafayette Bay estate, downtown townhome, or shoreline colonial requires it. Households still weighing Minnesota destinations should cross-link to our Plymouth guide for Medicine Lake balanced-suburb comparison, our Eden Prairie guide for Purgatory Creek corporate-suburb comparison, our Maple Grove guide for Arbor Lakes family-corridor comparison, our Edina guide for Galleria inner-ring prestige, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55391.',
-        'Executive inbound volume, Lake Minnetonka luxury inventory, and New York-California spillover shape neighborhood preferences across Wayzata. Finance and technology executives often target Lafayette Bay for waterfront prestige and Wayzata School District catchments. Boutique-walkable buyers gravitate toward downtown Wayzata townhomes while preserving lake-country adjacency. Illinois and New York spillover households frequently choose shoreline colonials for lower carrying costs than comparable North Shore or Westchester inventory. California and Texas transferees gravitate toward Lafayette Bay estates for lake-luxury lifestyle with Minneapolis corporate commute convenience. Wherever you land in Wayzata, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Executive inbound volume, Lake Minnetonka luxury inventory, and New York-California spillover shape neighborhood preferences across Wayzata. Finance and technology executives often target Lafayette Bay for waterfront prestige and Wayzata School District catchments. Boutique-walkable buyers gravitate toward downtown Wayzata townhomes while preserving lake-country adjacency. Illinois and New York spillover households frequently choose shoreline colonials for lower carrying costs than comparable North Shore or Westchester inventory. California and Texas transferees gravitate toward Lafayette Bay estates for lake-luxury lifestyle with Minneapolis corporate commute convenience. Wherever you land in Wayzata, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const wayzataMnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const wayzataMnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include wine collections, fine art, dock-adjacent furniture, and patio equipment. Adjust expectations upward for Lafayette Bay seasonal shuttle staging, downtown parking permits, and Lake Minnetonka shoreline long carries.',
     },
     {
-      question: 'What is the best time of year to move to Wayzata?',
+      question: 'When should I plan a move to Wayzata?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hennepin County on I-35 and I-494 routes, with fewer seasonal driveway restrictions on Lafayette Bay estates. Summer aligns with lake-season closing clusters and school-district move-in windows (May–September) — book 10–12 weeks ahead during peak windows. Winter generally offers flexible scheduling but may require snow-access planning on shoreline hills.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hennepin County on I-35 and I-494 routes, with fewer seasonal driveway restrictions on Lafayette Bay estates. Summer aligns with lake-season closing clusters and school-district move-in windows (May–September) — book 10–12 weeks ahead during peak windows. Winter generally offers flexible scheduling but may require snow-access planning on shoreline hills.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const wayzataMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Wayzata?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $13,200 for full-service interstate transport in 2026 — modestly higher than standard west-metro suburbs due to Lafayette Bay and shoreline accessorials. Final price depends on exact volume, packing services, estate logistics, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $13,200 for full-service interstate transport in 2026 — modestly higher than standard west-metro suburbs due to Lafayette Bay and shoreline accessorials. Final price depends on exact volume, packing services, estate logistics, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Wayzata compare to Plymouth for moving costs?',

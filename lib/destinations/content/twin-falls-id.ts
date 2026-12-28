@@ -7,12 +7,12 @@ export const twinFallsIdContent: CityHubContent = {
     title:
       'Moving to Twin Falls, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Twin Falls or the greater Magic Valley corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Twin Falls or the greater Magic Valley corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to twin falls id',
       'twin falls movers',
       'cost to move to twin falls',
-      'best moving companies twin falls',
+      'moving companies twin falls',
       'relocating to magic valley idaho',
       'twin falls county movers',
       'twin falls interstate moving cost 2026',
@@ -27,8 +27,8 @@ export const twinFallsIdContent: CityHubContent = {
   heroSubheadline:
     'Twin Falls continues to attract families and professionals drawn by affordable Snake River Canyon living, Shoshone Falls access, food-production and manufacturing job growth, and outdoor recreation across southern Idaho\'s Magic Valley. Our independent directory lets you compare FMCSA-licensed interstate movers serving Twin Falls, Jerome, and Cassia counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Twin Falls and the surrounding Magic Valley corridor rank among the most value-driven inbound markets in Idaho for 2026. Whether you are relocating from California, Washington, Oregon, or Utah for a food-production role, remote work, or affordable family living, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Twin Falls and the surrounding Magic Valley corridor are among the most value-driven inbound markets in Idaho for 2026. Whether you are relocating from California, Washington, Oregon, or Utah for a food-production role, remote work, or affordable family living, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Twin Falls, Jerome, Burley, and agricultural-residential communities across Twin Falls, Jerome, and Cassia counties. Interstate shipments into southern Idaho often involve I-84 corridor scheduling, canyon-edge accessorials near the Snake River, and summer agricultural logistics — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const twinFallsIdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to I-84 corridor linehaul rates as agricultural and family relocations overlap. Canyon-edge properties near the Snake River may require specialty handling. Ranges reflect California, Washington, Oregon, and Utah origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 10–20% to I-84 corridor linehaul rates as agricultural and family relocations overlap. Canyon-edge properties near the Snake River may require specialty handling. Ranges reflect California, Washington, Oregon, and Utah origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to the Magic Valley as harvest-season logistics and family relocations compete for carrier capacity. Book 6–10 weeks ahead for summer closings. Utah-origin short-haul moves can book on shorter notice.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Washington, Oregon, and Utah consistently rank among the largest origin states for Twin Falls relocations, driven by food-production hiring, manufacturing growth, remote workers, and buyers seeking affordable southern Idaho living with canyon outdoor access.',
+      title: 'Prominent Inbound States',
+      body: 'California, Washington, Oregon, and Utah are consistently among the largest origin states for Twin Falls relocations, driven by food-production hiring, manufacturing growth, remote workers, and buyers seeking affordable southern Idaho living with canyon outdoor access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -137,7 +137,7 @@ export const twinFallsIdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -169,7 +169,7 @@ export const twinFallsIdContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,100 comparing four FMCSA-verified carriers on identical inventory. The canyon long-carry was quoted upfront — no delivery-day surprises at our rim property.',
+        'We saved $2,100 comparing four FMCSA-licensed carriers on identical inventory. The canyon long-carry was quoted upfront — no delivery-day surprises at our rim property.',
       name: 'Jason & Amanda B.',
       detail: 'Relocated from California to Twin Falls · August 2026',
     },
@@ -193,9 +193,9 @@ export const twinFallsIdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include boxes, outdoor furniture, garage contents, and agricultural equipment. Adjust expectations upward for canyon-rim long carries, rural driveway accessorials, and summer heat scheduling on I-84.',
     },
     {
-      question: 'What is the best time of year to move to Twin Falls?',
+      question: 'When should I plan a move to Twin Falls?',
       answer:
-        'March–May and September–November offer the best carrier availability and moderate valley temperatures. May–September is peak agricultural and family relocation season with 10–20% higher pricing. Summer afternoon heat may push carriers toward morning delivery windows — confirm scheduling preferences before booking.',
+        'March–May and September–November offer greater carrier availability and moderate valley temperatures. May–September is peak agricultural and family relocation season with 10–20% higher pricing. Summer afternoon heat may push carriers toward morning delivery windows — confirm scheduling preferences before booking.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -205,7 +205,7 @@ export const twinFallsIdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Twin Falls?',
       answer:
-        'From California, Washington, Oregon, and Utah origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canyon accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Oregon, and Utah origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canyon accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Idaho?',

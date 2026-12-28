@@ -7,12 +7,12 @@ export const lewistonAuburnMeContent: CityHubContent = {
     title:
       'Moving to Lewiston / Auburn, ME (2026) — Twin Cities Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lewiston or Auburn in Androscoggin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Twin Cities industrial value, Bates College, Androscoggin River, mill district, Lake Auburn trails. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lewiston or Auburn in Androscoggin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Twin Cities industrial value, Bates College, Androscoggin River, mill district, Lake Auburn trails. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lewiston auburn me',
       'lewiston auburn maine movers',
       'cost to move to lewiston auburn maine',
-      'best moving companies lewiston auburn me',
+      'moving companies lewiston auburn me',
       'relocating to androscoggin county me',
       'lewiston auburn me interstate moving cost 2026',
       'twin cities maine relocation',
@@ -81,15 +81,15 @@ export const lewistonAuburnMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Androscoggin County as Massachusetts and New York spillover closings, Bates semester transitions, summer family relocations, and manufacturing hiring compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Northeast corridor distances; California, Texas, and Florida relocations involve longer transit windows. Lewiston mill district loft accessorials, Lisbon Street walk-up carries, Tree Streets shuttle staging, Auburn Lake Auburn trail-adjacent long carries, and New Auburn driveway accessorials can add $350–$2,800 at destination. Ranges reflect Massachusetts, New Hampshire, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04240 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Androscoggin County as Massachusetts and New York spillover closings, Bates semester transitions, summer family relocations, and manufacturing hiring compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Northeast corridor distances; California, Texas, and Florida relocations involve longer transit windows. Lewiston mill district loft accessorials, Lisbon Street walk-up carries, Tree Streets shuttle staging, Auburn Lake Auburn trail-adjacent long carries, and New Auburn driveway accessorials can add $350–$2,800 at destination. Ranges reflect Massachusetts, New Hampshire, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04240 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Bates faculty transitions, Massachusetts and New York spillover closings, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for New Auburn closings, mill district loft deliveries, and August university move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New Hampshire, New York, California, Texas, and Florida consistently rank among the largest origin states for Lewiston / Auburn relocations, driven by Bates College employment, twin-city manufacturing corridors, affordable housing value, Androscoggin River recreation access, and households trading Boston and Albany premiums for Twin Cities industrial living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New Hampshire, New York, California, Texas, and Florida are consistently among the largest origin states for Lewiston / Auburn relocations, driven by Bates College employment, twin-city manufacturing corridors, affordable housing value, Androscoggin River recreation access, and households trading Boston and Albany premiums for Twin Cities industrial living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lewistonAuburnMeContent: CityHubContent = {
       paragraphs: [
         'Androscoggin County is the primary jurisdiction for Lewiston (ZIP 04240), Auburn, and surrounding inland Maine communities. Our Androscoggin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lisbon Street walk-up deliveries, mill district loft accessorial protocols, Lake Auburn trail-adjacent staging, and New Auburn suburban driveway access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Lewiston-Auburn corridor. Pair a reputable interstate linehaul carrier with an Androscoggin County local crew for final-mile shuttle service when your walk-up, loft conversion, narrow historic street, or trail-adjacent driveway requires it. Households still weighing Maine corridors should cross-link to our Augusta guide for affordable capital comparison, our Portland guide for coastal-cultural corridors, our Bangor guide for central Maine value, our Brunswick guide for Bowdoin college-town living, our Lewiston guide for Bates-focused downtown detail, our Auburn guide for Lake Auburn trail corridors, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our California statewide hub, our Texas statewide hub, our Florida statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04240.',
-        'Bates hiring, manufacturing leadership demand, healthcare employment, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across the Twin Cities. University faculty often target Tree Streets and Bates corridors for campus proximity. Creative professionals frequently choose mill district loft conversions and downtown Lewiston corridors. Manufacturing households gravitate toward New Auburn and Auburn riverfront inventory for employment proximity. Outdoor recreation buyers select Lake Auburn trail-adjacent homes. Remote workers from California, Texas, and Florida increasingly split between Lewiston\'s historic urban character and Auburn\'s suburban-and-trail lifestyle. Wherever you land in Lewiston or Auburn, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Bates hiring, manufacturing leadership demand, healthcare employment, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across the Twin Cities. University faculty often target Tree Streets and Bates corridors for campus proximity. Creative professionals frequently choose mill district loft conversions and downtown Lewiston corridors. Manufacturing households gravitate toward New Auburn and Auburn riverfront inventory for employment proximity. Outdoor recreation buyers select Lake Auburn trail-adjacent homes. Remote workers from California, Texas, and Florida increasingly split between Lewiston\'s historic urban character and Auburn\'s suburban-and-trail lifestyle. Wherever you land in Lewiston or Auburn, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -202,7 +202,7 @@ export const lewistonAuburnMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -243,9 +243,9 @@ export const lewistonAuburnMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, outdoor recreation gear, patio furniture, and home-office setups. Adjust expectations upward for Lisbon Street walk-up stairwell carries, mill district loft accessorials, Lake Auburn trail-adjacent long carries, and New Auburn driveway accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Lewiston / Auburn?',
+      question: 'When should I plan a move to Lewiston / Auburn?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Androscoggin County on I-95 routes. Summer aligns with Bates faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but plan for weather-related scheduling flexibility on inland Maine corridors.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Androscoggin County on I-95 routes. Summer aligns with Bates faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but plan for weather-related scheduling flexibility on inland Maine corridors.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -255,7 +255,7 @@ export const lewistonAuburnMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lewiston / Auburn?',
       answer:
-        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or loft accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or loft accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lewiston / Auburn compare to Portland for moving costs?',

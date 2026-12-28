@@ -7,12 +7,12 @@ export const shepherdstownWvContent: CityHubContent = {
     title:
       'Moving to Shepherdstown, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Shepherdstown in Jefferson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic walkable college town, vibrant culture. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Shepherdstown in Jefferson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic walkable college town, vibrant culture. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to shepherdstown wv',
       'shepherdstown wv movers',
       'cost to move to shepherdstown west virginia',
-      'best moving companies shepherdstown wv',
+      'moving companies shepherdstown wv',
       'relocating to jefferson county wv',
       'shepherdstown wv interstate moving cost 2026',
       'jefferson county wv movers',
@@ -81,15 +81,15 @@ export const shepherdstownWvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Jefferson County as DC-metro spillover closings and Shepherd University semester turnover compress Eastern Panhandle schedules. Maryland and Virginia origins benefit from shorter corridor distances. Shepherdstown\'s historic downtown properties and narrow-street access can add shuttle staging and long-carry fees at destination. Ranges reflect Maryland, Virginia, Pennsylvania, New York, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 25443 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Jefferson County as DC-metro spillover closings and Shepherd University semester turnover compress Eastern Panhandle schedules. Maryland and Virginia origins benefit from shorter corridor distances. Shepherdstown\'s historic downtown properties and narrow-street access can add shuttle staging and long-carry fees at destination. Ranges reflect Maryland, Virginia, Pennsylvania, New York, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 25443 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with Shepherd University semester changeover, DC-metro spillover home closings, and family relocations before the school year. Spring and fall offer more flexible carrier windows on US-340 routes. Book 6–10 weeks ahead for historic downtown move-ins and faculty housing transitions.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Maryland, Virginia, Pennsylvania, and New York consistently rank among the largest origin states for Shepherdstown relocations, driven by historic-town lifestyle appeal, Shepherd University faculty hiring, DC commuter affordability, and Ascend WV remote-worker incentives from California and Texas.',
+      title: 'Prominent Inbound States',
+      body: 'Maryland, Virginia, Pennsylvania, and New York are consistently among the largest origin states for Shepherdstown relocations, driven by historic-town lifestyle appeal, Shepherd University faculty hiring, DC commuter affordability, and Ascend WV remote-worker incentives from California and Texas.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const shepherdstownWvContent: CityHubContent = {
       paragraphs: [
         'Jefferson County is the primary jurisdiction for Shepherdstown (ZIP 25443), with Charles Town, Ranson, and Harpers Ferry forming the broader Eastern Panhandle corridor. Our Jefferson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown deliveries, university-area housing, and Shenandoah Valley shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Maryland, Virginia, Pennsylvania, and New York into the Eastern Panhandle corridor. Pair a reputable interstate linehaul carrier with a Jefferson County local crew for final-mile shuttle service when your historic downtown property, university-adjacent home, or rural acreage requires it. Households still weighing Panhandle corridors should cross-link to our Martinsburg guide for Berkeley County suburban comparison, our Charles Town & Ranson guide for new-construction alternatives, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25443.',
-        'Shepherd University\'s academic calendar, Shepherdstown\'s festival-and-arts economy, and the town\'s Potomac River recreation corridor shape neighborhood demand across Jefferson County. Faculty and staff often target walkable downtown and campus-adjacent properties. Remote workers cluster in historic homes with fiber-ready infrastructure. Lifestyle buyers gravitate toward river-adjacent and vineyard-estate properties with downtown walkability. Wherever you land near Shepherdstown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Shepherd University\'s academic calendar, Shepherdstown\'s festival-and-arts economy, and the town\'s Potomac River recreation corridor shape neighborhood demand across Jefferson County. Faculty and staff often target walkable downtown and campus-adjacent properties. Remote workers cluster in historic homes with fiber-ready infrastructure. Lifestyle buyers gravitate toward river-adjacent and vineyard-estate properties with downtown walkability. Wherever you land near Shepherdstown, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -162,7 +162,7 @@ export const shepherdstownWvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const shepherdstownWvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, book collections, patio furniture, and home-office equipment. Adjust expectations upward for historic downtown shuttle trucks, narrow German Street accessorials, and rural Shenandoah Valley long-driveway carries.',
     },
     {
-      question: 'What is the best time of year to move to Shepherdstown?',
+      question: 'When should I plan a move to Shepherdstown?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Jefferson County. Summer aligns with Shepherd University semester changeover (August), DC-metro spillover closings, and family relocations (May–August) — book 6–10 weeks ahead during peak windows. Avoid major festival weekends if downtown street access will be restricted.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Jefferson County. Summer aligns with Shepherd University semester changeover (August), DC-metro spillover closings, and family relocations (May–August) — book 6–10 weeks ahead during peak windows. Avoid major festival weekends if downtown street access will be restricted.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -215,7 +215,7 @@ export const shepherdstownWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Shepherdstown?',
       answer:
-        'From Maryland, Virginia, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $11,300 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic downtown or rural accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Maryland, Virginia, Pennsylvania, New York, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $11,300 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic downtown or rural accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Shepherdstown compare to Charles Town for moving costs?',

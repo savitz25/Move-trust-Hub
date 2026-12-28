@@ -7,12 +7,12 @@ export const northMyrtleBeachScContent: CityHubContent = {
     title:
       'Moving to North Myrtle Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to North Myrtle Beach? Compare FMCSA-verified movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Cherry Grove, Barefoot Resort, and Main Street neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to North Myrtle Beach? Compare FMCSA-licensed movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Cherry Grove, Barefoot Resort, and Main Street neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to north myrtle beach sc',
       'north myrtle beach movers',
       'cost to move to north myrtle beach',
-      'best moving companies north myrtle beach',
+      'moving companies north myrtle beach',
       'relocating to cherry grove sc',
       'north myrtle beach interstate moving cost 2026',
       'horry county movers',
@@ -79,15 +79,15 @@ export const northMyrtleBeachScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Horry County. Gated-community shuttle service, condo elevator fees, and long carries from oceanfront parking can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified inbound Grand Strand shipments.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Horry County. Gated-community shuttle service, condo elevator fees, and long carries from oceanfront parking can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and checked inbound Grand Strand shipments.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September is peak inbound season for North Myrtle Beach, when rental turnover and vacation-home closings tighten carrier schedules. Book 8–12 weeks ahead for summer delivery windows. October through April offers more flexibility but overlaps with snowbird returns from the Northeast.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, and Ohio consistently rank among the largest origin states for North Myrtle Beach relocations, driven by retirees, remote workers, and families seeking lower property taxes and the shag-dance coastal lifestyle along Main Street and Cherry Grove.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, and Ohio are consistently among the largest origin states for North Myrtle Beach relocations, driven by retirees, remote workers, and families seeking lower property taxes and the shag-dance coastal lifestyle along Main Street and Cherry Grove.',
     },
     {
       title: 'Local vs. Interstate',
@@ -130,7 +130,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
       paragraphs: [
         'North Myrtle Beach neighborhoods each impose distinct delivery constraints. Cherry Grove canal-front streets behind the pier feature narrow bridge crossings and limited turnaround space — carriers often stage 53-foot trailers on US-17 and shuttle through box trucks across residential canals. Ocean Drive Beach Club corridor condos along Ocean Boulevard require freight elevator reservations, COI filings naming the building, and strict move-in windows that property managers enforce during shag-dance season weekends. Barefoot Resort\'s four gated villages prohibit oversized commercial vehicles past entrance gates; gate passes, golf-cart path awareness, and designated delivery time slots are mandatory before any crew crosses the property line.',
         'Main Street-adjacent neighborhoods offer more walkable urban delivery profiles than oceanfront towers, but street parking along Main Street and Sea Mountain Highway tightens during restaurant and live-music peak hours. Crescent Beach and Atlantic Beach spillover addresses add single-lane coastal roads where long carries from municipal staging lots are standard. Little River corridor homes near the North Carolina border may involve cross-county carrier coordination when your origin quote assumes Horry County delivery but your closing shifts to Brunswick County spillover.',
-        'Seasonal moving challenges are especially pronounced in northern Horry County. SOS Spring Safari in April draws tens of thousands of visitors, compressing Ocean Drive parking and delaying final-mile crews. Summer rental turnover from May through September overlaps with peak interstate pricing and hurricane-season contingency planning. October snowbird returns from Pennsylvania and New Jersey tighten southbound carrier schedules again. Book elevator and HOA paperwork at least two weeks before delivery, and avoid Friday afternoon closings during July unless your carrier has verified US-17 staging access with your property manager.',
+        'Seasonal moving challenges are especially pronounced in northern Horry County. SOS Spring Safari in April draws tens of thousands of visitors, compressing Ocean Drive parking and delaying final-mile crews. Summer rental turnover from May through September overlaps with peak interstate pricing and hurricane-season contingency planning. October snowbird returns from Pennsylvania and New Jersey tighten southbound carrier schedules again. Book elevator and HOA paperwork at least two weeks before delivery, and avoid Friday afternoon closings during July unless your carrier has checked US-17 staging access with your property manager.',
       ],
     },
     {
@@ -170,7 +170,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -231,7 +231,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include porch furniture, garage storage, and beach gear. Adjust expectations upward for condo elevator fees, COI processing, gated-community shuttle trucks, and long carries from limited oceanfront parking in Cherry Grove.',
     },
     {
-      question: 'What is the best time of year to move to North Myrtle Beach?',
+      question: 'When should I plan a move to North Myrtle Beach?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows, though winter coastal storms can occasionally delay transit. May through September is peak season with 15–25% higher pricing and tighter crew availability — especially around SOS Spring Safari and summer rental turnover. Book 8–12 weeks ahead for summer closings and confirm hurricane contingency clauses in your bill of lading.',
     },
@@ -243,7 +243,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to North Myrtle Beach?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, beach-access accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, beach-access accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect North Myrtle Beach condo and HOA moves?',

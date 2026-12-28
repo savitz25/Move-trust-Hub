@@ -7,12 +7,12 @@ export const lewesDeContent: CityHubContent = {
     title:
       'Moving to Lewes, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lewes at Cape Henlopen? Compare FMCSA-verified movers, estimate Sussex County coastal costs with our free calculator, and research carriers in our independent directory. Historic Lewes, Cape Region, quiet luxury. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lewes at Cape Henlopen? Compare FMCSA-licensed movers, estimate Sussex County coastal costs with our free calculator, and research carriers in our independent directory. Historic Lewes, Cape Region, quiet luxury. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lewes de',
       'lewes delaware movers',
       'cost to move to lewes de',
-      'best moving companies lewes delaware',
+      'moving companies lewes delaware',
       'relocating to sussex county de',
       'cape henlopen relocation movers',
       'lewes de interstate moving cost 2026',
@@ -81,15 +81,15 @@ export const lewesDeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (June–August) and snowbird returns (October–November) typically add 12–22% to interstate linehaul rates into Sussex County as Cape Region closing clusters, Route 1 beach traffic, and retirement migration compress carrier schedules. Pennsylvania and Maryland origins benefit from moderate Mid-Atlantic distances. Pine Creek gate protocols, Historic Lewes shuttle staging, and Savannahs HOA move-in fees can add $500–$3,000 at destination. Ranges reflect Pennsylvania, New York, New Jersey, Maryland, Virginia, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19958 deliveries.',
+    'Peak season (June–August) and snowbird returns (October–November) typically add 12–22% to interstate linehaul rates into Sussex County as Cape Region closing clusters, Route 1 beach traffic, and retirement migration compress carrier schedules. Pennsylvania and Maryland origins benefit from moderate Mid-Atlantic distances. Pine Creek gate protocols, Historic Lewes shuttle staging, and Savannahs HOA move-in fees can add $500–$3,000 at destination. Ranges reflect Pennsylvania, New York, New Jersey, Maryland, Virginia, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19958 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
-      body: 'October through April draws strong inbound volume to Lewes as Northeast retirees and second-home owners close on Cape Region properties. Summer (June–August) tightens Route 1 carrier windows. Book 8–12 weeks ahead for winter closings in Historic Lewes, Pine Creek, and Savannahs. Shoulder seasons (April–May, September–October) often offer the best carrier flexibility.',
+      body: 'October through April draws strong inbound volume to Lewes as Northeast retirees and second-home owners close on Cape Region properties. Summer (June–August) tightens Route 1 carrier windows. Book 8–12 weeks ahead for winter closings in Historic Lewes, Pine Creek, and Savannahs. Shoulder seasons (April–May, September–October) often offer greater carrier flexibility.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Pennsylvania, New York, New Jersey, Maryland, and Virginia consistently rank among the largest origin states for Lewes relocations, driven by affluent retirees, second-home buyers, remote workers, and households trading Hamptons and Cape Cod premiums for Cape Henlopen quiet luxury with Delaware tax advantages.',
+      title: 'Prominent Inbound States',
+      body: 'Pennsylvania, New York, New Jersey, Maryland, and Virginia are consistently among the largest origin states for Lewes relocations, driven by affluent retirees, second-home buyers, remote workers, and households trading Hamptons and Cape Cod premiums for Cape Henlopen quiet luxury with Delaware tax advantages.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lewesDeContent: CityHubContent = {
       paragraphs: [
         'Sussex County is the primary jurisdiction for Lewes (ZIP 19958), Rehoboth Beach, and Milton. Our Sussex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pine Creek gate protocols, Historic Lewes shuttle staging, and Cape Region waterfront deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Northeast and Mid-Atlantic lanes from Pennsylvania, New York, New Jersey, and Florida into Sussex County. Pair a reputable interstate linehaul carrier with a Sussex County local crew for final-mile shuttle service when your Historic Lewes cottage, Pine Creek estate, or Savannahs cul-de-sac requires it. Households still weighing Delaware destinations should cross-link to our Rehoboth Beach guide for boardwalk summer-capital comparison, our Milton guide for Dogfish Head craft-beer village pace, our Milford guide for Mispillion River arts-corridor value, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19958.',
-        'Retirement migration volume, second-home demand, and Pennsylvania spillover buying shape neighborhood preferences across Lewes. Affluent retirees often target Historic Lewes and the Cape Region for walkable heritage lanes and marsh-front tranquility. Golf enthusiasts gravitate toward Pine Creek fairway inventory. Families prioritizing planned-community amenities choose Savannahs and western Lewes suburban stock. Wherever you land in Lewes, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Retirement migration volume, second-home demand, and Pennsylvania spillover buying shape neighborhood preferences across Lewes. Affluent retirees often target Historic Lewes and the Cape Region for walkable heritage lanes and marsh-front tranquility. Golf enthusiasts gravitate toward Pine Creek fairway inventory. Families prioritizing planned-community amenities choose Savannahs and western Lewes suburban stock. Wherever you land in Lewes, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const lewesDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const lewesDeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, antiques, and patio furniture. Adjust expectations upward for Pine Creek gate protocols, Historic Lewes shuttle staging, and Cape Region long-carry accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Lewes?',
+      question: 'When should I plan a move to Lewes?',
       answer:
-        'Shoulder seasons (April–May and September–October) typically offer the best carrier availability into Sussex County on Route 1 corridors. Winter (November–March) draws strong retirement closing volume — book 8–12 weeks ahead. Summer (June–August) aligns with peak tourism and tightest delivery windows. Plan around Cape Henlopen event weekends when Historic Lewes parking compresses further.',
+        'Shoulder seasons (April–May and September–October) typically offer greater carrier availability into Sussex County on Route 1 corridors. Winter (November–March) draws strong retirement closing volume — book 8–12 weeks ahead. Summer (June–August) aligns with peak tourism and tightest delivery windows. Plan around Cape Henlopen event weekends when Historic Lewes parking compresses further.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const lewesDeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lewes?',
       answer:
-        'From Pennsylvania, New York, New Jersey, Maryland, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Pine Creek or Cape Region accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Pennsylvania, New York, New Jersey, Maryland, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Pine Creek or Cape Region accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lewes compare to Rehoboth Beach for moving costs?',

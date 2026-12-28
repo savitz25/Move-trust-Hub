@@ -71,7 +71,7 @@ function HowWeScoreBody({ compact = false }: { compact?: boolean }) {
 }
 
 /**
- * Visible E-E-A-T explainer for mover research evidence — no TrustHub score.
+ * Visible E-E-A-T explainer for mover research evidence.
  */
 export function HowWeScorePanel({
   className = '',

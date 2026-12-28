@@ -7,12 +7,12 @@ export const savannahGaContent: CityHubContent = {
     title:
       'Moving to Savannah, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Savannah in Chatham County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic coastal jewel, port growth, tourism economy, Forsyth Park walkability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Savannah in Chatham County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic coastal jewel, port growth, tourism economy, Forsyth Park walkability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to savannah ga',
       'savannah ga movers',
       'cost to move to savannah georgia',
-      'best moving companies savannah ga',
+      'moving companies savannah ga',
       'relocating to chatham county ga',
       'savannah ga interstate moving cost 2026',
       'historic district savannah relocation',
@@ -82,15 +82,15 @@ export const savannahGaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Chatham County as Florida and Northeast corporate transfer clusters, summer tourism-season inbound interest, and family relocations before the school year compress carrier availability. Florida origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Historic District shuttle staging, island-bridge accessorials, and marsh-view long carries can add $400–$3,000 at destination. Ranges reflect Florida, New York, California, and Carolinas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 31401 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Chatham County as Florida and Northeast corporate transfer clusters, summer tourism-season inbound interest, and family relocations before the school year compress carrier availability. Florida origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Historic District shuttle staging, island-bridge accessorials, and marsh-view long carries can add $400–$3,000 at destination. Ranges reflect Florida, New York, California, and Carolinas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 31401 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Florida and Northeast corporate transfer clusters, Chatham County school-year closings, and tourism-season inbound interest. Spring and fall offer more flexible carrier windows on I-95 and I-16 corridor routes. Book 6–10 weeks ahead for Historic District and islands corridor closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Florida, New York, California, and the Carolinas consistently rank among the largest origin states for Savannah relocations, driven by historic coastal character, port-and-logistics employment growth, tourism economy depth, and households trading Northeast winters or Florida congestion for Chatham County walkability.',
+      title: 'Prominent Inbound States',
+      body: 'Florida, New York, California, and the Carolinas are consistently among the largest origin states for Savannah relocations, driven by historic coastal character, port-and-logistics employment growth, tourism economy depth, and households trading Northeast winters or Florida congestion for Chatham County walkability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const savannahGaContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Savannah in 2026',
       paragraphs: [
         'Savannah has posted among Chatham County\'s strongest coastal inbound profiles — a historic port-city growth story powered by Georgia Ports Authority Garden City terminal expansion, Gulfstream Aerospace and logistics employment, tourism-and-hospitality density, and walkable Southern character that makes coastal Georgia careers practical without Charleston or Jacksonville price premiums. Buyers priced out of Northeast metros, South Florida, or California coastal inventory discover they can target Historic District rowhouses, Ardsley Park bungalows, or Skidaway Island marsh-view properties while keeping port logistics, aerospace, healthcare, and SCAD-adjacent creative employment within a manageable daily commute.',
-        'The inbound mix reflects that coastal character value proposition. Florida spillover households from Jacksonville, Orlando, and South Florida target Savannah at meaningful walkability upgrades with genuine historic charm and lower congestion than many Florida coastal peers. New York and New Jersey remote workers and hospitality professionals trade Northeast winters for four-season coastal living with Southeast affordability. California creatives and tech professionals join Savannah\'s growing remote-work community while choosing ranked historic inventory. Carolinas households cross state lines for Chatham County homes with port-economy stability nearby. Compared to Pooler\'s Hyundai EV boomtown sprawl or Atlanta\'s BeltLine urban density, Savannah skews toward historic coastal culture with tourism-and-port employment depth.',
+        'The inbound mix reflects that coastal character value proposition. Florida spillover households from Jacksonville, Orlando, and South Florida target Savannah at meaningful walkability upgrades with genuine historic charm and lower congestion than many Florida coastal peers. New York and New Jersey remote workers and hospitality professionals trade Northeast winters for four-season coastal living with Southeast affordability. California creatives and tech professionals join Savannah\'s growing remote-work community while choosing recognized historic inventory. Carolinas households cross state lines for Chatham County homes with port-economy stability nearby. Compared to Pooler\'s Hyundai EV boomtown sprawl or Atlanta\'s BeltLine urban density, Savannah skews toward historic coastal culture with tourism-and-port employment depth.',
         'Chatham County\'s Savannah footprint extends well beyond ZIP 31401. The Landmark Historic District delivers Victorian architecture, SCAD campus energy, and restaurant walkability along Bull Street and River Street corridors. Ardsley Park and Baldwin Park attract families wanting tree-canopied mid-century inventory near Forsyth Park. Skidaway Island, Wilmington Island, and Tybee corridor communities capture marsh-view and coastal lifestyle with bridge-access logistics. Each address type creates different final-mile logistics — a Historic District rowhouse with narrow-street constraints, an Ardsley Park bungalow under oak canopy, and an island estate with bridge scheduling should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Savannah against Pooler, Hilton Head, or Atlanta, factor in historic-district walkability preferences, Florida and Northeast closing-date pressure, and whether your carrier maintains direct linehaul from your origin state on I-95 and I-16 corridors. Savannah\'s mix of historic rowhouses, mid-century neighborhoods, and island properties means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
@@ -121,7 +121,7 @@ export const savannahGaContent: CityHubContent = {
       paragraphs: [
         'Chatham County is the primary jurisdiction for Savannah city (ZIP 31401), Pooler spillover, Garden City port logistics communities, and the islands corridor. Our Chatham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Historic District shuttle deliveries, island-bridge accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and the Carolinas into the Savannah coastal corridor. Pair a reputable interstate linehaul carrier with a Chatham County local crew for final-mile shuttle service when your Historic District property, narrow street, or island community requires it. Households still weighing Georgia corridors should cross-link to our Pooler guide for Hyundai EV boomtown comparison, our Atlanta guide for capital-city employment, our Hilton Head guide for Lowcountry lifestyle comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 31401.',
-        'Historic coastal character, port-economy growth, and tourism employment shape neighborhood preferences across Savannah. Culture-and-walkability buyers gravitate toward the Historic District and Ardsley Park for Forsyth Park access and restaurant density. Port-and-logistics professionals often target Garden City and west Chatham for employment proximity. Island lifestyle households frequently choose Skidaway and Wilmington corridors for marsh views and coastal recreation. Wherever you land in Savannah, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Historic coastal character, port-economy growth, and tourism employment shape neighborhood preferences across Savannah. Culture-and-walkability buyers gravitate toward the Historic District and Ardsley Park for Forsyth Park access and restaurant density. Port-and-logistics professionals often target Garden City and west Chatham for employment proximity. Island lifestyle households frequently choose Skidaway and Wilmington corridors for marsh views and coastal recreation. Wherever you land in Savannah, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -173,7 +173,7 @@ export const savannahGaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const savannahGaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for Historic District shuttle staging, island-bridge accessorials, and peak-season I-95 corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Savannah?',
+      question: 'When should I plan a move to Savannah?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Chatham County on I-95 and I-16 routes. Summer aligns with Florida and Northeast corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Hurricane season (June–November) may require contingency language in your contract for coastal corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Chatham County on I-95 and I-16 routes. Summer aligns with Florida and Northeast corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Hurricane season (June–November) may require contingency language in your contract for coastal corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const savannahGaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Savannah?',
       answer:
-        'From Florida, New York, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic District or island accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Florida, New York, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic District or island accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Savannah compare to Pooler for moving costs?',

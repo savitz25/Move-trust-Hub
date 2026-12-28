@@ -7,12 +7,12 @@ export const kennerLaContent: CityHubContent = {
     title:
       'Moving to Kenner, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kenner in Jefferson Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Louis Armstrong airport access, affordable housing, retirement-friendly neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kenner in Jefferson Parish? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Louis Armstrong airport access, affordable housing, retirement-friendly neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kenner la',
       'kenner la movers',
       'cost to move to kenner louisiana',
-      'best moving companies kenner la',
+      'moving companies kenner la',
       'relocating to jefferson parish la',
       'kenner la interstate moving cost 2026',
       'new orleans airport suburb relocation',
@@ -81,15 +81,15 @@ export const kennerLaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Jefferson Parish as Texas and Florida corporate transfer clusters, summer family relocations, and Gulf Coast hurricane-season scheduling compress carrier availability. Texas and Mississippi origins benefit from moderate Gulf distances; California relocations involve longer transit windows. Kenner elevated-home long carries, airport-corridor driveway constraints, and Williams Boulevard accessorials can add $300–$2,200 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 70062 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Jefferson Parish as Texas and Florida corporate transfer clusters, summer family relocations, and Gulf Coast hurricane-season scheduling compress carrier availability. Texas and Mississippi origins benefit from moderate Gulf distances; California relocations involve longer transit windows. Kenner elevated-home long carries, airport-corridor driveway constraints, and Williams Boulevard accessorials can add $300–$2,200 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 70062 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas and Florida corporate transfer clusters, Jefferson Parish school-year closings, and family moves before fall enrollment. Spring and fall offer more flexible carrier windows on I-10 corridor routes. Book 6–10 weeks ahead for Chateau Estates and Laketown closings during peak windows, and coordinate airport-corridor traffic when scheduling delivery around Louis Armstrong flight peaks.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Florida, California, and Mississippi consistently rank among the largest origin states for Kenner relocations, driven by airport-accessible affordability, retirement-friendly neighborhood inventory, Jefferson Parish value, and households trading higher-cost Sun Belt metros for Gulf Coast living with New Orleans cultural access.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Florida, California, and Mississippi are consistently among the largest origin states for Kenner relocations, driven by airport-accessible affordability, retirement-friendly neighborhood inventory, Jefferson Parish value, and households trading higher-cost Sun Belt metros for Gulf Coast living with New Orleans cultural access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -101,7 +101,7 @@ export const kennerLaContent: CityHubContent = {
       heading: 'Why families and retirees are moving to Kenner in 2026',
       paragraphs: [
         'Kenner has posted consistent Jefferson Parish inbound growth — an airport-corridor suburb story powered by Louis Armstrong International connectivity, among the metro\'s most affordable housing inventory, retirement-friendly neighborhood character, and I-10 access that makes New Orleans employment practical without intown flood-zone premiums. Buyers priced out of Texas suburbs, Florida coastal markets, California metros, or Mississippi corridors seeking upgrade discover they can target Chateau Estates ranch homes, Laketown established blocks, or Williams Boulevard corridor subdivisions while keeping airport-adjacent hospitality, healthcare, logistics, and port employment within a short commute.',
-        'The inbound mix reflects that affordability-and-access value proposition. Texas spillover households from Houston, Dallas, and San Antonio target Kenner for Gulf Coast living with lower property-tax pressure and airport convenience for family visits. Florida buyers from Jacksonville, Orlando, and Pensacola trade coastal insurance premiums for Jefferson Parish stability with festival and restaurant culture a manageable drive away. California retirees and remote workers cross country for patio-home communities and ranch inventory at fractions of West Coast prices. Mississippi households join Greater New Orleans employment while choosing accessible suburban inventory. Compared to Metairie\'s #1-ranked statewide livability premium or Mandeville\'s Northshore waterfront prestige, Kenner skews toward practical airport-corridor affordability with strong retirement appeal.',
+        'The inbound mix reflects that affordability-and-access value proposition. Texas spillover households from Houston, Dallas, and San Antonio target Kenner for Gulf Coast living with lower property-tax pressure and airport convenience for family visits. Florida buyers from Jacksonville, Orlando, and Pensacola trade coastal insurance premiums for Jefferson Parish stability with festival and restaurant culture a manageable drive away. California retirees and remote workers cross country for patio-home communities and ranch inventory at fractions of West Coast prices. Mississippi households join Greater New Orleans employment while choosing accessible suburban inventory. Compared to Metairie\'s widely known statewide livability premium or Mandeville\'s Northshore waterfront prestige, Kenner skews toward practical airport-corridor affordability with strong retirement appeal.',
         'Jefferson Parish\'s Kenner footprint extends well beyond ZIP 70062. Chateau Estates and Laketown deliver established suburban inventory with mature trees and manageable lot sizes ideal for downsizing households. Rivertown historic district adds walkable charm and local dining without downtown New Orleans parking stress. Williams Boulevard and Airline Drive corridors capture retail convenience and I-10 commute flexibility. Airport-adjacent employment zones attract hospitality and logistics professionals who want minimal commute friction. Each address type creates different final-mile logistics — a Rivertown narrow-lot property, a Chateau Estates ranch, and a Laketown patio-home community should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Kenner against Metairie, Slidell, Mandeville, Lafayette, or Baton Rouge, factor in airport proximity needs, retirement lifestyle priorities, New Orleans employment commute tolerance, flood-zone disclosure, and whether your carrier maintains direct linehaul from your origin state on I-10 corridors. Kenner\'s mix of ranch homes, patio communities, and airport-corridor subdivisions means delivery logistics vary — document your exact address type and any elevation or driveway constraints when requesting quotes.',
       ],
@@ -119,8 +119,8 @@ export const kennerLaContent: CityHubContent = {
       heading: 'County-level mover coverage across the Kenner corridor',
       paragraphs: [
         'Jefferson Parish is the primary jurisdiction for Kenner city (ZIP 70062) and Metairie. Our Jefferson Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with airport-corridor deliveries, elevated-home long carries, and cross-state closing coordination from Texas and Florida origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Kenner Greater New Orleans corridor. Pair a reputable interstate linehaul carrier with a Jefferson Parish local crew for final-mile shuttle service when your property, narrow street, or airport-week traffic requires it. Households still weighing Louisiana corridors should cross-link to our Metairie guide for #1-ranked statewide livability, our Slidell guide for peaceful Northshore nature, our Mandeville guide for affluent waterfront schools, our Lafayette guide for Cajun Country cultural capital, our Baton Rouge guide for capital-region employment, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70062.',
-        'Airport access, affordable housing, and retirement-friendly character shape neighborhood preferences across Kenner. Downsizing households often target Chateau Estates and Laketown for established community feel and manageable maintenance. Hospitality and airport-adjacent workers gravitate toward Williams Boulevard corridor inventory for commute efficiency. Families seeking Jefferson Parish value without Metairie premiums frequently choose Kenner ranch homes with I-10 New Orleans access. Wherever you land in Kenner, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Kenner Greater New Orleans corridor. Pair a reputable interstate linehaul carrier with a Jefferson Parish local crew for final-mile shuttle service when your property, narrow street, or airport-week traffic requires it. Households still weighing Louisiana corridors should cross-link to our Metairie guide for widely known statewide livability, our Slidell guide for peaceful Northshore nature, our Mandeville guide for affluent waterfront schools, our Lafayette guide for Cajun Country cultural capital, our Baton Rouge guide for capital-region employment, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70062.',
+        'Airport access, affordable housing, and retirement-friendly character shape neighborhood preferences across Kenner. Downsizing households often target Chateau Estates and Laketown for established community feel and manageable maintenance. Hospitality and airport-adjacent workers gravitate toward Williams Boulevard corridor inventory for commute efficiency. Families seeking Jefferson Parish value without Metairie premiums frequently choose Kenner ranch homes with I-10 New Orleans access. Wherever you land in Kenner, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const kennerLaContent: CityHubContent = {
     },
     {
       title: 'Moving to Metairie guide',
-      description: '#1-ranked Louisiana livability, family-first NOLA suburb, and transit access comparison.',
+      description: 'widely known Louisiana livability, family-first NOLA suburb, and transit access comparison.',
       href: '/moving-to/louisiana/metairie-la',
     },
     {
@@ -172,7 +172,7 @@ export const kennerLaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const kennerLaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and downsizing inventory. Adjust expectations upward for elevated-home long carries, airport-corridor traffic scheduling, and peak-season I-10 demand.',
     },
     {
-      question: 'What is the best time of year to move to Kenner?',
+      question: 'When should I plan a move to Kenner?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer the best carrier availability into Jefferson Parish on I-10 routes, outside peak hurricane season. Summer aligns with Texas and Florida transfer clusters and school-year moves (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around Gulf Coast weather events that can delay corridor deliveries.',
+        'Spring (March–May) and fall (October–November) typically offer greater carrier availability into Jefferson Parish on I-10 routes, outside peak hurricane season. Summer aligns with Texas and Florida transfer clusters and school-year moves (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around Gulf Coast weather events that can delay corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -219,7 +219,7 @@ export const kennerLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kenner?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, elevated-home accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, elevated-home accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kenner compare to Metairie for moving costs?',

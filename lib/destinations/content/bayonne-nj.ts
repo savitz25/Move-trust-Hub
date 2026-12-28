@@ -7,12 +7,12 @@ export const bayonneNjContent: CityHubContent = {
     title:
       'Moving to Bayonne, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bayonne on Hudson County\'s peaceful peninsula? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Waterfront living, affordability vs. Jersey City, light-rail PATH access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bayonne on Hudson County\'s peaceful peninsula? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Waterfront living, affordability vs. Jersey City, light-rail PATH access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bayonne nj',
       'bayonne nj movers',
       'cost to move to bayonne new jersey',
-      'best moving companies bayonne nj',
+      'moving companies bayonne nj',
       'relocating to hudson county nj',
       'bayonne waterfront movers 2026',
       'moving from new york to bayonne nj',
@@ -81,15 +81,15 @@ export const bayonneNjContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hudson County as NYC-metro spillover closings and summer family relocations compress peninsula delivery schedules. New York and Staten Island origins benefit from very short corridor distances; California and Texas relocations involve longer transit windows. Bayonne row-home walk-ups, narrow peninsula streets, and waterfront condo elevator reservations can add shuttle staging, stair carries, and building accessorials at destination. Ranges reflect New York, New Jersey, Pennsylvania, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 07002 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hudson County as NYC-metro spillover closings and summer family relocations compress peninsula delivery schedules. New York and Staten Island origins benefit from very short corridor distances; California and Texas relocations involve longer transit windows. Bayonne row-home walk-ups, narrow peninsula streets, and waterfront condo elevator reservations can add shuttle staging, stair carries, and building accessorials at destination. Ranges reflect New York, New Jersey, Pennsylvania, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 07002 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations, NYC-metro spillover home closings, and summer lease turnover across Hudson County. Spring and fall offer more flexible carrier windows on peninsula routes. Book 4–8 weeks ahead for waterfront condo move-in reservations and row-home closings on narrow streets.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, Florida, and California consistently rank among the largest origin states for Bayonne relocations, driven by waterfront affordability versus Jersey City, light-rail PATH connectivity, Brooklyn and Staten Island spillover, and households trading urban rent for peninsula ownership with harbor views.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, Florida, and California are consistently among the largest origin states for Bayonne relocations, driven by waterfront affordability versus Jersey City, light-rail PATH connectivity, Brooklyn and Staten Island spillover, and households trading urban rent for peninsula ownership with harbor views.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const bayonneNjContent: CityHubContent = {
       paragraphs: [
         'Hudson County is the primary jurisdiction for Bayonne (ZIP 07002), Jersey City spillover, and the greater peninsula waterfront corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NYC-metro deliveries, row-home shuttle protocols, and walk-up stair-carry requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Hudson County corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your row home, narrow peninsula street, or waterfront condo access requires it. Households still weighing New Jersey corridors should cross-link to our Union City guide for density-and-commute comparison, our Passaic & Elizabeth guide for transportation-hub alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07002.',
-        'Bayonne\'s waterfront redevelopment, Hudson-Bergen Light Rail connectivity, and Hudson County\'s position as a NYC-metro affordability anchor shape neighborhood demand across the peninsula. NYC commuters often target row homes within walking distance of light-rail stations. Waterfront buyers cluster in Military Ocean Terminal redevelopment zones. Staten Island spillover households choose Bergen Point for bridge proximity. Wherever you land in Bayonne, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Bayonne\'s waterfront redevelopment, Hudson-Bergen Light Rail connectivity, and Hudson County\'s position as a NYC-metro affordability anchor shape neighborhood demand across the peninsula. NYC commuters often target row homes within walking distance of light-rail stations. Waterfront buyers cluster in Military Ocean Terminal redevelopment zones. Staten Island spillover households choose Bergen Point for bridge proximity. Wherever you land in Bayonne, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const bayonneNjContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const bayonneNjContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include basement storage, deck furniture, and compact urban layouts. Adjust expectations upward for row-home stair carries, peninsula shuttle trucks, and waterfront condo elevator accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Bayonne?',
+      question: 'When should I plan a move to Bayonne?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hudson County on peninsula routes. Summer aligns with NYC-metro spillover closing clusters and lease turnover (May–September) — book 4–8 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hudson County on peninsula routes. Summer aligns with NYC-metro spillover closing clusters and lease turnover (May–September) — book 4–8 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const bayonneNjContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bayonne?',
       answer:
-        'From New York, New Jersey, Pennsylvania, Florida, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, row-home or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Pennsylvania, Florida, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, row-home or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bayonne compare to Jersey City for moving costs?',

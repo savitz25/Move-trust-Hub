@@ -7,12 +7,12 @@ export const horaceNdContent: CityHubContent = {
     title:
       'Moving to Horace, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Horace in Cass County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive growth south of Fargo, luxury lots, custom homes, acreage subdivisions. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Horace in Cass County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive growth south of Fargo, luxury lots, custom homes, acreage subdivisions. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to horace nd',
       'horace north dakota movers',
       'cost to move to horace north dakota',
-      'best moving companies horace nd',
+      'moving companies horace nd',
       'relocating to cass county nd',
       'horace nd interstate moving cost 2026',
       'fargo south suburb horace relocation',
@@ -81,15 +81,15 @@ export const horaceNdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cass County as school-year closing clusters, luxury-lot builder move-in windows, and Minnesota-South Dakota spillover family relocations compress I-29 and Horace corridor schedules. Horace commands growth-suburb premium tier pricing — linehaul and destination accessorials often exceed Wahpeton and some western ND corridors from the same origin. Acreage-subdivision long-driveway shuttle truck staging, custom-home cul-de-sac constraints, and master-planned HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 58047 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cass County as school-year closing clusters, luxury-lot builder move-in windows, and Minnesota-South Dakota spillover family relocations compress I-29 and Horace corridor schedules. Horace commands growth-suburb premium tier pricing — linehaul and destination accessorials often exceed Wahpeton and some western ND corridors from the same origin. Acreage-subdivision long-driveway shuttle truck staging, custom-home cul-de-sac constraints, and master-planned HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 58047 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Cass County school-district closing clusters, luxury-lot builder move-in windows, and Minnesota-South Dakota spillover family relocations. August NDSU semester peaks compress carrier availability on I-29 and Horace south-corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for custom-home closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida consistently rank among the largest origin states for Horace relocations, driven by explosive growth south of Fargo, luxury-lot inventory, custom-home builder pipelines, and households trading Twin Cities, Sioux Falls, and coastal premiums for Cass County\'s acreage-subdivision lifestyle.',
+      title: 'Prominent Inbound States',
+      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida are consistently among the largest origin states for Horace relocations, driven by explosive growth south of Fargo, luxury-lot inventory, custom-home builder pipelines, and households trading Twin Cities, Sioux Falls, and coastal premiums for Cass County\'s acreage-subdivision lifestyle.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const horaceNdContent: CityHubContent = {
       paragraphs: [
         'Cass County is the primary jurisdiction for Horace (ZIP 58047), Fargo, West Fargo, and surrounding Red River Valley communities. Our Cass County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with luxury-lot long-driveway shuttle deliveries, acreage-subdivision rural access protocols, and custom-home builder-phase accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains lanes from Minnesota, South Dakota, Montana, and Texas into the Horace Cass corridor. Pair a reputable interstate linehaul carrier with a Cass County local crew for final-mile shuttle service when your luxury-lot acreage home, custom-home cul-de-sac, or HOA-gated subdivision requires it. Households still weighing North Dakota destinations should cross-link to our Fargo guide for economic pioneer and NDSU comparison, our West Fargo guide for rapidly growing family-suburb inventory, our Grand Forks guide for UND academic corridor culture, our Wahpeton guide for affordable Red River Valley alternatives, our Bismarck guide for polished capital core living, our Mandan guide for historic western Missouri River character, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58047.',
-        'Fargo employment density, Cass County school-boundary demand, and Minnesota-South Dakota affordable-housing spillover shape neighborhood preferences across Horace. Corporate professionals often target luxury-lot corridors for custom-home prestige and deliberate Fargo commute alignment. Families prioritizing acreage living gravitate toward oversized-lot subdivisions while preserving Cass County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose custom-home ranches for newer-build inventory at lower carrying costs than coastal metros — though still at growth-suburb premiums versus central North Dakota alternatives. Wherever you land in Horace, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Fargo employment density, Cass County school-boundary demand, and Minnesota-South Dakota affordable-housing spillover shape neighborhood preferences across Horace. Corporate professionals often target luxury-lot corridors for custom-home prestige and deliberate Fargo commute alignment. Families prioritizing acreage living gravitate toward oversized-lot subdivisions while preserving Cass County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose custom-home ranches for newer-build inventory at lower carrying costs than coastal metros — though still at growth-suburb premiums versus central North Dakota alternatives. Wherever you land in Horace, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const horaceNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const horaceNdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, snow blowers, and outdoor recreation gear. Adjust expectations upward for luxury-lot long-driveway shuttle truck staging, acreage-subdivision rural long carries, and master-planned HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Horace?',
+      question: 'When should I plan a move to Horace?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cass County on I-29 routes. Summer aligns with school-year closing clusters and custom-home builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August NDSU semester peaks compress carrier schedules from Minnesota and South Dakota origins. Winter moves require cold-weather handling and flexible delivery windows.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cass County on I-29 routes. Summer aligns with school-year closing clusters and custom-home builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August NDSU semester peaks compress carrier schedules from Minnesota and South Dakota origins. Winter moves require cold-weather handling and flexible delivery windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const horaceNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Horace?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, luxury-lot or acreage accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, luxury-lot or acreage accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Horace compare to West Fargo for moving costs?',

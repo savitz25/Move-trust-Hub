@@ -7,12 +7,12 @@ export const seattleWaContent: CityHubContent = {
     title:
       'Moving to Seattle, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Seattle? Compare FMCSA-verified movers serving King County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Capitol Hill, Ballard, South Lake Union & Puget Sound guides. Independent directory.',
+      'Planning a move to Seattle? Compare FMCSA-licensed movers serving King County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Capitol Hill, Ballard, South Lake Union & Puget Sound guides. Independent directory.',
     keywords: [
       'moving to seattle wa',
       'seattle movers',
       'cost to move to seattle',
-      'best moving companies seattle',
+      'moving companies seattle',
       'relocating to king county seattle',
       'seattle interstate moving cost 2026',
       'moving from california to seattle',
@@ -81,15 +81,15 @@ export const seattleWaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into King County as tech hiring cycles, university housing turnover, and summer outdoor-season relocations compress I-5 schedules. Urban hillside accessorials — steep driveway shuttles, COI processing, and long carries — can add $400–$2,200 at destination. Snoqualmie Pass winter routing may widen delivery spreads November through March. Ranges reflect California, Texas, Illinois, and Colorado origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 98101 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into King County as tech hiring cycles, university housing turnover, and summer outdoor-season relocations compress I-5 schedules. Urban hillside accessorials — steep driveway shuttles, COI processing, and long carries — can add $400–$2,200 at destination. Snoqualmie Pass winter routing may widen delivery spreads November through March. Ranges reflect California, Texas, Illinois, and Colorado origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 98101 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with tech hiring peaks, Amazon and Microsoft campus relocations, and summer outdoor-season moves. Late spring offers strong carrier availability before peak compression. Book 8–12 weeks ahead for South Lake Union and Capitol Hill summer closings.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Texas, Illinois, and Colorado consistently rank among the largest origin states for Seattle relocations, driven by tech and aerospace hiring, no state income tax appeal, remote-work flexibility, and housing cost relief relative to San Francisco and Los Angeles.',
+      title: 'Prominent Inbound States',
+      body: 'California, Texas, Illinois, and Colorado are consistently among the largest origin states for Seattle relocations, driven by tech and aerospace hiring, no state income tax appeal, remote-work flexibility, and housing cost relief relative to San Francisco and Los Angeles.',
     },
     {
       title: 'Local vs. Interstate',
@@ -162,7 +162,7 @@ export const seattleWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -196,7 +196,7 @@ export const seattleWaContent: CityHubContent = {
     },
     {
       quote:
-        'We compared four FMCSA-verified carriers on identical cubic feet. Our winner had Satisfactory safety ratings and Puget Sound final-mile experience — the Ballard narrow-street shuttle was handled without a rescheduling fee.',
+        'We compared four FMCSA-licensed carriers on identical cubic feet. Our winner had Satisfactory safety ratings and Puget Sound final-mile experience — the Ballard narrow-street shuttle was handled without a rescheduling fee.',
       name: 'Kenji & Maria H.',
       detail: 'Relocated from Illinois to Ballard Seattle · May 2026',
     },
@@ -208,7 +208,7 @@ export const seattleWaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include patio furniture, garage storage, and home-office setups. Adjust expectations upward for hillside shuttle trucks, condo COI fees, long carries, and winter pass-routing contingency.',
     },
     {
-      question: 'What is the best time of year to move to Seattle?',
+      question: 'When should I plan a move to Seattle?',
       answer:
         'Late spring (April–May) and early fall (September–October) offer strong carrier availability before and after peak summer tech-hiring season. June through August is peak season with 10–20% higher pricing. Winter moves are less competitive on price but Snoqualmie Pass weather can widen delivery spreads. Book 8–12 weeks ahead for summer closings in Capitol Hill and South Lake Union.',
     },
@@ -220,7 +220,7 @@ export const seattleWaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Seattle?',
       answer:
-        'From California, Texas, Illinois, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside accessorials, season, and origin distance. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Texas, Illinois, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside accessorials, season, and origin distance. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect Seattle condo moves?',

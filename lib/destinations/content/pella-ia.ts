@@ -7,12 +7,12 @@ export const pellaIaContent: CityHubContent = {
     title:
       'Moving to Pella, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Pella in Marion County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Dutch heritage treasure, Tulip Time festival, Vermeer and Pella Windows corridor, Molengracht canals. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Pella in Marion County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Dutch heritage treasure, Tulip Time festival, Vermeer and Pella Windows corridor, Molengracht canals. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to pella ia',
       'pella ia movers',
       'cost to move to pella iowa',
-      'best moving companies pella ia',
+      'moving companies pella ia',
       'relocating to marion county ia',
       'pella ia interstate moving cost 2026',
       'tulip time pella relocation',
@@ -81,15 +81,15 @@ export const pellaIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Marion County as Tulip Time festival traffic, Vermeer and Pella Windows corporate transfer cycles, and summer family relocations compress central Iowa delivery schedules. Illinois origins benefit from moderate I-80 corridor distances — many Pella inbound moves are regional rather than fully cross-country. Molengracht canal-district long carries, Downtown Pella shuttle staging, and Vermeer campus corridor accessorials can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 50219 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Marion County as Tulip Time festival traffic, Vermeer and Pella Windows corporate transfer cycles, and summer family relocations compress central Iowa delivery schedules. Illinois origins benefit from moderate I-80 corridor distances — many Pella inbound moves are regional rather than fully cross-country. Molengracht canal-district long carries, Downtown Pella shuttle staging, and Vermeer campus corridor accessorials can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 50219 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Marion County closing clusters, Vermeer and Pella Windows corporate relocations, Tulip Time festival traffic in early May, and family moves before the academic year. Spring and fall offer more flexible carrier windows on IA-163 and US-63 corridors. Book 6–10 weeks ahead for Molengracht and Downtown Pella closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida consistently rank among the largest origin states for Pella relocations, driven by Vermeer and Pella Windows corporate employment, Dutch-heritage community culture, Tulip Time festival appeal, Molengracht walkability, and households trading Des Moines metro sprawl and coastal premiums for Marion County small-town intentionality.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida are consistently among the largest origin states for Pella relocations, driven by Vermeer and Pella Windows corporate employment, Dutch-heritage community culture, Tulip Time festival appeal, Molengracht walkability, and households trading Des Moines metro sprawl and coastal premiums for Marion County small-town intentionality.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const pellaIaContent: CityHubContent = {
       paragraphs: [
         'Marion County is the primary jurisdiction for Pella (ZIP 50219), Knoxville, and surrounding central Iowa communities along the Vermeer and Pella Windows corporate corridors. Our Marion County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Molengracht canal-district access constraints, Downtown Pella shuttle staging, and Vermeer campus corridor driveway logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-80 corridor lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Marion County. Pair a reputable interstate linehaul carrier with a Marion County local crew for final-mile shuttle service when your Molengracht condo, Downtown Pella brick street, or Vermeer corridor cul-de-sac requires it. Households still weighing Iowa destinations should cross-link to our Des Moines guide for capital-city corporate corridor comparison, our Decorah guide for Driftless Region outdoor living, our Iowa City guide for university-town culture, our Cedar Rapids guide for Five Seasons affordability, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50219.',
-        'Corporate transfer volume, Dutch-heritage community appeal, and Des Moines metro spillover demand shape neighborhood preferences across Pella. Manufacturing professionals often target the Vermeer campus corridor for employment proximity. Heritage seekers and young families frequently choose Molengracht and Downtown Pella for walkable canal-and-brick-street character. Illinois spillover buyers gravitate toward established single-family inventory east of downtown. Wherever you land in Pella, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Corporate transfer volume, Dutch-heritage community appeal, and Des Moines metro spillover demand shape neighborhood preferences across Pella. Manufacturing professionals often target the Vermeer campus corridor for employment proximity. Heritage seekers and young families frequently choose Molengracht and Downtown Pella for walkable canal-and-brick-street character. Illinois spillover buyers gravitate toward established single-family inventory east of downtown. Wherever you land in Pella, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const pellaIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const pellaIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Molengracht canal-district long carries, Downtown Pella shuttle truck staging, and Vermeer campus corridor accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Pella?',
+      question: 'When should I plan a move to Pella?',
       answer:
-        'Spring (March–April) and fall (September–November) typically offer the best carrier availability into Marion County on IA-163 and US-63 routes. Summer aligns with corporate transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Avoid scheduling delivery during Tulip Time festival week in early May when downtown traffic restrictions apply.',
+        'Spring (March–April) and fall (September–November) typically offer greater carrier availability into Marion County on IA-163 and US-63 routes. Summer aligns with corporate transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Avoid scheduling delivery during Tulip Time festival week in early May when downtown traffic restrictions apply.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const pellaIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Pella?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Molengracht or Vermeer corridor accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Molengracht or Vermeer corridor accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Pella compare to Des Moines for moving costs?',

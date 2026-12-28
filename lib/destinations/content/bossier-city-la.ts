@@ -7,12 +7,12 @@ export const bossierCityLaContent: CityHubContent = {
     title:
       'Moving to Bossier City, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bossier City in Bossier Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech-forward Shreveport suburb, Barksdale military influence, casino and healthcare corridors. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bossier City in Bossier Parish? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech-forward Shreveport suburb, Barksdale military influence, casino and healthcare corridors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bossier city la',
       'bossier city la movers',
       'cost to move to bossier city louisiana',
-      'best moving companies bossier city la',
+      'moving companies bossier city la',
       'relocating to bossier parish la',
       'bossier city la interstate moving cost 2026',
       'moving from texas to bossier city la',
@@ -81,15 +81,15 @@ export const bossierCityLaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Bossier Parish as Texas and Florida corporate transfer clusters, summer family relocations before the school year, and Barksdale PCS scheduling windows compress I-20 corridor carrier availability. Texas origins benefit from moderate north Louisiana distances; California relocations involve longer transit windows. Bossier City subdivision shuttle staging, Airline Drive corridor long carries, and military-housing accessorials can add $350–$2,600 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 71111 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Bossier Parish as Texas and Florida corporate transfer clusters, summer family relocations before the school year, and Barksdale PCS scheduling windows compress I-20 corridor carrier availability. Texas origins benefit from moderate north Louisiana distances; California relocations involve longer transit windows. Bossier City subdivision shuttle staging, Airline Drive corridor long carries, and military-housing accessorials can add $350–$2,600 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 71111 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas spillover closings, Barksdale PCS and military transfer windows, and family moves before fall enrollment across Bossier Parish. Spring and fall offer more flexible carrier windows on I-20 corridor routes. Book 6–10 weeks ahead for Plantation Trace and Stockwell Place closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Florida, California, and Mississippi consistently rank among the largest origin states for Bossier City relocations, driven by tech-forward suburban growth, Barksdale Air Force Base influence, casino-and-healthcare corridor employment, and households trading Dallas or Gulf Coast premiums for north Louisiana affordability.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Florida, California, and Mississippi are consistently among the largest origin states for Bossier City relocations, driven by tech-forward suburban growth, Barksdale Air Force Base influence, casino-and-healthcare corridor employment, and households trading Dallas or Gulf Coast premiums for north Louisiana affordability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const bossierCityLaContent: CityHubContent = {
       paragraphs: [
         'Bossier Parish is the primary jurisdiction for Bossier City (ZIP 71111), Benton, Haughton, and East Bossier, with Caddo Parish immediately west covering Shreveport across the Red River. Our Bossier Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with military-adjacent shuttle deliveries, master-planned subdivision accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Bossier City I-20 corridor. Pair a reputable interstate linehaul carrier with a Bossier Parish local crew for final-mile shuttle service when your Plantation Trace gated community, Barksdale-adjacent street, or Airline Drive corridor block requires it. Households still weighing Louisiana corridors should cross-link to our Baton Rouge guide for state-capital comparison, our Prairieville guide for Ascension Parish schools, our Lake Charles guide for energy-boom employment, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 71111.',
-        'Military influence, healthcare corridor employment, and tech-forward suburban growth shape neighborhood preferences across Bossier City. Military families often target Barksdale-adjacent neighborhoods and East Bossier for gate proximity and Bossier Parish school access. Healthcare professionals gravitate toward Airline Drive corridor subdivisions for Willis-Knighton and Ochsner LSU Health Shreveport proximity. Texas spillover households frequently choose Plantation Trace and Stockwell Place for master-planned amenities with I-20 Dallas commute flexibility. Wherever you land in Bossier City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Military influence, healthcare corridor employment, and tech-forward suburban growth shape neighborhood preferences across Bossier City. Military families often target Barksdale-adjacent neighborhoods and East Bossier for gate proximity and Bossier Parish school access. Healthcare professionals gravitate toward Airline Drive corridor subdivisions for Willis-Knighton and Ochsner LSU Health Shreveport proximity. Texas spillover households frequently choose Plantation Trace and Stockwell Place for master-planned amenities with I-20 Dallas commute flexibility. Wherever you land in Bossier City, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const bossierCityLaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const bossierCityLaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for gated-community shuttle staging, Barksdale-adjacent accessorials, and peak-season I-20 corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Bossier City?',
+      question: 'When should I plan a move to Bossier City?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Bossier Parish on I-20 routes. Summer aligns with Texas and Florida corporate transfer clusters, Barksdale PCS windows, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay I-20 corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Bossier Parish on I-20 routes. Summer aligns with Texas and Florida corporate transfer clusters, Barksdale PCS windows, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay I-20 corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -219,7 +219,7 @@ export const bossierCityLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bossier City?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Texas and Mississippi origins often fall toward the lower end due to shorter I-20 distances. Final price depends on exact volume, packing services, military or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Texas and Mississippi origins often fall toward the lower end due to shorter I-20 distances. Final price depends on exact volume, packing services, military or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bossier City compare to Shreveport for moving costs?',

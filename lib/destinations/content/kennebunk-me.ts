@@ -7,12 +7,12 @@ export const kennebunkMeContent: CityHubContent = {
     title:
       'Moving to Kennebunk, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kennebunk in York County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic coastal luxury, Kennebunkport beaches, summer estates, Dock Square, Gooch\'s Beach. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kennebunk in York County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic coastal luxury, Kennebunkport beaches, summer estates, Dock Square, Gooch\'s Beach. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kennebunk me',
       'kennebunk maine movers',
       'cost to move to kennebunk maine',
-      'best moving companies kennebunk me',
+      'moving companies kennebunk me',
       'relocating to york county me',
       'kennebunk me interstate moving cost 2026',
       'kennebunkport maine relocation movers',
@@ -81,15 +81,15 @@ export const kennebunkMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into York County as Massachusetts and New Hampshire spillover closings, Kennebunkport summer-estate transfers, and Gooch\'s Beach tourism traffic compress Route 9 and I-95 Seacoast schedules. Massachusetts and New Hampshire origins benefit from shorter coastal corridor distances; California, Texas, and Florida relocations involve longer transit windows. Kennebunkport waterfront driveway long carries, Ocean Avenue estate shuttle staging, and Dock Square village accessorials can add $450–$3,400 at destination. Ranges reflect Massachusetts, New Hampshire, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04043 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into York County as Massachusetts and New Hampshire spillover closings, Kennebunkport summer-estate transfers, and Gooch\'s Beach tourism traffic compress Route 9 and I-95 Seacoast schedules. Massachusetts and New Hampshire origins benefit from shorter coastal corridor distances; California, Texas, and Florida relocations involve longer transit windows. Kennebunkport waterfront driveway long carries, Ocean Avenue estate shuttle staging, and Dock Square village accessorials can add $450–$3,400 at destination. Ranges reflect Massachusetts, New Hampshire, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04043 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts spillover closings, Kennebunkport summer-estate transfers, and Gooch\'s Beach tourism season. Spring and fall offer more flexible carrier windows on Route 9 and I-95 Seacoast routes. Book 8–12 weeks ahead for Ocean Avenue closings and July–August peak windows when historic-coastal-luxury relocations compress carrier availability.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New Hampshire, New York, California, Texas, and Florida consistently rank among the largest origin states for Kennebunk relocations, driven by Kennebunkport beach access, Dock Square village culture, summer-estate inventory, Gooch\'s Beach recreation, and households trading Boston, Nantucket, and Palm Beach premiums for The Kennebunks refined seaside living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New Hampshire, New York, California, Texas, and Florida are consistently among the largest origin states for Kennebunk relocations, driven by Kennebunkport beach access, Dock Square village culture, summer-estate inventory, Gooch\'s Beach recreation, and households trading Boston, Nantucket, and Palm Beach premiums for The Kennebunks refined seaside living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const kennebunkMeContent: CityHubContent = {
       paragraphs: [
         'York County is the primary jurisdiction for Kennebunk (ZIP 04043), Kennebunkport, and surrounding Seacoast Maine communities. Our York County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kennebunkport waterfront deliveries, Ocean Avenue estate accessorial protocols, and Dock Square village shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into The Kennebunks corridor, with California, Texas, and Florida cross-country routes serving estate-market relocations seasonally. Pair a reputable interstate linehaul carrier with a York County local crew for final-mile shuttle service when your summer estate, Kennebunkport waterfront home, or Dock Square village property requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Falmouth guide for affluent-suburban comparison, our South Portland guide for waterfront commercial corridors, our Brunswick guide for Bowdoin college-town living, our Bangor guide for central Maine value, our Biddeford guide for mill-district comeback comparison, our Camden guide for harbor-village Midcoast comparison, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our Texas statewide hub, our Florida statewide hub, our California statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04043.',
-        'Portland executive employment spillover, Kennebunkport summer-estate demand, and Massachusetts-Florida coastal-luxury relocations shape neighborhood preferences across Kennebunk. Executive professionals often target Ocean Avenue and Lower Village for Portland commute proximity. Waterfront buyers gravitate toward Kennebunkport harbor inventory and Gooch\'s Beach corridors. Retirees from Florida and California frequently choose captain\'s homes for Dock Square walkability. Families target Lower Village colonials with beach and school access. Wherever you land in Kennebunk, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Portland executive employment spillover, Kennebunkport summer-estate demand, and Massachusetts-Florida coastal-luxury relocations shape neighborhood preferences across Kennebunk. Executive professionals often target Ocean Avenue and Lower Village for Portland commute proximity. Waterfront buyers gravitate toward Kennebunkport harbor inventory and Gooch\'s Beach corridors. Retirees from Florida and California frequently choose captain\'s homes for Dock Square walkability. Families target Lower Village colonials with beach and school access. Wherever you land in Kennebunk, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -192,7 +192,7 @@ export const kennebunkMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -233,9 +233,9 @@ export const kennebunkMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, antique collections, boating gear, patio furniture, and home-office setups. Adjust expectations upward for Kennebunkport waterfront driveway long carries, Ocean Avenue estate shuttle staging, and Dock Square village accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Kennebunk?',
+      question: 'When should I plan a move to Kennebunk?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into York County on Route 9 and I-95 Seacoast routes. Summer aligns with Massachusetts spillover closings and Kennebunkport summer-estate transfers (May–September) — book 8–12 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into York County on Route 9 and I-95 Seacoast routes. Summer aligns with Massachusetts spillover closings and Kennebunkport summer-estate transfers (May–September) — book 8–12 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -245,7 +245,7 @@ export const kennebunkMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kennebunk?',
       answer:
-        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, estate or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, estate or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kennebunk compare to Portland for moving costs?',

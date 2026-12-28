@@ -7,12 +7,12 @@ export const richmondKyContent: CityHubContent = {
     title:
       'Moving to Richmond, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Richmond in Madison County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-growth EKU commuter bargain, Lake Reba lifestyle, Lexington spillover value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Richmond in Madison County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. High-growth EKU commuter bargain, Lake Reba lifestyle, Lexington spillover value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to richmond ky',
       'richmond ky movers',
       'cost to move to richmond kentucky',
-      'best moving companies richmond ky',
+      'moving companies richmond ky',
       'relocating to madison county ky',
       'richmond ky interstate moving cost 2026',
       'eku richmond relocation',
@@ -81,15 +81,15 @@ export const richmondKyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Madison County as Richmond EKU housing turnover, Lake Reba school-district move-in windows, Lexington spillover closing clusters, and I-75 summer travel congestion compress carrier schedules. Ohio and Indiana origins benefit from moderate regional distances on I-75 and I-64 corridors. EKU campus-area move-day coordination, Lake Reba cul-de-sac shuttle staging, and Richmond downtown historic street long carries can add $300–$2,400 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 40475 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Madison County as Richmond EKU housing turnover, Lake Reba school-district move-in windows, Lexington spillover closing clusters, and I-75 summer travel congestion compress carrier schedules. Ohio and Indiana origins benefit from moderate regional distances on I-75 and I-64 corridors. EKU campus-area move-day coordination, Lake Reba cul-de-sac shuttle staging, and Richmond downtown historic street long carries can add $300–$2,400 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 40475 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with EKU faculty hiring cycles, university housing turnover, Lake Reba school-district move-in dates, and Lexington spillover builder closings. Spring and fall offer more flexible carrier windows on I-75 Bluegrass routes. Book 5–9 weeks ahead for campus-corridor closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida consistently rank among the largest origin states for Richmond relocations, driven by EKU employment, Lexington spillover affordability, Lake Reba lifestyle demand, and households trading Cincinnati and Nashville premiums for Madison County value.',
+      title: 'Prominent Inbound States',
+      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida are consistently among the largest origin states for Richmond relocations, driven by EKU employment, Lexington spillover affordability, Lake Reba lifestyle demand, and households trading Cincinnati and Nashville premiums for Madison County value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const richmondKyContent: CityHubContent = {
       paragraphs: [
         'Madison County is the primary jurisdiction for Richmond (ZIP 40475), Berea, and surrounding eastern Kentucky Bluegrass communities. Our Madison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with EKU campus-area move-day coordination, Lake Reba cul-de-sac protocols, and Richmond downtown historic street shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Madison County. Pair a reputable interstate linehaul carrier with a Madison County local crew for final-mile shuttle service when your EKU corridor address, Lake Reba cul-de-sac, or Richmond downtown historic street requires it. Households still weighing Kentucky destinations should cross-link to our Lexington guide for horse-country and UK research comparison, our Georgetown guide for Toyota manufacturing stability, our Paducah guide for UNESCO Creative City arts culture, our Louisville guide for metro cultural density, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40475.',
-        'EKU employment, Lexington spillover demand, and Lake Reba lifestyle culture shape neighborhood preferences across Richmond. University faculty and staff often target the EKU campus corridor and Lake Reba spillover for employment proximity and recreation access. Ohio and Indiana spillover buyers frequently choose Richmond downtown colonials for walkable character at lower per-square-foot costs than Cincinnati suburbs. Families prioritizing lake-and-trail living gravitate toward Lake Reba while preserving Lexington commute feasibility. Wherever you land in Richmond, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'EKU employment, Lexington spillover demand, and Lake Reba lifestyle culture shape neighborhood preferences across Richmond. University faculty and staff often target the EKU campus corridor and Lake Reba spillover for employment proximity and recreation access. Ohio and Indiana spillover buyers frequently choose Richmond downtown colonials for walkable character at lower per-square-foot costs than Cincinnati suburbs. Families prioritizing lake-and-trail living gravitate toward Lake Reba while preserving Lexington commute feasibility. Wherever you land in Richmond, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const richmondKyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const richmondKyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for EKU campus-area coordination fees, Lake Reba HOA move-day reservations, and Richmond downtown shuttle staging.',
     },
     {
-      question: 'What is the best time of year to move to Richmond?',
+      question: 'When should I plan a move to Richmond?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Madison County on I-75 routes. Summer aligns with EKU housing turnover, Lexington spillover closing season, and Lake Reba school-district move-in windows (May–September) — book 5–9 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end university hiring from Ohio and Illinois origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Madison County on I-75 routes. Summer aligns with EKU housing turnover, Lexington spillover closing season, and Lake Reba school-district move-in windows (May–September) — book 5–9 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end university hiring from Ohio and Illinois origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const richmondKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Richmond?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lake Reba or EKU corridor accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lake Reba or EKU corridor accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Richmond compare to Lexington for moving costs?',

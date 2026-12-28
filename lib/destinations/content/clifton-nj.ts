@@ -7,12 +7,12 @@ export const cliftonNjContent: CityHubContent = {
     title:
       'Moving to Clifton, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Clifton in Passaic County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Suburban-urban mix, parks, strong schools, NYC and NJ Transit commuter access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Clifton in Passaic County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Suburban-urban mix, parks, strong schools, NYC and NJ Transit commuter access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to clifton nj',
       'clifton nj movers',
       'cost to move to clifton new jersey',
-      'best moving companies clifton nj',
+      'moving companies clifton nj',
       'relocating to passaic county nj',
       'clifton interstate moving cost 2026',
       'route 3 corridor clifton relocation',
@@ -81,15 +81,15 @@ export const cliftonNjContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Passaic County as family relocations, school-district moves, and NYC-metro spillover closings compress Route 3 corridor schedules. New York and Pennsylvania origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Clifton hillside properties near Garret Mountain and narrow subdivision streets can add shuttle staging and long-carry fees at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 07011 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Passaic County as family relocations, school-district moves, and NYC-metro spillover closings compress Route 3 corridor schedules. New York and Pennsylvania origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Clifton hillside properties near Garret Mountain and narrow subdivision streets can add shuttle staging and long-carry fees at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 07011 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations before the school year, NYC-metro spillover home closings, and summer corporate transfers. Spring and fall offer more flexible carrier windows on Route 3 and Garden State Parkway routes. Book 6–10 weeks ahead for school-district-aligned closings and builder schedules in newer Clifton subdivisions.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, Pennsylvania, Florida, and California consistently rank among the largest origin states for Clifton relocations, driven by Passaic County affordability versus Bergen and Hudson County premiums, well-regarded school districts, Garret Mountain park access, NJ Transit commuter options, and families seeking suburban space with NYC employment reach.',
+      title: 'Prominent Inbound States',
+      body: 'New York, Pennsylvania, Florida, and California are consistently among the largest origin states for Clifton relocations, driven by Passaic County affordability versus Bergen and Hudson County premiums, well-regarded school districts, Garret Mountain park access, NJ Transit commuter options, and families seeking suburban space with NYC employment reach.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const cliftonNjContent: CityHubContent = {
       paragraphs: [
         'Passaic County is the primary jurisdiction for Clifton (ZIP 07011), Paterson, Wayne, Little Falls, and the greater Route 3 northern New Jersey corridor. Our Passaic County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle protocols, hillside staging requirements, and school-season closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the northern New Jersey corridor. Pair a reputable interstate linehaul carrier with a Passaic County local crew for final-mile shuttle service when your hillside property, narrow subdivision street, or multi-family building requires it. Households still weighing Passaic County corridors should cross-link to our Montclair guide for Essex County arts-suburb comparison, our Morristown guide for Morris County alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07011.',
-        'Clifton\'s St. Joseph\'s Health campus adjacency, Route 3 retail and logistics corridor, and Passaic County\'s position between Bergen County premiums and Morris County pricing shape neighborhood demand across the city. Healthcare professionals often target established neighborhoods near major corridors. NJ Transit commuters frequently choose Delawanna and Lakeview for transit proximity. School-focused families cluster in Allwood, Richfield, and tree-lined cul-de-sac blocks. Wherever you land in Passaic County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Clifton\'s St. Joseph\'s Health campus adjacency, Route 3 retail and logistics corridor, and Passaic County\'s position between Bergen County premiums and Morris County pricing shape neighborhood demand across the city. Healthcare professionals often target established neighborhoods near major corridors. NJ Transit commuters frequently choose Delawanna and Lakeview for transit proximity. School-focused families cluster in Allwood, Richfield, and tree-lined cul-de-sac blocks. Wherever you land in Passaic County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const cliftonNjContent: CityHubContent = {
     },
     {
       title: 'Moving to Morristown guide',
-      description: 'Morris County historic downtown and top-ranked suburban alternative.',
+      description: 'Morris County historic downtown and broadly recognized suburban alternative.',
       href: '/moving-to/new-jersey/morristown-nj',
     },
     {
@@ -162,7 +162,7 @@ export const cliftonNjContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const cliftonNjContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, basement storage, patio furniture, and home-office equipment. Adjust expectations upward for Garret Mountain hillside shuttle trucks, narrow subdivision staging, and Route 3 corridor accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Clifton?',
+      question: 'When should I plan a move to Clifton?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Passaic County on northern New Jersey routes. Summer aligns with school-district closing clusters and family moves before the academic year — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Passaic County on northern New Jersey routes. Summer aligns with school-district closing clusters and family moves before the academic year — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -215,7 +215,7 @@ export const cliftonNjContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Clifton?',
       answer:
-        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,200 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,200 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Clifton compare to Montclair for moving costs?',

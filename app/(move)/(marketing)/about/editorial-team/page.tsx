@@ -100,7 +100,7 @@ export default function EditorialTeamPage() {
             </li>
             <li>
               AI tools may assist with drafting, structuring, or organizing public data. They do not
-              invent licenses, reviews, or rankings. Material claims are reviewed before publication.
+              invent licenses or reviews, and listing position is not for sale. Material claims are reviewed before publication.
             </li>
             <li>
               Listing placement and verification badges are not sold. Part of the Ask Trust Hub

@@ -7,12 +7,12 @@ export const bendOrContent: CityHubContent = {
     title:
       'Moving to Bend, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bend or Deschutes County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bend or Deschutes County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bend or',
       'bend oregon movers',
       'cost to move to bend',
-      'best moving companies bend oregon',
+      'moving companies bend oregon',
       'relocating to central oregon',
       'california to bend moving',
       'bend interstate moving cost 2026',
@@ -28,7 +28,7 @@ export const bendOrContent: CityHubContent = {
     'Bend — Oregon\'s outdoor capital — continues to attract California, Washington, Colorado, and Texas households drawn to Mt. Bachelor skiing, Deschutes River recreation, 300+ days of sunshine, craft beer culture, and a thriving remote-worker community willing to accept a higher cost of living for high-desert lifestyle. Our independent directory lets you compare FMCSA-licensed interstate movers serving Deschutes County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Bend and the greater Deschutes County corridor remain one of the highest-intent inbound moving markets in Central Oregon for 2026. Whether you are relocating from the Bay Area, Seattle, Denver, or Austin, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Bend, Sisters, Redmond, and surrounding Deschutes County communities. Interstate shipments into Central Oregon often involve Cascade Pass winter weather windows, foothill driveway access limits, new-build subdivision shuttle requirements, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const bendOrContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Deschutes County. Winter deliveries over Cascade passes may require weather contingency language in your bill of lading. Bend\'s higher cost of living reflects premium destination demand. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Deschutes County. Winter deliveries over Cascade passes may require weather contingency language in your bill of lading. Bend\'s higher cost of living reflects premium destination demand. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'June–September sees the highest inbound volume to Bend as remote workers and outdoor enthusiasts time moves around summer recreation. Book 8–12 weeks ahead for peak closings. Shoulder seasons offer better carrier availability but watch Cascade Pass snow closures October through April.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Washington, Colorado, and Texas consistently rank among the largest origin states for Bend relocations, driven by remote-work flexibility, outdoor lifestyle demand, retirees seeking high-desert sunshine, and households trading coastal humidity for trail access.',
+      title: 'Prominent Inbound States',
+      body: 'California, Washington, Colorado, and Texas are consistently among the largest origin states for Bend relocations, driven by remote-work flexibility, outdoor lifestyle demand, retirees seeking high-desert sunshine, and households trading coastal humidity for trail access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -147,7 +147,7 @@ export const bendOrContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -169,7 +169,7 @@ export const bendOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $3,400 comparing four FMCSA-verified carriers on the same inventory. The Awbrey Butte shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $3,400 comparing four FMCSA-licensed carriers on the same inventory. The Awbrey Butte shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Megan & Tyler R.',
       detail: 'Relocated from Los Angeles to Bend · July 2026',
     },
@@ -193,7 +193,7 @@ export const bendOrContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage gear, outdoor furniture, skis, bikes, and patio sets common in Bend households. Adjust expectations upward for foothill long carries, shuttle trucks, or winter pass delays.',
     },
     {
-      question: 'What is the best time of year to move to Bend?',
+      question: 'When should I plan a move to Bend?',
       answer:
         'May through September offers the most predictable weather for loading and Cascade Pass transit, though it is peak season with 15–25% higher pricing. October through April brings snow on mountain passes that can delay shipments from western origins — build flexible delivery windows into your bill of lading. If you must move in summer, book 8–12 weeks ahead.',
     },
@@ -205,7 +205,7 @@ export const bendOrContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bend?',
       answer:
-        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,200 to $14,000 for full-service interstate transport in 2026. Bend\'s premium destination status and Central Oregon accessorials sit above Willamette Valley averages. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,200 to $14,000 for full-service interstate transport in 2026. Bend\'s premium destination status and Central Oregon accessorials sit above Willamette Valley averages. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Oregon?',

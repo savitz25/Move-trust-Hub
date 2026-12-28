@@ -7,12 +7,12 @@ export const atlantaGaContent: CityHubContent = {
     title:
       'Moving to Atlanta, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Atlanta in Fulton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural and economic heart, BeltLine, Hartsfield-Jackson airline hub, entertainment industry. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Atlanta in Fulton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural and economic heart, BeltLine, Hartsfield-Jackson airline hub, entertainment industry. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to atlanta ga',
       'atlanta ga movers',
       'cost to move to atlanta georgia',
-      'best moving companies atlanta ga',
+      'moving companies atlanta ga',
       'relocating to fulton county ga',
       'atlanta ga interstate moving cost 2026',
       'beltline atlanta relocation',
@@ -81,15 +81,15 @@ export const atlantaGaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Fulton County as New York and California corporate transfer clusters, summer family relocations before the school year, and I-285 Perimeter scheduling peaks compress carrier availability. Florida and Texas origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Midtown high-rise elevator fees, BeltLine shuttle staging, and Buckhead estate accessorials can add $400–$3,200 at destination. Ranges reflect New York, California, Florida, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 30303 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Fulton County as New York and California corporate transfer clusters, summer family relocations before the school year, and I-285 Perimeter scheduling peaks compress carrier availability. Florida and Texas origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Midtown high-rise elevator fees, BeltLine shuttle staging, and Buckhead estate accessorials can add $400–$3,200 at destination. Ranges reflect New York, California, Florida, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 30303 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with New York and California corporate transfer clusters, Fulton County school-year closings, and family moves before fall enrollment. Spring and fall offer more flexible carrier windows on I-75 and I-85 corridor routes. Book 6–10 weeks ahead for Midtown and BeltLine closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, California, Florida, and Texas consistently rank among the largest origin states for Atlanta relocations, driven by Fortune 500 headquarters employment, BeltLine cultural density, Hartsfield-Jackson airline hub connectivity, entertainment-industry spillover, and households trading Northeast or West Coast premiums for capital-city Southeast growth.',
+      title: 'Prominent Inbound States',
+      body: 'New York, California, Florida, and Texas are consistently among the largest origin states for Atlanta relocations, driven by Fortune 500 headquarters employment, BeltLine cultural density, Hartsfield-Jackson airline hub connectivity, entertainment-industry spillover, and households trading Northeast or West Coast premiums for capital-city Southeast growth.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const atlantaGaContent: CityHubContent = {
       heading: 'County-level mover coverage across the Atlanta corridor',
       paragraphs: [
         'Fulton County is the primary jurisdiction for Atlanta city (ZIP 30303), Johns Creek, Alpharetta, and Roswell. Our Fulton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Midtown high-rise elevator deliveries, BeltLine shuttle protocols, and cross-state corporate closing coordination from New York and California origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, California, Florida, and Texas into the Atlanta Metro corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your high-rise, BeltLine property, or Buckhead estate requires it. Households still weighing Georgia corridors should cross-link to our Johns Creek guide for #1-in-Georgia elite comparison, our Alpharetta guide for Technology City living, our Roswell guide for Canton Street river-community character, our Decatur guide for MARTA-connected progressive neighborhoods, our Charlotte guide for Carolinas capital-city comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30303.',
-        'BeltLine cultural density, Fortune 500 employment, and airline-hub connectivity shape neighborhood preferences across Atlanta. Young professionals often target Old Fourth Ward and Inman Park for BeltLine walkability and restaurant density. Corporate transferees gravitate toward Midtown and Buckhead for headquarters proximity and premium inventory. Entertainment-industry professionals frequently choose Westside creative corridors for film-and-production employment access. Wherever you land in Atlanta, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, California, Florida, and Texas into the Atlanta Metro corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your high-rise, BeltLine property, or Buckhead estate requires it. Households still weighing Georgia corridors should cross-link to our Johns Creek guide for Georgia-wide elite comparison, our Alpharetta guide for Technology City living, our Roswell guide for Canton Street river-community character, our Decatur guide for MARTA-connected progressive neighborhoods, our Charlotte guide for Carolinas capital-city comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30303.',
+        'BeltLine cultural density, Fortune 500 employment, and airline-hub connectivity shape neighborhood preferences across Atlanta. Young professionals often target Old Fourth Ward and Inman Park for BeltLine walkability and restaurant density. Corporate transferees gravitate toward Midtown and Buckhead for headquarters proximity and premium inventory. Entertainment-industry professionals frequently choose Westside creative corridors for film-and-production employment access. Wherever you land in Atlanta, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const atlantaGaContent: CityHubContent = {
     },
     {
       title: 'Moving to Johns Creek guide',
-      description: '#1 in Georgia, elite schools, medical facilities, and North Fulton suburban comparison.',
+      description: 'statewide in Georgia, elite schools, medical facilities, and North Fulton suburban comparison.',
       href: '/moving-to/georgia/johns-creek-ga',
     },
     {
@@ -172,7 +172,7 @@ export const atlantaGaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const atlantaGaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for Midtown elevator reservations, BeltLine shuttle staging, and peak-season I-285 Perimeter scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Atlanta?',
+      question: 'When should I plan a move to Atlanta?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Fulton County on I-75 and I-85 routes. Summer aligns with New York and California corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay Perimeter corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Fulton County on I-75 and I-85 routes. Summer aligns with New York and California corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay Perimeter corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -219,7 +219,7 @@ export const atlantaGaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Atlanta?',
       answer:
-        'From New York, California, Florida, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or BeltLine accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, California, Florida, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or BeltLine accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Atlanta compare to North Fulton suburbs for moving costs?',

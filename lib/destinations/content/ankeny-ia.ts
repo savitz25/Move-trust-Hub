@@ -7,12 +7,12 @@ export const ankenyIaContent: CityHubContent = {
     title:
       'Moving to Ankeny, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ankeny in Polk County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Nationally ranked growth, Prairie Trail master plan, excellent Ankeny schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ankeny in Polk County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Nationally recognized growth, Prairie Trail master plan, excellent Ankeny schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ankeny ia',
       'ankeny ia movers',
       'cost to move to ankeny iowa',
-      'best moving companies ankeny ia',
+      'moving companies ankeny ia',
       'relocating to polk county ia',
       'ankeny ia interstate moving cost 2026',
       'prairie trail ankeny relocation',
@@ -28,7 +28,7 @@ export const ankenyIaContent: CityHubContent = {
   heroSubheadline:
     'Ankeny has become one of America\'s fastest-growing inbound suburbs — a Polk County standout where Prairie Trail town-center living, nationally recognized Ankeny Community School District performance, and I-35 corridor access draw households from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida in 2026. Buyers trading Chicagoland or Twin Cities premiums discover Ankeny as a deliberate school-and-lifestyle play: master-planned trail networks, Uptown Ankeny restaurant density, North Ankeny family subdivisions, and new-build inventory at price points that still undercut coastal metros by a wide margin. Our independent directory lets you compare FMCSA-licensed interstate movers serving Ankeny (ZIP 50023), Prairie Trail, North Ankeny, Uptown Ankeny, and surrounding Polk County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Ankeny has posted among Iowa\'s strongest suburban inbound profiles — a Polk County growth story where nationally ranked schools, Prairie Trail master-planned density, and Des Moines metro employment spillover converge for households relocating from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida in 2026. Whether you are accepting a Des Moines corporate transfer into a Prairie Trail townhome, relocating a Chicago family into North Ankeny single-family stock, moving from Minneapolis into an Uptown Ankeny condo, or downsizing from a California metro into a new-build patio home, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Ankeny has posted among Iowa\'s strongest suburban inbound profiles — a Polk County growth story where nationally recognized schools, Prairie Trail master-planned density, and Des Moines metro employment spillover converge for households relocating from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida in 2026. Whether you are accepting a Des Moines corporate transfer into a Prairie Trail townhome, relocating a Chicago family into North Ankeny single-family stock, moving from Minneapolis into an Uptown Ankeny condo, or downsizing from a California metro into a new-build patio home, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Ankeny moves involve Polk County logistics that generic Des Moines guides overlook: Prairie Trail HOA move-day reservations, North Ankeny builder closing clusters along I-35, Uptown mixed-use elevator protocols, summer school-district move-in windows, and Chicagoland origin closing-date alignment on I-80 and I-35 corridors — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Ankeny (ZIP 50023), Prairie Trail, North Ankeny, Uptown Ankeny, and surrounding Polk County neighborhoods — with cross-links to West Des Moines, Des Moines, Waukee, and Iowa City for households still comparing Iowa corridors. Interstate deliveries into new-build subdivisions, town-center condos, and established family streets frequently require shuttle trucks, HOA documentation, long carries, and closing-date alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/iowa.',
   ],
@@ -81,15 +81,15 @@ export const ankenyIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Polk County as Ankeny builder closing clusters, school-district move-in windows, and summer family relocations compress I-35 and I-80 schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many Ankeny inbound moves are regional rather than cross-country. Prairie Trail HOA move-day fees, North Ankeny new-build driveway accessorials, and Uptown elevator reservations can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 50023 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Polk County as Ankeny builder closing clusters, school-district move-in windows, and summer family relocations compress I-35 and I-80 schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many Ankeny inbound moves are regional rather than cross-country. Prairie Trail HOA move-day fees, North Ankeny new-build driveway accessorials, and Uptown elevator reservations can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 50023 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Ankeny builder closing clusters, Ankeny Community School District move-in dates, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-35 and I-80 corridors. Book 6–10 weeks ahead for Prairie Trail closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Wisconsin, California, and Texas consistently rank among the largest origin states for Ankeny relocations, driven by nationally ranked school demand, Prairie Trail master-planned living, Des Moines metro employment spillover, and households trading Chicagoland and Twin Cities premiums for Polk County family-suburb inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Wisconsin, California, and Texas are consistently among the largest origin states for Ankeny relocations, driven by nationally recognized school demand, Prairie Trail master-planned living, Des Moines metro employment spillover, and households trading Chicagoland and Twin Cities premiums for Polk County family-suburb inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const ankenyIaContent: CityHubContent = {
     {
       heading: 'Why families and remote workers are moving to Ankeny in 2026',
       paragraphs: [
-        'Ankeny has earned national attention as one of America\'s fastest-growing suburbs — a Polk County story powered by Ankeny Community School District rankings, Prairie Trail\'s deliberate town-center urbanism, and a housing pipeline that keeps Des Moines metro careers within a twenty-minute commute without capital-city density. Buyers priced out of Naperville, Edina, or coastal tech corridors discover they can target Prairie Trail townhomes, North Ankeny colonials, or Uptown Ankeny walk-ups while preserving insurance-and-finance employment access through a suburb that functions as Iowa\'s school-quality benchmark.',
+        'Ankeny has earned national attention as one of America\'s fastest-growing suburbs — a Polk County story powered by Ankeny Community School District comparisons, Prairie Trail\'s deliberate town-center urbanism, and a housing pipeline that keeps Des Moines metro careers within a twenty-minute commute without capital-city density. Buyers priced out of Naperville, Edina, or coastal tech corridors discover they can target Prairie Trail townhomes, North Ankeny colonials, or Uptown Ankeny walk-ups while preserving insurance-and-finance employment access through a suburb that functions as Iowa\'s school-quality benchmark.',
         'The inbound mix reflects that family-forward value proposition. Illinois spillover households from Chicago suburbs and downstate corridors target Ankeny for I-80 and I-35 convenience and new-build inventory at meaningful discounts versus comparable Chicagoland school districts. Minnesota buyers cross I-35 for Polk County growth at lower carrying costs than many Twin Cities western suburbs. Texas and California remote workers trade Sun Belt and coastal metros for trail-forward suburban living with nationally recognized schools. New York and Florida households increasingly choose Ankeny when Des Moines corporate transfers or hybrid work policies unlock Midwest affordability without sacrificing school outcomes.',
         'Polk County\'s Ankeny footprint extends well beyond ZIP 50023. Prairie Trail captures master-planned town-center density, trail connectivity, and the suburb\'s most visible inbound residential growth. North Ankeny serves established families with large-lot subdivisions, strong school catchments, and builder inventory along the I-35 growth corridor. Uptown Ankeny delivers mixed-use restaurant density, boutique retail, and walkable energy for young professionals who want suburb schools with urban dinner options. Each address type creates different final-mile requirements — a Prairie Trail HOA-gated delivery, a North Ankeny cul-de-sac shuttle, and an Uptown elevator carry should never share the same accessorial assumptions.',
         'If you are comparing Ankeny against West Des Moines, Waukee, or Des Moines proper, factor in school-district boundaries, Prairie Trail HOA protocols, I-35 commute alignment, and whether your carrier maintains direct linehaul from your origin state on Upper Midwest corridors. Ankeny\'s mix of new-build subdivisions, town-center condos, and established family streets means delivery logistics vary dramatically between a Prairie Trail move-day reservation, a North Ankeny driveway unload, and an Uptown mixed-use staging — document your exact address type when requesting quotes.',
@@ -120,7 +120,7 @@ export const ankenyIaContent: CityHubContent = {
       paragraphs: [
         'Polk County is the primary jurisdiction for Ankeny (ZIP 50023), Des Moines, West Des Moines, and surrounding metro communities. Our Polk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Prairie Trail HOA protocols, North Ankeny new-build accessorials, and Uptown mixed-use elevator scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Prairie Trail townhome, North Ankeny cul-de-sac, or Uptown building requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Des Moines guide for capital-city riverwalk living, our Waukee guide for Dallas County trail inventory, our Iowa City guide for university-town culture, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50023.',
-        'School-district demand, Des Moines employment spillover, and Chicagoland buyer volume shape neighborhood preferences across Ankeny. Families prioritizing nationally ranked schools often target North Ankeny and Prairie Trail for walkable town-center amenities. Young professionals frequently choose Uptown Ankeny for restaurant density with short commutes to West Des Moines corporate campuses. Illinois and Minnesota spillover buyers gravitate toward new-build inventory along the I-35 corridor. Wherever you land in Ankeny, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'School-district demand, Des Moines employment spillover, and Chicagoland buyer volume shape neighborhood preferences across Ankeny. Families prioritizing nationally recognized schools often target North Ankeny and Prairie Trail for walkable town-center amenities. Young professionals frequently choose Uptown Ankeny for restaurant density with short commutes to West Des Moines corporate campuses. Illinois and Minnesota spillover buyers gravitate toward new-build inventory along the I-35 corridor. Wherever you land in Ankeny, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const ankenyIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const ankenyIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Prairie Trail HOA move-day fees, North Ankeny shuttle truck staging, and Uptown elevator accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Ankeny?',
+      question: 'When should I plan a move to Ankeny?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Polk County on I-35 and I-80 routes. Summer aligns with builder closing season and Ankeny school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Illinois and Minnesota origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Polk County on I-35 and I-80 routes. Summer aligns with builder closing season and Ankeny school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Illinois and Minnesota origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const ankenyIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Ankeny?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Prairie Trail or North Ankeny accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Prairie Trail or North Ankeny accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Ankeny compare to West Des Moines for moving costs?',

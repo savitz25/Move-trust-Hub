@@ -7,12 +7,12 @@ export const hanoverNhContent: CityHubContent = {
     title:
       'Moving to Hanover, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hanover in Grafton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Dartmouth College Ivy League enclave, Upper Valley scenic living, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hanover in Grafton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Dartmouth College Ivy League enclave, Upper Valley scenic living, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hanover nh',
       'hanover nh movers',
       'cost to move to hanover new hampshire',
-      'best moving companies hanover nh',
+      'moving companies hanover nh',
       'relocating to grafton county nh',
       'hanover nh interstate moving cost 2026',
       'dartmouth college hanover relocation',
@@ -26,7 +26,7 @@ export const hanoverNhContent: CityHubContent = {
       '2026 interstate moving costs to Hanover NH by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Hanover anchors Grafton County as the Upper Valley\'s Ivy League intellectual enclave — a Dartmouth College-powered town where scenic Connecticut River corridor living, Hood Museum and Hopkins Center arts energy, Etna and Lyme village character, and no state income or sales tax draw households from Massachusetts, New York, Connecticut, and California in 2026. Buyers trading Cambridge or Westchester premiums discover Hanover as an academic-relocation play: nationally ranked schools, walkable Main Street village density, White River Junction employment spillover, and housing inventory that keeps Dartmouth faculty, healthcare leadership, and research-economy careers within a compact scenic footprint. Our independent directory lets you compare FMCSA-licensed interstate movers serving Hanover (ZIP 03755), downtown, Etna, and surrounding Grafton County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Hanover anchors Grafton County as the Upper Valley\'s Ivy League intellectual enclave — a Dartmouth College-powered town where scenic Connecticut River corridor living, Hood Museum and Hopkins Center arts energy, Etna and Lyme village character, and no state income or sales tax draw households from Massachusetts, New York, Connecticut, and California in 2026. Buyers trading Cambridge or Westchester premiums discover Hanover as an academic-relocation play: nationally recognized schools, walkable Main Street village density, White River Junction employment spillover, and housing inventory that keeps Dartmouth faculty, healthcare leadership, and research-economy careers within a compact scenic footprint. Our independent directory lets you compare FMCSA-licensed interstate movers serving Hanover (ZIP 03755), downtown, Etna, and surrounding Grafton County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Hanover has emerged as Grafton County\'s highest-intent academic inbound market — a Dartmouth College destination where Ivy League intellectual density, Upper Valley scenic living, and consistent spillover from Massachusetts, New York, Connecticut, and California metros converge for households seeking New Hampshire tax advantages with world-class education and culture in 2026. Whether you are relocating from Cambridge into a College Hill Victorian, accepting a Dartmouth faculty role while targeting Etna corridor inventory, moving from Westchester into a Lyme village home, or downsizing from a California metro into a Hanover condo with genuine Main Street walkability, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Hanover moves involve Grafton County logistics that generic Vermont or New Hampshire guides overlook: narrow College Hill historic streets, rural Upper Valley driveway constraints, I-89 corridor winter accessorials, Dartmouth semester closing clusters, and Connecticut River flood-zone long carries — all legitimate cost drivers that should appear in writing before you book.',
@@ -81,15 +81,15 @@ export const hanoverNhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Grafton County as Dartmouth faculty transitions, Massachusetts and Connecticut tax-advantage closings, and summer family relocations compress I-89 corridor schedules. Massachusetts and Connecticut origins benefit from shorter Northeast distances; California relocations involve longer transit windows. Hanover College Hill walk-up carries, rural Upper Valley shuttle staging, winter ice-and-snow driveway accessorials, and Connecticut River long carries can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 03755 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Grafton County as Dartmouth faculty transitions, Massachusetts and Connecticut tax-advantage closings, and summer family relocations compress I-89 corridor schedules. Massachusetts and Connecticut origins benefit from shorter Northeast distances; California relocations involve longer transit windows. Hanover College Hill walk-up carries, rural Upper Valley shuttle staging, winter ice-and-snow driveway accessorials, and Connecticut River long carries can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 03755 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Dartmouth faculty and staff transitions, Massachusetts and Connecticut tax-advantage closings, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-89 and Route 120 corridor routes. Book 6–10 weeks ahead for College Hill closings and August Dartmouth move-in dates during peak windows — and confirm winter delivery protocols for November through March Upper Valley relocations.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, Connecticut, and California consistently rank among the largest origin states for Hanover relocations, driven by Dartmouth College and Ivy League academic employment, Upper Valley scenic living, no state income or sales tax advantages, nationally ranked schools, and households trading Cambridge and Westchester premiums for intellectual-enclave New Hampshire living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, Connecticut, and California are consistently among the largest origin states for Hanover relocations, driven by Dartmouth College and Ivy League academic employment, Upper Valley scenic living, no state income or sales tax advantages, nationally recognized schools, and households trading Cambridge and Westchester premiums for intellectual-enclave New Hampshire living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const hanoverNhContent: CityHubContent = {
       paragraphs: [
         'Grafton County is the primary jurisdiction for Hanover town (ZIP 03755), Lebanon, and surrounding Upper Valley communities. Our Grafton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with College Hill walk-up deliveries, rural Upper Valley shuttle accessorial protocols, and winter driveway staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Hanover and Upper Valley corridor. Pair a reputable interstate linehaul carrier with a Grafton County local crew for final-mile shuttle service when your walk-up, village home, or narrow rural driveway requires it. Households still weighing New Hampshire corridors should cross-link to our Lebanon guide for Dartmouth-Hitchcock Medical Center and tech-corridor comparison, our Dover guide for Seacoast riverside living, our Amherst guide for Hillsborough County school-district prestige, our Merrimack guide for Nashua–Manchester corridor suburbs, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03755.',
-        'Dartmouth College hiring, Upper Valley healthcare demand, and Massachusetts-New York academic spillover shape neighborhood preferences across Hanover. Faculty and staff often target College Hill and downtown for campus proximity. Families frequently choose Etna and Lyme corridors for village character and school access. Remote workers from California and Connecticut gravitate toward scenic Upper Valley inventory with tax-advantaged carrying costs. Wherever you land in Hanover, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
+        'Dartmouth College hiring, Upper Valley healthcare demand, and Massachusetts-New York academic spillover shape neighborhood preferences across Hanover. Faculty and staff often target College Hill and downtown for campus proximity. Families frequently choose Etna and Lyme corridors for village character and school access. Remote workers from California and Connecticut gravitate toward scenic Upper Valley inventory with tax-advantaged carrying costs. Wherever you land in Hanover, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const hanoverNhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const hanoverNhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, academic library collections, patio furniture, and home-office setups. Adjust expectations upward for College Hill walk-up stairwell carries, rural Upper Valley shuttle staging, and winter ice-and-snow driveway accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Hanover?',
+      question: 'When should I plan a move to Hanover?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Grafton County on I-89 routes. Summer aligns with Dartmouth faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but require confirming ice-and-snow driveway protocols and potential weather-delay contingencies with your carrier on Upper Valley routes.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Grafton County on I-89 routes. Summer aligns with Dartmouth faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but require confirming ice-and-snow driveway protocols and potential weather-delay contingencies with your carrier on Upper Valley routes.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const hanoverNhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hanover?',
       answer:
-        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or rural accessorials, season, and winter delivery conditions. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or rural accessorials, season, and winter delivery conditions. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hanover compare to Lebanon for moving costs?',

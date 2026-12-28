@@ -7,12 +7,12 @@ export const irvingTxContent: CityHubContent = {
     title:
       'Moving to Irving, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Irving? Compare FMCSA-verified movers serving Dallas County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Irving? Compare FMCSA-licensed movers serving Dallas County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to irving tx',
       'irving movers',
       'cost to move to irving',
-      'best moving companies irving',
+      'moving companies irving',
       'relocating to dallas county',
       'irving interstate moving cost 2026',
       'las colinas movers',
@@ -25,7 +25,7 @@ export const irvingTxContent: CityHubContent = {
       '2026 interstate moving costs to Irving TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Irving — Las Colinas corporate corridor and DFW International Airport adjacency in one of north Texas\'s most strategically located suburbs — combines Fortune 500 headquarters density, diverse international communities, and walkable urban villages minutes from the airport. California, Illinois, New York, and Florida consistently rank among the largest origin states for corporate transferees, aviation-adjacent professionals, and households seeking DFW employment without Collin County commute premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Dallas County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Irving — Las Colinas corporate corridor and DFW International Airport adjacency in one of north Texas\'s most strategically located suburbs — combines Fortune 500 headquarters density, diverse international communities, and walkable urban villages minutes from the airport. California, Illinois, New York, and Florida are consistently among the largest origin states for corporate transferees, aviation-adjacent professionals, and households seeking DFW employment without Collin County commute premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Dallas County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into the Las Colinas headquarters corridor, relocating from New York or California for lower taxes and DFW Airport connectivity, or moving a young family from Florida into a Valley Ranch subdivision, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Irving moves involve north DFW logistics that generic state guides overlook: Las Colinas high-rise COI requirements, DFW Airport cargo-area traffic on SH-114 and SH-183, corporate relocation season (May–August) that compresses delivery windows, and international transferee volume requiring precise inventory documentation — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const irvingTxContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Corporate relocation season (May–August) tightens carrier availability into Dallas County — book 8–10 weeks ahead during peak windows. Las Colinas high-rise elevator fees, COI filings, and canal-district shuttle trucks can add $400–$1,500 at destination. DFW Airport corridor traffic on SH-114 may affect delivery scheduling. Ranges reflect 2026–2027 quote patterns from California, Illinois, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Corporate relocation season (May–August) tightens carrier availability into Dallas County — book 8–10 weeks ahead during peak windows. Las Colinas high-rise elevator fees, COI filings, and canal-district shuttle trucks can add $400–$1,500 at destination. DFW Airport corridor traffic on SH-114 may affect delivery scheduling. Ranges reflect 2026–2027 quote patterns from California, Illinois, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with corporate relocation season and family moves before the school year. Spring and fall offer the most flexible carrier windows on north DFW routes. International corporate transferees often compress summer schedules — book early when your employer sets a fixed start date.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Illinois, New York, and Florida consistently rank among the largest origin states for Irving relocations, driven by Las Colinas corporate headquarters transfers, DFW Airport connectivity, no state income tax, and diverse international professional communities.',
+      title: 'Prominent Inbound States',
+      body: 'California, Illinois, New York, and Florida are consistently among the largest origin states for Irving relocations, driven by Las Colinas corporate headquarters transfers, DFW Airport connectivity, no state income tax, and diverse international professional communities.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const irvingTxContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Irving in 2026',
       paragraphs: [
-        'Dallas County\'s Irving anchors the Las Colinas corporate corridor — one of America\'s densest suburban Fortune 500 headquarters clusters outside a downtown CBD. ExxonMobil, Kimberly-Clark, Caterpillar, and dozens of regional headquarters draw sustained corporate transferee volume; DFW International Airport adjacency serves aviation, logistics, and international assignment households; Valley Ranch and south Irving offer family-friendly suburban inventory at price points below Frisco and Plano premiums. For California and New York transplants, the combination of no state income tax, airport connectivity, and walkable Las Colinas urban villages makes Irving a top north DFW inbound destination in 2026 migration data.',
+        'Dallas County\'s Irving anchors the Las Colinas corporate corridor — one of America\'s densest suburban Fortune 500 headquarters clusters outside a downtown CBD. ExxonMobil, Kimberly-Clark, Caterpillar, and dozens of regional headquarters draw sustained corporate transferee volume; DFW International Airport adjacency serves aviation, logistics, and international assignment households; Valley Ranch and south Irving offer family-friendly suburban inventory at price points below Frisco and Plano premiums. For California and New York transplants, the combination of no state income tax, airport connectivity, and walkable Las Colinas urban villages makes Irving a prominent north DFW inbound destination in 2026 migration data.',
         'The inbound mix reflects that corporate density. Transferees from Illinois and New York discover they can afford a Las Colinas condo or Valley Ranch home for what a coastal equivalent costs. Florida households move west seeking Texas tax advantages and DFW employment diversity. Compared to Arlington\'s entertainment corridor or Grand Prairie\'s value suburbs, Irving skews toward corporate headquarters, aviation-adjacent employment, and the highest Las Colinas high-rise accessorial complexity in central DFW.',
         'If you are comparing Irving against Dallas–Fort Worth proper or Arlington, factor in Las Colinas COI and elevator requirements, similar linehaul pricing from most origins, and whether your carrier maintains direct north Texas corporate relocation experience. Irving\'s property mix means delivery logistics vary dramatically between a Las Colinas tower, a Valley Ranch single-family home, and south Irving townhome inventory — document your exact address type when requesting quotes.',
       ],
@@ -125,7 +125,7 @@ export const irvingTxContent: CityHubContent = {
       paragraphs: [
         'Las Colinas forms Irving\'s corporate inbound corridor — high-rise offices, urban village dining along the canals, and walkable mixed-use living minutes from DFW Airport. Moving here means planning around COI filings, freight elevator reservations, loading-dock windows, and limited trailer turnaround on canal-lined streets. Carriers experienced with Las Colinas high-rise protocols save delivery-day disputes.',
         'Valley Ranch and south Irving concentrate established single-family homes, townhome communities, and family-friendly subdivisions popular with Illinois and California downsizers. These deliveries typically allow straightforward suburban trailer access, though HOA move-in rules and SH-183 corridor traffic still affect scheduling. North Irving offers newer apartment and townhome inventory for young professionals seeking DFW connectivity.',
-        'Whichever Irving neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Texas statewide hub to compare Irving with Dallas–Fort Worth, Arlington, Grand Prairie, and Austin before finalizing your destination.',
+        'Whichever Irving neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Texas statewide hub to compare Irving with Dallas–Fort Worth, Arlington, Grand Prairie, and Austin before finalizing your destination.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const irvingTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const irvingTxContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, home-office equipment, and international household goods. Adjust expectations upward for Las Colinas high-rise elevator fees, canal-district shuttle trucks, and COI filing accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Irving?',
+      question: 'When should I plan a move to Irving?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Dallas County. Summer aligns with corporate relocation season (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak corporate transfer periods. Winter generally offers more flexible scheduling except around year-end corporate moves.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Dallas County. Summer aligns with corporate relocation season (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak corporate transfer periods. Winter generally offers more flexible scheduling except around year-end corporate moves.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

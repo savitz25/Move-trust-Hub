@@ -7,12 +7,12 @@ export const batonRougeLaContent: CityHubContent = {
     title:
       'Moving to Baton Rouge, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Baton Rouge in East Baton Rouge Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital, LSU employment, Mississippi River port and industrial jobs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Baton Rouge in East Baton Rouge Parish? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital, LSU employment, Mississippi River port and industrial jobs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to baton rouge la',
       'baton rouge la movers',
       'cost to move to baton rouge louisiana',
-      'best moving companies baton rouge la',
+      'moving companies baton rouge la',
       'relocating to east baton rouge parish la',
       'baton rouge la interstate moving cost 2026',
       'moving from texas to baton rouge la',
@@ -81,15 +81,15 @@ export const batonRougeLaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into East Baton Rouge Parish as Texas and Florida corporate transfer clusters, summer family relocations before the school year, LSU semester transitions, and state-government closing-date windows compress I-10 and I-12 corridor carrier availability. Texas origins benefit from moderate Gulf Coast distances; California relocations involve longer transit windows. Baton Rouge historic-district shuttle staging, riverfront long carries, and port-corridor accessorials can add $350–$2,600 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 70801 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into East Baton Rouge Parish as Texas and Florida corporate transfer clusters, summer family relocations before the school year, LSU semester transitions, and state-government closing-date windows compress I-10 and I-12 corridor carrier availability. Texas origins benefit from moderate Gulf Coast distances; California relocations involve longer transit windows. Baton Rouge historic-district shuttle staging, riverfront long carries, and port-corridor accessorials can add $350–$2,600 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 70801 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas spillover closings, LSU semester transitions, state-legislative session adjacency, and family moves before fall enrollment across East Baton Rouge Parish. Spring and fall offer more flexible carrier windows on I-10 and I-12 corridor routes. Book 6–10 weeks ahead for Garden District and South Baton Rouge closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Florida, California, and Mississippi consistently rank among the largest origin states for Baton Rouge relocations, driven by state-capital government employment, LSU and higher-education hiring, Mississippi River port-industrial jobs, and households trading New Orleans or Florida metro premiums for capital-region riverfront stability.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Florida, California, and Mississippi are consistently among the largest origin states for Baton Rouge relocations, driven by state-capital government employment, LSU and higher-education hiring, Mississippi River port-industrial jobs, and households trading New Orleans or Florida metro premiums for capital-region riverfront stability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const batonRougeLaContent: CityHubContent = {
       paragraphs: [
         'East Baton Rouge Parish is the primary jurisdiction for Baton Rouge (ZIP 70801), Zachary, Central, and the Garden District, with Ascension Parish immediately southeast covering Prairieville suburban spillover and Livingston Parish east covering Denham Springs and Walker corridors. Our East Baton Rouge Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with historic-district shuttle deliveries, riverfront accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Baton Rouge I-10 and I-12 corridor. Pair a reputable interstate linehaul carrier with an East Baton Rouge Parish local crew for final-mile shuttle service when your Garden District historic block, South Baton Rouge subdivision, or port-corridor address requires it. Households still weighing Louisiana corridors should cross-link to our Prairieville guide for Ascension Parish school comparison, our Houma guide for bayou affordability, our Lake Charles guide for energy-boom employment, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70801.',
-        'State-capital employment, LSU hiring, and Mississippi River port-industrial jobs shape neighborhood preferences across Baton Rouge. Government and legal professionals often target Garden District and downtown riverfront blocks for walkable capital-city access. LSU faculty and staff gravitate toward Mid City and university-adjacent neighborhoods. Families frequently choose South Baton Rouge, Zachary, and Central for suburban school access with capital-region employment proximity. Wherever you land in Baton Rouge, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'State-capital employment, LSU hiring, and Mississippi River port-industrial jobs shape neighborhood preferences across Baton Rouge. Government and legal professionals often target Garden District and downtown riverfront blocks for walkable capital-city access. LSU faculty and staff gravitate toward Mid City and university-adjacent neighborhoods. Families frequently choose South Baton Rouge, Zachary, and Central for suburban school access with capital-region employment proximity. Wherever you land in Baton Rouge, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const batonRougeLaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const batonRougeLaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for historic-district shuttle staging, riverfront long carries, and peak-season I-10 corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Baton Rouge?',
+      question: 'When should I plan a move to Baton Rouge?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into East Baton Rouge Parish on I-10 and I-12 routes. Summer aligns with Texas and Florida corporate transfer clusters, LSU semester transitions, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into East Baton Rouge Parish on I-10 and I-12 routes. Summer aligns with Texas and Florida corporate transfer clusters, LSU semester transitions, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -219,7 +219,7 @@ export const batonRougeLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Baton Rouge?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Mississippi and Texas origins often fall toward the lower end due to shorter Gulf Coast distances. Final price depends on exact volume, packing services, historic-district or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Mississippi and Texas origins often fall toward the lower end due to shorter Gulf Coast distances. Final price depends on exact volume, packing services, historic-district or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Baton Rouge compare to New Orleans for moving costs?',

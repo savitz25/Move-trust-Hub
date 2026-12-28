@@ -7,12 +7,12 @@ export const gorhamMeContent: CityHubContent = {
     title:
       'Moving to Gorham, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Gorham in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Suburban boom town, strong schools, University of Southern Maine campus. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Gorham in Cumberland County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Suburban boom town, strong schools, University of Southern Maine campus. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to gorham me',
       'gorham maine movers',
       'cost to move to gorham maine',
-      'best moving companies gorham me',
+      'moving companies gorham me',
       'relocating to cumberland county me',
       'gorham me interstate moving cost 2026',
       'university of southern maine gorham relocation',
@@ -81,15 +81,15 @@ export const gorhamMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New Hampshire spillover closings, school-district relocations, and family moves before the school year compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances. Gorham cul-de-sac shuttle staging, new-construction accessorials, and suburban driveway long carries can add $450–$3,200 at destination. Ranges reflect Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04038 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New Hampshire spillover closings, school-district relocations, and family moves before the school year compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances. Gorham cul-de-sac shuttle staging, new-construction accessorials, and suburban driveway long carries can add $450–$3,200 at destination. Ranges reflect Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04038 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and New Hampshire spillover closings, school-district relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for North Gorham closings and August school-district peak windows when suburban-boom relocations compress carrier availability.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New Hampshire, New York, Rhode Island, and California consistently rank among the largest origin states for Gorham relocations, driven by University of Southern Maine employment, strong school districts, Portland commuter proximity, and households trading Lexington and Bedford premiums for Gorham suburban living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New Hampshire, New York, Rhode Island, and California are consistently among the largest origin states for Gorham relocations, driven by University of Southern Maine employment, strong school districts, Portland commuter proximity, and households trading Lexington and Bedford premiums for Gorham suburban living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const gorhamMeContent: CityHubContent = {
       paragraphs: [
         'Cumberland County is the primary jurisdiction for Gorham (ZIP 04038), Portland, Standish, South Portland, and Brunswick. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with cul-de-sac shuttle deliveries, new-construction accessorial protocols, and suburban driveway staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Greater Portland corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your cul-de-sac, new-build, or narrow village street requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Standish guide for Sebago Lake living, our South Portland guide for waterfront commercial corridors, our Brunswick guide for Bowdoin college-town living, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04038.',
-        'USM hiring, strong school-district demand, and Massachusetts-New Hampshire suburban spillover shape neighborhood preferences across Gorham. University faculty often target Gorham Village and campus corridors for USM proximity. Families frequently choose North Gorham for school-district value. Commuters gravitate toward Little Falls and Route 25 corridors for Portland access. Wherever you land in Gorham, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'USM hiring, strong school-district demand, and Massachusetts-New Hampshire suburban spillover shape neighborhood preferences across Gorham. University faculty often target Gorham Village and campus corridors for USM proximity. Families frequently choose North Gorham for school-district value. Commuters gravitate toward Little Falls and Route 25 corridors for Portland access. Wherever you land in Gorham, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const gorhamMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const gorhamMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, outdoor recreation gear, and home-office setups. Adjust expectations upward for cul-de-sac shuttle staging, new-construction accessorials, and suburban driveway long carries.',
     },
     {
-      question: 'What is the best time of year to move to Gorham?',
+      question: 'When should I plan a move to Gorham?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cumberland County on I-95 routes. Summer aligns with school-district relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cumberland County on I-95 routes. Summer aligns with school-district relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -240,7 +240,7 @@ export const gorhamMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Gorham?',
       answer:
-        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, cul-de-sac or new-build accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, cul-de-sac or new-build accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Gorham compare to Portland for moving costs?',

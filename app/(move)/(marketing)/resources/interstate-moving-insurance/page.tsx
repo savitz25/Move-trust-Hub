@@ -90,7 +90,7 @@ const decisionFactors = [
   },
   {
     title: 'Mover selection',
-    detail: 'Review FMCSA complaint history and authority status on Move Trust Hub. There is no TrustHub score.',
+    detail: 'Review FMCSA complaint history and authority status on Move Trust Hub. The records stay separate.',
   },
   {
     title: 'Declared value accuracy',
@@ -314,7 +314,7 @@ export default function InterstateMovingInsurancePage() {
                       </ul>
 
                       <p className="mt-4 text-sm">
-                        <span className="font-medium text-foreground">Best for: </span>
+                        <span className="font-medium text-foreground">May suit: </span>
                         <span className="text-muted-foreground">{bestFor}</span>
                       </p>
                       <p className="mt-2 text-sm text-muted-foreground">{note}</p>
@@ -423,7 +423,7 @@ export default function InterstateMovingInsurancePage() {
 
           <section>
             <h2 className="mb-2 text-2xl font-semibold tracking-tight">
-              Claims process and best practices
+              Claims process and practical steps
             </h2>
             <p className="mb-4 leading-relaxed text-muted-foreground">
               If damage or loss occurs, reputable movers maintain transparent claims processes.

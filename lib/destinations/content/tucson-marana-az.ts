@@ -7,12 +7,12 @@ export const tucsonMaranaAzContent: CityHubContent = {
     title:
       'Moving to Tucson & Marana, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Tucson, Marana, or greater Pima County? Compare FMCSA-verified movers, estimate costs with our free calculator (ZIP 85701 prefill), and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Tucson, Marana, or greater Pima County? Compare FMCSA-licensed movers, estimate costs with our free calculator (ZIP 85701 prefill), and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tucson az',
       'tucson marana movers',
       'cost to move to tucson arizona',
-      'best moving companies tucson az',
+      'moving companies tucson az',
       'relocating to marana arizona',
       'california to tucson moving',
       'tucson interstate moving cost 2026',
@@ -28,7 +28,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     'Tucson and Marana continue to attract California, Illinois, Washington, and Texas households drawn to southern Arizona\'s relaxed pace, Santa Catalina mountain backdrops, a cooler climate than Phoenix, lower cost of living, and the University of Arizona\'s university-town energy — with fast-growing Marana adding northwest-suburb options along the I-10 corridor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Pima County. Use our free calculator below (prefilled for ZIP 85701), then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Tucson and Marana remain one of the highest-intent inbound moving markets in southern Arizona for 2026. Whether you are relocating from Los Angeles, Chicago, Seattle, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Tucson, Marana, Oro Valley, Catalina Foothills, and surrounding Pima County communities. Interstate shipments into southern Arizona often involve summer heat loading restrictions, monsoon-season delivery contingency windows, foothills driveway access, and northwest-corridor new-build shuttle requirements — all of which affect your final price if they are not disclosed upfront. For statewide context and Phoenix metro comparisons, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const tucsonMaranaAzContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Pima County, with summer heat often limiting loading to early-morning windows. Monsoon season (July–September) can delay southern-Arizona deliveries — confirm contingency language in your bill of lading. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Pima County, with summer heat often limiting loading to early-morning windows. Monsoon season (July–September) can delay southern-Arizona deliveries — confirm contingency language in your bill of lading. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season & Monsoon',
       body: 'May–September sees the highest inbound volume to Tucson and Marana. Book 8–12 weeks ahead for summer closings. June–August heat limits outdoor loading hours, and July–September monsoon storms can push delivery windows by 24–72 hours. October–April offers more flexible scheduling with milder weather.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Illinois, Washington, and Texas consistently rank among the largest origin states for Tucson–Marana relocations, driven by housing cost relief versus coastal metros, retirees seeking mountain views and dry warmth, remote workers, and University of Arizona faculty and healthcare hiring.',
+      title: 'Prominent Inbound States',
+      body: 'California, Illinois, Washington, and Texas are consistently among the largest origin states for Tucson–Marana relocations, driven by housing cost relief versus coastal metros, retirees seeking mountain views and dry warmth, remote workers, and University of Arizona faculty and healthcare hiring.',
     },
     {
       title: 'Local vs. Interstate',
@@ -143,7 +143,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     {
       title: 'Moving to Gilbert, AZ',
       description:
-        'Top-ranked East Valley family suburb — contrast Tucson\'s university-town pace with master-planned growth.',
+        'Broadly recognized East Valley family suburb — contrast Tucson\'s university-town pace with master-planned growth.',
       href: '/moving-to/arizona/gilbert-az',
     },
     {
@@ -153,7 +153,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -180,7 +180,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,400 comparing three FMCSA-verified carriers on the same inventory. The Marana shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,400 comparing three FMCSA-licensed carriers on the same inventory. The Marana shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Jennifer & Mark T.',
       detail: 'Relocated from San Diego to Marana · June 2026',
     },
@@ -204,7 +204,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves with room-by-room inventory including patio and garage contents. Prefill ZIP 85701 for Tucson, then adjust for Marana or Oro Valley deliveries. Add buffer for foothills long carries, summer heat scheduling, and shuttle trucks.',
     },
     {
-      question: 'What is the best time of year to move to Tucson or Marana?',
+      question: 'When should I plan a move to Tucson or Marana?',
       answer:
         'October through April offers the mildest weather, lower seasonal demand, and more flexible delivery windows — ideal for households sensitive to heat. May through September is peak moving season with 15–25% higher pricing and tighter crew availability. If you must move in summer, book 8–12 weeks ahead, schedule loading before 10 a.m., and confirm monsoon-season delivery spread language in your bill of lading. July through September monsoon storms can delay I-10 corridor shipments by one to three days.',
     },
@@ -216,7 +216,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Tucson?',
       answer:
-        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, summer heat accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, summer heat accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Tucson compare to Phoenix for movers and lifestyle?',

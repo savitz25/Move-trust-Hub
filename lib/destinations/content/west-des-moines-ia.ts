@@ -7,12 +7,12 @@ export const westDesMoinesIaContent: CityHubContent = {
     title:
       'Moving to West Des Moines, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to West Des Moines in Polk County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Corporate powerhouse, Jordan Creek corridor, top-rated WDM schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to West Des Moines in Polk County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Corporate powerhouse, Jordan Creek corridor, well-regarded WDM schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to west des moines ia',
       'west des moines ia movers',
       'cost to move to west des moines iowa',
-      'best moving companies west des moines ia',
+      'moving companies west des moines ia',
       'relocating to polk county ia',
       'west des moines ia interstate moving cost 2026',
       'jordan creek west des moines relocation',
@@ -81,15 +81,15 @@ export const westDesMoinesIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Polk County as West Des Moines corporate transfer cycles, Jordan Creek closing clusters, and summer family relocations compress I-80 and I-35 schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many West Des Moines inbound moves are regional rather than cross-country. Jordan Creek mixed-use COI fees, Valley West shuttle staging, and Ashawa gated-community accessorials can add $400–$2,800 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 50266 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Polk County as West Des Moines corporate transfer cycles, Jordan Creek closing clusters, and summer family relocations compress I-80 and I-35 schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many West Des Moines inbound moves are regional rather than cross-country. Jordan Creek mixed-use COI fees, Valley West shuttle staging, and Ashawa gated-community accessorials can add $400–$2,800 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 50266 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with West Des Moines corporate transfer clusters, insurance-sector hiring cycles, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-80 and I-35 corridors. Book 6–10 weeks ahead for Jordan Creek closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Texas, California, and Wisconsin consistently rank among the largest origin states for West Des Moines relocations, driven by insurance-and-finance corporate hiring, Jordan Creek corridor employment, Valley West school demand, and households trading Chicagoland and coastal premiums for Polk County corporate-hub inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Texas, California, and Wisconsin are consistently among the largest origin states for West Des Moines relocations, driven by insurance-and-finance corporate hiring, Jordan Creek corridor employment, Valley West school demand, and households trading Chicagoland and coastal premiums for Polk County corporate-hub inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const westDesMoinesIaContent: CityHubContent = {
     {
       heading: 'Why corporate professionals and families are moving to West Des Moines in 2026',
       paragraphs: [
-        'West Des Moines has posted among Iowa\'s strongest corporate inbound profiles — a Polk County growth story powered by insurance-and-finance headquarters density, Jordan Creek Town Center retail and residential towers, and school districts that consistently rank among the metro\'s best. Buyers priced out of Chicagoland corporate suburbs, Minneapolis western corridors, or Texas employment hubs discover they can target Jordan Creek condos, Valley West colonials, or Ashawa estates while preserving finance-career access through a city that functions as Iowa\'s corporate employment engine.',
+        'West Des Moines has a corporate inbound profile shaped by insurance-and-finance headquarters density, Jordan Creek Town Center retail and residential towers, and metro school districts. Buyers comparing Chicagoland corporate suburbs, Minneapolis western corridors, or Texas employment hubs can consider Jordan Creek condos, Valley West colonials, or Ashawa estates while preserving finance-career access.',
         'The inbound mix reflects that corporate-and-family value proposition. Illinois spillover households from Chicago and Naperville target West Des Moines for I-80 convenience and Jordan Creek inventory at meaningful discounts versus comparable Chicagoland corporate corridors. Texas buyers accept Des Moines insurance-sector transfers with shorter commutes than many Dallas-Fort Worth alternatives when hybrid policies apply. Minnesota families cross I-35 for Valley West schools at lower carrying costs than many Twin Cities western suburbs. California and New York remote workers trade coastal metros for a city that still feels connected to corporate energy while offering Ashawa estate options and Clive-border trail access.',
         'Polk County\'s West Des Moines footprint extends well beyond ZIP 50266. Jordan Creek captures mixed-use tower density, regional retail gravity, and the city\'s most visible inbound residential growth along the corporate campus corridor. Valley West serves established families with strong school catchments and single-family inventory at graduated price points. The Clive border adds trail-connected subdivisions with distinct Polk-Dallas county logistics. Ashawa preserves estate-scale lots and gated-community character with premium delivery requirements. Each address type creates different final-mile requirements — a Jordan Creek freight elevator delivery, a Valley West cul-de-sac shuttle, and an Ashawa gated entry should never share the same accessorial assumptions.',
         'If you are comparing West Des Moines against Ankeny, Des Moines proper, or Waukee, factor in corporate employment density, Jordan Creek tower protocols, Valley West school boundaries, and whether your carrier maintains direct linehaul from your origin state on I-80 or I-35 corridors. West Des Moines\'s mix of mixed-use towers, corporate-corridor townhomes, and estate subdivisions means delivery logistics vary dramatically between a Jordan Creek COI delivery, a Valley West shuttle truck, and an Ashawa long carry — document your exact address type when requesting quotes.',
@@ -119,8 +119,8 @@ export const westDesMoinesIaContent: CityHubContent = {
       heading: 'County-level mover coverage across the West Des Moines corridor',
       paragraphs: [
         'Polk County is the primary jurisdiction for West Des Moines (ZIP 50266), Des Moines, Ankeny, and surrounding metro communities. Our Polk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Jordan Creek tower protocols, Valley West shuttle staging, and Ashawa gated-community accessorials.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Jordan Creek tower, Valley West cul-de-sac, or Ashawa estate requires it. Households still weighing Iowa destinations should cross-link to our Ankeny guide for nationally ranked school-suburb comparison, our Des Moines guide for capital-city riverwalk culture, our Waukee guide for Dallas County trail growth, our Iowa City guide for university-town alternatives, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50266.',
-        'Corporate transfer volume, Jordan Creek employment density, and Illinois spillover buying shape neighborhood preferences across West Des Moines. Finance and insurance professionals often target Jordan Creek for walkable tower living near corporate campuses. Families prioritizing schools gravitate toward Valley West and Clive-border inventory. Texas and California transfer households frequently choose Ashawa and western Polk County estates for space at Midwest price points. Wherever you land in West Des Moines, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Jordan Creek tower, Valley West cul-de-sac, or Ashawa estate requires it. Households still weighing Iowa destinations should cross-link to our Ankeny guide for nationally recognized school-suburb comparison, our Des Moines guide for capital-city riverwalk culture, our Waukee guide for Dallas County trail growth, our Iowa City guide for university-town alternatives, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50266.',
+        'Corporate transfer volume, Jordan Creek employment density, and Illinois spillover buying shape neighborhood preferences across West Des Moines. Finance and insurance professionals often target Jordan Creek for walkable tower living near corporate campuses. Families prioritizing schools gravitate toward Valley West and Clive-border inventory. Texas and California transfer households frequently choose Ashawa and western Polk County estates for space at Midwest price points. Wherever you land in West Des Moines, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const westDesMoinesIaContent: CityHubContent = {
     },
     {
       title: 'Moving to Ankeny guide',
-      description: 'Prairie Trail growth and nationally ranked school-suburb comparison.',
+      description: 'Prairie Trail growth and nationally recognized school-suburb comparison.',
       href: '/moving-to/iowa/ankeny-ia',
     },
     {
@@ -172,7 +172,7 @@ export const westDesMoinesIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const westDesMoinesIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Jordan Creek COI and elevator fees, Valley West shuttle truck staging, and Ashawa gated-community accessorials.',
     },
     {
-      question: 'What is the best time of year to move to West Des Moines?',
+      question: 'When should I plan a move to West Des Moines?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Polk County on I-80 and I-35 routes. Summer aligns with corporate transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end insurance-sector hiring from Illinois and Texas origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Polk County on I-80 and I-35 routes. Summer aligns with corporate transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end insurance-sector hiring from Illinois and Texas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const westDesMoinesIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to West Des Moines?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Jordan Creek or Valley West accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Jordan Creek or Valley West accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does West Des Moines compare to Des Moines for moving costs?',

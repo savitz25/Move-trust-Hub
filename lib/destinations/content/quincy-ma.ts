@@ -7,12 +7,12 @@ export const quincyMaContent: CityHubContent = {
     title:
       'Moving to Quincy, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Quincy in Norfolk County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. City of Presidents, Red Line access, revitalized downtown, ocean proximity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Quincy in Norfolk County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. City of Presidents, Red Line access, revitalized downtown, ocean proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to quincy ma',
       'quincy ma movers',
       'cost to move to quincy massachusetts',
-      'best moving companies quincy ma',
+      'moving companies quincy ma',
       'relocating to norfolk county ma',
       'quincy ma interstate moving cost 2026',
       'city of presidents quincy relocation',
@@ -81,15 +81,15 @@ export const quincyMaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Norfolk County as South Shore school-year closings, Red Line corridor lease turnover, and summer family moves compress Quincy Center schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Quincy triple-decker stairwell fees, Marina Bay high-rise COI costs, and waterfront shuttle staging can add $400–$2,500 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02169 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Norfolk County as South Shore school-year closings, Red Line corridor lease turnover, and summer family moves compress Quincy Center schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Quincy triple-decker stairwell fees, Marina Bay high-rise COI costs, and waterfront shuttle staging can add $400–$2,500 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02169 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with South Shore school-year closings, Red Line corridor lease turnover, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-93 and Route 3 routes. Book 6–10 weeks ahead for Quincy Center closings and Marina Bay waterfront move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, California, and Florida consistently rank among the largest origin states for Quincy relocations, driven by Red Line Boston access, revitalized downtown dining, ocean-proximate neighborhoods, South Shore affordability versus inner-ring Boston, and households trading Brooklyn and Back Bay premiums for City of Presidents inventory.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, California, and Florida are consistently among the largest origin states for Quincy relocations, driven by Red Line Boston access, revitalized downtown dining, ocean-proximate neighborhoods, South Shore affordability versus inner-ring Boston, and households trading Brooklyn and Back Bay premiums for City of Presidents inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const quincyMaContent: CityHubContent = {
       paragraphs: [
         'Norfolk County is the primary jurisdiction for Quincy city (ZIP 02169), Brookline, Dedham, and surrounding South Shore communities. Our Norfolk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with triple-decker stairwell deliveries, Marina Bay waterfront COI protocols, and Red Line corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the South Shore Quincy corridor. Pair a reputable interstate linehaul carrier with a Norfolk County local crew for final-mile shuttle service when your triple-decker, waterfront condo, or narrow street property requires it. Households still weighing Greater Boston corridors should cross-link to our Brookline guide for prestigious urban-suburban comparison, our Cambridge guide for Kendall Square innovation, our Malden guide for Orange Line value, our Newton guide for Garden City schools, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02169.',
-        'Red Line commuter demand, revitalized downtown development, and New York-New Jersey spillover volume shape neighborhood preferences across Quincy. Finance and healthcare professionals often target Quincy Center and North Quincy for T access. New York and New Jersey spillover buyers frequently choose Wollaston and Merrymount for ocean-proximate inventory. Waterfront households gravitate toward Marina Bay and Adams Shore. Wherever you land in Quincy, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Red Line commuter demand, revitalized downtown development, and New York-New Jersey spillover volume shape neighborhood preferences across Quincy. Finance and healthcare professionals often target Quincy Center and North Quincy for T access. New York and New Jersey spillover buyers frequently choose Wollaston and Merrymount for ocean-proximate inventory. Waterfront households gravitate toward Marina Bay and Adams Shore. Wherever you land in Quincy, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const quincyMaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const quincyMaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for North Quincy triple-decker stairwell carries, Marina Bay high-rise COI fees, and Wollaston waterfront shuttle staging.',
     },
     {
-      question: 'What is the best time of year to move to Quincy?',
+      question: 'When should I plan a move to Quincy?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Norfolk County on I-93 and Route 3 routes. Summer aligns with South Shore school-year closing clusters and Red Line corridor lease turnover (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Norfolk County on I-93 and Route 3 routes. Summer aligns with South Shore school-year closing clusters and Red Line corridor lease turnover (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const quincyMaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Quincy?',
       answer:
-        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, triple-decker or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, triple-decker or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Quincy compare to Brookline for moving costs?',

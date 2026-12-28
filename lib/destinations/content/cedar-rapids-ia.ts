@@ -7,12 +7,12 @@ export const cedarRapidsIaContent: CityHubContent = {
     title:
       'Moving to Cedar Rapids, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cedar Rapids in Linn County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Five Seasons affordability, manufacturing hub, Cedar River corridor, Czech Village charm. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cedar Rapids in Linn County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Five Seasons affordability, manufacturing hub, Cedar River corridor, Czech Village charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cedar rapids ia',
       'cedar rapids ia movers',
       'cost to move to cedar rapids iowa',
-      'best moving companies cedar rapids ia',
+      'moving companies cedar rapids ia',
       'relocating to linn county ia',
       'cedar rapids ia interstate moving cost 2026',
       'five seasons cedar rapids relocation',
@@ -81,15 +81,15 @@ export const cedarRapidsIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Linn County as I-380 corridor closing clusters, manufacturing transfer cycles, and summer family relocations compress Cedar Rapids delivery schedules. Illinois and Wisconsin origins benefit from moderate eastern-Iowa distances — many Cedar Rapids inbound moves are regional rather than fully cross-country. Czech Village long carries, New Bohemia street-accessorials, and Marion spillover shuttle staging can add $300–$2,400 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 52401 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Linn County as I-380 corridor closing clusters, manufacturing transfer cycles, and summer family relocations compress Cedar Rapids delivery schedules. Illinois and Wisconsin origins benefit from moderate eastern-Iowa distances — many Cedar Rapids inbound moves are regional rather than fully cross-country. Czech Village long carries, New Bohemia street-accessorials, and Marion spillover shuttle staging can add $300–$2,400 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 52401 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Linn County closing clusters, manufacturing corporate relocations, and family moves before the academic year. Spring and fall offer more flexible carrier windows on I-380 and I-80 corridors. Book 6–10 weeks ahead for Czech Village and Marion spillover closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida consistently rank among the largest origin states for Cedar Rapids relocations, driven by Five Seasons housing affordability, manufacturing employment stability, Czech Village cultural appeal, Cedar River recreation access, and households trading coastal and Chicagoland premiums for Linn County river-city inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida are consistently among the largest origin states for Cedar Rapids relocations, driven by Five Seasons housing affordability, manufacturing employment stability, Czech Village cultural appeal, Cedar River recreation access, and households trading coastal and Chicagoland premiums for Linn County river-city inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const cedarRapidsIaContent: CityHubContent = {
       paragraphs: [
         'Linn County is the primary jurisdiction for Cedar Rapids (ZIP 52401), Marion, and surrounding eastern Iowa communities along the Cedar River corridor. Our Linn County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Czech Village street-access constraints, New Bohemia loft deliveries, and Marion spillover shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-380 corridor lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Linn County. Pair a reputable interstate linehaul carrier with a Linn County local crew for final-mile shuttle service when your Czech Village bungalow, New Bohemia loft, or Marion cul-de-sac requires it. Households still weighing Iowa destinations should cross-link to our Dubuque guide for Mississippi bluff architecture comparison, our Iowa City guide for university-town culture, our Des Moines guide for capital-city corporate corridor inventory, our Ames guide for Iowa State innovation corridor living, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52401.',
-        'Manufacturing transfer volume, Illinois commuter demand, and Five Seasons affordability branding shape neighborhood preferences across Cedar Rapids. Young professionals and creatives often target New Bohemia and Czech Village for walkable density. Illinois and Wisconsin spillover buyers frequently choose Marion spillover colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Marion inventory. Wherever you land in Cedar Rapids, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Manufacturing transfer volume, Illinois commuter demand, and Five Seasons affordability branding shape neighborhood preferences across Cedar Rapids. Young professionals and creatives often target New Bohemia and Czech Village for walkable density. Illinois and Wisconsin spillover buyers frequently choose Marion spillover colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Marion inventory. Wherever you land in Cedar Rapids, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const cedarRapidsIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const cedarRapidsIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Czech Village long carries, New Bohemia street-accessorials, and Marion spillover shuttle truck staging.',
     },
     {
-      question: 'What is the best time of year to move to Cedar Rapids?',
+      question: 'When should I plan a move to Cedar Rapids?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Linn County on I-380 and I-80 routes. Summer aligns with manufacturing transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate hiring from Illinois origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Linn County on I-380 and I-80 routes. Summer aligns with manufacturing transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate hiring from Illinois origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const cedarRapidsIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Cedar Rapids?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Czech Village or Marion accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Czech Village or Marion accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Cedar Rapids compare to Des Moines for moving costs?',

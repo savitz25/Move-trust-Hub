@@ -7,12 +7,12 @@ export const siouxFallsSdContent: CityHubContent = {
     title:
       'Moving to Sioux Falls, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sioux Falls in Minnehaha County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Economic engine along the Big Sioux River, healthcare and finance employment, downtown revival, McKennan Park, All Saints. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sioux Falls in Minnehaha County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Economic engine along the Big Sioux River, healthcare and finance employment, downtown revival, McKennan Park, All Saints. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sioux falls sd',
       'sioux falls south dakota movers',
       'cost to move to sioux falls south dakota',
-      'best moving companies sioux falls sd',
+      'moving companies sioux falls sd',
       'relocating to minnehaha county sd',
       'sioux falls sd interstate moving cost 2026',
       'big sioux river sioux falls relocation',
@@ -81,15 +81,15 @@ export const siouxFallsSdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Minnehaha County as school-year closing clusters, downtown loft move-in windows, and Minnesota-Iowa spillover family relocations compress I-29 and Sioux Falls corridor schedules. Sioux Falls commands metro-tier pricing — linehaul and destination accessorials often exceed Brookings and Watertown from the same origin. McKennan Park cul-de-sac shuttle truck staging, downtown narrow-block long carries, and All Saints mature-tree canopy accessorials can add $400–$3,000 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 57104 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Minnehaha County as school-year closing clusters, downtown loft move-in windows, and Minnesota-Iowa spillover family relocations compress I-29 and Sioux Falls corridor schedules. Sioux Falls commands metro-tier pricing — linehaul and destination accessorials often exceed Brookings and Watertown from the same origin. McKennan Park cul-de-sac shuttle truck staging, downtown narrow-block long carries, and All Saints mature-tree canopy accessorials can add $400–$3,000 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 57104 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Minnehaha County school-district closing clusters, healthcare employment transfer windows, and Minnesota-Iowa spillover family relocations. August school-year peaks compress carrier availability on I-29 and 41st Street corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for McKennan Park closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Sioux Falls relocations, driven by no state income tax, healthcare-and-finance employment density, Big Sioux River downtown culture, and households trading Twin Cities, Des Moines, and coastal premiums for Minnehaha County\'s economic-engine inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Sioux Falls relocations, driven by no state income tax, healthcare-and-finance employment density, Big Sioux River downtown culture, and households trading Twin Cities, Des Moines, and coastal premiums for Minnehaha County\'s economic-engine inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const siouxFallsSdContent: CityHubContent = {
       paragraphs: [
         'Minnehaha County is the primary jurisdiction for Sioux Falls (ZIP 57104), Brandon, and surrounding metro communities. Our Minnehaha County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with McKennan Park cul-de-sac shuttle deliveries, downtown narrow-street protocols, and All Saints mature-canopy accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Minnesota, Iowa, Nebraska, and Colorado into the Sioux Falls Minnehaha corridor. Pair a reputable interstate linehaul carrier with a Minnehaha County local crew for final-mile shuttle service when your McKennan Park cul-de-sac, downtown walk-up, or All Saints mature-canopy home requires it. Households still weighing South Dakota destinations should cross-link to our Harrisburg guide for explosive master-planned growth comparison, our Brandon guide for premium Brandon Valley school enclave inventory, our Tea guide for neighborly commuter safe-haven corridors, our Rapid City guide for Black Hills gateway living, our Brookings guide for SDSU brainy college-town culture, our Watertown guide for Lake Kampeska recreation inventory, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57104.',
-        'Healthcare employment density, finance-sector hiring, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Sioux Falls. Corporate professionals often target McKennan Park and All Saints for school-outcome prestige and deliberate employment-corridor alignment. Families prioritizing downtown walkability gravitate toward Big Sioux River corridors while preserving Minnehaha County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose McKennan Park and All Saints corridor ranches for established inventory at lower carrying costs than coastal metros — though still at metro-tier premiums versus eastern South Dakota college-town alternatives. Wherever you land in Sioux Falls, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Healthcare employment density, finance-sector hiring, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Sioux Falls. Corporate professionals often target McKennan Park and All Saints for school-outcome prestige and deliberate employment-corridor alignment. Families prioritizing downtown walkability gravitate toward Big Sioux River corridors while preserving Minnehaha County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose McKennan Park and All Saints corridor ranches for established inventory at lower carrying costs than coastal metros — though still at metro-tier premiums versus eastern South Dakota college-town alternatives. Wherever you land in Sioux Falls, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const siouxFallsSdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const siouxFallsSdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for McKennan Park cul-de-sac shuttle truck staging, downtown narrow-block long carries, and All Saints mature-tree canopy accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Sioux Falls?',
+      question: 'When should I plan a move to Sioux Falls?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Minnehaha County on I-29 routes. Summer aligns with school-year closing clusters and healthcare employment transfer windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins. Winter moves require flexible delivery windows and cold-weather handling protocols.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Minnehaha County on I-29 routes. Summer aligns with school-year closing clusters and healthcare employment transfer windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins. Winter moves require flexible delivery windows and cold-weather handling protocols.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const siouxFallsSdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Sioux Falls?',
       answer:
-        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, McKennan Park or downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, McKennan Park or downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Sioux Falls compare to Tea for moving costs?',

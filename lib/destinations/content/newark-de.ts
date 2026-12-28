@@ -7,12 +7,12 @@ export const newarkDeContent: CityHubContent = {
     title:
       'Moving to Newark, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Newark in New Castle County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. University of Delaware college town, Main Street walkability, Christiana spillover. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Newark in New Castle County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. University of Delaware college town, Main Street walkability, Christiana spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to newark de',
       'newark de movers',
       'cost to move to newark delaware',
-      'best moving companies newark de',
+      'moving companies newark de',
       'relocating to university of delaware',
       'newark de interstate moving cost 2026',
       'main street newark de relocation',
@@ -81,15 +81,15 @@ export const newarkDeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into New Castle County as University of Delaware August move-in windows, faculty arrival cycles, and summer family relocations compress Route 896 and I-95 schedules. Philadelphia and Baltimore origins benefit from short Mid-Atlantic distances — many Newark inbound moves are regional rather than cross-country. Main Street apartment elevator fees, Christiana townhome COI requirements, and North Newark shuttle staging can add $350–$2,500 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19711 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into New Castle County as University of Delaware August move-in windows, faculty arrival cycles, and summer family relocations compress Route 896 and I-95 schedules. Philadelphia and Baltimore origins benefit from short Mid-Atlantic distances — many Newark inbound moves are regional rather than cross-country. Main Street apartment elevator fees, Christiana townhome COI requirements, and North Newark shuttle staging can add $350–$2,500 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19711 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'Late July through August aligns with University of Delaware student and faculty arrival, compressing carrier availability around Main Street and campus-adjacent neighborhoods. Spring (March–May) and early fall (September–October) offer more flexible windows on I-95 and Route 896 corridors. Book 6–10 weeks ahead for August closings tied to academic calendars.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Pennsylvania, New Jersey, Maryland, California, and Texas consistently rank among the largest origin states for Newark relocations, driven by University of Delaware faculty hiring, Main Street walkable living, Christiana retail-corridor employment, no-sales-tax advantage, and households trading Philadelphia and Baltimore premiums for New Castle County college-town inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Pennsylvania, New Jersey, Maryland, California, and Texas are consistently among the largest origin states for Newark relocations, driven by University of Delaware faculty hiring, Main Street walkable living, Christiana retail-corridor employment, no-sales-tax advantage, and households trading Philadelphia and Baltimore premiums for New Castle County college-town inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const newarkDeContent: CityHubContent = {
       paragraphs: [
         'Newark occupies a distinctive niche in northern Delaware — neither Wilmington\'s banking density nor Hockessin\'s estate isolation, but a University of Delaware city where academic hiring, Main Street social energy, and Christiana retail-corridor convenience create a relocation profile unlike any other Delaware market. Faculty and staff accepting UD appointments discover a walkable downtown with independent restaurants, a farmers market rhythm, and housing stock that stretches from historic North Newark colonials to newer Christiana townhome clusters within minutes of I-95.',
         'The inbound mix reflects that academic-and-suburban blend. Pennsylvania households from Philadelphia, West Chester, and Lancaster target Newark for UD employment and no-sales-tax purchasing power. Maryland buyers from Baltimore and Elkton cross state lines for Pike Creek school corridors and lower property-tax structures. New Jersey families discover Christiana and North Newark inventory at price points well below comparable Mercer County suburbs. Remote workers from California and Texas trade larger metros for a city where Blue Hens football weekends, Main Street festivals, and Amtrak-adjacent regional access preserve Northeast connectivity without urban carrying costs.',
-        'Newark\'s neighborhood geography rewards buyers who understand spillover dynamics. Main Street and the campus core deliver apartment and condo density with the highest walkability scores in northern Delaware. North Newark preserves tree-lined colonial streets and established school catchments favored by tenure-track families. Christiana captures mall-adjacent townhome growth and Route 1 commercial convenience. Pike Creek spillover — technically its own census-designated area but functionally part of many Newark relocation searches — offers larger-lot subdivisions and top-rated Appoquinimink-adjacent schools. Each micro-market creates different delivery logistics: a Main Street third-floor walk-up, a Christiana HOA-gated community, and a North Newark driveway unload should never share identical accessorial assumptions.',
+        'Newark\'s neighborhood geography rewards buyers who understand spillover dynamics. Main Street and the campus core deliver apartment and condo density with the highest walkability measures in northern Delaware. North Newark preserves tree-lined colonial streets and established school catchments favored by tenure-track families. Christiana captures mall-adjacent townhome growth and Route 1 commercial convenience. Pike Creek spillover — technically its own census-designated area but functionally part of many Newark relocation searches — offers larger-lot subdivisions and well-regarded Appoquinimink-adjacent schools. Each micro-market creates different delivery logistics: a Main Street third-floor walk-up, a Christiana HOA-gated community, and a North Newark driveway unload should never share identical accessorial assumptions.',
         'If you are comparing Newark against Wilmington, Hockessin, or Middletown, factor in academic-calendar timing, Main Street parking constraints during UD events, Christiana apartment protocols, and whether your carrier has experience with August faculty-arrival surges. Newark\'s college-town rhythm means carrier availability tightens predictably every late summer — plan your closing date and quote comparison accordingly.',
       ],
     },
@@ -120,7 +120,7 @@ export const newarkDeContent: CityHubContent = {
       paragraphs: [
         'New Castle County is the primary jurisdiction for Newark (ZIP 19711), Wilmington, Hockessin, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Main Street apartment deliveries, Christiana townhome COI filings, and North Newark shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 corridor lanes from Pennsylvania, Maryland, New Jersey, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Main Street walk-up, Christiana gated community, or Pike Creek cul-de-sac requires it. Households still weighing northern Delaware destinations should cross-link to our Wilmington guide for banking-corridor urban comparison, our Hockessin guide for affluent estate inventory, our Middletown guide for master-planned family growth, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19711.',
-        'University hiring cycles, Christiana retail employment, and Philadelphia commuter spillover shape neighborhood preferences across Newark. Faculty and young professionals often target Main Street and campus-adjacent apartments for walkability. Tenure-track families frequently choose North Newark colonials for school catchments and neighborhood stability. Buyers prioritizing newer construction and mall convenience gravitate toward Christiana and Pike Creek spillover inventory. Wherever you land in Newark, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'University hiring cycles, Christiana retail employment, and Philadelphia commuter spillover shape neighborhood preferences across Newark. Faculty and young professionals often target Main Street and campus-adjacent apartments for walkability. Tenure-track families frequently choose North Newark colonials for school catchments and neighborhood stability. Buyers prioritizing newer construction and mall convenience gravitate toward Christiana and Pike Creek spillover inventory. Wherever you land in Newark, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const newarkDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const newarkDeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Main Street walk-up long carries, Christiana apartment COI fees, and North Newark shuttle truck staging.',
     },
     {
-      question: 'What is the best time of year to move to Newark?',
+      question: 'When should I plan a move to Newark?',
       answer:
-        'Spring (March–May) and early fall (September–October) typically offer the best carrier availability into New Castle County on I-95 and Route 896 routes. Late July and August align with University of Delaware move-in surges — book 6–10 weeks ahead during academic arrival windows. Winter generally offers flexible scheduling except around holiday faculty hiring from out-of-state origins.',
+        'Spring (March–May) and early fall (September–October) typically offer greater carrier availability into New Castle County on I-95 and Route 896 routes. Late July and August align with University of Delaware move-in surges — book 6–10 weeks ahead during academic arrival windows. Winter generally offers flexible scheduling except around holiday faculty hiring from out-of-state origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const newarkDeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Newark?',
       answer:
-        'From New York, New Jersey, Pennsylvania, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Main Street or North Newark accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Pennsylvania, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Main Street or North Newark accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Newark compare to Wilmington for moving costs?',

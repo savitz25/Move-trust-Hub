@@ -7,12 +7,12 @@ export const eastonMdContent: CityHubContent = {
     title:
       'Moving to Easton, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Easton in Talbot County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Eastern Shore gem, arts district, Chesapeake bay access, Idlewild, St. Michaels spillover. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Easton in Talbot County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Eastern Shore gem, arts district, Chesapeake bay access, Idlewild, St. Michaels spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to easton md',
       'easton md movers',
       'cost to move to easton maryland',
-      'best moving companies easton md',
+      'moving companies easton md',
       'relocating to talbot county md',
       'easton md interstate moving cost 2026',
       'eastern shore easton relocation',
@@ -81,15 +81,15 @@ export const eastonMdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Talbot County as Eastern Shore summer tourism, bay-access weekend traffic, and arts-festival calendars compress US-50 and Chesapeake Bay Bridge schedules. Virginia and Pennsylvania origins benefit from Mid-Atlantic corridor distances — many Easton inbound moves are regional rather than cross-country. Downtown Easton historic-district shuttle fees, Idlewild long carries, St. Michaels spillover bridge-timing coordination, and bay-access long-driveway staging can add $400–$2,600 at destination. Ranges reflect Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 21601 deliveries.',
+    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Talbot County as Eastern Shore summer tourism, bay-access weekend traffic, and arts-festival calendars compress US-50 and Chesapeake Bay Bridge schedules. Virginia and Pennsylvania origins benefit from Mid-Atlantic corridor distances — many Easton inbound moves are regional rather than cross-country. Downtown Easton historic-district shuttle fees, Idlewild long carries, St. Michaels spillover bridge-timing coordination, and bay-access long-driveway staging can add $400–$2,600 at destination. Ranges reflect Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 21601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Eastern Shore summer tourism, Talbot County arts-festival season, and bay-access weekend traffic on US-50. Spring and fall offer more flexible carrier windows on Chesapeake Bay Bridge corridors. Book 6–10 weeks ahead for Idlewild closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Virginia, Pennsylvania, New York, California, Texas, Florida, and Washington D.C. spillover consistently rank among the largest origin corridors for Easton relocations, driven by arts-district culture, Chesapeake Bay access, remote-work lifestyle demand, and households trading I-495 beltway congestion for Talbot County Eastern Shore sanctuary inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Virginia, Pennsylvania, New York, California, Texas, Florida, and Washington D.C. spillover are consistently among the largest origin corridors for Easton relocations, driven by arts-district culture, Chesapeake Bay access, remote-work lifestyle demand, and households trading I-495 beltway congestion for Talbot County Eastern Shore sanctuary inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const eastonMdContent: CityHubContent = {
       paragraphs: [
         'Talbot County is the primary jurisdiction for Easton (ZIP 21601), Downtown Easton, Idlewild, St. Michaels spillover, and the Talbot County arts corridor. Our Talbot County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown Easton historic-district shuttle staging, Idlewild tree-canopy long carries, and bay-access long-driveway protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover into Talbot County. Pair a reputable interstate linehaul carrier with a Talbot County local crew for final-mile shuttle service when your Downtown Easton historic home, Idlewild cul-de-sac, or St. Michaels spillover bay-access property requires it. Households still weighing Maryland destinations should cross-link to our Annapolis guide for Naval Academy waterfront culture, our Baltimore guide for Fells Point urban value, our Frederick guide for Catoctin mountain-town culture, our Severna Park guide for Severn River peninsula prestige, our Bethesda guide for NIH corridor employment, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21601.',
-        'Arts-district culture, remote-work lifestyle demand, and Virginia spillover volume shape neighborhood preferences across Easton. Retirees and remote workers often target Downtown Easton and Idlewild for walkable amenities and colonial character. Bay-access enthusiasts frequently choose St. Michaels spillover inventory with deliberate bridge-timing logistics planning. New York and California spillover households gravitate toward Downtown Easton colonials for space at lower per-square-foot costs than coastal metros. Pennsylvania families often compare Easton against Annapolis when weighing Eastern Shore pace versus Naval Academy waterfront employment. Wherever you land in Easton, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Arts-district culture, remote-work lifestyle demand, and Virginia spillover volume shape neighborhood preferences across Easton. Retirees and remote workers often target Downtown Easton and Idlewild for walkable amenities and colonial character. Bay-access enthusiasts frequently choose St. Michaels spillover inventory with deliberate bridge-timing logistics planning. New York and California spillover households gravitate toward Downtown Easton colonials for space at lower per-square-foot costs than coastal metros. Pennsylvania families often compare Easton against Annapolis when weighing Eastern Shore pace versus Naval Academy waterfront employment. Wherever you land in Easton, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const eastonMdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const eastonMdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, art collections, and patio furniture. Adjust expectations upward for Downtown Easton historic-district shuttle staging, Idlewild tree-canopy long carries, and bay-access long-driveway staging.',
     },
     {
-      question: 'What is the best time of year to move to Easton?',
+      question: 'When should I plan a move to Easton?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Talbot County on US-50 and Bay Bridge routes. Summer aligns with Eastern Shore tourism and arts-festival season (May–October) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end retiree relocations from Virginia and D.C. spillover origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Talbot County on US-50 and Bay Bridge routes. Summer aligns with Eastern Shore tourism and arts-festival season (May–October) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end retiree relocations from Virginia and D.C. spillover origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const eastonMdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Easton?',
       answer:
-        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown Easton or Idlewild accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown Easton or Idlewild accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Easton compare to Annapolis for moving costs?',

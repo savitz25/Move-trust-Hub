@@ -7,12 +7,12 @@ export const mysticCtContent: CityHubContent = {
     title:
       'Moving to Mystic, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Mystic in New London County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Mystic Seaport, Aquarium, Stonington/Groton shoreline, relaxed coastal living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Mystic in New London County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Mystic Seaport, Aquarium, Stonington/Groton shoreline, relaxed coastal living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to mystic ct',
       'mystic ct movers',
       'cost to move to mystic connecticut',
-      'best moving companies mystic ct',
+      'moving companies mystic ct',
       'relocating to new london county ct',
       'mystic ct interstate moving cost 2026',
       'mystic seaport relocation',
@@ -81,15 +81,15 @@ export const mysticCtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (June–August) typically adds 8–15% to interstate linehaul rates into New London County as Mystic tourism season, Stonington summer-community move-ins, and Groton Navy rotation cycles compress eastern Connecticut schedules. Massachusetts and Rhode Island origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Stonington Borough shuttle staging, Mystic River flood-zone accessorials, and waterfront long carries can add $350–$2,100 at destination. Ranges reflect relaxed eastern Connecticut shoreline pricing — below Fairfield County Gold Coast premiums; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 06355 deliveries.',
+    'Peak season (June–August) typically adds 8–15% to interstate linehaul rates into New London County as Mystic tourism season, Stonington summer-community move-ins, and Groton Navy rotation cycles compress eastern Connecticut schedules. Massachusetts and Rhode Island origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Stonington Borough shuttle staging, Mystic River flood-zone accessorials, and waterfront long carries can add $350–$2,100 at destination. Ranges reflect relaxed eastern Connecticut shoreline pricing — below Fairfield County Gold Coast premiums; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 06355 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'June through August aligns with Mystic tourism peak, Stonington summer-community move-ins, and Groton Navy rotation windows. Shoulder seasons (April–May, September–October) often offer better carrier availability on eastern Connecticut routes. Book 6–9 weeks ahead for Stonington Point closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, New Jersey, Florida, and Rhode Island consistently rank among the largest origin states for Mystic relocations, driven by Mystic Seaport maritime heritage, Aquarium corridor employment, Stonington/Groton shoreline character, relaxed coastal pace, and households trading Hamptons and Cape Cod premiums for eastern Connecticut village inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, New Jersey, Florida, and Rhode Island are consistently among the largest origin states for Mystic relocations, driven by Mystic Seaport maritime heritage, Aquarium corridor employment, Stonington/Groton shoreline character, relaxed coastal pace, and households trading Hamptons and Cape Cod premiums for eastern Connecticut village inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const mysticCtContent: CityHubContent = {
       paragraphs: [
         'New London County is the primary jurisdiction for Mystic village (ZIP 06355), Stonington, Groton, and New London city — with Middlesex County spillover covering Old Saybrook, Essex, and Chester river towns that share the relaxed eastern Connecticut shoreline character. Our New London County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Stonington Borough shuttle deliveries, Mystic River flood-zone protocols, and Groton suburban long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Rhode Island, and Florida into the eastern Connecticut shoreline corridor. Pair a reputable interstate linehaul carrier with a New London County local crew for final-mile shuttle service when your Stonington Borough village block, Mystic River condo, or Stonington Point cape requires it. Households still weighing New England coastal corridors should cross-link to our Milford guide for extended New Haven shoreline comparison, our Norwalk guide for affordable Gold Coast living, our Rhode Island statewide hub for Newport and Providence alternatives, our Massachusetts statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06355.',
-        'Mystic Seaport tourism employment, Aquarium corridor hiring, Groton Navy community turnover, and Massachusetts retiree spillover shape neighborhood preferences across the Mystic market. Retirees and remote workers often target Stonington Point and Old Mystic for village pace. Navy families gravitate toward Groton spillover with employment proximity. Maritime-culture buyers frequently choose Stonington Borough and Mystic River waterfront corridors. Wherever you land near Mystic, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Mystic Seaport tourism employment, Aquarium corridor hiring, Groton Navy community turnover, and Massachusetts retiree spillover shape neighborhood preferences across the Mystic market. Retirees and remote workers often target Stonington Point and Old Mystic for village pace. Navy families gravitate toward Groton spillover with employment proximity. Maritime-culture buyers frequently choose Stonington Borough and Mystic River waterfront corridors. Wherever you land near Mystic, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
     {
@@ -128,7 +128,7 @@ export const mysticCtContent: CityHubContent = {
       paragraphs: [
         'Stonington Borough anchors eastern Connecticut\'s most photographed inbound corridor — lobster boats in the harbor, narrow village streets lined with captains\' homes, and Stonington Point capes with open Atlantic views. Moving here means planning around historic-district shuttle logistics, summer tourism parking constraints, and flood-zone delivery planning along the borough waterfront.',
         'Old Mystic and the Mystic River corridor deliver walkable village energy — Olde Mistick Village retail, Seaport museum access, bascule bridge sightlines, and river condos that attract remote workers and retirees who want harbor culture without borough price premiums. Groton spillover neighborhoods serve Navy families and Pfizer corridor professionals with suburban colonials and straightforward delivery access.',
-        'Pawcatuck and the Rhode Island border communities offer slightly more affordable inventory with quick access to Westerly spillover and eastern Connecticut shoreline recreation. Whichever Mystic-area neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Connecticut statewide hub to compare Mystic with Milford, Norwalk, and Rhode Island shoreline alternatives before finalizing your destination.',
+        'Pawcatuck and the Rhode Island border communities offer slightly more affordable inventory with quick access to Westerly spillover and eastern Connecticut shoreline recreation. Whichever Mystic-area neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Connecticut statewide hub to compare Mystic with Milford, Norwalk, and Rhode Island shoreline alternatives before finalizing your destination.',
       ],
     },
   ],
@@ -180,7 +180,7 @@ export const mysticCtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -221,9 +221,9 @@ export const mysticCtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage sailing equipment, patio furniture, basement storage, and home-office setups. Adjust expectations upward for Stonington Borough shuttle staging, Mystic River flood-zone planning, and waterfront long carries.',
     },
     {
-      question: 'What is the best time of year to move to Mystic?',
+      question: 'When should I plan a move to Mystic?',
       answer:
-        'Shoulder seasons (April–May and September–October) typically offer the best carrier availability into eastern Connecticut on I-95 and Route 27 routes. Summer aligns with Mystic tourism peak and Stonington summer-community move-ins (June–August) — book 6–9 weeks ahead during peak windows. Groton Navy rotation cycles can also tighten June–August scheduling.',
+        'Shoulder seasons (April–May and September–October) typically offer greater carrier availability into eastern Connecticut on I-95 and Route 27 routes. Summer aligns with Mystic tourism peak and Stonington summer-community move-ins (June–August) — book 6–9 weeks ahead during peak windows. Groton Navy rotation cycles can also tighten June–August scheduling.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -233,7 +233,7 @@ export const mysticCtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Mystic?',
       answer:
-        'From Massachusetts, New York, New Jersey, Rhode Island, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Stonington or Mystic River accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, New Jersey, Rhode Island, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Stonington or Mystic River accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Mystic compare to Newport for moving costs?',

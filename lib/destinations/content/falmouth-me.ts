@@ -7,12 +7,12 @@ export const falmouthMeContent: CityHubContent = {
     title:
       'Moving to Falmouth, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Falmouth in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affluent coastal suburb, top-rated schools, yachting culture, nature trails. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Falmouth in Cumberland County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affluent coastal suburb, well-regarded schools, yachting culture, nature trails. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to falmouth me',
       'falmouth maine movers',
       'cost to move to falmouth maine',
-      'best moving companies falmouth me',
+      'moving companies falmouth me',
       'relocating to cumberland county me',
       'falmouth me interstate moving cost 2026',
       'falmouth foreside maine relocation',
@@ -26,9 +26,9 @@ export const falmouthMeContent: CityHubContent = {
       '2026 interstate moving costs to Falmouth ME by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Falmouth anchors Cumberland County as Maine\'s premier affluent coastal suburb — a top-school destination where Falmouth Foreside yachting culture, West Falmouth nature trail corridors, Woods Road estate inventory, nationally ranked school districts, and Portland employment proximity draw households from Massachusetts, New Hampshire, New York, and Rhode Island in 2026. Buyers trading Lexington or Westchester premiums discover Falmouth as a school-district relocation play: coastal estate properties, Falmouth Landing waterfront character, Portland International Jetport access, and housing inventory that keeps Greater Portland careers within a short daily commute. Our independent directory lets you compare FMCSA-licensed interstate movers serving Falmouth (ZIP 04105), Falmouth Foreside, West Falmouth, and surrounding Cumberland County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Falmouth anchors Cumberland County as Maine\'s premier affluent coastal suburb — a prominent-school destination where Falmouth Foreside yachting culture, West Falmouth nature trail corridors, Woods Road estate inventory, nationally recognized school districts, and Portland employment proximity draw households from Massachusetts, New Hampshire, New York, and Rhode Island in 2026. Buyers trading Lexington or Westchester premiums discover Falmouth as a school-district relocation play: coastal estate properties, Falmouth Landing waterfront character, Portland International Jetport access, and housing inventory that keeps Greater Portland careers within a short daily commute. Our independent directory lets you compare FMCSA-licensed interstate movers serving Falmouth (ZIP 04105), Falmouth Foreside, West Falmouth, and surrounding Cumberland County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Falmouth has emerged as Cumberland County\'s highest-intent affluent-suburban inbound market — a top-school destination where coastal estate inventory, yachting culture, Portland employment proximity, and consistent spillover from Massachusetts, New Hampshire, and New York metros converge for households seeking suburban prestige without Boston housing extremes in 2026. Whether you are relocating from Lexington into a Falmouth Foreside estate, accepting a Portland executive role while targeting West Falmouth inventory, moving from Bedford into a Woods Road colonial, or downsizing from a Boston apartment into a coastal home with genuine nature-trail access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Falmouth has emerged as Cumberland County\'s highest-intent affluent-suburban inbound market — a prominent-school destination where coastal estate inventory, yachting culture, Portland employment proximity, and consistent spillover from Massachusetts, New Hampshire, and New York metros converge for households seeking suburban prestige without Boston housing extremes in 2026. Whether you are relocating from Lexington into a Falmouth Foreside estate, accepting a Portland executive role while targeting West Falmouth inventory, moving from Bedford into a Woods Road colonial, or downsizing from a Boston apartment into a coastal home with genuine nature-trail access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Falmouth moves involve Cumberland County logistics that generic Maine guides overlook: Falmouth Foreside waterfront driveway long carries, estate property shuttle staging, school-district May–August closing clusters, coastal access road constraints, and I-95 corridor scheduling — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Falmouth (ZIP 04105), Falmouth Foreside, West Falmouth, Woods Road corridor, and surrounding Cumberland County neighborhoods — with cross-links to Portland, South Portland, Brunswick, and Gorham for households still comparing Greater Portland corridors. Interstate deliveries into estate properties, coastal colonials, and waterfront homes frequently require shuttle trucks, long carries, and closing-date alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/maine.',
   ],
@@ -81,15 +81,15 @@ export const falmouthMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New Hampshire spillover closings, school-district relocations, and summer family moves compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances. Falmouth Foreside waterfront driveway long carries, estate property shuttle staging, and coastal accessorials can add $450–$3,200 at destination. Ranges reflect Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04105 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New Hampshire spillover closings, school-district relocations, and summer family moves compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances. Falmouth Foreside waterfront driveway long carries, estate property shuttle staging, and coastal accessorials can add $450–$3,200 at destination. Ranges reflect Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04105 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and New Hampshire spillover closings, school-district relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for Falmouth Foreside closings and August school-district peak windows when affluent-suburban relocations compress carrier availability.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New Hampshire, New York, Rhode Island, and California consistently rank among the largest origin states for Falmouth relocations, driven by top-rated school districts, Falmouth Foreside yachting culture, Portland employment proximity, and households trading Lexington and Westchester premiums for Falmouth affluent-coastal living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New Hampshire, New York, Rhode Island, and California are consistently among the largest origin states for Falmouth relocations, driven by well-regarded school districts, Falmouth Foreside yachting culture, Portland employment proximity, and households trading Lexington and Westchester premiums for Falmouth affluent-coastal living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const falmouthMeContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Falmouth in 2026',
       paragraphs: [
-        'Falmouth has posted among Cumberland County\'s strongest affluent-suburban inbound profiles — a top-school growth story powered by coastal estate inventory, yachting culture, Portland employment proximity, and housing stock that makes suburban prestige available without Boston housing extremes. Buyers priced out of Lexington, Westchester, and Portland discover they can target Falmouth Foreside estates, West Falmouth colonials, or Woods Road inventory while keeping Greater Portland careers within a short daily commute.',
+        'Falmouth has posted among Cumberland County\'s strongest affluent-suburban inbound profiles — a prominent-school growth story powered by coastal estate inventory, yachting culture, Portland employment proximity, and housing stock that makes suburban prestige available without Boston housing extremes. Buyers priced out of Lexington, Westchester, and Portland discover they can target Falmouth Foreside estates, West Falmouth colonials, or Woods Road inventory while keeping Greater Portland careers within a short daily commute.',
         'The inbound mix reflects that school-district value proposition. Massachusetts spillover households from Greater Boston target Falmouth at meaningful suburban discounts versus comparable coastal inventory. New Hampshire buyers cross state lines for I-95-connected school-district homes with Portland proximity. New York and Rhode Island professionals join Portland employment corridors with established relocation patterns from White Plains and Providence. Compared to Portland\'s Old Port cultural capital or Gorham\'s USM suburban corridors, Falmouth skews toward affluent coastal suburb identity with genuine yachting-and-trail neighborhood energy.',
         'Cumberland County\'s Falmouth footprint extends well beyond ZIP 04105. Falmouth Foreside delivers yachting culture, waterfront estate inventory, and coastal prestige. West Falmouth offers nature trail corridors and family-friendly suburban density. Woods Road captures estate-style colonials and upscale school-district inventory. Falmouth Landing provides waterfront character near Portland employment centers. Each address type creates different final-mile logistics — a Falmouth Foreside estate, a West Falmouth colonial, and a Woods Road new-build should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Falmouth against Portland, South Portland, or Brunswick, factor in school-district closing clusters, Falmouth Foreside waterfront access constraints, estate driveway long carries, and whether your carrier maintains direct linehaul from your origin state on I-95 and Northeast corridor routes. Falmouth\'s mix of estates, coastal colonials, and waterfront properties means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
@@ -120,7 +120,7 @@ export const falmouthMeContent: CityHubContent = {
       paragraphs: [
         'Cumberland County is the primary jurisdiction for Falmouth (ZIP 04105), Portland, South Portland, Brunswick, and Gorham. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Falmouth Foreside estate deliveries, waterfront driveway accessorial protocols, and coastal staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Greater Portland corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your estate property, waterfront home, or narrow coastal access road requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our South Portland guide for waterfront commercial living, our Brunswick guide for Bowdoin college-town corridors, our Gorham guide for suburban USM corridors, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04105.',
-        'Top school-district demand, Portland employment growth, and Massachusetts-New Hampshire affluent spillover shape neighborhood preferences across Falmouth. Families often target Falmouth Foreside and West Falmouth for school-district prestige. Commuters frequently choose Woods Road corridors for Portland proximity. Yachting and recreation buyers gravitate toward Falmouth Foreside waterfront inventory. Wherever you land in Falmouth, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'School-district demand, Portland employment growth, and Massachusetts-New Hampshire affluent spillover shape neighborhood preferences across Falmouth. Families often target Falmouth Foreside and West Falmouth for school-district prestige. Commuters frequently choose Woods Road corridors for Portland proximity. Yachting and recreation buyers gravitate toward Falmouth Foreside waterfront inventory. Wherever you land in Falmouth, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const falmouthMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const falmouthMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, yachting equipment, and home-office setups. Adjust expectations upward for Falmouth Foreside estate driveway long carries, waterfront shuttle staging, and coastal accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Falmouth?',
+      question: 'When should I plan a move to Falmouth?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cumberland County on I-95 routes. Summer aligns with school-district relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cumberland County on I-95 routes. Summer aligns with school-district relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -240,7 +240,7 @@ export const falmouthMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Falmouth?',
       answer:
-        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, estate or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, estate or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Falmouth compare to Portland for moving costs?',

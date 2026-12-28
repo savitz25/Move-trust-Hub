@@ -7,12 +7,12 @@ export const andoverKsContent: CityHubContent = {
     title:
       'Moving to Andover, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Andover in Butler County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing Wichita alternative, elite Butler County schools, master-planned family growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Andover in Butler County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing Wichita alternative, elite Butler County schools, master-planned family growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to andover ks',
       'andover ks movers',
       'cost to move to andover kansas',
-      'best moving companies andover ks',
+      'moving companies andover ks',
       'relocating to butler county ks',
       'andover ks interstate moving cost 2026',
       'butler county schools relocation movers',
@@ -28,7 +28,7 @@ export const andoverKsContent: CityHubContent = {
   heroSubheadline:
     'Andover anchors Butler County as the fast-growing Wichita alternative — a family-forward suburb where Andover USD 385 school prestige, Andover Central corridor master-planned growth, and twenty-minute Air Capital employment access draw households from Missouri, Illinois, Texas, California, New York, and Florida in 2026. Buyers trading Wichita urban density or coastal school-district premiums discover Andover as a deliberate school-and-lifestyle play: Meadows family subdivisions, St. Andrews golf-community inventory, Augusta spillover acreage, and new-build stock that keeps aerospace, healthcare, and remote-work careers within Sedgwick County reach without Old Town loft logistics or inner-Wichita price pressure. Our independent directory lets you compare FMCSA-licensed interstate movers serving Andover (ZIP 67002), the Andover Central corridor, Meadows, St. Andrews, Augusta spillover, and surrounding Butler County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Andover has posted among Kansas\'s strongest Butler County inbound profiles — a Wichita metro spillover story where Andover USD 385 school rankings, Andover Central corridor builder pipelines, K-96 employment access, and deliberate family-suburb growth converge for households relocating from Missouri, Illinois, Texas, California, New York, and Florida in 2026. Whether you are accepting a Wichita aerospace transfer into a Meadows colonial, relocating a Dallas family into an Andover Central corridor new-build, moving from Chicago into a St. Andrews townhome, or downsizing from a California metro into Augusta spillover acreage, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Andover has posted among Kansas\'s strongest Butler County inbound profiles — a Wichita metro spillover story where Andover USD 385 school comparisons, Andover Central corridor builder pipelines, K-96 employment access, and deliberate family-suburb growth converge for households relocating from Missouri, Illinois, Texas, California, New York, and Florida in 2026. Whether you are accepting a Wichita aerospace transfer into a Meadows colonial, relocating a Dallas family into an Andover Central corridor new-build, moving from Chicago into a St. Andrews townhome, or downsizing from a California metro into Augusta spillover acreage, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Andover moves involve Butler County logistics that generic Wichita guides overlook: Andover Central corridor HOA move-day reservations, Meadows cul-de-sac shuttle staging, St. Andrews golf-community gate protocols, Augusta spillover rural driveway access, summer school-district move-in windows, and Texas origin closing-date alignment on I-35 corridors — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Andover (ZIP 67002), the Andover Central corridor, Meadows, St. Andrews, Augusta spillover, and surrounding Butler County neighborhoods — with cross-links to Wichita, Topeka, Lawrence, Manhattan, and Overland Park for households still comparing Kansas corridors. Interstate deliveries into new-build subdivisions, golf-community townhomes, and rural spillover properties frequently require shuttle trucks, HOA documentation, and school-calendar alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/kansas.',
   ],
@@ -81,15 +81,15 @@ export const andoverKsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Butler County as Andover builder closing clusters, Andover USD 385 school-district move-in windows, and summer family relocations compress K-96 and I-35 schedules. Texas and Missouri origins benefit from regional corridor distances — many Andover inbound moves are Great Plains regional rather than coastal cross-country. Andover Central corridor HOA move-day fees, Meadows shuttle staging, and Augusta spillover rural driveway accessorials can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 67002 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Butler County as Andover builder closing clusters, Andover USD 385 school-district move-in windows, and summer family relocations compress K-96 and I-35 schedules. Texas and Missouri origins benefit from regional corridor distances — many Andover inbound moves are Great Plains regional rather than coastal cross-country. Andover Central corridor HOA move-day fees, Meadows shuttle staging, and Augusta spillover rural driveway accessorials can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 67002 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Andover builder closing clusters, Andover USD 385 move-in dates, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on K-96 and I-35 corridors. Book 6–10 weeks ahead for Andover Central corridor closings and August school-district move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Missouri, Illinois, California, and Florida consistently rank among the largest origin states for Andover relocations, driven by elite Butler County school demand, Wichita aerospace employment spillover, deliberate Sun Belt downsizing, and households trading inner-Wichita density for master-planned family-suburb inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Missouri, Illinois, California, and Florida are consistently among the largest origin states for Andover relocations, driven by elite Butler County school demand, Wichita aerospace employment spillover, deliberate Sun Belt downsizing, and households trading inner-Wichita density for master-planned family-suburb inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const andoverKsContent: CityHubContent = {
       paragraphs: [
         'Butler County is the primary jurisdiction for Andover (ZIP 67002), Augusta, Rose Hill, and surrounding Wichita metro spillover communities. Our Butler County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Andover Central corridor HOA protocols, Meadows cul-de-sac shuttle staging, and Augusta spillover rural driveway accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Great Plains and Sun Belt lanes from Missouri, Illinois, Texas, California, New York, and Florida into Butler County. Pair a reputable interstate linehaul carrier with a Butler County local crew for final-mile shuttle service when your Meadows cul-de-sac, St. Andrews townhome, or Augusta spillover property requires it. Households still weighing Kansas destinations should cross-link to our Wichita guide for Air Capital urban comparison, our Topeka guide for capital-region stability, our Lawrence guide for KU cultural capital, our Manhattan guide for KSU campus-town living, our Overland Park guide for Johnson County corporate corridors, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 67002.',
-        'School-district demand, Wichita employment spillover, and Texas buyer volume shape neighborhood preferences across Andover. Families prioritizing Andover USD 385 outcomes often target the Andover Central corridor and Meadows for master-planned amenities. Golf-community buyers frequently choose St. Andrews for recreation access with short Wichita commutes. Texas spillover households gravitate toward new-build inventory along K-96. Wherever you land in Andover, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'School-district demand, Wichita employment spillover, and Texas buyer volume shape neighborhood preferences across Andover. Families prioritizing Andover USD 385 outcomes often target the Andover Central corridor and Meadows for master-planned amenities. Golf-community buyers frequently choose St. Andrews for recreation access with short Wichita commutes. Texas spillover households gravitate toward new-build inventory along K-96. Wherever you land in Andover, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const andoverKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const andoverKsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and golf-club storage. Adjust expectations upward for Andover Central corridor HOA fees, Meadows shuttle staging, and Augusta spillover rural driveway accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Andover?',
+      question: 'When should I plan a move to Andover?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Butler County on K-96 and I-35 routes. Summer aligns with builder closing season and Andover USD 385 move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end Wichita aerospace transfers from Texas origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Butler County on K-96 and I-35 routes. Summer aligns with builder closing season and Andover USD 385 move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end Wichita aerospace transfers from Texas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const andoverKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Andover?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Andover Central corridor or Meadows accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Andover Central corridor or Meadows accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Andover compare to Wichita for moving costs?',

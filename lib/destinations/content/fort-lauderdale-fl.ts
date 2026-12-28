@@ -7,12 +7,12 @@ export const fortLauderdaleFlContent: CityHubContent = {
     title:
       'Moving to Fort Lauderdale, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fort Lauderdale? Compare FMCSA-verified movers serving Broward County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Las Olas, Victoria Park, and Intracoastal neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fort Lauderdale? Compare FMCSA-licensed movers serving Broward County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Las Olas, Victoria Park, and Intracoastal neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fort lauderdale fl',
       'fort lauderdale movers',
       'cost to move to fort lauderdale',
-      'best moving companies fort lauderdale',
+      'moving companies fort lauderdale',
       'relocating to broward county',
       'fort lauderdale interstate moving cost 2026',
       'las olas movers',
@@ -79,15 +79,15 @@ export const fortLauderdaleFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates into Broward County. Beach high-rise and Intracoastal accessorials can add $400–$1,500 at destination. Ranges reflect Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates into Broward County. Beach high-rise and Intracoastal accessorials can add $400–$1,500 at destination. Ranges reflect Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April is snowbird peak for Fort Lauderdale and coastal Broward. Book 8–12 weeks ahead for winter closings along Las Olas and the beach. Summer offers more flexibility but overlaps with hurricane season.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Massachusetts, and Pennsylvania consistently rank among the largest origin states for Fort Lauderdale relocations, driven by retirees, yachting lifestyle seekers, and remote workers.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Massachusetts, and Pennsylvania are consistently among the largest origin states for Fort Lauderdale relocations, driven by retirees, yachting lifestyle seekers, and remote workers.',
     },
     {
       title: 'Local vs. Interstate',
@@ -173,7 +173,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const fortLauderdaleFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include waterfront furniture, garage contents, and downsizing items. Adjust expectations upward for beach high-rise elevator fees, Intracoastal shuttle service, and snowbird-season surcharges.',
     },
     {
-      question: 'What is the best time of year to move to Fort Lauderdale?',
+      question: 'When should I plan a move to Fort Lauderdale?',
       answer:
         'May through September offers lower snowbird demand and more flexible delivery windows, though hurricane season runs June through November. October through April is peak season with tighter schedules and 10–20% higher pricing. Book 8–12 weeks ahead for winter beach-closing dates.',
     },

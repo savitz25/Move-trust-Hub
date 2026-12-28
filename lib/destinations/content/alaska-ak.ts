@@ -31,14 +31,14 @@ export const alaskaClusterContent: AlaskaClusterContent = {
     title:
       'Moving to Alaska (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Alaska inbound moving guides for Anchorage, Wasilla, Palmer, Fairbanks, Juneau, Sitka, Soldotna, Kenai, Homer, and Ketchikan. Frontier outdoor lifestyle, energy/defense jobs, Road System vs island logistics. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Alaska inbound moving guides for Anchorage, Wasilla, Palmer, Fairbanks, Juneau, Sitka, Soldotna, Kenai, Homer, and Ketchikan. Frontier outdoor lifestyle, energy/defense jobs, Road System vs island logistics. FMCSA-licensed movers, free calculator. Independent directory.',
     keywords: [
       'moving to alaska',
       'alaska movers',
       'anchorage ak relocation',
       'wasilla palmer mat-su moving',
       'fairbanks ak movers',
-      'best cities to move to in alaska 2026',
+      'cities to consider to move to in alaska 2026',
       'alaska interstate moving costs',
       'moving from washington to alaska',
       'juneau sitka southeast alaska moving',
@@ -47,9 +47,9 @@ export const alaskaClusterContent: AlaskaClusterContent = {
     canonicalPath: '/moving-to/alaska',
   },
   heroSubheadline:
-    'Alaska ranks among America\'s most distinctive frontier relocation destinations for 2026 — a state where dramatic natural beauty, strong energy and defense job markets, tourism and maritime employment, and a lifestyle built around outdoor access coexist with real logistics trade-offs between the Road System and island communities reachable only by ferry, barge, or air. Anchorage anchors the state\'s largest economic, medical, and defense hub with short commutes and urban amenities; Wasilla and Palmer capture fastest-growing Mat-Su Valley family demand with affordable land; Fairbanks delivers Interior affordability with university culture and Northern Lights appeal; Juneau concentrates state-government employment in the Tongass; Sitka ranks among Alaska\'s safest maritime communities; and the Kenai Peninsula corridor (Soldotna, Kenai, Homer) channels river recreation, fishing economies, and coastal living at the End of the Road. Our independent directory covers FMCSA-licensed interstate movers, borough-level local directories, and ten city-specific guides with cost tables and trusted mover research tools.',
+    'Alaska is among America\'s most distinctive frontier relocation destinations for 2026 — a state where dramatic natural beauty, strong energy and defense job markets, tourism and maritime employment, and a lifestyle built around outdoor access coexist with real logistics trade-offs between the Road System and island communities reachable only by ferry, barge, or air. Anchorage anchors the state\'s largest economic, medical, and defense hub with short commutes and urban amenities; Wasilla and Palmer capture fastest-growing Mat-Su Valley family demand with affordable land; Fairbanks delivers Interior affordability with university culture and Northern Lights appeal; Juneau concentrates state-government employment in the Tongass; Sitka is among Alaska\'s safest maritime communities; and the Kenai Peninsula corridor (Soldotna, Kenai, Homer) channels river recreation, fishing economies, and coastal living at the End of the Road. Our independent directory covers FMCSA-licensed interstate movers, borough-level local directories, and ten city-specific guides with cost tables and listed mover research tools.',
   introParagraphs: [
-    'Whether you are targeting Anchorage\'s largest-city economic and medical hub, Wasilla\'s fastest-growing Mat-Su Valley affordability, Palmer\'s historic agricultural charm and mountain views, Fairbanks\' Interior university and Northern Lights lifestyle, Juneau\'s state-capital government corridor, Sitka\'s #1 safest maritime heritage, Soldotna\'s Kenai River recreation anchor, Kenai\'s coastal petrochemical and fishing economy, Homer\'s artsy Spit community at the End of the Road, or Ketchikan\'s rainforest Inside Passage tourism and maritime jobs, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
+    'Whether you are targeting Anchorage\'s largest-city economic and medical hub, Wasilla\'s fastest-growing Mat-Su Valley affordability, Palmer\'s historic agricultural charm and mountain views, Fairbanks\' Interior university and Northern Lights lifestyle, Juneau\'s state-capital government corridor, Sitka\'s statewide safest maritime heritage, Soldotna\'s Kenai River recreation anchor, Kenai\'s coastal petrochemical and fishing economy, Homer\'s artsy Spit community at the End of the Road, or Ketchikan\'s rainforest Inside Passage tourism and maritime jobs, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Alaska moves involve frontier logistics that generic relocation guides overlook: limited interstate carrier lanes from the Lower 48, summer-only road access windows on some routes, barge and ferry final-mile requirements for Southeast island communities, extreme winter scheduling constraints, higher linehaul baselines due to distance, and Mat-Su Valley new-build driveway access on expanding acreage parcels — factors our city guides surface so you can plan with confidence.',
     'Ten live Alaska city guides span Anchorage Metro & Mat-Su (Anchorage, Wasilla, Palmer), Interior Alaska (Fairbanks), Southeast Island Communities (Juneau, Sitka, Ketchikan), and Kenai Peninsula Road System (Soldotna, Kenai, Homer). Browse each city guide below for 2026–2027 cost tables, calculator prefill by ZIP, and borough-level mover directories.',
   ],
@@ -92,7 +92,7 @@ export const alaskaClusterContent: AlaskaClusterContent = {
       slug: 'sitka-ak',
       displayName: 'Sitka',
       zip: '99835',
-      tagline: '#1 safest city · maritime heritage · oceanfront living',
+      tagline: 'statewide safest city · maritime heritage · oceanfront living',
     },
     {
       slug: 'ketchikan-ak',
@@ -127,7 +127,7 @@ export const alaskaClusterContent: AlaskaClusterContent = {
       paragraphs: [
         'Alaska\'s inbound migration story is defined by frontier lifestyle trade-offs that attract a specific household profile — outdoor-oriented families, defense and energy professionals, healthcare workers, maritime employees, and remote workers willing to exchange Lower 48 density for dramatic natural access. Anchorage anchors the state\'s employment base as the largest city with economic, medical, and Joint Base Elmendorf-Richardson defense hiring, short commutes relative to major metros, and genuine urban amenities including dining, arts, and airport connectivity to the Lower 48. Wasilla and Palmer in the Mat-Su Valley capture the state\'s fastest-growing family corridor with affordable land, acreage parcels, and mountain-view subdivisions minutes from Anchorage employment.',
         'Interior and peninsula corridors serve distinct lifestyle priorities. Fairbanks offers Interior affordability with University of Alaska Fairbanks culture, Northern Lights appeal, and pipeline-adjacent energy employment without Anchorage\'s higher housing curve. The Kenai Peninsula Road System — Soldotna, Kenai, and Homer — channels world-class fishing recreation, healthcare and logistics anchors, petrochemical employment, and Homer\'s artsy Spit community at the literal End of the Road. Compared to Pacific Northwest metros, Alaska delivers meaningfully different value propositions: higher interstate moving costs and seasonal logistics complexity in exchange for frontier outdoor lifestyle and strong niche job markets.',
-        'Southeast Alaska island communities require a separate planning mindset. Juneau, the state capital, concentrates government employment within Tongass National Forest surroundings but is not connected to the North American road network — shipments typically route via barge or air from Seattle or Tacoma. Sitka ranks among Alaska\'s safest cities with deep maritime heritage and oceanfront character. Ketchikan delivers rainforest coastal lifestyle along the Inside Passage with tourism and maritime hiring. No two Alaska corridors move alike: Road System deliveries differ fundamentally from island final-mile logistics.',
+        'Southeast Alaska island communities require a separate planning mindset. Juneau, the state capital, concentrates government employment within Tongass National Forest surroundings but is not connected to the North American road network — shipments typically route via barge or air from Seattle or Tacoma. Sitka is among Alaska\'s safest cities with deep maritime heritage and oceanfront character. Ketchikan delivers rainforest coastal lifestyle along the Inside Passage with tourism and maritime hiring. No two Alaska corridors move alike: Road System deliveries differ fundamentally from island final-mile logistics.',
         'Compare quotes on identical inventory rather than choosing the lowest phone estimate — especially for Southeast Alaska where barge scheduling, ferry windows, and summer-only access can dominate your final price.',
       ],
     },
@@ -158,7 +158,7 @@ export const alaskaClusterContent: AlaskaClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {

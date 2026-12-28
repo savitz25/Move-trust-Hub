@@ -7,13 +7,13 @@ export const maricopaCasaGrandeAzContent: CityHubContent = {
     title:
       'Moving to Maricopa & Casa Grande, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Maricopa, Casa Grande, or the Pinal County affordability corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Maricopa, Casa Grande, or the Pinal County affordability corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to maricopa az',
       'moving to casa grande arizona',
       'maricopa casa grande movers',
       'cost to move to maricopa arizona',
-      'best moving companies pinal county',
+      'moving companies pinal county',
       'pinal county arizona moving',
       'phoenix commute maricopa movers',
       'maricopa casa grande interstate moving cost 2026',
@@ -80,15 +80,15 @@ export const maricopaCasaGrandeAzContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Maricopa and Casa Grande offer among the lowest Phoenix-corridor cost bands in our Arizona hub, but summer heat and I-10 agricultural traffic can influence delivery scheduling June–August. Peak season (May–September) typically adds 15–25% to linehaul rates. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Maricopa and Casa Grande offer among the lowest Phoenix-corridor cost bands in our Arizona hub, but summer heat and I-10 agricultural traffic can influence delivery scheduling June–August. Peak season (May–September) typically adds 15–25% to linehaul rates. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September is peak season across Pinal County and the greater Phoenix commute shed. Morning delivery windows are often preferred in summer heat. Book 6–10 weeks ahead for June–August closings on new Maricopa subdivisions.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Illinois, Washington, and Texas consistently rank among the largest origin states for Maricopa and Casa Grande relocations, driven by affordability seekers, Phoenix metro commuters, and households comparing Pinal County value against other Sunbelt growth markets.',
+      title: 'Prominent Inbound States',
+      body: 'California, Illinois, Washington, and Texas are consistently among the largest origin states for Maricopa and Casa Grande relocations, driven by affordability seekers, Phoenix metro commuters, and households comparing Pinal County value against other Sunbelt growth markets.',
     },
     {
       title: 'Local vs. Interstate',
@@ -146,7 +146,7 @@ export const maricopaCasaGrandeAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,7 +202,7 @@ export const maricopaCasaGrandeAzContent: CityHubContent = {
         'Interstate linehaul costs depend primarily on origin distance and shipment volume, not destination city name. However, Maricopa and Casa Grande deliveries often involve simpler last-mile access than Scottsdale gated communities or dense urban Phoenix high-rises, which can reduce shuttle and long-carry accessorials. Pinal County also offers the lowest housing price points in our Arizona hub — a separate savings from your moving invoice.',
     },
     {
-      question: 'What is the best time of year to move to Maricopa or Casa Grande?',
+      question: 'When should I plan a move to Maricopa or Casa Grande?',
       answer:
         'October through April generally offers better carrier availability and milder unloading conditions. Summer is peak season across Arizona with 15–25% pricing premiums. If you move June–August, request morning delivery windows and book 6–10 weeks ahead to secure crew availability.',
     },

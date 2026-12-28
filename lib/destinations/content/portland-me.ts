@@ -7,12 +7,12 @@ export const portlandMeContent: CityHubContent = {
     title:
       'Moving to Portland, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Portland in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Dynamic coastal cultural capital, Old Port, culinary scene, healthcare, walkability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Portland in Cumberland County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Dynamic coastal cultural capital, Old Port, culinary scene, healthcare, walkability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to portland me',
       'portland maine movers',
       'cost to move to portland maine',
-      'best moving companies portland me',
+      'moving companies portland me',
       'relocating to cumberland county me',
       'portland me interstate moving cost 2026',
       'old port portland relocation',
@@ -81,15 +81,15 @@ export const portlandMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New York spillover closings, summer tourism relocations, and family moves before the school year compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances; California and Florida relocations involve longer transit windows. Portland Old Port walk-up carries, Munjoy Hill shuttle staging, downtown COI fees, and West End Victorian long carries can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04101 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New York spillover closings, summer tourism relocations, and family moves before the school year compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances; California and Florida relocations involve longer transit windows. Portland Old Port walk-up carries, Munjoy Hill shuttle staging, downtown COI fees, and West End Victorian long carries can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04101 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and New York spillover closings, summer tourism relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for Old Port closings and August peak windows when coastal-cultural relocations compress carrier availability.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, New Hampshire, Rhode Island, and California consistently rank among the largest origin states for Portland relocations, driven by Maine Medical Center healthcare hiring, culinary-economy density, walkable downtown culture, and households trading Boston and Brooklyn premiums for Portland coastal-cultural living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, New Hampshire, Rhode Island, and California are consistently among the largest origin states for Portland relocations, driven by Maine Medical Center healthcare hiring, culinary-economy density, walkable downtown culture, and households trading Boston and Brooklyn premiums for Portland coastal-cultural living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const portlandMeContent: CityHubContent = {
       paragraphs: [
         'Cumberland County is the primary jurisdiction for Portland city (ZIP 04101), South Portland, Brunswick, Falmouth, Gorham, and Standish. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Port walk-up deliveries, Munjoy Hill shuttle accessorial protocols, and downtown COI staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Portland coastal corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your walk-up, loft conversion, or narrow historic street requires it. Households still weighing Maine corridors should cross-link to our South Portland guide for Willard Beach family comparison, our Brunswick guide for Bowdoin college-town living, our Falmouth guide for elite suburban schools, our Biddeford guide for mill-district creative revival, our Kennebunk guide for coastal luxury, our Bangor guide for affordable central Maine value, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04101.',
-        'Maine Medical Center hiring, culinary-economy growth, and Massachusetts-New York creative-economy spillover shape neighborhood preferences across Portland. Healthcare professionals often target the West End and Munjoy Hill for hospital proximity. Food-and-culture buyers gravitate toward Old Port walkable inventory. Creative professionals frequently choose East End and downtown loft corridors. Wherever you land in Portland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Maine Medical Center hiring, culinary-economy growth, and Massachusetts-New York creative-economy spillover shape neighborhood preferences across Portland. Healthcare professionals often target the West End and Munjoy Hill for hospital proximity. Food-and-culture buyers gravitate toward Old Port walkable inventory. Creative professionals frequently choose East End and downtown loft corridors. Wherever you land in Portland, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const portlandMeContent: CityHubContent = {
     },
     {
       title: 'Moving to Falmouth guide',
-      description: 'Affluent coastal suburb and top-school comparison.',
+      description: 'Affluent coastal suburb and prominent-school comparison.',
       href: '/moving-to/maine/falmouth-me',
     },
     {
@@ -192,7 +192,7 @@ export const portlandMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -233,9 +233,9 @@ export const portlandMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, patio furniture, and home-office setups. Adjust expectations upward for Old Port walk-up stairwell carries, Munjoy Hill shuttle staging, and downtown COI fees.',
     },
     {
-      question: 'What is the best time of year to move to Portland?',
+      question: 'When should I plan a move to Portland?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cumberland County on I-95 routes. Summer aligns with Massachusetts spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cumberland County on I-95 routes. Summer aligns with Massachusetts spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -245,7 +245,7 @@ export const portlandMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Portland?',
       answer:
-        'From Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or loft accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or loft accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Portland compare to South Portland for moving costs?',

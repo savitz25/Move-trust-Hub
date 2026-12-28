@@ -7,12 +7,12 @@ export const landerWyContent: CityHubContent = {
     title:
       'Moving to Lander, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lander in Fremont County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Wind River Mountains outdoor and climber sanctuary, Main Street Lander, Sinks Canyon, City Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lander in Fremont County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Wind River Mountains outdoor and climber sanctuary, Main Street Lander, Sinks Canyon, City Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lander wy',
       'lander wyoming movers',
       'cost to move to lander wyoming',
-      'best moving companies lander wy',
+      'moving companies lander wy',
       'relocating to fremont county wy',
       'lander wy interstate moving cost 2026',
       'wind river mountains relocation',
@@ -81,15 +81,15 @@ export const landerWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Fremont County as school-year closing clusters, Wind River recreation-season relocations, and Colorado-Utah spillover family moves compress US-287 schedules. Lander commands Bighorn-Yellowstone corridor mid-tier pricing — linehaul and destination accessorials undercut Jackson Hole premium inventory from the same origin while exceeding rural Wyoming value plays. Sinks Canyon hillside shuttle staging, Main Street Lander narrow-block long carries, and City Park tree-canopy driveway restrictions can add $400–$3,000 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 82520 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Fremont County as school-year closing clusters, Wind River recreation-season relocations, and Colorado-Utah spillover family moves compress US-287 schedules. Lander commands Bighorn-Yellowstone corridor mid-tier pricing — linehaul and destination accessorials undercut Jackson Hole premium inventory from the same origin while exceeding rural Wyoming value plays. Sinks Canyon hillside shuttle staging, Main Street Lander narrow-block long carries, and City Park tree-canopy driveway restrictions can add $400–$3,000 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 82520 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Fremont County school-district closing clusters, Wind River recreation-season relocations, and Colorado-Utah spillover family moves. August school-year peaks compress carrier availability on US-287 and Main Street Lander corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Sinks Canyon closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida consistently rank among the largest origin states for Lander relocations, driven by Wind River outdoor culture, Main Street Lander walkability, no state income tax advantages, and households trading resort-town and coastal premiums for Fremont County climber-sanctuary inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida are consistently among the largest origin states for Lander relocations, driven by Wind River outdoor culture, Main Street Lander walkability, no state income tax advantages, and households trading resort-town and coastal premiums for Fremont County climber-sanctuary inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const landerWyContent: CityHubContent = {
       paragraphs: [
         'Fremont County is the primary jurisdiction for Lander (ZIP 82520), Riverton, and surrounding Wind River country communities. Our Fremont County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Sinks Canyon hillside shuttle deliveries, Main Street Lander narrow-street protocols, and City Park tree-canopy accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Colorado, Utah, Montana, and Idaho into the Lander Fremont corridor. Pair a reputable interstate linehaul carrier with a Fremont County local crew for final-mile shuttle service when your Sinks Canyon hillside home, Main Street walk-up, or City Park cul-de-sac requires it. Households still weighing Wyoming destinations should cross-link to our Cody guide for Yellowstone gateway comparison, our Buffalo guide for Old West Bighorn value play, our Jackson guide for Jackson Hole alpine premium inventory, our Sheridan guide for refined Bighorn foothills culture, our Casper guide for practical central-basin affordability, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82520.',
-        'Wind River outdoor culture, Fremont County school-boundary demand, and Colorado-Utah lifestyle spillover shape neighborhood preferences across Lander. Outdoor professionals often target Sinks Canyon adjacency and City Park for trail-access proximity and deliberate recreation alignment. Families prioritizing Main Street Lander walkability gravitate toward downtown corridors while preserving Fremont County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose City Park corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Fremont premiums versus rural Wyoming alternatives. Wherever you land in Lander, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Wind River outdoor culture, Fremont County school-boundary demand, and Colorado-Utah lifestyle spillover shape neighborhood preferences across Lander. Outdoor professionals often target Sinks Canyon adjacency and City Park for trail-access proximity and deliberate recreation alignment. Families prioritizing Main Street Lander walkability gravitate toward downtown corridors while preserving Fremont County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose City Park corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Fremont premiums versus rural Wyoming alternatives. Wherever you land in Lander, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const landerWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const landerWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include climbing gear, kayaks, garage contents, and patio furniture. Adjust expectations upward for Sinks Canyon hillside shuttle truck staging, Main Street Lander narrow-block long carries, and City Park tree-canopy driveway restrictions.',
     },
     {
-      question: 'What is the best time of year to move to Lander?',
+      question: 'When should I plan a move to Lander?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into Fremont County on US-287 routes. Summer aligns with school-year closing clusters and Wind River recreation-season relocations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Colorado and Utah origins.',
+        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into Fremont County on US-287 routes. Summer aligns with school-year closing clusters and Wind River recreation-season relocations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Colorado and Utah origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const landerWyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lander?',
       answer:
-        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Sinks Canyon or City Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Sinks Canyon or City Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lander compare to Jackson for moving costs?',

@@ -7,12 +7,12 @@ export const brookingsSdContent: CityHubContent = {
     title:
       'Moving to Brookings, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Brookings in Brookings County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Brainy SDSU college town, research culture, downtown Brookings, university district. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Brookings in Brookings County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Brainy SDSU college town, research culture, downtown Brookings, university district. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to brookings sd',
       'brookings south dakota movers',
       'cost to move to brookings south dakota',
-      'best moving companies brookings sd',
+      'moving companies brookings sd',
       'relocating to brookings county sd',
       'brookings sd interstate moving cost 2026',
       'sdsu south dakota state university relocation',
@@ -81,15 +81,15 @@ export const brookingsSdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Brookings County as I-29 corridor closing clusters, SDSU faculty hiring windows, August university turnover, and summer family relocations compress Brookings delivery schedules. Minnesota and Iowa origins benefit from moderate Upper Midwest distances — many Brookings inbound moves are regional rather than fully cross-country. Downtown Main Avenue long carries, university-district cul-de-sac shuttle staging, and campus-adjacent driveway accessorials can add $350–$2,500 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 57006 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Brookings County as I-29 corridor closing clusters, SDSU faculty hiring windows, August university turnover, and summer family relocations compress Brookings delivery schedules. Minnesota and Iowa origins benefit from moderate Upper Midwest distances — many Brookings inbound moves are regional rather than fully cross-country. Downtown Main Avenue long carries, university-district cul-de-sac shuttle staging, and campus-adjacent driveway accessorials can add $350–$2,500 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 57006 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Brookings County closing clusters, SDSU corporate and faculty relocations, August move-in turnover, and family moves before the academic year. Spring and fall offer more flexible carrier windows on I-29 and US-14 corridors. Book 6–10 weeks ahead for university-district and downtown closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Brookings relocations, driven by SDSU employment, agricultural technology hiring, brainy college-town culture, affordable housing vs Twin Cities and Ames benchmarks, and households trading coastal premiums for Brookings County research-corridor inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Brookings relocations, driven by SDSU employment, agricultural technology hiring, brainy college-town culture, affordable housing vs Twin Cities and Ames benchmarks, and households trading coastal premiums for Brookings County research-corridor inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const brookingsSdContent: CityHubContent = {
       paragraphs: [
         'Brookings County is the primary jurisdiction for Brookings (ZIP 57006) and surrounding eastern South Dakota communities. Our Brookings County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with university-district cul-de-sac shuttle deliveries, downtown Main Avenue narrow-street protocols, and SDSU campus-adjacent accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Minnesota, Iowa, Nebraska, and Colorado into the Brookings eastern corridor. Pair a reputable interstate linehaul carrier with a Brookings County local crew for final-mile shuttle service when your university-district cul-de-sac, downtown walk-up, or research-corridor new-build requires it. Households still weighing South Dakota destinations should cross-link to our Vermillion guide for USD riverfront academic hub comparison, our Watertown guide for Lake Kampeska recreation inventory, our Sioux Falls guide for economic powerhouse and Big Sioux River comparison, our Harrisburg guide for explosive master-planned suburban growth, our Rapid City guide for Black Hills gateway living, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57006.',
-        'SDSU employment density, agricultural-technology hiring, and Minnesota-Iowa college-town spillover shape neighborhood preferences across Brookings. Faculty and research staff often target university-district and downtown inventory for campus proximity and deliberate employment-corridor alignment. Families prioritizing established inventory gravitate toward east-side corridors while preserving Brookings County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose research-corridor and university-district ranches for academic-community inventory at lower carrying costs than coastal metros — though still at college-town premiums versus rural eastern South Dakota alternatives. Wherever you land in Brookings, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'SDSU employment density, agricultural-technology hiring, and Minnesota-Iowa college-town spillover shape neighborhood preferences across Brookings. Faculty and research staff often target university-district and downtown inventory for campus proximity and deliberate employment-corridor alignment. Families prioritizing established inventory gravitate toward east-side corridors while preserving Brookings County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose research-corridor and university-district ranches for academic-community inventory at lower carrying costs than coastal metros — though still at college-town premiums versus rural eastern South Dakota alternatives. Wherever you land in Brookings, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const brookingsSdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const brookingsSdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, lab equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for university-district cul-de-sac shuttle truck staging, downtown Main Avenue long carries, and campus-adjacent driveway accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Brookings?',
+      question: 'When should I plan a move to Brookings?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Brookings County on I-29 routes. Summer aligns with SDSU faculty hiring windows and family relocations (May–September) — book 6–10 weeks ahead during peak windows. Mid-August through early September SDSU move-in turnover compresses carrier schedules from Minnesota and Iowa origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Brookings County on I-29 routes. Summer aligns with SDSU faculty hiring windows and family relocations (May–September) — book 6–10 weeks ahead during peak windows. Mid-August through early September SDSU move-in turnover compresses carrier schedules from Minnesota and Iowa origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const brookingsSdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Brookings?',
       answer:
-        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, university-district or downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, university-district or downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Brookings compare to Sioux Falls for moving costs?',

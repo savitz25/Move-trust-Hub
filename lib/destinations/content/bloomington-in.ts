@@ -7,12 +7,12 @@ export const bloomingtonInContent: CityHubContent = {
     title:
       'Moving to Bloomington, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bloomington in Monroe County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Vibrant Indiana University college town, arts scene, outdoor recreation. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bloomington in Monroe County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Vibrant Indiana University college town, arts scene, outdoor recreation. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bloomington in',
       'bloomington indiana movers',
       'cost to move to bloomington indiana',
-      'best moving companies bloomington in',
+      'moving companies bloomington in',
       'relocating to monroe county in',
       'bloomington in interstate moving cost 2026',
       'indiana university bloomington relocation',
@@ -81,15 +81,15 @@ export const bloomingtonInContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Monroe County as IU faculty hiring clusters, August student move-in windows, Illinois and Ohio cross-border closings, and summer family relocations compress I-69 schedules. Illinois and Ohio origins benefit from moderate Midwest distances; California and Northeast relocations involve longer transit windows. Bloomington hillside shuttle staging, Kirkwood corridor long carries, and August academic-calendar peaks can add $350–$2,600 at destination. Ranges reflect Illinois, Ohio, Kentucky, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 47401 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Monroe County as IU faculty hiring clusters, August student move-in windows, Illinois and Ohio cross-border closings, and summer family relocations compress I-69 schedules. Illinois and Ohio origins benefit from moderate Midwest distances; California and Northeast relocations involve longer transit windows. Bloomington hillside shuttle staging, Kirkwood corridor long carries, and August academic-calendar peaks can add $350–$2,600 at destination. Ranges reflect Illinois, Ohio, Kentucky, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 47401 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with IU faculty hiring, graduate-program relocations, and family moves before the school year — with August student move-in creating the tightest carrier windows. Spring and fall offer more flexible scheduling on I-69 corridor routes. Book 6–10 weeks ahead for Elm Heights and Near West Side closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Ohio, Kentucky, and California consistently rank among the largest origin states for Bloomington relocations, driven by Indiana University hiring, arts-and-culture reputation, outdoor recreation access, and households trading larger-metro premiums for walkable college-town quality of life.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Ohio, Kentucky, and California are consistently among the largest origin states for Bloomington relocations, driven by Indiana University hiring, arts-and-culture reputation, outdoor recreation access, and households trading larger-metro premiums for walkable college-town quality of life.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const bloomingtonInContent: CityHubContent = {
       paragraphs: [
         'Bloomington has posted among Indiana\'s strongest university-town inbound profiles — a Monroe County growth story powered by Indiana University hiring, a nationally recognized arts and food scene, Hoosier National Forest outdoor recreation, and walkable downtown character that makes south-central Indiana careers practical without capital-city price premiums. Buyers priced out of Chicago suburbs, Indianapolis inner-ring inventory, or coastal metros discover they can target Elm Heights professor corridors, Near West Side bungalows, or Clear Creek suburban inventory while keeping IU, IU Health, and regional employer networks within a manageable daily commute.',
         'The inbound mix reflects that academic-and-culture value proposition. Illinois spillover households from Chicago and Champaign-Urbana corridors target Bloomington at meaningful housing discounts with genuine Big Ten university employment reach. Ohio buyers from Cincinnati and Columbus OH cross state lines for I-69-connected college-town homes with stronger arts density than many comparable Ohio markets. Kentucky professionals join south-central Indiana hiring while choosing Monroe County inventory. California remote workers trade coastal metros for four-season limestone-country living with genuine walkable downtown amenities. Compared to Muncie\'s Ball State affordability or Columbus IN\'s Cummins corporate identity, Bloomington skews toward cultural density with outdoor recreation at the doorstep.',
-        'Monroe County\'s Bloomington footprint extends well beyond ZIP 47401. Kirkwood Avenue and downtown capture walkable retail, restaurant density, and campus-adjacent energy. Elm Heights and Near West Side attract faculty and families wanting historic bungalow character near top school zones. Clear Creek and southern Monroe County deliver suburban and rural-suburban inventory with practical I-69 access. Each address type creates different final-mile logistics — a hillside bungalow with steep driveway access, a Kirkwood walk-up near campus, and a Clear Creek cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
+        'Monroe County\'s Bloomington footprint extends well beyond ZIP 47401. Kirkwood Avenue and downtown capture walkable retail, restaurant density, and campus-adjacent energy. Elm Heights and Near West Side attract faculty and families wanting historic bungalow character near school zones. Clear Creek and southern Monroe County deliver suburban and rural-suburban inventory with practical I-69 access. Each address type creates different final-mile logistics — a hillside bungalow with steep driveway access, a Kirkwood walk-up near campus, and a Clear Creek cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Bloomington against Columbus IN, Fort Wayne, Muncie, or Ohio corridors, factor in academic-calendar timing, outdoor-recreation priorities, I-69 commute math, and whether your carrier maintains direct linehaul from your origin state. Bloomington\'s mix of historic bungalows, campus-adjacent walk-ups, and suburban inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const bloomingtonInContent: CityHubContent = {
       paragraphs: [
         'Monroe County is the primary jurisdiction for Bloomington city (ZIP 47401), Ellettsville, and Stinesville. Our Monroe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, campus-adjacent accessorial protocols, and academic-calendar closing coordination from Illinois and Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Ohio, Kentucky, and California into the Bloomington IU corridor. Pair a reputable interstate linehaul carrier with a Monroe County local crew for final-mile shuttle service when your hillside property, narrow historic street, or walk-up requires it. Households still weighing Indiana corridors should cross-link to our Columbus IN guide for Cummins corporate comparison, our Fort Wayne guide for second-city riverfront living, our Muncie guide for affordable Ball State comparison, our Ohio statewide hub at /moving-to/ohio — including our Columbus OH guide for capital-city comparison — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 47401.',
-        'Indiana University hiring, arts-and-culture density, and Hoosier National Forest access shape neighborhood preferences across Bloomington. Faculty and researchers often target Elm Heights and Near West Side for walkable campus proximity. Outdoor enthusiasts gravitate toward southern Monroe County inventory with trail access. Young professionals frequently choose Kirkwood corridor condos with downtown walkability. Wherever you land in Monroe County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Indiana University hiring, arts-and-culture density, and Hoosier National Forest access shape neighborhood preferences across Bloomington. Faculty and researchers often target Elm Heights and Near West Side for walkable campus proximity. Outdoor enthusiasts gravitate toward southern Monroe County inventory with trail access. Young professionals frequently choose Kirkwood corridor condos with downtown walkability. Wherever you land in Monroe County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const bloomingtonInContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const bloomingtonInContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include bookshelves, academic office setups, garage contents, and patio furniture. Adjust expectations upward for hillside shuttle staging, Kirkwood corridor long carries, and August IU move-in peaks on regional routes.',
     },
     {
-      question: 'What is the best time of year to move to Bloomington?',
+      question: 'When should I plan a move to Bloomington?',
       answer:
-        'Spring (March–May) and early summer (June) typically offer the best carrier availability into Monroe County before August IU move-in compresses schedules. Late summer (August) is the tightest window for campus-adjacent deliveries — book 8–12 weeks ahead. Fall (September–November) offers strong availability after student move-in peaks subside.',
+        'Spring (March–May) and early summer (June) typically offer greater carrier availability into Monroe County before August IU move-in compresses schedules. Late summer (August) is the tightest window for campus-adjacent deliveries — book 8–12 weeks ahead. Fall (September–November) offers strong availability after student move-in peaks subside.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -214,7 +214,7 @@ export const bloomingtonInContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bloomington?',
       answer:
-        'From Illinois, Ohio, Kentucky, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Ohio, Kentucky, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bloomington compare to Muncie for moving costs?',

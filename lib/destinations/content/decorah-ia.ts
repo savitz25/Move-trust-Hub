@@ -7,12 +7,12 @@ export const decorahIaContent: CityHubContent = {
     title:
       'Moving to Decorah, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Decorah in Winneshiek County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Driftless Region outdoor living, Luther College corridor, Trout Run Trail, craft beer culture. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Decorah in Winneshiek County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Driftless Region outdoor living, Luther College corridor, Trout Run Trail, craft beer culture. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to decorah ia',
       'decorah ia movers',
       'cost to move to decorah iowa',
-      'best moving companies decorah ia',
+      'moving companies decorah ia',
       'relocating to winneshiek county ia',
       'decorah ia interstate moving cost 2026',
       'driftless region decorah relocation',
@@ -81,15 +81,15 @@ export const decorahIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Winneshiek County as Driftless Region closing clusters, Luther College August turnover, Nordic Fest tourism traffic, and summer family relocations compress rural Iowa delivery schedules. Minnesota and Wisconsin origins benefit from short northeastern-Iowa distances — many Decorah inbound moves are regional rather than fully cross-country. Downtown Decorah long carries, Trout Run Trail corridor accessorials, and Luther College area shuttle staging can add $350–$2,600 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 52101 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Winneshiek County as Driftless Region closing clusters, Luther College August turnover, Nordic Fest tourism traffic, and summer family relocations compress rural Iowa delivery schedules. Minnesota and Wisconsin origins benefit from short northeastern-Iowa distances — many Decorah inbound moves are regional rather than fully cross-country. Downtown Decorah long carries, Trout Run Trail corridor accessorials, and Luther College area shuttle staging can add $350–$2,600 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 52101 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Winneshiek County closing clusters, Luther College faculty relocations, August move-in turnover, and family moves before the academic year. Spring and fall offer more flexible carrier windows on US-52 and IA-9 corridors. Book 6–10 weeks ahead for Downtown Decorah and Luther College corridor closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Minnesota, Wisconsin, Illinois, California, Texas, New York, and Florida consistently rank among the largest origin states for Decorah relocations, driven by Driftless Region outdoor lifestyle appeal, Luther College employment, Toppling Goliath craft-beer tourism culture, Trout Run Trail recreation access, and households trading Twin Cities and coastal premiums for Winneshiek County small-town intentionality.',
+      title: 'Prominent Inbound States',
+      body: 'Minnesota, Wisconsin, Illinois, California, Texas, New York, and Florida are consistently among the largest origin states for Decorah relocations, driven by Driftless Region outdoor lifestyle appeal, Luther College employment, Toppling Goliath craft-beer tourism culture, Trout Run Trail recreation access, and households trading Twin Cities and coastal premiums for Winneshiek County small-town intentionality.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const decorahIaContent: CityHubContent = {
     {
       heading: 'Why outdoor enthusiasts and small-town seekers are moving to Decorah in 2026',
       paragraphs: [
-        'Decorah has posted among Iowa\'s strongest Driftless Region inbound profiles — a Winneshiek County growth story powered by Trout Run Trail recreation networks, Toppling Goliath craft-beer culture, Luther College academic employment, and limestone-bluff scenery that consistently ranks among the Upper Midwest\'s most distinctive small-town destinations. Buyers priced out of Minneapolis, Madison corridors, and coastal metros discover they can target Downtown Decorah bungalows, Luther College corridor colonials, or Trout Run Trail-adjacent inventory while preserving career flexibility through a city that functions as northeastern Iowa\'s outdoor-and-culture anchor.',
+        'Decorah has posted among Iowa\'s strongest Driftless Region inbound profiles — a Winneshiek County growth story powered by Trout Run Trail recreation networks, Toppling Goliath craft-beer culture, Luther College academic employment, and limestone-bluff scenery that consistently is among the Upper Midwest\'s most distinctive small-town destinations. Buyers priced out of Minneapolis, Madison corridors, and coastal metros discover they can target Downtown Decorah bungalows, Luther College corridor colonials, or Trout Run Trail-adjacent inventory while preserving career flexibility through a city that functions as northeastern Iowa\'s outdoor-and-culture anchor.',
         'The inbound mix reflects that outdoor-and-small-town value proposition. Minnesota spillover households from the Twin Cities and Rochester corridors target Decorah for US-52 convenience and housing at meaningful discounts versus comparable Driftless towns. Wisconsin buyers cross the border for Winneshiek County trail access with lower carrying costs than many Madison alternatives. Luther College faculty, healthcare professionals, and outdoor-industry workers appreciate Downtown Decorah walkability and brewery-district energy. Remote workers from California, Texas, New York, and Florida trade coastal metros for a city that still feels connected to Nordic heritage festivals while offering Trout Run Trail mornings and genuine community scale.',
         'Winneshiek County\'s Decorah footprint extends well beyond ZIP 52101. Downtown Decorah captures historic main-street density, Nordic Fest cultural programming, and the city\'s most visible inbound walkable character. The Trout Run Trail corridor serves outdoor enthusiasts with trail-adjacent bungalows, bluff-view lots, and recreation-forward lifestyle inventory. The Luther College corridor delivers academic employment adjacency, established family neighborhoods, and proximity to campus culture without downtown parking friction. Each address type creates different final-mile requirements — a Downtown Decorah narrow-street carry, a Trout Run Trail corridor long carry, and a Luther College area driveway unload should never share the same accessorial assumptions.',
         'If you are comparing Decorah against Dubuque, Pella, or Iowa City, factor in rural driveway access, Luther College August turnover windows, Driftless bluff-road constraints, and whether your carrier maintains direct linehaul from your origin state on US-52 or IA-9 corridors. Decorah\'s mix of downtown bungalows, trail-adjacent homes, and college-corridor colonials means delivery logistics vary dramatically between a Downtown Decorah shuttle staging point, a Trout Run Trail long carry, and a rural driveway delivery — document your exact address type when requesting quotes.',
@@ -120,7 +120,7 @@ export const decorahIaContent: CityHubContent = {
       paragraphs: [
         'Winneshiek County is the primary jurisdiction for Decorah (ZIP 52101) and surrounding Driftless Region communities along the US-52 corridor. Our Winneshiek County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown Decorah street-access constraints, Trout Run Trail corridor long carries, and Luther College area shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated US-52 corridor lanes from Minnesota, Wisconsin, Illinois, California, Texas, New York, and Florida into Winneshiek County. Pair a reputable interstate linehaul carrier with a Winneshiek County local crew for final-mile shuttle service when your Downtown Decorah bungalow, Trout Run Trail-adjacent home, or Luther College corridor driveway requires it. Households still weighing Iowa destinations should cross-link to our Dubuque guide for Mississippi bluff architecture comparison, our Pella guide for Dutch-heritage community living, our Iowa City guide for university-town culture, our Cedar Rapids guide for Five Seasons affordability, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52101.',
-        'Outdoor-lifestyle demand, Luther College enrollment pipelines, and Minnesota commuter interest shape neighborhood preferences across Decorah. Faculty and young professionals often target Downtown Decorah and the Luther College corridor for walkable density. Minnesota and Wisconsin spillover buyers frequently choose Trout Run Trail-adjacent inventory for recreation access at lower per-square-foot costs. Families prioritizing schools and outdoor access gravitate toward Luther College corridor neighborhoods. Wherever you land in Decorah, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Outdoor-lifestyle demand, Luther College enrollment pipelines, and Minnesota commuter interest shape neighborhood preferences across Decorah. Faculty and young professionals often target Downtown Decorah and the Luther College corridor for walkable density. Minnesota and Wisconsin spillover buyers frequently choose Trout Run Trail-adjacent inventory for recreation access at lower per-square-foot costs. Families prioritizing schools and outdoor access gravitate toward Luther College corridor neighborhoods. Wherever you land in Decorah, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const decorahIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const decorahIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, outdoor recreation gear, and patio furniture. Adjust expectations upward for Downtown Decorah long carries, Trout Run Trail corridor accessorials, and Luther College area shuttle truck staging.',
     },
     {
-      question: 'What is the best time of year to move to Decorah?',
+      question: 'When should I plan a move to Decorah?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Winneshiek County on US-52 and IA-9 routes. Summer aligns with Luther College move-in season and Nordic Fest tourism traffic (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end faculty hiring from Minnesota and Wisconsin origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Winneshiek County on US-52 and IA-9 routes. Summer aligns with Luther College move-in season and Nordic Fest tourism traffic (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end faculty hiring from Minnesota and Wisconsin origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const decorahIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Decorah?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown Decorah or Trout Run Trail accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Downtown Decorah or Trout Run Trail accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Decorah compare to Dubuque for moving costs?',

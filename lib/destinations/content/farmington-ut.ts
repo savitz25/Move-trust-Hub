@@ -7,12 +7,12 @@ export const farmingtonUtContent: CityHubContent = {
     title:
       'Moving to Farmington, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Farmington in Davis County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Davis County jewel, Station Park, FrontRunner rail, Lagoon adjacency. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Farmington in Davis County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Davis County jewel, Station Park, FrontRunner rail, Lagoon adjacency. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to farmington ut',
       'farmington utah movers',
       'cost to move to farmington utah',
-      'best moving companies farmington ut',
+      'moving companies farmington ut',
       'relocating to davis county ut',
       'farmington ut interstate moving cost 2026',
       'station park farmington relocation',
@@ -81,15 +81,15 @@ export const farmingtonUtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Davis County as school-year closing clusters, Lagoon summer-season traffic, Station Park retail-event weekends, and California-Arizona spillover family relocations compress I-15 and US-89 schedules. Farmington commands Salt Lake Metro premium tier pricing — linehaul and destination accessorials reflect Davis County\'s FrontRunner-connected demand profile. Station Park corridor shuttle staging, Lagoon-adjacent HOA move-day reservations, and master-planned subdivision gate coordination can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 84025 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Davis County as school-year closing clusters, Lagoon summer-season traffic, Station Park retail-event weekends, and California-Arizona spillover family relocations compress I-15 and US-89 schedules. Farmington commands Salt Lake Metro premium tier pricing — linehaul and destination accessorials reflect Davis County\'s FrontRunner-connected demand profile. Station Park corridor shuttle staging, Lagoon-adjacent HOA move-day reservations, and master-planned subdivision gate coordination can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 84025 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Davis County school-district closing clusters, Lagoon amusement-season traffic, and California-Arizona spillover family relocations. August school-year peaks compress carrier availability on I-15 Davis County corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Station Park corridor closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Farmington relocations, driven by FrontRunner rail connectivity, Station Park retail culture, Davis County school outcomes, and households trading coastal and Sun Belt premiums for Lagoon-adjacent suburban living.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Farmington relocations, driven by FrontRunner rail connectivity, Station Park retail culture, Davis County school outcomes, and households trading coastal and Sun Belt premiums for Lagoon-adjacent suburban living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const farmingtonUtContent: CityHubContent = {
       paragraphs: [
         'Davis County is the primary jurisdiction for Farmington (ZIP 84025), Layton, Bountiful, Kaysville, and surrounding northern Wasatch Front communities. Our Davis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Station Park corridor shuttle deliveries, Lagoon-adjacent HOA protocols, and FrontRunner subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Farmington Davis corridor. Pair a reputable interstate linehaul carrier with a Davis County local crew for final-mile shuttle service when your Station Park townhome, Lagoon-adjacent cul-de-sac, or FrontRunner corridor home requires it. Households still weighing Utah destinations should cross-link to our Draper guide for Salt Lake County foothill luxury comparison, our Salt Lake City guide for urban basecamp inventory, our Ogden guide for northern Weber County value, our Lehi guide for Silicon Slopes epicenter corridors, our American Fork guide for Utah County walkable hybrid living, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84025.',
-        'Salt Lake Metro employment density, Davis County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Farmington. Corporate professionals often target Station Park and FrontRunner corridors for school-outcome prestige and deliberate rail-transit commute alignment. Families prioritizing Lagoon-adjacent recreation culture gravitate toward summer-season neighborhoods while preserving Davis County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Davis County ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Salt Lake Metro premiums versus southern Utah alternatives. Wherever you land in Farmington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Salt Lake Metro employment density, Davis County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Farmington. Corporate professionals often target Station Park and FrontRunner corridors for school-outcome prestige and deliberate rail-transit commute alignment. Families prioritizing Lagoon-adjacent recreation culture gravitate toward summer-season neighborhoods while preserving Davis County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Davis County ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Salt Lake Metro premiums versus southern Utah alternatives. Wherever you land in Farmington, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const farmingtonUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const farmingtonUtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Station Park corridor shuttle staging, Lagoon-adjacent HOA move-day reservations, and master-planned subdivision gate coordination.',
     },
     {
-      question: 'What is the best time of year to move to Farmington?',
+      question: 'When should I plan a move to Farmington?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Davis County on I-15 routes. Summer aligns with school-year closing clusters, Lagoon amusement-season traffic, and builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Davis County on I-15 routes. Summer aligns with school-year closing clusters, Lagoon amusement-season traffic, and builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const farmingtonUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Farmington?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Station Park or Lagoon-adjacent accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Station Park or Lagoon-adjacent accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Farmington compare to Draper for moving costs?',

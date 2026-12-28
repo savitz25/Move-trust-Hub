@@ -7,12 +7,12 @@ export const casperWyContent: CityHubContent = {
     title:
       'Moving to Casper, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Casper in Natrona County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Practical affordable hub, North Platte River, Eastridge, Paradise Valley, Mountain View. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Casper in Natrona County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Practical affordable hub, North Platte River, Eastridge, Paradise Valley, Mountain View. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to casper wy',
       'casper wyoming movers',
       'cost to move to casper wyoming',
-      'best moving companies casper wy',
+      'moving companies casper wy',
       'relocating to natrona county wy',
       'casper wy interstate moving cost 2026',
       'north platte river casper relocation',
@@ -81,15 +81,15 @@ export const casperWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Natrona County as school-year closing clusters, energy-sector crew rotations, and Colorado-Montana spillover family relocations compress I-25 schedules. Casper commands Wyoming\'s practical central-basin pricing — linehaul and destination accessorials typically undercut Jackson Hole and Sheridan premium corridors from the same origin. Eastridge cul-de-sac shuttle staging, Paradise Valley tree-canopy long carries, and Mountain View corridor driveway restrictions can add $350–$2,800 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 82601 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Natrona County as school-year closing clusters, energy-sector crew rotations, and Colorado-Montana spillover family relocations compress I-25 schedules. Casper commands Wyoming\'s practical central-basin pricing — linehaul and destination accessorials typically undercut Jackson Hole and Sheridan premium corridors from the same origin. Eastridge cul-de-sac shuttle staging, Paradise Valley tree-canopy long carries, and Mountain View corridor driveway restrictions can add $350–$2,800 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 82601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Natrona County school-district closing clusters, energy-sector crew-change rotations, and Colorado-Montana spillover family relocations. August school-year peaks compress carrier availability on I-25 and Casper metro corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Eastridge closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida consistently rank among the largest origin states for Casper relocations, driven by North Platte practical hub employment, no state income tax arbitrage, central-basin geographic centrality, and households trading Front Range and coastal premiums for Natrona County affordable inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida are consistently among the largest origin states for Casper relocations, driven by North Platte practical hub employment, no state income tax arbitrage, central-basin geographic centrality, and households trading Front Range and coastal premiums for Natrona County affordable inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const casperWyContent: CityHubContent = {
       paragraphs: [
         'Natrona County is the primary jurisdiction for Casper (ZIP 82601) and surrounding central-basin Wyoming communities. Our Natrona County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Eastridge cul-de-sac shuttle deliveries, Paradise Valley tree-canopy protocols, and Mountain View corridor accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-25 lanes from Colorado, Montana, Utah, and Texas into the Casper Natrona corridor. Pair a reputable interstate linehaul carrier with a Natrona County local crew for final-mile shuttle service when your Eastridge cul-de-sac, Paradise Valley ranch, or Mountain View corridor home requires it. Households still weighing Wyoming destinations should cross-link to our Cheyenne guide for capital-region Front Range adjacency, our Laramie guide for UW mountain-valley comparison, our Gillette guide for Powder River Basin industrial workhorse inventory, our Sheridan guide for refined Bighorn foothills lifestyle, our Cody guide for Yellowstone gateway culture, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82601.',
-        'Energy-sector employment density, Natrona County school-boundary demand, and Colorado-Montana affordable-housing spillover shape neighborhood preferences across Casper. Energy professionals often target Eastridge and Mountain View for established inventory and deliberate I-25 commute alignment. Families prioritizing North Platte recreation gravitate toward Paradise Valley corridors while preserving Natrona County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Eastridge corridor ranches for practical inventory at lower carrying costs than coastal metros — though still at Natrona premiums versus rural Wyoming alternatives. Wherever you land in Casper, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Energy-sector employment density, Natrona County school-boundary demand, and Colorado-Montana affordable-housing spillover shape neighborhood preferences across Casper. Energy professionals often target Eastridge and Mountain View for established inventory and deliberate I-25 commute alignment. Families prioritizing North Platte recreation gravitate toward Paradise Valley corridors while preserving Natrona County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Eastridge corridor ranches for practical inventory at lower carrying costs than coastal metros — though still at Natrona premiums versus rural Wyoming alternatives. Wherever you land in Casper, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const casperWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -218,9 +218,9 @@ export const casperWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, workshop equipment, outdoor recreation gear, and horse tack. Adjust expectations upward for Eastridge cul-de-sac shuttle truck staging, Paradise Valley tree-canopy long carries, and Mountain View corridor driveway restrictions.',
     },
     {
-      question: 'What is the best time of year to move to Casper?',
+      question: 'When should I plan a move to Casper?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Natrona County on I-25 routes. Summer aligns with school-year closing clusters and energy-sector crew rotations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Colorado and Montana origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Natrona County on I-25 routes. Summer aligns with school-year closing clusters and energy-sector crew rotations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Colorado and Montana origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const casperWyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Casper?',
       answer:
-        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Eastridge or Paradise Valley accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Eastridge or Paradise Valley accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Casper compare to Cheyenne for moving costs?',

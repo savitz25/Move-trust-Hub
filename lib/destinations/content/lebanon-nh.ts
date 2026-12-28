@@ -7,12 +7,12 @@ export const lebanonNhContent: CityHubContent = {
     title:
       'Moving to Lebanon, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lebanon in Grafton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Upper Valley tech and healthcare hub, Dartmouth-Hitchcock Medical Center, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lebanon in Grafton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Upper Valley tech and healthcare hub, Dartmouth-Hitchcock Medical Center, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lebanon nh',
       'lebanon nh movers',
       'cost to move to lebanon new hampshire',
-      'best moving companies lebanon nh',
+      'moving companies lebanon nh',
       'relocating to grafton county nh',
       'lebanon nh interstate moving cost 2026',
       'dartmouth hitchcock lebanon relocation',
@@ -81,15 +81,15 @@ export const lebanonNhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Grafton County as DHMC physician and nurse hiring cycles, Massachusetts and Connecticut tax-advantage closings, and summer family relocations compress I-89 corridor schedules. Massachusetts and Connecticut origins benefit from shorter Northeast distances; California relocations involve longer transit windows. Lebanon downtown corridor long carries, West Lebanon shuttle staging, Mascoma Lake rural driveway accessorials, and winter ice-and-snow fees can add $400–$2,900 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 03766 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Grafton County as DHMC physician and nurse hiring cycles, Massachusetts and Connecticut tax-advantage closings, and summer family relocations compress I-89 corridor schedules. Massachusetts and Connecticut origins benefit from shorter Northeast distances; California relocations involve longer transit windows. Lebanon downtown corridor long carries, West Lebanon shuttle staging, Mascoma Lake rural driveway accessorials, and winter ice-and-snow fees can add $400–$2,900 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 03766 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with DHMC hiring cycles, Massachusetts and Connecticut tax-advantage closings, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-89 and Route 120 corridor routes. Book 6–10 weeks ahead for downtown and West Lebanon closings during peak windows — and confirm winter delivery protocols for November through March Upper Valley relocations.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, Connecticut, and California consistently rank among the largest origin states for Lebanon relocations, driven by Dartmouth-Hitchcock Medical Center employment, Upper Valley tech-sector growth, no state income or sales tax advantages, strong Grafton County schools, and households trading Boston biotech and Fairfield County healthcare premiums for balanced Upper Valley living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, Connecticut, and California are consistently among the largest origin states for Lebanon relocations, driven by Dartmouth-Hitchcock Medical Center employment, Upper Valley tech-sector growth, no state income or sales tax advantages, strong Grafton County schools, and households trading Boston biotech and Fairfield County healthcare premiums for balanced Upper Valley living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lebanonNhContent: CityHubContent = {
       paragraphs: [
         'Grafton County is the primary jurisdiction for Lebanon city (ZIP 03766), Hanover, and surrounding Upper Valley communities. Our Grafton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown corridor deliveries, West Lebanon suburban shuttle accessorial protocols, and winter driveway staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Lebanon and Upper Valley corridor. Pair a reputable interstate linehaul carrier with a Grafton County local crew for final-mile shuttle service when your condo, suburban home, or narrow lake-area driveway requires it. Households still weighing New Hampshire corridors should cross-link to our Hanover guide for Dartmouth Ivy League academic-town comparison, our Dover guide for Seacoast riverside living, our Amherst guide for Hillsborough County school-district prestige, our Merrimack guide for Nashua–Manchester corridor suburbs, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03766.',
-        'DHMC employment, Upper Valley tech growth, and Massachusetts-New York healthcare spillover shape neighborhood preferences across Lebanon. Medical professionals often target downtown and West Lebanon for hospital proximity. Tech-sector workers frequently choose West Lebanon suburban inventory with Route 120 corridor access. Families gravitate toward Mascoma Lake and school-district inventory with scenic Upper Valley character. Remote workers from California and Connecticut appreciate tax-advantaged carrying costs with genuine four-season recreation access. Wherever you land in Lebanon, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
+        'DHMC employment, Upper Valley tech growth, and Massachusetts-New York healthcare spillover shape neighborhood preferences across Lebanon. Medical professionals often target downtown and West Lebanon for hospital proximity. Tech-sector workers frequently choose West Lebanon suburban inventory with Route 120 corridor access. Families gravitate toward Mascoma Lake and school-district inventory with scenic Upper Valley character. Remote workers from California and Connecticut appreciate tax-advantaged carrying costs with genuine four-season recreation access. Wherever you land in Lebanon, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const lebanonNhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const lebanonNhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office setups, patio furniture, and basement storage. Adjust expectations upward for downtown corridor long carries, West Lebanon shuttle staging, and winter ice-and-snow driveway accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Lebanon?',
+      question: 'When should I plan a move to Lebanon?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Grafton County on I-89 routes. Summer aligns with DHMC hiring cycles and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but require confirming ice-and-snow driveway protocols and potential weather-delay contingencies with your carrier on Upper Valley routes.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Grafton County on I-89 routes. Summer aligns with DHMC hiring cycles and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but require confirming ice-and-snow driveway protocols and potential weather-delay contingencies with your carrier on Upper Valley routes.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const lebanonNhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lebanon?',
       answer:
-        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, condo or suburban accessorials, season, and winter delivery conditions. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, condo or suburban accessorials, season, and winter delivery conditions. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lebanon compare to Hanover for moving costs?',

@@ -7,12 +7,12 @@ export const standishMeContent: CityHubContent = {
     title:
       'Moving to Standish, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Standish in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Hyper-growth lakeside community, Sebago Lake access, Portland proximity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Standish in Cumberland County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Hyper-growth lakeside community, Sebago Lake access, Portland proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to standish me',
       'standish maine movers',
       'cost to move to standish maine',
-      'best moving companies standish me',
+      'moving companies standish me',
       'relocating to cumberland county me',
       'standish me interstate moving cost 2026',
       'sebago lake standish relocation',
@@ -81,15 +81,15 @@ export const standishMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New Hampshire spillover closings, Sebago Lake summer relocations, and family moves before the school year compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances. Standish lakeside driveway long carries, cul-de-sac shuttle staging, and new-construction accessorials can add $450–$3,200 at destination. Ranges reflect Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04084 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New Hampshire spillover closings, Sebago Lake summer relocations, and family moves before the school year compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances. Standish lakeside driveway long carries, cul-de-sac shuttle staging, and new-construction accessorials can add $450–$3,200 at destination. Ranges reflect Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04084 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and New Hampshire spillover closings, Sebago Lake summer relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for new-construction closings and August peak windows when lakeside-growth relocations compress carrier availability.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New Hampshire, New York, Rhode Island, and California consistently rank among the largest origin states for Standish relocations, driven by Sebago Lake recreation access, Portland commuter proximity, family-friendly school districts, and households trading Boston and Manchester premiums for lakeside-suburban living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New Hampshire, New York, Rhode Island, and California are consistently among the largest origin states for Standish relocations, driven by Sebago Lake recreation access, Portland commuter proximity, family-friendly school districts, and households trading Boston and Manchester premiums for lakeside-suburban living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const standishMeContent: CityHubContent = {
       paragraphs: [
         'Cumberland County is the primary jurisdiction for Standish (ZIP 04084), Portland, Gorham, South Portland, and Falmouth. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakeside driveway deliveries, cul-de-sac shuttle accessorial protocols, and new-construction staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Greater Portland corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your lakeside property, cul-de-sac, or narrow access road requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Gorham guide for USM suburban corridors, our South Portland guide for waterfront commercial living, our Falmouth guide for affluent coastal schools, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04084.',
-        'Sebago Lake recreation demand, Portland commuter growth, and Massachusetts-New Hampshire suburban spillover shape neighborhood preferences across Standish. Families often target Sebago Lake corridor and Richville for school-district value. Commuters frequently choose Route 25 corridors for Portland proximity. Recreation buyers gravitate toward lakeside waterfront inventory. Wherever you land in Standish, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Sebago Lake recreation demand, Portland commuter growth, and Massachusetts-New Hampshire suburban spillover shape neighborhood preferences across Standish. Families often target Sebago Lake corridor and Richville for school-district value. Commuters frequently choose Route 25 corridors for Portland proximity. Recreation buyers gravitate toward lakeside waterfront inventory. Wherever you land in Standish, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -147,7 +147,7 @@ export const standishMeContent: CityHubContent = {
     },
     {
       title: 'Moving to Falmouth guide',
-      description: 'Affluent coastal suburb and top-school comparison.',
+      description: 'Affluent coastal suburb and prominent-school comparison.',
       href: '/moving-to/maine/falmouth-me',
     },
     {
@@ -187,7 +187,7 @@ export const standishMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const standishMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, outdoor recreation gear, patio furniture, and home-office setups. Adjust expectations upward for Sebago Lake driveway long carries, cul-de-sac shuttle staging, and new-construction accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Standish?',
+      question: 'When should I plan a move to Standish?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cumberland County on I-95 routes. Summer aligns with Massachusetts spillover closings and Sebago Lake season relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cumberland County on I-95 routes. Summer aligns with Massachusetts spillover closings and Sebago Lake season relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -240,7 +240,7 @@ export const standishMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Standish?',
       answer:
-        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakeside or cul-de-sac accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New Hampshire, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakeside or cul-de-sac accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Standish compare to Portland for moving costs?',

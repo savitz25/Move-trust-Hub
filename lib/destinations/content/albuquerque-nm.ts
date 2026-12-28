@@ -7,12 +7,12 @@ export const albuquerqueNmContent: CityHubContent = {
     title:
       'Moving to Albuquerque, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Albuquerque in Bernalillo County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Major metro, universities, film production, diverse neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Albuquerque in Bernalillo County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Major metro, universities, film production, diverse neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to albuquerque nm',
       'albuquerque nm movers',
       'cost to move to albuquerque new mexico',
-      'best moving companies albuquerque nm',
+      'moving companies albuquerque nm',
       'relocating to bernalillo county nm',
       'albuquerque nm interstate moving cost 2026',
       'university of new mexico relocation',
@@ -81,15 +81,15 @@ export const albuquerqueNmContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Bernalillo County as Texas and Arizona corporate transfer clusters, summer family relocations before the school year, and Southwest monsoon-season scheduling compress carrier availability. Texas and Arizona origins benefit from moderate I-25 and I-40 corridor distances; California relocations involve longer transit windows. Albuquerque foothill long carries, Downtown elevator accessorials, and Westside HOA shuttle requirements can add $350–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 87102 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Bernalillo County as Texas and Arizona corporate transfer clusters, summer family relocations before the school year, and Southwest monsoon-season scheduling compress carrier availability. Texas and Arizona origins benefit from moderate I-25 and I-40 corridor distances; California relocations involve longer transit windows. Albuquerque foothill long carries, Downtown elevator accessorials, and Westside HOA shuttle requirements can add $350–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 87102 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas and Arizona corporate transfer clusters, Bernalillo County school-year closings, and family moves before fall enrollment. Spring and fall offer more flexible carrier windows on I-25 and I-40 corridor routes. Book 6–10 weeks ahead for Northeast Heights and Westside closings during peak windows, and confirm Balloon Fiesta week traffic contingency if your delivery falls in early October.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Arizona, Colorado, and California consistently rank among the largest origin states for Albuquerque relocations, driven by major-metro employment diversity, university and film-production pipelines, national-laboratory spillover, and households trading Sun Belt or coastal metros for high-desert affordability with genuine Southwest cultural depth.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Arizona, Colorado, and California are consistently among the largest origin states for Albuquerque relocations, driven by major-metro employment diversity, university and film-production pipelines, national-laboratory spillover, and households trading Sun Belt or coastal metros for high-desert affordability with genuine Southwest cultural depth.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const albuquerqueNmContent: CityHubContent = {
       heading: 'County-level mover coverage across the Albuquerque corridor',
       paragraphs: [
         'Bernalillo County is the primary jurisdiction for Albuquerque city (ZIP 87102) and Corrales along the Rio Grande Bosque. Our Bernalillo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothill long carries, Downtown elevator deliveries, Westside HOA shuttle coordination, and cross-state corporate closing coordination from Texas and California origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Albuquerque Rio Grande corridor. Pair a reputable interstate linehaul carrier with a Bernalillo County local crew for final-mile shuttle service when your property, narrow historic street, or high-rise elevator window requires it. Households still weighing New Mexico corridors should cross-link to our Rio Rancho guide for #1-ranked master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Las Cruces guide for southern college-town affordability, our Farmington guide for Four Corners outdoor recreation, our Corrales guide for Rio Grande Bosque equestrian lifestyle, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87102.',
-        'Diverse neighborhood character, university and national-laboratory employment, and film-production growth shape relocation preferences across Albuquerque. Families often target Northeast Heights and Westside subdivisions for school access and community amenities. Healthcare and aerospace professionals gravitate toward foothill and mid-city blocks for Sandia and Kirtland commute flexibility. Creative professionals and remote workers frequently choose Nob Hill and Downtown inventory with walkable restaurant culture and festival access. Wherever you land in Albuquerque, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Albuquerque Rio Grande corridor. Pair a reputable interstate linehaul carrier with a Bernalillo County local crew for final-mile shuttle service when your property, narrow historic street, or high-rise elevator window requires it. Households still weighing New Mexico corridors should cross-link to our Rio Rancho guide for widely known master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Las Cruces guide for southern college-town affordability, our Farmington guide for Four Corners outdoor recreation, our Corrales guide for Rio Grande Bosque equestrian lifestyle, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87102.',
+        'Diverse neighborhood character, university and national-laboratory employment, and film-production growth shape relocation preferences across Albuquerque. Families often target Northeast Heights and Westside subdivisions for school access and community amenities. Healthcare and aerospace professionals gravitate toward foothill and mid-city blocks for Sandia and Kirtland commute flexibility. Creative professionals and remote workers frequently choose Nob Hill and Downtown inventory with walkable restaurant culture and festival access. Wherever you land in Albuquerque, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const albuquerqueNmContent: CityHubContent = {
     },
     {
       title: 'Moving to Rio Rancho guide',
-      description: '#1 in New Mexico, Intel expansion, and master-planned community comparison.',
+      description: 'statewide in New Mexico, Intel expansion, and master-planned community comparison.',
       href: '/moving-to/new-mexico/rio-rancho-nm',
     },
     {
@@ -172,7 +172,7 @@ export const albuquerqueNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const albuquerqueNmContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for foothill long carries, Downtown elevator fees, and peak-season I-25 and I-40 corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Albuquerque?',
+      question: 'When should I plan a move to Albuquerque?',
       answer:
-        'Spring (March–May) and fall (October–November, outside Balloon Fiesta week) typically offer the best carrier availability into Bernalillo County on I-25 routes, outside peak monsoon season. Summer aligns with Texas and Arizona corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Confirm monsoon-season contingency language for July–September deliveries.',
+        'Spring (March–May) and fall (October–November, outside Balloon Fiesta week) typically offer greater carrier availability into Bernalillo County on I-25 routes, outside peak monsoon season. Summer aligns with Texas and Arizona corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Confirm monsoon-season contingency language for July–September deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -219,7 +219,7 @@ export const albuquerqueNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Albuquerque?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or urban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or urban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Albuquerque compare to Rio Rancho for moving costs?',

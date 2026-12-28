@@ -7,12 +7,12 @@ export const spokaneValleyWaContent: CityHubContent = {
     title:
       'Moving to Spokane Valley, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Spokane Valley in Spokane County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Inland Northwest bargain living, Spokane River recreation, Valley Mall corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Spokane Valley in Spokane County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Inland Northwest bargain living, Spokane River recreation, Valley Mall corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to spokane valley wa',
       'spokane valley washington movers',
       'cost to move to spokane valley washington',
-      'best moving companies spokane valley wa',
+      'moving companies spokane valley wa',
       'relocating to spokane county spokane valley',
       'spokane valley wa interstate moving cost 2026',
       'inland northwest spokane river relocation',
@@ -81,15 +81,15 @@ export const spokaneValleyWaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Spokane County as school-year closing clusters, Valley Mall corridor move-in windows, and Idaho-California spillover family relocations compress I-90 and Spokane Valley schedules. Spokane Valley commands Inland Northwest value tier pricing — linehaul and destination accessorials often undercut Seattle and Sammamish from the same origin while exceeding shorter Idaho regional moves. Pines Road corridor shuttle staging, Spokane River trail-adjacent long carries, and master-planned HOA move-day reservations can add $300–$2,500 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 99206 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Spokane County as school-year closing clusters, Valley Mall corridor move-in windows, and Idaho-California spillover family relocations compress I-90 and Spokane Valley schedules. Spokane Valley commands Inland Northwest value tier pricing — linehaul and destination accessorials often undercut Seattle and Sammamish from the same origin while exceeding shorter Idaho regional moves. Pines Road corridor shuttle staging, Spokane River trail-adjacent long carries, and master-planned HOA move-day reservations can add $300–$2,500 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 99206 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Spokane County school-district closing clusters, Veradale builder move-in windows, and Idaho-California spillover family relocations. August school-year peaks compress carrier availability on Valley Mall and Pines Road corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Opportunity closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Oregon, Idaho, Texas, New York, and Florida consistently rank among the largest origin states for Spokane Valley relocations, driven by Inland Northwest bargain housing, Spokane employment proximity, Spokane River recreation culture, and households trading Seattle, Portland, and coastal premiums for Spokane County\'s value-tier suburban inventory.',
+      title: 'Prominent Inbound States',
+      body: 'California, Oregon, Idaho, Texas, New York, and Florida are consistently among the largest origin states for Spokane Valley relocations, driven by Inland Northwest bargain housing, Spokane employment proximity, Spokane River recreation culture, and households trading Seattle, Portland, and coastal premiums for Spokane County\'s value-tier suburban inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const spokaneValleyWaContent: CityHubContent = {
       paragraphs: [
         'Spokane County is the primary jurisdiction for Spokane Valley (ZIP 99206), Spokane city, Liberty Lake, and surrounding Inland Northwest suburban communities. Our Spokane County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Veradale cul-de-sac shuttle deliveries, Valley Mall corridor commercial-zone protocols, and Greenacres builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Inland Northwest lanes from California, Oregon, Idaho, and Texas into the Spokane Valley corridor. Pair a reputable interstate linehaul carrier with a Spokane County local crew for final-mile shuttle service when your Veradale cul-de-sac, Valley Mall corridor townhome, or Greenacres HOA-gated home requires it. Households still weighing Washington destinations should cross-link to our Spokane guide for urban Inland Northwest comparison, our Pasco (Tri-Cities) guide for sun-drenched Columbia Basin growth, our Seattle guide for Puget Sound premium tier context, our Coeur d\'Alene guide for Idaho lake-country alternatives, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 99206.',
-        'Spokane employment density, Spokane County school-boundary demand, and Idaho-California affordable-housing spillover shape neighborhood preferences across Spokane Valley. Healthcare and manufacturing professionals often target Veradale and Opportunity for school-outcome value and deliberate Spokane commute alignment. Families prioritizing Spokane River recreation gravitate toward trail-adjacent corridors while preserving suburban school catchments. California, Texas, Oregon, New York, and Florida remote workers frequently choose Greenacres and Veradale corridor ranches for newer-build inventory at lower carrying costs than coastal metros — with genuine Inland Northwest bargain positioning versus Puget Sound alternatives. Wherever you land in Spokane Valley, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Spokane employment density, Spokane County school-boundary demand, and Idaho-California affordable-housing spillover shape neighborhood preferences across Spokane Valley. Healthcare and manufacturing professionals often target Veradale and Opportunity for school-outcome value and deliberate Spokane commute alignment. Families prioritizing Spokane River recreation gravitate toward trail-adjacent corridors while preserving suburban school catchments. California, Texas, Oregon, New York, and Florida remote workers frequently choose Greenacres and Veradale corridor ranches for newer-build inventory at lower carrying costs than coastal metros — with genuine Inland Northwest bargain positioning versus Puget Sound alternatives. Wherever you land in Spokane Valley, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const spokaneValleyWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const spokaneValleyWaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Veradale cul-de-sac shuttle truck staging, Valley Mall corridor commercial-zone long carries, and master-planned HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Spokane Valley?',
+      question: 'When should I plan a move to Spokane Valley?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Spokane County on I-90 routes. Summer aligns with school-year closing clusters and Veradale builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Idaho and California origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Spokane County on I-90 routes. Summer aligns with school-year closing clusters and Veradale builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Idaho and California origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const spokaneValleyWaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Spokane Valley?',
       answer:
-        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Veradale or Greenacres accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Veradale or Greenacres accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Spokane Valley compare to Seattle for moving costs?',

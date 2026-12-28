@@ -7,12 +7,12 @@ export const olatheKsContent: CityHubContent = {
     title:
       'Moving to Olathe, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Olathe in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Family choice suburb, master-planned communities, Olathe USD 233 schools, Lake Olathe lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Olathe in Johnson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Family choice suburb, master-planned communities, Olathe USD 233 schools, Lake Olathe lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to olathe ks',
       'olathe ks movers',
       'cost to move to olathe kansas',
-      'best moving companies olathe ks',
+      'moving companies olathe ks',
       'relocating to johnson county ks',
       'olathe ks interstate moving cost 2026',
       'olathe usd 233 schools relocation',
@@ -81,15 +81,15 @@ export const olatheKsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Olathe builder closing clusters, Olathe USD 233 school-district move-in windows, and Kansas City family relocation season compress K-10 and I-35 schedules. Missouri origins benefit from short cross-state-line distances — many Olathe inbound moves are regional rather than cross-country. Cedar Creek HOA move-day fees, Lake Olathe area shuttle staging, and Arbor Creek new-build driveway accessorials can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 66062 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Olathe builder closing clusters, Olathe USD 233 school-district move-in windows, and Kansas City family relocation season compress K-10 and I-35 schedules. Missouri origins benefit from short cross-state-line distances — many Olathe inbound moves are regional rather than cross-country. Cedar Creek HOA move-day fees, Lake Olathe area shuttle staging, and Arbor Creek new-build driveway accessorials can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 66062 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Olathe builder closing clusters, Olathe USD 233 school-district move-in dates, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on K-10 and I-35 corridors. Book 6–10 weeks ahead for Cedar Creek closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Missouri, Texas, Illinois, California, and Florida consistently rank among the largest origin states for Olathe relocations, driven by Olathe USD 233 school demand, master-planned community inventory, Lake Olathe lifestyle appeal, and households trading Kansas City Missouri-side and Sun Belt premiums for Johnson County family-suburb value.',
+      title: 'Prominent Inbound States',
+      body: 'Missouri, Texas, Illinois, California, and Florida are consistently among the largest origin states for Olathe relocations, driven by Olathe USD 233 school demand, master-planned community inventory, Lake Olathe lifestyle appeal, and households trading Kansas City Missouri-side and Sun Belt premiums for Johnson County family-suburb value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const olatheKsContent: CityHubContent = {
     {
       heading: 'Why school-focused families are choosing Olathe in 2026',
       paragraphs: [
-        'Olathe has posted among Johnson County\'s strongest family inbound profiles — a growth story powered by Olathe USD 233 school district rankings that compete with Blue Valley for statewide prestige, master-planned community pipelines from Cedar Creek to Arbor Creek, and Lake Olathe recreation access that delivers genuine suburban lifestyle without resort-town price tags. Buyers priced out of Overland Park Corporate Woods premiums or Leawood estate inventory discover they can target Cedar Creek new-builds, Lake Olathe trail-adjacent colonials, or Mahaffie corridor established streets while preserving Kansas City metro healthcare, logistics, and technology employment within a practical K-10 commute.',
+        'Olathe has posted among Johnson County\'s strongest family inbound profiles — a growth story powered by Olathe USD 233 school district comparisons that compete with Blue Valley for statewide prestige, master-planned community pipelines from Cedar Creek to Arbor Creek, and Lake Olathe recreation access that delivers genuine suburban lifestyle without resort-town price tags. Buyers priced out of Overland Park Corporate Woods premiums or Leawood estate inventory discover they can target Cedar Creek new-builds, Lake Olathe trail-adjacent colonials, or Mahaffie corridor established streets while preserving Kansas City metro healthcare, logistics, and technology employment within a practical K-10 commute.',
         'The inbound mix reflects that family-forward value proposition. Missouri spillover households from Kansas City, Lee\'s Summit, and Blue Springs target Olathe for Olathe USD 233 school catchments and master-planned inventory at meaningful quality premiums versus many Missouri alternatives. Texas buyers from Dallas, Austin, and Houston corridors cross I-35 for Johnson County growth at lower carrying costs than many Sun Belt western suburbs with comparable school marketing. California remote workers trade coastal metros for Lake Olathe trail living with nationally competitive schools. Illinois and New York households increasingly choose Olathe when Kansas City corporate transfers or hybrid work policies unlock Midwest affordability without sacrificing Olathe USD 233 outcomes.',
         'Johnson County\'s Olathe footprint extends well beyond ZIP 66062. Cedar Creek captures the suburb\'s most visible master-planned inbound growth — HOA-gated deliveries, builder closing clusters, and trail-forward suburban density. Lake Olathe serves families prioritizing recreation access, waterfront-adjacent inventory, and the outdoor lifestyle that differentiates Olathe from pure corporate-corridor suburbs. Arbor Creek delivers newer subdivision stock with strong Olathe USD 233 catchments and deliberate community amenity design. The Mahaffie corridor preserves historic Kansas character, established tree-lined streets, and a distinct neighborhood identity between new-build corridors and county-seat civic infrastructure. Each address type creates different final-mile requirements — a Cedar Creek HOA-gated delivery, a Lake Olathe cul-de-sac shuttle, and a Mahaffie corridor driveway unload should never share the same accessorial assumptions.',
         'If you are comparing Olathe against Overland Park, Lenexa, Leawood, or Shawnee, factor in Olathe USD 233 versus Blue Valley school boundaries, Lake Olathe lifestyle priorities, master-planned HOA protocols, and whether your carrier maintains direct linehaul from your origin state on I-35 and K-10 corridors. Olathe\'s mix of Cedar Creek new-build subdivisions, Lake Olathe recreation-adjacent streets, and Mahaffie corridor established inventory means delivery logistics vary dramatically between a builder closing delivery, an Arbor Creek gated unload, and a historic-lane long carry — document your exact address type when requesting quotes.',
@@ -120,7 +120,7 @@ export const olatheKsContent: CityHubContent = {
       paragraphs: [
         'Johnson County is the primary jurisdiction for Olathe (ZIP 66062), Overland Park, Lenexa, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Cedar Creek HOA protocols, Lake Olathe area shuttle staging, and Arbor Creek new-build accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-35 Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Cedar Creek gated community, Lake Olathe cul-de-sac, or Mahaffie corridor street requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Blue Valley and Corporate Woods comparison, our Lenexa guide for City Center walkability, our Leawood guide for premium estate inventory, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66062.',
-        'Olathe USD 233 school demand, master-planned community growth, and Missouri state-line spillover shape neighborhood preferences across Olathe. Families prioritizing new-build inventory and trail connectivity often target Cedar Creek and Arbor Creek. Lake Olathe-adjacent buyers gravitate toward recreation-forward streets with strong school catchments. Established-family households frequently choose the Mahaffie corridor for mature neighborhood character with Olathe USD 233 access. Wherever you land in Olathe, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Olathe USD 233 school demand, master-planned community growth, and Missouri state-line spillover shape neighborhood preferences across Olathe. Families prioritizing new-build inventory and trail connectivity often target Cedar Creek and Arbor Creek. Lake Olathe-adjacent buyers gravitate toward recreation-forward streets with strong school catchments. Established-family households frequently choose the Mahaffie corridor for mature neighborhood character with Olathe USD 233 access. Wherever you land in Olathe, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const olatheKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const olatheKsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Cedar Creek HOA move-day fees, Lake Olathe shuttle truck staging, and Arbor Creek new-build accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Olathe?',
+      question: 'When should I plan a move to Olathe?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Johnson County on K-10 and I-35 routes. Summer aligns with builder closing season and Olathe USD 233 school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Missouri and Texas origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Johnson County on K-10 and I-35 routes. Summer aligns with builder closing season and Olathe USD 233 school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Missouri and Texas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const olatheKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Olathe?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Cedar Creek or Lake Olathe accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Cedar Creek or Lake Olathe accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Olathe compare to Overland Park for moving costs?',

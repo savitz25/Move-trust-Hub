@@ -7,12 +7,12 @@ export const burlingtonVtContent: CityHubContent = {
     title:
       'Moving to Burlington, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Burlington in Chittenden County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Vibrant college town, UVM, walkable downtown, cultural hub. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Burlington in Chittenden County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Vibrant college town, UVM, walkable downtown, cultural hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to burlington vt',
       'burlington vt movers',
       'cost to move to burlington vermont',
-      'best moving companies burlington vt',
+      'moving companies burlington vt',
       'relocating to chittenden county vt',
       'burlington vt interstate moving cost 2026',
       'uvm burlington relocation',
@@ -81,15 +81,15 @@ export const burlingtonVtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Chittenden County as Massachusetts and New York spillover closings, UVM semester transitions, and summer family relocations compress I-89 schedules. New York origins benefit from shorter Champlain Valley distances; Massachusetts and Rhode Island relocations involve moderate Northeast corridor transit windows. Burlington walk-up stairwell carries, Church Street shuttle staging, waterfront COI fees, and Old North End long carries can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 05401 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Chittenden County as Massachusetts and New York spillover closings, UVM semester transitions, and summer family relocations compress I-89 schedules. New York origins benefit from shorter Champlain Valley distances; Massachusetts and Rhode Island relocations involve moderate Northeast corridor transit windows. Burlington walk-up stairwell carries, Church Street shuttle staging, waterfront COI fees, and Old North End long carries can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 05401 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with UVM and Champlain College faculty transitions, Massachusetts and New York spillover closings, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-89 corridor routes. Book 6–10 weeks ahead for Church Street closings and August university move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, Rhode Island, Florida, and California consistently rank among the largest origin states for Burlington relocations, driven by UVM and Champlain College employment, walkable downtown culture, healthcare leadership hiring, and households trading Boston and Albany premiums for Burlington college-town living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, Rhode Island, Florida, and California are consistently among the largest origin states for Burlington relocations, driven by UVM and Champlain College employment, walkable downtown culture, healthcare leadership hiring, and households trading Boston and Albany premiums for Burlington college-town living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const burlingtonVtContent: CityHubContent = {
       paragraphs: [
         'Chittenden County is the primary jurisdiction for Burlington city (ZIP 05401), South Burlington, Essex, Colchester, and Williston. Our Chittenden County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with walk-up deliveries, loft accessorial protocols, and Church Street shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Burlington capital corridor. Pair a reputable interstate linehaul carrier with a Chittenden County local crew for final-mile shuttle service when your walk-up, loft conversion, or narrow historic street requires it. Households still weighing Vermont corridors should cross-link to our South Burlington guide for suburban school comparison, our Essex guide for family-friendly village living, our Colchester guide for lakeside suburban value, our Williston guide for upscale school corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05401.',
-        'UVM hiring, Champlain College enrollment, and Massachusetts-New York creative-economy spillover shape neighborhood preferences across Burlington. University faculty often target the Hill Section and Old North End for campus proximity. Creative professionals frequently choose the South End and downtown loft corridors. Food-and-culture buyers gravitate toward Church Street walkable inventory. Wherever you land in Burlington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'UVM hiring, Champlain College enrollment, and Massachusetts-New York creative-economy spillover shape neighborhood preferences across Burlington. University faculty often target the Hill Section and Old North End for campus proximity. Creative professionals frequently choose the South End and downtown loft corridors. Food-and-culture buyers gravitate toward Church Street walkable inventory. Wherever you land in Burlington, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const burlingtonVtContent: CityHubContent = {
     },
     {
       title: 'Moving to South Burlington guide',
-      description: 'Top-ranked schools and Lake Champlain suburban comparison.',
+      description: 'Broadly recognized schools and Lake Champlain suburban comparison.',
       href: '/moving-to/vermont/south-burlington-vt',
     },
     {
@@ -147,7 +147,7 @@ export const burlingtonVtContent: CityHubContent = {
     },
     {
       title: 'Moving to Williston guide',
-      description: 'Upscale high-income suburb and top-school comparison.',
+      description: 'Upscale high-income suburb and prominent-school comparison.',
       href: '/moving-to/vermont/williston-vt',
     },
     {
@@ -177,7 +177,7 @@ export const burlingtonVtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const burlingtonVtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, patio furniture, and home-office setups. Adjust expectations upward for Old North End walk-up stairwell carries, Church Street shuttle staging, and waterfront COI fees.',
     },
     {
-      question: 'What is the best time of year to move to Burlington?',
+      question: 'When should I plan a move to Burlington?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Chittenden County on I-89 routes. Summer aligns with UVM faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Chittenden County on I-89 routes. Summer aligns with UVM faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const burlingtonVtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Burlington?',
       answer:
-        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or loft accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or loft accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Burlington compare to South Burlington for moving costs?',

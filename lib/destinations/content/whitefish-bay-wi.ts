@@ -7,12 +7,12 @@ export const whitefishBayWiContent: CityHubContent = {
     title:
       'Moving to Whitefish Bay, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Whitefish Bay in Milwaukee County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite lakeside enclave, Lake Michigan North Shore, Klode Park, premium schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Whitefish Bay in Milwaukee County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite lakeside enclave, Lake Michigan North Shore, Klode Park, premium schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to whitefish bay wi',
       'whitefish bay wisconsin movers',
       'cost to move to whitefish bay wisconsin',
-      'best moving companies whitefish bay wi',
+      'moving companies whitefish bay wi',
       'relocating to milwaukee county wi',
       'whitefish bay wi interstate moving cost 2026',
       'lake michigan north shore whitefish bay relocation',
@@ -81,15 +81,15 @@ export const whitefishBayWiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Milwaukee County as school-year closing clusters, North Shore family relocations, and Illinois spillover household moves compress I-94 and Lake Michigan corridor schedules. Whitefish Bay commands Milwaukee premium tier pricing — linehaul and destination accessorials often exceed Green Bay and La Crosse from the same origin. Lake Drive narrow-street shuttle staging, Klode Park cul-de-sac long carries, and Silver Spring Drive village parking restrictions can add $450–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 53217 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Milwaukee County as school-year closing clusters, North Shore family relocations, and Illinois spillover household moves compress I-94 and Lake Michigan corridor schedules. Whitefish Bay commands Milwaukee premium tier pricing — linehaul and destination accessorials often exceed Green Bay and La Crosse from the same origin. Lake Drive narrow-street shuttle staging, Klode Park cul-de-sac long carries, and Silver Spring Drive village parking restrictions can add $450–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 53217 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Milwaukee County school-district closing clusters, North Shore family relocations, and Illinois spillover household moves. August school-year peaks compress carrier availability on Lake Drive and Silver Spring Drive corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Cottage Row closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida consistently rank among the largest origin states for Whitefish Bay relocations, driven by elite North Shore school outcomes, Klode Park lakefront culture, Lake Michigan proximity, and households trading Chicagoland North Shore, Twin Cities, and coastal premiums for Milwaukee County\'s prestigious lakeside inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida are consistently among the largest origin states for Whitefish Bay relocations, driven by elite North Shore school outcomes, Klode Park lakefront culture, Lake Michigan proximity, and households trading Chicagoland North Shore, Twin Cities, and coastal premiums for Milwaukee County\'s prestigious lakeside inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const whitefishBayWiContent: CityHubContent = {
       paragraphs: [
         'Milwaukee County is the primary jurisdiction for Whitefish Bay (ZIP 53217), Shorewood, Fox Point, Glendale, and surrounding Lake Michigan North Shore communities. Our Milwaukee County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lake Drive narrow-street shuttle deliveries, Klode Park cul-de-sac protocols, and Silver Spring Drive village accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Whitefish Bay North Shore corridor. Pair a reputable interstate linehaul carrier with a Milwaukee County local crew for final-mile shuttle service when your Lake Drive colonial, Cottage Row character home, or Klode Park cul-de-sac requires it. Households still weighing Wisconsin destinations should cross-link to our Brookfield guide for premium West suburb comparison, our Oconomowoc guide for Lake Country haven inventory, our Madison guide for UW-Madison isthmus culture, our Green Bay guide for Fox Valley affordability, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53217.',
-        'Milwaukee employment density, North Shore school-boundary demand, and Illinois affordable-housing spillover shape neighborhood preferences across Whitefish Bay. Corporate professionals often target Lake Drive and Cottage Row for school-outcome prestige and deliberate Milwaukee commute alignment. Families prioritizing Klode Park recreation gravitate toward lakefront-adjacent inventory while preserving North Shore catchments. California, Texas, New York, and Florida remote workers frequently choose Silver Spring Drive village condos and Klode Park corridor ranches for walkable culture at lower carrying costs than coastal metros — though still at Milwaukee premium pricing versus Fox Valley alternatives. Wherever you land in Whitefish Bay, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Milwaukee employment density, North Shore school-boundary demand, and Illinois affordable-housing spillover shape neighborhood preferences across Whitefish Bay. Corporate professionals often target Lake Drive and Cottage Row for school-outcome prestige and deliberate Milwaukee commute alignment. Families prioritizing Klode Park recreation gravitate toward lakefront-adjacent inventory while preserving North Shore catchments. California, Texas, New York, and Florida remote workers frequently choose Silver Spring Drive village condos and Klode Park corridor ranches for walkable culture at lower carrying costs than coastal metros — though still at Milwaukee premium pricing versus Fox Valley alternatives. Wherever you land in Whitefish Bay, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const whitefishBayWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const whitefishBayWiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Lake Drive narrow-street shuttle truck staging, Klode Park cul-de-sac long carries, and Silver Spring Drive village parking restrictions.',
     },
     {
-      question: 'What is the best time of year to move to Whitefish Bay?',
+      question: 'When should I plan a move to Whitefish Bay?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Milwaukee County on I-94 routes. Summer aligns with school-year closing clusters and North Shore family relocations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois and Minnesota origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Milwaukee County on I-94 routes. Summer aligns with school-year closing clusters and North Shore family relocations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois and Minnesota origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const whitefishBayWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Whitefish Bay?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lake Drive or Klode Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lake Drive or Klode Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Whitefish Bay compare to Brookfield for moving costs?',

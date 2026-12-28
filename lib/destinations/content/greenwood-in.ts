@@ -7,12 +7,12 @@ export const greenwoodInContent: CityHubContent = {
     title:
       'Moving to Greenwood, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Greenwood in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Southside commercial hub, parks and trails, short commute to Indy, family-friendly value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Greenwood in Johnson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Southside commercial hub, parks and trails, short commute to Indy, family-friendly value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to greenwood in',
       'greenwood in movers',
       'cost to move to greenwood indiana',
-      'best moving companies greenwood in',
+      'moving companies greenwood in',
       'relocating to johnson county in',
       'greenwood in interstate moving cost 2026',
       'greenwood indiana southside relocation',
@@ -81,15 +81,15 @@ export const greenwoodInContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Illinois and Kentucky corporate transfer clusters, summer family relocations before the school year, and I-65 southside scheduling peaks compress carrier availability. Illinois and Kentucky origins benefit from moderate Midwest distances; California and Florida relocations involve longer transit windows. Greenwood Old Town shuttle staging, suburban cul-de-sac long carries, and southside accessorials can add $350–$2,400 at destination. Ranges reflect Illinois, Kentucky, Ohio, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 46142 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Illinois and Kentucky corporate transfer clusters, summer family relocations before the school year, and I-65 southside scheduling peaks compress carrier availability. Illinois and Kentucky origins benefit from moderate Midwest distances; California and Florida relocations involve longer transit windows. Greenwood Old Town shuttle staging, suburban cul-de-sac long carries, and southside accessorials can add $350–$2,400 at destination. Ranges reflect Illinois, Kentucky, Ohio, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 46142 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Illinois and Kentucky corporate transfer clusters, Johnson County school-year closings, and family moves before fall enrollment. Spring and fall offer more flexible carrier windows on I-65 southside routes. Book 6–10 weeks ahead for Old Town and Smoky Row closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Kentucky, Ohio, and Florida consistently rank among the largest origin states for Greenwood relocations, driven by southside commercial hub employment, park-and-trail lifestyle, short Indy commute, family-friendly value, and households trading Chicago or coastal premiums for Johnson County affordability.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Kentucky, Ohio, and Florida are consistently among the largest origin states for Greenwood relocations, driven by southside commercial hub employment, park-and-trail lifestyle, short Indy commute, family-friendly value, and households trading Chicago or coastal premiums for Johnson County affordability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const greenwoodInContent: CityHubContent = {
       heading: 'County-level mover coverage across the Greenwood corridor',
       paragraphs: [
         'Johnson County is the primary jurisdiction for Greenwood city (ZIP 46142) and surrounding southside communities. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and Kentucky origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Kentucky, Ohio, and Florida into the Greenwood Indianapolis southside corridor. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Old Town property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Indianapolis guide for capital-city living, our Carmel guide for #1-ranked master-planned comparison, our Fishers guide for tech-entrepreneurial suburban living, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46142.',
-        'Southside commercial employment, park-and-trail lifestyle, and short Indy commute shape neighborhood preferences across Greenwood. Families often target Smoky Row and central corridor subdivisions for school access and commercial proximity. Park-oriented buyers gravitate toward Craig Park corridor inventory with trail connectivity. Professionals frequently choose Old Town blocks for walkable main-street character with I-65 employment reach. Wherever you land in Greenwood, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Kentucky, Ohio, and Florida into the Greenwood Indianapolis southside corridor. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Old Town property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Indianapolis guide for capital-city living, our Carmel guide for widely known master-planned comparison, our Fishers guide for tech-entrepreneurial suburban living, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46142.',
+        'Southside commercial employment, park-and-trail lifestyle, and short Indy commute shape neighborhood preferences across Greenwood. Families often target Smoky Row and central corridor subdivisions for school access and commercial proximity. Park-oriented buyers gravitate toward Craig Park corridor inventory with trail connectivity. Professionals frequently choose Old Town blocks for walkable main-street character with I-65 employment reach. Wherever you land in Greenwood, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -137,12 +137,12 @@ export const greenwoodInContent: CityHubContent = {
     },
     {
       title: 'Moving to Carmel guide',
-      description: '#1 ranked city, master-planned communities, and Arts District comparison.',
+      description: 'widely known city, master-planned communities, and Arts District comparison.',
       href: '/moving-to/indiana/carmel-in',
     },
     {
       title: 'Moving to Fishers guide',
-      description: '#2 ranked city, tech-entrepreneurial corridor, and Geist Reservoir comparison.',
+      description: '#2 recognized city, tech-entrepreneurial corridor, and Geist Reservoir comparison.',
       href: '/moving-to/indiana/fishers-in',
     },
     {
@@ -167,7 +167,7 @@ export const greenwoodInContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const greenwoodInContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for Old Town shuttle staging, suburban cul-de-sac long carries, and peak-season I-65 southside scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Greenwood?',
+      question: 'When should I plan a move to Greenwood?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Johnson County on I-65 routes. Summer aligns with Illinois and Kentucky corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay southside corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Johnson County on I-65 routes. Summer aligns with Illinois and Kentucky corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay southside corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -214,7 +214,7 @@ export const greenwoodInContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Greenwood?',
       answer:
-        'From Illinois, Kentucky, Ohio, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Old Town or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kentucky, Ohio, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Old Town or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Greenwood compare to Carmel for moving costs?',

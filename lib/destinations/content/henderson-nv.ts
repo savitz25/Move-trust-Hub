@@ -7,12 +7,12 @@ export const hendersonNvContent: CityHubContent = {
     title:
       'Moving to Henderson, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Henderson in Clark County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Gold standard safety & families, Green Valley master-planned, Anthem, Seven Hills, MacDonald Highlands. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Henderson in Clark County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Gold standard safety & families, Green Valley master-planned, Anthem, Seven Hills, MacDonald Highlands. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to henderson nv',
       'henderson nevada movers',
       'cost to move to henderson nevada',
-      'best moving companies henderson nv',
+      'moving companies henderson nv',
       'relocating to clark county nv',
       'henderson nv interstate moving cost 2026',
       'green valley henderson relocation',
@@ -81,15 +81,15 @@ export const hendersonNvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, Green Valley builder move-in windows, and California-Arizona spillover family relocations compress I-15 and Henderson corridor schedules. Henderson commands Clark County\'s premium suburban tier — linehaul and destination accessorials often exceed North Las Vegas and Sparks from the same origin. Anthem hillside shuttle truck staging, Seven Hills cul-de-sac long carries, and Green Valley HOA move-day reservations can add $400–$3,500 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 89012 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, Green Valley builder move-in windows, and California-Arizona spillover family relocations compress I-15 and Henderson corridor schedules. Henderson commands Clark County\'s premium suburban tier — linehaul and destination accessorials often exceed North Las Vegas and Sparks from the same origin. Anthem hillside shuttle truck staging, Seven Hills cul-de-sac long carries, and Green Valley HOA move-day reservations can add $400–$3,500 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 89012 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Clark County school-district closing clusters, Green Valley builder move-in windows, and California-Arizona spillover family relocations. August school-year peaks and summer heat compress carrier availability on I-15 and Henderson Parkway corridors. Spring and fall offer more flexible scheduling — book 8–12 weeks ahead for Anthem closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Utah, New York, and Florida consistently rank among the largest origin states for Henderson relocations, driven by gold-standard suburb safety, no state income tax, Green Valley master-planned culture, and households trading Los Angeles, Phoenix, and coastal premiums for Clark County\'s elite family inventory.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Utah, New York, and Florida are consistently among the largest origin states for Henderson relocations, driven by gold-standard suburb safety, no state income tax, Green Valley master-planned culture, and households trading Los Angeles, Phoenix, and coastal premiums for Clark County\'s elite family inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const hendersonNvContent: CityHubContent = {
       paragraphs: [
         'Clark County is the primary jurisdiction for Henderson (ZIP 89012), Summerlin, North Las Vegas, Boulder City, and surrounding Las Vegas metro communities. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Anthem hillside shuttle deliveries, Seven Hills cul-de-sac protocols, and Green Valley builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Western lanes from California, Arizona, Texas, and Utah into the Henderson Clark corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your Anthem hillside home, Seven Hills cul-de-sac, or Green Valley HOA-gated subdivision requires it. Households still weighing Nevada destinations should cross-link to our Summerlin guide for Red Rock Canyon luxury master-plan comparison, our North Las Vegas guide for first-time buyer value corridors, our Boulder City guide for casino-free Hoover Dam sanctuary living, our Reno guide for Biggest Little City tech-hub reinvention, our Sparks guide for East-Reno affordability, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89012.',
-        'Las Vegas employment density, Clark County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Henderson. Corporate professionals often target Green Valley and Seven Hills for school-outcome prestige and deliberate Las Vegas commute alignment. Families prioritizing master-planned trail access gravitate toward Green Valley while preserving Clark County catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Anthem and MacDonald Highlands corridor homes for hillside views and newer-build inventory at lower carrying costs than coastal metros — though still at Clark premiums versus North Las Vegas spillover. Wherever you land in Henderson, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Las Vegas employment density, Clark County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Henderson. Corporate professionals often target Green Valley and Seven Hills for school-outcome prestige and deliberate Las Vegas commute alignment. Families prioritizing master-planned trail access gravitate toward Green Valley while preserving Clark County catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Anthem and MacDonald Highlands corridor homes for hillside views and newer-build inventory at lower carrying costs than coastal metros — though still at Clark premiums versus North Las Vegas spillover. Wherever you land in Henderson, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const hendersonNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const hendersonNvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and pool-area furnishings. Adjust expectations upward for Anthem hillside shuttle truck staging, Seven Hills cul-de-sac long carries, and Green Valley HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Henderson?',
+      question: 'When should I plan a move to Henderson?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Clark County on I-15 routes. Summer aligns with school-year closing clusters and Green Valley builder move-in windows (May–September) — book 8–12 weeks ahead during peak windows. I-15 summer heat can affect loading schedules from California and Arizona origins — confirm contingency language for June through September deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Clark County on I-15 routes. Summer aligns with school-year closing clusters and Green Valley builder move-in windows (May–September) — book 8–12 weeks ahead during peak windows. I-15 summer heat can affect loading schedules from California and Arizona origins — confirm contingency language for June through September deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const hendersonNvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Henderson?',
       answer:
-        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Anthem or Seven Hills accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Anthem or Seven Hills accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Henderson compare to Summerlin for moving costs?',

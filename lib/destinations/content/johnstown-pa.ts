@@ -7,12 +7,12 @@ export const johnstownPaContent: CityHubContent = {
     title:
       'Moving to Johnstown, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Johnstown in Cambria County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Extremely affordable housing, riverfront living, resilient community spirit. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Johnstown in Cambria County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Extremely affordable housing, riverfront living, resilient community spirit. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to johnstown pa',
       'johnstown pa movers',
       'cost to move to johnstown pennsylvania',
-      'best moving companies johnstown pa',
+      'moving companies johnstown pa',
       'relocating to cambria county pa',
       'johnstown pa interstate moving cost 2026',
       'cambria county pa movers',
@@ -81,15 +81,15 @@ export const johnstownPaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Cambria County as Pittsburgh spillover closings, summer family relocations, and Laurel Highlands tourism traffic compress Route 219 and US-22 schedules. Pittsburgh and Ohio origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Johnstown\'s hillside neighborhoods, riverfront rowhomes, and rural Cambria properties can add shuttle staging and long-carry fees at destination. Ranges reflect Pittsburgh, Ohio, New York, Florida, Pennsylvania, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 15901 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Cambria County as Pittsburgh spillover closings, summer family relocations, and Laurel Highlands tourism traffic compress Route 219 and US-22 schedules. Pittsburgh and Ohio origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Johnstown\'s hillside neighborhoods, riverfront rowhomes, and rural Cambria properties can add shuttle staging and long-carry fees at destination. Ranges reflect Pittsburgh, Ohio, New York, Florida, Pennsylvania, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 15901 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Pittsburgh spillover home closings, family relocations before the school year, and Laurel Highlands summer tourism on Route 219. Spring and fall offer more flexible carrier windows on Western PA mountain routes. Book 6–10 weeks ahead for Westmont hillside closings and Richland Township builder deliveries during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Pennsylvania, Ohio, New York, Florida, and California consistently rank among the largest origin states for Johnstown relocations, driven by extremely affordable housing, riverfront community appeal, healthcare employment at Conemaugh Health System, remote-work households seeking low cost of living, and Pittsburgh metro spillover volume.',
+      title: 'Prominent Inbound States',
+      body: 'Pennsylvania, Ohio, New York, Florida, and California are consistently among the largest origin states for Johnstown relocations, driven by extremely affordable housing, riverfront community appeal, healthcare employment at Conemaugh Health System, remote-work households seeking low cost of living, and Pittsburgh metro spillover volume.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const johnstownPaContent: CityHubContent = {
       paragraphs: [
         'Cambria County is the primary jurisdiction for Johnstown city (ZIP 15901), Westmont, Richland Township, Ebensburg, and the greater Conemaugh River and Route 219 corridor. Our Cambria County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, riverfront rowhome deliveries, and rural Cambria long-carry protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Pittsburgh, Ohio, New York, Florida, and Pennsylvania into the Western PA mountain corridor. Pair a reputable interstate linehaul carrier with a Cambria County local crew for final-mile shuttle service when your hillside property, downtown rowhome, or rural acreage requires it. Households still weighing Western Pennsylvania corridors should cross-link to our Pittsburgh guide, our Altoona guide for Allegheny Mountains comparison, our Erie guide for lakeshore alternatives, our Harrisburg guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 15901.',
-        'Conemaugh Health System employment, Pittsburgh metro spillover demand, and remote-work affordability seekers shape neighborhood demand across Cambria County. Healthcare professionals often target established neighborhoods near the hospital campus. Pittsburgh spillover buyers frequently choose Westmont and Richland Township for school quality and suburban inventory. Remote workers cluster in downtown Johnstown and riverfront corridors. Rural township buyers prioritize acreage and Laurel Highlands outdoor access. Wherever you land in Cambria County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Conemaugh Health System employment, Pittsburgh metro spillover demand, and remote-work affordability seekers shape neighborhood demand across Cambria County. Healthcare professionals often target established neighborhoods near the hospital campus. Pittsburgh spillover buyers frequently choose Westmont and Richland Township for school quality and suburban inventory. Remote workers cluster in downtown Johnstown and riverfront corridors. Rural township buyers prioritize acreage and Laurel Highlands outdoor access. Wherever you land in Cambria County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const johnstownPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const johnstownPaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Westmont hillside shuttle trucks, downtown rowhome long carries, and rural Cambria gravel-drive accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Johnstown?',
+      question: 'When should I plan a move to Johnstown?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cambria County on Route 219 and US-22 routes. Summer aligns with Pittsburgh spillover closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around Route 219 mountain-weather delays November–February.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cambria County on Route 219 and US-22 routes. Summer aligns with Pittsburgh spillover closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around Route 219 mountain-weather delays November–February.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const johnstownPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Johnstown?',
       answer:
-        'From Pittsburgh, Ohio, New York, Florida, Pennsylvania, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or rural accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Pittsburgh, Ohio, New York, Florida, Pennsylvania, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or rural accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Johnstown compare to Pittsburgh for moving costs?',

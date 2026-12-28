@@ -7,12 +7,12 @@ export const carsonCityNvContent: CityHubContent = {
     title:
       'Moving to Carson City, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Carson City in the capital corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic capital, Eagle Valley, state government, Kit Carson Trail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Carson City in the capital corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic capital, Eagle Valley, state government, Kit Carson Trail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to carson city nv',
       'carson city movers',
       'cost to move to carson city nevada',
-      'best moving companies carson city',
+      'moving companies carson city',
       'relocating to eagle valley nv',
       'carson city nv interstate moving cost 2026',
       'nevada capital relocation movers',
@@ -81,15 +81,15 @@ export const carsonCityNvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into the capital corridor as school-year closing clusters, Eagle Valley builder move-in windows, and California spillover family relocations compress US-50 and I-580 schedules. Carson City commands metro-tier pricing within the capital corridor — linehaul and destination accessorials often exceed rural Elko deliveries from the same origin but undercut Incline Village alpine premiums. Historic downtown narrow-street shuttle staging, Eagle Valley foothill long carries, and legislative-session scheduling peaks can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 89701 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into the capital corridor as school-year closing clusters, Eagle Valley builder move-in windows, and California spillover family relocations compress US-50 and I-580 schedules. Carson City commands metro-tier pricing within the capital corridor — linehaul and destination accessorials often exceed rural Elko deliveries from the same origin but undercut Incline Village alpine premiums. Historic downtown narrow-street shuttle staging, Eagle Valley foothill long carries, and legislative-session scheduling peaks can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 89701 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with capital-corridor school-district closing clusters, Eagle Valley builder move-in windows, and California spillover family relocations. January through June legislative session peaks add government-transfer scheduling pressure. August school-year peaks compress carrier availability on US-50 and I-580 corridors. Book 6–10 weeks ahead for Eagle Valley closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Utah, New York, and Florida consistently rank among the largest origin states for Carson City relocations, driven by historic capital stability, Eagle Valley government employment, Kit Carson Trail lifestyle appeal, and households trading Sacramento, Phoenix, and coastal premiums for Nevada tax-advantaged capital-corridor inventory.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Utah, New York, and Florida are consistently among the largest origin states for Carson City relocations, driven by historic capital stability, Eagle Valley government employment, Kit Carson Trail lifestyle appeal, and households trading Sacramento, Phoenix, and coastal premiums for Nevada tax-advantaged capital-corridor inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const carsonCityNvContent: CityHubContent = {
       paragraphs: [
         'Carson City is an independent consolidated municipality and county — the primary jurisdiction for Carson City (ZIP 89701) and surrounding Eagle Valley capital-region communities. Our Carson City directory lists local and regional movers with FMCSA licensing, Google ratings, and capital-corridor cost guides — including teams experienced with historic downtown narrow-street shuttle deliveries, Eagle Valley foothill protocols, and Kit Carson Trail adjacency accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Western lanes from California, Arizona, Texas, and Utah into the Carson City capital corridor. Pair a reputable interstate linehaul carrier with a Carson City local crew for final-mile shuttle service when your Eagle Valley foothill home, historic downtown walk-up, or Kit Carson Trail adjacency property requires it. Households still weighing Nevada destinations should cross-link to our Reno guide for Biggest Little City tech-hub reinvention comparison, our Sparks guide for East-Reno Sparks Marina accessibility, our Incline Village guide for Lake Tahoe alpine luxury inventory, our Henderson guide for Clark County family gold standard, our Summerlin guide for Red Rock Canyon luxury master-plan living, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89701.',
-        'State government employment density, Eagle Valley lifestyle demand, and California affordable-housing spillover shape neighborhood preferences across Carson City. Government professionals and contractors often target historic downtown and Kit Carson Trail corridors for walkable capital-city culture and deliberate state employment alignment. Families prioritizing mountain views gravitate toward Eagle Valley subdivisions while preserving capital-corridor school catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Johnson Lane spillover and Eagle Valley ranches for larger-lot inventory at lower carrying costs than coastal metros — though still at capital-corridor premiums versus rural eastern Nevada alternatives. Wherever you land in Carson City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'State government employment density, Eagle Valley lifestyle demand, and California affordable-housing spillover shape neighborhood preferences across Carson City. Government professionals and contractors often target historic downtown and Kit Carson Trail corridors for walkable capital-city culture and deliberate state employment alignment. Families prioritizing mountain views gravitate toward Eagle Valley subdivisions while preserving capital-corridor school catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Johnson Lane spillover and Eagle Valley ranches for larger-lot inventory at lower carrying costs than coastal metros — though still at capital-corridor premiums versus rural eastern Nevada alternatives. Wherever you land in Carson City, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const carsonCityNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const carsonCityNvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, ski gear, and outdoor recreation equipment. Adjust expectations upward for Eagle Valley foothill shuttle truck staging, historic downtown narrow-block long carries, and winter mountain-pass scheduling contingencies.',
     },
     {
-      question: 'What is the best time of year to move to Carson City?',
+      question: 'When should I plan a move to Carson City?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into the capital corridor on US-50 and I-580 routes. Summer aligns with school-year closing clusters and Eagle Valley builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter deliveries November through March may face US-50 and I-580 mountain-pass delays — confirm contingency language with your carrier.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into the capital corridor on US-50 and I-580 routes. Summer aligns with school-year closing clusters and Eagle Valley builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter deliveries November through March may face US-50 and I-580 mountain-pass delays — confirm contingency language with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const carsonCityNvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Carson City?',
       answer:
-        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Eagle Valley or historic downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Eagle Valley or historic downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Carson City compare to Reno for moving costs?',

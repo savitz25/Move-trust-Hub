@@ -7,12 +7,12 @@ export const libertyMoContent: CityHubContent = {
     title:
       'Moving to Liberty, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Liberty in Clay County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. KC Northland hidden gem, historic square, William Jewell College, Shoal Creek Living History Museum. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Liberty in Clay County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. KC Northland hidden gem, historic square, William Jewell College, Shoal Creek Living History Museum. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to liberty mo',
       'liberty mo movers',
       'cost to move to liberty missouri',
-      'best moving companies liberty mo',
+      'moving companies liberty mo',
       'relocating to clay county mo',
       'liberty mo interstate moving cost 2026',
       'kc northland liberty relocation',
@@ -81,15 +81,15 @@ export const libertyMoContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clay County as Kansas City metro family closing clusters, William Jewell College move-in windows, and Northland builder deliveries compress I-35 and I-435 schedules. Kansas origins benefit from short cross-state-line distances — many Liberty inbound moves are regional rather than cross-country. Historic square stairwell long carries, Northland cul-de-sac shuttle staging, and Clay County HOA move-day reservations can add $400–$2,800 at destination. Ranges reflect Kansas, Illinois, Texas, California, Florida, and Arkansas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 64068 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clay County as Kansas City metro family closing clusters, William Jewell College move-in windows, and Northland builder deliveries compress I-35 and I-435 schedules. Kansas origins benefit from short cross-state-line distances — many Liberty inbound moves are regional rather than cross-country. Historic square stairwell long carries, Northland cul-de-sac shuttle staging, and Clay County HOA move-day reservations can add $400–$2,800 at destination. Ranges reflect Kansas, Illinois, Texas, California, Florida, and Arkansas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 64068 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Kansas City metro school-district move-in dates, William Jewell College academic calendar peaks, Northland builder closing waves, and historic square lease turnover. Spring and fall offer more flexible carrier windows on I-35 and I-435 corridors. Book 8–10 weeks ahead for August move-in dates and summer closing clusters during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Kansas, Illinois, Texas, California, Florida, and Arkansas consistently rank among the largest origin states for Liberty relocations, driven by historic square charm, William Jewell College adjacency, Clay County school quality, Shoal Creek heritage appeal, and households trading Johnson County and coastal premiums for KC Northland family value.',
+      title: 'Prominent Inbound States',
+      body: 'Kansas, Illinois, Texas, California, Florida, and Arkansas are consistently among the largest origin states for Liberty relocations, driven by historic square charm, William Jewell College adjacency, Clay County school quality, Shoal Creek heritage appeal, and households trading Johnson County and coastal premiums for KC Northland family value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const libertyMoContent: CityHubContent = {
       paragraphs: [
         'Clay County is the primary jurisdiction for Liberty (ZIP 64068), Kansas City Northland communities, and surrounding KC metro growth corridors. Our Clay County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic square walk-up protocols, Shoal Creek corridor shuttle staging, and Northland builder HOA-gated deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Kansas, Illinois, Texas, California, and Florida into Clay County. Pair a reputable interstate linehaul carrier with a Clay County local crew for final-mile shuttle service when your historic square walk-up, Shoal Creek cul-de-sac, or Northland builder home requires it. Households still weighing Missouri destinations should cross-link to our Kansas City guide for riverfront-and-Northland cultural comparison, our Lee\'s Summit guide for Longview Lake prestige inventory, our St. Charles guide for Katy Trail river-city character, our Columbia guide for Mizzou intellectual culture, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 64068.',
-        'Kansas cross-state-line volume, historic square lifestyle appeal, and Kansas City corporate spillover shape neighborhood preferences across Liberty. Young professionals and empty nesters often target the historic square for walk-to-dining proximity and festival-season community energy. Families prioritizing school catchments gravitate toward Shoal Creek corridor neighborhoods while preserving Clay County boundaries. Kansas spillover buyers frequently choose Northland builder inventory for new-construction amenities at lower carrying costs than Johnson County alternatives. Texas and California transferees gravitate toward William Jewell College corridor homes for I-35 commute convenience. Wherever you land in Liberty, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Kansas cross-state-line volume, historic square lifestyle appeal, and Kansas City corporate spillover shape neighborhood preferences across Liberty. Young professionals and empty nesters often target the historic square for walk-to-dining proximity and festival-season community energy. Families prioritizing school catchments gravitate toward Shoal Creek corridor neighborhoods while preserving Clay County boundaries. Kansas spillover buyers frequently choose Northland builder inventory for new-construction amenities at lower carrying costs than Johnson County alternatives. Texas and California transferees gravitate toward William Jewell College corridor homes for I-35 commute convenience. Wherever you land in Liberty, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const libertyMoContent: CityHubContent = {
     },
     {
       title: 'Moving to Lee\'s Summit guide',
-      description: 'Longview Lake prestige, premier KC suburb, and top-school comparison.',
+      description: 'Longview Lake prestige, premier KC suburb, and prominent-school comparison.',
       href: '/moving-to/missouri/lees-summit-mo',
     },
     {
@@ -172,7 +172,7 @@ export const libertyMoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const libertyMoContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for historic square stairwell long carries, Northland cul-de-sac shuttle truck staging, and Clay County HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Liberty?',
+      question: 'When should I plan a move to Liberty?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Clay County on I-35 and I-435 routes. Summer aligns with Kansas City metro school-district move-in windows and William Jewell College semester peaks (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Kansas and Texas origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Clay County on I-35 and I-435 routes. Summer aligns with Kansas City metro school-district move-in windows and William Jewell College semester peaks (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Kansas and Texas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const libertyMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Liberty?',
       answer:
-        'From Kansas, Illinois, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic square or Northland accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Kansas, Illinois, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic square or Northland accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Liberty compare to Lee\'s Summit for moving costs?',

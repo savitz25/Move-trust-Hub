@@ -7,12 +7,12 @@ export const hickoryNcContent: CityHubContent = {
     title:
       'Moving to Hickory, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hickory? Compare FMCSA-verified movers serving Catawba County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hickory? Compare FMCSA-licensed movers serving Catawba County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hickory nc',
       'hickory movers',
       'cost to move to hickory',
-      'best moving companies hickory nc',
+      'moving companies hickory nc',
       'relocating to catawba county',
       'hickory interstate moving cost 2026',
       'blue ridge foothills movers',
@@ -25,7 +25,7 @@ export const hickoryNcContent: CityHubContent = {
       '2026 interstate moving costs to Hickory NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Hickory — Catawba County\'s Blue Ridge foothills hub and one of North Carolina\'s most affordable Charlotte alternatives in 2026 — combines mountain-access geography, furniture-and-manufacturing employment, and housing costs well below Mecklenburg County with four-season living minutes from Lake Hickory and the Pisgah corridor. Florida, New York, Ohio, and Georgia consistently rank among the largest origin states for retirees, remote workers, and families priced out of Charlotte Uptown and Lake Norman premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Catawba County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Hickory — Catawba County\'s Blue Ridge foothills hub and one of North Carolina\'s most affordable Charlotte alternatives in 2026 — combines mountain-access geography, furniture-and-manufacturing employment, and housing costs well below Mecklenburg County with four-season living minutes from Lake Hickory and the Pisgah corridor. Florida, New York, Ohio, and Georgia are consistently among the largest origin states for retirees, remote workers, and families priced out of Charlotte Uptown and Lake Norman premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Catawba County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from Florida into a foothills ranch near Conover, relocating from Ohio into a Newton lakefront neighborhood, or accepting a Charlotte-area corporate transfer while targeting more affordable Catawba County inventory, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Hickory moves involve foothills logistics that generic Charlotte guides overlook: I-40 and US-321 mountain-grade congestion, rural driveway shuttle requirements in Burke and Alexander county spillover, lakefront narrow-road access near Lake Hickory, and fall leaf-season scheduling on Blue Ridge approach routes — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const hickoryNcContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Fall leaf season (October–November) and spring retiree inbound peaks can tighten carrier availability on foothills routes. Mountain-terrain shuttle trucks, gravel-driveway long carries, and Lake Hickory narrow-road staging can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Florida, New York, Ohio, and Georgia origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Fall leaf season (October–November) and spring retiree inbound peaks can tighten carrier availability on foothills routes. Mountain-terrain shuttle trucks, gravel-driveway long carries, and Lake Hickory narrow-road staging can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Florida, New York, Ohio, and Georgia origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'Spring (March–May) and early fall (September–October) typically offer the most flexible carrier windows into Catawba County before winter mountain weather and holiday schedules. Summer retiree inbound from Florida and the Northeast can compress July–August delivery windows — book 6–8 weeks ahead during peak foothills relocation periods.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Florida, New York, Ohio, and Georgia consistently rank among the largest origin states for Hickory relocations, driven by affordable Charlotte-alternative housing, Blue Ridge foothills lifestyle appeal, retiree downsizing from higher-cost metros, and Midwest families seeking four-season geography without Northeast winters.',
+      title: 'Prominent Inbound States',
+      body: 'Florida, New York, Ohio, and Georgia are consistently among the largest origin states for Hickory relocations, driven by affordable Charlotte-alternative housing, Blue Ridge foothills lifestyle appeal, retiree downsizing from higher-cost metros, and Midwest families seeking four-season geography without Northeast winters.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const hickoryNcContent: CityHubContent = {
     {
       heading: 'Why families and retirees are moving to Hickory in 2026',
       paragraphs: [
-        'Catawba County anchors western North Carolina\'s furniture-and-manufacturing corridor while absorbing sustained inbound volume from households seeking Charlotte metro access without Mecklenburg County pricing. Hickory offers Blue Ridge foothills geography — Lake Hickory recreation, Pisgah National Forest day trips, and four-season living — at costs materially below Charlotte Uptown, Mooresville lakefront, and Asheville\'s premium mountain market. For Florida and Ohio transplants, the combination of lower housing costs, central East Coast interstate geography, and mountain-adjacent lifestyle makes Hickory a top foothills inbound destination in 2026 migration data.',
+        'Catawba County anchors western North Carolina\'s furniture-and-manufacturing corridor while absorbing sustained inbound volume from households seeking Charlotte metro access without Mecklenburg County pricing. Hickory offers Blue Ridge foothills geography — Lake Hickory recreation, Pisgah National Forest day trips, and four-season living — at costs materially below Charlotte Uptown, Mooresville lakefront, and Asheville\'s premium mountain market. For Florida and Ohio transplants, the combination of lower housing costs, central East Coast interstate geography, and mountain-adjacent lifestyle makes Hickory a prominent foothills inbound destination in 2026 migration data.',
         'The inbound mix reflects that value proposition. Florida retirees downsize into single-level ranch homes and lakefront neighborhoods with shorter linehaul mileage than Northeast-to-Florida alternatives. Ohio and New York households discover they can afford significantly more square footage than in their origin metros while remaining within a manageable drive of Charlotte employment. Georgia families move on shorter interstate corridors with competitive pricing. Compared to Charlotte\'s banking-corridor corporate volume or Raleigh\'s Research Triangle tech hiring, Hickory skews toward lifestyle-driven inbound, retiree relocation, and affordability-focused Charlotte spillover.',
         'If you are comparing Hickory against Charlotte or Mooresville, factor in generally lower base linehaul pricing from most origins, mountain-terrain destination accessorials, and whether your carrier maintains direct foothills delivery experience from your origin state. Hickory\'s mix of historic mill villages, lakefront properties, and hillside subdivisions means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
@@ -125,7 +125,7 @@ export const hickoryNcContent: CityHubContent = {
       paragraphs: [
         'Downtown Hickory and the historic Oakwood district offer walkable amenities, arts-and-culture venues, and older housing stock that may require smaller equipment or shuttle trucks on narrow streets. The furniture-industry heritage corridor through Conover and Newton adds mill-village homes and established suburban inventory popular with Ohio and New York inbound households. Moving downtown means planning around limited trailer parking and coordinating with property managers on multi-unit buildings.',
         'Lake Hickory and the Catawba River corridor form Hickory\'s lakefront inbound corridor — ranch homes, waterfront decks, and neighborhoods where 53-foot trailers often cannot reach lake-adjacent streets. Carriers experienced with lakefront shuttle staging save delivery-day disputes. Claremont and the eastern Catawba growth corridor offer newer single-family subdivisions with generally straightforward suburban trailer access — though I-40 rush-hour delays still affect scheduling.',
-        'Burke and Alexander county hillside addresses may require long carries, gravel-driveway equipment, or shuttle staging on state highways approaching the Blue Ridge escarpment. Wherever you land in the Hickory metro, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our North Carolina statewide hub to compare Hickory with Charlotte, Raleigh, and Wilmington before finalizing your destination.',
+        'Burke and Alexander county hillside addresses may require long carries, gravel-driveway equipment, or shuttle staging on state highways approaching the Blue Ridge escarpment. Wherever you land in the Hickory metro, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our North Carolina statewide hub to compare Hickory with Charlotte, Raleigh, and Wilmington before finalizing your destination.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const hickoryNcContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const hickoryNcContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, porch furniture, lakefront outdoor gear, and basement items. Adjust expectations upward for mountain-terrain shuttle trucks, gravel-driveway long carries, and Lake Hickory narrow-road staging.',
     },
     {
-      question: 'What is the best time of year to move to Hickory?',
+      question: 'When should I plan a move to Hickory?',
       answer:
-        'Spring (March–May) and early fall (September–October) typically offer the best carrier availability into Catawba County. Summer retiree inbound from Florida can tighten July–August schedules. Winter mountain weather on I-40 and US-321 approach routes may affect timing — book 6–8 weeks ahead during peak foothills relocation windows.',
+        'Spring (March–May) and early fall (September–October) typically offer greater carrier availability into Catawba County. Summer retiree inbound from Florida can tighten July–August schedules. Winter mountain weather on I-40 and US-321 approach routes may affect timing — book 6–8 weeks ahead during peak foothills relocation windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

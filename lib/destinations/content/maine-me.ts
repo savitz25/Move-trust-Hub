@@ -31,14 +31,14 @@ export const maineClusterContent: MaineClusterContent = {
     title:
       'Moving to Maine (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Maine inbound moving guides for Portland, South Portland, Brunswick, Bangor, Falmouth, Biddeford, Camden, Kennebunk, Augusta, and Lewiston/Auburn. Pine Tree State natural beauty, coastal lifestyle, affordable Northern New England living. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Maine inbound moving guides for Portland, South Portland, Brunswick, Bangor, Falmouth, Biddeford, Camden, Kennebunk, Augusta, and Lewiston/Auburn. Pine Tree State natural beauty, coastal lifestyle, affordable Northern New England living. FMCSA-licensed movers, free calculator. Independent directory.',
     keywords: [
       'moving to maine',
       'maine movers',
       'portland me relocation',
       'greater portland maine movers',
       'bangor me moving',
-      'best cities to move to in maine 2026',
+      'cities to consider to move to in maine 2026',
       'maine interstate moving costs',
       'moving from massachusetts to maine',
       'moving from new hampshire to maine',
@@ -49,7 +49,7 @@ export const maineClusterContent: MaineClusterContent = {
     canonicalPath: '/moving-to/maine',
   },
   heroSubheadline:
-    'Maine ranks among Northern New England\'s most compelling inbound relocation markets for 2026 — the Pine Tree State where Gulf of Maine coastal beauty, four-season outdoor recreation, and housing value relative to Boston and New York metros coexist with distinct city personalities from Portland\'s world-class food scene to Camden\'s mountains-meet-sea jewel. Portland anchors Old Port craft-beer and culinary culture. South Portland balances family convenience with Willard Beach waterfront access. Falmouth delivers top-tier suburban schools. Brunswick charms as Bowdoin College\'s intellectual Midcoast town. Biddeford\'s mill revival draws creative households. Kennebunk and Kennebunkport offer historic coastal luxury. Camden crowns the scenic Midcoast. Augusta provides affordable capital-city value on the Kennebec River. Lewiston and Auburn deliver twin-city industrial affordability with Bates College energy. Bangor serves as the practical northern hub and Acadia gateway. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and trusted mover research tools.',
+    'Maine is among Northern New England\'s most compelling inbound relocation markets for 2026 — the Pine Tree State where Gulf of Maine coastal beauty, four-season outdoor recreation, and housing value relative to Boston and New York metros coexist with distinct city personalities from Portland\'s world-class food scene to Camden\'s mountains-meet-sea jewel. Portland anchors Old Port craft-beer and culinary culture. South Portland balances family convenience with Willard Beach waterfront access. Falmouth delivers established suburban schools. Brunswick charms as Bowdoin College\'s intellectual Midcoast town. Biddeford\'s mill revival draws creative households. Kennebunk and Kennebunkport offer historic coastal luxury. Camden crowns the scenic Midcoast. Augusta provides affordable capital-city value on the Kennebec River. Lewiston and Auburn deliver twin-city industrial affordability with Bates College energy. Bangor serves as the practical northern hub and Acadia gateway. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and listed mover research tools.',
   introParagraphs: [
     'Whether you are relocating from Massachusetts into Portland\'s Old Port walkability, settling South Portland\'s Willard Beach family corridors, targeting Falmouth\'s elite school districts, joining Brunswick\'s Bowdoin College intellectual downtown, accepting Biddeford\'s resurgent mill-district creative energy, downsizing to Kennebunk\'s coastal luxury beaches, choosing Camden\'s harbor-and-mountain lifestyle, moving into Augusta\'s Kennebec River capital value, targeting Lewiston/Auburn twin-city affordability, or selecting Bangor\'s Central Maine practicality with Acadia access, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Maine moves involve Vacationland logistics that generic New England guides overlook: narrow Old Port cobblestone shuttle protocols, Willard Beach summer parking constraints, Camden harbor hillside long carries, Kennebunk seasonal estate driveways, Biddeford mill-building walk-up constraints, I-95 summer tourism peaks, Bowdoin semester closing clusters, and winter-weather delivery windows across Kennebec and Penobscot corridors — factors our city guides surface so you can plan with confidence.',
@@ -72,7 +72,7 @@ export const maineClusterContent: MaineClusterContent = {
       slug: 'falmouth-me',
       displayName: 'Falmouth',
       zip: '04105',
-      tagline: 'Top-tier suburban retreat · elite schools · coastal trails',
+      tagline: 'Established suburban retreat · elite schools · coastal trails',
     },
   ],
   southernCoastCorridor: [

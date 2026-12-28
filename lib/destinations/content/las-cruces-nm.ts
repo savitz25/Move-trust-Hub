@@ -7,12 +7,12 @@ export const lasCrucesNmContent: CityHubContent = {
     title:
       'Moving to Las Cruces, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Las Cruces in Doña Ana County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Southern college town, Organ Mountains views, affordability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Las Cruces in Doña Ana County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Southern college town, Organ Mountains views, affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to las cruces nm',
       'las cruces nm movers',
       'cost to move to las cruces new mexico',
-      'best moving companies las cruces nm',
+      'moving companies las cruces nm',
       'relocating to dona ana county nm',
       'las cruces nm interstate moving cost 2026',
       'new mexico state university relocation',
@@ -81,15 +81,15 @@ export const lasCrucesNmContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Doña Ana County as Texas and Arizona corporate transfer clusters, summer family relocations before the school year, military PCS windows, and Southwest monsoon-season scheduling compress carrier availability. Texas origins from El Paso benefit from very short I-10 distances; California relocations involve longer transit windows. Las Cruces foothill long carries, East Mesa HOA shuttle requirements, and Mesilla historic-district accessorials can add $350–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 88001 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Doña Ana County as Texas and Arizona corporate transfer clusters, summer family relocations before the school year, military PCS windows, and Southwest monsoon-season scheduling compress carrier availability. Texas origins from El Paso benefit from very short I-10 distances; California relocations involve longer transit windows. Las Cruces foothill long carries, East Mesa HOA shuttle requirements, and Mesilla historic-district accessorials can add $350–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 88001 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas and Arizona corporate transfer clusters, Doña Ana County school-year closings, military PCS relocations, and family moves before fall enrollment. Spring and fall offer more flexible carrier windows on I-10 corridor routes. Book 6–10 weeks ahead for Sonoma Ranch and East Mesa closings during peak windows, and confirm monsoon-season delivery contingency language for July–September arrivals.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Arizona, Colorado, and California consistently rank among the largest origin states for Las Cruces relocations, driven by southern college-town affordability, New Mexico State University pipelines, Organ Mountains recreation, military and aerospace spillover, and households trading Sun Belt or coastal metros for Chihuahuan Desert value with genuine Southwest cultural depth.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Arizona, Colorado, and California are consistently among the largest origin states for Las Cruces relocations, driven by southern college-town affordability, New Mexico State University pipelines, Organ Mountains recreation, military and aerospace spillover, and households trading Sun Belt or coastal metros for Chihuahuan Desert value with genuine Southwest cultural depth.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const lasCrucesNmContent: CityHubContent = {
       heading: 'County-level mover coverage across the Las Cruces corridor',
       paragraphs: [
         'Doña Ana County is the primary jurisdiction for Las Cruces city (ZIP 88001), Mesilla, and surrounding Mesilla Valley communities. Our Doña Ana County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothill long carries, I-10 corridor shuttle deliveries, military PCS coordination, and cross-state corporate closing coordination from Texas and Arizona origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Las Cruces southern New Mexico corridor. Pair a reputable interstate linehaul carrier with a Doña Ana County local crew for final-mile shuttle service when your property, HOA-gated subdivision, or foothill driveway requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Rio Rancho guide for #1-ranked master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Farmington guide for Four Corners outdoor recreation, our Alamogordo guide for White Sands military-family desert living, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 88001.',
-        'College-town culture, Organ Mountains recreation, and southern-border affordability shape neighborhood preferences across Las Cruces. Families often target Sonoma Ranch and East Mesa subdivisions for school access and master-planned community amenities. University and healthcare professionals gravitate toward University Avenue and mid-city blocks for NMSU and medical-center commute flexibility. Military families frequently choose employment-corridor inventory with White Sands and Holloman access. Retirees and outdoor enthusiasts target Mesilla and Organ foothill neighborhoods with hiking, farmers-market culture, and historic adobe charm. Wherever you land in Las Cruces, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Las Cruces southern New Mexico corridor. Pair a reputable interstate linehaul carrier with a Doña Ana County local crew for final-mile shuttle service when your property, HOA-gated subdivision, or foothill driveway requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Rio Rancho guide for widely known master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Farmington guide for Four Corners outdoor recreation, our Alamogordo guide for White Sands military-family desert living, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 88001.',
+        'College-town culture, Organ Mountains recreation, and southern-border affordability shape neighborhood preferences across Las Cruces. Families often target Sonoma Ranch and East Mesa subdivisions for school access and master-planned community amenities. University and healthcare professionals gravitate toward University Avenue and mid-city blocks for NMSU and medical-center commute flexibility. Military families frequently choose employment-corridor inventory with White Sands and Holloman access. Retirees and outdoor enthusiasts target Mesilla and Organ foothill neighborhoods with hiking, farmers-market culture, and historic adobe charm. Wherever you land in Las Cruces, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const lasCrucesNmContent: CityHubContent = {
     },
     {
       title: 'Moving to Rio Rancho guide',
-      description: '#1 in New Mexico, Intel expansion, and master-planned community comparison.',
+      description: 'statewide in New Mexico, Intel expansion, and master-planned community comparison.',
       href: '/moving-to/new-mexico/rio-rancho-nm',
     },
     {
@@ -172,7 +172,7 @@ export const lasCrucesNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const lasCrucesNmContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for foothill long carries, East Mesa HOA shuttle requirements, and peak-season I-10 corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Las Cruces?',
+      question: 'When should I plan a move to Las Cruces?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer the best carrier availability into Doña Ana County on I-10 routes, outside peak monsoon season. Summer aligns with Texas and Arizona corporate transfer clusters, military PCS windows, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Confirm monsoon-season contingency language for July–September deliveries.',
+        'Spring (March–May) and fall (October–November) typically offer greater carrier availability into Doña Ana County on I-10 routes, outside peak monsoon season. Summer aligns with Texas and Arizona corporate transfer clusters, military PCS windows, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Confirm monsoon-season contingency language for July–September deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -219,7 +219,7 @@ export const lasCrucesNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Las Cruces?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or HOA accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, foothill or HOA accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Las Cruces compare to Albuquerque for moving costs?',

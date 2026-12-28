@@ -7,12 +7,12 @@ export const reddingCaContent: CityHubContent = {
     title:
       'Moving to Redding, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Redding or Shasta County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Northern CA outdoor gateway, healthcare hub, lower cost than Bay Area. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Redding or Shasta County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Northern CA outdoor gateway, healthcare hub, lower cost than Bay Area. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to redding ca',
       'redding movers',
       'cost to move to redding',
-      'best moving companies redding california',
+      'moving companies redding california',
       'relocating to shasta county',
       'northern california outdoor moving',
       'redding healthcare jobs relocation',
@@ -28,8 +28,8 @@ export const reddingCaContent: CityHubContent = {
   heroSubheadline:
     'Redding anchors Northern California\'s outdoor gateway — a Shasta County hub where Lake Shasta boating, Lassen Volcanic National Park day trips, and Sacramento River trail miles meet a growing healthcare economy and housing costs well below Bay Area and Sacramento premiums. Mercy Medical Center, Shasta Regional Medical Center, and Bethel Church\'s organizational footprint draw nurses, administrators, and remote workers who want mountain-and-water lifestyle without surrendering California employment. The Sundial Bridge, Turtle Bay Exploration Park, and a revitalized downtown signal a city investing in culture while staying true to its timber-and-recreation roots. Our independent directory lets you compare FMCSA-licensed interstate movers serving Shasta County and the greater I-5 northern corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Redding and Shasta County rank among the most compelling Northern California inbound destinations for 2026 — drawing Bay Area and Sacramento households seeking outdoor lifestyle at lower housing costs, Pacific Northwest families wanting more sunshine, Texas and Arizona remote workers priced out of coastal metros, and healthcare professionals targeting North State hospital hiring. Whether your origin is San Jose, Portland, Phoenix, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Redding and Shasta County are among the most compelling Northern California inbound destinations for 2026 — drawing Bay Area and Sacramento households seeking outdoor lifestyle at lower housing costs, Pacific Northwest families wanting more sunshine, Texas and Arizona remote workers priced out of coastal metros, and healthcare professionals targeting North State hospital hiring. Whether your origin is San Jose, Portland, Phoenix, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Redding, Anderson, Shasta Lake City, Palo Cedro, and surrounding Shasta County communities along the I-5 corridor between Sacramento and the Oregon border. Interstate shipments into Redding often involve longer transit from southern California origins, wildfire-season delivery contingency planning, hillside driveway access in foothill neighborhoods, and outdoor-recreation gear inventory that generic quotes underestimate — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const reddingCaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Shasta County. Southern California and Texas origins involve longer I-5 transit windows than Bay Area or Sacramento intrastate moves. Wildfire season (late summer through fall) may affect northern corridor delivery scheduling — confirm contingency language in your bill of lading. Foothill driveway accessorials, boat and RV storage inventory, and Anderson industrial-corridor deliveries can add $200–$1,200 at destination. Ranges reflect Bay Area, Sacramento, Texas, and Pacific Northwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Shasta County. Southern California and Texas origins involve longer I-5 transit windows than Bay Area or Sacramento intrastate moves. Wildfire season (late summer through fall) may affect northern corridor delivery scheduling — confirm contingency language in your bill of lading. Foothill driveway accessorials, boat and RV storage inventory, and Anderson industrial-corridor deliveries can add $200–$1,200 at destination. Ranges reflect Bay Area, Sacramento, Texas, and Pacific Northwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Shasta County as Bay Area spillover buyers, summer recreation migrants, and healthcare hires converge on the I-5 northern corridor. Book 8–12 weeks ahead for peak-season closings. Late-summer wildfire smoke and road conditions can occasionally delay northern California deliveries — confirm contingency scheduling in your estimate.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California (intrastate from Bay Area and Sacramento), Oregon, Washington, and Texas consistently rank among the largest origin states for Redding relocations, driven by outdoor lifestyle appeal, healthcare employment, remote-work flexibility, housing cost relief versus San Francisco and San Jose, and retirees seeking mountain-lake living in the North State.',
+      title: 'Prominent Inbound States',
+      body: 'California (intrastate from Bay Area and Sacramento), Oregon, Washington, and Texas are consistently among the largest origin states for Redding relocations, driven by outdoor lifestyle appeal, healthcare employment, remote-work flexibility, housing cost relief versus San Francisco and San Jose, and retirees seeking mountain-lake living in the North State.',
     },
     {
       title: 'Local vs. Interstate',
@@ -155,7 +155,7 @@ export const reddingCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const reddingCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We left San Jose for Redding and compared four FMCSA-verified carriers on identical inventory. Our kayak rack and garage workshop gear were quoted correctly — and the Palo Cedro foothill shuttle fee was disclosed upfront.',
+        'We left San Jose for Redding and compared four FMCSA-licensed carriers on identical inventory. Our kayak rack and garage workshop gear were quoted correctly — and the Palo Cedro foothill shuttle fee was disclosed upfront.',
       name: 'Lauren & Eric B.',
       detail: 'Bay Area relocation to Palo Cedro · June 2026',
     },
@@ -201,7 +201,7 @@ export const reddingCaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, boats, ATVs, camp trailers, and outdoor recreation gear common in Shasta County households. Adjust expectations upward for foothill shuttle trucks, wildfire-season scheduling contingencies, and long carries at lake-community properties.',
     },
     {
-      question: 'What is the best time of year to move to Redding?',
+      question: 'When should I plan a move to Redding?',
       answer:
         'October through April offers lower seasonal demand, milder temperatures, and reduced wildfire risk on northern California corridors — the ideal window for Shasta County moves. May through September is peak season with 15–25% higher pricing and tighter crew availability as Bay Area spillover buyers and summer recreation migrants converge on Redding. Late-summer wildfire season may affect delivery scheduling — if you must move August through October, book early and confirm contingency language in your bill of lading.',
     },
@@ -213,7 +213,7 @@ export const reddingCaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Redding?',
       answer:
-        'From Bay Area, Sacramento, Texas, and Pacific Northwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, recreation-equipment weight, shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Bay Area, Sacramento, Texas, and Pacific Northwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, recreation-equipment weight, shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to California?',

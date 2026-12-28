@@ -7,12 +7,12 @@ export const roanokeVaContent: CityHubContent = {
     title:
       'Moving to Roanoke, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Roanoke? Compare FMCSA-verified movers serving the Star City and Roanoke Valley, estimate interstate costs with our free calculator, and research carriers in our independent directory. Outdoor recreation, Blue Ridge views, affordable living, and mountain-trail lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Roanoke? Compare FMCSA-licensed movers serving the Star City and Roanoke Valley, estimate interstate costs with our free calculator, and research carriers in our independent directory. Outdoor recreation, Blue Ridge views, affordable living, and mountain-trail lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to roanoke va',
       'roanoke va movers',
       'cost to move to roanoke virginia',
-      'best moving companies roanoke va',
+      'moving companies roanoke va',
       'relocating to roanoke valley va',
       'roanoke interstate moving cost 2026',
       'blue ridge roanoke relocation',
@@ -29,7 +29,7 @@ export const roanokeVaContent: CityHubContent = {
     'Roanoke — the Star City of the South and hub of Virginia\'s Roanoke Valley — combines Blue Ridge Parkway access, Mill Mountain and McAfee Knob trail networks, Carilion Clinic healthcare employment, and housing costs well below Northern Virginia and Charlottesville in 2026. Washington, D.C., North Carolina, Florida, and Ohio households increasingly choose Roanoke for outdoor recreation, mountain-trail lifestyle, remote work, and retiree downsizing without surrendering regional healthcare access or I-81 corridor connectivity. Our independent directory lets you compare FMCSA-licensed interstate movers serving downtown Roanoke (ZIP 24011) and surrounding Roanoke County, Salem, and valley communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Roanoke and the greater Roanoke Valley continue to attract healthcare professionals joining Carilion Clinic, remote workers leaving expensive Mid-Atlantic metros, outdoor enthusiasts prioritizing Appalachian Trail and Blue Ridge Parkway access, and retirees trading Northeast winters for affordable valley living with mountain views. Whether you are downsizing from Florida into a South Roanoke hillside home, accepting a regional healthcare transfer, or relocating from North Carolina into a Cave Spring subdivision, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Roanoke Valley households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Roanoke Valley households use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Roanoke (ZIP 24011), South Roanoke, Grandin Village, Cave Spring, Hollins, Vinton, Salem, and Roanoke County\'s full suburban footprint — with Botetourt County spillover and cross-links to Charlottesville and the Tri-Cities for households still comparing Virginia and East Tennessee mountain corridors. Interstate deliveries into the Roanoke Valley often involve hillside shuttle trucks, Blue Ridge grade-driveway accessorials, and summer inbound peaks along the I-81 Appalachian lane — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const roanokeVaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Roanoke\'s affordable housing profile keeps Blue Ridge inbound volume elevated year-round — book 6–8 weeks ahead during summer retiree and remote-worker relocation season (May–August). Hillside shuttle trucks on South Roanoke and Mill Mountain grades, Cave Spring subdivision trailer restrictions, and downtown Roanoke loft elevator fees can add $250–$1,200 at destination. Ranges reflect Washington, D.C., North Carolina, Florida, and Ohio origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 24011 deliveries.',
+    'Roanoke\'s affordable housing profile keeps Blue Ridge inbound volume elevated year-round — book 6–8 weeks ahead during summer retiree and remote-worker relocation season (May–August). Hillside shuttle trucks on South Roanoke and Mill Mountain grades, Cave Spring subdivision trailer restrictions, and downtown Roanoke loft elevator fees can add $250–$1,200 at destination. Ranges reflect Washington, D.C., North Carolina, Florida, and Ohio origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 24011 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–August aligns with retiree inbound from Florida and the Northeast, remote-worker relocations, and family moves before the school year. Spring and fall typically offer the most flexible carrier windows into the Roanoke Valley before winter mountain weather on I-81 and Blue Ridge approach routes.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Washington, D.C., North Carolina, Florida, and Ohio consistently rank among the largest origin states for Roanoke relocations, driven by affordable Blue Ridge valley housing, outdoor recreation appeal, Carilion Clinic healthcare employment, and households priced out of Charlottesville and Northern Virginia metros.',
+      title: 'Prominent Inbound States',
+      body: 'Washington, D.C., North Carolina, Florida, and Ohio are consistently among the largest origin states for Roanoke relocations, driven by affordable Blue Ridge valley housing, outdoor recreation appeal, Carilion Clinic healthcare employment, and households priced out of Charlottesville and Northern Virginia metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -127,7 +127,7 @@ export const roanokeVaContent: CityHubContent = {
       paragraphs: [
         'Downtown Roanoke and the historic market district offer walkable restaurants, the Taubman Museum of Art, farmers-market culture, and loft-style housing where elevator reservations, COI filings, and limited truck staging are standard logistics. Grandin Village and Raleigh Court attract buyers seeking bungalow-era homes, local dining, and neighborhood character without Charlottesville-level pricing — moves here often require shuttle trucks on narrow residential streets.',
         'South Roanoke and Mill Mountain form the valley\'s hillside inbound corridor — properties with Blue Ridge views, grade-restricted driveways, and equipment limits that frequently require shuttle staging on main roads. Carriers experienced with Mill Mountain grade logistics save delivery-day disputes. Cave Spring and eastern Roanoke County offer newer single-family subdivisions with generally straightforward suburban trailer access along the I-81 corridor.',
-        'Salem and Botetourt County addresses may require long carries, gravel-driveway equipment, or shuttle staging on valley approach roads bordering the Blue Ridge escarpment. Wherever you land in the Roanoke metro, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises.',
+        'Salem and Botetourt County addresses may require long carries, gravel-driveway equipment, or shuttle staging on valley approach roads bordering the Blue Ridge escarpment. Wherever you land in the Roanoke metro, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises.',
       ],
     },
   ],
@@ -174,7 +174,7 @@ export const roanokeVaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -215,9 +215,9 @@ export const roanokeVaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and outdoor recreation gear. Adjust expectations upward for hillside shuttle trucks on South Roanoke and Mill Mountain grades, Cave Spring subdivision restrictions, and downtown loft elevator fees.',
     },
     {
-      question: 'What is the best time of year to move to Roanoke?',
+      question: 'When should I plan a move to Roanoke?',
       answer:
-        'Spring (March–May) and early fall (September–October) typically offer the best carrier availability into the Roanoke Valley. Summer retiree and remote-worker inbound from Florida and the Northeast can tighten May–August schedules — book 6–8 weeks ahead. Winter mountain weather on I-81 and Blue Ridge approach routes may affect timing from northern origins.',
+        'Spring (March–May) and early fall (September–October) typically offer greater carrier availability into the Roanoke Valley. Summer retiree and remote-worker inbound from Florida and the Northeast can tighten May–August schedules — book 6–8 weeks ahead. Winter mountain weather on I-81 and Blue Ridge approach routes may affect timing from northern origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -227,7 +227,7 @@ export const roanokeVaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Roanoke?',
       answer:
-        'From Washington, D.C., North Carolina, Florida, and Ohio origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, D.C., North Carolina, Florida, and Ohio origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,600 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Roanoke compare to Charlottesville for moving costs?',

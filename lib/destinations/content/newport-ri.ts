@@ -7,12 +7,12 @@ export const newportRiContent: CityHubContent = {
     title:
       'Moving to Newport, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Newport in Newport County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. World-famous luxury resort, Gilded Age mansions, beaches, yachting capital. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Newport in Newport County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. World-famous luxury resort, Gilded Age mansions, beaches, yachting capital. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to newport ri',
       'newport ri movers',
       'cost to move to newport rhode island',
-      'best moving companies newport ri',
+      'moving companies newport ri',
       'relocating to newport county ri',
       'newport ri interstate moving cost 2026',
       'gilded age mansions newport relocation',
@@ -81,15 +81,15 @@ export const newportRiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Newport County as New York and New Jersey luxury-resort closings, summer mansion move-ins, yachting season traffic, and festival tourism compress Route 138 and Ocean Drive schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Newport Bellevue Avenue estate long carries, Thames Street waterfront shuttle staging, and Ocean Drive coastal accessorials can add $600–$4,000 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02840 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Newport County as New York and New Jersey luxury-resort closings, summer mansion move-ins, yachting season traffic, and festival tourism compress Route 138 and Ocean Drive schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Newport Bellevue Avenue estate long carries, Thames Street waterfront shuttle staging, and Ocean Drive coastal accessorials can add $600–$4,000 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02840 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with New York and New Jersey luxury-resort home closings, summer mansion move-ins, yachting season traffic, and Newport festival tourism on Route 138. Spring and fall offer more flexible carrier windows on Northeast corridor routes. Book 8–12 weeks ahead for Bellevue Avenue estate closings and Ocean Drive move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Massachusetts, Florida, and California consistently rank among the largest origin states for Newport relocations, driven by Gilded Age mansion prestige, world-famous yachting culture, resort-lifestyle density, and households trading Hamptons, Greenwich, and Nantucket premiums for Newport County luxury coastal living.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Massachusetts, Florida, and California are consistently among the largest origin states for Newport relocations, driven by Gilded Age mansion prestige, world-famous yachting culture, resort-lifestyle density, and households trading Hamptons, Greenwich, and Nantucket premiums for Newport County luxury coastal living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const newportRiContent: CityHubContent = {
       paragraphs: [
         'Newport County is the primary jurisdiction for Newport city (ZIP 02840), Middletown, Portsmouth, and Jamestown. Our Newport County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bellevue Avenue estate deliveries, Thames Street waterfront accessorial protocols, and Ocean Drive coastal staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Newport luxury-resort corridor. Pair a reputable interstate linehaul carrier with a Newport County local crew for final-mile shuttle service when your estate driveway, waterfront property, or narrow peninsula street requires it. Households still weighing Rhode Island corridors should cross-link to our Barrington guide for East Bay prestige comparison, our Bristol guide for historic patriotic waterfront, our North Kingstown guide for Wickford Village coastal charm, our Providence guide for cultural capital access, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02840.',
-        'Luxury-resort demand, yachting-culture prestige, and New York-New Jersey Hamptons-alternative inbound demand shape neighborhood preferences across Newport. Estate buyers often target Bellevue Avenue and Ocean Drive for mansion-corridor prestige. Waterfront-focused households gravitate toward Thames Street marina inventory. Hospitality professionals frequently choose downtown corridors for employment proximity. Wherever you land in Newport, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Luxury-resort demand, yachting-culture prestige, and New York-New Jersey Hamptons-alternative inbound demand shape neighborhood preferences across Newport. Estate buyers often target Bellevue Avenue and Ocean Drive for mansion-corridor prestige. Waterfront-focused households gravitate toward Thames Street marina inventory. Hospitality professionals frequently choose downtown corridors for employment proximity. Wherever you land in Newport, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const newportRiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const newportRiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, dock equipment, antiques, patio furniture, and basement storage. Adjust expectations upward for Bellevue Avenue estate long carries, Thames Street waterfront shuttle staging, and summer Route 138 peak-season surcharges.',
     },
     {
-      question: 'What is the best time of year to move to Newport?',
+      question: 'When should I plan a move to Newport?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Newport County on Route 138 and Northeast corridor routes. Summer aligns with New York and New Jersey luxury-resort closings and yachting season move-ins (May–September) — book 8–12 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Newport County on Route 138 and Northeast corridor routes. Summer aligns with New York and New Jersey luxury-resort closings and yachting season move-ins (May–September) — book 8–12 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const newportRiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Newport?',
       answer:
-        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,400 to $15,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, estate or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Massachusetts, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,400 to $15,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, estate or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Newport compare to Barrington for moving costs?',

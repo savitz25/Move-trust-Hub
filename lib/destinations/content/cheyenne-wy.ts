@@ -7,12 +7,12 @@ export const cheyenneWyContent: CityHubContent = {
     title:
       'Moving to Cheyenne, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cheyenne in Laramie County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Complete capital core, F.E. Warren AFB, Capitol Avenue, Saddleback Ridge, Sun Valley. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cheyenne in Laramie County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Complete capital core, F.E. Warren AFB, Capitol Avenue, Saddleback Ridge, Sun Valley. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cheyenne wy',
       'cheyenne wyoming movers',
       'cost to move to cheyenne wyoming',
-      'best moving companies cheyenne wy',
+      'moving companies cheyenne wy',
       'relocating to laramie county wy',
       'cheyenne wy interstate moving cost 2026',
       'f e warren afb relocation movers',
@@ -81,15 +81,15 @@ export const cheyenneWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Laramie County as school-year closing clusters, F.E. Warren military transfer windows, and Colorado Front Range spillover family relocations compress I-25 and I-80 schedules. Cheyenne commands Wyoming\'s practical capital-tier pricing — linehaul and destination accessorials often exceed rural basin alternatives from the same origin while undercutting Jackson Hole premium corridors. Saddleback Ridge cul-de-sac shuttle staging, Capitol Avenue downtown narrow-block long carries, Sun Valley HOA move-day reservations, and Warren AFB corridor gate coordination can add $400–$3,000 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 82001 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Laramie County as school-year closing clusters, F.E. Warren military transfer windows, and Colorado Front Range spillover family relocations compress I-25 and I-80 schedules. Cheyenne commands Wyoming\'s practical capital-tier pricing — linehaul and destination accessorials often exceed rural basin alternatives from the same origin while undercutting Jackson Hole premium corridors. Saddleback Ridge cul-de-sac shuttle staging, Capitol Avenue downtown narrow-block long carries, Sun Valley HOA move-day reservations, and Warren AFB corridor gate coordination can add $400–$3,000 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 82001 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Laramie County school-district closing clusters, F.E. Warren military transfer rotations, and Colorado Front Range spillover family relocations. August school-year peaks compress carrier availability on Capitol Avenue and I-25 corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Saddleback Ridge closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida consistently rank among the largest origin states for Cheyenne relocations, driven by capital-core state employment, F.E. Warren military transfers, no state income tax arbitrage, and households trading Denver Front Range and coastal premiums for Laramie County practical inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida are consistently among the largest origin states for Cheyenne relocations, driven by capital-core state employment, F.E. Warren military transfers, no state income tax arbitrage, and households trading Denver Front Range and coastal premiums for Laramie County practical inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const cheyenneWyContent: CityHubContent = {
       paragraphs: [
         'Laramie County is the primary jurisdiction for Cheyenne (ZIP 82001) and surrounding southeast Wyoming capital communities. Our Laramie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Saddleback Ridge cul-de-sac shuttle deliveries, Capitol Avenue downtown narrow-street protocols, and Warren AFB corridor gate-access requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-25 lanes from Colorado, Montana, Utah, and Idaho into the Cheyenne Laramie corridor. Pair a reputable interstate linehaul carrier with a Laramie County local crew for final-mile shuttle service when your Saddleback Ridge cul-de-sac, Capitol Avenue walk-up, or Sun Valley HOA-gated home requires it. Households still weighing Wyoming destinations should cross-link to our Laramie guide for UW mountain-valley comparison, our Casper guide for North Platte practical hub inventory, our Sheridan guide for refined Bighorn foothills lifestyle, our Cody guide for Yellowstone gateway culture, our Jackson guide for Jackson Hole alpine premium comparison, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82001.',
-        'State government employment density, F.E. Warren military-community demand, and Colorado Front Range affordable-housing spillover shape neighborhood preferences across Cheyenne. State professionals often target Capitol Avenue and Saddleback Ridge for walkability prestige and deliberate capital-campus commute alignment. Military families prioritizing Warren AFB corridor proximity gravitate toward base-adjacent subdivisions while preserving Laramie County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Sun Valley corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Laramie County premiums versus rural Wyoming alternatives. Wherever you land in Cheyenne, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'State government employment density, F.E. Warren military-community demand, and Colorado Front Range affordable-housing spillover shape neighborhood preferences across Cheyenne. State professionals often target Capitol Avenue and Saddleback Ridge for walkability prestige and deliberate capital-campus commute alignment. Military families prioritizing Warren AFB corridor proximity gravitate toward base-adjacent subdivisions while preserving Laramie County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Sun Valley corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Laramie County premiums versus rural Wyoming alternatives. Wherever you land in Cheyenne, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const cheyenneWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -218,9 +218,9 @@ export const cheyenneWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Saddleback Ridge cul-de-sac shuttle truck staging, Capitol Avenue downtown narrow-block long carries, and Warren AFB corridor gate coordination.',
     },
     {
-      question: 'What is the best time of year to move to Cheyenne?',
+      question: 'When should I plan a move to Cheyenne?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Laramie County on I-25 routes. Summer aligns with school-year closing clusters and F.E. Warren military transfer windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Colorado and Montana origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Laramie County on I-25 routes. Summer aligns with school-year closing clusters and F.E. Warren military transfer windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Colorado and Montana origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const cheyenneWyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Cheyenne?',
       answer:
-        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Saddleback Ridge or Capitol Avenue accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Saddleback Ridge or Capitol Avenue accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Cheyenne compare to Laramie for moving costs?',

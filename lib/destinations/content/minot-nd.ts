@@ -7,12 +7,12 @@ export const minotNdContent: CityHubContent = {
     title:
       'Moving to Minot, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Minot in Ward County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Magic City, Minot Air Force Base, Roosevelt Park Zoo, North Hill, South Hill. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Minot in Ward County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Magic City, Minot Air Force Base, Roosevelt Park Zoo, North Hill, South Hill. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to minot nd',
       'minot north dakota movers',
       'cost to move to minot north dakota',
-      'best moving companies minot nd',
+      'moving companies minot nd',
       'relocating to ward county nd',
       'minot nd interstate moving cost 2026',
       'minot air force base relocation',
@@ -81,15 +81,15 @@ export const minotNdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Ward County as Minot AFB PCS clusters, school-year closing windows, and Bakken energy-transfer spillover relocations compress I-29 and US-2 schedules. Minot commands North Dakota energy-western tier pricing — linehaul from Montana and South Dakota origins stays moderate on I-94 and US-2 western routes, while California, Texas, New York, and Florida cross-country hauls push upper-range estimates. North Hill bluff long carries, South Hill cul-de-sac shuttle staging, and Minot AFB corridor accessorials can add $350–$2,600 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 58701 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Ward County as Minot AFB PCS clusters, school-year closing windows, and Bakken energy-transfer spillover relocations compress I-29 and US-2 schedules. Minot commands North Dakota energy-western tier pricing — linehaul from Montana and South Dakota origins stays moderate on I-94 and US-2 western routes, while California, Texas, New York, and Florida cross-country hauls push upper-range estimates. North Hill bluff long carries, South Hill cul-de-sac shuttle staging, and Minot AFB corridor accessorials can add $350–$2,600 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 58701 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Minot AFB PCS windows, Ward County school-district closing clusters, and western energy-corridor family relocations. Summer peaks compress carrier availability on Broadway and Minot AFB corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for North Hill closings and June–August PCS dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida consistently rank among the largest origin states for Minot relocations, driven by Minot Air Force Base PCS orders, Magic City healthcare-and-energy employment, Roosevelt Park Zoo family culture, and households trading Williston Bakken volatility and coastal premiums for Ward County\'s resilient north-central inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida are consistently among the largest origin states for Minot relocations, driven by Minot Air Force Base PCS orders, Magic City healthcare-and-energy employment, Roosevelt Park Zoo family culture, and households trading Williston Bakken volatility and coastal premiums for Ward County\'s resilient north-central inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const minotNdContent: CityHubContent = {
       paragraphs: [
         'Ward County is the primary jurisdiction for Minot (ZIP 58701) and surrounding north-central plains communities along the I-29, US-2, and US-83 corridors. Our Ward County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with North Hill bluff long carries, South Hill shuttle staging, Minot AFB corridor suburban accessorial protocols, and Magic City downtown narrow-street deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains lanes from Minnesota, South Dakota, Montana, California, Texas, New York, and Florida into the Minot Magic City corridor. Pair a reputable interstate linehaul carrier with a Ward County local crew for final-mile shuttle service when your North Hill bluff home, South Hill cul-de-sac, or Minot AFB corridor ranch requires it. Households still weighing North Dakota destinations should cross-link to our Fargo guide for Silicon Prairie economic powerhouse comparison, our West Fargo guide for family-suburb builder inventory, our Grand Forks guide for UND academic culture, our Wahpeton guide for affordable tech-ed capital value, our Bismarck guide for Missouri River capital stability, our Mandan guide for historic western alternative corridors, our Williston guide for Bakken energy employment comparison, our Dickinson guide for Badlands gateway lifestyle, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58701.',
-        'Minot AFB employment density, Trinity Health and regional healthcare hiring, and Montana-South Dakota affordable-housing spillover shape neighborhood preferences across the Magic City. Military families often target the AFB corridor and South Hill for base-proximate access and established school catchments. North Hill households prioritize hilltop views, Souris River valley recreation, and Roosevelt Park Zoo walkable culture. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though at energy-western tier pricing that reflects north-central plains inbound demand. Wherever you land in Minot, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Minot AFB employment density, Trinity Health and regional healthcare hiring, and Montana-South Dakota affordable-housing spillover shape neighborhood preferences across the Magic City. Military families often target the AFB corridor and South Hill for base-proximate access and established school catchments. North Hill households prioritize hilltop views, Souris River valley recreation, and Roosevelt Park Zoo walkable culture. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though at energy-western tier pricing that reflects north-central plains inbound demand. Wherever you land in Minot, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -192,7 +192,7 @@ export const minotNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -223,9 +223,9 @@ export const minotNdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for North Hill bluff long carries, South Hill shuttle truck staging, Minot AFB corridor accessorials, and PCS-aligned closing windows.',
     },
     {
-      question: 'What is the best time of year to move to Minot?',
+      question: 'When should I plan a move to Minot?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Ward County on I-29 and US-2 routes. Summer aligns with Minot AFB PCS windows and school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter US-2 and I-29 conditions occasionally extend transit windows — confirm contingency language for November through March.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Ward County on I-29 and US-2 routes. Summer aligns with Minot AFB PCS windows and school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter US-2 and I-29 conditions occasionally extend transit windows — confirm contingency language for November through March.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -235,7 +235,7 @@ export const minotNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Minot?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, North Hill or Minot AFB accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, North Hill or Minot AFB accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Minot compare to Williston for moving costs?',

@@ -7,12 +7,12 @@ export const hobokenNjContent: CityHubContent = {
     title:
       'Moving to Hoboken, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hoboken in Hudson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Walkable young-professional hub, waterfront nightlife, PATH and ferry access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hoboken in Hudson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Walkable young-professional hub, waterfront nightlife, PATH and ferry access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hoboken nj',
       'hoboken nj movers',
       'cost to move to hoboken new jersey',
-      'best moving companies hoboken nj',
+      'moving companies hoboken nj',
       'relocating to hudson county nj',
       'hoboken interstate moving cost 2026',
       'washington street hoboken relocation',
@@ -81,15 +81,15 @@ export const hobokenNjContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Hoboken\'s premium walkable market keeps Hudson County inbound volume elevated year-round — book 6–10 weeks ahead during summer corporate relocation season (May–August) and month-end lease turnover windows. Walk-up long carries, narrow-street shuttle trucks, waterfront COI filings, and PATH-adjacent parking permit fees can add $350–$1,800 at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 07030 deliveries.',
+    'Hoboken\'s premium walkable market keeps Hudson County inbound volume elevated year-round — book 6–10 weeks ahead during summer corporate relocation season (May–August) and month-end lease turnover windows. Walk-up long carries, narrow-street shuttle trucks, waterfront COI filings, and PATH-adjacent parking permit fees can add $350–$1,800 at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 07030 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with young-professional lease turnover, corporate PATH-commuter transfers, and family moves before the school year. Month-end scheduling in Hoboken\'s mile-square grid compresses short-haul availability from New York origins. Fall typically offers the most flexible carrier windows into Hudson County\'s walkable core.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, Pennsylvania, Florida, and California consistently rank among the largest origin states for Hoboken relocations, driven by walkable nightlife and restaurant density, PATH and ferry Manhattan access, finance and tech commuter economics, Stevens Institute employment, and young professionals trading outer-borough rents for mile-square urban charm.',
+      title: 'Prominent Inbound States',
+      body: 'New York, Pennsylvania, Florida, and California are consistently among the largest origin states for Hoboken relocations, driven by walkable nightlife and restaurant density, PATH and ferry Manhattan access, finance and tech commuter economics, Stevens Institute employment, and young professionals trading outer-borough rents for mile-square urban charm.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const hobokenNjContent: CityHubContent = {
       paragraphs: [
         'Hudson County is the primary jurisdiction for Hoboken (ZIP 07030), Jersey City, Union City, Weehawken, and the greater Gold Coast PATH corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mile-square shuttle protocols, walk-up long carries, and waterfront COI deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated NYC-metro lanes from New York, Pennsylvania, Florida, and California into the Hudson River corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your walk-up building, narrow brownstone street, or waterfront tower requires it. Households still weighing Hudson County corridors should cross-link to our Jersey City guide for high-rise waterfront alternatives, our Montclair guide for Essex County suburban-arts comparison, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07030.',
-        'Hoboken\'s Stevens Institute campus, expanding waterfront residential inventory, and Hudson County\'s position as Manhattan\'s most walkable neighbor shape neighborhood demand across the mile square. Young professionals often target Washington Street and waterfront corridors for restaurant-and-transit proximity. Finance and tech commuters cluster near PATH stations. Stevens Institute affiliates land in Castle Point and uptown blocks. Wherever you land in Hoboken, equal cubic-footage quotes and written shuttle and long-carry disclosure remain the best defense against delivery-day disputes.',
+        'Hoboken\'s Stevens Institute campus, expanding waterfront residential inventory, and Hudson County\'s position as Manhattan\'s most walkable neighbor shape neighborhood demand across the mile square. Young professionals often target Washington Street and waterfront corridors for restaurant-and-transit proximity. Finance and tech commuters cluster near PATH stations. Stevens Institute affiliates land in Castle Point and uptown blocks. Wherever you land in Hoboken, equal cubic-footage quotes and written shuttle and long-carry disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const hobokenNjContent: CityHubContent = {
     },
     {
       title: 'Moving to Morristown guide',
-      description: 'Morris County historic downtown and top-ranked suburban alternative.',
+      description: 'Morris County historic downtown and broadly recognized suburban alternative.',
       href: '/moving-to/new-jersey/morristown-nj',
     },
     {
@@ -162,7 +162,7 @@ export const hobokenNjContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const hobokenNjContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Washington Street walk-up long carries, mile-square shuttle trucks, and waterfront COI elevator fees.',
     },
     {
-      question: 'What is the best time of year to move to Hoboken?',
+      question: 'When should I plan a move to Hoboken?',
       answer:
-        'Fall (September–November) and late spring (April–May) typically offer the best carrier availability into Hoboken and Hudson County. Summer aligns with young-professional lease turnover and family moves before the school year (May–August) — book 6–10 weeks ahead during peak windows. Month-end scheduling in the mile-square grid compresses short-haul availability from New York origins.',
+        'Fall (September–November) and late spring (April–May) typically offer greater carrier availability into Hoboken and Hudson County. Summer aligns with young-professional lease turnover and family moves before the school year (May–August) — book 6–10 weeks ahead during peak windows. Month-end scheduling in the mile-square grid compresses short-haul availability from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -215,7 +215,7 @@ export const hobokenNjContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hoboken?',
       answer:
-        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hoboken compare to Jersey City for moving costs?',

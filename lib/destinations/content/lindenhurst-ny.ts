@@ -7,12 +7,12 @@ export const lindenhurstNyContent: CityHubContent = {
     title:
       'Moving to Lindenhurst, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lindenhurst in Suffolk County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Classic maritime village, South Shore beaches, brewery revival, downtown reinvestment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lindenhurst in Suffolk County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Classic maritime village, South Shore beaches, brewery revival, downtown reinvestment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lindenhurst ny',
       'lindenhurst ny movers',
       'cost to move to lindenhurst new york',
-      'best moving companies lindenhurst ny',
+      'moving companies lindenhurst ny',
       'relocating to suffolk county ny',
       'lindenhurst ny interstate moving cost 2026',
       'long island south shore relocation',
@@ -81,15 +81,15 @@ export const lindenhurstNyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Suffolk County as NYC-metro lease turnover, South Shore summer beach-season moves, and family relocations before the school year compress LIRR corridor schedules. New York and New Jersey origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Lindenhurst canal-side shuttle staging, parkway low-bridge routing fees, and Venetian Shores narrow-street accessorials can add $400–$2,000 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 11757 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Suffolk County as NYC-metro lease turnover, South Shore summer beach-season moves, and family relocations before the school year compress LIRR corridor schedules. New York and New Jersey origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Lindenhurst canal-side shuttle staging, parkway low-bridge routing fees, and Venetian Shores narrow-street accessorials can add $400–$2,000 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 11757 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with NYC-metro lease turnover, South Shore beach-season property moves, and family relocations before the school year. Spring and fall offer more flexible carrier windows on Southern State Parkway routes. Book 6–10 weeks ahead for Venetian Shores canal closings and LIRR commuter move-in dates during summer peak.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Florida, and Pennsylvania consistently rank among the largest origin states for Lindenhurst relocations, driven by South Shore maritime village lifestyle, LIRR Babylon Branch Penn Station access, downtown brewery and restaurant revival, Great South Bay waterfront culture, and remote workers trading urban density for beach-adjacent suburban living.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Florida, and Pennsylvania are consistently among the largest origin states for Lindenhurst relocations, driven by South Shore maritime village lifestyle, LIRR Babylon Branch Penn Station access, downtown brewery and restaurant revival, Great South Bay waterfront culture, and remote workers trading urban density for beach-adjacent suburban living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lindenhurstNyContent: CityHubContent = {
       paragraphs: [
         'Suffolk County is the primary jurisdiction for Lindenhurst (ZIP 11757), Babylon, West Islip, Copiague, and the greater South Shore LIRR Babylon Branch corridor. Our Suffolk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with canal-side shuttle protocols, parkway bridge routing, and South Shore final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and Pennsylvania into the Long Island South Shore corridor. Pair a reputable interstate linehaul carrier with a Suffolk County local crew for final-mile shuttle service when your canal-side street, parkway-restricted approach, or tight suburban block requires it. Households still weighing Downstate corridors should cross-link to our Hicksville guide for Long Island transit-hub comparison, our Massapequa Park guide for Nassau village alternatives, our New Rochelle guide for Westchester coastal comparison, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 11757.',
-        'Lindenhurst\'s Great South Bay waterfront, downtown brewery revival, and LIRR Babylon Branch station shape neighborhood demand across Suffolk County. NYC spillover professionals often target Venetian Shores canal communities and LIRR-adjacent blocks. Waterfront-lifestyle households cluster near Great South Bay and West Gilgo corridor access. Families seeking cape-and-ranch inventory choose North Lindenhurst and surrounding South Shore suburbs. Wherever you land in Suffolk County, equal cubic-footage quotes and written canal-side and parkway-routing accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Lindenhurst\'s Great South Bay waterfront, downtown brewery revival, and LIRR Babylon Branch station shape neighborhood demand across Suffolk County. NYC spillover professionals often target Venetian Shores canal communities and LIRR-adjacent blocks. Waterfront-lifestyle households cluster near Great South Bay and West Gilgo corridor access. Families seeking cape-and-ranch inventory choose North Lindenhurst and surrounding South Shore suburbs. Wherever you land in Suffolk County, equal cubic-footage quotes and written canal-side and parkway-routing accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const lindenhurstNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const lindenhurstNyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and marine recreation gear. Adjust expectations upward for Venetian Shores canal-side shuttle trucks, Southern State Parkway low-bridge routing fees, and LIRR station-adjacent staging accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Lindenhurst?',
+      question: 'When should I plan a move to Lindenhurst?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Suffolk County on Long Island routes. Summer aligns with South Shore beach-season moves and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Suffolk County on Long Island routes. Summer aligns with South Shore beach-season moves and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const lindenhurstNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lindenhurst?',
       answer:
-        'From New York, New Jersey, Florida, and Pennsylvania origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canal-side or parkway-routing accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and Pennsylvania origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canal-side or parkway-routing accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lindenhurst compare to Hicksville for moving costs?',

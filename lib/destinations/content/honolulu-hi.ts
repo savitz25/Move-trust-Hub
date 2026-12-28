@@ -7,12 +7,12 @@ export const honoluluHiContent: CityHubContent = {
     title:
       'Moving to Honolulu, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Honolulu in Honolulu County? Compare FMCSA-verified movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Dynamic urban capital · Kakaʻako luxury growth · cultural hub. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Honolulu in Honolulu County? Compare FMCSA-licensed movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Dynamic urban capital · Kakaʻako luxury growth · cultural hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to honolulu hi',
       'honolulu hi movers',
       'cost to move to honolulu hawaii',
-      'best moving companies honolulu hi',
+      'moving companies honolulu hi',
       'relocating to honolulu county hi',
       'honolulu hi moving cost 2026',
       'moving from california to honolulu hi',
@@ -81,15 +81,15 @@ export const honoluluHiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to mainland-to-Oahu container rates as California and Washington corporate transfer clusters, military PCS windows, and summer family relocations compress Honolulu port drayage availability. West Coast origins (California, Washington, Oregon) benefit from shortest Pacific shipping lanes via Oakland, Long Beach, or Seattle; Texas, Arizona, and Colorado relocations involve longer port-to-port windows. Honolulu high-rise COI coordination, hillside long carries, and Waikīkī shuttle staging can add $600–$3,500 at destination. Ranges reflect California, Washington, Texas, and Arizona origins; data aggregated from FMCSA-licensed carriers and verified quote patterns. Hawaii-bound household goods ship by ocean container — not over-the-road interstate trucking.',
+    'Peak season (May–September) typically adds 15–25% to mainland-to-Oahu container rates as California and Washington corporate transfer clusters, military PCS windows, and summer family relocations compress Honolulu port drayage availability. West Coast origins (California, Washington, Oregon) benefit from shortest Pacific shipping lanes via Oakland, Long Beach, or Seattle; Texas, Arizona, and Colorado relocations involve longer port-to-port windows. Honolulu high-rise COI coordination, hillside long carries, and Waikīkī shuttle staging can add $600–$3,500 at destination. Ranges reflect California, Washington, Texas, and Arizona origins; data aggregated from FMCSA-licensed carriers and documented quote patterns. Hawaii-bound household goods ship by ocean container — not over-the-road interstate trucking.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with California and Washington corporate transfer clusters, military PCS relocations, and family moves before the school year — compressing Pacific port and Oahu harbor drayage availability. Book 8–12 weeks ahead for Honolulu closings during peak windows. Neighbor-island schedules may require additional lead time for barge reservations.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Washington, Texas, and Arizona consistently rank among the largest origin states for Honolulu relocations, driven by island lifestyle appeal, mild climate, dynamic urban capital · kakaʻako luxury growth · cultural hub, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
+      title: 'Prominent Inbound States',
+      body: 'California, Washington, Texas, and Arizona are consistently among the largest origin states for Honolulu relocations, driven by island lifestyle appeal, mild climate, dynamic urban capital · kakaʻako luxury growth · cultural hub, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
     },
     {
       title: 'Container vs. Local Movers',
@@ -104,7 +104,7 @@ export const honoluluHiContent: CityHubContent = {
         'Honolulu\'s footprint extends well beyond ZIP 96813. Kakaʻako captures luxury condo and mixed-use growth with walkable dining and waterfront access. Mānoa and Manoa Valley deliver established residential inventory with university proximity and lush valley character. Kaimukī and Diamond Head corridors attract families wanting walkable neighborhood culture with beach access minutes away. Downtown and Ala Moana serve professionals prioritizing transit-adjacent employment and retail density. Each address type creates different final-mile logistics — a Kakaʻako high-rise with freight-elevator COI requirements, a Mānoa hillside home with narrow driveway constraints, and an Ala Moana townhome should never share the same accessorial assumptions.',
         'The inbound mix reflects Hawaiʻi\'s broader migration pattern: California households from Los Angeles, San Francisco, and San Diego metros trade West Coast density for island climate and outdoor access; Washington and Oregon relocations leverage Pacific port proximity for efficient container routing; Texas and Arizona remote workers join Oahu for mild winters and year-round recreation. Compared to Kapolei for master-planned Second City value, Kailua for windward beach-town lifestyle, Pearl City for central transit convenience, or neighbor-island guides if you are weighing Maui, Big Island, or Kauaʻi alternatives.',
         'If you are comparing Honolulu against other Hawaiʻi destinations, factor in employment market alignment, island commute realities, ocean-transit timeline tolerance, and whether your carrier discloses port drayage and final-mile accessorials in writing. Honolulu\'s mix of property types means delivery logistics vary dramatically — document your exact address type, HOA requirements, and driveway access when requesting quotes.',
-        'Infrastructure and lifestyle investment across Oahu continues to support Honolulu\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Honolulu delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability rankings often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
+        'Infrastructure and lifestyle investment across Oahu continues to support Honolulu\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Honolulu delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability comparisons often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
       ],
     },
     {
@@ -174,7 +174,7 @@ export const honoluluHiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -209,9 +209,9 @@ export const honoluluHiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline carriers use for initial container estimates. Accuracy improves when you add items room-by-room and include lanai furniture, garage contents, and outdoor living setups. Adjust expectations upward for Oahu harbor drayage, condo COI coordination, and peak-season Pacific port scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Honolulu?',
+      question: 'When should I plan a move to Honolulu?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer the best Pacific port and Oahu drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
+        'Spring (March–May) and fall (October–November) typically offer the Pacific port and Oahu drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
     },
     {
       question: 'Do Hawaii moves use interstate trucks or ocean containers?',
@@ -221,7 +221,7 @@ export const honoluluHiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Honolulu?',
       answer:
-        'From California, Washington, Texas, and Arizona origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $11,000 – $19,500 for full-service container transport in 2026. Final price depends on volume, packing, harbor drayage, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Texas, and Arizona origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $11,000 – $19,500 for full-service container transport in 2026. Final price depends on volume, packing, harbor drayage, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Honolulu compare to Honolulu for moving costs?',

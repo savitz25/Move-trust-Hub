@@ -7,12 +7,12 @@ export const columbusOhContent: CityHubContent = {
     title:
       'Moving to Columbus, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbus in Franklin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing capital, Intel/Google/Amazon Silicon Heartland, diverse economy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbus in Franklin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing capital, Intel/Google/Amazon Silicon Heartland, diverse economy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbus oh',
       'columbus oh movers',
       'cost to move to columbus ohio',
-      'best moving companies columbus oh',
+      'moving companies columbus oh',
       'relocating to franklin county oh',
       'columbus oh interstate moving cost 2026',
       'silicon heartland columbus relocation',
@@ -81,15 +81,15 @@ export const columbusOhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Franklin County as Intel corridor corporate transfers, Ohio State move-in windows, and summer family relocations compress I-70 and I-71 schedules. California and Texas origins involve longer cross-country transit windows; Ohio intrastate moves from Cleveland benefit from shorter regional distances. Columbus historic-district shuttle staging, new-build suburban long carries, and Intel corridor closing clusters can add $400–$3,000 at destination. Ranges reflect California, Texas, Florida, and Northeast origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 43215 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Franklin County as Intel corridor corporate transfers, Ohio State move-in windows, and summer family relocations compress I-70 and I-71 schedules. California and Texas origins involve longer cross-country transit windows; Ohio intrastate moves from Cleveland benefit from shorter regional distances. Columbus historic-district shuttle staging, new-build suburban long carries, and Intel corridor closing clusters can add $400–$3,000 at destination. Ranges reflect California, Texas, Florida, and Northeast origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 43215 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Intel corridor corporate transfers, Ohio State move-in windows in August, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-70 and I-71 cross-country routes. Book 8–12 weeks ahead for New Albany and Dublin closings during peak Silicon Heartland hiring windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Texas, Florida, and New York consistently rank among the largest origin states for Columbus relocations, driven by Silicon Heartland semiconductor and cloud-infrastructure hiring, capital-region stability, fast-growing suburban inventory, housing affordability vs coastal metros, and Nationwide and OhioHealth employment pipelines.',
+      title: 'Prominent Inbound States',
+      body: 'California, Texas, Florida, and New York are consistently among the largest origin states for Columbus relocations, driven by Silicon Heartland semiconductor and cloud-infrastructure hiring, capital-region stability, fast-growing suburban inventory, housing affordability vs coastal metros, and Nationwide and OhioHealth employment pipelines.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const columbusOhContent: CityHubContent = {
       paragraphs: [
         'Columbus has posted among Ohio\'s strongest inbound profiles — a Silicon Heartland growth story powered by Intel semiconductor investment, Google and Amazon infrastructure hiring, Ohio State University talent pipelines, and housing affordability that makes capital-region careers practical without coastal price premiums. Buyers priced out of California tech corridors, Texas Sun Belt metros, or Northeast coastal cities discover they can target German Village brick homes, Short North walkable condos, or New Albany and Dublin suburban inventory while keeping diverse Ohio employment within a manageable daily commute.',
         'The inbound mix reflects that tech-and-capital value proposition. California engineers from Bay Area and Southern California metros target Columbus at meaningful housing discounts with genuine semiconductor corridor proximity. Texas professionals from Austin and Dallas cross state lines for I-70-connected suburban homes with Intel-adjacent employment. Florida and New York households join Central Ohio hiring while choosing Franklin County inventory. Compared to Cleveland\'s lakefront reinvention or Cincinnati\'s riverfront corporate density, Columbus skews toward fast-growing capital momentum with genuine Silicon Heartland investment tailwinds.',
-        'Franklin County\'s Columbus footprint extends well beyond ZIP 43215. German Village delivers historic brick-street character and walkable dining density. Short North captures gallery-district loft and condo inventory near downtown employment. Dublin and Powell attract families wanting top-rated suburban schools near Intel corridor growth. New Albany serves semiconductor-campus-adjacent new construction. Each address type creates different final-mile logistics — a German Village narrow-street bungalow, a Short North walk-up, and a New Albany cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
+        'Franklin County\'s Columbus footprint extends well beyond ZIP 43215. German Village delivers historic brick-street character and walkable dining density. Short North captures gallery-district loft and condo inventory near downtown employment. Dublin and Powell attract families wanting well-regarded suburban schools near Intel corridor growth. New Albany serves semiconductor-campus-adjacent new construction. Each address type creates different final-mile logistics — a German Village narrow-street bungalow, a Short North walk-up, and a New Albany cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Columbus against Cincinnati, Cleveland, or Mentor, factor in Silicon Heartland commute math, new-construction vs historic-district priorities, Intel corridor closing-date pressure, and whether your carrier maintains direct linehaul from your origin state on I-70 and I-71 corridors. Columbus\'s mix of historic walk-ups, downtown condos, and fast-growing suburban inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -119,8 +119,8 @@ export const columbusOhContent: CityHubContent = {
       heading: 'County-level mover coverage across the Columbus corridor',
       paragraphs: [
         'Franklin County is the primary jurisdiction for Columbus city (ZIP 43215), Dublin, Powell, and New Albany spillover. Our Franklin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with German Village shuttle deliveries, new-build suburban accessorial protocols, and Intel corridor corporate closing coordination.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Florida, and the Northeast into the Columbus Silicon Heartland corridor. Pair a reputable interstate linehaul carrier with a Franklin County local crew for final-mile shuttle service when your historic walk-up, narrow street, or new-build cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Cincinnati guide for riverfront corporate comparison, our Cleveland guide for lakefront healthcare-hub living, our Mentor guide for ranked suburban value, our Pennsylvania statewide hub, our Indiana statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 43215.',
-        'Silicon Heartland hiring, capital-region stability, and fast-growing suburban inventory shape neighborhood preferences across Columbus. Tech professionals often target New Albany and Dublin for Intel corridor proximity. Urban buyers gravitate toward Short North and German Village walkable character. Families frequently choose Powell and suburban blocks near top-rated school zones. Wherever you land in Columbus, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Florida, and the Northeast into the Columbus Silicon Heartland corridor. Pair a reputable interstate linehaul carrier with a Franklin County local crew for final-mile shuttle service when your historic walk-up, narrow street, or new-build cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Cincinnati guide for riverfront corporate comparison, our Cleveland guide for lakefront healthcare-hub living, our Mentor guide for recognized suburban value, our Pennsylvania statewide hub, our Indiana statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 43215.',
+        'Silicon Heartland hiring, capital-region stability, and fast-growing suburban inventory shape neighborhood preferences across Columbus. Tech professionals often target New Albany and Dublin for Intel corridor proximity. Urban buyers gravitate toward Short North and German Village walkable character. Families frequently choose Powell and suburban blocks near well-regarded school zones. Wherever you land in Columbus, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const columbusOhContent: CityHubContent = {
     },
     {
       title: 'Moving to Mentor guide',
-      description: '#1 ranked Lake Erie city and shoreline value comparison.',
+      description: 'widely known Lake Erie city and shoreline value comparison.',
       href: '/moving-to/ohio/mentor-oh',
     },
     {
@@ -167,7 +167,7 @@ export const columbusOhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const columbusOhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for German Village shuttle staging, Short North walk-up long carries, and new-build suburban cul-de-sac accessorials in New Albany and Powell.',
     },
     {
-      question: 'What is the best time of year to move to Columbus?',
+      question: 'When should I plan a move to Columbus?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Franklin County on I-70 and I-71 routes. Summer aligns with Intel corridor corporate transfers and family moves before the school year (May–September) — book 8–12 weeks ahead during peak windows. August Ohio State move-in season compresses carrier schedules near campus neighborhoods.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Franklin County on I-70 and I-71 routes. Summer aligns with Intel corridor corporate transfers and family moves before the school year (May–September) — book 8–12 weeks ahead during peak windows. August Ohio State move-in season compresses carrier schedules near campus neighborhoods.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -214,7 +214,7 @@ export const columbusOhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Columbus?',
       answer:
-        'From California, Texas, Florida, and Northeast origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Texas, Florida, and Northeast origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Columbus compare to Cincinnati for moving costs?',

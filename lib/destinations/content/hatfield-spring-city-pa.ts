@@ -7,13 +7,13 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     title:
       'Moving to Hatfield & Spring City, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hatfield or Spring City in the Philadelphia orbit? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Philly-orbit suburban growth in Montgomery and Chester counties. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hatfield or Spring City in the Philadelphia orbit? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Philly-orbit suburban growth in Montgomery and Chester counties. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hatfield pa',
       'moving to spring city pa',
       'hatfield spring city movers',
       'cost to move to montgomery county pa',
-      'best moving companies hatfield pa',
+      'moving companies hatfield pa',
       'relocating to spring city pennsylvania',
       'philadelphia orbit suburbs movers 2026',
       'affordable montgomery county pa relocation',
@@ -82,15 +82,15 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Montgomery and Chester counties as Philadelphia spillover closings, New Jersey affordability relocations, and family moves before the school year compress Route 309 and Northeast Extension schedules. Philadelphia and New Jersey origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Hatfield Township new-build subdivisions, Spring City borough shuttle requirements, and Perkiomen Valley hillside properties can add staging and long-carry fees at destination. Ranges reflect Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19440 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Montgomery and Chester counties as Philadelphia spillover closings, New Jersey affordability relocations, and family moves before the school year compress Route 309 and Northeast Extension schedules. Philadelphia and New Jersey origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Hatfield Township new-build subdivisions, Spring City borough shuttle requirements, and Perkiomen Valley hillside properties can add staging and long-carry fees at destination. Ranges reflect Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19440 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Philadelphia spillover home closings, New Jersey affordability relocations, and family moves before the North Penn and Perkiomen Valley school year. Route 309 lease turnover at month-end also compresses short-haul schedules from Center City. Spring and fall typically offer the most flexible carrier windows on the Northeast Extension corridor.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Pennsylvania, New Jersey, New York, Maryland, and Delaware consistently rank among the largest origin states for Hatfield and Spring City relocations, driven by affordable Philadelphia-orbit suburban growth, Lansdale and Collegeville corridor employment, school access, and buyers priced out of Main Line and closer Montgomery County premiums.',
+      title: 'Prominent Inbound States',
+      body: 'Pennsylvania, New Jersey, New York, Maryland, and Delaware are consistently among the largest origin states for Hatfield and Spring City relocations, driven by affordable Philadelphia-orbit suburban growth, Lansdale and Collegeville corridor employment, school access, and buyers priced out of Main Line and closer Montgomery County premiums.',
     },
     {
       title: 'Local vs. Interstate',
@@ -121,7 +121,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
       paragraphs: [
         'Montgomery County (Hatfield Township, Lansdale corridor, Upper Providence) and Chester County (Spring City, Perkiomen Valley townships) together form the primary jurisdiction footprint for this Philadelphia-orbit corridor. Our Montgomery County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hatfield Township new-subdivision protocols, Spring City borough shuttle staging, and Route 309 corridor deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Philadelphia, New Jersey, New York, Maryland, and Pennsylvania into the Route 309 and Northeast Extension corridors. Pair a reputable interstate linehaul carrier with a Montgomery or Chester County local crew for final-mile shuttle service when your subdivision, borough property, or hillside home requires it. Households still weighing Pennsylvania corridors should cross-link to our Phoenixville guide for Chester County brewery-town comparison, our Montgomery Main Line guide, our Bucks & Delaware guide, our Lancaster guide, our Philadelphia guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 19440.',
-        'Lansdale and Collegeville corridor employment, Hatfield Township new-construction volume, and Spring City\'s Schuylkill River revitalization shape neighborhood demand across the corridor. Families frequently target Hatfield Township and North Penn school corridor subdivisions for affordability and newer inventory. Young professionals cluster in townhome communities with Route 309 Center City access. Spring City buyers prioritize borough walkability and river trail recreation. Perkiomen Valley households value trail networks and township quiet. Wherever you land in the Hatfield–Spring City corridor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Lansdale and Collegeville corridor employment, Hatfield Township new-construction volume, and Spring City\'s Schuylkill River revitalization shape neighborhood demand across the corridor. Families frequently target Hatfield Township and North Penn school corridor subdivisions for affordability and newer inventory. Young professionals cluster in townhome communities with Route 309 Center City access. Spring City buyers prioritize borough walkability and river trail recreation. Perkiomen Valley households value trail networks and township quiet. Wherever you land in the Hatfield–Spring City corridor, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -208,7 +208,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -249,9 +249,9 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Hatfield Township shuttle trucks, Spring City borough street accessorials, and Perkiomen Valley hillside long carries.',
     },
     {
-      question: 'What is the best time of year to move to Hatfield or Spring City?',
+      question: 'When should I plan a move to Hatfield or Spring City?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Montgomery and Chester counties on Route 309 and Northeast Extension routes. Summer aligns with Philadelphia spillover closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Philadelphia and New Jersey origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Montgomery and Chester counties on Route 309 and Northeast Extension routes. Summer aligns with Philadelphia spillover closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Philadelphia and New Jersey origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -261,7 +261,7 @@ export const hatfieldSpringCityPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hatfield?',
       answer:
-        'From Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or borough accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Philadelphia, New Jersey, New York, Maryland, Pennsylvania, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, subdivision or borough accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hatfield compare to King of Prussia for moving costs?',

@@ -7,13 +7,13 @@ export const provoOremUtContent: CityHubContent = {
     title:
       'Moving to Provo & Orem, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Provo and Orem in Utah County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. BYU, UVU, Mount Timpanogos, university district, downtown Provo, Silicon Slopes spillover. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Provo and Orem in Utah County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. BYU, UVU, Mount Timpanogos, university district, downtown Provo, Silicon Slopes spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to provo orem ut',
       'provo utah movers',
       'orem utah moving companies',
       'cost to move to provo utah',
-      'best moving companies provo orem',
+      'moving companies provo orem',
       'relocating to utah county ut',
       'provo orem interstate moving cost 2026',
       'byu uvu relocation movers',
@@ -83,15 +83,15 @@ export const provoOremUtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Utah County as school-year closing clusters, BYU-UVU semester move-in windows, Vineyard builder delivery peaks, and California-Arizona spillover family relocations compress I-15 and Provo-Orem corridor schedules. Provo-Orem commands Utah County metro-tier pricing — linehaul and destination accessorials often exceed Ogden and St. George from the same origin while remaining below Park City luxury tiers. East Bench foothill shuttle truck staging, university-district narrow-block long carries, and master-planned HOA move-day reservations can add $400–$3,200 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 84601 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Utah County as school-year closing clusters, BYU-UVU semester move-in windows, Vineyard builder delivery peaks, and California-Arizona spillover family relocations compress I-15 and Provo-Orem corridor schedules. Provo-Orem commands Utah County metro-tier pricing — linehaul and destination accessorials often exceed Ogden and St. George from the same origin while remaining below Park City luxury tiers. East Bench foothill shuttle truck staging, university-district narrow-block long carries, and master-planned HOA move-day reservations can add $400–$3,200 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 84601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Utah County school-district closing clusters, BYU-UVU semester move-in windows (August and January), and Vineyard builder delivery peaks. August school-year peaks compress carrier availability on University Avenue and I-15 corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for East Bench closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Provo-Orem relocations, driven by BYU-UVU academic pipelines, Silicon Slopes employment spillover, Mount Timpanogos outdoor lifestyle appeal, and households trading coastal and Sun Belt premiums for Utah County\'s brainy valley inventory.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Provo-Orem relocations, driven by BYU-UVU academic pipelines, Silicon Slopes employment spillover, Mount Timpanogos outdoor lifestyle appeal, and households trading coastal and Sun Belt premiums for Utah County\'s brainy valley inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -122,7 +122,7 @@ export const provoOremUtContent: CityHubContent = {
       paragraphs: [
         'Utah County is the primary jurisdiction for Provo (ZIP 84601), Orem, Lehi, American Fork, Vineyard, and surrounding Silicon Slopes suburban communities. Our Utah County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with East Bench foothill shuttle deliveries, university-district narrow-street protocols, and Vineyard builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Provo-Orem Utah County corridor. Pair a reputable interstate linehaul carrier with a Utah County local crew for final-mile shuttle service when your East Bench foothill home, university-district walk-up, or Vineyard HOA-gated property requires it. Households still weighing Utah destinations should cross-link to our Lehi guide for Silicon Slopes Thanksgiving Point comparison, our American Fork guide for canyon-adjacent walkable hybrid inventory, our Salt Lake City guide for urban basecamp alternatives, our Draper guide for SunCrest foothill luxury, our Ogden guide for northern Weber County value, our Park City guide for alpine resort prestige, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84601.',
-        'Silicon Slopes employment density, BYU-UVU institutional demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Provo and Orem. Technology professionals often target Vineyard and Riverwoods for newer-build inventory and deliberate Lehi commute alignment. Academic households prioritizing campus walkability gravitate toward the university district and downtown Provo corridors. California, Texas, Colorado, New York, and Florida remote workers frequently choose East Bench and Orem Center Street corridor ranches for foothill trailhead access at lower carrying costs than coastal metros — though still at Utah County metro premiums versus Ogden alternatives. Wherever you land in Provo-Orem, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Silicon Slopes employment density, BYU-UVU institutional demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Provo and Orem. Technology professionals often target Vineyard and Riverwoods for newer-build inventory and deliberate Lehi commute alignment. Academic households prioritizing campus walkability gravitate toward the university district and downtown Provo corridors. California, Texas, Colorado, New York, and Florida remote workers frequently choose East Bench and Orem Center Street corridor ranches for foothill trailhead access at lower carrying costs than coastal metros — though still at Utah County metro premiums versus Ogden alternatives. Wherever you land in Provo-Orem, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -184,7 +184,7 @@ export const provoOremUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -215,9 +215,9 @@ export const provoOremUtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, ski equipment, and outdoor recreation gear. Adjust expectations upward for East Bench foothill shuttle truck staging, university-district narrow-block long carries, and master-planned HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Provo and Orem?',
+      question: 'When should I plan a move to Provo and Orem?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Utah County on I-15 routes. Summer aligns with school-year closing clusters and Vineyard builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August BYU-UVU semester peaks compress carrier schedules from California and Arizona origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Utah County on I-15 routes. Summer aligns with school-year closing clusters and Vineyard builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August BYU-UVU semester peaks compress carrier schedules from California and Arizona origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -227,7 +227,7 @@ export const provoOremUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Provo and Orem?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Bench or university-district accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Bench or university-district accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Provo-Orem compare to Lehi for moving costs?',

@@ -7,12 +7,12 @@ export const hastingsNeContent: CityHubContent = {
     title:
       'Moving to Hastings, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hastings in Adams County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. College-town value, birthplace of Kool-Aid, Hastings College, Brickyard district. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hastings in Adams County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. College-town value, birthplace of Kool-Aid, Hastings College, Brickyard district. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hastings ne',
       'hastings nebraska movers',
       'cost to move to hastings nebraska',
-      'best moving companies hastings ne',
+      'moving companies hastings ne',
       'relocating to adams county ne',
       'hastings ne interstate moving cost 2026',
       'hastings college relocation movers',
@@ -81,15 +81,15 @@ export const hastingsNeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Adams County as I-80 corridor closing clusters, Hastings College semester peaks, and summer family relocations compress Hastings delivery schedules. Iowa and Kansas origins benefit from moderate Great Plains distances — many Hastings inbound moves are regional rather than fully cross-country. Brickyard district shuttle truck staging, downtown heritage-block long carries, and Hastings College corridor cul-de-sac accessorials can add $300–$2,400 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 68901 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Adams County as I-80 corridor closing clusters, Hastings College semester peaks, and summer family relocations compress Hastings delivery schedules. Iowa and Kansas origins benefit from moderate Great Plains distances — many Hastings inbound moves are regional rather than fully cross-country. Brickyard district shuttle truck staging, downtown heritage-block long carries, and Hastings College corridor cul-de-sac accessorials can add $300–$2,400 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 68901 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Adams County school-district closing clusters, Hastings College faculty hiring windows, August semester move-in peaks, and I-80 corridor family relocations. Kool-Aid festival weekends and summer heritage tourism compress downtown delivery windows. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Brickyard district closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Hastings relocations, driven by college-town value, Hastings College employment, Kool-Aid heritage appeal, Brickyard district walkability, and households trading Omaha and Lincoln metro premiums for Adams County affordability.',
+      title: 'Prominent Inbound States',
+      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Hastings relocations, driven by college-town value, Hastings College employment, Kool-Aid heritage appeal, Brickyard district walkability, and households trading Omaha and Lincoln metro premiums for Adams County affordability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const hastingsNeContent: CityHubContent = {
       paragraphs: [
         'Adams County is the primary jurisdiction for Hastings (ZIP 68901), the Brickyard district, Hastings College corridors, downtown heritage blocks, and surrounding I-80 hub communities. Our Adams County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Brickyard district shuttle deliveries, Hastings College corridor cul-de-sac protocols, and downtown heritage-block narrow-street accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, South Dakota, Colorado, and Texas into the Hastings Adams corridor. Pair a reputable interstate linehaul carrier with an Adams County local crew for final-mile shuttle service when your Brickyard district townhome, Hastings College corridor cul-de-sac, or downtown heritage bungalow requires it. Households still weighing Nebraska destinations should cross-link to our Kearney guide for UNK hub-king comparison, our Columbus guide for industrial agribusiness corridor inventory, our Fremont guide for Fremont Lakes recreation escape, our Omaha guide for economic powerhouse metro scale, our Lincoln guide for brainy capital living, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68901.',
-        'Hastings College enrollment pipelines, Kool-Aid heritage tourism, and Iowa commuter demand shape neighborhood preferences across Hastings. Faculty and young professionals often target the Brickyard district and Hastings College corridors for walkable density and campus proximity. Iowa and Kansas spillover buyers frequently choose south-side colonials for space at lower per-square-foot costs than Omaha metro alternatives. Families prioritizing schools gravitate toward Hastings College corridor inventory with established Adams County catchments. California, Texas, Colorado, New York, and Florida remote workers increasingly choose downtown heritage bungalows and west-side subdivisions when employer flexibility allows college-town lifestyle without sacrificing I-80 corridor connectivity. Wherever you land in Hastings, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Hastings College enrollment pipelines, Kool-Aid heritage tourism, and Iowa commuter demand shape neighborhood preferences across Hastings. Faculty and young professionals often target the Brickyard district and Hastings College corridors for walkable density and campus proximity. Iowa and Kansas spillover buyers frequently choose south-side colonials for space at lower per-square-foot costs than Omaha metro alternatives. Families prioritizing schools gravitate toward Hastings College corridor inventory with established Adams County catchments. California, Texas, Colorado, New York, and Florida remote workers increasingly choose downtown heritage bungalows and west-side subdivisions when employer flexibility allows college-town lifestyle without sacrificing I-80 corridor connectivity. Wherever you land in Hastings, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const hastingsNeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const hastingsNeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Brickyard district shuttle truck staging, Hastings College corridor cul-de-sac long carries, and downtown heritage-block accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Hastings?',
+      question: 'When should I plan a move to Hastings?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Adams County on I-80 and US-6 routes. Summer aligns with Hastings College semester move-in windows and school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter Platte River valley weather can delay linehaul from Iowa and Kansas origins — confirm contingency language for November through March deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Adams County on I-80 and US-6 routes. Summer aligns with Hastings College semester move-in windows and school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter Platte River valley weather can delay linehaul from Iowa and Kansas origins — confirm contingency language for November through March deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const hastingsNeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hastings?',
       answer:
-        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Brickyard district or Hastings College corridor accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Brickyard district or Hastings College corridor accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hastings compare to Kearney for moving costs?',

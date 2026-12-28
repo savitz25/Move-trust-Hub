@@ -7,12 +7,12 @@ export const wichitaKsContent: CityHubContent = {
     title:
       'Moving to Wichita, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wichita in Sedgwick County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Aerospace hub, Old Town vibrancy, Air Capital of the World. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wichita in Sedgwick County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Aerospace hub, Old Town vibrancy, Air Capital of the World. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wichita ks',
       'wichita ks movers',
       'cost to move to wichita kansas',
-      'best moving companies wichita ks',
+      'moving companies wichita ks',
       'relocating to sedgwick county ks',
       'wichita ks interstate moving cost 2026',
       'air capital wichita relocation movers',
@@ -81,15 +81,15 @@ export const wichitaKsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Sedgwick County as Wichita builder closing clusters, aerospace hiring transfer windows, and summer family relocations compress I-35 and K-96 schedules. Texas and Missouri origins benefit from regional corridor distances — many Wichita inbound moves are Great Plains regional rather than coastal cross-country. Old Town elevator reservations, Riverside long carries, and College Hill Wichita shuttle staging can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 67202 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Sedgwick County as Wichita builder closing clusters, aerospace hiring transfer windows, and summer family relocations compress I-35 and K-96 schedules. Texas and Missouri origins benefit from regional corridor distances — many Wichita inbound moves are Great Plains regional rather than coastal cross-country. Old Town elevator reservations, Riverside long carries, and College Hill Wichita shuttle staging can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 67202 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Wichita builder closing clusters, aerospace corporate transfer season, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-35 and K-96 corridors. Book 6–10 weeks ahead for Old Town loft closings and summer aviation hiring transfers during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Missouri, Illinois, California, and Florida consistently rank among the largest origin states for Wichita relocations, driven by aerospace and manufacturing employment, Old Town urban revitalization appeal, deliberate Sun Belt downsizing, and households trading Dallas and Houston premiums for Sedgwick County affordability with Air Capital career access.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Missouri, Illinois, California, and Florida are consistently among the largest origin states for Wichita relocations, driven by aerospace and manufacturing employment, Old Town urban revitalization appeal, deliberate Sun Belt downsizing, and households trading Dallas and Houston premiums for Sedgwick County affordability with Air Capital career access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const wichitaKsContent: CityHubContent = {
       paragraphs: [
         'Sedgwick County is the primary jurisdiction for Wichita (ZIP 67202), Derby, Haysville, and surrounding south-central Kansas communities. Our Sedgwick County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town loft elevator protocols, Riverside historic-lane accessorials, and College Hill Wichita shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Great Plains and Sun Belt lanes from Missouri, Illinois, Texas, California, New York, and Florida into Sedgwick County. Pair a reputable interstate linehaul carrier with a Sedgwick County local crew for final-mile shuttle service when your Old Town loft, Riverside bungalow, or College Hill Wichita cul-de-sac requires it. Households still weighing Kansas destinations should cross-link to our Andover guide for Butler County school alternatives, our Topeka guide for capital-region stability, our Lawrence guide for KU cultural capital comparison, our Manhattan guide for KSU campus-town living, our Overland Park guide for Johnson County corporate corridors, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 67202.',
-        'Aerospace hiring cycles, Texas spillover volume, and Old Town urban demand shape neighborhood preferences across Wichita. Aviation professionals often target Riverside and College Hill Wichita for established neighborhood character with short plant commutes. Young professionals frequently choose Old Town and Delano for walkable restaurant density. Texas downsizers gravitate toward Delano townhomes and western Sedgwick County new-build inventory. Wherever you land in Wichita, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Aerospace hiring cycles, Texas spillover volume, and Old Town urban demand shape neighborhood preferences across Wichita. Aviation professionals often target Riverside and College Hill Wichita for established neighborhood character with short plant commutes. Young professionals frequently choose Old Town and Delano for walkable restaurant density. Texas downsizers gravitate toward Delano townhomes and western Sedgwick County new-build inventory. Wherever you land in Wichita, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const wichitaKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const wichitaKsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, workshop tools, and patio furniture. Adjust expectations upward for Old Town elevator accessorials, Riverside long carries, and College Hill Wichita shuttle staging.',
     },
     {
-      question: 'What is the best time of year to move to Wichita?',
+      question: 'When should I plan a move to Wichita?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Sedgwick County on I-35 and K-96 routes. Summer aligns with builder closing season and aerospace corporate transfer windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end aviation hiring clusters from Texas and California origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Sedgwick County on I-35 and K-96 routes. Summer aligns with builder closing season and aerospace corporate transfer windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end aviation hiring clusters from Texas and California origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const wichitaKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Wichita?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Old Town or Riverside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Old Town or Riverside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Wichita compare to Andover for moving costs?',

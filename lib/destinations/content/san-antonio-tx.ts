@@ -7,12 +7,12 @@ export const sanAntonioTxContent: CityHubContent = {
     title:
       'Moving to San Antonio, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to San Antonio? Compare FMCSA-verified movers serving Bexar County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to San Antonio? Compare FMCSA-licensed movers serving Bexar County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to san antonio tx',
       'san antonio movers',
       'cost to move to san antonio',
-      'best moving companies san antonio',
+      'moving companies san antonio',
       'relocating to bexar county',
       'san antonio interstate moving cost 2026',
       'military pcs movers san antonio',
@@ -25,7 +25,7 @@ export const sanAntonioTxContent: CityHubContent = {
       '2026 interstate moving costs to San Antonio TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'San Antonio — home of the Alamo, the River Walk, and Joint Base San Antonio — combines military PCS volume, family-friendly affordability, and historic charm south of the Austin–DFW price curve with no state income tax in 2026. California, Illinois, Florida, and Colorado consistently rank among the largest origin states for military families, retirees, and households seeking Texas lifestyle at lower housing costs than coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Bexar County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'San Antonio — home of the Alamo, the River Walk, and Joint Base San Antonio — combines military PCS volume, family-friendly affordability, and historic charm south of the Austin–DFW price curve with no state income tax in 2026. California, Illinois, Florida, and Colorado are consistently among the largest origin states for military families, retirees, and households seeking Texas lifestyle at lower housing costs than coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Bexar County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are reporting for a Joint Base San Antonio PCS assignment, relocating from Los Angeles or Chicago for lower taxes and family-friendly neighborhoods, or moving a multigenerational household from Florida into a Stone Oak or Alamo Heights suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. San Antonio moves involve South Texas logistics that generic state guides overlook: I-35 and I-10 corridor congestion, military PCS season peaks May through August, historic-district access constraints near the River Walk and King William, and summer family relocation volume — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const sanAntonioTxContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Military PCS season (May–August) and summer family moves tighten carrier availability into Bexar County — book 6–10 weeks ahead during peak windows. River Walk and King William historic-district shuttle trucks, base housing access coordination, and Stone Oak HOA move-in fees can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from California, Illinois, Florida, and Colorado origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Military PCS season (May–August) and summer family moves tighten carrier availability into Bexar County — book 6–10 weeks ahead during peak windows. River Walk and King William historic-district shuttle trucks, base housing access coordination, and Stone Oak HOA move-in fees can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from California, Illinois, Florida, and Colorado origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with military PCS season and family moves before the school year. Spring and fall offer the most flexible carrier windows on South Texas routes. Coordinate delivery dates with base housing office timelines and lease start terms when reporting to Joint Base San Antonio.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Illinois, Florida, and Colorado consistently rank among the largest origin states for San Antonio relocations, driven by military PCS assignments, family-friendly affordability, River Walk lifestyle appeal, and retirees and young families seeking Texas value south of Austin and DFW pricing.',
+      title: 'Prominent Inbound States',
+      body: 'California, Illinois, Florida, and Colorado are consistently among the largest origin states for San Antonio relocations, driven by military PCS assignments, family-friendly affordability, River Walk lifestyle appeal, and retirees and young families seeking Texas value south of Austin and DFW pricing.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const sanAntonioTxContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to San Antonio in 2026',
       paragraphs: [
-        'Bexar County anchors one of Texas\'s most family-friendly metros — a city that sustains Joint Base San Antonio\'s military employment, a growing healthcare and bioscience sector, and historic tourism anchored by the Alamo and River Walk while offering housing costs well below Austin and Dallas–Fort Worth. Downtown San Antonio and the River Walk draw visitors and residents into walkable urban cores; Alamo Heights and Terrell Hills serve established families with strong schools; Stone Oak, Schertz, and Cibolo offer suburban inventory for households prioritizing affordability and space. For California and Illinois transplants, the combination of no state income tax, military-community infrastructure, and lower housing costs makes San Antonio a top affordable Texas inbound destination in 2026 migration data.',
+        'Bexar County anchors one of Texas\'s most family-friendly metros — a city that sustains Joint Base San Antonio\'s military employment, a growing healthcare and bioscience sector, and historic tourism anchored by the Alamo and River Walk while offering housing costs well below Austin and Dallas–Fort Worth. Downtown San Antonio and the River Walk draw visitors and residents into walkable urban cores; Alamo Heights and Terrell Hills serve established families with strong schools; Stone Oak, Schertz, and Cibolo offer suburban inventory for households prioritizing affordability and space. For California and Illinois transplants, the combination of no state income tax, military-community infrastructure, and lower housing costs makes San Antonio a prominent affordable Texas inbound destination in 2026 migration data.',
         'The inbound mix reflects that value proposition. Military families on PCS orders from California and Colorado discover San Antonio\'s base housing and suburban inventory at price points unavailable on the coasts. Florida and Illinois households move west seeking dry heat, family-friendly neighborhoods, and River Walk culture without Austin\'s tech-premium pricing. Compared to Houston\'s energy cyclicality or Austin\'s Silicon Hills premium, San Antonio skews toward military, healthcare, tourism, and the most affordability-focused inbound demographic in major Texas metros.',
         'If you are comparing San Antonio against Austin or Dallas, factor in lower destination pricing, military PCS scheduling constraints, and whether your carrier maintains direct South Texas linehaul from your origin state. San Antonio\'s neighborhoods vary dramatically between a River Walk condo, a King William historic home, and a Stone Oak suburban estate — document your exact address type when requesting quotes.',
       ],
@@ -125,7 +125,7 @@ export const sanAntonioTxContent: CityHubContent = {
       paragraphs: [
         'The River Walk, King William, and downtown San Antonio form the city\'s historic inbound corridor — walkable dining, cultural attractions, and a demographic that skews toward retirees, hospitality professionals, and military families seeking urban amenities. Moving here means planning around narrow historic streets, limited trailer turnaround, and parking restrictions during Fiesta and major festival weekends.',
         'Alamo Heights, Terrell Hills, and Monte Vista serve established families with strong schools, tree-lined streets, and premium housing inventory. These neighborhoods offer generally straightforward suburban trailer access with occasional long carries on sloped lots. Stone Oak and the north-side corridor concentrate newer suburban inventory popular with California and Illinois transferees seeking family-friendly communities.',
-        'Schertz, Cibolo, and New Braunfels offer affordable suburban and Hill Country spillover popular with military families and first-time buyers relocating from Florida and Colorado. Whichever San Antonio neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Texas statewide hub to compare San Antonio with Austin, Houston, and Dallas–Fort Worth before finalizing your destination.',
+        'Schertz, Cibolo, and New Braunfels offer affordable suburban and Hill Country spillover popular with military families and first-time buyers relocating from Florida and Colorado. Whichever San Antonio neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Texas statewide hub to compare San Antonio with Austin, Houston, and Dallas–Fort Worth before finalizing your destination.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const sanAntonioTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const sanAntonioTxContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, and military household goods. Adjust expectations upward for River Walk historic-district shuttle trucks, base housing access coordination, and Stone Oak HOA move-in fees.',
     },
     {
-      question: 'What is the best time of year to move to San Antonio?',
+      question: 'When should I plan a move to San Antonio?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Bexar County. Summer (May–August) aligns with military PCS season and family moves before the school year — book 6–10 weeks ahead during peak PCS and suburban growth windows. Avoid scheduling River Walk deliveries during Fiesta week without confirming street closures.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Bexar County. Summer (May–August) aligns with military PCS season and family moves before the school year — book 6–10 weeks ahead during peak PCS and suburban growth windows. Avoid scheduling River Walk deliveries during Fiesta week without confirming street closures.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

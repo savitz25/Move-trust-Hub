@@ -31,7 +31,7 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
           '@type': 'WebPage',
           name: 'Research Florida Movers',
           description:
-            'Independent research of Florida mover registrations, directory headquarters, and public authority identifiers. Not a marketplace, ranking, or recommendation list.',
+            'Independent research of Florida mover registrations, directory headquarters, and public authority identifiers. Not a marketplace or recommendation list. You decide.',
           url: `${SITE_URL}/florida`,
         }}
       />
@@ -49,7 +49,7 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
         <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted-foreground sm:text-base">
           MoveTrustHub organizes federal authority identifiers, Florida FDACS registrations, and
           directory headquarters so you can research a mover before you hire. This is a research
-          system — not a paid lead marketplace, ranking, or recommendation list.
+          system — not a paid lead marketplace or recommendation list. You decide.
         </p>
         <nav aria-label="Florida mover tasks" className="mt-6">
           <ul className="flex flex-wrap gap-2">

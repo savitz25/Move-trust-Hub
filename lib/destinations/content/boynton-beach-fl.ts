@@ -7,12 +7,12 @@ export const boyntonBeachFlContent: CityHubContent = {
     title:
       'Moving to Boynton Beach, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boynton Beach? Compare FMCSA-verified movers serving Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Boynton Beach? Compare FMCSA-licensed movers serving Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to boynton beach fl',
       'boynton beach movers',
       'cost to move to boynton beach',
-      'best moving companies boynton beach',
+      'moving companies boynton beach',
       'palm beach county movers',
       'boynton beach interstate moving cost 2026',
       'relocating to south florida',
@@ -79,15 +79,15 @@ export const boyntonBeachFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates. Oceanfront condo and 55+ community accessorials can add $300–$1,200 at destination. Ranges reflect Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates. Oceanfront condo and 55+ community accessorials can add $300–$1,200 at destination. Ranges reflect Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April sees the highest inbound volume to Boynton Beach and Palm Beach County 55+ communities. Book 6–10 weeks ahead for winter closings. Summer offers more carrier availability but overlaps with hurricane season.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Massachusetts, and Michigan consistently rank among the largest origin states for Boynton Beach relocations, driven by retirees, remote workers, and families seeking value-oriented Palm Beach County living.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Massachusetts, and Michigan are consistently among the largest origin states for Boynton Beach relocations, driven by retirees, remote workers, and families seeking value-oriented Palm Beach County living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -143,7 +143,7 @@ export const boyntonBeachFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -189,7 +189,7 @@ export const boyntonBeachFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage, lanai, and downsizing contents. Adjust expectations upward for condo elevator fees, 55+ community shuttle service, and snowbird-season surcharges.',
     },
     {
-      question: 'What is the best time of year to move to Boynton Beach?',
+      question: 'When should I plan a move to Boynton Beach?',
       answer:
         'May through September offers lower snowbird demand and more flexible delivery windows, though hurricane season runs June through November. October through April is peak season with tighter schedules. Book 6–10 weeks ahead for winter closings in active-adult communities.',
     },

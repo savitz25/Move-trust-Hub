@@ -7,12 +7,12 @@ export const eagleIdContent: CityHubContent = {
     title:
       'Moving to Eagle, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Eagle or the Boise metro foothills? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Eagle or the Boise metro foothills? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to eagle id',
       'eagle idaho movers',
       'cost to move to eagle',
-      'best moving companies eagle id',
+      'moving companies eagle id',
       'relocating to treasure valley',
       'eagle idaho luxury homes moving',
       'eagle interstate moving cost 2026',
@@ -26,7 +26,7 @@ export const eagleIdContent: CityHubContent = {
   heroSubheadline:
     'Eagle is the Treasure Valley\'s premier upscale suburb — attracting California, Washington, Oregon, and Colorado households with high-end properties, excellent safety, peaceful foothills living, and quick access to Boise. Compare FMCSA-licensed interstate movers serving Ada and Gem counties, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Eagle consistently ranks among the most desirable — and logistics-sensitive — inbound destinations in the Boise metro for 2026. Custom builds, gated estates, equestrian properties, and foothills homes introduce access challenges that generic moving quotes often miss. Whether you are relocating from coastal California, the Pacific Northwest, or the Front Range, start with a detailed inventory, FMCSA.gov verification, and side-by-side quotes on equal cubic footage.',
+    'Eagle consistently is among the most desirable — and logistics-sensitive — inbound destinations in the Boise metro for 2026. Custom builds, gated estates, equestrian properties, and foothills homes introduce access challenges that generic moving quotes often miss. Whether you are relocating from coastal California, the Pacific Northwest, or the Front Range, start with a detailed inventory, FMCSA.gov verification, and side-by-side quotes on equal cubic footage.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Our role is to surface transparent reputation data so you can choose a carrier equipped for premium deliveries — not just the lowest phone estimate.',
     'This guide covers movers serving Eagle, adjacent Boise foothills communities, and Gem County rural parcels east of the metro. Interstate shipments into Eagle frequently require shuttle trucks, long carries, white-glove handling for high-value furnishings, and HOA or gate coordination. For broader Treasure Valley context, visit /moving-to/idaho and compare Boise and Meridian guides for urban and family-suburban alternatives.',
   ],
@@ -79,15 +79,15 @@ export const eagleIdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Eagle deliveries often include accessorials — shuttle trucks, long carries, and specialty handling — that sit above base linehaul rates. Peak season (May–September) adds 15–25% on western corridors. Ranges reflect California, Washington, Oregon, and Colorado origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Eagle deliveries often include accessorials — shuttle trucks, long carries, and specialty handling — that sit above base linehaul rates. Peak season (May–September) adds 15–25% on western corridors. Ranges reflect California, Washington, Oregon, and Colorado origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'Summer closings on custom and semi-custom Eagle homes tighten Ada County schedules May–September. Book 10–12 weeks ahead for high-value deliveries requiring shuttle coordination or multi-day unload windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Washington, Oregon, and Colorado consistently rank among the largest origin states for Eagle relocations, driven by executives, remote professionals, and retirees seeking premium Treasure Valley properties.',
+      title: 'Prominent Inbound States',
+      body: 'California, Washington, Oregon, and Colorado are consistently among the largest origin states for Eagle relocations, driven by executives, remote professionals, and retirees seeking premium Treasure Valley properties.',
     },
     {
       title: 'Local vs. Interstate',
@@ -142,7 +142,7 @@ export const eagleIdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -193,7 +193,7 @@ export const eagleIdContent: CityHubContent = {
         'Three factors typically apply: larger average home inventories, premium packing and valuation expectations, and accessorials like shuttle trucks or long carries on foothills and gated properties. The linehaul portion may be similar; the last-mile logistics often are not.',
     },
     {
-      question: 'What is the best time of year to move to Eagle?',
+      question: 'When should I plan a move to Eagle?',
       answer:
         'September–November and March–May offer softer peak-season pricing. May–September aligns with custom-home closings and tight Ada County crew schedules. Winter moves can work well from Pacific Northwest origins but build weather flexibility for mountain-pass routes from eastern origins.',
     },

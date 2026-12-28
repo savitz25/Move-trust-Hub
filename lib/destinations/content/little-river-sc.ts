@@ -7,12 +7,12 @@ export const littleRiverScContent: CityHubContent = {
     title:
       'Moving to Little River, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Little River? Compare FMCSA-verified movers serving northern Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Little River? Compare FMCSA-licensed movers serving northern Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to little river sc',
       'little river movers',
       'cost to move to little river',
-      'best moving companies little river',
+      'moving companies little river',
       'relocating to calabash seafood area',
       'little river interstate moving cost 2026',
       'horry county movers',
@@ -79,15 +79,15 @@ export const littleRiverScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into northern Horry County. Waterfront and Intracoastal accessorials — long carries, shuttle service, and narrow dock roads — can add $300–$1,200 at destination. Ranges reflect 2026–2027 interstate pricing from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into northern Horry County. Waterfront and Intracoastal accessorials — long carries, shuttle service, and narrow dock roads — can add $300–$1,200 at destination. Ranges reflect 2026–2027 interstate pricing from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September is peak Grand Strand season for Little River and the NC-border corridor. Summer rental turnover and seafood-district tourism tighten delivery windows along Highway 17. Book 8–12 weeks ahead for June–August closings. October through April offers more carrier flexibility but occasional winter coastal storms can delay transit.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, and Ohio consistently rank among the largest origin states for Little River relocations, driven by retirees seeking Calabash seafood-country lifestyle, Intracoastal boating access, and lower effective housing costs than Northeast metros.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, and Ohio are consistently among the largest origin states for Little River relocations, driven by retirees seeking Calabash seafood-country lifestyle, Intracoastal boating access, and lower effective housing costs than Northeast metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -150,7 +150,7 @@ export const littleRiverScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -191,7 +191,7 @@ export const littleRiverScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, and boating equipment. Adjust expectations upward for Intracoastal shuttle trucks, gated-community long carries, and NC-border properties that require smaller delivery vehicles.',
     },
     {
-      question: 'What is the best time of year to move to Little River?',
+      question: 'When should I plan a move to Little River?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows along the northern Grand Strand, though winter coastal storms can occasionally delay transit. May through September is peak season with 15–25% higher pricing and tighter crew availability — especially near waterfront dining districts. Book 8–12 weeks ahead for summer closings and confirm hurricane contingency clauses in your bill of lading.',
     },
@@ -203,7 +203,7 @@ export const littleRiverScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Little River?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $12,200 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, Intracoastal accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $12,200 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, Intracoastal accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What logistics affect Little River waterfront moves?',

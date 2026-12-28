@@ -7,12 +7,12 @@ export const lubbockTxContent: CityHubContent = {
     title:
       'Moving to Lubbock, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lubbock? Compare FMCSA-verified movers serving Lubbock County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lubbock? Compare FMCSA-licensed movers serving Lubbock County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lubbock tx',
       'lubbock movers',
       'cost to move to lubbock',
-      'best moving companies lubbock',
+      'moving companies lubbock',
       'relocating to lubbock county',
       'lubbock interstate moving cost 2026',
       'texas tech relocation movers',
@@ -25,7 +25,7 @@ export const lubbockTxContent: CityHubContent = {
       '2026 interstate moving costs to Lubbock TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Lubbock — the Hub City of West Texas and home to Texas Tech University — combines prairie affordability, a growing healthcare sector, and a laid-back college-town lifestyle at price points well below Austin, DFW, and Houston. California, Oklahoma, New Mexico, and in-state Texas relocations consistently rank among the largest origin markets for faculty hires, medical professionals, and families seeking space without coastal housing premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Lubbock County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Lubbock — the Hub City of West Texas and home to Texas Tech University — combines prairie affordability, a growing healthcare sector, and a laid-back college-town lifestyle at price points well below Austin, DFW, and Houston. California, Oklahoma, New Mexico, and in-state Texas relocations are consistently among the largest origin markets for faculty hires, medical professionals, and families seeking space without coastal housing premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Lubbock County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a Texas Tech faculty or staff position, relocating from California or Oklahoma for West Texas affordability, or moving a young family into a South Lubbock or Wolfforth suburban home, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Lubbock moves involve West Texas logistics that generic state guides overlook: I-27 and US-84 corridor routing, wind and dust-storm loading delays, limited 53-foot trailer access on older Tech Terrace streets, and August university move-in season that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const lubbockTxContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Texas Tech fall move-in (August) and spring graduation turnover tighten carrier availability — book 6–8 weeks ahead during university peak windows. West Texas wind and dust-storm delays, long-driveway shuttle trucks on prairie properties, and Hockley County rural accessorials can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from California, Oklahoma, New Mexico, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Texas Tech fall move-in (August) and spring graduation turnover tighten carrier availability — book 6–8 weeks ahead during university peak windows. West Texas wind and dust-storm delays, long-driveway shuttle trucks on prairie properties, and Hockley County rural accessorials can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from California, Oklahoma, New Mexico, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'August aligns with Texas Tech student and faculty move-in, while May through July sees family relocations before the school year. Spring and fall offer the most flexible carrier windows on West Texas routes. Winter wind events can still delay loading — confirm weather contingency clauses when your employer sets a fixed start date.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Oklahoma, New Mexico, and in-state Texas consistently rank among the largest origin markets for Lubbock relocations, driven by Texas Tech employment, healthcare hiring, West Texas affordability relative to coastal and DFW metros, and families seeking prairie lifestyle space.',
+      title: 'Prominent Inbound States',
+      body: 'California, Oklahoma, New Mexico, and in-state Texas are consistently among the largest origin markets for Lubbock relocations, driven by Texas Tech employment, healthcare hiring, West Texas affordability relative to coastal and DFW metros, and families seeking prairie lifestyle space.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const lubbockTxContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Lubbock in 2026',
       paragraphs: [
-        'Lubbock County anchors West Texas\'s most stable inbound metro — a prairie city built around Texas Tech University, University Medical Center, Covenant Health, and a diversified economy that absorbed healthcare expansion and agricultural technology growth while preserving the affordability that defines its appeal. Downtown Lubbock and the Depot District draw young professionals into walkable urban cores; Tech Terrace and South Lubbock offer bungalow and ranch-style inventory at price points that undercut Austin and DFW equivalents; Wolfforth and Shallowater serve established families with newer suburban construction and straightforward trailer access. For California and Oklahoma transplants, the combination of no state income tax, lower housing costs than coastal metros, and a university-town quality of life makes Lubbock a top West Texas inbound destination in 2026 migration data.',
+        'Lubbock County anchors West Texas\'s most stable inbound metro — a prairie city built around Texas Tech University, University Medical Center, Covenant Health, and a diversified economy that absorbed healthcare expansion and agricultural technology growth while preserving the affordability that defines its appeal. Downtown Lubbock and the Depot District draw young professionals into walkable urban cores; Tech Terrace and South Lubbock offer bungalow and ranch-style inventory at price points that undercut Austin and DFW equivalents; Wolfforth and Shallowater serve established families with newer suburban construction and straightforward trailer access. For California and Oklahoma transplants, the combination of no state income tax, lower housing costs than coastal metros, and a university-town quality of life makes Lubbock a prominent West Texas inbound destination in 2026 migration data.',
         'The inbound mix reflects that value proposition. Faculty and staff hires from California and the Northeast discover they can afford a three-bedroom home in South Lubbock or Wolfforth for what a coastal condo costs. Oklahoma and New Mexico households move south on I-27 and US-84 seeking Texas tax advantages and stronger healthcare employment. Compared to Midland–Odessa\'s energy-cycle volatility or El Paso\'s border-metro character, Lubbock skews toward university, healthcare, and agricultural technology employment with more predictable year-round relocation volume.',
         'If you are comparing Lubbock against Midland–Odessa or El Paso, factor in lower housing-cycle volatility, fewer energy-boom carrier crunches, and whether your carrier maintains direct West Texas linehaul from your origin state. Lubbock\'s prairie geography means delivery logistics vary dramatically between a Tech Terrace bungalow, a South Lubbock new-build, and a Hockley County ranch property — document your exact address type when requesting quotes.',
       ],
@@ -125,7 +125,7 @@ export const lubbockTxContent: CityHubContent = {
       paragraphs: [
         'Tech Terrace and the Depot District form Lubbock\'s creative and university inbound corridor — tree-lined streets near Texas Tech, local dining, and a younger demographic that skews toward faculty, healthcare workers, and remote professionals. Moving here means planning around older street grids, limited trailer turnaround on bungalow blocks, and August student move-in traffic. Carriers experienced with central Lubbock shuttle logistics save delivery-day disputes.',
         'South Lubbock and Wolfforth concentrate newer suburban homes, family-oriented schools, and value-oriented inventory along the I-27 growth corridor. These deliveries typically offer straightforward suburban trailer access — though wind events and dust storms still affect loading schedules. Downtown and the Marsha Sharp corridor draw professionals into walkable urban amenities with straightforward elevator and parking logistics in newer mixed-use buildings.',
-        'Shallowater, Idalou, and Hockley County spillover offer ranch properties and prairie homes popular with families relocating from Oklahoma and California seeking acreage. Whichever Lubbock neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Texas statewide hub to compare Lubbock with Midland–Odessa, El Paso, Austin, and DFW before finalizing your destination.',
+        'Shallowater, Idalou, and Hockley County spillover offer ranch properties and prairie homes popular with families relocating from Oklahoma and California seeking acreage. Whichever Lubbock neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Texas statewide hub to compare Lubbock with Midland–Odessa, El Paso, Austin, and DFW before finalizing your destination.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const lubbockTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const lubbockTxContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, workshop equipment, and home-office setups. Adjust expectations upward for Tech Terrace shuttle trucks, Hockley County long-driveway accessorials, and August Texas Tech move-in scheduling premiums.',
     },
     {
-      question: 'What is the best time of year to move to Lubbock?',
+      question: 'When should I plan a move to Lubbock?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Lubbock County. August aligns with Texas Tech move-in and can tighten delivery windows — book 6–8 weeks ahead during university peak periods. Winter generally offers more flexible scheduling except around year-end relocations, though West Texas wind events can delay loading.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Lubbock County. August aligns with Texas Tech move-in and can tighten delivery windows — book 6–8 weeks ahead during university peak periods. Winter generally offers more flexible scheduling except around year-end relocations, though West Texas wind events can delay loading.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

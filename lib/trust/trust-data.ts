@@ -75,7 +75,7 @@ export const testimonials = homepageReviews.map((review) => ({
   toolsUsed: ['companies'] as const,
 }));
 
-/** Newest attributed reviews, then display name A–Z. Not a score and not a quality rank. */
+/** Newest attributed reviews, then display name A–Z. Source facts stay separate. */
 export const reviewHighlights = verifiedDirectoryCompanies
   .filter((c) => homepageReviews.some((r) => r.companySlug === c.slug))
   .sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id))

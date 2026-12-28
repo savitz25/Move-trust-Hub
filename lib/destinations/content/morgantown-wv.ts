@@ -7,12 +7,12 @@ export const morgantownWvContent: CityHubContent = {
     title:
       'Moving to Morgantown, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Morgantown and Monongalia County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. WVU college town energy, tech, healthcare, and research employment along the I-79 corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Morgantown and Monongalia County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. WVU college town energy, tech, healthcare, and research employment along the I-79 corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to morgantown wv',
       'morgantown wv movers',
       'cost to move to morgantown west virginia',
-      'best moving companies morgantown wv',
+      'moving companies morgantown wv',
       'relocating to monongalia county wv',
       'morgantown interstate moving cost 2026',
       'wvu morgantown relocation',
@@ -81,15 +81,15 @@ export const morgantownWvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–August) typically adds 10–20% to interstate linehaul rates into Monongalia County as WVU academic turnover, family relocations, and Cheat Lake summer closings compress I-79 schedules. Pittsburgh and Ohio origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Morgantown\'s hillside neighborhoods and Cheat Lake subdivisions can add shuttle staging and long-carry fees at destination. Ranges reflect Pennsylvania, Ohio, Maryland, Virginia, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 26505 deliveries.',
+    'Peak season (May–August) typically adds 10–20% to interstate linehaul rates into Monongalia County as WVU academic turnover, family relocations, and Cheat Lake summer closings compress I-79 schedules. Pittsburgh and Ohio origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Morgantown\'s hillside neighborhoods and Cheat Lake subdivisions can add shuttle staging and long-carry fees at destination. Ranges reflect Pennsylvania, Ohio, Maryland, Virginia, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 26505 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with WVU graduate and faculty turnover, family relocations before the academic year, and Cheat Lake summer home closings. Late July and early August see the highest campus-adjacent demand. Spring and fall offer more flexible carrier windows on I-79 routes. Book 6–10 weeks ahead for August academic-calendar deliveries.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Pennsylvania, Ohio, Maryland, Virginia, and California consistently rank among the largest origin states for Morgantown relocations, driven by Pittsburgh spillover affordability, WVU Medicine and research hiring, I-79 corridor tech employment, and remote workers seeking lower housing costs with mountain recreation access.',
+      title: 'Prominent Inbound States',
+      body: 'Pennsylvania, Ohio, Maryland, Virginia, and California are consistently among the largest origin states for Morgantown relocations, driven by Pittsburgh spillover affordability, WVU Medicine and research hiring, I-79 corridor tech employment, and remote workers seeking lower housing costs with mountain recreation access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const morgantownWvContent: CityHubContent = {
       paragraphs: [
         'Monongalia County is the primary jurisdiction for Morgantown (ZIP 26505), Star City, Westover, Granville, and the greater I-79 northern West Virginia corridor. Our Monongalia County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with WVU academic-calendar deliveries, Cheat Lake shuttle staging, and hillside campus-adjacent protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Pennsylvania, Ohio, Maryland, and Virginia into the I-79 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Monongalia County local crew for final-mile shuttle service when your subdivision, campus-adjacent property, or hillside home requires it. Households still weighing Appalachian corridors should cross-link to our Bridgeport guide for Harrison County aerospace suburbs, our Charleston guide for state-capital employment, our Hurricane & Teays Valley guide for I-64 family growth, our Winchester guide for Shenandoah Valley comparison, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 26505.',
-        'Morgantown\'s WVU Medicine campus, growing tech corridor along I-79, and federal research presence shape neighborhood demand across Monongalia County. Healthcare professionals often target established neighborhoods near the hospital campus. Faculty and graduate students cluster in campus-adjacent and Star City inventory. Remote workers frequently choose Cheat Lake and Granville subdivisions with fiber-ready infrastructure. Wherever you land in the county, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Morgantown\'s WVU Medicine campus, growing tech corridor along I-79, and federal research presence shape neighborhood demand across Monongalia County. Healthcare professionals often target established neighborhoods near the hospital campus. Faculty and graduate students cluster in campus-adjacent and Star City inventory. Remote workers frequently choose Cheat Lake and Granville subdivisions with fiber-ready infrastructure. Wherever you land in the county, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const morgantownWvContent: CityHubContent = {
     },
     {
       title: 'Moving to Bridgeport guide',
-      description: 'Harrison County aerospace suburbs and top-school family communities near Clarksburg.',
+      description: 'Harrison County aerospace suburbs and prominent-school family communities near Clarksburg.',
       href: '/moving-to/west-virginia/bridgeport-wv',
     },
     {
@@ -187,7 +187,7 @@ export const morgantownWvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const morgantownWvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Cheat Lake shuttle trucks, hillside campus-adjacent accessorials, and August academic-calendar delivery peaks.',
     },
     {
-      question: 'What is the best time of year to move to Morgantown?',
+      question: 'When should I plan a move to Morgantown?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Monongalia County on I-79 routes. Late July and early August align with WVU academic turnover and compress campus-adjacent carrier schedules — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Monongalia County on I-79 routes. Late July and early August align with WVU academic turnover and compress campus-adjacent carrier schedules — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -240,7 +240,7 @@ export const morgantownWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Morgantown?',
       answer:
-        'From Pennsylvania, Ohio, Maryland, Virginia, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or lakefront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Pennsylvania, Ohio, Maryland, Virginia, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or lakefront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Morgantown compare to Pittsburgh for moving costs?',

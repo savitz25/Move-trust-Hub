@@ -31,7 +31,7 @@ export const indianaClusterContent: IndianaClusterContent = {
     title:
       'Moving to Indiana (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Indiana inbound moving guides for Carmel, Fishers, Indianapolis, Noblesville, Greenwood, Columbus, Fort Wayne, Bloomington, Muncie, and Evansville. Exceptional affordability, Silicon Heartland tech growth, top-ranked suburbs, manufacturing & healthcare jobs. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Indiana inbound moving guides for Carmel, Fishers, Indianapolis, Noblesville, Greenwood, Columbus, Fort Wayne, Bloomington, Muncie, and Evansville. Exceptional affordability, Silicon Heartland tech growth, broadly recognized suburbs, manufacturing & healthcare jobs. FMCSA-licensed movers, free calculator. Independent directory.',
     keywords: [
       'moving to indiana',
       'indiana movers',
@@ -39,7 +39,7 @@ export const indianaClusterContent: IndianaClusterContent = {
       'fishers in moving',
       'indianapolis in movers',
       'silicon heartland indiana',
-      'best cities to move to in indiana 2026',
+      'cities to consider to move to in indiana 2026',
       'indiana interstate moving costs',
       'moving from illinois to indiana',
       'moving from ohio to indiana',
@@ -48,9 +48,9 @@ export const indianaClusterContent: IndianaClusterContent = {
     canonicalPath: '/moving-to/indiana',
   },
   heroSubheadline:
-    'Indiana ranks among the Midwest\'s most strategically attractive inbound relocation markets for 2026 — a Hoosier State where exceptional housing affordability, Silicon Heartland tech and manufacturing growth, healthcare employment stability, and nationally ranked suburban school districts coexist with distinct lifestyle corridors from Carmel\'s #1-in-America master-planned prestige and Fishers\' #2-ranked entrepreneurial energy to Indianapolis\'s thriving capital tech boom, Columbus\'s Cummins-powered architectural gem economy, Fort Wayne\'s riverfront redevelopment, Bloomington\'s Indiana University vibrancy, and Evansville\'s tri-state river-city value. Whether you prioritize Hamilton County elite schools, Indy southside commercial convenience, heartland corporate corridors, or college-town affordability, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'Indiana is among the Midwest\'s most strategically attractive inbound relocation markets for 2026 — a Hoosier State where exceptional housing affordability, Silicon Heartland tech and manufacturing growth, healthcare employment stability, and nationally recognized suburban school districts coexist with distinct lifestyle corridors from Carmel\'s statewide-in-America master-planned prestige and Fishers\' #2-recognized entrepreneurial energy to Indianapolis\'s thriving capital tech boom, Columbus\'s Cummins-powered architectural gem economy, Fort Wayne\'s riverfront redevelopment, Bloomington\'s Indiana University vibrancy, and Evansville\'s tri-state river-city value. Whether you prioritize Hamilton County elite schools, Indy southside commercial convenience, heartland corporate corridors, or college-town affordability, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and listed mover research tools.',
   introParagraphs: [
-    'Whether you are accepting a tech role along Indianapolis\'s Silicon Heartland corridor, settling Carmel\'s #1-ranked master-planned schools and arts district, joining Fishers\' Geist Reservoir entrepreneurial suburbs, relocating to Noblesville\'s historic county-seat acreage near Ruoff Music Center, targeting Greenwood\'s southside parks with a short Indy commute, moving into Columbus\'s Cummins-powered architectural community, choosing Fort Wayne\'s second-largest-city riverfront growth, enrolling in Bloomington\'s Indiana University arts-and-outdoor lifestyle, downsizing to Muncie\'s affordable Ball State corridor, or settling Evansville\'s tri-state manufacturing-and-healthcare hub, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
+    'Whether you are accepting a tech role along Indianapolis\'s Silicon Heartland corridor, settling Carmel\'s widely known master-planned schools and arts district, joining Fishers\' Geist Reservoir entrepreneurial suburbs, relocating to Noblesville\'s historic county-seat acreage near Ruoff Music Center, targeting Greenwood\'s southside parks with a short Indy commute, moving into Columbus\'s Cummins-powered architectural community, choosing Fort Wayne\'s second-largest-city riverfront growth, enrolling in Bloomington\'s Indiana University arts-and-outdoor lifestyle, downsizing to Muncie\'s affordable Ball State corridor, or settling Evansville\'s tri-state manufacturing-and-healthcare hub, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Indiana moves involve Midwest corridor logistics that generic relocation guides overlook: Hamilton County master-planned cul-de-sac shuttle staging, Indianapolis downtown loft COI coordination, I-65 and I-70 cross-state closing clusters, Geist Reservoir driveway accessorials in Fishers, Cummins corporate relocation peaks in Columbus, Fort Wayne riverfront narrow-street deliveries, Indiana University semester closing clusters in Bloomington, and Ohio River bridge scheduling near Evansville — factors our city guides surface so you can plan with confidence.',
     'Ten live Indiana city guides span Hamilton County Elite Suburbs (Carmel, Fishers, Noblesville), Indianapolis Metro (Indianapolis, Greenwood), Heartland Cities (Columbus, Fort Wayne, Evansville), and College Towns (Bloomington, Muncie). Browse each city guide below for 2026–2027 cost tables, calculator prefill by ZIP, and county-level mover directories.',
   ],
@@ -59,7 +59,7 @@ export const indianaClusterContent: IndianaClusterContent = {
       slug: 'carmel-in',
       displayName: 'Carmel',
       zip: '46032',
-      tagline: '#1 in America · master-planned · elite schools · arts district',
+      tagline: 'statewide in America · master-planned · elite schools · arts district',
     },
     {
       slug: 'fishers-in',
@@ -126,7 +126,7 @@ export const indianaClusterContent: IndianaClusterContent = {
     {
       heading: 'Why families and professionals are moving to Indiana in 2026',
       paragraphs: [
-        'Indiana\'s inbound migration story is defined by Midwest affordability fundamentals paired with genuine growth corridors — families and remote workers from Illinois, Ohio, Michigan, California, and Florida choose Indiana for nationally ranked suburban school districts in Hamilton County, Silicon Heartland tech and manufacturing employment, healthcare stability, and housing inventory that often undercuts Chicago, Columbus, and coastal metro premiums while preserving strong community character. Hamilton County captures the state\'s highest-intent inbound volume: Carmel\'s #1-in-America master-planned prestige with elite schools and arts district density, Fishers\' #2-ranked entrepreneurial suburbs around Geist Reservoir, and Noblesville\'s historic county-seat acreage with Ruoff Music Center entertainment access each serve distinct household profiles united by Indianapolis employment within a practical daily commute.',
+        'Indiana\'s inbound migration story is defined by Midwest affordability fundamentals paired with genuine growth corridors — families and remote workers from Illinois, Ohio, Michigan, California, and Florida choose Indiana for nationally recognized suburban school districts in Hamilton County, Silicon Heartland tech and manufacturing employment, healthcare stability, and housing inventory that often undercuts Chicago, Columbus, and coastal metro premiums while preserving strong community character. Hamilton County captures the state\'s highest-intent inbound volume: Carmel\'s statewide-in-America master-planned prestige with elite schools and arts district density, Fishers\' #2-recognized entrepreneurial suburbs around Geist Reservoir, and Noblesville\'s historic county-seat acreage with Ruoff Music Center entertainment access each serve distinct household profiles united by Indianapolis employment within a practical daily commute.',
         'Indianapolis Metro splits between the capital\'s thriving downtown tech boom, sports-and-convention culture, and healthcare corridors and Greenwood\'s southside commercial hub with parks and short Indy commutes. Indianapolis draws corporate relocations, Eli Lilly and Salesforce-adjacent employment, and convention-district professionals who want capital-city amenities without coastal price extremes. Greenwood captures Johnson County families prioritizing southside retail corridors, park access, and Franklin Township school reputation minutes from downtown employment.',
         'Heartland cities round out Indiana\'s corporate-and-value spectrum. Columbus\'s Bartholomew County architectural gem — Cummins-powered economy, strong schools, and nationally recognized design heritage — attracts manufacturing professionals and families seeking small-city prestige with corporate stability. Fort Wayne\'s Allen County riverfront redevelopment delivers second-largest-city scale with inbound growth momentum and among the state\'s strongest value-to-amenity ratios. Evansville\'s Vanderburgh County tri-state river position anchors manufacturing, healthcare, and among Indiana\'s lowest effective housing costs for households prioritizing Ohio River corridor convenience.',
         'College towns complete the lifestyle map. Bloomington\'s Monroe County Indiana University vibrancy — arts corridors, outdoor recreation, and faculty-researcher spillover — attracts academic households and remote workers seeking cultural depth with genuine walkability. Muncie\'s Delaware County Ball State affordability delivers healthcare employment and inventory priced for households comparing Hamilton County premiums against genuine university-town value. No two Indiana corridors move alike — compare quotes on identical inventory rather than choosing the lowest phone estimate.',
@@ -159,7 +159,7 @@ export const indianaClusterContent: IndianaClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {

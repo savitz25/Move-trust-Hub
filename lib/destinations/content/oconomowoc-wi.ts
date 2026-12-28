@@ -7,12 +7,12 @@ export const oconomowocWiContent: CityHubContent = {
     title:
       'Moving to Oconomowoc, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Oconomowoc in Waukesha County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Country haven, Lac La Belle, Fowler Lake, downtown Oconomowoc. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Oconomowoc in Waukesha County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Country haven, Lac La Belle, Fowler Lake, downtown Oconomowoc. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to oconomowoc wi',
       'oconomowoc wisconsin movers',
       'cost to move to oconomowoc wisconsin',
-      'best moving companies oconomowoc wi',
+      'moving companies oconomowoc wi',
       'relocating to waukesha county wi',
       'oconomowoc wi interstate moving cost 2026',
       'lake country oconomowoc relocation',
@@ -81,15 +81,15 @@ export const oconomowocWiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Waukesha County as school-year closing clusters, Lac La Belle summer lake-season move-in windows, and Illinois spillover family relocations compress I-94 and Oconomowoc corridor schedules. Oconomowoc commands Milwaukee premium tier pricing — linehaul and destination accessorials often exceed Madison metro and Fox Valley value-tier corridors from the same origin. Lake Country cul-de-sac shuttle truck staging, downtown Oconomowoc narrow-block long carries, and Lac La Belle waterfront HOA move-day reservations can add $400–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 53066 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Waukesha County as school-year closing clusters, Lac La Belle summer lake-season move-in windows, and Illinois spillover family relocations compress I-94 and Oconomowoc corridor schedules. Oconomowoc commands Milwaukee premium tier pricing — linehaul and destination accessorials often exceed Madison metro and Fox Valley value-tier corridors from the same origin. Lake Country cul-de-sac shuttle truck staging, downtown Oconomowoc narrow-block long carries, and Lac La Belle waterfront HOA move-day reservations can add $400–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 53066 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Waukesha County school-district closing clusters, Lac La Belle summer lake-season move-in windows, and Illinois spillover family relocations. August school-year peaks compress carrier availability on I-94 Lake Country corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Lac La Belle closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida consistently rank among the largest origin states for Oconomowoc relocations, driven by Lake Country waterfront prestige, Milwaukee employment proximity, downtown Oconomowoc culture, and households trading Chicagoland, Twin Cities, and coastal premiums for Waukesha County elite suburban inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida are consistently among the largest origin states for Oconomowoc relocations, driven by Lake Country waterfront prestige, Milwaukee employment proximity, downtown Oconomowoc culture, and households trading Chicagoland, Twin Cities, and coastal premiums for Waukesha County elite suburban inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const oconomowocWiContent: CityHubContent = {
       paragraphs: [
         'Waukesha County is the primary jurisdiction for Oconomowoc (ZIP 53066), Brookfield, and surrounding Milwaukee metro Lake Country communities. Our Waukesha County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lac La Belle waterfront shuttle deliveries, downtown Oconomowoc narrow-street protocols, and Fowler Lake HOA-gated accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-94 lanes from Illinois, Minnesota, Michigan, and Iowa into the Oconomowoc Lake Country corridor. Pair a reputable interstate linehaul carrier with a Waukesha County local crew for final-mile shuttle service when your Lac La Belle lakefront home, downtown Oconomowoc walk-up, or Fowler Lake HOA-gated cul-de-sac requires it. Households still weighing Wisconsin destinations should cross-link to our Brookfield guide for premium West suburb comparison, our Whitefish Bay guide for North Shore lakeside enclave inventory, our Madison guide for Dane County university culture, our Green Bay guide for Titletown affordability, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53066.',
-        'Milwaukee employment density, Waukesha County school-boundary demand, and Illinois affordable-housing spillover shape neighborhood preferences across Oconomowoc. Corporate professionals often target Lac La Belle and Fowler Lake for waterfront prestige and deliberate Milwaukee commute alignment. Families prioritizing downtown Oconomowoc walkability gravitate toward Main Street corridors while preserving Waukesha County catchments. California, Texas, New York, and Florida remote workers frequently choose Maple Avenue and Lake Country corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Milwaukee premium tier pricing versus western Wisconsin alternatives. Wherever you land in Oconomowoc, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Milwaukee employment density, Waukesha County school-boundary demand, and Illinois affordable-housing spillover shape neighborhood preferences across Oconomowoc. Corporate professionals often target Lac La Belle and Fowler Lake for waterfront prestige and deliberate Milwaukee commute alignment. Families prioritizing downtown Oconomowoc walkability gravitate toward Main Street corridors while preserving Waukesha County catchments. California, Texas, New York, and Florida remote workers frequently choose Maple Avenue and Lake Country corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Milwaukee premium tier pricing versus western Wisconsin alternatives. Wherever you land in Oconomowoc, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const oconomowocWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const oconomowocWiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, boat trailers, and outdoor recreation gear. Adjust expectations upward for Lac La Belle waterfront shuttle staging, downtown Oconomowoc narrow-block long carries, and Lake Country HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Oconomowoc?',
+      question: 'When should I plan a move to Oconomowoc?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Waukesha County on I-94 routes. Summer aligns with school-year closing clusters and Lac La Belle lake-season move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois and Minnesota origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Waukesha County on I-94 routes. Summer aligns with school-year closing clusters and Lac La Belle lake-season move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois and Minnesota origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const oconomowocWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Oconomowoc?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lac La Belle or Fowler Lake accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Lac La Belle or Fowler Lake accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Oconomowoc compare to Brookfield for moving costs?',

@@ -7,12 +7,12 @@ export const austinTxContent: CityHubContent = {
     title:
       'Moving to Austin, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Austin? Compare FMCSA-verified movers serving Travis County, estimate interstate costs with our free calculator, and research carriers in our independent directory. South Congress, Domain, and Hill Country neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Austin? Compare FMCSA-licensed movers serving Travis County, estimate interstate costs with our free calculator, and research carriers in our independent directory. South Congress, Domain, and Hill Country neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to austin tx',
       'austin movers',
       'cost to move to austin',
-      'best moving companies austin',
+      'moving companies austin',
       'relocating to travis county',
       'austin interstate moving cost 2026',
       'silicon hills movers',
@@ -25,7 +25,7 @@ export const austinTxContent: CityHubContent = {
       '2026 interstate moving costs to Austin TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Austin — Silicon Hills tech hub and the Live Music Capital of the World — combines venture-backed employment, Hill Country outdoor lifestyle, and a young-professional demographic with no state income tax in 2026. California, New York, Illinois, and Washington consistently rank among the largest origin states for tech transferees, remote workers, and creatives priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Travis County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Austin — Silicon Hills tech hub and the Live Music Capital of the World — combines venture-backed employment, Hill Country outdoor lifestyle, and a young-professional demographic with no state income tax in 2026. California, New York, Illinois, and Washington are consistently among the largest origin states for tech transferees, remote workers, and creatives priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Travis County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a tech transfer into Austin\'s Silicon Hills corridor, relocating from San Francisco or Seattle for lower taxes and Hill Country access, or moving a young family from Brooklyn into a Round Rock or Cedar Park suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Austin moves involve Central Texas logistics that generic state guides overlook: I-35 corridor congestion, downtown high-rise COI requirements, Hill Country driveway access on steep grades, and SXSW-and-summer festival traffic that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const austinTxContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Tech relocation season (May–August) tightens carrier availability into Travis County — book 8–10 weeks ahead during peak windows. Downtown high-rise elevator fees, Hill Country long carries and steep-driveway shuttle trucks, and Williamson County gated-community accessorials can add $300–$1,800 at destination. Ranges reflect 2026–2027 quote patterns from California, New York, Illinois, and Washington origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Tech relocation season (May–August) tightens carrier availability into Travis County — book 8–10 weeks ahead during peak windows. Downtown high-rise elevator fees, Hill Country long carries and steep-driveway shuttle trucks, and Williamson County gated-community accessorials can add $300–$1,800 at destination. Ranges reflect 2026–2027 quote patterns from California, New York, Illinois, and Washington origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with tech corporate relocation season and family moves before the school year. Spring and fall offer the most flexible carrier windows on Central Texas routes. SXSW and major festival weekends can complicate downtown delivery scheduling — confirm street closures with your carrier.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, New York, Illinois, and Washington consistently rank among the largest origin states for Austin relocations, driven by Silicon Hills tech employment, live-music culture, Hill Country lifestyle appeal, and young professionals seeking space relative to Bay Area and Seattle housing costs.',
+      title: 'Prominent Inbound States',
+      body: 'California, New York, Illinois, and Washington are consistently among the largest origin states for Austin relocations, driven by Silicon Hills tech employment, live-music culture, Hill Country lifestyle appeal, and young professionals seeking space relative to Bay Area and Seattle housing costs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -103,7 +103,7 @@ export const austinTxContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Austin in 2026',
       paragraphs: [
-        'Travis County anchors one of America\'s fastest-growing tech metros — a city that absorbed sustained venture-backed hiring, major campus expansions, and a diversified employer base spanning software, semiconductor, and creative industries while preserving the live-music identity that defines its global brand. Downtown Austin, the Domain, and South Congress draw young professionals into walkable urban cores; East Austin offers bungalow and loft inventory at price points that still undercut coastal equivalents; Round Rock and Cedar Park serve established families with strong schools and suburban space. For California and Washington transplants, the combination of no state income tax, Hill Country access, and a thriving tech sector makes Austin a top-five Texas inbound destination in 2026 migration data.',
+        'Travis County anchors one of America\'s fastest-growing tech metros — a city that absorbed sustained venture-backed hiring, major campus expansions, and a diversified employer base spanning software, semiconductor, and creative industries while preserving the live-music identity that defines its global brand. Downtown Austin, the Domain, and South Congress draw young professionals into walkable urban cores; East Austin offers bungalow and loft inventory at price points that still undercut coastal equivalents; Round Rock and Cedar Park serve established families with strong schools and suburban space. For California and Washington transplants, the combination of no state income tax, Hill Country access, and a thriving tech sector makes Austin a prominent-five Texas inbound destination in 2026 migration data.',
         'The inbound mix reflects that value proposition. Tech transferees from San Francisco and Seattle discover they can afford a three-bedroom home in Williamson County for what a coastal condo costs. New York households move south seeking four-season outdoor living without Northeast winters. Compared to Dallas\'s corporate HQ density or Houston\'s energy-sector focus, Austin skews toward tech, creative industries, and the highest per-capita California inbound volume in Texas.',
         'If you are comparing Austin against Dallas or San Antonio, factor in higher destination pricing from sustained tech inbound, more Hill Country accessorials, and whether your carrier maintains direct Central Texas linehaul from your origin state. Austin\'s growth means delivery logistics vary dramatically between a downtown loft, an East Austin craftsman, and a Dripping Springs hill-country estate — document your exact address type when requesting quotes.',
       ],
@@ -120,7 +120,7 @@ export const austinTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Austin metro',
       paragraphs: [
-        'Travis County is the primary jurisdiction for Austin, the Domain, South Congress, East Austin, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the north serves Round Rock, Cedar Park, Georgetown, and Leander spillover for families prioritizing top-rated schools and suburban inventory north of the tech corridor. Hays County to the south covers San Marcos, Kyle, Buda, and Dripping Springs for households comparing Austin proper against Hill Country lifestyle and more affordable southern suburban options. Our Travis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and Hill Country deliveries.',
+        'Travis County is the primary jurisdiction for Austin, the Domain, South Congress, East Austin, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the north serves Round Rock, Cedar Park, Georgetown, and Leander spillover for families prioritizing well-regarded schools and suburban inventory north of the tech corridor. Hays County to the south covers San Marcos, Kyle, Buda, and Dripping Springs for households comparing Austin proper against Hill Country lifestyle and more affordable southern suburban options. Our Travis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and Hill Country deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, New York, Illinois, and Washington into Central Texas. Pair a reputable interstate linehaul carrier with a Travis or Williamson County local crew for final-mile shuttle service when your Hill Country driveway, gated community, or downtown loft requires it. Cross-link to our Dallas–Fort Worth and Houston guides if you are still deciding between Austin tech culture and other Texas metros.',
       ],
     },
@@ -129,7 +129,7 @@ export const austinTxContent: CityHubContent = {
       paragraphs: [
         'South Congress, East Austin, and Hyde Park form the city\'s creative inbound corridor — bungalow-lined streets, walkable dining, and a younger demographic that skews toward remote workers and creative professionals. Moving here means planning around narrow historic streets, limited trailer turnaround, and parking restrictions during festival weekends. Carriers experienced with East Austin shuttle logistics save delivery-day disputes.',
         'Downtown, the Warehouse District, and the Domain concentrate high-rise condos, corporate housing, and walkable urban amenities along I-35 and the north tech corridor. These deliveries require elevator reservations, building COI filings, and often weekend move-in windows enforced by property management. Round Rock and Cedar Park serve established families with larger lots and straightforward suburban trailer access — though I-35 rush-hour delays still affect scheduling.',
-        'Dripping Springs, Bee Cave, and Lakeway offer Hill Country inventory popular with California and Washington transplants seeking outdoor lifestyle at a premium on driveway access. Whichever Austin neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Texas statewide hub to compare Austin with Dallas–Fort Worth, Houston, and San Antonio before finalizing your destination.',
+        'Dripping Springs, Bee Cave, and Lakeway offer Hill Country inventory popular with California and Washington transplants seeking outdoor lifestyle at a premium on driveway access. Whichever Austin neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Texas statewide hub to compare Austin with Dallas–Fort Worth, Houston, and San Antonio before finalizing your destination.',
       ],
     },
     {
@@ -192,7 +192,7 @@ export const austinTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -233,9 +233,9 @@ export const austinTxContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, musical instruments, and home-office equipment. Adjust expectations upward for downtown high-rise elevator fees, Hill Country long carries and shuttle trucks, and Williamson County gated-community accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Austin?',
+      question: 'When should I plan a move to Austin?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Travis County. Summer aligns with tech corporate relocation season (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak transfer periods. Avoid scheduling downtown deliveries during SXSW week without confirming street closures with your carrier.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Travis County. Summer aligns with tech corporate relocation season (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak transfer periods. Avoid scheduling downtown deliveries during SXSW week without confirming street closures with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

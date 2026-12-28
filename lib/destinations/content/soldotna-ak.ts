@@ -7,12 +7,12 @@ export const soldotnaAkContent: CityHubContent = {
     title:
       'Moving to Soldotna, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Soldotna on the Kenai Peninsula? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Kenai River recreation, healthcare and logistics anchor, Road System access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Soldotna on the Kenai Peninsula? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Kenai River recreation, healthcare and logistics anchor, Road System access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to soldotna ak',
       'soldotna ak movers',
       'cost to move to soldotna alaska',
-      'best moving companies soldotna ak',
+      'moving companies soldotna ak',
       'relocating to kenai peninsula ak',
       'soldotna ak interstate moving cost 2026',
       'kenai river alaska relocation',
@@ -81,15 +81,15 @@ export const soldotnaAkContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kenai Peninsula Borough as Washington and California corporate transfer clusters, summer family relocations before the school year, and fishing-season Sterling Highway traffic compress carrier availability. Washington origins benefit from shorter Pacific Northwest corridor distances; California, Texas, and Colorado relocations involve longer transit windows. Soldotna Kenai River corridor long carries, acreage driveway staging, winter mud-season accessorials, and Sterling Highway shuttle requirements can add $500–$3,200 at destination. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 99669 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kenai Peninsula Borough as Washington and California corporate transfer clusters, summer family relocations before the school year, and fishing-season Sterling Highway traffic compress carrier availability. Washington origins benefit from shorter Pacific Northwest corridor distances; California, Texas, and Colorado relocations involve longer transit windows. Soldotna Kenai River corridor long carries, acreage driveway staging, winter mud-season accessorials, and Sterling Highway shuttle requirements can add $500–$3,200 at destination. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 99669 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Washington and California corporate transfer clusters, Kenai Peninsula Borough school-year closings, and summer fishing-season traffic on Sterling Highway. Late spring and early fall offer more flexible carrier windows on Alaska Highway routes. Book 6–10 weeks ahead for Soldotna closings during peak windows, and avoid scheduling delivery days that overlap with major Kenai River fishing opener weekends when corridor traffic spikes.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Washington, California, Texas, and Colorado consistently rank among the largest origin states for Soldotna relocations, driven by Kenai River recreation reputation, Central Peninsula Hospital employment, Road System peninsula affordability relative to Anchorage, and households trading Lower 48 metros for frontier fishing and trail culture.',
+      title: 'Prominent Inbound States',
+      body: 'Washington, California, Texas, and Colorado are consistently among the largest origin states for Soldotna relocations, driven by Kenai River recreation reputation, Central Peninsula Hospital employment, Road System peninsula affordability relative to Anchorage, and households trading Lower 48 metros for frontier fishing and trail culture.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const soldotnaAkContent: CityHubContent = {
       paragraphs: [
         'Kenai Peninsula Borough is the primary jurisdiction for Soldotna city (ZIP 99669), Kenai, and Homer. Our Kenai Peninsula Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Sterling Highway corridor deliveries, acreage long carries, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Kenai Peninsula via the Alaska Highway and Sterling Highway. Pair a reputable interstate linehaul carrier with a Kenai Peninsula Borough local crew for final-mile shuttle service when your property, narrow road, or fishing-season traffic window requires it. Households still weighing Alaska corridors should cross-link to our Kenai guide for coastal petrochemical and fishing economy, our Homer guide for artsy Spit community living at the End of the Road, our Anchorage guide for urban hub employment, our Sitka guide for Southeast island safety, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99669.',
-        'Kenai River recreation, Central Peninsula Hospital employment, and Sterling Highway Road System access shape neighborhood preferences across Soldotna. Families often target Kenai River corridor subdivisions for fishing access and established community character. Healthcare professionals gravitate toward hospital-adjacent blocks for commute flexibility. Remote workers frequently choose Sterling Highway inventory with trail and retail culture nearby. Wherever you land in Soldotna, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Kenai River recreation, Central Peninsula Hospital employment, and Sterling Highway Road System access shape neighborhood preferences across Soldotna. Families often target Kenai River corridor subdivisions for fishing access and established community character. Healthcare professionals gravitate toward hospital-adjacent blocks for commute flexibility. Remote workers frequently choose Sterling Highway inventory with trail and retail culture nearby. Wherever you land in Soldotna, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -147,7 +147,7 @@ export const soldotnaAkContent: CityHubContent = {
     },
     {
       title: 'Moving to Sitka guide',
-      description: '#1 safest Alaska city, maritime heritage, and Southeast island comparison.',
+      description: 'statewide safest Alaska city, maritime heritage, and Southeast island comparison.',
       href: '/moving-to/alaska/sitka-ak',
     },
     {
@@ -172,7 +172,7 @@ export const soldotnaAkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,7 +207,7 @@ export const soldotnaAkContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, fishing gear, ATVs, and home-office setups. Adjust expectations upward for Kenai River corridor long carries, acreage driveway constraints, and peak-season Alaska Highway corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Soldotna?',
+      question: 'When should I plan a move to Soldotna?',
       answer:
         'Late spring through early fall (May–September) typically offers the most reliable Road System access into Kenai Peninsula Borough on Alaska Highway and Sterling Highway routes. Summer aligns with Washington and California corporate transfer clusters and family moves before the school year — book 6–10 weeks ahead during peak windows. Winter moves face mud-season driveway conditions and shorter daylight that can extend delivery spreads.',
     },
@@ -219,7 +219,7 @@ export const soldotnaAkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Soldotna?',
       answer:
-        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, peninsula accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, peninsula accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Soldotna compare to Kenai for moving costs?',

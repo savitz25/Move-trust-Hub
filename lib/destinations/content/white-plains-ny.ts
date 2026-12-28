@@ -7,12 +7,12 @@ export const whitePlainsNyContent: CityHubContent = {
     title:
       'Moving to White Plains, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to White Plains in Westchester County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale mini-metropolis, corporate center, Metro-North to NYC. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to White Plains in Westchester County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale mini-metropolis, corporate center, Metro-North to NYC. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to white plains ny',
       'white plains ny movers',
       'cost to move to white plains new york',
-      'best moving companies white plains ny',
+      'moving companies white plains ny',
       'relocating to westchester county ny',
       'white plains interstate moving cost 2026',
       'metro north white plains relocation',
@@ -81,15 +81,15 @@ export const whitePlainsNyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Westchester County as corporate relocation season, Metro-North commuter lease turnover, and summer family moves compress I-287 and Hutchinson River Parkway schedules. New Jersey and Pennsylvania origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. White Plains high-rise COI filings, freight elevator fees, and downtown shuttle staging can add $400–$2,200 at destination. Ranges reflect New Jersey, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 10601 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Westchester County as corporate relocation season, Metro-North commuter lease turnover, and summer family moves compress I-287 and Hutchinson River Parkway schedules. New Jersey and Pennsylvania origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. White Plains high-rise COI filings, freight elevator fees, and downtown shuttle staging can add $400–$2,200 at destination. Ranges reflect New Jersey, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 10601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Westchester corporate transfer season, Metro-North commuter lease turnover at month-end, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-287 corridor routes. Book 6–10 weeks ahead for downtown high-rise closings and corporate relocation move-in dates.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New Jersey, Florida, Pennsylvania, and California consistently rank among the largest origin states for White Plains relocations, driven by corporate headquarters density, Metro-North express NYC access, walkable downtown mini-metropolis lifestyle, healthcare network employment, and buyers trading Manhattan premiums for Westchester commuter convenience.',
+      title: 'Prominent Inbound States',
+      body: 'New Jersey, Florida, Pennsylvania, and California are consistently among the largest origin states for White Plains relocations, driven by corporate headquarters density, Metro-North express NYC access, walkable downtown mini-metropolis lifestyle, healthcare network employment, and buyers trading Manhattan premiums for Westchester commuter convenience.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const whitePlainsNyContent: CityHubContent = {
       paragraphs: [
         'Westchester County is the primary jurisdiction for White Plains (ZIP 10601), New Rochelle, Yonkers, and the greater Metro-North corporate corridor. Our Westchester County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, downtown shuttle staging, and historic residential final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Westchester NYC-metro corridor. Pair a reputable interstate linehaul carrier with a Westchester County local crew for final-mile shuttle service when your high-rise building, historic Tudor block, or tight downtown street requires it. Households still weighing Downstate corridors should cross-link to our New Rochelle guide for coastal revitalization alternatives, our Massapequa Park guide for Long Island LIRR comparison, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 10601.',
-        'White Plains\' Fortune 500 regional headquarters density, Metro-North express connectivity, and Westchester County\'s position as Manhattan\'s premier corporate suburban market shape neighborhood demand across the county. Corporate executives often target downtown high-rise and Metro-North-adjacent inventory. Healthcare professionals cluster near Westchester Medical Center corridors. Remote workers from California and Florida frequently choose walkable downtown condos with home-office capacity. Wherever you land in Westchester County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
+        'White Plains\' Fortune 500 regional headquarters density, Metro-North express connectivity, and Westchester County\'s position as Manhattan\'s premier corporate suburban market shape neighborhood demand across the county. Corporate executives often target downtown high-rise and Metro-North-adjacent inventory. Healthcare professionals cluster near Westchester Medical Center corridors. Remote workers from California and Florida frequently choose walkable downtown condos with home-office capacity. Wherever you land in Westchester County, equal cubic-footage quotes and written COI and accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -162,7 +162,7 @@ export const whitePlainsNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const whitePlainsNyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and corporate relocation contents. Adjust expectations upward for downtown high-rise COI filings, freight elevator fees, and Gedney Way shuttle trucks on narrower streets.',
     },
     {
-      question: 'What is the best time of year to move to White Plains?',
+      question: 'When should I plan a move to White Plains?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Westchester County on I-287 corridor routes. Summer aligns with corporate relocation season and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New Jersey origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Westchester County on I-287 corridor routes. Summer aligns with corporate relocation season and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New Jersey origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -215,7 +215,7 @@ export const whitePlainsNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to White Plains?',
       answer:
-        'From New Jersey, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $13,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New Jersey, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,400 to $13,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does White Plains compare to New Rochelle for moving costs?',

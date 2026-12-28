@@ -7,12 +7,12 @@ export const renoNvContent: CityHubContent = {
     title:
       'Moving to Reno, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Reno in Washoe County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Biggest Little City reinvention, Truckee River, tech hub, Midtown, Old Southwest, Damonte Ranch. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Reno in Washoe County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Biggest Little City reinvention, Truckee River, tech hub, Midtown, Old Southwest, Damonte Ranch. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to reno nv',
       'reno nevada movers',
       'cost to move to reno nevada',
-      'best moving companies reno nv',
+      'moving companies reno nv',
       'relocating to washoe county nv',
       'reno nv interstate moving cost 2026',
       'truckee river reno relocation',
@@ -81,15 +81,15 @@ export const renoNvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Washoe County as school-year closing clusters, Damonte Ranch builder move-in windows, and California spillover family relocations compress I-80 and Reno corridor schedules. Reno commands Washoe County\'s premium metro tier — linehaul and destination accessorials often exceed Sparks from the same origin. Midtown narrow-block shuttle truck staging, Old Southwest mature-neighborhood long carries, and Damonte Ranch HOA move-day reservations can add $400–$3,200 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 89501 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Washoe County as school-year closing clusters, Damonte Ranch builder move-in windows, and California spillover family relocations compress I-80 and Reno corridor schedules. Reno commands Washoe County\'s premium metro tier — linehaul and destination accessorials often exceed Sparks from the same origin. Midtown narrow-block shuttle truck staging, Old Southwest mature-neighborhood long carries, and Damonte Ranch HOA move-day reservations can add $400–$3,200 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 89501 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Washoe County school-district closing clusters, Damonte Ranch builder move-in windows, and California spillover family relocations. August school-year peaks compress carrier availability on I-80 and Midtown corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Damonte Ranch closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Utah, New York, and Florida consistently rank among the largest origin states for Reno relocations, driven by Biggest Little City tech-hub reinvention, Truckee River lifestyle access, no state income tax, and households trading Bay Area, Sacramento, and coastal premiums for Washoe County\'s emerging metro inventory.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Utah, New York, and Florida are consistently among the largest origin states for Reno relocations, driven by Biggest Little City tech-hub reinvention, Truckee River lifestyle access, no state income tax, and households trading Bay Area, Sacramento, and coastal premiums for Washoe County\'s emerging metro inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const renoNvContent: CityHubContent = {
       paragraphs: [
         'Washoe County is the primary jurisdiction for Reno (ZIP 89501), Sparks, Incline Village, and surrounding Reno-Tahoe metro communities. Our Washoe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Midtown narrow-street shuttle deliveries, Old Southwest cul-de-sac protocols, and Damonte Ranch builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Western lanes from California, Arizona, Texas, and Utah into the Reno Washoe corridor. Pair a reputable interstate linehaul carrier with a Washoe County local crew for final-mile shuttle service when your Old Southwest cul-de-sac, Midtown walk-up, or Damonte Ranch HOA-gated home requires it. Households still weighing Nevada destinations should cross-link to our Sparks guide for East-Reno affordability and Sparks Marina comparison, our Incline Village guide for Lake Tahoe alpine luxury, our Carson City guide for Eagle Valley capital stability, our Henderson guide for Clark County family gold standard, our Summerlin guide for Red Rock Canyon luxury, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89501.',
-        'Reno tech employment density, Washoe County school-boundary demand, and California affordable-housing spillover shape neighborhood preferences across Reno. Tech and logistics professionals often target Midtown and Old Southwest for walk-to-river proximity and deliberate Truckee Meadows commute alignment. Families prioritizing master-planned suburban growth gravitate toward Damonte Ranch while preserving Washoe County catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Reno corridor homes for emerging metro inventory at lower carrying costs than coastal metros — though still at Washoe premiums versus Sparks spillover. Wherever you land in Reno, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Reno tech employment density, Washoe County school-boundary demand, and California affordable-housing spillover shape neighborhood preferences across Reno. Tech and logistics professionals often target Midtown and Old Southwest for walk-to-river proximity and deliberate Truckee Meadows commute alignment. Families prioritizing master-planned suburban growth gravitate toward Damonte Ranch while preserving Washoe County catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Reno corridor homes for emerging metro inventory at lower carrying costs than coastal metros — though still at Washoe premiums versus Sparks spillover. Wherever you land in Reno, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const renoNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const renoNvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, ski gear, patio furniture, and outdoor recreation equipment. Adjust expectations upward for Midtown narrow-block shuttle truck staging, Old Southwest cul-de-sac long carries, and Damonte Ranch HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Reno?',
+      question: 'When should I plan a move to Reno?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Washoe County on I-80 routes. Summer aligns with school-year closing clusters and Damonte Ranch builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. I-80 Donner Pass winter weather can delay linehaul from California and Utah origins — confirm contingency language for November through March deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Washoe County on I-80 routes. Summer aligns with school-year closing clusters and Damonte Ranch builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. I-80 Donner Pass winter weather can delay linehaul from California and Utah origins — confirm contingency language for November through March deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const renoNvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Reno?',
       answer:
-        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Midtown or Damonte Ranch accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Midtown or Damonte Ranch accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Reno compare to Sparks for moving costs?',

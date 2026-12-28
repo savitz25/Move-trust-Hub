@@ -7,12 +7,12 @@ export const saltLakeCityUtContent: CityHubContent = {
     title:
       'Moving to Salt Lake City, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Salt Lake City in Salt Lake County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban basecamp, Sugar House, The Avenues, Wasatch trails, downtown, 9th & 9th. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Salt Lake City in Salt Lake County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban basecamp, Sugar House, The Avenues, Wasatch trails, downtown, 9th & 9th. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to salt lake city ut',
       'salt lake city utah movers',
       'cost to move to salt lake city utah',
-      'best moving companies salt lake city',
+      'moving companies salt lake city',
       'relocating to salt lake county ut',
       'salt lake city interstate moving cost 2026',
       'sugar house salt lake movers',
@@ -81,15 +81,15 @@ export const saltLakeCityUtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Salt Lake County as school-year closing clusters, Sugar House renovation move-in windows, and California-Arizona spillover family relocations compress I-15 and I-80 corridor schedules. Salt Lake City commands metro and Silicon Slopes premium tier pricing — linehaul and destination accessorials often exceed Ogden and St. George from the same origin. The Avenues steep-driveway shuttle truck staging, downtown elevator COI coordination, and Sugar House narrow-block long carries can add $400–$3,500 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 84101 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Salt Lake County as school-year closing clusters, Sugar House renovation move-in windows, and California-Arizona spillover family relocations compress I-15 and I-80 corridor schedules. Salt Lake City commands metro and Silicon Slopes premium tier pricing — linehaul and destination accessorials often exceed Ogden and St. George from the same origin. The Avenues steep-driveway shuttle truck staging, downtown elevator COI coordination, and Sugar House narrow-block long carries can add $400–$3,500 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 84101 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Salt Lake County school-district closing clusters, Sugar House renovation move-in windows, and California-Arizona spillover family relocations. August school-year peaks compress carrier availability on I-15 and downtown corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for The Avenues closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Salt Lake City relocations, driven by Silicon Slopes employment spillover, Wasatch trail access, Sugar House walkability, and households trading coastal and Sun Belt premiums for Salt Lake County\'s urban basecamp inventory.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Salt Lake City relocations, driven by Silicon Slopes employment spillover, Wasatch trail access, Sugar House walkability, and households trading coastal and Sun Belt premiums for Salt Lake County\'s urban basecamp inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const saltLakeCityUtContent: CityHubContent = {
       paragraphs: [
         'Salt Lake County is the primary jurisdiction for Salt Lake City (ZIP 84101), Draper, and surrounding Wasatch Front urban communities. Our Salt Lake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with The Avenues steep-driveway shuttle deliveries, downtown elevator COI protocols, and Sugar House narrow-street accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Salt Lake City corridor. Pair a reputable interstate linehaul carrier with a Salt Lake County local crew for final-mile shuttle service when your The Avenues hillside home, downtown loft, or Sugar House bungalow requires it. Households still weighing Utah destinations should cross-link to our Lehi guide for Silicon Slopes tech-corridor comparison, our Draper guide for upscale foothill SunCrest inventory, our Ogden guide for historic northern value, our Farmington guide for Davis County FrontRunner connectivity, our Provo & Orem guide for BYU-UVU academic culture, our Saratoga Springs & Eagle Mountain guide for Utah Lake master-planned growth, our Park City guide for alpine resort prestige, our St. George guide for southern desert value, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84101.',
-        'Silicon Slopes employment spillover, University of Utah academic pipelines, and California affordable-housing arbitrage shape neighborhood preferences across Salt Lake City. Corporate professionals often target Sugar House and The Avenues for walkability prestige and deliberate downtown commute alignment. Families prioritizing trailhead proximity gravitate toward The Avenues and 9th & 9th corridors while preserving urban culture. California, Texas, Colorado, New York, and Florida remote workers frequently choose Sugar House bungalows and downtown lofts for genuine city inventory at lower carrying costs than coastal metros — though still at Salt Lake metro premiums versus Ogden or St. George alternatives. Wherever you land in Salt Lake City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Silicon Slopes employment spillover, University of Utah academic pipelines, and California affordable-housing arbitrage shape neighborhood preferences across Salt Lake City. Corporate professionals often target Sugar House and The Avenues for walkability prestige and deliberate downtown commute alignment. Families prioritizing trailhead proximity gravitate toward The Avenues and 9th & 9th corridors while preserving urban culture. California, Texas, Colorado, New York, and Florida remote workers frequently choose Sugar House bungalows and downtown lofts for genuine city inventory at lower carrying costs than coastal metros — though still at Salt Lake metro premiums versus Ogden or St. George alternatives. Wherever you land in Salt Lake City, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const saltLakeCityUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const saltLakeCityUtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, ski equipment, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for The Avenues steep-driveway shuttle truck staging, downtown elevator COI coordination, and Sugar House narrow-block long carries.',
     },
     {
-      question: 'What is the best time of year to move to Salt Lake City?',
+      question: 'When should I plan a move to Salt Lake City?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Salt Lake County on I-15 and I-80 routes. Summer aligns with school-year closing clusters and renovation move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Salt Lake County on I-15 and I-80 routes. Summer aligns with school-year closing clusters and renovation move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const saltLakeCityUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Salt Lake City?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, The Avenues or Sugar House accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, The Avenues or Sugar House accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Salt Lake City compare to Lehi for moving costs?',

@@ -7,12 +7,12 @@ export const newRochelleNyContent: CityHubContent = {
     title:
       'Moving to New Rochelle, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to New Rochelle in Westchester County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse coastal city, waterfront revitalization, quick Manhattan access via Metro-North. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to New Rochelle in Westchester County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse coastal city, waterfront revitalization, quick Manhattan access via Metro-North. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to new rochelle ny',
       'new rochelle ny movers',
       'cost to move to new rochelle new york',
-      'best moving companies new rochelle ny',
+      'moving companies new rochelle ny',
       'relocating to westchester county ny',
       'new rochelle ny interstate moving cost 2026',
       'westchester coastal city relocation',
@@ -81,15 +81,15 @@ export const newRochelleNyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Westchester County as NYC-metro lease turnover, corporate relocations, and summer family moves compress Metro-North corridor schedules. New York and New Jersey origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. New Rochelle high-rise COI filings, freight elevator fees, and Wykagyl historic-district shuttle staging can add $400–$2,200 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 10801 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Westchester County as NYC-metro lease turnover, corporate relocations, and summer family moves compress Metro-North corridor schedules. New York and New Jersey origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. New Rochelle high-rise COI filings, freight elevator fees, and Wykagyl historic-district shuttle staging can add $400–$2,200 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 10801 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with NYC-metro corporate transfers, Metro-North commuter lease turnover at month-end, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-95 and Hutchinson River Parkway routes. Book 6–10 weeks ahead for downtown high-rise closings and Wykagyl school-district move-in dates.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Florida, and California consistently rank among the largest origin states for New Rochelle relocations, driven by Westchester coastal proximity, Metro-North Grand Central express access, waterfront revitalization appeal, diverse dining corridors, and remote workers trading urban congestion for Sound-side living within commute range.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Florida, and California are consistently among the largest origin states for New Rochelle relocations, driven by Westchester coastal proximity, Metro-North Grand Central express access, waterfront revitalization appeal, diverse dining corridors, and remote workers trading urban congestion for Sound-side living within commute range.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const newRochelleNyContent: CityHubContent = {
       paragraphs: [
         'New Rochelle has posted among Westchester County\'s strongest inbound profiles — a coastal revitalization growth story powered by Echo Bay waterfront redevelopment, Metro-North express commuter economics, and a diverse urban fabric where dozens of restaurant cuisines, arts programming, and Long Island Sound trail access draw households from Manhattan, Brooklyn, and northern New Jersey. Buyers priced out of Scarsdale, Rye, and closer Sound-front listings discover New Rochelle neighborhoods where New Roc City mixed-use towers, Wykagyl tree-lined streets, and downtown walkability deliver coastal proximity at price points well below premium Westchester enclaves.',
         'The inbound mix reflects that value proposition. Brooklyn and Queens spillover professionals discover they can afford a two-bedroom with Metro-North express access for what a studio in Lower Manhattan costs. New Jersey households cross the Hudson for Westchester healthcare and corporate roles with lower effective housing costs than closer Sound-front towns. Florida remote workers trade sun-belt metros for diverse restaurant corridors and a 30-minute Grand Central commute. Compared to White Plains\' corporate mini-metropolis density or Lindenhurst\'s Long Island LIRR positioning, New Rochelle skews toward coastal revitalization buyers, diverse-culture households, and Metro-North commuters prioritizing waterfront proximity alongside urban amenity depth.',
-        'Westchester County\'s development footprint extends well beyond downtown ZIP 10801. Echo Bay captures waterfront trail and marina-adjacent growth with ongoing redevelopment momentum. New Roc City anchors mixed-use high-rise living with retail and entertainment at street level. Wykagyl and Beechmont offer established colonial and Tudor inventory with top-rated school corridors. Downtown restaurant rows and Metro-North station proximity serve walkable urban households. Each address type creates different final-mile logistics — a downtown 20-story COI building, a Wykagyl narrow colonial street, and a Beechmont split-level on a wooded lot should never share the same accessorial assumptions on a moving estimate.',
+        'Westchester County\'s development footprint extends well beyond downtown ZIP 10801. Echo Bay captures waterfront trail and marina-adjacent growth with ongoing redevelopment momentum. New Roc City anchors mixed-use high-rise living with retail and entertainment at street level. Wykagyl and Beechmont offer established colonial and Tudor inventory with well-regarded school corridors. Downtown restaurant rows and Metro-North station proximity serve walkable urban households. Each address type creates different final-mile logistics — a downtown 20-story COI building, a Wykagyl narrow colonial street, and a Beechmont split-level on a wooded lot should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing New Rochelle against White Plains, Yonkers, or Lindenhurst, factor in among Westchester\'s strongest coastal revitalization appeal, Metro-North express commuter convenience, and whether your carrier maintains direct I-95 and Hutchinson River Parkway linehaul from your origin state. New Rochelle\'s varied urban geography means delivery logistics vary dramatically between a downtown high-rise, a Wykagyl colonial block, and a Beechmont suburban street — document your exact address type when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const newRochelleNyContent: CityHubContent = {
       paragraphs: [
         'Westchester County is the primary jurisdiction for New Rochelle (ZIP 10801), White Plains, Yonkers, Rye, and the greater Metro-North Hudson corridor. Our Westchester County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, coastal revitalization deliveries, and historic-district shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the I-95 Westchester corridor. Pair a reputable interstate linehaul carrier with a Westchester County local crew for final-mile shuttle service when your high-rise building, historic colonial block, or tight downtown street requires it. Households still weighing Downstate corridors should cross-link to our White Plains guide for corporate mini-metropolis comparison, our Lindenhurst guide for Long Island maritime village alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 10801.',
-        'New Rochelle\'s Echo Bay waterfront redevelopment, New Roc City mixed-use growth, and Metro-North express station shape neighborhood demand across Westchester County. NYC spillover professionals often target downtown high-rises and New Roc City towers. Diverse-culture households cluster near downtown restaurant corridors and walkable station-adjacent blocks. Families seeking colonial character choose Wykagyl and Beechmont school corridors. Wherever you land in Westchester County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
+        'New Rochelle\'s Echo Bay waterfront redevelopment, New Roc City mixed-use growth, and Metro-North express station shape neighborhood demand across Westchester County. NYC spillover professionals often target downtown high-rises and New Roc City towers. Diverse-culture households cluster near downtown restaurant corridors and walkable station-adjacent blocks. Families seeking colonial character choose Wykagyl and Beechmont school corridors. Wherever you land in Westchester County, equal cubic-footage quotes and written COI and accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const newRochelleNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const newRochelleNyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for downtown high-rise COI filings, freight elevator fees, and Wykagyl historic-district shuttle trucks on narrower streets.',
     },
     {
-      question: 'What is the best time of year to move to New Rochelle?',
+      question: 'When should I plan a move to New Rochelle?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Westchester County on I-95 routes. Summer aligns with corporate relocation season and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Westchester County on I-95 routes. Summer aligns with corporate relocation season and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const newRochelleNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to New Rochelle?',
       answer:
-        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, high-rise or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does New Rochelle compare to White Plains for moving costs?',

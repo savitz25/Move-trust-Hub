@@ -7,12 +7,12 @@ export const jacksonWyContent: CityHubContent = {
     title:
       'Moving to Jackson, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jackson in Teton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Jackson Hole premium alpine paradise, Town Square, Teton Village spillover, Wilson, East Gros Ventre. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jackson in Teton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Jackson Hole premium alpine paradise, Town Square, Teton Village spillover, Wilson, East Gros Ventre. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jackson wy',
       'jackson hole wyoming movers',
       'cost to move to jackson wyoming',
-      'best moving companies jackson wy',
+      'moving companies jackson wy',
       'relocating to teton county wy',
       'jackson wy interstate moving cost 2026',
       'teton village jackson hole relocation',
@@ -81,15 +81,15 @@ export const jacksonWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Teton County as school-year closing clusters, Jackson Hole summer tourism, resort-season staffing relocations, and California-Colorado spillover demand compress Teton Pass and Town Square schedules. Jackson commands Wyoming\'s highest inbound premium tier — linehaul and destination accessorials exceed Casper, Cheyenne, and Buffalo from the same origin. Teton Village shuttle truck staging, Town Square narrow-block long carries, Wilson ranch driveway restrictions, and East Gros Ventre mountain-road accessorials can add $500–$4,000 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 83001 deliveries.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Teton County as school-year closing clusters, Jackson Hole summer tourism, resort-season staffing relocations, and California-Colorado spillover demand compress Teton Pass and Town Square schedules. Jackson commands Wyoming\'s highest inbound premium tier — linehaul and destination accessorials exceed Casper, Cheyenne, and Buffalo from the same origin. Teton Village shuttle truck staging, Town Square narrow-block long carries, Wilson ranch driveway restrictions, and East Gros Ventre mountain-road accessorials can add $500–$4,000 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 83001 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Teton County school-district closing clusters, Jackson Hole summer tourism, and resort-season staffing relocations. August school-year peaks and winter ski-season transitions compress carrier availability on Teton Pass and Town Square corridors. Spring and fall offer more flexible scheduling — book 8–12 weeks ahead for Teton Village closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida consistently rank among the largest origin states for Jackson relocations, driven by Jackson Hole resort prestige, Grand Teton recreation culture, no state income tax advantages, and households trading coastal and Front Range premiums for Teton County alpine inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida are consistently among the largest origin states for Jackson relocations, driven by Jackson Hole resort prestige, Grand Teton recreation culture, no state income tax advantages, and households trading coastal and Front Range premiums for Teton County alpine inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const jacksonWyContent: CityHubContent = {
       paragraphs: [
         'Teton County is the primary jurisdiction for Jackson (ZIP 83001), Teton Village, Wilson, and surrounding Jackson Hole valley communities. Our Teton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Teton Village shuttle deliveries, Town Square narrow-street protocols, and Wilson ranch accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Colorado, California, Utah, and Idaho into the Jackson Teton corridor. Pair a reputable interstate linehaul carrier with a Teton County local crew for final-mile shuttle service when your Teton Village condo, Town Square walk-up, or Wilson ranch requires it. Households still weighing Wyoming destinations should cross-link to our Alpine & Star Valley guide for Palisades Reservoir high-growth escape comparison, our Cody guide for Yellowstone gateway culture, our Lander guide for Wind River climber sanctuary inventory, our Sheridan guide for refined Bighorn foothills value, our Casper guide for practical central-basin affordability, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 83001.',
-        'Jackson Hole resort employment, Teton County school-boundary demand, and California-Colorado lifestyle spillover shape neighborhood preferences across Jackson. Resort professionals often target Teton Village spillover and Town Square for ski-access proximity and deliberate hospitality employment alignment. Families prioritizing Wilson river-corridor character gravitate toward ranch inventory while preserving Teton County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose East Gros Ventre and Wilson corridor homes for scenic inventory at lower carrying costs than coastal metros — though still at Jackson Hole\'s premium tier versus every other Wyoming destination. Wherever you land in Jackson, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Jackson Hole resort employment, Teton County school-boundary demand, and California-Colorado lifestyle spillover shape neighborhood preferences across Jackson. Resort professionals often target Teton Village spillover and Town Square for ski-access proximity and deliberate hospitality employment alignment. Families prioritizing Wilson river-corridor character gravitate toward ranch inventory while preserving Teton County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose East Gros Ventre and Wilson corridor homes for scenic inventory at lower carrying costs than coastal metros — though still at Jackson Hole\'s premium tier versus every other Wyoming destination. Wherever you land in Jackson, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const jacksonWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const jacksonWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include ski equipment, patio furniture, art collections, and garage contents. Adjust expectations upward for Teton Village shuttle truck staging, Town Square downtown narrow-block long carries, Wilson ranch driveway restrictions, and East Gros Ventre mountain-road accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Jackson?',
+      question: 'When should I plan a move to Jackson?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into Teton County before peak summer tourism. Summer aligns with school-year closing clusters and Jackson Hole visitor-season congestion (June–August) — book 8–12 weeks ahead during peak windows. Winter moves require Teton Pass weather flexibility and carrier experience with alpine delivery protocols.',
+        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into Teton County before peak summer tourism. Summer aligns with school-year closing clusters and Jackson Hole visitor-season congestion (June–August) — book 8–12 weeks ahead during peak windows. Winter moves require Teton Pass weather flexibility and carrier experience with alpine delivery protocols.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const jacksonWyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Jackson?',
       answer:
-        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Teton Village or Wilson accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,800 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Teton Village or Wilson accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Jackson compare to Alpine & Star Valley for moving costs?',

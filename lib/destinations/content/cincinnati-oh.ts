@@ -7,12 +7,12 @@ export const cincinnatiOhContent: CityHubContent = {
     title:
       'Moving to Cincinnati, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cincinnati in Hamilton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Corporate powerhouse, Ohio River riverfront, arts & food scene. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cincinnati in Hamilton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Corporate powerhouse, Ohio River riverfront, arts & food scene. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cincinnati oh',
       'cincinnati oh movers',
       'cost to move to cincinnati ohio',
-      'best moving companies cincinnati oh',
+      'moving companies cincinnati oh',
       'relocating to hamilton county oh',
       'cincinnati oh interstate moving cost 2026',
       'ohio river cincinnati relocation',
@@ -81,15 +81,15 @@ export const cincinnatiOhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hamilton County as corporate transfer clusters, Kentucky and Indiana cross-border closings, and summer family relocations compress I-71 and I-75 schedules. Indiana and Kentucky origins benefit from short regional distances; California and Northeast relocations involve longer transit windows. Cincinnati hillside shuttle staging, Over-the-Rhine walk-up long carries, and Ohio River bridge scheduling can add $400–$2,800 at destination. Ranges reflect Indiana, Kentucky, Illinois, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 45202 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hamilton County as corporate transfer clusters, Kentucky and Indiana cross-border closings, and summer family relocations compress I-71 and I-75 schedules. Indiana and Kentucky origins benefit from short regional distances; California and Northeast relocations involve longer transit windows. Cincinnati hillside shuttle staging, Over-the-Rhine walk-up long carries, and Ohio River bridge scheduling can add $400–$2,800 at destination. Ranges reflect Indiana, Kentucky, Illinois, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 45202 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Fortune 500 corporate transfer clusters, Kentucky and Indiana cross-border closing dates, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-71 and I-75 corridor routes. Book 6–10 weeks ahead for Over-the-Rhine and Hyde Park closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Indiana, Kentucky, Illinois, and California consistently rank among the largest origin states for Cincinnati relocations, driven by corporate headquarters hiring, Over-the-Rhine arts revival, Ohio River riverfront character, housing affordability vs coastal metros, and cross-border spillover from Indianapolis, Louisville, and Chicago suburbs.',
+      title: 'Prominent Inbound States',
+      body: 'Indiana, Kentucky, Illinois, and California are consistently among the largest origin states for Cincinnati relocations, driven by corporate headquarters hiring, Over-the-Rhine arts revival, Ohio River riverfront character, housing affordability vs coastal metros, and cross-border spillover from Indianapolis, Louisville, and Chicago suburbs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const cincinnatiOhContent: CityHubContent = {
       heading: 'County-level mover coverage across the Cincinnati corridor',
       paragraphs: [
         'Hamilton County is the primary jurisdiction for Cincinnati city (ZIP 45202) and surrounding inner-ring suburbs. Our Hamilton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Over-the-Rhine shuttle deliveries, hillside accessorial protocols, and cross-border Kentucky and Indiana closing coordination.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Indiana, Kentucky, Illinois, and California into the Cincinnati Southwest River corridor. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your hillside property, narrow historic street, or walk-up requires it. Households still weighing Ohio corridors should cross-link to our Columbus guide for Silicon Heartland comparison, our Cleveland guide for lakefront healthcare-hub living, our Mentor guide for ranked suburban value, our Pennsylvania statewide hub, our Indiana statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45202.',
-        'Corporate headquarters hiring, Ohio River riverfront culture, and Over-the-Rhine arts revival shape neighborhood preferences across Cincinnati. Corporate professionals often target Hyde Park and Mount Adams for campus proximity and walkable retail. Urban buyers gravitate toward Over-the-Rhine loft and mixed-use corridors. Families frequently choose established suburban blocks near top-rated school zones in eastern Hamilton County. Wherever you land in Cincinnati, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Indiana, Kentucky, Illinois, and California into the Cincinnati Southwest River corridor. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your hillside property, narrow historic street, or walk-up requires it. Households still weighing Ohio corridors should cross-link to our Columbus guide for Silicon Heartland comparison, our Cleveland guide for lakefront healthcare-hub living, our Mentor guide for recognized suburban value, our Pennsylvania statewide hub, our Indiana statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45202.',
+        'Corporate headquarters hiring, Ohio River riverfront culture, and Over-the-Rhine arts revival shape neighborhood preferences across Cincinnati. Corporate professionals often target Hyde Park and Mount Adams for campus proximity and walkable retail. Urban buyers gravitate toward Over-the-Rhine loft and mixed-use corridors. Families frequently choose established suburban blocks near well-regarded school zones in eastern Hamilton County. Wherever you land in Cincinnati, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const cincinnatiOhContent: CityHubContent = {
     },
     {
       title: 'Moving to Mentor guide',
-      description: '#1 ranked Lake Erie city and shoreline value comparison.',
+      description: 'widely known Lake Erie city and shoreline value comparison.',
       href: '/moving-to/ohio/mentor-oh',
     },
     {
@@ -167,7 +167,7 @@ export const cincinnatiOhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const cincinnatiOhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for Over-the-Rhine shuttle staging, hillside long carries, and historic walk-up stairwell accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Cincinnati?',
+      question: 'When should I plan a move to Cincinnati?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hamilton County on I-71 and I-75 routes. Summer aligns with corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around Ohio River bridge weather events.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hamilton County on I-71 and I-75 routes. Summer aligns with corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around Ohio River bridge weather events.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -214,7 +214,7 @@ export const cincinnatiOhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Cincinnati?',
       answer:
-        'From Indiana, Kentucky, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Indiana, Kentucky, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $13,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or walk-up accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Cincinnati compare to Columbus for moving costs?',

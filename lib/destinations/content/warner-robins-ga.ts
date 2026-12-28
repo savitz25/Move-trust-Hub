@@ -7,12 +7,12 @@ export const warnerRobinsGaContent: CityHubContent = {
     title:
       'Moving to Warner Robins, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Warner Robins in Houston County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Robins Air Force Base, defense/aerospace hub, affordability, PCS relocations. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Warner Robins in Houston County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Robins Air Force Base, defense/aerospace hub, affordability, PCS relocations. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to warner robins ga',
       'warner robins ga movers',
       'cost to move to warner robins georgia',
-      'best moving companies warner robins ga',
+      'moving companies warner robins ga',
       'relocating to houston county ga',
       'warner robins ga interstate moving cost 2026',
       'robins air force base pcs moving',
@@ -82,15 +82,15 @@ export const warnerRobinsGaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Houston County as PCS relocation windows, Florida and Texas corporate transfer clusters, and summer family relocations before the school year compress carrier availability. Florida origins benefit from moderate Southeast distances; California relocations involve longer transit windows. Robins AFB corridor traffic peaks, new-construction cul-de-sac shuttle staging, and suburban long carries can add $300–$2,400 at destination. Ranges reflect Florida, Texas, California, and Carolinas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 31088 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Houston County as PCS relocation windows, Florida and Texas corporate transfer clusters, and summer family relocations before the school year compress carrier availability. Florida origins benefit from moderate Southeast distances; California relocations involve longer transit windows. Robins AFB corridor traffic peaks, new-construction cul-de-sac shuttle staging, and suburban long carries can add $300–$2,400 at destination. Ranges reflect Florida, Texas, California, and Carolinas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 31088 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with PCS relocation windows, Florida and Texas corporate transfer clusters, and Houston County school-year closings. Spring and fall offer more flexible carrier windows on I-75 and I-16 corridor routes. Book 6–10 weeks ahead for base-adjacent and Bonaire closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Florida, Texas, California, and the Carolinas consistently rank among the largest origin states for Warner Robins relocations, driven by Robins AFB PCS volume, defense-and-aerospace contractor hiring, heartland affordability, and households trading Metro Atlanta or coastal premiums for Houston County value.',
+      title: 'Prominent Inbound States',
+      body: 'Florida, Texas, California, and the Carolinas are consistently among the largest origin states for Warner Robins relocations, driven by Robins AFB PCS volume, defense-and-aerospace contractor hiring, heartland affordability, and households trading Metro Atlanta or coastal premiums for Houston County value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -103,7 +103,7 @@ export const warnerRobinsGaContent: CityHubContent = {
       paragraphs: [
         'Warner Robins has posted among Houston County\'s strongest heartland inbound profiles — a Robins Air Force Base growth story powered by sustained military PCS volume, Warner Robins Air Logistics Complex and defense-contractor employment, and housing affordability that makes Middle Georgia careers practical without Metro Atlanta price premiums. Buyers priced out of Buckhead, South Florida, or California metros discover they can target Watson Boulevard neighborhoods, Russell Parkway suburban inventory, or Bonaire new construction while keeping aerospace maintenance, logistics, healthcare, and base-adjacent employment within a manageable daily commute.',
         'The inbound mix reflects that affordability-and-stability value proposition. Military families executing PCS orders to Robins AFB represent a foundational inbound stream with predictable relocation windows and government relocation benefit considerations. Florida spillover households from Jacksonville, Tampa, and Orlando target Warner Robins at meaningful housing savings with genuine Houston County school access. Texas defense contractors and aerospace professionals cross state lines for contractor employment near the Air Logistics Complex. California value-seekers trade coastal metros for four-season heartland living with defense-economy stability. Compared to Atlanta\'s BeltLine urban density or Savannah\'s historic coastal premiums, Warner Robins skews toward defense-aerospace employment with among Georgia\'s strongest affordability-to-amenity ratios.',
-        'Houston County\'s Warner Robins footprint extends well beyond ZIP 31088. Base-adjacent communities along Russell Parkway and GA-247 attract military families wanting short commutes to Robins AFB gates. Watson Boulevard and downtown Warner Robins corridors deliver established suburban inventory with restaurant and retail density. Bonaire and Kathleen spillover capture new-construction subdivisions with top-rated school zones and I-75 employment reach toward Macon and Atlanta. Each address type creates different final-mile logistics — a base-adjacent townhouse, a Watson Boulevard colonial, and a Bonaire cul-de-sac new build should never share the same accessorial assumptions on a moving estimate.',
+        'Houston County\'s Warner Robins footprint extends well beyond ZIP 31088. Base-adjacent communities along Russell Parkway and GA-247 attract military families wanting short commutes to Robins AFB gates. Watson Boulevard and downtown Warner Robins corridors deliver established suburban inventory with restaurant and retail density. Bonaire and Kathleen spillover capture new-construction subdivisions with well-regarded school zones and I-75 employment reach toward Macon and Atlanta. Each address type creates different final-mile logistics — a base-adjacent townhouse, a Watson Boulevard colonial, and a Bonaire cul-de-sac new build should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Warner Robins against Atlanta, Savannah, or Pooler, factor in PCS timeline requirements, defense-contractor employment proximity, Florida and Texas closing-date pressure, and whether your carrier maintains direct linehaul from your origin state on I-75 and I-16 corridors. Warner Robins\' mix of base-adjacent housing, suburban colonials, and new construction means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -121,7 +121,7 @@ export const warnerRobinsGaContent: CityHubContent = {
       paragraphs: [
         'Houston County is the primary jurisdiction for Warner Robins city (ZIP 31088), Robins AFB corridor communities, Bonaire, Kathleen, and Perry spillover. Our Houston County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with PCS-aligned deliveries, base-corridor accessorial protocols, and cross-state closing coordination from Florida and Texas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, Texas, California, and the Carolinas into the Warner Robins heartland corridor. Pair a reputable interstate linehaul carrier with a Houston County local crew for final-mile shuttle service when your base-adjacent property, cul-de-sac, or new-construction community requires it. Households still weighing Georgia corridors should cross-link to our Atlanta guide for capital-city employment comparison, our Savannah guide for coastal port economy comparison, our Pooler guide for I-95 boomtown growth, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 31088.',
-        'Robins AFB stability, defense-aerospace employment, and heartland affordability shape neighborhood preferences across Warner Robins. Military families often target base-adjacent blocks along Russell Parkway for gate proximity and PCS-friendly inventory. Contractor professionals gravitate toward Watson Boulevard corridors for restaurant density and commute flexibility. Value-focused buyers frequently choose Bonaire and Kathleen new construction for modern inventory at lower per-square-foot costs than Metro Atlanta peers. Wherever you land in Warner Robins, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Robins AFB stability, defense-aerospace employment, and heartland affordability shape neighborhood preferences across Warner Robins. Military families often target base-adjacent blocks along Russell Parkway for gate proximity and PCS-friendly inventory. Contractor professionals gravitate toward Watson Boulevard corridors for restaurant density and commute flexibility. Value-focused buyers frequently choose Bonaire and Kathleen new construction for modern inventory at lower per-square-foot costs than Metro Atlanta peers. Wherever you land in Warner Robins, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -173,7 +173,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const warnerRobinsGaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and military household goods. Adjust expectations upward for base-corridor scheduling, new-construction cul-de-sac shuttles, and peak-season PCS windows.',
     },
     {
-      question: 'What is the best time of year to move to Warner Robins?',
+      question: 'When should I plan a move to Warner Robins?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Houston County on I-75 and I-16 routes. Summer aligns with PCS relocation peaks and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay heartland corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Houston County on I-75 and I-16 routes. Summer aligns with PCS relocation peaks and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay heartland corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const warnerRobinsGaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Warner Robins?',
       answer:
-        'From Florida, Texas, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, base-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Florida, Texas, California, and Carolinas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, base-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Warner Robins compare to Atlanta for moving costs?',

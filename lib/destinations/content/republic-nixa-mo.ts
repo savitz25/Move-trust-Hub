@@ -7,13 +7,13 @@ export const republicNixaMoContent: CityHubContent = {
     title:
       'Moving to Republic & Nixa, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Republic or Nixa in Christian County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive southwest Ozark sprawl, new-build subdivisions, Springfield proximity, Ozark hillsides. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Republic or Nixa in Christian County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive southwest Ozark sprawl, new-build subdivisions, Springfield proximity, Ozark hillsides. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to republic mo',
       'moving to nixa mo',
       'republic nixa mo movers',
       'cost to move to republic nixa missouri',
-      'best moving companies christian county mo',
+      'moving companies christian county mo',
       'republic nixa mo interstate moving cost 2026',
       'christian county mo relocation',
       'ozark southwest suburbs movers',
@@ -81,15 +81,15 @@ export const republicNixaMoContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Christian County as southwest Missouri builder closing clusters, new subdivision move-in waves, and Ozark outdoor-season demand compress I-44 and Highway 65 schedules. Arkansas and Kansas origins benefit from moderate regional distances — many Republic and Nixa inbound moves are Midwest-regional rather than cross-country. Ozark hillside shuttle staging, new-build HOA move-day reservations, and bluff driveway long carries can add $350–$2,400 at destination. Ranges reflect Arkansas, Texas, Kansas, Illinois, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 65738 and Nixa deliveries.',
+    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Christian County as southwest Missouri builder closing clusters, new subdivision move-in waves, and Ozark outdoor-season demand compress I-44 and Highway 65 schedules. Arkansas and Kansas origins benefit from moderate regional distances — many Republic and Nixa inbound moves are Midwest-regional rather than cross-country. Ozark hillside shuttle staging, new-build HOA move-day reservations, and bluff driveway long carries can add $350–$2,400 at destination. Ranges reflect Arkansas, Texas, Kansas, Illinois, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 65738 and Nixa deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Christian County school-district move-in dates, new-build subdivision closing waves, Ozark outdoor recreation season, and Springfield-area corporate transfer windows. Spring and fall offer more flexible carrier windows on I-44 and Highway 65 corridors. Book 8–10 weeks ahead for August move-in dates and summer builder closing clusters during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Arkansas, Texas, Kansas, Illinois, California, and Florida consistently rank among the largest origin states for Republic and Nixa relocations, driven by explosive southwest suburban growth, Springfield employment proximity, Ozark outdoor access, Christian County school quality, and households trading Northwest Arkansas, Dallas, and coastal premiums for Ozark family value.',
+      title: 'Prominent Inbound States',
+      body: 'Arkansas, Texas, Kansas, Illinois, California, and Florida are consistently among the largest origin states for Republic and Nixa relocations, driven by explosive southwest suburban growth, Springfield employment proximity, Ozark outdoor access, Christian County school quality, and households trading Northwest Arkansas, Dallas, and coastal premiums for Ozark family value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const republicNixaMoContent: CityHubContent = {
       paragraphs: [
         'Christian County is the primary jurisdiction for Republic (ZIP 65738), Nixa, and surrounding southwest Missouri growth communities. Our Christian County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Ozark hillside shuttle staging, new-build HOA-gated deliveries, and Nixa bluff driveway protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and South-Central lanes from Arkansas, Texas, Kansas, Illinois, and California into Christian County. Pair a reputable interstate linehaul carrier with a Christian County local crew for final-mile shuttle service when your Ozark hillside home, Republic builder cul-de-sac, or Nixa bluff property requires it. Households still weighing Missouri destinations should cross-link to our Springfield guide for Ozark urban value comparison, our Columbia guide for Mizzou intellectual culture, our Kansas City guide for Northland corporate corridor inventory, our St. Louis guide for Central West End urban value, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 65738 or Nixa.',
-        'Arkansas cross-border volume, new-build growth momentum, and Springfield employment spillover shape neighborhood preferences across Republic and Nixa. Young families and remote workers often target Republic new-builds for builder-community amenities and deliberate Springfield commute convenience. Established households gravitate toward Nixa hillside inventory for mature neighborhoods and Christian County school catchments. Arkansas spillover buyers frequently choose Ozark bluff properties for outdoor recreation and Table Rock Lake proximity at lower carrying costs than Bentonville alternatives. Texas transferees gravitate toward Republic subdivisions for new-construction inventory at Ozark price points. Wherever you land in Christian County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Arkansas cross-border volume, new-build growth momentum, and Springfield employment spillover shape neighborhood preferences across Republic and Nixa. Young families and remote workers often target Republic new-builds for builder-community amenities and deliberate Springfield commute convenience. Established households gravitate toward Nixa hillside inventory for mature neighborhoods and Christian County school catchments. Arkansas spillover buyers frequently choose Ozark bluff properties for outdoor recreation and Table Rock Lake proximity at lower carrying costs than Bentonville alternatives. Texas transferees gravitate toward Republic subdivisions for new-construction inventory at Ozark price points. Wherever you land in Christian County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const republicNixaMoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const republicNixaMoContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage workshop contents, patio furniture, and outdoor recreation gear. Adjust expectations upward for Ozark hillside shuttle truck staging, new-build HOA move-day reservations, and Nixa bluff driveway long carries.',
     },
     {
-      question: 'What is the best time of year to move to Republic or Nixa?',
+      question: 'When should I plan a move to Republic or Nixa?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Christian County on I-44 and Highway 65 routes. Summer aligns with builder closing clusters, school-district move-in windows, and Ozark outdoor recreation season (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Arkansas and Texas origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Christian County on I-44 and Highway 65 routes. Summer aligns with builder closing clusters, school-district move-in windows, and Ozark outdoor recreation season (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Arkansas and Texas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const republicNixaMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Republic or Nixa?',
       answer:
-        'From Arkansas, Texas, Kansas, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Ozark hillside or new-build accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Arkansas, Texas, Kansas, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Ozark hillside or new-build accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Republic/Nixa compare to Springfield for moving costs?',

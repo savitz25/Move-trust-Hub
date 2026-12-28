@@ -7,12 +7,12 @@ export const greenBayWiContent: CityHubContent = {
     title:
       'Moving to Green Bay, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Green Bay in Brown County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable community classic, Packers pride, Titletown District, Lambeau Field area. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Green Bay in Brown County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable community classic, Packers pride, Titletown District, Lambeau Field area. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to green bay wi',
       'green bay wisconsin movers',
       'cost to move to green bay wisconsin',
-      'best moving companies green bay wi',
+      'moving companies green bay wi',
       'relocating to brown county wi',
       'green bay wi interstate moving cost 2026',
       'titletown district green bay relocation',
@@ -81,15 +81,15 @@ export const greenBayWiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Brown County as school-year closing clusters, Titletown District builder move-in windows, and Illinois-Minnesota spillover family relocations compress I-43 and US-41 corridor schedules. Green Bay commands Fox Valley value-tier pricing — linehaul and destination accessorials often undercut Milwaukee premium suburbs from the same origin while exceeding western Wisconsin alternatives. Lambeau Field event-season shuttle staging, Titletown narrow-block long carries, and Fox River HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 54301 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Brown County as school-year closing clusters, Titletown District builder move-in windows, and Illinois-Minnesota spillover family relocations compress I-43 and US-41 corridor schedules. Green Bay commands Fox Valley value-tier pricing — linehaul and destination accessorials often undercut Milwaukee premium suburbs from the same origin while exceeding western Wisconsin alternatives. Lambeau Field event-season shuttle staging, Titletown narrow-block long carries, and Fox River HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 54301 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Brown County school-district closing clusters, Titletown District builder move-in windows, and Illinois-Minnesota spillover family relocations. August school-year peaks compress carrier availability on Green Bay and Oneida Street corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for De Pere closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida consistently rank among the largest origin states for Green Bay relocations, driven by affordable Fox Valley housing, Packers-and-Titletown community culture, Lambeau Field area neighborhood energy, and households trading Chicagoland, Twin Cities, and coastal premiums for Brown County\'s attainable family inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida are consistently among the largest origin states for Green Bay relocations, driven by affordable Fox Valley housing, Packers-and-Titletown community culture, Lambeau Field area neighborhood energy, and households trading Chicagoland, Twin Cities, and coastal premiums for Brown County\'s attainable family inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const greenBayWiContent: CityHubContent = {
       paragraphs: [
         'Brown County is the primary jurisdiction for Green Bay (ZIP 54301), De Pere, Ashwaubenon, Howard, and surrounding Fox Valley northeast Wisconsin communities. Our Brown County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with De Pere cul-de-sac shuttle deliveries, Titletown District narrow-street protocols, and Lambeau Field area accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Green Bay Brown County corridor. Pair a reputable interstate linehaul carrier with a Brown County local crew for final-mile shuttle service when your De Pere cul-de-sac, Titletown walk-up, or Ashwaubenon HOA-gated home requires it. Households still weighing Wisconsin destinations should cross-link to our Appleton guide for Fox Valley Lawrence University comparison, our Madison guide for UW-Madison isthmus culture, our Milwaukee and Brookfield guides for premium Lake Country alternatives, our Eau Claire guide for western Wisconsin creative renaissance, our La Crosse guide for Mississippi bluff character, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 54301.',
-        'Fox Valley manufacturing employment, Brown County school-boundary demand, and Illinois-Minnesota affordable-housing spillover shape neighborhood preferences across Green Bay. Corporate professionals often target De Pere and Ashwaubenon for school-outcome prestige and deliberate I-41 commute alignment toward Appleton and Milwaukee. Families prioritizing Titletown walkability gravitate toward Lambeau-adjacent corridors while preserving Brown County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Howard-Suamico and Ashwaubenon corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Fox Valley premiums versus central Wisconsin alternatives. Wherever you land in Green Bay, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Fox Valley manufacturing employment, Brown County school-boundary demand, and Illinois-Minnesota affordable-housing spillover shape neighborhood preferences across Green Bay. Corporate professionals often target De Pere and Ashwaubenon for school-outcome prestige and deliberate I-41 commute alignment toward Appleton and Milwaukee. Families prioritizing Titletown walkability gravitate toward Lambeau-adjacent corridors while preserving Brown County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Howard-Suamico and Ashwaubenon corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Fox Valley premiums versus central Wisconsin alternatives. Wherever you land in Green Bay, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const greenBayWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const greenBayWiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for De Pere cul-de-sac shuttle truck staging, Titletown District narrow-block long carries, and Fox River HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Green Bay?',
+      question: 'When should I plan a move to Green Bay?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Brown County on I-43 routes. Summer aligns with school-year closing clusters and Titletown builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois and Minnesota origins. Avoid Lambeau Field game weekends when possible — event-season parking restrictions can complicate Titletown and stadium-corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Brown County on I-43 routes. Summer aligns with school-year closing clusters and Titletown builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois and Minnesota origins. Avoid Lambeau Field game weekends when possible — event-season parking restrictions can complicate Titletown and stadium-corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const greenBayWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Green Bay?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, De Pere or Titletown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, De Pere or Titletown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Green Bay compare to Milwaukee for moving costs?',

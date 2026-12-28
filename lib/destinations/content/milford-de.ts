@@ -7,12 +7,12 @@ export const milfordDeContent: CityHubContent = {
     title:
       'Moving to Milford, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Milford on the Mispillion River? Compare FMCSA-verified movers, estimate Kent County interstate costs with our free calculator, and research carriers in our independent directory. Riverwalk, downtown arts district, creative community. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Milford on the Mispillion River? Compare FMCSA-licensed movers, estimate Kent County interstate costs with our free calculator, and research carriers in our independent directory. Riverwalk, downtown arts district, creative community. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to milford de',
       'milford delaware movers',
       'cost to move to milford de',
-      'best moving companies milford delaware',
+      'moving companies milford delaware',
       'relocating to kent county de',
       'mispillion river delaware movers',
       'milford de interstate moving cost 2026',
@@ -81,15 +81,15 @@ export const milfordDeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Kent County as Route 1 beach traffic, Slaughter Beach seasonal demand, and school-year closing windows compress carrier schedules. Pennsylvania and Maryland origins benefit from short Mid-Atlantic distances — many Milford inbound moves are regional rather than cross-country. Riverwalk elevator fees, downtown narrow-street shuttle staging, and Slaughter Beach long-carry accessorials can add $400–$2,500 at destination. Ranges reflect Pennsylvania, Maryland, New Jersey, Virginia, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19963 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Kent County as Route 1 beach traffic, Slaughter Beach seasonal demand, and school-year closing windows compress carrier schedules. Pennsylvania and Maryland origins benefit from short Mid-Atlantic distances — many Milford inbound moves are regional rather than cross-country. Riverwalk elevator fees, downtown narrow-street shuttle staging, and Slaughter Beach long-carry accessorials can add $400–$2,500 at destination. Ranges reflect Pennsylvania, Maryland, New Jersey, Virginia, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19963 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Route 1 beach-traffic peaks, Slaughter Beach summer occupancy, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on the Mispillion River corridor. Book 6–10 weeks ahead for Riverwalk closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Pennsylvania, Maryland, New Jersey, Virginia, and Florida consistently rank among the largest origin states for Milford relocations, driven by creative-economy remote work, riverfront lifestyle demand, tax-advantaged Delaware positioning, and households trading Rehoboth Beach premiums for Kent County arts-corridor inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Pennsylvania, Maryland, New Jersey, Virginia, and Florida are consistently among the largest origin states for Milford relocations, driven by creative-economy remote work, riverfront lifestyle demand, tax-advantaged Delaware positioning, and households trading Rehoboth Beach premiums for Kent County arts-corridor inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const milfordDeContent: CityHubContent = {
       paragraphs: [
         'Kent County is the primary jurisdiction for Milford (ZIP 19963), Dover, and Smyrna, with Sussex County spillover serving Slaughter Beach and coastal approach addresses. Our Kent County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Riverwalk elevator protocols, downtown Milford shuttle staging, and Slaughter Beach seasonal access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Pennsylvania, Maryland, New Jersey, and Florida into Kent County. Pair a reputable interstate linehaul carrier with a Kent or Sussex County local crew for final-mile shuttle service when your downtown Victorian, Riverwalk condo, or Slaughter Beach cottage requires it. Households still weighing Delaware destinations should cross-link to our Dover guide for state capital and military comparison, our Lewes guide for Cape Henlopen shoreline luxury, our Rehoboth Beach guide for boardwalk summer-capital energy, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19963.',
-        'Creative-economy migration, riverfront redevelopment, and Sussex spillover buying shape neighborhood preferences across Milford. Remote workers and artists often target downtown Milford and Riverwalk for walkable gallery-district living. Families prioritizing schools gravitate toward western Milford and Route 1 suburban inventory. Coastal lifestyle buyers frequently choose Slaughter Beach spillover cottages for Delaware Bay access without Rehoboth premiums. Wherever you land in Milford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Creative-economy migration, riverfront redevelopment, and Sussex spillover buying shape neighborhood preferences across Milford. Remote workers and artists often target downtown Milford and Riverwalk for walkable gallery-district living. Families prioritizing schools gravitate toward western Milford and Route 1 suburban inventory. Coastal lifestyle buyers frequently choose Slaughter Beach spillover cottages for Delaware Bay access without Rehoboth premiums. Wherever you land in Milford, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const milfordDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const milfordDeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, and patio furniture. Adjust expectations upward for Riverwalk COI and elevator fees, downtown shuttle truck staging, and Slaughter Beach long-carry accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Milford?',
+      question: 'When should I plan a move to Milford?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Kent County on Route 1 and Mispillion River corridors. Summer aligns with beach-traffic peaks and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around holiday gallery-event weekends downtown.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Kent County on Route 1 and Mispillion River corridors. Summer aligns with beach-traffic peaks and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around holiday gallery-event weekends downtown.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const milfordDeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Milford?',
       answer:
-        'From Pennsylvania, Maryland, New Jersey, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Riverwalk or Slaughter Beach accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Pennsylvania, Maryland, New Jersey, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Riverwalk or Slaughter Beach accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Milford compare to Lewes for moving costs?',

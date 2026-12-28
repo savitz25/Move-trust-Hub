@@ -7,12 +7,12 @@ export const homerAkContent: CityHubContent = {
     title:
       'Moving to Homer, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Homer at the End of the Road on the Kenai Peninsula? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Artsy Spit community, halibut fishing capital, Road System terminus. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Homer at the End of the Road on the Kenai Peninsula? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Artsy Spit community, halibut fishing capital, Road System terminus. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to homer ak',
       'homer ak movers',
       'cost to move to homer alaska',
-      'best moving companies homer ak',
+      'moving companies homer ak',
       'relocating to kenai peninsula ak',
       'homer ak interstate moving cost 2026',
       'end of the road alaska relocation',
@@ -81,15 +81,15 @@ export const homerAkContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kenai Peninsula Borough as Washington and California corporate transfer clusters, summer family relocations before the school year, and halibut fishing-season traffic on Sterling Highway compress carrier availability. Washington origins benefit from shorter Pacific Northwest corridor distances; California, Texas, and Colorado relocations involve longer transit windows. Homer bluff and hillside long carries, Spit-adjacent delivery staging, End-of-the-Road Sterling Highway shuttle requirements, and winter mud-season accessorials can add $500–$3,500 at destination. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 99603 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kenai Peninsula Borough as Washington and California corporate transfer clusters, summer family relocations before the school year, and halibut fishing-season traffic on Sterling Highway compress carrier availability. Washington origins benefit from shorter Pacific Northwest corridor distances; California, Texas, and Colorado relocations involve longer transit windows. Homer bluff and hillside long carries, Spit-adjacent delivery staging, End-of-the-Road Sterling Highway shuttle requirements, and winter mud-season accessorials can add $500–$3,500 at destination. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 99603 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Washington and California corporate transfer clusters, Kenai Peninsula Borough school-year closings, and summer halibut fishing-season traffic on the Sterling Highway End-of-the-Road corridor. Late spring and early fall offer more flexible carrier windows on Alaska Highway routes. Book 6–10 weeks ahead for Homer closings during peak windows, and avoid scheduling delivery days that overlap with major halibut derby weekends when Spit and highway traffic spikes.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Washington, California, Texas, and Colorado consistently rank among the largest origin states for Homer relocations, driven by artsy End-of-the-Road lifestyle reputation, halibut fishing capital culture, Kachemak Bay scenic appeal, tourism and creative-economy employment, and households trading Lower 48 metros for Alaska\'s most distinctive small-city character.',
+      title: 'Prominent Inbound States',
+      body: 'Washington, California, Texas, and Colorado are consistently among the largest origin states for Homer relocations, driven by artsy End-of-the-Road lifestyle reputation, halibut fishing capital culture, Kachemak Bay scenic appeal, tourism and creative-economy employment, and households trading Lower 48 metros for Alaska\'s most distinctive small-city character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const homerAkContent: CityHubContent = {
       paragraphs: [
         'Kenai Peninsula Borough is the primary jurisdiction for Homer city (ZIP 99603), Soldotna, and Kenai. Our Kenai Peninsula Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Sterling Highway End-of-the-Road deliveries, bluff and hillside long carries, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into Homer via the Alaska Highway and Sterling Highway terminus. Pair a reputable interstate linehaul carrier with a Kenai Peninsula Borough local crew for final-mile shuttle service when your property, steep bluff driveway, or Spit-area traffic window requires it. Households still weighing Alaska corridors should cross-link to our Soldotna guide for central-peninsula healthcare and Kenai River recreation, our Kenai guide for coastal petrochemical and fishing economy, our Anchorage guide for urban hub employment, our Sitka guide for Southeast island safety, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99603.',
-        'Artsy End-of-the-Road living, halibut fishing capital culture, and Kachemak Bay scenic appeal shape neighborhood preferences across Homer. Creative professionals and retirees often target East End bluff and West Hill neighborhoods for bay views and trail access. Tourism and fishing workers gravitate toward Spit-adjacent and downtown inventory for harbor commute flexibility. Remote workers frequently choose hillside properties with gallery and festival culture a short drive away. Wherever you land in Homer, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Artsy End-of-the-Road living, halibut fishing capital culture, and Kachemak Bay scenic appeal shape neighborhood preferences across Homer. Creative professionals and retirees often target East End bluff and West Hill neighborhoods for bay views and trail access. Tourism and fishing workers gravitate toward Spit-adjacent and downtown inventory for harbor commute flexibility. Remote workers frequently choose hillside properties with gallery and festival culture a short drive away. Wherever you land in Homer, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -147,7 +147,7 @@ export const homerAkContent: CityHubContent = {
     },
     {
       title: 'Moving to Sitka guide',
-      description: '#1 safest Alaska city, maritime heritage, and Southeast island comparison.',
+      description: 'statewide safest Alaska city, maritime heritage, and Southeast island comparison.',
       href: '/moving-to/alaska/sitka-ak',
     },
     {
@@ -172,7 +172,7 @@ export const homerAkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,7 +207,7 @@ export const homerAkContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, fishing gear, kayaks, art studio equipment, and home-office setups. Adjust expectations upward for bluff and hillside long carries, Spit-adjacent staging, and peak-season Sterling Highway End-of-the-Road corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Homer?',
+      question: 'When should I plan a move to Homer?',
       answer:
         'Late spring through early fall (May–September) typically offers the most reliable Road System access into Homer on Alaska Highway and Sterling Highway routes. Summer aligns with Washington and California corporate transfer clusters and family moves before the school year — book 6–10 weeks ahead during peak windows. Winter moves face mud-season driveway conditions, Kachemak Bay weather delays, and shorter daylight that can extend delivery spreads.',
     },
@@ -219,7 +219,7 @@ export const homerAkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Homer?',
       answer:
-        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, bluff and hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, bluff and hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Homer compare to Soldotna for moving costs?',

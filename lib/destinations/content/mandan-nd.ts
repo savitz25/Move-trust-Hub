@@ -7,12 +7,12 @@ export const mandanNdContent: CityHubContent = {
     title:
       'Moving to Mandan, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Mandan in Morton County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic western alternative across the Missouri from Bismarck, Fort Abraham Lincoln, downtown Mandan. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Mandan in Morton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic western alternative across the Missouri from Bismarck, Fort Abraham Lincoln, downtown Mandan. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to mandan nd',
       'mandan north dakota movers',
       'cost to move to mandan north dakota',
-      'best moving companies mandan nd',
+      'moving companies mandan nd',
       'relocating to morton county nd',
       'mandan nd interstate moving cost 2026',
       'bismarck mandan capital corridor relocation',
@@ -81,15 +81,15 @@ export const mandanNdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Morton County as state-government transfer closing clusters, school-year family relocations, and Bismarck-Mandan dual-city move-in windows compress I-94 capital corridor schedules. Mandan commands value-tier pricing — generally lower than Fargo, Horace, and western energy corridors from the same origin while remaining competitive with Bismarck delivery. Downtown Mandan narrow-street shuttle staging, Fort Abraham Lincoln-area long carries, and west-bank cul-de-sac constraints can add $350–$2,800 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 58554 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Morton County as state-government transfer closing clusters, school-year family relocations, and Bismarck-Mandan dual-city move-in windows compress I-94 capital corridor schedules. Mandan commands value-tier pricing — generally lower than Fargo, Horace, and western energy corridors from the same origin while remaining competitive with Bismarck delivery. Downtown Mandan narrow-street shuttle staging, Fort Abraham Lincoln-area long carries, and west-bank cul-de-sac constraints can add $350–$2,800 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 58554 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Morton County school-district closing clusters, state-government transfer windows, and Bismarck-Mandan dual-city move-in peaks. August legislative-session adjacency and summer recreation season compress carrier availability on I-94 capital corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for downtown Mandan closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'South Dakota, Montana, Minnesota, California, Texas, New York, and Florida consistently rank among the largest origin states for Mandan relocations, driven by historic western character, Bismarck employment proximity, Fort Abraham Lincoln recreation access, and households trading Sioux Falls, Billings, and coastal premiums for Morton County\'s value-tier capital-corridor inventory.',
+      title: 'Prominent Inbound States',
+      body: 'South Dakota, Montana, Minnesota, California, Texas, New York, and Florida are consistently among the largest origin states for Mandan relocations, driven by historic western character, Bismarck employment proximity, Fort Abraham Lincoln recreation access, and households trading Sioux Falls, Billings, and coastal premiums for Morton County\'s value-tier capital-corridor inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const mandanNdContent: CityHubContent = {
       paragraphs: [
         'Morton County is the primary jurisdiction for Mandan (ZIP 58554) and surrounding Missouri River west-bank communities. Our Morton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Mandan narrow-street shuttle deliveries, Fort Abraham Lincoln-area access protocols, and west-bank subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains lanes from South Dakota, Montana, Minnesota, and Texas into the Mandan Morton corridor. Pair a reputable interstate linehaul carrier with a Morton County local crew for final-mile shuttle service when your downtown Mandan historic home, Fort Abraham Lincoln-adjacent ranch, or west-bank cul-de-sac requires it. Households still weighing North Dakota destinations should cross-link to our Bismarck guide for polished capital core and state-government comparison, our Dickinson guide for Badlands gateway energy corridors, our Williston guide for Bakken employment king inventory, our Minot guide for Magic City Air Force Base living, our Fargo guide for Red River Valley tech pioneer culture, our Horace guide for explosive growth south of Fargo, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58554.',
-        'Bismarck employment density, Morton County value-tier demand, and South Dakota-Montana affordable-housing spillover shape neighborhood preferences across Mandan. State-government professionals often target west-bank subdivisions for Bismarck commute alignment and deliberate value-tier savings. Families prioritizing historic western character gravitate toward downtown Mandan corridors while preserving Morton County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Fort Abraham Lincoln-adjacent ranches for recreation proximity at lower carrying costs than coastal metros. Wherever you land in Mandan, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Bismarck employment density, Morton County value-tier demand, and South Dakota-Montana affordable-housing spillover shape neighborhood preferences across Mandan. State-government professionals often target west-bank subdivisions for Bismarck commute alignment and deliberate value-tier savings. Families prioritizing historic western character gravitate toward downtown Mandan corridors while preserving Morton County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Fort Abraham Lincoln-adjacent ranches for recreation proximity at lower carrying costs than coastal metros. Wherever you land in Mandan, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const mandanNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const mandanNdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, snow blowers, and outdoor recreation gear. Adjust expectations upward for downtown Mandan narrow-street shuttle truck staging, Fort Abraham Lincoln-area long carries, and west-bank cul-de-sac constraints.',
     },
     {
-      question: 'What is the best time of year to move to Mandan?',
+      question: 'When should I plan a move to Mandan?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Morton County on I-94 capital corridor routes. Summer aligns with school-year closing clusters and state-government transfer windows (May–September) — book 6–10 weeks ahead during peak windows. Winter moves require cold-weather handling and flexible delivery spreads on I-94 western routes.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Morton County on I-94 capital corridor routes. Summer aligns with school-year closing clusters and state-government transfer windows (May–September) — book 6–10 weeks ahead during peak windows. Winter moves require cold-weather handling and flexible delivery spreads on I-94 western routes.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const mandanNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Mandan?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown Mandan or west-bank accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown Mandan or west-bank accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Mandan compare to Bismarck for moving costs?',

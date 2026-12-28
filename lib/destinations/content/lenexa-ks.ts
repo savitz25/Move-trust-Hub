@@ -7,12 +7,12 @@ export const lenexaKsContent: CityHubContent = {
     title:
       'Moving to Lenexa, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lenexa in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Modern suburban pioneer, Lenexa City Center, Sar-Ko-Par trails, Legler and Renner Heights. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lenexa in Johnson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Modern suburban pioneer, Lenexa City Center, Sar-Ko-Par trails, Legler and Renner Heights. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lenexa ks',
       'lenexa ks movers',
       'cost to move to lenexa kansas',
-      'best moving companies lenexa ks',
+      'moving companies lenexa ks',
       'relocating to johnson county ks',
       'lenexa ks interstate moving cost 2026',
       'lenexa city center relocation',
@@ -81,15 +81,15 @@ export const lenexaKsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Lenexa City Center closing clusters, school-district move-in windows, and Kansas City corporate transfer season compress I-435 and K-10 schedules. Missouri origins benefit from short cross-state-line distances — many Lenexa inbound moves are regional rather than cross-country. City Center high-rise COI fees, Sar-Ko-Par area HOA move-day reservations, and Renner Heights shuttle staging can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 66219 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Lenexa City Center closing clusters, school-district move-in windows, and Kansas City corporate transfer season compress I-435 and K-10 schedules. Missouri origins benefit from short cross-state-line distances — many Lenexa inbound moves are regional rather than cross-country. City Center high-rise COI fees, Sar-Ko-Par area HOA move-day reservations, and Renner Heights shuttle staging can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 66219 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Lenexa City Center closing clusters, Johnson County school-district move-in dates, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-435 and K-10 corridors. Book 6–10 weeks ahead for City Center closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Missouri, California, Illinois, Texas, and New York consistently rank among the largest origin states for Lenexa relocations, driven by Lenexa City Center walkability, Sar-Ko-Par trail lifestyle, balanced Johnson County school access, and households trading coastal walkability premiums and Missouri-side commute friction for deliberate suburban urbanism.',
+      title: 'Prominent Inbound States',
+      body: 'Missouri, California, Illinois, Texas, and New York are consistently among the largest origin states for Lenexa relocations, driven by Lenexa City Center walkability, Sar-Ko-Par trail lifestyle, balanced Johnson County school access, and households trading coastal walkability premiums and Missouri-side commute friction for deliberate suburban urbanism.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lenexaKsContent: CityHubContent = {
       paragraphs: [
         'Johnson County is the primary jurisdiction for Lenexa (ZIP 66219), Overland Park, Olathe, Leawood, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with City Center tower protocols, Sar-Ko-Par trail-area HOA reservations, and Renner Heights shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your City Center high-rise, Sar-Ko-Par cul-de-sac, or Legler established street requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Blue Valley and Corporate Woods comparison, our Olathe guide for Olathe USD 233 and Lake Olathe family inventory, our Leawood guide for premium estate living, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66219.',
-        'City Center walkability demand, Sar-Ko-Par trail lifestyle, and Missouri state-line spillover shape neighborhood preferences across Lenexa. Young professionals and remote workers often target City Center for mixed-use tower living with trail access. Active families frequently choose Sar-Ko-Par trail-adjacent inventory for outdoor connectivity. Established households gravitate toward Legler and Renner Heights for mature neighborhood character with Johnson County school access. Wherever you land in Lenexa, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'City Center walkability demand, Sar-Ko-Par trail lifestyle, and Missouri state-line spillover shape neighborhood preferences across Lenexa. Young professionals and remote workers often target City Center for mixed-use tower living with trail access. Active families frequently choose Sar-Ko-Par trail-adjacent inventory for outdoor connectivity. Established households gravitate toward Legler and Renner Heights for mature neighborhood character with Johnson County school access. Wherever you land in Lenexa, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const lenexaKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const lenexaKsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for City Center COI fees, Sar-Ko-Par area HOA move-day reservations, and Renner Heights shuttle truck staging.',
     },
     {
-      question: 'What is the best time of year to move to Lenexa?',
+      question: 'When should I plan a move to Lenexa?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Johnson County on I-435 and K-10 routes. Summer aligns with builder closing season and Johnson County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Missouri and California origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Johnson County on I-435 and K-10 routes. Summer aligns with builder closing season and Johnson County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Missouri and California origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const lenexaKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lenexa?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, City Center or Sar-Ko-Par accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, City Center or Sar-Ko-Par accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lenexa compare to Overland Park for moving costs?',

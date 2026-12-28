@@ -7,12 +7,12 @@ export const laCrosseWiContent: CityHubContent = {
     title:
       'Moving to La Crosse, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to La Crosse in La Crosse County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Mississippi jewel, UW-La Crosse, Grandad Bluff, bluff homes. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to La Crosse in La Crosse County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Mississippi jewel, UW-La Crosse, Grandad Bluff, bluff homes. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to la crosse wi',
       'la crosse wisconsin movers',
       'cost to move to la crosse wisconsin',
-      'best moving companies la crosse wi',
+      'moving companies la crosse wi',
       'relocating to la crosse county wi',
       'la crosse wi interstate moving cost 2026',
       'grandad bluff la crosse relocation',
@@ -81,15 +81,15 @@ export const laCrosseWiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into La Crosse County as school-year closing clusters, UW-La Crosse semester move-in windows, and Minnesota-Iowa spillover family relocations compress I-90 and US-14 corridor schedules. La Crosse commands Fox Valley and western Wisconsin value-tier pricing — linehaul and destination accessorials often undercut Milwaukee premium suburbs from the same origin. Grandad Bluff hillside shuttle staging, riverfront narrow-block long carries, and bluff-home driveway restrictions can add $400–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 54601 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into La Crosse County as school-year closing clusters, UW-La Crosse semester move-in windows, and Minnesota-Iowa spillover family relocations compress I-90 and US-14 corridor schedules. La Crosse commands Fox Valley and western Wisconsin value-tier pricing — linehaul and destination accessorials often undercut Milwaukee premium suburbs from the same origin. Grandad Bluff hillside shuttle staging, riverfront narrow-block long carries, and bluff-home driveway restrictions can add $400–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 54601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with La Crosse County school-district closing clusters, UW-La Crosse semester move-in windows, and Minnesota-Iowa spillover family relocations. August school-year peaks compress carrier availability on Grandad Bluff and downtown riverfront corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Onalaska closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida consistently rank among the largest origin states for La Crosse relocations, driven by scenic Mississippi bluff living, UW-La Crosse academic culture, Grandad Bluff recreation access, and households trading Twin Cities, Chicagoland, and coastal premiums for La Crosse County\'s attainable bluff-home inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida are consistently among the largest origin states for La Crosse relocations, driven by scenic Mississippi bluff living, UW-La Crosse academic culture, Grandad Bluff recreation access, and households trading Twin Cities, Chicagoland, and coastal premiums for La Crosse County\'s attainable bluff-home inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const laCrosseWiContent: CityHubContent = {
       paragraphs: [
         'La Crosse County is the primary jurisdiction for La Crosse city (ZIP 54601), Onalaska, Holmen, and surrounding western Wisconsin Mississippi bluff communities. Our La Crosse County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Grandad Bluff hillside shuttle deliveries, downtown riverfront narrow-street protocols, and bluff-home driveway accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Minnesota, Illinois, Iowa, and Michigan into the La Crosse Mississippi bluff corridor. Pair a reputable interstate linehaul carrier with a La Crosse County local crew for final-mile shuttle service when your Grandad Bluff hillside home, riverfront walk-up, or Onalaska HOA-gated subdivision requires it. Households still weighing Wisconsin and Minnesota corridors should cross-link to our Eau Claire guide for creative western Wisconsin comparison, our Madison guide for UW-Madison isthmus culture, our Green Bay guide for Fox Valley affordability, our Rochester MN guide for Mayo Clinic corridor comparison, our Duluth guide for Lake Superior north-country alternatives, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 54601.',
-        'Healthcare employment density, UW-La Crosse academic culture, and Minnesota-Iowa bluff-country spillover shape neighborhood preferences across La Crosse. Medical professionals often target Onalaska and French Island for school-outcome prestige and deliberate I-90 commute alignment toward Rochester and Eau Claire. Families prioritizing Grandad Bluff recreation gravitate toward hillside inventory with panoramic trail access. California, Texas, New York, and Florida remote workers frequently choose downtown riverfront condos and Onalaska corridor ranches for walkable culture at lower carrying costs than coastal metros — though bluff-home premiums exceed flat western Wisconsin alternatives. Wherever you land in La Crosse, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes on steep bluff streets.',
+        'Healthcare employment density, UW-La Crosse academic culture, and Minnesota-Iowa bluff-country spillover shape neighborhood preferences across La Crosse. Medical professionals often target Onalaska and French Island for school-outcome prestige and deliberate I-90 commute alignment toward Rochester and Eau Claire. Families prioritizing Grandad Bluff recreation gravitate toward hillside inventory with panoramic trail access. California, Texas, New York, and Florida remote workers frequently choose downtown riverfront condos and Onalaska corridor ranches for walkable culture at lower carrying costs than coastal metros — though bluff-home premiums exceed flat western Wisconsin alternatives. Wherever you land in La Crosse, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes on steep bluff streets.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const laCrosseWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const laCrosseWiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, kayak gear, and outdoor recreation equipment. Adjust expectations upward for Grandad Bluff hillside shuttle truck staging, riverfront narrow-block long carries, and bluff-home driveway restrictions.',
     },
     {
-      question: 'What is the best time of year to move to La Crosse?',
+      question: 'When should I plan a move to La Crosse?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into La Crosse County on I-90 routes. Summer aligns with school-year closing clusters and UW-La Crosse semester move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins. Winter moves are feasible but plan for Mississippi bluff snow-weather scheduling flexibility on steep hillside streets.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into La Crosse County on I-90 routes. Summer aligns with school-year closing clusters and UW-La Crosse semester move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins. Winter moves are feasible but plan for Mississippi bluff snow-weather scheduling flexibility on steep hillside streets.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const laCrosseWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to La Crosse?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Grandad Bluff or riverfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Grandad Bluff or riverfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does La Crosse compare to Rochester for moving costs?',

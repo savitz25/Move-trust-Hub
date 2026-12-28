@@ -7,12 +7,12 @@ export const brookfieldWiContent: CityHubContent = {
     title:
       'Moving to Brookfield, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Brookfield in Waukesha County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Premium Milwaukee standard, West suburb excellence, Brookfield Hills, Pilgrim Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Brookfield in Waukesha County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Premium Milwaukee standard, West suburb excellence, Brookfield Hills, Pilgrim Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to brookfield wi',
       'brookfield wisconsin movers',
       'cost to move to brookfield wisconsin',
-      'best moving companies brookfield wi',
+      'moving companies brookfield wi',
       'relocating to waukesha county wi',
       'brookfield wi interstate moving cost 2026',
       'milwaukee west suburb movers',
@@ -81,15 +81,15 @@ export const brookfieldWiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Waukesha County as school-year closing clusters, I-94 Chicagoland spillover relocations, Brookfield Hills builder move-in windows, and summer family transfers compress I-94 and Milwaukee West suburb corridor schedules. Brookfield commands Milwaukee premium tier pricing — linehaul and destination accessorials often exceed Fox Valley and western Wisconsin alternatives from the same origin. Brookfield Hills cul-de-sac shuttle truck staging, Pilgrim Park HOA move-day reservations, and West suburb long carries can add $450–$3,400 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 53045 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Waukesha County as school-year closing clusters, I-94 Chicagoland spillover relocations, Brookfield Hills builder move-in windows, and summer family transfers compress I-94 and Milwaukee West suburb corridor schedules. Brookfield commands Milwaukee premium tier pricing — linehaul and destination accessorials often exceed Fox Valley and western Wisconsin alternatives from the same origin. Brookfield Hills cul-de-sac shuttle truck staging, Pilgrim Park HOA move-day reservations, and West suburb long carries can add $450–$3,400 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 53045 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Waukesha County school-district closing clusters, I-94 Chicagoland spillover family relocations, and Brookfield Hills builder move-in windows. August school-year peaks compress carrier availability on Pilgrim Park corridors and I-94 approaches. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Brookfield Hills closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida consistently rank among the largest origin states for Brookfield relocations, driven by premium Milwaukee standard school outcomes, I-94 tax-and-cost arbitrage from Chicagoland, Brookfield Hills inventory prestige, and households trading North Shore, Twin Cities, and coastal premiums for Waukesha County West suburb character.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida are consistently among the largest origin states for Brookfield relocations, driven by premium Milwaukee standard school outcomes, I-94 tax-and-cost arbitrage from Chicagoland, Brookfield Hills inventory prestige, and households trading North Shore, Twin Cities, and coastal premiums for Waukesha County West suburb character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const brookfieldWiContent: CityHubContent = {
       paragraphs: [
         'Waukesha County is the primary jurisdiction for Brookfield (ZIP 53045), Oconomowoc, and surrounding Milwaukee West suburb and Lake Country communities. Our Waukesha County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Brookfield Hills cul-de-sac shuttle deliveries, Pilgrim Park HOA protocols, and I-94 corridor closing coordination from Illinois origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-94 lanes from Illinois, Minnesota, Michigan, and Iowa into the Brookfield Waukesha corridor. Pair a reputable interstate linehaul carrier with a Waukesha County local crew for final-mile shuttle service when your Brookfield Hills cul-de-sac, Pilgrim Park HOA-gated home, or West suburb townhome requires it. Households still weighing Wisconsin destinations should cross-link to our Oconomowoc guide for Lac La Belle Lake Country comparison, our Whitefish Bay guide for elite North Shore enclave inventory, our Madison guide for UW-Madison isthmus lake culture, our Verona guide for Epic Systems tech sandbox, our Appleton guide for Fox Valley powerhouse employment, our Green Bay guide for Titletown affordability, our Eau Claire guide for creative western Wisconsin character, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53045.',
-        'Milwaukee employment density, I-94 Chicagoland spillover, and Waukesha County school-boundary demand shape neighborhood preferences across Brookfield. Corporate professionals often target Brookfield Hills for school-outcome prestige and deliberate Milwaukee commute alignment. Families prioritizing established suburban inventory gravitate toward Pilgrim Park corridors while preserving Waukesha County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose West suburb townhomes for newer-build inventory at lower carrying costs than coastal metros — though still at Milwaukee premium tier pricing versus Fox Valley alternatives. Wherever you land in Brookfield, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Milwaukee employment density, I-94 Chicagoland spillover, and Waukesha County school-boundary demand shape neighborhood preferences across Brookfield. Corporate professionals often target Brookfield Hills for school-outcome prestige and deliberate Milwaukee commute alignment. Families prioritizing established suburban inventory gravitate toward Pilgrim Park corridors while preserving Waukesha County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose West suburb townhomes for newer-build inventory at lower carrying costs than coastal metros — though still at Milwaukee premium tier pricing versus Fox Valley alternatives. Wherever you land in Brookfield, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const brookfieldWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const brookfieldWiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Brookfield Hills cul-de-sac shuttle truck staging, Pilgrim Park HOA move-day reservations, and West suburb long carries.',
     },
     {
-      question: 'What is the best time of year to move to Brookfield?',
+      question: 'When should I plan a move to Brookfield?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Waukesha County on I-94 routes. Summer aligns with school-year closing clusters and Chicagoland spillover relocations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Waukesha County on I-94 routes. Summer aligns with school-year closing clusters and Chicagoland spillover relocations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const brookfieldWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Brookfield?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Brookfield Hills or Pilgrim Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Brookfield Hills or Pilgrim Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Brookfield compare to Oconomowoc for moving costs?',

@@ -7,12 +7,12 @@ export const murrellsInletScContent: CityHubContent = {
     title:
       'Moving to Murrells Inlet, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Murrells Inlet? Compare FMCSA-verified movers serving Georgetown and Horry counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Murrells Inlet? Compare FMCSA-licensed movers serving Georgetown and Horry counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to murrells inlet sc',
       'murrells inlet movers',
       'cost to move to murrells inlet',
-      'best moving companies murrells inlet',
+      'moving companies murrells inlet',
       'relocating to marshwalk sc',
       'murrells inlet interstate moving cost 2026',
       'georgetown county movers',
@@ -79,15 +79,15 @@ export const murrellsInletScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Summer rental turnover along the MarshWalk corridor (late May–August) typically adds 15–25% to interstate linehaul rates. Marsh-front and inlet accessorials — tide-aware delivery windows, shuttle service, and dock-road long carries — can add $350–$1,300 at destination. Ranges reflect 2026–2027 interstate pricing from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Summer rental turnover along the MarshWalk corridor (late May–August) typically adds 15–25% to interstate linehaul rates. Marsh-front and inlet accessorials — tide-aware delivery windows, shuttle service, and dock-road long carries — can add $350–$1,300 at destination. Ranges reflect 2026–2027 interstate pricing from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'Late May through August sees the highest inbound volume to Murrells Inlet as vacation rentals turn over and MarshWalk tourism peaks. Book 8–12 weeks ahead for summer closings. Snowbird returns in October–November also tighten southbound carrier schedules from the Northeast.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, and Ohio consistently rank among the largest origin states for Murrells Inlet relocations, driven by seafood-district lifestyle appeal, marsh-front boating access, and lower effective housing costs than Mid-Atlantic metros.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, and Ohio are consistently among the largest origin states for Murrells Inlet relocations, driven by seafood-district lifestyle appeal, marsh-front boating access, and lower effective housing costs than Mid-Atlantic metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -118,7 +118,7 @@ export const murrellsInletScContent: CityHubContent = {
       paragraphs: [
         'Murrells Inlet spans Georgetown County and Horry County, making dual-county mover research worthwhile. Georgetown County covers the marsh-front Waccamaw Neck and much of the MarshWalk corridor; Horry County serves Garden City Beach spillover and northern inlet neighborhoods. Our Georgetown County and Horry County directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Georgetown or Horry County local crew for final-mile shuttle service when your marsh-front or gated community requires it.',
-        'Confirm your closing address ZIP code (29576) and which county your property falls under before booking — it affects which local movers are best positioned for final delivery and which HOA rules apply to your move-in window.',
+        'Confirm your closing address ZIP code (29576) and which county your property falls under before booking — it affects which local movers are well positioned for final delivery and which HOA rules apply to your move-in window.',
       ],
     },
   ],
@@ -155,7 +155,7 @@ export const murrellsInletScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -196,7 +196,7 @@ export const murrellsInletScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include screened-porch furniture, garage storage, and boating equipment. Adjust expectations upward for MarshWalk shuttle trucks, marsh-front long carries, and golf-community gate access in Prince Creek and similar HOAs.',
     },
     {
-      question: 'What is the best time of year to move to Murrells Inlet?',
+      question: 'When should I plan a move to Murrells Inlet?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows along the southern Grand Strand, though winter coastal storms can occasionally delay transit. Late May through August is peak season with 15–25% higher pricing and MarshWalk tourism traffic that can restrict truck access on weekends. Book 8–12 weeks ahead for summer closings and confirm hurricane contingency clauses in your bill of lading.',
     },
@@ -208,7 +208,7 @@ export const murrellsInletScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Murrells Inlet?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, marsh-front accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, marsh-front accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What logistics affect Murrells Inlet marsh-front moves?',
@@ -218,7 +218,7 @@ export const murrellsInletScContent: CityHubContent = {
     {
       question: 'Does Murrells Inlet fall in Georgetown or Horry County?',
       answer:
-        'Murrells Inlet spans both counties. Much of the MarshWalk corridor and Waccamaw Neck is in Georgetown County; some Garden City Beach spillover and northern inlet neighborhoods are in Horry County. Your ZIP code (29576) and specific address determine which county governs your property and which local mover network is best positioned for final delivery.',
+        'Murrells Inlet spans both counties. Much of the MarshWalk corridor and Waccamaw Neck is in Georgetown County; some Garden City Beach spillover and northern inlet neighborhoods are in Horry County. Your ZIP code (29576) and specific address determine which county governs your property and which local mover network is well positioned for final delivery.',
     },
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',

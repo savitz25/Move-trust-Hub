@@ -15,16 +15,16 @@ import type { GooglePlacesData } from '@/lib/verification/types';
 
 export const PROFILE_METRIC_TOOLTIPS = {
   overallRating:
-    'Editorial star rating from third-party review platforms (Google, BBB, industry surveys). Not collected or verified on Move Trust Hub.',
+    'Editorial star rating from third-party review platforms (Google, BBB, industry surveys). Not collected or independently checked on Move Trust Hub.',
   editorialVolume: EDITORIAL_REVIEW_VOLUME_NOTE,
   reputationScore:
-    'Not shown. Move Trust Hub does not publish a proprietary 0–100 score or a quality ranking.',
+    'Not shown. Move Trust Hub keeps source records separate and does not make a quality judgment.',
   avgPriceMove:
     'Estimated average for a 3-bedroom, cross-country interstate move (~1,000+ miles). Your cost depends on weight, distance, packing, and access.',
   avgPriceAuto:
     'Estimated average for an open-carrier, cross-country vehicle shipment. Enclosed transport and expedited delivery cost more.',
   complaintEvidence:
-    'FMCSA consumer complaints on file for this carrier. The complaint count itself comes from the FMCSA complaints API. A normalized per-shipment rate is not shown because no verified shipment-volume source exists — see the note next to the rate.',
+    'FMCSA consumer complaints on file for this carrier. The complaint count itself comes from the FMCSA complaints API. A normalized per-shipment rate is not shown because no documented shipment-volume source exists — see the note next to the rate.',
   coverage:
     'Geographic service area from the carrier profile and county directory assignments. Confirm your origin and destination with the mover.',
   fmcsaSafety:
@@ -72,7 +72,7 @@ export type ComplaintEvidence =
     };
 
 export const NORMALIZED_COMPLAINT_RATE_UNAVAILABLE_NOTE =
-  'Unavailable — a verified shipment denominator is not available. The complaint count above comes from the FMCSA complaints API; shipment volume does not.';
+  'Unavailable — a documented shipment denominator is not available. The complaint count above comes from the FMCSA complaints API; shipment volume does not.';
 
 /** Whether this profile has any real FMCSA identity to attach complaint evidence to. */
 function hasFmcsaRecord(

@@ -7,12 +7,12 @@ export const kenaiAkContent: CityHubContent = {
     title:
       'Moving to Kenai, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kenai on the Kenai Peninsula? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Coastal and river living, petrochemical and fishing economy, Road System access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kenai on the Kenai Peninsula? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Coastal and river living, petrochemical and fishing economy, Road System access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kenai ak',
       'kenai ak movers',
       'cost to move to kenai alaska',
-      'best moving companies kenai ak',
+      'moving companies kenai ak',
       'relocating to kenai peninsula ak',
       'kenai ak interstate moving cost 2026',
       'kenai river coastal alaska relocation',
@@ -81,15 +81,15 @@ export const kenaiAkContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kenai Peninsula Borough as Washington and California corporate transfer clusters, summer family relocations before the school year, and fishing-season Sterling Highway traffic compress carrier availability. Washington origins benefit from shorter Pacific Northwest corridor distances; California, Texas, and Colorado relocations involve longer transit windows. Kenai coastal bluff long carries, Nikiski corridor industrial deliveries, riverfront driveway staging, and winter mud-season accessorials can add $500–$3,200 at destination. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 99611 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kenai Peninsula Borough as Washington and California corporate transfer clusters, summer family relocations before the school year, and fishing-season Sterling Highway traffic compress carrier availability. Washington origins benefit from shorter Pacific Northwest corridor distances; California, Texas, and Colorado relocations involve longer transit windows. Kenai coastal bluff long carries, Nikiski corridor industrial deliveries, riverfront driveway staging, and winter mud-season accessorials can add $500–$3,200 at destination. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 99611 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Washington and California corporate transfer clusters, Kenai Peninsula Borough school-year closings, and summer fishing-season traffic on Sterling Highway and Cook Inlet harbor corridors. Late spring and early fall offer more flexible carrier windows on Alaska Highway routes. Book 6–10 weeks ahead for Kenai closings during peak windows, and coordinate delivery timing around commercial fishing fleet activity near the harbor district.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Washington, California, Texas, and Colorado consistently rank among the largest origin states for Kenai relocations, driven by coastal and river lifestyle appeal, petrochemical and fishing economy employment, Road System peninsula value relative to Anchorage, and households trading Lower 48 metros for Cook Inlet and Kenai River frontier culture.',
+      title: 'Prominent Inbound States',
+      body: 'Washington, California, Texas, and Colorado are consistently among the largest origin states for Kenai relocations, driven by coastal and river lifestyle appeal, petrochemical and fishing economy employment, Road System peninsula value relative to Anchorage, and households trading Lower 48 metros for Cook Inlet and Kenai River frontier culture.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const kenaiAkContent: CityHubContent = {
       paragraphs: [
         'Kenai Peninsula Borough is the primary jurisdiction for Kenai city (ZIP 99611), Soldotna, and Homer. Our Kenai Peninsula Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with coastal bluff long carries, Nikiski corridor deliveries, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Kenai Peninsula via the Alaska Highway and Sterling Highway. Pair a reputable interstate linehaul carrier with a Kenai Peninsula Borough local crew for final-mile shuttle service when your property, coastal bluff driveway, or harbor-district traffic window requires it. Households still weighing Alaska corridors should cross-link to our Soldotna guide for central-peninsula healthcare and Kenai River recreation, our Homer guide for artsy Spit community living, our Anchorage guide for urban hub employment, our Ketchikan guide for Inside Passage island living, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99611.',
-        'Coastal and river living, petrochemical and fishing economy employment, and Sterling Highway Road System access shape neighborhood preferences across Kenai. Families often target Kenai River corridor subdivisions for fishing access and school convenience. Energy-sector professionals gravitate toward Nikiski corridor housing for refinery commute flexibility. Retirees and remote workers frequently choose Cook Inlet bluff inventory with harbor culture a short drive away. Wherever you land in Kenai, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Coastal and river living, petrochemical and fishing economy employment, and Sterling Highway Road System access shape neighborhood preferences across Kenai. Families often target Kenai River corridor subdivisions for fishing access and school convenience. Energy-sector professionals gravitate toward Nikiski corridor housing for refinery commute flexibility. Retirees and remote workers frequently choose Cook Inlet bluff inventory with harbor culture a short drive away. Wherever you land in Kenai, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const kenaiAkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,7 +207,7 @@ export const kenaiAkContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, fishing gear, boats, and home-office setups. Adjust expectations upward for coastal bluff long carries, Nikiski corridor accessorials, and peak-season Alaska Highway corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Kenai?',
+      question: 'When should I plan a move to Kenai?',
       answer:
         'Late spring through early fall (May–September) typically offers the most reliable Road System access into Kenai Peninsula Borough on Alaska Highway and Sterling Highway routes. Summer aligns with Washington and California corporate transfer clusters and family moves before the school year — book 6–10 weeks ahead during peak windows. Winter moves face mud-season driveway conditions and shorter daylight that can extend delivery spreads.',
     },
@@ -219,7 +219,7 @@ export const kenaiAkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kenai?',
       answer:
-        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, coastal and riverfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, California, Texas, and Colorado origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $17,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, coastal and riverfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kenai compare to Soldotna for moving costs?',

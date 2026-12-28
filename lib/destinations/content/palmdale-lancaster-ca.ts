@@ -7,13 +7,13 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     title:
       'Moving to Palmdale & Lancaster, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Palmdale or Lancaster in the Antelope Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-desert affordability, aerospace, master-planned AV communities. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Palmdale or Lancaster in the Antelope Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. High-desert affordability, aerospace, master-planned AV communities. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to palmdale ca',
       'moving to lancaster ca',
       'antelope valley movers',
       'cost to move to palmdale lancaster',
-      'best moving companies antelope valley',
+      'moving companies antelope valley',
       'relocating to palmdale lancaster california',
       'la county high desert moving',
       'palmdale lancaster interstate moving cost 2026',
@@ -28,8 +28,8 @@ export const palmdaleLancasterCaContent: CityHubContent = {
   heroSubheadline:
     'Palmdale and Lancaster anchor the Antelope Valley — Los Angeles County\'s high-desert frontier where aerospace heritage, master-planned suburban growth, and some of Southern California\'s most attainable housing coexist under wide Mojave skies. Lockheed Martin\'s Skunk Works, Edwards Air Force Base spillover employment, and daily Metrolink access to LA Union Station draw engineers, military families, and first-time California buyers who want LA County wages and identity without coastal rent. Communities like Rosedale, Quartz Hill, and West Lancaster expand weekly with HOA-managed amenities built for desert living. Our independent directory lets you compare FMCSA-licensed interstate movers serving the Antelope Valley and greater LA County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Palmdale and Lancaster rank among the fastest-growing affordable-LA-County inbound destinations for 2026. Whether you are relocating from Los Angeles for housing relief, from the Bay Area for aerospace employment, from Texas on a defense contractor transfer, or from the Inland Empire for high-desert square footage, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Palmdale and Lancaster are among the fastest-growing affordable-LA-County inbound destinations for 2026. Whether you are relocating from Los Angeles for housing relief, from the Bay Area for aerospace employment, from Texas on a defense contractor transfer, or from the Inland Empire for high-desert square footage, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Palmdale, Lancaster, Quartz Hill, Lake Los Angeles, and surrounding Antelope Valley communities along Highway 14 and the 138 corridor toward the Mojave. Interstate shipments into the AV often involve summer heat loading windows, dust-season driveway conditions, master-planned subdivision shuttle requirements, and LA County accessorial pricing on carriers more accustomed to coastal deliveries — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the Antelope Valley, and summer heat often limits loading to early-morning windows. Intrastate moves from Los Angeles involve shorter linehaul on Highway 14 but may still require LA metro carrier dispatch. Master-planned HOA move-in certificates, shuttle trucks in new Rosedale and Westside subdivisions, and desert dust-season access conditions can add $200–$1,200 at destination. Ranges reflect Texas, Arizona, intrastate California, and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the Antelope Valley, and summer heat often limits loading to early-morning windows. Intrastate moves from Los Angeles involve shorter linehaul on Highway 14 but may still require LA metro carrier dispatch. Master-planned HOA move-in certificates, shuttle trucks in new Rosedale and Westside subdivisions, and desert dust-season access conditions can add $200–$1,200 at destination. Ranges reflect Texas, Arizona, intrastate California, and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to the Antelope Valley as LA spillover buyers, aerospace hires, and summer family moves converge on Highway 14. Book 8–12 weeks ahead for new-build closings. June through August heat frequently restricts loading crews to early-morning slots — confirm scheduling language in your estimate. Santa Ana wind events in fall can occasionally delay desert deliveries.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California (intrastate from LA and Inland Empire), Texas, Arizona, and Nevada consistently rank among the largest origin states for Palmdale/Lancaster relocations, driven by aerospace and defense hiring, LA County housing relief, military-adjacent employment near Edwards AFB, and households seeking master-planned desert communities at lower price points than coastal LA.',
+      title: 'Prominent Inbound States',
+      body: 'California (intrastate from LA and Inland Empire), Texas, Arizona, and Nevada are consistently among the largest origin states for Palmdale/Lancaster relocations, driven by aerospace and defense hiring, LA County housing relief, military-adjacent employment near Edwards AFB, and households seeking master-planned desert communities at lower price points than coastal LA.',
     },
     {
       title: 'Local vs. Interstate',
@@ -155,7 +155,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We left Burbank for Palmdale and compared four FMCSA-verified carriers on identical inventory. The Rosedale HOA shuttle fee was quoted upfront — and the crew scheduled our summer load for 7 a.m. exactly as promised.',
+        'We left Burbank for Palmdale and compared four FMCSA-licensed carriers on identical inventory. The Rosedale HOA shuttle fee was quoted upfront — and the crew scheduled our summer load for 7 a.m. exactly as promised.',
       name: 'Jason & Priya N.',
       detail: 'Intrastate move from Burbank to Palmdale · June 2026',
     },
@@ -201,7 +201,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, workshop equipment, patio furniture, and desert-prepared home items common in Antelope Valley households. Adjust expectations upward for summer heat scheduling premiums, master-planned HOA shuttle trucks, and long carries on Quartz Hill or Lake Los Angeles properties.',
     },
     {
-      question: 'What is the best time of year to move to the Antelope Valley?',
+      question: 'When should I plan a move to the Antelope Valley?',
       answer:
         'October through April offers lower seasonal demand, milder temperatures, and more flexible delivery windows — the ideal window for desert moves. May through September is peak season with 15–25% higher pricing, tighter crew availability, and frequent early-morning-only loading restrictions due to heat. If you must move in summer, book 8–12 weeks ahead and confirm temperature scheduling and delivery spread windows in your bill of lading.',
     },
@@ -213,7 +213,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Palmdale or Lancaster?',
       answer:
-        'From Texas, Arizona, intrastate California, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, heat scheduling, shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, intrastate California, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, heat scheduling, shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to California?',

@@ -7,12 +7,12 @@ export const lakeCharlesLaContent: CityHubContent = {
     title:
       'Moving to Lake Charles, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lake Charles in Calcasieu Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Industrial and energy boom corridor, petrochemical and LNG growth, manufacturing jobs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lake Charles in Calcasieu Parish? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Industrial and energy boom corridor, petrochemical and LNG growth, manufacturing jobs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lake charles la',
       'lake charles la movers',
       'cost to move to lake charles louisiana',
-      'best moving companies lake charles la',
+      'moving companies lake charles la',
       'relocating to calcasieu parish la',
       'lake charles la interstate moving cost 2026',
       'moving from texas to lake charles la',
@@ -81,15 +81,15 @@ export const lakeCharlesLaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Calcasieu Parish as Texas and Florida corporate transfer clusters, summer family relocations before the school year, and energy-sector hiring windows compress I-10 corridor carrier availability. Texas origins benefit from short Gulf Coast distances; California relocations involve longer transit windows. Lake Charles petrochemical-corridor shuttle staging, elevated-home long carries, and hurricane-season scheduling constraints can add $350–$2,600 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 70601 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Calcasieu Parish as Texas and Florida corporate transfer clusters, summer family relocations before the school year, and energy-sector hiring windows compress I-10 corridor carrier availability. Texas origins benefit from short Gulf Coast distances; California relocations involve longer transit windows. Lake Charles petrochemical-corridor shuttle staging, elevated-home long carries, and hurricane-season scheduling constraints can add $350–$2,600 at destination. Ranges reflect Texas, Florida, California, and Mississippi origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 70601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas spillover closings, energy-sector transferee windows, and family moves before fall enrollment across Calcasieu Parish. Spring and fall offer more flexible carrier windows on I-10 and I-210 corridor routes. Book 6–10 weeks ahead for Prien Lake and Moss Bluff closings during peak windows, and confirm hurricane-season delivery policies in writing.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Florida, California, and Mississippi consistently rank among the largest origin states for Lake Charles relocations, driven by petrochemical and LNG employment growth, manufacturing corridor hiring, I-10 Gulf Coast affordability, and households trading Houston or Florida premiums for Southwest Louisiana industrial-community stability.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Florida, California, and Mississippi are consistently among the largest origin states for Lake Charles relocations, driven by petrochemical and LNG employment growth, manufacturing corridor hiring, I-10 Gulf Coast affordability, and households trading Houston or Florida premiums for Southwest Louisiana industrial-community stability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lakeCharlesLaContent: CityHubContent = {
       paragraphs: [
         'Calcasieu Parish is the primary jurisdiction for Lake Charles (ZIP 70601), Westlake, Sulphur, Moss Bluff, and Prien Lake. Our Calcasieu Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with petrochemical-corridor shuttle deliveries, elevated-home accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Lake Charles I-10 corridor. Pair a reputable interstate linehaul carrier with a Calcasieu Parish local crew for final-mile shuttle service when your Prien Lake subdivision, industrial-community street, or narrow lakefront block requires it. Households still weighing Louisiana corridors should cross-link to our Lafayette guide for Cajun Country comparison, our Houma guide for bayou affordability, our Baton Rouge guide for capital-region employment, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70601.',
-        'Industrial employment, energy-boom investment, and I-10 corridor affordability shape neighborhood preferences across Lake Charles. Families often target Moss Bluff and Prien Lake for Calcasieu Parish school access and lake recreation. Energy-sector professionals gravitate toward Westlake and Sulphur for refinery and chemical corridor proximity. Texas spillover households frequently choose South Lake Charles subdivisions with straightforward I-10 commute access. Wherever you land in Lake Charles, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Industrial employment, energy-boom investment, and I-10 corridor affordability shape neighborhood preferences across Lake Charles. Families often target Moss Bluff and Prien Lake for Calcasieu Parish school access and lake recreation. Energy-sector professionals gravitate toward Westlake and Sulphur for refinery and chemical corridor proximity. Texas spillover households frequently choose South Lake Charles subdivisions with straightforward I-10 commute access. Wherever you land in Lake Charles, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const lakeCharlesLaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const lakeCharlesLaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for petrochemical-corridor shuttle staging, elevated-home long carries, and peak-season I-10 corridor scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Lake Charles?',
+      question: 'When should I plan a move to Lake Charles?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Calcasieu Parish on I-10 routes outside peak hurricane windows. Summer aligns with Texas and Florida corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Confirm written hurricane-season rescheduling policies before you sign.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Calcasieu Parish on I-10 routes outside peak hurricane windows. Summer aligns with Texas and Florida corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Confirm written hurricane-season rescheduling policies before you sign.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -219,7 +219,7 @@ export const lakeCharlesLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lake Charles?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Texas origins often fall toward the lower end due to shorter I-10 distances. Final price depends on exact volume, packing services, industrial-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Texas origins often fall toward the lower end due to shorter I-10 distances. Final price depends on exact volume, packing services, industrial-corridor or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lake Charles compare to Lafayette for moving costs?',

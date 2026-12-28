@@ -7,12 +7,12 @@ export const manhattanKsContent: CityHubContent = {
     title:
       'Moving to Manhattan, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Manhattan in Riley County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Active Little Apple, Kansas State University, Flint Hills horizon. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Manhattan in Riley County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Active Little Apple, Kansas State University, Flint Hills horizon. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to manhattan ks',
       'manhattan ks movers',
       'cost to move to manhattan kansas',
-      'best moving companies manhattan ks',
+      'moving companies manhattan ks',
       'relocating to riley county ks',
       'manhattan ks interstate moving cost 2026',
       'kansas state university relocation movers',
@@ -81,15 +81,15 @@ export const manhattanKsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Riley County as Manhattan builder closing clusters, Kansas State University August turnover, and summer family relocations compress I-70 and K-18 schedules. Missouri and Texas origins benefit from regional corridor distances — many Manhattan inbound moves are Great Plains regional rather than coastal cross-country. Aggieville long carries, Manhattan West HOA move-day fees, and Flint Hills rural driveway accessorials can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 66502 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Riley County as Manhattan builder closing clusters, Kansas State University August turnover, and summer family relocations compress I-70 and K-18 schedules. Missouri and Texas origins benefit from regional corridor distances — many Manhattan inbound moves are Great Plains regional rather than coastal cross-country. Aggieville long carries, Manhattan West HOA move-day fees, and Flint Hills rural driveway accessorials can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 66502 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Manhattan builder closing clusters, Kansas State University move-in dates, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-70 and K-18 corridors. Book 6–10 weeks ahead for KSU August turnover and Manhattan West new-build closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Missouri, Texas, Illinois, California, and Florida consistently rank among the largest origin states for Manhattan relocations, driven by Kansas State University academic and agricultural research hiring, Fort Riley defense spillover, Flint Hills lifestyle appeal, and households trading coastal and Sun Belt metros for Riley County campus-town affordability.',
+      title: 'Prominent Inbound States',
+      body: 'Missouri, Texas, Illinois, California, and Florida are consistently among the largest origin states for Manhattan relocations, driven by Kansas State University academic and agricultural research hiring, Fort Riley defense spillover, Flint Hills lifestyle appeal, and households trading coastal and Sun Belt metros for Riley County campus-town affordability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const manhattanKsContent: CityHubContent = {
       paragraphs: [
         'Riley County is the primary jurisdiction for Manhattan (ZIP 66502) and surrounding campus-town and Flint Hills communities. Our Riley County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Aggieville staging protocols, Manhattan West HOA move-day rules, and Flint Hills rural driveway accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Great Plains lanes from Missouri, Illinois, Texas, California, New York, and Florida into Riley County. Pair a reputable interstate linehaul carrier with a Riley County local crew for final-mile shuttle service when your College Hill cul-de-sac, Manhattan West townhome, or Flint Hills property requires it. Households still weighing Kansas destinations should cross-link to our Lawrence guide for KU and Mass Street comparison, our Topeka guide for capital-region government employment, our Wichita guide for aerospace hub living, our Andover guide for Butler County school alternatives, our Overland Park guide for Johnson County corporate corridors, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66502.',
-        'KSU hiring cycles, Fort Riley spillover, and Texas buyer volume shape neighborhood preferences across Manhattan. Research and faculty households often target College Hill and Aggieville for campus proximity. Families prioritizing new-build inventory frequently choose Manhattan West for HOA-managed subdivisions and USD 383 catchments. Flint Hills lifestyle buyers gravitate toward spillover acreage south and east of city limits. Wherever you land in Manhattan, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'KSU hiring cycles, Fort Riley spillover, and Texas buyer volume shape neighborhood preferences across Manhattan. Research and faculty households often target College Hill and Aggieville for campus proximity. Families prioritizing new-build inventory frequently choose Manhattan West for HOA-managed subdivisions and USD 383 catchments. Flint Hills lifestyle buyers gravitate toward spillover acreage south and east of city limits. Wherever you land in Manhattan, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const manhattanKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const manhattanKsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outbuilding storage. Adjust expectations upward for Aggieville long carries, Manhattan West HOA fees, and Flint Hills rural driveway accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Manhattan?',
+      question: 'When should I plan a move to Manhattan?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Riley County on I-70 and K-18 routes. Summer aligns with builder closing season and Kansas State University move-in windows (May–August) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end Fort Riley transfer cycles and KSU spring-semester starts.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Riley County on I-70 and K-18 routes. Summer aligns with builder closing season and Kansas State University move-in windows (May–August) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end Fort Riley transfer cycles and KSU spring-semester starts.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const manhattanKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Manhattan?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Manhattan West or College Hill accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Manhattan West or College Hill accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Manhattan compare to Lawrence for moving costs?',

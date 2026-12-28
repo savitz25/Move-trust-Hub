@@ -7,12 +7,12 @@ export const lewisburgWvContent: CityHubContent = {
     title:
       'Moving to Lewisburg, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lewisburg in the Greenbrier Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Walkable arts district, Greenbrier Resort area, outdoor recreation, Ascend WV remote workers. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lewisburg in the Greenbrier Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Walkable arts district, Greenbrier Resort area, outdoor recreation, Ascend WV remote workers. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lewisburg wv',
       'lewisburg wv movers',
       'cost to move to lewisburg west virginia',
-      'best moving companies lewisburg wv',
+      'moving companies lewisburg wv',
       'relocating to greenbrier county wv',
       'lewisburg wv interstate moving cost 2026',
       'greenbrier county wv movers',
@@ -81,15 +81,15 @@ export const lewisburgWvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) and fall foliage tourism (September–November) typically add 10–20% to interstate linehaul rates into Greenbrier County as resort-corridor second-home closings, Greenbrier Classic season, and arts-festival weekends compress I-64 schedules. Virginia and North Carolina origins benefit from shorter corridor distances; California and Texas Ascend WV relocations involve longer transit windows. Lewisburg\'s historic downtown properties, resort-area estates, and rural valley driveways can add shuttle staging and long-carry fees at destination. Ranges reflect Virginia, Maryland, Pennsylvania, New York, North Carolina, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 24901 deliveries.',
+    'Peak season (May–September) and fall foliage tourism (September–November) typically add 10–20% to interstate linehaul rates into Greenbrier County as resort-corridor second-home closings, Greenbrier Classic season, and arts-festival weekends compress I-64 schedules. Virginia and North Carolina origins benefit from shorter corridor distances; California and Texas Ascend WV relocations involve longer transit windows. Lewisburg\'s historic downtown properties, resort-area estates, and rural valley driveways can add shuttle staging and long-carry fees at destination. Ranges reflect Virginia, Maryland, Pennsylvania, New York, North Carolina, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 24901 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with resort-season second-home turnover, family relocations before the school year, and Greenbrier Valley tourism peaks. September through November adds fall foliage inbound demand. Spring offers more flexible carrier windows on I-64 routes. Book 6–10 weeks ahead for historic downtown and resort-corridor closings.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Virginia, Maryland, Pennsylvania, New York, and North Carolina consistently rank among the largest origin states for Lewisburg relocations, driven by Shenandoah Valley spillover, Northeast retiree downsizing, resort-corridor lifestyle buyers, and Ascend WV remote-worker incentives from California and Texas.',
+      title: 'Prominent Inbound States',
+      body: 'Virginia, Maryland, Pennsylvania, New York, and North Carolina are consistently among the largest origin states for Lewisburg relocations, driven by Shenandoah Valley spillover, Northeast retiree downsizing, resort-corridor lifestyle buyers, and Ascend WV remote-worker incentives from California and Texas.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lewisburgWvContent: CityHubContent = {
       paragraphs: [
         'Greenbrier County is the primary jurisdiction for Lewisburg (ZIP 24901), White Sulphur Springs, Ronceverte, Alderson, and the greater I-64 Southeast West Virginia corridor. Our Greenbrier County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown shuttle protocols, resort-corridor estate deliveries, and rural valley long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Maryland, Pennsylvania, North Carolina, and New York into the I-64 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Greenbrier County local crew for final-mile shuttle service when your downtown property, resort-area estate, or rural acreage requires it. Households still weighing mountain lifestyle corridors should cross-link to our Elkins guide for Monongahela National Forest depth, our Morgantown guide for WVU research-market comparison, our Charleston guide for state-capital employment, our Winchester guide for Shenandoah Valley pricing context, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 24901.',
-        'Lewisburg\'s Greenbrier Valley Medical Center, resort-corridor hospitality employment, and arts-economy small businesses shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Remote workers cluster in downtown walkable inventory and fiber-ready suburban pockets. Retirees frequently choose Washington Street proximity or White Sulphur Springs resort-area communities. Second-home buyers align closings with tourism-season calendars. Wherever you land in Greenbrier County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Lewisburg\'s Greenbrier Valley Medical Center, resort-corridor hospitality employment, and arts-economy small businesses shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Remote workers cluster in downtown walkable inventory and fiber-ready suburban pockets. Retirees frequently choose Washington Street proximity or White Sulphur Springs resort-area communities. Second-home buyers align closings with tourism-season calendars. Wherever you land in Greenbrier County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -157,7 +157,7 @@ export const lewisburgWvContent: CityHubContent = {
     },
     {
       title: 'Moving to Bridgeport guide',
-      description: 'Harrison County I-79 aerospace suburbs and top-school family communities.',
+      description: 'Harrison County I-79 aerospace suburbs and prominent-school family communities.',
       href: '/moving-to/west-virginia/bridgeport-wv',
     },
     {
@@ -222,7 +222,7 @@ export const lewisburgWvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -263,9 +263,9 @@ export const lewisburgWvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, art collections, and home-office equipment. Adjust expectations upward for historic downtown shuttle trucks, resort-corridor estate long carries, and rural valley gravel-driveway accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Lewisburg?',
+      question: 'When should I plan a move to Lewisburg?',
       answer:
-        'Spring (March–May) typically offers the best carrier availability into Greenbrier County on I-64 routes. Summer aligns with resort-season second-home closings and family relocations (May–September) — book 6–10 weeks ahead during peak windows. Fall foliage tourism (September–November) adds scheduling pressure. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) typically offers greater carrier availability into Greenbrier County on I-64 routes. Summer aligns with resort-season second-home closings and family relocations (May–September) — book 6–10 weeks ahead during peak windows. Fall foliage tourism (September–November) adds scheduling pressure. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -275,7 +275,7 @@ export const lewisburgWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lewisburg?',
       answer:
-        'From Virginia, Maryland, Pennsylvania, New York, North Carolina, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or rural accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Maryland, Pennsylvania, New York, North Carolina, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or rural accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lewisburg compare to Winchester, VA for moving costs?',

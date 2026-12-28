@@ -7,12 +7,12 @@ export const westFargoNdContent: CityHubContent = {
     title:
       'Moving to West Fargo, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to West Fargo in Cass County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, safe neighborhoods, Deer Creek, Aurora, West Fargo Public Schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to West Fargo in Cass County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, safe neighborhoods, Deer Creek, Aurora, West Fargo Public Schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to west fargo nd',
       'west fargo north dakota movers',
       'cost to move to west fargo north dakota',
-      'best moving companies west fargo nd',
+      'moving companies west fargo nd',
       'relocating to cass county nd',
       'west fargo nd interstate moving cost 2026',
       'west fargo public schools relocation',
@@ -81,15 +81,15 @@ export const westFargoNdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cass County as school-year closing clusters, Deer Creek and Aurora builder move-in windows, and Minnesota spillover family relocations compress I-29 and West Fargo corridor schedules. West Fargo commands growth-suburb premium tier pricing above downtown Fargo from the same origin — HOA accessorials, cul-de-sac shuttle staging, and new-construction gate coordination frequently add $400–$3,500 at destination. Deer Creek and Aurora master-planned subdivisions often require written move-day reservations and two-hour delivery windows. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 58078 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cass County as school-year closing clusters, Deer Creek and Aurora builder move-in windows, and Minnesota spillover family relocations compress I-29 and West Fargo corridor schedules. West Fargo commands growth-suburb premium tier pricing above downtown Fargo from the same origin — HOA accessorials, cul-de-sac shuttle staging, and new-construction gate coordination frequently add $400–$3,500 at destination. Deer Creek and Aurora master-planned subdivisions often require written move-day reservations and two-hour delivery windows. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 58078 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with West Fargo Public Schools closing clusters, Deer Creek and Aurora builder move-in windows, and Minnesota spillover family relocations along I-29. August school-year peaks compress carrier availability on Sheyenne Street and 9th Street East corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Aurora closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida consistently rank among the largest origin states for West Fargo relocations, driven by West Fargo Public Schools outcomes, safe-neighborhood inventory, builder-subdivision growth, and households trading Twin Cities, Sioux Falls, and coastal premiums for Cass County\'s family-suburb character.',
+      title: 'Prominent Inbound States',
+      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida are consistently among the largest origin states for West Fargo relocations, driven by West Fargo Public Schools outcomes, safe-neighborhood inventory, builder-subdivision growth, and households trading Twin Cities, Sioux Falls, and coastal premiums for Cass County\'s family-suburb character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const westFargoNdContent: CityHubContent = {
       paragraphs: [
         'Cass County is the primary jurisdiction for West Fargo (ZIP 58078), Fargo, Horace, and surrounding Red River Valley communities. Our Cass County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Deer Creek cul-de-sac shuttle deliveries, Aurora builder-subdivision HOA protocols, and West Fargo master-planned accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains lanes from Minnesota, South Dakota, Montana, and California into the West Fargo Cass corridor. Pair a reputable interstate linehaul carrier with a Cass County local crew for final-mile shuttle service when your Deer Creek cul-de-sac, Aurora HOA-gated home, or master-planned subdivision requires it. Households still weighing North Dakota destinations should cross-link to our Fargo guide for downtown-and-NDSU urban comparison, our Horace guide for southern Cass luxury-lot growth, our Grand Forks guide for UND academic corridors, our Bismarck guide for capital-region stability, our Wahpeton guide for affordable Red River Valley alternatives, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58078.',
-        'West Fargo Public Schools demand, safe-neighborhood priorities, and Minnesota affordable-housing spillover shape household preferences across Deer Creek and Aurora. Families with school-age children often target Deer Creek for established inventory and catchment familiarity. Corporate transferees frequently choose Aurora for newer-build inventory and deliberate I-94 commute alignment toward Fargo employment. California, Texas, New York, and Florida remote workers increasingly select West Fargo master-planned corridors for builder inventory at lower carrying costs than coastal metros — though growth-suburb premiums exceed downtown Fargo delivery from the same origin when HOA accessorials apply. Wherever you land in West Fargo, equal cubic-footage quotes and written HOA accessorial disclosure remain the best defense against delivery-day disputes.',
+        'West Fargo Public Schools demand, safe-neighborhood priorities, and Minnesota affordable-housing spillover shape household preferences across Deer Creek and Aurora. Families with school-age children often target Deer Creek for established inventory and catchment familiarity. Corporate transferees frequently choose Aurora for newer-build inventory and deliberate I-94 commute alignment toward Fargo employment. California, Texas, New York, and Florida remote workers increasingly select West Fargo master-planned corridors for builder inventory at lower carrying costs than coastal metros — though growth-suburb premiums exceed downtown Fargo delivery from the same origin when HOA accessorials apply. Wherever you land in West Fargo, equal cubic-footage quotes and written HOA accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const westFargoNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const westFargoNdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, play structures, and outdoor recreation gear. Adjust expectations upward for Deer Creek and Aurora cul-de-sac shuttle truck staging, master-planned HOA move-day reservations, and new-construction gate coordination accessorials.',
     },
     {
-      question: 'What is the best time of year to move to West Fargo?',
+      question: 'When should I plan a move to West Fargo?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cass County on I-29 routes. Summer aligns with school-year closing clusters and Deer Creek-Aurora builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and South Dakota origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cass County on I-29 routes. Summer aligns with school-year closing clusters and Deer Creek-Aurora builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and South Dakota origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const westFargoNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to West Fargo?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Deer Creek or Aurora HOA accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Deer Creek or Aurora HOA accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does West Fargo compare to Fargo for moving costs?',

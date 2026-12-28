@@ -107,7 +107,7 @@ const savingsTips = [
   {
     title: 'Choose off-peak dates',
     detail:
-      'Mid-week, mid-month, or non-summer moves often cost 15–25% less than peak season. See our best time to move guide for month-by-month planning.',
+      'Mid-week, mid-month, or non-summer moves often cost 15–25% less than peak season. See our seasonal timing guide for month-by-month planning.',
   },
   {
     title: 'Get multiple binding estimates',
@@ -140,7 +140,7 @@ const costBreakdown = [
 
 const platformFeatures = [
   'Free, no-obligation quotes you request from licensed interstate movers',
-  'Side-by-side comparisons of pricing, services, and FMCSA records. No proprietary score.',
+  'Side-by-side comparisons of pricing, services, and FMCSA records. Sources stay separate.',
   'Moving Calculator for accurate size/weight estimates',
   'Transparent FMCSA licensing and review information',
 ];
@@ -416,7 +416,7 @@ export default function InterstateMovingCostsPage() {
                   Move Trust Hub
                 </Link>{' '}
                 by services and read FMCSA complaint records next to shipment volume. There is no
-                TrustHub score.
+                combined grade.
               </p>
             </div>
           </section>

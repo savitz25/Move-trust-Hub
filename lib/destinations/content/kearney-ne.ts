@@ -7,12 +7,12 @@ export const kearneyNeContent: CityHubContent = {
     title:
       'Moving to Kearney, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kearney in Buffalo County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Central hub king, University of Nebraska at Kearney, I-80 corridor, Kearney Archway. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kearney in Buffalo County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Central hub king, University of Nebraska at Kearney, I-80 corridor, Kearney Archway. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kearney ne',
       'kearney nebraska movers',
       'cost to move to kearney nebraska',
-      'best moving companies kearney ne',
+      'moving companies kearney ne',
       'relocating to buffalo county ne',
       'kearney ne interstate moving cost 2026',
       'unk kearney relocation',
@@ -81,15 +81,15 @@ export const kearneyNeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Buffalo County as UNK semester closing clusters, summer family relocations, and I-80 corridor closing compressions tighten schedules. Kearney commands central Nebraska\'s value tier — linehaul and destination accessorials are typically lower than Omaha, Papillion, and Lincoln from the same origin. Downtown narrow-street shuttle staging, West Kearney cul-de-sac long carries, and winter I-80 weather delays can add $300–$2,400 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 68847 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Buffalo County as UNK semester closing clusters, summer family relocations, and I-80 corridor closing compressions tighten schedules. Kearney commands central Nebraska\'s value tier — linehaul and destination accessorials are typically lower than Omaha, Papillion, and Lincoln from the same origin. Downtown narrow-street shuttle staging, West Kearney cul-de-sac long carries, and winter I-80 weather delays can add $300–$2,400 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 68847 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with UNK academic calendar move-in windows, Buffalo County school-district closing clusters, and I-80 corridor family relocations. August semester peaks compress carrier availability on 2nd Avenue and Central corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for West Kearney closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Kearney relocations, driven by central hub king positioning, UNK employment density, I-80 corridor connectivity, and households trading Omaha-Lincoln premiums and coastal carrying costs for Buffalo County\'s central-value inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Kearney relocations, driven by central hub king positioning, UNK employment density, I-80 corridor connectivity, and households trading Omaha-Lincoln premiums and coastal carrying costs for Buffalo County\'s central-value inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const kearneyNeContent: CityHubContent = {
       heading: 'County-level mover coverage across the Kearney corridor',
       paragraphs: [
         'Buffalo County is the primary jurisdiction for Kearney (ZIP 68847) and surrounding central Nebraska communities along the I-80 and UNK corridors. Our Buffalo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown narrow-street shuttle deliveries, West Kearney cul-de-sac protocols, and I-80 corridor suburban accessorial requirements.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Kearney Buffalo corridor. Pair a reputable interstate linehaul carrier with a Buffalo County local crew for final-mile shuttle service when your downtown walk-up, West Kearney cul-de-sac, or I-80 corridor ranch requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse comparison, our Lincoln guide for brainy capital UNL culture, our Papillion guide for top-ranked Sarpy County suburb inventory, our Hastings guide for college-town value comparison, our Columbus guide for industrial agribusiness corridors, our Fremont guide for Fremont Lakes recreation escape, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68847.',
-        'UNK employment density, I-80 hub positioning, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Kearney. University professionals often target East Campus adjacency and downtown for walk-to-UNK proximity and Main Street retail culture. Families prioritizing suburban inventory gravitate toward West Kearney while preserving Buffalo County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose I-80 corridor ranches for newer-build inventory at lower carrying costs than coastal metros and Omaha-Lincoln premiums. Wherever you land in Kearney, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Kearney Buffalo corridor. Pair a reputable interstate linehaul carrier with a Buffalo County local crew for final-mile shuttle service when your downtown walk-up, West Kearney cul-de-sac, or I-80 corridor ranch requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse comparison, our Lincoln guide for brainy capital UNL culture, our Papillion guide for broadly recognized Sarpy County suburb inventory, our Hastings guide for college-town value comparison, our Columbus guide for industrial agribusiness corridors, our Fremont guide for Fremont Lakes recreation escape, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68847.',
+        'UNK employment density, I-80 hub positioning, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Kearney. University professionals often target East Campus adjacency and downtown for walk-to-UNK proximity and Main Street retail culture. Families prioritizing suburban inventory gravitate toward West Kearney while preserving Buffalo County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose I-80 corridor ranches for newer-build inventory at lower carrying costs than coastal metros and Omaha-Lincoln premiums. Wherever you land in Kearney, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const kearneyNeContent: CityHubContent = {
     },
     {
       title: 'Moving to Papillion guide',
-      description: 'Top-ranked Sarpy County suburb and historic downtown comparison.',
+      description: 'Broadly recognized Sarpy County suburb and historic downtown comparison.',
       href: '/moving-to/nebraska/papillion-ne',
     },
     {
@@ -182,7 +182,7 @@ export const kearneyNeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const kearneyNeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for downtown narrow-street shuttle truck staging, West Kearney cul-de-sac long carries, and winter I-80 weather contingency windows.',
     },
     {
-      question: 'What is the best time of year to move to Kearney?',
+      question: 'When should I plan a move to Kearney?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Buffalo County on I-80 routes. Summer aligns with UNK semester move-in windows and Buffalo County school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter I-80 Plains weather can delay linehaul from Colorado and Iowa origins — confirm contingency language for November through March deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Buffalo County on I-80 routes. Summer aligns with UNK semester move-in windows and Buffalo County school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter I-80 Plains weather can delay linehaul from Colorado and Iowa origins — confirm contingency language for November through March deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const kearneyNeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kearney?',
       answer:
-        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or West Kearney accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,500 to $9,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or West Kearney accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kearney compare to Omaha for moving costs?',

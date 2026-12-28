@@ -31,14 +31,14 @@ export const newMexicoClusterContent: NewMexicoClusterContent = {
     title:
       'Moving to New Mexico (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore New Mexico inbound moving guides for Rio Rancho, Albuquerque, Farmington, Santa Fe, Las Cruces, Los Alamos, Alamogordo, Corrales, Taos, and Ruidoso. High-desert living, arts heritage, competitive cost of living. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore New Mexico inbound moving guides for Rio Rancho, Albuquerque, Farmington, Santa Fe, Las Cruces, Los Alamos, Alamogordo, Corrales, Taos, and Ruidoso. High-desert living, arts heritage, competitive cost of living. FMCSA-licensed movers, free calculator. Independent directory.',
     keywords: [
       'moving to new mexico',
       'new mexico movers',
       'rio rancho nm relocation',
       'albuquerque nm movers',
       'santa fe nm moving',
-      'best cities to move to in new mexico 2026',
+      'cities to consider to move to in new mexico 2026',
       'new mexico interstate moving costs',
       'moving from texas to new mexico',
       'las cruces santa fe relocation',
@@ -47,9 +47,9 @@ export const newMexicoClusterContent: NewMexicoClusterContent = {
     canonicalPath: '/moving-to/new-mexico',
   },
   heroSubheadline:
-    'New Mexico ranks among the Southwest\'s most culturally distinctive and competitively affordable inbound relocation markets for 2026 — a Land of Enchantment where high-desert Rio Grande corridor living, Sangre de Cristo mountain enclaves, Pueblo and Spanish colonial heritage, and meaningfully lower housing costs than Colorado or Arizona metros coexist across distinct lifestyle corridors. Rio Rancho leads statewide inbound intent as New Mexico\'s #1 destination with Intel expansion and affordable master-planned communities; Albuquerque anchors the major metro with universities, film production, and diverse neighborhoods; Santa Fe channels world-renowned arts and culture capital prestige; Las Cruces delivers southern college-town affordability with Organ Mountains views; Los Alamos offers high-income mesa community quality near Los Alamos National Laboratory; and Ruidoso captures mountain-resort cabin retirement living. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and trusted mover research tools.',
+    'New Mexico is among the Southwest\'s most culturally distinctive and competitively affordable inbound relocation markets for 2026 — a Land of Enchantment where high-desert Rio Grande corridor living, Sangre de Cristo mountain enclaves, Pueblo and Spanish colonial heritage, and meaningfully lower housing costs than Colorado or Arizona metros coexist across distinct lifestyle corridors. Rio Rancho leads statewide inbound intent as New Mexico\'s statewide destination with Intel expansion and affordable master-planned communities; Albuquerque anchors the major metro with universities, film production, and diverse neighborhoods; Santa Fe channels world-renowned arts and culture capital prestige; Las Cruces delivers southern college-town affordability with Organ Mountains views; Los Alamos offers high-income mesa community quality near Los Alamos National Laboratory; and Ruidoso captures mountain-resort cabin retirement living. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and listed mover research tools.',
   introParagraphs: [
-    'Whether you are targeting Rio Rancho\'s #1-ranked New Mexico livability with Intel corridor expansion and master-planned affordability, Albuquerque\'s major-metro universities and film-production employment, Farmington\'s Four Corners outdoor recreation and energy-sector jobs, Santa Fe\'s world-renowned arts capital historic charm, Las Cruces\' southern college-town Organ Mountains views, Los Alamos\' high-income national-laboratory mesa community, Alamogordo\'s military-family White Sands desert lifestyle, Corrales\' historic Rio Grande Bosque equestrian balance, Taos\' artistic mountain adobe character, or Ruidoso\'s skiing and cabin-style retirement living, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
+    'Whether you are targeting Rio Rancho\'s widely known New Mexico livability with Intel corridor expansion and master-planned affordability, Albuquerque\'s major-metro universities and film-production employment, Farmington\'s Four Corners outdoor recreation and energy-sector jobs, Santa Fe\'s world-renowned arts capital historic charm, Las Cruces\' southern college-town Organ Mountains views, Los Alamos\' high-income national-laboratory mesa community, Alamogordo\'s military-family White Sands desert lifestyle, Corrales\' historic Rio Grande Bosque equestrian balance, Taos\' artistic mountain adobe character, or Ruidoso\'s skiing and cabin-style retirement living, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. New Mexico moves involve Southwest high-desert logistics that generic relocation guides overlook: I-25 and I-40 corridor peak scheduling, Sandia foothill driveway grade on Rio Grande deliveries, Santa Fe historic-district narrow adobe street constraints, mountain-resort seasonal access in Taos and Ruidoso, White Sands military relocation windows in Alamogordo, and summer monsoon mud-season considerations on unpaved acreage parcels — factors our city guides surface so you can plan with confidence.',
     'Ten live New Mexico city guides span Rio Grande Metro (Rio Rancho, Albuquerque, Corrales), Northern Cultural (Santa Fe, Los Alamos, Taos), Southern & Border (Las Cruces, Alamogordo), and Four Corners & Mountain Resort (Farmington, Ruidoso). Browse each city guide below for 2026–2027 cost tables, calculator prefill by ZIP, and county-level mover directories.',
   ],
@@ -58,7 +58,7 @@ export const newMexicoClusterContent: NewMexicoClusterContent = {
       slug: 'rio-rancho-nm',
       displayName: 'Rio Rancho',
       zip: '87144',
-      tagline: '#1 in New Mexico · Intel expansion · affordable master-planned communities',
+      tagline: 'statewide in New Mexico · Intel expansion · affordable master-planned communities',
     },
     {
       slug: 'albuquerque-nm',
@@ -125,7 +125,7 @@ export const newMexicoClusterContent: NewMexicoClusterContent = {
     {
       heading: 'Why families and professionals are moving to New Mexico in 2026',
       paragraphs: [
-        'New Mexico\'s inbound migration story blends Southwest affordability with cultural depth that few states can match. Rio Rancho ranks #1 among New Mexico destinations — Intel corridor expansion, master-planned community inventory, and Sandoval County school access draw Texas, Arizona, and Colorado spillover households seeking high-desert value without Denver or Phoenix price curves. Albuquerque anchors the Rio Grande metro with University of New Mexico and Central New Mexico Community College pipelines, Netflix and film-production employment, Kirtland Air Force Base and Sandia National Laboratories spillover, and genuinely diverse neighborhood character from Nob Hill walkability to Westside master-planned growth.',
+        'New Mexico\'s inbound migration story blends Southwest affordability with cultural depth that few states can match. Rio Rancho appears statewide among New Mexico destinations — Intel corridor expansion, master-planned community inventory, and Sandoval County school access draw Texas, Arizona, and Colorado spillover households seeking high-desert value without Denver or Phoenix price curves. Albuquerque anchors the Rio Grande metro with University of New Mexico and Central New Mexico Community College pipelines, Netflix and film-production employment, Kirtland Air Force Base and Sandia National Laboratories spillover, and genuinely diverse neighborhood character from Nob Hill walkability to Westside master-planned growth.',
         'Northern cultural corridors serve distinct household profiles. Santa Fe\'s world-renowned arts capital status — galleries, opera, culinary scene, and historic Plaza adobe architecture — attracts creative professionals and retirees trading coastal premiums for high-desert cultural depth. Los Alamos delivers among the state\'s highest household incomes with Los Alamos National Laboratory employment and mesa-community quality of life. Taos channels artistic mountain-town character with historic adobe, Taos Ski Valley recreation, and hiking access in the Sangre de Cristo foothills. Corrales along the Rio Grande Bosque offers rare rural-urban balance with equestrian properties minutes from Albuquerque employment.',
         'Southern, Four Corners, and mountain-resort corridors round out New Mexico\'s spectrum. Las Cruces in the Mesilla Valley combines New Mexico State University culture, Organ Mountains backdrop, and southern-border affordability. Alamogordo serves Holloman Air Force Base families with White Sands National Park desert scenery. Farmington anchors the Four Corners with outdoor recreation, energy-sector employment, and northwest New Mexico affordability. Ruidoso delivers Sierra Blanca mountain-resort skiing, cabin-style retirement inventory, and Lincoln National Forest access. Compared to Colorado Front Range or Arizona Sun Belt metros, New Mexico corridors deliver meaningfully lower interstate moving costs and ongoing living expenses.',
         'No two New Mexico counties move alike. Sandia foothill grades affect Albuquerque and Rio Rancho deliveries. Santa Fe historic adobe streets limit trailer access. Taos and Ruidoso mountain roads may require seasonal scheduling. Compare quotes on identical inventory rather than choosing the lowest phone estimate.',
@@ -158,7 +158,7 @@ export const newMexicoClusterContent: NewMexicoClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {

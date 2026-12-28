@@ -7,12 +7,12 @@ export const ogdenUtContent: CityHubContent = {
     title:
       'Moving to Ogden, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ogden in Weber County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic budget-friendly alternative, Snowbasin, Powder Mountain, 25th Street, FrontRunner rail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ogden in Weber County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic budget-friendly alternative, Snowbasin, Powder Mountain, 25th Street, FrontRunner rail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ogden ut',
       'ogden utah movers',
       'cost to move to ogden utah',
-      'best moving companies ogden',
+      'moving companies ogden',
       'relocating to weber county ut',
       'ogden interstate moving cost 2026',
       '25th street ogden movers',
@@ -83,15 +83,15 @@ export const ogdenUtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Weber County as school-year closing clusters, Washington Terrace builder move-in windows, and California-Arizona spillover family relocations compress I-15 and Ogden corridor schedules. Ogden commands Weber County value-tier pricing — linehaul and destination accessorials often run below Provo-Orem metro and Park City luxury tiers from the same origin while remaining competitive with St. George southern corridors. East Bench foothill shuttle truck staging, 25th Street narrow-block long carries, and HOA move-day reservations in newer subdivisions can add $350–$2,800 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 84401 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Weber County as school-year closing clusters, Washington Terrace builder move-in windows, and California-Arizona spillover family relocations compress I-15 and Ogden corridor schedules. Ogden commands Weber County value-tier pricing — linehaul and destination accessorials often run below Provo-Orem metro and Park City luxury tiers from the same origin while remaining competitive with St. George southern corridors. East Bench foothill shuttle truck staging, 25th Street narrow-block long carries, and HOA move-day reservations in newer subdivisions can add $350–$2,800 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 84401 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Weber County school-district closing clusters, Washington Terrace builder move-in windows, and Weber State University semester peaks (August and January). August school-year peaks compress carrier availability on 25th Street and I-15 corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for East Bench closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Ogden relocations, driven by historic 25th Street culture, Snowbasin and Powder Mountain recreation access, FrontRunner rail connectivity, Weber County value-tier housing, and households trading Salt Lake City and coastal premiums for northern Utah\'s budget-friendly mountain-adjacent inventory.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Ogden relocations, driven by historic 25th Street culture, Snowbasin and Powder Mountain recreation access, FrontRunner rail connectivity, Weber County value-tier housing, and households trading Salt Lake City and coastal premiums for northern Utah\'s budget-friendly mountain-adjacent inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -122,7 +122,7 @@ export const ogdenUtContent: CityHubContent = {
       paragraphs: [
         'Weber County is the primary jurisdiction for Ogden (ZIP 84401), Roy, Washington Terrace, South Ogden, Harrisville, and surrounding northern Utah suburban communities. Our Weber County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with East Bench foothill shuttle deliveries, 25th Street narrow-street protocols, and Washington Terrace builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Ogden Weber County corridor. Pair a reputable interstate linehaul carrier with a Weber County local crew for final-mile shuttle service when your East Bench foothill home, 25th Street walk-up, or Roy HOA-gated property requires it. Households still weighing Utah destinations should cross-link to our Salt Lake City guide for urban basecamp comparison, our Farmington guide for Davis County FrontRunner jewel inventory, our Provo-Orem guide for Utah County brainy valley alternatives, our Park City guide for alpine resort prestige, our St. George guide for southern desert value corridors, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84401.',
-        'Hill Air Force Base spillover, Weber State University institutional demand, and California-Arizona value-housing arbitrage shape neighborhood preferences across Ogden. Aerospace and defense professionals often target Washington Terrace and Roy for newer-build inventory and deliberate I-15 commute alignment toward Layton and Salt Lake City. Academic households prioritizing campus walkability gravitate toward East Bench and downtown Ogden corridors. California, Texas, Colorado, New York, and Florida remote workers frequently choose South Ogden and Harrisville corridor ranches for mountain trailhead access at lower carrying costs than coastal metros — at Weber County value-tier premiums that undercut Provo-Orem and Park City alternatives. Wherever you land in Ogden, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Hill Air Force Base spillover, Weber State University institutional demand, and California-Arizona value-housing arbitrage shape neighborhood preferences across Ogden. Aerospace and defense professionals often target Washington Terrace and Roy for newer-build inventory and deliberate I-15 commute alignment toward Layton and Salt Lake City. Academic households prioritizing campus walkability gravitate toward East Bench and downtown Ogden corridors. California, Texas, Colorado, New York, and Florida remote workers frequently choose South Ogden and Harrisville corridor ranches for mountain trailhead access at lower carrying costs than coastal metros — at Weber County value-tier premiums that undercut Provo-Orem and Park City alternatives. Wherever you land in Ogden, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -184,7 +184,7 @@ export const ogdenUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -215,9 +215,9 @@ export const ogdenUtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, ski equipment, and outdoor recreation gear. Adjust expectations upward for East Bench foothill shuttle truck staging, 25th Street narrow-block long carries, and HOA move-day reservations in newer subdivisions.',
     },
     {
-      question: 'What is the best time of year to move to Ogden?',
+      question: 'When should I plan a move to Ogden?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Weber County on I-15 routes. Summer aligns with school-year closing clusters and Washington Terrace builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August Weber State semester peaks compress carrier schedules from California and Arizona origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Weber County on I-15 routes. Summer aligns with school-year closing clusters and Washington Terrace builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August Weber State semester peaks compress carrier schedules from California and Arizona origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -227,7 +227,7 @@ export const ogdenUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Ogden?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Bench or 25th Street accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Bench or 25th Street accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Ogden compare to Salt Lake City for moving costs?',

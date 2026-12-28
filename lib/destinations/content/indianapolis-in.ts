@@ -7,12 +7,12 @@ export const indianapolisInContent: CityHubContent = {
     title:
       'Moving to Indianapolis, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Indianapolis in Marion County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Thriving capital, tech boom, sports and convention culture, diverse neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Indianapolis in Marion County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Thriving capital, tech boom, sports and convention culture, diverse neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to indianapolis in',
       'indianapolis in movers',
       'cost to move to indianapolis indiana',
-      'best moving companies indianapolis in',
+      'moving companies indianapolis in',
       'relocating to marion county in',
       'indianapolis in interstate moving cost 2026',
       'indy tech corridor relocation',
@@ -81,15 +81,15 @@ export const indianapolisInContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Marion County as Illinois and California corporate transfer clusters, convention-season relocations, and summer family moves compress I-65 and I-70 schedules. Illinois and Ohio origins benefit from moderate Midwest distances; California and Florida relocations involve longer transit windows. Indianapolis downtown shuttle staging, historic neighborhood long carries, and convention-week scheduling can add $400–$2,800 at destination. Ranges reflect Illinois, California, Ohio, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 46204 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Marion County as Illinois and California corporate transfer clusters, convention-season relocations, and summer family moves compress I-65 and I-70 schedules. Illinois and Ohio origins benefit from moderate Midwest distances; California and Florida relocations involve longer transit windows. Indianapolis downtown shuttle staging, historic neighborhood long carries, and convention-week scheduling can add $400–$2,800 at destination. Ranges reflect Illinois, California, Ohio, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 46204 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Illinois and California corporate transfer clusters, convention-season relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-65 and I-70 corridor routes. Book 6–10 weeks ahead for downtown and Mass Ave closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, California, Ohio, and Florida consistently rank among the largest origin states for Indianapolis relocations, driven by capital-city tech and pharma hiring, sports-and-convention culture, diverse neighborhood inventory, housing affordability vs coastal metros, and spillover from Chicago and Columbus suburbs.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, California, Ohio, and Florida are consistently among the largest origin states for Indianapolis relocations, driven by capital-city tech and pharma hiring, sports-and-convention culture, diverse neighborhood inventory, housing affordability vs coastal metros, and spillover from Chicago and Columbus suburbs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const indianapolisInContent: CityHubContent = {
       heading: 'County-level mover coverage across the Indianapolis corridor',
       paragraphs: [
         'Marion County is the primary jurisdiction for Indianapolis city (ZIP 46204) and surrounding inner-ring communities. Our Marion County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown shuttle deliveries, historic neighborhood accessorial protocols, and cross-state corporate closing coordination from Illinois and California origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, California, Ohio, and Florida into the Indianapolis capital corridor. Pair a reputable interstate linehaul carrier with a Marion County local crew for final-mile shuttle service when your downtown high-rise, narrow historic street, or walk-up requires it. Households still weighing Indiana corridors should cross-link to our Carmel guide for #1-ranked master-planned comparison, our Fishers guide for tech-entrepreneurial suburban living, our Noblesville guide for historic county-seat character, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46204.',
-        'Capital-city tech and pharma hiring, sports-and-convention culture, and diverse neighborhood character shape preferences across Indianapolis. Professionals often target downtown and Mass Ave for walkable employment proximity. Creative buyers gravitate toward Fountain Square and Irvington for historic bungalow inventory. Families frequently choose Broad Ripple and inner-ring corridors for village walkability near the Monon Trail. Wherever you land in Indianapolis, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, California, Ohio, and Florida into the Indianapolis capital corridor. Pair a reputable interstate linehaul carrier with a Marion County local crew for final-mile shuttle service when your downtown high-rise, narrow historic street, or walk-up requires it. Households still weighing Indiana corridors should cross-link to our Carmel guide for widely known master-planned comparison, our Fishers guide for tech-entrepreneurial suburban living, our Noblesville guide for historic county-seat character, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46204.',
+        'Capital-city tech and pharma hiring, sports-and-convention culture, and diverse neighborhood character shape preferences across Indianapolis. Professionals often target downtown and Mass Ave for walkable employment proximity. Creative buyers gravitate toward Fountain Square and Irvington for historic bungalow inventory. Families frequently choose Broad Ripple and inner-ring corridors for village walkability near the Monon Trail. Wherever you land in Indianapolis, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,12 +132,12 @@ export const indianapolisInContent: CityHubContent = {
     },
     {
       title: 'Moving to Carmel guide',
-      description: '#1 ranked city, master-planned communities, and Arts District comparison.',
+      description: 'widely known city, master-planned communities, and Arts District comparison.',
       href: '/moving-to/indiana/carmel-in',
     },
     {
       title: 'Moving to Fishers guide',
-      description: '#2 ranked city, tech-entrepreneurial corridor, and Geist Reservoir comparison.',
+      description: '#2 recognized city, tech-entrepreneurial corridor, and Geist Reservoir comparison.',
       href: '/moving-to/indiana/fishers-in',
     },
     {
@@ -167,7 +167,7 @@ export const indianapolisInContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const indianapolisInContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for downtown shuttle staging, historic neighborhood long carries, and convention-season scheduling on I-65 and I-70.',
     },
     {
-      question: 'What is the best time of year to move to Indianapolis?',
+      question: 'When should I plan a move to Indianapolis?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Marion County on I-65 and I-70 routes. Summer aligns with Illinois and California corporate transfer clusters, convention relocations, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay cross-country corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Marion County on I-65 and I-70 routes. Summer aligns with Illinois and California corporate transfer clusters, convention relocations, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay cross-country corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -214,7 +214,7 @@ export const indianapolisInContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Indianapolis?',
       answer:
-        'From Illinois, California, Ohio, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or historic neighborhood accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, California, Ohio, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or historic neighborhood accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Indianapolis compare to Carmel for moving costs?',

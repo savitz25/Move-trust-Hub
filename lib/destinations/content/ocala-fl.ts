@@ -7,12 +7,12 @@ export const ocalaFlContent: CityHubContent = {
     title:
       'Moving to Ocala, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ocala? Compare FMCSA-verified movers serving Marion County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ocala? Compare FMCSA-licensed movers serving Marion County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ocala fl',
       'ocala movers',
       'cost to move to ocala',
-      'best moving companies ocala',
+      'moving companies ocala',
       'relocating to marion county',
       'ocala interstate moving cost 2026',
       'horse country movers ocala',
@@ -81,15 +81,15 @@ export const ocalaFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Central Florida\'s inland position typically yields lower interstate linehaul than South Florida coastal metros, though equestrian and rural accessorials can offset savings. Summer heat (June–September) affects Marion County loading schedules — book morning slots when possible. Barn tack, arena equipment, and farm-gate shuttle logistics can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Northeast, Midwest, and Georgia origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Central Florida\'s inland position typically yields lower interstate linehaul than South Florida coastal metros, though equestrian and rural accessorials can offset savings. Summer heat (June–September) affects Marion County loading schedules — book morning slots when possible. Barn tack, arena equipment, and farm-gate shuttle logistics can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Northeast, Midwest, and Georgia origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April draws snowbird and retiree demand across central Florida, including Marion County. Summer offers more carrier flexibility but brings intense heat — confirm morning loading windows and hydration breaks for crews on equestrian properties. Book 6–10 weeks ahead for winter closings near The Villages corridor.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Georgia, and Ohio consistently rank among the largest origin states for Ocala relocations, driven by affordable housing relative to coastal Florida, horse-country lifestyle, growing retirement communities, and remote-work households seeking lower cost of living without leaving the I-75 corridor.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Georgia, and Ohio are consistently among the largest origin states for Ocala relocations, driven by affordable housing relative to coastal Florida, horse-country lifestyle, growing retirement communities, and remote-work households seeking lower cost of living without leaving the I-75 corridor.',
     },
     {
       title: 'Local vs. Interstate',
@@ -156,7 +156,7 @@ export const ocalaFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -192,7 +192,7 @@ export const ocalaFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, barn tack, patio furniture, and workshop equipment. Adjust expectations upward for equestrian property shuttle trucks, farm-gate access, long-driveway logistics, and morning-slot scheduling during Marion County\'s summer heat.',
     },
     {
-      question: 'What is the best time of year to move to Ocala?',
+      question: 'When should I plan a move to Ocala?',
       answer:
         'October through April aligns with retiree and snowbird demand — book 6–10 weeks ahead for winter closings. May through September offers more flexible carrier schedules but brings intense central Florida heat; confirm morning loading windows and crew contingency plans. Hurricane season runs June through November — review delay clauses in your bill of lading.',
     },

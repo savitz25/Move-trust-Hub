@@ -7,13 +7,13 @@ export const goodyearSurpriseAzContent: CityHubContent = {
     title:
       'Moving to Goodyear & Surprise, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Goodyear, Surprise, or the West Valley growth corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Goodyear, Surprise, or the West Valley growth corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to goodyear az',
       'moving to surprise arizona',
       'goodyear surprise movers',
       'cost to move to goodyear az',
-      'best moving companies surprise arizona',
+      'moving companies surprise arizona',
       'west valley arizona relocation',
       'goodyear surprise interstate moving cost 2026',
       'maricopa county west valley movers',
@@ -80,15 +80,15 @@ export const goodyearSurpriseAzContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Goodyear and Surprise offer competitive West Valley cost bands relative to Scottsdale and Chandler, but summer heat and Loop 303 construction traffic can influence delivery scheduling June–August. Peak season (May–September) typically adds 15–25% to linehaul rates. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Goodyear and Surprise offer competitive West Valley cost bands relative to Scottsdale and Chandler, but summer heat and Loop 303 construction traffic can influence delivery scheduling June–August. Peak season (May–September) typically adds 15–25% to linehaul rates. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September is peak season across the West Valley. Morning delivery windows are often preferred in Goodyear and Surprise summer heat. Book 8–12 weeks ahead for June–August closings on new-build homes.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Illinois, Washington, and Texas consistently rank among the largest origin states for Goodyear and Surprise relocations, driven by corporate transfers, remote-work households, retiree inflow, and buyers seeking new-construction value west of Phoenix.',
+      title: 'Prominent Inbound States',
+      body: 'California, Illinois, Washington, and Texas are consistently among the largest origin states for Goodyear and Surprise relocations, driven by corporate transfers, remote-work households, retiree inflow, and buyers seeking new-construction value west of Phoenix.',
     },
     {
       title: 'Local vs. Interstate',
@@ -146,7 +146,7 @@ export const goodyearSurpriseAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,7 +202,7 @@ export const goodyearSurpriseAzContent: CityHubContent = {
         'Interstate linehaul costs depend primarily on origin distance and shipment volume, not destination city name. However, Goodyear and Surprise deliveries often involve simpler last-mile access than Scottsdale gated golf communities or dense Chandler infill. Housing savings are separate from moving invoices but motivate many inbound households comparing West Valley value corridors.',
     },
     {
-      question: 'What is the best time of year to move to Goodyear or Surprise?',
+      question: 'When should I plan a move to Goodyear or Surprise?',
       answer:
         'October through April generally offers better carrier availability and safer unloading temperatures. Summer is peak season across the Valley of the Sun with 15–25% pricing premiums. If you move June–August, request early-morning delivery windows and book 8–12 weeks ahead to secure crew availability.',
     },

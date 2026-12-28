@@ -31,12 +31,12 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
     title:
       'Moving to New Jersey (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore New Jersey inbound moving guides for Jersey City, Hoboken, Clifton, Morristown, Montclair, Princeton, Bayonne, Vineland, Union City, and Passaic & Elizabeth. NYC proximity, PATH/NJ Transit access, diverse lifestyles from urban waterfront to upscale suburbs. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore New Jersey inbound moving guides for Jersey City, Hoboken, Clifton, Morristown, Montclair, Princeton, Bayonne, Vineland, Union City, and Passaic & Elizabeth. NYC proximity, PATH/NJ Transit access, diverse lifestyles from urban waterfront to upscale suburbs. FMCSA-licensed movers, free calculator. Independent directory.',
     keywords: [
       'moving to new jersey',
       'new jersey movers',
       'jersey city hoboken movers',
-      'best cities to move to in new jersey 2026',
+      'cities to consider to move to in new jersey 2026',
       'nyc commuter suburbs nj',
       'hudson waterfront relocation',
       'morristown montclair princeton movers',
@@ -47,7 +47,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
     canonicalPath: '/moving-to/new-jersey',
   },
   heroSubheadline:
-    'New Jersey ranks among the nation\'s most strategically positioned inbound relocation markets for 2026 — a tri-state corridor where Manhattan skyline views, PATH and NJ Transit commuter access, and dramatically different lifestyle options coexist within a single state. Hudson Waterfront cities like Jersey City, Hoboken, Bayonne, and Union City deliver urban density and fast New York commutes at prices below many outer-borough listings. Gateway communities in Clifton and Passaic/Elizabeth balance suburban space with regional transit hubs. Morristown, Montclair, and Princeton anchor upscale suburban corridors with direct Midtown train service, top schools, and walkable downtown culture. Vineland captures affordable South Jersey value for households prioritizing space over skyline proximity. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'New Jersey is among the nation\'s most strategically positioned inbound relocation markets for 2026 — a tri-state corridor where Manhattan skyline views, PATH and NJ Transit commuter access, and dramatically different lifestyle options coexist within a single state. Hudson Waterfront cities like Jersey City, Hoboken, Bayonne, and Union City deliver urban density and fast New York commutes at prices below many outer-borough listings. Gateway communities in Clifton and Passaic/Elizabeth balance suburban space with regional transit hubs. Morristown, Montclair, and Princeton anchor upscale suburban corridors with direct Midtown train service, schools, and walkable downtown culture. Vineland captures affordable South Jersey value for households prioritizing space over skyline proximity. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and listed mover research tools.',
   introParagraphs: [
     'Whether you are accepting a finance or tech role in Jersey City\'s Gold Coast towers, relocating to Hoboken\'s walkable young-professional grid, settling Clifton\'s suburban-urban parks-and-schools mix, commuting from Morristown or Montclair on Midtown Direct service, enrolling near Princeton\'s Ivy League campus, downsizing to Bayonne\'s peaceful peninsula waterfront, seeking Vineland\'s South Jersey acreage and farm-to-table appeal, or joining Union City\'s high-energy diverse Bergenline corridor, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. New Jersey moves involve tri-state logistics that generic Northeast guides overlook: Hudson Waterfront high-rise COI filings and freight elevator reservations, Hoboken and Jersey City narrow-street shuttle trucks, PATH and NJ Transit commuter peak windows affecting delivery scheduling, Morris and Essex County train-station parking constraints, and South Jersey rural driveway protocols in Cumberland County — factors our city guides surface so you can plan with confidence.',
@@ -98,7 +98,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
       slug: 'morristown-nj',
       displayName: 'Morristown',
       zip: '07960',
-      tagline: '#1 ranked desirable suburb · historic downtown · direct Midtown train',
+      tagline: 'widely known desirable suburb · historic downtown · direct Midtown train',
     },
     {
       slug: 'montclair-nj',
@@ -110,7 +110,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
       slug: 'princeton-nj',
       displayName: 'Princeton',
       zip: '08540',
-      tagline: 'Ivy League prestige · top schools · upscale walkable downtown',
+      tagline: 'Ivy League prestige · schools · upscale walkable downtown',
     },
   ],
   southJerseyCorridor: [
@@ -127,7 +127,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
       paragraphs: [
         'New Jersey\'s inbound migration story is defined by four corridors that rarely compete for the same household profile. The Hudson Waterfront — Jersey City, Hoboken, Bayonne, and Union City — anchors the nation\'s densest Manhattan-adjacent residential market outside the five boroughs themselves. PATH trains, NY Waterway ferries, and NJ Transit bus corridors deliver sub-30-minute commutes to Midtown and the Financial District while housing costs remain meaningfully below comparable Brooklyn and Manhattan listings. Jersey City\'s Exchange Place and Newport towers attract finance and tech professionals; Hoboken\'s walkable grid draws young professionals prioritizing nightlife and community; Bayonne\'s peninsula offers waterfront calm at lower price points; and Union City\'s Bergenline Avenue corridor delivers spectacular skyline views and cultural diversity at some of Hudson County\'s most accessible rents.',
         'North Jersey Gateway communities — Clifton and the Passaic/Elizabeth corridor — serve households who want suburban parks, strong school districts, and regional transit without full Hudson Waterfront premiums. Clifton balances Passaic County\'s suburban inventory with Route 3 and Garden State Parkway access to Manhattan and Newark employment. Passaic\'s Great Falls historic district and Elizabeth\'s NJ Transit and port-logistics adjacency attract diverse inbound households seeking gateway-city value with direct regional connectivity — often at costs well below Morristown or Montclair comparables.',
-        'Morristown, Montclair, and Princeton form New Jersey\'s upscale suburban inbound triangle. Morristown\'s consistently top-ranked livability, historic Green and Speedwell Avenue downtown, and NJ Transit Midtown Direct service draw executives and families from New York, Connecticut, and California at housing costs that still undercut Westchester and Fairfield County. Montclair\'s arts-forward restaurant scene, independent retail along Bloomfield Avenue, and Montclair State University culture attract creative professionals and academics. Princeton delivers Ivy League prestige, nationally ranked public schools, and Nassau Street walkability for households prioritizing education and research-economy employment over urban density.',
+        'Morristown, Montclair, and Princeton form New Jersey\'s upscale suburban inbound triangle. Morristown\'s consistently broadly recognized livability, historic Green and Speedwell Avenue downtown, and NJ Transit Midtown Direct service draw executives and families from New York, Connecticut, and California at housing costs that still undercut Westchester and Fairfield County. Montclair\'s arts-forward restaurant scene, independent retail along Bloomfield Avenue, and Montclair State University culture attract creative professionals and academics. Princeton delivers Ivy League prestige, nationally recognized public schools, and Nassau Street walkability for households prioritizing education and research-economy employment over urban density.',
         'Vineland rounds out New Jersey\'s inbound mix as South Jersey\'s affordability anchor. Cumberland County\'s farm-to-table agriculture, larger lot sizes, and shorter Philadelphia and shore commutes attract Florida, New York, and Pennsylvania origin households seeking space without leaving the Northeast employment orbit. Compared to Hudson Waterfront urbanism or Morris County train-line premiums, Vineland skews toward household buyers prioritizing acreage, lower effective housing costs, and South Jersey lifestyle over Manhattan skyline proximity.',
         'No two New Jersey corridors move alike. Hudson Waterfront high-rises require COI filings and freight elevator reservations; Hoboken and Jersey City narrow streets frequently need shuttle trucks; Morris and Essex County train-station deliveries compete with commuter parking congestion; and South Jersey rural properties may require long-driveway staging. Compare quotes on identical inventory rather than choosing the lowest phone estimate.',
       ],
@@ -159,7 +159,7 @@ export const newJerseyClusterContent: NewJerseyClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {

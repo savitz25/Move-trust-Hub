@@ -7,12 +7,12 @@ export const hollywoodFlContent: CityHubContent = {
     title:
       'Moving to Hollywood, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hollywood, Florida? Compare FMCSA-verified movers serving Broward County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hollywood, Florida? Compare FMCSA-licensed movers serving Broward County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hollywood fl',
       'hollywood florida movers',
       'cost to move to hollywood beach',
-      'best moving companies hollywood fl',
+      'moving companies hollywood fl',
       'hollywood beach relocation',
       'hollywood fl interstate moving cost 2026',
       'broward county movers',
@@ -79,15 +79,15 @@ export const hollywoodFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates into Broward County. Hollywood Beach Broadwalk condos may restrict weekend move windows. Ranges reflect Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates into Broward County. Hollywood Beach Broadwalk condos may restrict weekend move windows. Ranges reflect Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April is snowbird peak for Hollywood Beach and coastal Broward. Book 6–10 weeks ahead for winter closings. Summer offers more carrier flexibility but overlaps with hurricane season — confirm contingency clauses.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Ohio, and Michigan consistently rank among the largest origin states for Hollywood relocations, driven by families, retirees, and remote workers seeking Broadwalk beach lifestyle at Broward County price points.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Ohio, and Michigan are consistently among the largest origin states for Hollywood relocations, driven by families, retirees, and remote workers seeking Broadwalk beach lifestyle at Broward County price points.',
     },
     {
       title: 'Local vs. Interstate',
@@ -153,7 +153,7 @@ export const hollywoodFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -189,7 +189,7 @@ export const hollywoodFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add garage contents, patio furniture, and room-by-room inventory. Adjust expectations upward for Broadwalk elevator fees, weekend move restrictions, and snowbird-season surcharges.',
     },
     {
-      question: 'What is the best time of year to move to Hollywood, Florida?',
+      question: 'When should I plan a move to Hollywood, Florida?',
       answer:
         'May through September offers lower snowbird demand and more flexible delivery windows, though hurricane season runs June through November. October through April is peak season with tighter schedules. Avoid Broadwalk-area weekend deliveries during peak tourist months when parking is scarce.',
     },

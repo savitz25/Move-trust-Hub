@@ -150,7 +150,7 @@ export default function MoveSizeWeightGuide() {
             <div>
               <h2 className="text-2xl font-semibold tracking-tight">Knowledge is power</h2>
               <p className="mt-2 text-muted-foreground leading-relaxed">
-                The best way to protect yourself is simple:{' '}
+                One way to protect yourself is simple:{' '}
                 <strong className="text-foreground font-medium">
                   know your move before you talk to any mover
                 </strong>

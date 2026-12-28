@@ -7,12 +7,12 @@ export const fargoNdContent: CityHubContent = {
     title:
       'Moving to Fargo, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fargo in Cass County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. NDSU research energy, Silicon Prairie tech momentum, downtown Broadway, Island Park, Osgood, South Fargo, Woodhaven. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fargo in Cass County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. NDSU research energy, Silicon Prairie tech momentum, downtown Broadway, Island Park, Osgood, South Fargo, Woodhaven. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fargo nd',
       'fargo north dakota movers',
       'cost to move to fargo north dakota',
-      'best moving companies fargo nd',
+      'moving companies fargo nd',
       'relocating to cass county nd',
       'fargo nd interstate moving cost 2026',
       'silicon prairie fargo relocation',
@@ -81,15 +81,15 @@ export const fargoNdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cass County as school-year closing clusters, NDSU semester peaks, South Fargo builder move-in windows, and Minnesota spillover family relocations compress I-29 and Fargo corridor schedules. Fargo commands Red River Valley metro premium tier pricing — linehaul and destination accessorials often exceed Wahpeton and rural Cass alternatives from the same origin. Osgood cul-de-sac shuttle truck staging, downtown Broadway narrow-block long carries, and South Fargo HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 58102 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cass County as school-year closing clusters, NDSU semester peaks, South Fargo builder move-in windows, and Minnesota spillover family relocations compress I-29 and Fargo corridor schedules. Fargo commands Red River Valley metro premium tier pricing — linehaul and destination accessorials often exceed Wahpeton and rural Cass alternatives from the same origin. Osgood cul-de-sac shuttle truck staging, downtown Broadway narrow-block long carries, and South Fargo HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 58102 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Cass County school-district closing clusters, NDSU semester move-in windows, and Minnesota spillover family relocations along I-29. August school-year peaks compress carrier availability on Broadway and 45th Street corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Osgood closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida consistently rank among the largest origin states for Fargo relocations, driven by Silicon Prairie tech employment, NDSU research spillover, downtown Broadway culture, and households trading Twin Cities, Sioux Falls, and coastal premiums for Cass County\'s diversified economic inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida are consistently among the largest origin states for Fargo relocations, driven by Silicon Prairie tech employment, NDSU research spillover, downtown Broadway culture, and households trading Twin Cities, Sioux Falls, and coastal premiums for Cass County\'s diversified economic inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const fargoNdContent: CityHubContent = {
       paragraphs: [
         'Cass County is the primary jurisdiction for Fargo (ZIP 58102), West Fargo, Horace, and surrounding Red River Valley communities. Our Cass County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Osgood cul-de-sac shuttle deliveries, downtown Broadway narrow-street protocols, and South Fargo builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains lanes from Minnesota, South Dakota, Montana, and Texas into the Fargo Cass corridor. Pair a reputable interstate linehaul carrier with a Cass County local crew for final-mile shuttle service when your Osgood cul-de-sac, downtown Broadway walk-up, or South Fargo HOA-gated home requires it. Households still weighing North Dakota destinations should cross-link to our West Fargo guide for family-suburb builder inventory comparison, our Grand Forks guide for UND academic-and-aerospace corridors, our Bismarck guide for Missouri River capital stability, our Horace guide for luxury-lot southern Cass growth, our Wahpeton guide for affordable Red River Valley alternatives, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58102.',
-        'Silicon Prairie employment density, NDSU research spillover, and Minnesota affordable-housing spillover shape neighborhood preferences across Fargo. Technology professionals often target South Fargo and Woodhaven for newer-build inventory and deliberate I-29 commute alignment. Families prioritizing downtown Broadway walkability gravitate toward Main Street corridors while preserving Cass County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Island Park and Osgood corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Red River Valley metro premiums versus rural Cass alternatives. Wherever you land in Fargo, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Silicon Prairie employment density, NDSU research spillover, and Minnesota affordable-housing spillover shape neighborhood preferences across Fargo. Technology professionals often target South Fargo and Woodhaven for newer-build inventory and deliberate I-29 commute alignment. Families prioritizing downtown Broadway walkability gravitate toward Main Street corridors while preserving Cass County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Island Park and Osgood corridor ranches for established inventory at lower carrying costs than coastal metros — though still at Red River Valley metro premiums versus rural Cass alternatives. Wherever you land in Fargo, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const fargoNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const fargoNdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, snow blowers, and outdoor recreation gear. Adjust expectations upward for Osgood cul-de-sac shuttle truck staging, downtown Broadway narrow-block long carries, and master-planned HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Fargo?',
+      question: 'When should I plan a move to Fargo?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cass County on I-29 routes. Summer aligns with school-year closing clusters and NDSU semester peaks (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and South Dakota origins. Winter moves require cold-weather handling protocols and flexible delivery windows on Red River Valley routes.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cass County on I-29 routes. Summer aligns with school-year closing clusters and NDSU semester peaks (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and South Dakota origins. Winter moves require cold-weather handling protocols and flexible delivery windows on Red River Valley routes.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const fargoNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fargo?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Osgood or South Fargo accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Osgood or South Fargo accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Fargo compare to West Fargo for moving costs?',

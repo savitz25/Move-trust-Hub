@@ -7,12 +7,12 @@ export const puebloCoContent: CityHubContent = {
     title:
       'Moving to Pueblo, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Pueblo in Pueblo County? Compare FMCSA-verified movers serving the Historic Arkansas Riverwalk, Union Avenue district, and southern Colorado corridors, estimate interstate costs with our free calculator, and research carriers in our independent directory. Budget-friendly Front Range alternative. Independent directory. No affiliation with listed companies.',
+      'Planning a move to Pueblo in Pueblo County? Compare FMCSA-licensed movers serving the Historic Arkansas Riverwalk, Union Avenue district, and southern Colorado corridors, estimate interstate costs with our free calculator, and research carriers in our independent directory. Budget-friendly Front Range alternative. Independent directory. No affiliation with listed companies.',
     keywords: [
       'moving to pueblo co',
       'pueblo colorado movers',
       'cost to move to pueblo co',
-      'best moving companies pueblo colorado',
+      'moving companies pueblo colorado',
       'relocating to pueblo county co',
       'pueblo co interstate moving cost 2026',
       'arkansas riverwalk pueblo relocation',
@@ -25,7 +25,7 @@ export const puebloCoContent: CityHubContent = {
       '2026 interstate moving costs to Pueblo CO by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Pueblo plays a different game than Denver — and thousands of relocating households are glad it does. Southern Colorado\'s Arkansas Riverwalk city delivers Union Avenue historic architecture, Pueblo chile on every menu that matters, mountain views without mountain-town prices, and interstate moving costs that consistently land below Front Range metros in our 2026 quote data. Texas, Florida, California, and Arizona rank among the largest origin states for Pueblo inbound flow, driven by retirees stretching fixed incomes, remote workers who stopped paying Denver premiums, and families who want four bedrooms near the Riverwalk for what a two-bedroom condo costs closer to the Flatirons. Our independent directory lets you compare FMCSA-licensed interstate movers serving Pueblo (ZIP 81003), Union Avenue corridors, and Pueblo County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Pueblo plays a different game than Denver — and thousands of relocating households are glad it does. Southern Colorado\'s Arkansas Riverwalk city delivers Union Avenue historic architecture, Pueblo chile on every menu that matters, mountain views without mountain-town prices, and interstate moving costs that consistently land below Front Range metros in our 2026 quote data. Texas, Florida, California, and Arizona are among the largest origin states for Pueblo inbound flow, driven by retirees stretching fixed incomes, remote workers who stopped paying Denver premiums, and families who want four bedrooms near the Riverwalk for what a two-bedroom condo costs closer to the Flatirons. Our independent directory lets you compare FMCSA-licensed interstate movers serving Pueblo (ZIP 81003), Union Avenue corridors, and Pueblo County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Pueblo is where the Colorado relocation conversation gets honest about money. Households arrive here after running Denver, Colorado Springs, and Boulder spreadsheets — same state, same sunshine, meaningfully lower housing costs, and moving estimates that reflect southern Colorado\'s distance from peak Front Range inbound pressure. Whether you are downsizing from a Phoenix suburb into a Union Avenue historic bungalow steps from the Arkansas Riverwalk, relocating from Dallas into a Belmont neighborhood ranch with mountain views, retiring from Florida into Pueblo West patio-home inventory, or moving a young family from southern California into a four-bedroom home near the Historic Arkansas Riverwalk, the fundamentals never change: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Pueblo moves involve southern Colorado logistics that Denver-centric guides ignore: I-25 southern corridor carrier routing, Union Avenue historic-district parking and shuttle constraints, Arkansas Riverwalk festival-weekend traffic near delivery zones, altitude and summer heat considerations for loading crews, and the reality that some national van lines schedule Pueblo deliveries with wider spread windows than Denver metro routes — all legitimate factors that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const puebloCoContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Pueblo consistently posts the lowest cost ranges in the Colorado cluster — southern corridor positioning and lower Front Range inbound pressure keep linehaul competitive. Texas and Arizona origins benefit from shorter I-25 distances than California hauls. Union Avenue historic-district shuttle trucks and Riverwalk festival-weekend staging can add $250–$1,400 at destination. Ranges reflect Texas, Florida, California, and Arizona origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 81003 deliveries.',
+    'Pueblo consistently posts the lowest cost ranges in the Colorado cluster — southern corridor positioning and lower Front Range inbound pressure keep linehaul competitive. Texas and Arizona origins benefit from shorter I-25 distances than California hauls. Union Avenue historic-district shuttle trucks and Riverwalk festival-weekend staging can add $250–$1,400 at destination. Ranges reflect Texas, Florida, California, and Arizona origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 81003 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September sees family relocations and retiree inbound flow before Pueblo County school enrollment. Southern Colorado carriers often maintain better summer availability than Denver metro routes. Book 6–8 weeks ahead for Riverwalk-area closings during Chile & Frijoles Festival season in late September.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Florida, California, and Arizona consistently rank among the largest origin states for Pueblo relocations, driven by housing affordability relative to Front Range metros, retiree cost-of-living math, remote-worker lifestyle upgrades, and southwestern cultural familiarity.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Florida, California, and Arizona are consistently among the largest origin states for Pueblo relocations, driven by housing affordability relative to Front Range metros, retiree cost-of-living math, remote-worker lifestyle upgrades, and southwestern cultural familiarity.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,7 +119,7 @@ export const puebloCoContent: CityHubContent = {
       paragraphs: [
         'Pueblo County is the primary jurisdiction for Pueblo city (ZIP 81003), Pueblo West, Belmont, the Historic Arkansas Riverwalk, and Union Avenue Historic Commercial District. Our Pueblo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle coordination, retiree downsizing inventory surveys, and southern I-25 corridor delivery scheduling from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate southern Colorado lanes from Texas, Arizona, Florida, and California into the I-25 corridor south of Colorado Springs. Pair a reputable interstate linehaul carrier with a Pueblo County local crew for final-mile shuttle service when your Union Avenue historic block or Riverwalk-adjacent street requires it. Households still weighing Colorado corridors should cross-link to our Colorado Springs guide for military and aerospace alternatives, our Denver guide for Front Range employment density, our statewide hub at /moving-to/colorado for cluster comparison, and our New Mexico guide for households also evaluating Albuquerque or Santa Fe affordability plays.',
-        'Budget-conscious and retiree relocation preferences shape delivery logistics across Pueblo. Downsizing households often target Union Avenue and Belmont for walkable historic character. Retirees gravitate toward Pueblo West patio homes and golf-community inventory with simpler driveway access. Young families pursue four-bedroom value near the Riverwalk that Front Range metros stopped offering at comparable budgets. Wherever you land in Pueblo County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes — even when your linehaul estimate looks like a bargain.',
+        'Budget-conscious and retiree relocation preferences shape delivery logistics across Pueblo. Downsizing households often target Union Avenue and Belmont for walkable historic character. Retirees gravitate toward Pueblo West patio homes and golf-community inventory with simpler driveway access. Young families pursue four-bedroom value near the Riverwalk that Front Range metros stopped offering at comparable budgets. Wherever you land in Pueblo County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes — even when your linehaul estimate looks like a bargain.',
       ],
     },
     {
@@ -127,7 +127,7 @@ export const puebloCoContent: CityHubContent = {
       paragraphs: [
         'The Historic Arkansas Riverwalk is Pueblo\'s signature — a converted industrial corridor now lined with public art, events, dining, and residential adjacency that inbound households photograph before they sign purchase agreements. Moving near the Riverwalk means planning around festival traffic, limited staging near Union Avenue intersections, and historic-building access constraints that standard suburban carriers may not anticipate. Carriers with Pueblo historic-district experience itemize shuttle requirements before booking rather than improvising on delivery day.',
         'Union Avenue Historic Commercial District preserves the architectural character that distinguishes Pueblo from interchangeable Front Range subdivisions — brick storefronts, local businesses, and residential blocks where front-porch culture still matters. Deliveries here frequently require shuttle trucks, careful handling of century-old entryways, and coordination around downtown event schedules. Share building access photos and street-width constraints with your carrier during the survey phase.',
-        'Pueblo West and Belmont serve households who want suburban space — larger lots, mountain views, established trees in Belmont, and master-planned amenities in Pueblo West popular with retirees and families prioritizing square footage over downtown walkability. These neighborhoods generally offer more straightforward trailer access than Union Avenue historic blocks, though Pueblo West HOAs may still require move-day scheduling. Whichever Pueblo neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Colorado statewide hub to compare Pueblo\'s value proposition with Colorado Springs and Denver before finalizing your destination.',
+        'Pueblo West and Belmont serve households who want suburban space — larger lots, mountain views, established trees in Belmont, and master-planned amenities in Pueblo West popular with retirees and families prioritizing square footage over downtown walkability. These neighborhoods generally offer more straightforward trailer access than Union Avenue historic blocks, though Pueblo West HOAs may still require move-day scheduling. Whichever Pueblo neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Colorado statewide hub to compare Pueblo\'s value proposition with Colorado Springs and Denver before finalizing your destination.',
       ],
     },
   ],
@@ -174,7 +174,7 @@ export const puebloCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -210,9 +210,9 @@ export const puebloCoContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and downsized household goods retirees often overlook. Adjust expectations upward for Union Avenue shuttle trucks and Riverwalk festival-weekend staging — even when your base linehaul estimate is the lowest in the Colorado cluster.',
     },
     {
-      question: 'What is the best time of year to move to Pueblo?',
+      question: 'When should I plan a move to Pueblo?',
       answer:
-        'Spring (March–May) and fall (October–November, outside Chile & Frijoles Festival weekend) typically offer the best carrier availability into Pueblo County on I-25 southern routes. Summer sees steady retiree and family inbound flow — book 6–8 weeks ahead. Confirm Riverwalk festival traffic contingency if your delivery falls in late September.',
+        'Spring (March–May) and fall (October–November, outside Chile & Frijoles Festival weekend) typically offer greater carrier availability into Pueblo County on I-25 southern routes. Summer sees steady retiree and family inbound flow — book 6–8 weeks ahead. Confirm Riverwalk festival traffic contingency if your delivery falls in late September.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

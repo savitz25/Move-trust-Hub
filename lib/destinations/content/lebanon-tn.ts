@@ -7,12 +7,12 @@ export const lebanonTnContent: CityHubContent = {
     title:
       'Moving to Lebanon, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lebanon? Compare FMCSA-verified movers serving Wilson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lebanon? Compare FMCSA-licensed movers serving Wilson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lebanon tn',
       'lebanon tn movers',
       'cost to move to lebanon tennessee',
-      'best moving companies lebanon tn',
+      'moving companies lebanon tn',
       'relocating to wilson county',
       'lebanon interstate moving cost 2026',
       'nashville suburb movers lebanon',
@@ -25,7 +25,7 @@ export const lebanonTnContent: CityHubContent = {
       '2026 interstate moving costs to Lebanon TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Lebanon — the county seat of fast-growing Wilson County and a top Nashville-adjacent inbound market in 2026 — offers larger lots, quieter suburban pace, and strong schools within 30 minutes of downtown Nashville via I-40. Historic Lebanon Square, new master-planned subdivisions along Hwy 109, and a family-oriented community draw Illinois and California transferees, Ohio young families, and Georgia households seeking Middle Tennessee value without Williamson County price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wilson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Lebanon — the county seat of fast-growing Wilson County and a prominent Nashville-adjacent inbound market in 2026 — offers larger lots, quieter suburban pace, and strong schools within 30 minutes of downtown Nashville via I-40. Historic Lebanon Square, new master-planned subdivisions along Hwy 109, and a family-oriented community draw Illinois and California transferees, Ohio young families, and Georgia households seeking Middle Tennessee value without Williamson County price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wilson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a corporate household from Chicago into a new-build subdivision off Hwy 109, moving a young family from Ohio into a Lebanon Square-adjacent neighborhood with room for a backyard, or downsizing from California into a Wilson County ranch on acreage, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Lebanon moves involve Middle Tennessee logistics that generic Nashville guides overlook: I-40 commuter traffic between Lebanon and Nashville, narrow streets in new subdivisions that cannot fit 53-foot trailers, and rapid new-construction turnover that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const lebanonTnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Spring and fall typically offer the best carrier availability into Wilson County, while summer corporate relocation season and pre-school-year family moves can tighten schedules on I-40. New-subdivision accessorials — shuttle trucks on narrow cul-de-sacs, builder closing-date coordination, and HOA move-in windows — can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Illinois, California, Georgia, and Ohio origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Spring and fall typically offer greater carrier availability into Wilson County, while summer corporate relocation season and pre-school-year family moves can tighten schedules on I-40. New-subdivision accessorials — shuttle trucks on narrow cul-de-sacs, builder closing-date coordination, and HOA move-in windows — can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Illinois, California, Georgia, and Ohio origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with corporate relocation season and family moves before the school year. Spring and fall offer the most flexible carrier windows on Middle Tennessee routes. I-40 rush-hour traffic between Lebanon and Nashville can affect delivery scheduling — book 6–10 weeks ahead for peak periods.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, California, Georgia, and Ohio consistently rank among the largest origin states for Lebanon relocations, driven by Nashville metro job spillover, Wilson County school reputation, larger-lot suburban appeal, and households seeking quieter pace than inner Davidson County.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, California, Georgia, and Ohio are consistently among the largest origin states for Lebanon relocations, driven by Nashville metro job spillover, Wilson County school reputation, larger-lot suburban appeal, and households seeking quieter pace than inner Davidson County.',
     },
     {
       title: 'Local vs. Interstate',
@@ -125,7 +125,7 @@ export const lebanonTnContent: CityHubContent = {
       paragraphs: [
         'Historic Lebanon Square and surrounding streets form the city\'s walkable core — local shops, restaurants, and community events draw families who want small-town character with Nashville proximity. Moving near the square means planning around festival weekends, narrower street access, and older homes with tight doorways that may require extra handling time.',
         'The Hwy 109 and I-40 interchange corridor concentrates the fastest new-home growth — master-planned subdivisions with community pools, HOA governance, and family-oriented amenities. These neighborhoods are popular with inbound households from Illinois and Ohio seeking modern floor plans on larger lots. Carriers should confirm cul-de-sac width and builder delivery rules before dispatching a full-size trailer.',
-        'Rural Wilson County properties west and north of Lebanon offer acreage, barns, and equestrian setups for households prioritizing space over walkability. Watertown and outlying communities add straightforward highway access but may involve longer carries from staging points. Wherever you land in Wilson County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Rural Wilson County properties west and north of Lebanon offer acreage, barns, and equestrian setups for households prioritizing space over walkability. Watertown and outlying communities add straightforward highway access but may involve longer carries from staging points. Wherever you land in Wilson County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const lebanonTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const lebanonTnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, play equipment, and home-office setups. Adjust expectations upward for new-subdivision shuttle trucks, rural long-carry fees, and builder coordination delays.',
     },
     {
-      question: 'What is the best time of year to move to Lebanon?',
+      question: 'When should I plan a move to Lebanon?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Wilson County. Summer aligns with corporate relocation season and can tighten schedules before the school year. Book 6–10 weeks ahead during peak May–August family-moving windows.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Wilson County. Summer aligns with corporate relocation season and can tighten schedules before the school year. Book 6–10 weeks ahead during peak May–August family-moving windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

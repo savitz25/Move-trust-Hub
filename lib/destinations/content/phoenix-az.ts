@@ -7,12 +7,12 @@ export const phoenixAzContent: CityHubContent = {
     title:
       'Moving to Phoenix, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Phoenix or the greater Valley of the Sun? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Roosevelt Row, Arcadia, and Scottsdale district neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Phoenix or the greater Valley of the Sun? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Roosevelt Row, Arcadia, and Scottsdale district neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to phoenix az',
       'phoenix movers',
       'cost to move to phoenix',
-      'best moving companies phoenix arizona',
+      'moving companies phoenix arizona',
       'relocating to valley of the sun',
       'california to phoenix moving',
       'phoenix interstate moving cost 2026',
@@ -27,7 +27,7 @@ export const phoenixAzContent: CityHubContent = {
     'Phoenix — the fifth-largest city in the United States and anchor of the Valley of the Sun — continues to attract California, Illinois, Washington, and Texas households drawn to downtown and midtown revitalization, a diversified tech-aerospace-healthcare economy, and urban amenities at price points well below coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Phoenix and the greater Valley of the Sun remain one of the highest-intent inbound moving markets in the Sunbelt for 2026. Whether you are relocating from Los Angeles, Chicago, Seattle, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Phoenix, Roosevelt Row, Arcadia, Biltmore, and surrounding Maricopa County communities, with corridor context for Scottsdale, Tempe, and East Valley suburbs. Interstate shipments into the Valley often involve summer heat scheduling, HOA move-day windows, new-build subdivision shuttle requirements, and monsoon-season delivery contingency — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -79,15 +79,15 @@ export const phoenixAzContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Maricopa County, and summer heat often limits loading to early-morning windows. Off-peak scheduling (October–April) can improve carrier availability. HOA move-in certificates, shuttle trucks in new subdivisions, and downtown high-rise elevator fees can add $250–$1,500 at destination. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Maricopa County, and summer heat often limits loading to early-morning windows. Off-peak scheduling (October–April) can improve carrier availability. HOA move-in certificates, shuttle trucks in new subdivisions, and downtown high-rise elevator fees can add $250–$1,500 at destination. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Phoenix and the Valley of the Sun. Book 8–12 weeks ahead for summer closings. June–August heat frequently restricts loading crews to early-morning slots — confirm scheduling language in your estimate. Monsoon storms (July–September) can occasionally delay southern-Arizona deliveries.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Illinois, Washington, and Texas consistently rank among the largest origin states for Phoenix relocations, driven by tech and aerospace hiring, Midwest outmigration seeking warmth, remote-work flexibility, and housing cost relief relative to Los Angeles, Seattle, and Chicago.',
+      title: 'Prominent Inbound States',
+      body: 'California, Illinois, Washington, and Texas are consistently among the largest origin states for Phoenix relocations, driven by tech and aerospace hiring, Midwest outmigration seeking warmth, remote-work flexibility, and housing cost relief relative to Los Angeles, Seattle, and Chicago.',
     },
     {
       title: 'Local vs. Interstate',
@@ -103,7 +103,7 @@ export const phoenixAzContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Phoenix in 2026',
       paragraphs: [
         'Phoenix benefits from sustained net inbound migration as Arizona\'s flagship urban destination and the economic engine of the Valley of the Sun. As a major metro with more than 1.6 million residents in the city proper, it anchors diversified employment in technology, aerospace, healthcare, finance, and logistics while offering urban amenities — professional sports, a growing restaurant scene, Roosevelt Row arts district, and light-rail connectivity — without coastal price tags. Households comparing Phoenix against Los Angeles, Seattle, or Chicago often cite favorable tax treatment for many income types, 300+ days of sunshine, and a housing market that still delivers relative value despite sustained demand.',
-        'Downtown and midtown revitalization have reshaped Phoenix\'s appeal beyond traditional suburban sprawl. Roosevelt Row and the Warehouse District attract young professionals to walkable urban cores. The Biltmore and Arcadia corridors blend established neighborhoods with upscale dining and Camelback Mountain trail access. North Phoenix and Deer Valley offer family-oriented subdivisions with newer inventory. If you are weighing Phoenix against nearby alternatives, Scottsdale delivers luxury golf and high-end retail; Tempe energizes ASU\'s innovation corridor; and Gilbert and Chandler in the East Valley combine Intel-era tech employment with nationally ranked schools — each covered in our related Arizona city guides linked from /moving-to/arizona.',
+        'Downtown and midtown revitalization have reshaped Phoenix\'s appeal beyond traditional suburban sprawl. Roosevelt Row and the Warehouse District attract young professionals to walkable urban cores. The Biltmore and Arcadia corridors blend established neighborhoods with upscale dining and Camelback Mountain trail access. North Phoenix and Deer Valley offer family-oriented subdivisions with newer inventory. If you are weighing Phoenix against nearby alternatives, Scottsdale delivers luxury golf and high-end retail; Tempe energizes ASU\'s innovation corridor; and Gilbert and Chandler in the East Valley combine Intel-era tech employment with nationally recognized schools — each covered in our related Arizona city guides linked from /moving-to/arizona.',
         'Inbound volume from California remains especially strong: Bay Area and Southern California households frequently target Phoenix for housing cost relief while maintaining access to Sky Harbor International Airport and major employers like Honeywell, Intel, and Banner Health. Illinois origin moves reflect Midwest outmigration chasing job growth and lower effective living costs. Washington and Texas relocations bring tech transferees and remote workers drawn to metro scale without Seattle or Dallas congestion premiums. Factor peak-season premiums, summer heat scheduling, HOA logistics, and whether your carrier runs direct Valley lanes or consolidates through a regional warehouse.',
       ],
     },
@@ -162,7 +162,7 @@ export const phoenixAzContent: CityHubContent = {
     {
       title: 'Moving to Gilbert, AZ',
       description:
-        'Top-ranked East Valley suburb with heritage district charm and excellent schools.',
+        'Broadly recognized East Valley suburb with heritage district charm and excellent schools.',
       href: '/moving-to/arizona/gilbert-az',
     },
     {
@@ -178,7 +178,7 @@ export const phoenixAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -210,7 +210,7 @@ export const phoenixAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,400 comparing four FMCSA-verified carriers on the same inventory. The HOA shuttle fee for our North Phoenix subdivision was quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,400 comparing four FMCSA-licensed carriers on the same inventory. The HOA shuttle fee for our North Phoenix subdivision was quoted upfront instead of surprising us on delivery day.',
       name: 'Jennifer & Mark T.',
       detail: 'Relocated from Chicago to Arcadia Phoenix · June 2026',
     },
@@ -234,7 +234,7 @@ export const phoenixAzContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include patio furniture, garage contents, and outdoor living sets common in Valley homes. Adjust expectations upward for HOA shuttle trucks, downtown elevator reservations, summer heat scheduling premiums, and long carries in master-planned communities.',
     },
     {
-      question: 'What is the best time of year to move to Phoenix?',
+      question: 'When should I plan a move to Phoenix?',
       answer:
         'October through April offers lower seasonal demand, more flexible delivery windows, and comfortable loading temperatures. May through September is peak season with 15–25% higher pricing and tighter crew availability. June–August heat often restricts loading to early-morning slots. If you must move in summer, book 8–12 weeks ahead, confirm heat-scheduling language in your estimate, and plan for monsoon-season delivery contingency in July–September.',
     },
@@ -246,7 +246,7 @@ export const phoenixAzContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Phoenix?',
       answer:
-        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, summer heat scheduling, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Illinois, Washington, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $11,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, summer heat scheduling, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arizona?',

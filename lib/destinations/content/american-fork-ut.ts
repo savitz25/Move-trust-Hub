@@ -7,12 +7,12 @@ export const americanForkUtContent: CityHubContent = {
     title:
       'Moving to American Fork, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to American Fork in Utah County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Balanced walkable hybrid, American Fork Canyon, Alpine Highway corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to American Fork in Utah County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Balanced walkable hybrid, American Fork Canyon, Alpine Highway corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to american fork ut',
       'american fork utah movers',
       'cost to move to american fork utah',
-      'best moving companies american fork ut',
+      'moving companies american fork ut',
       'relocating to utah county ut',
       'american fork ut interstate moving cost 2026',
       'american fork canyon relocation',
@@ -81,15 +81,15 @@ export const americanForkUtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Utah County as school-year closing clusters, Silicon Slopes builder move-in windows, BYU-UVU semester transitions, and California-Arizona spillover family relocations compress I-15 Utah Valley schedules. American Fork commands Salt Lake Metro premium tier pricing — linehaul and destination accessorials reflect Utah County\'s Silicon Slopes demand profile. American Fork Canyon foothill shuttle staging, downtown Main Street narrow-block long carries, and Alpine Highway HOA move-day reservations can add $400–$3,200 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 84003 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Utah County as school-year closing clusters, Silicon Slopes builder move-in windows, BYU-UVU semester transitions, and California-Arizona spillover family relocations compress I-15 Utah Valley schedules. American Fork commands Salt Lake Metro premium tier pricing — linehaul and destination accessorials reflect Utah County\'s Silicon Slopes demand profile. American Fork Canyon foothill shuttle staging, downtown Main Street narrow-block long carries, and Alpine Highway HOA move-day reservations can add $400–$3,200 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 84003 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Utah County school-district closing clusters, Silicon Slopes builder move-in windows, and California-Arizona spillover family relocations. August school-year and BYU-UVU semester peaks compress carrier availability on I-15 Utah Valley corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Alpine Highway closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for American Fork relocations, driven by Silicon Slopes employment proximity, American Fork Canyon recreation culture, downtown walkable hybrid inventory, and households trading coastal and Sun Belt premiums for Utah Valley suburban living.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Colorado, New York, and Florida are consistently among the largest origin states for American Fork relocations, driven by Silicon Slopes employment proximity, American Fork Canyon recreation culture, downtown walkable hybrid inventory, and households trading coastal and Sun Belt premiums for Utah Valley suburban living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const americanForkUtContent: CityHubContent = {
       paragraphs: [
         'Utah County is the primary jurisdiction for American Fork (ZIP 84003), Lehi, Provo, Orem, Pleasant Grove, and surrounding Silicon Slopes communities. Our Utah County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with American Fork Canyon foothill shuttle deliveries, downtown Main Street narrow-block protocols, and Alpine Highway HOA accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the American Fork Utah Valley corridor. Pair a reputable interstate linehaul carrier with a Utah County local crew for final-mile shuttle service when your American Fork Canyon foothill home, downtown Main Street walk-up, or Alpine Highway cul-de-sac requires it. Households still weighing Utah destinations should cross-link to our Lehi guide for Silicon Slopes epicenter comparison, our Provo & Orem guide for BYU-UVU academic corridor inventory, our Draper guide for Salt Lake County foothill luxury, our Farmington guide for Davis County FrontRunner connectivity, our Saratoga Springs guide for new-construction Utah Lake views, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84003.',
-        'Silicon Slopes employment density, Utah County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across American Fork. Corporate professionals often target Alpine Highway and Pleasant Grove corridors for school-outcome prestige and deliberate Lehi commute alignment. Families prioritizing downtown Main Street walkability gravitate toward small-city corridors while preserving Utah County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose American Fork Canyon trail-adjacent ranches for outdoor recreation access at lower carrying costs than coastal metros — though still at Utah County premiums versus Ogden and St. George alternatives. Wherever you land in American Fork, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Silicon Slopes employment density, Utah County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across American Fork. Corporate professionals often target Alpine Highway and Pleasant Grove corridors for school-outcome prestige and deliberate Lehi commute alignment. Families prioritizing downtown Main Street walkability gravitate toward small-city corridors while preserving Utah County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose American Fork Canyon trail-adjacent ranches for outdoor recreation access at lower carrying costs than coastal metros — though still at Utah County premiums versus Ogden and St. George alternatives. Wherever you land in American Fork, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const americanForkUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const americanForkUtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, ski gear, patio furniture, and outdoor recreation equipment. Adjust expectations upward for American Fork Canyon foothill shuttle staging, downtown Main Street narrow-block long carries, and Alpine Highway HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to American Fork?',
+      question: 'When should I plan a move to American Fork?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Utah County on I-15 routes. Summer aligns with school-year closing clusters, Silicon Slopes builder move-in windows, and BYU-UVU semester transitions (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Utah County on I-15 routes. Summer aligns with school-year closing clusters, Silicon Slopes builder move-in windows, and BYU-UVU semester transitions (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const americanForkUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to American Fork?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, American Fork Canyon or Alpine Highway accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, American Fork Canyon or Alpine Highway accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does American Fork compare to Lehi for moving costs?',

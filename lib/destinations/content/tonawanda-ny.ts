@@ -7,12 +7,12 @@ export const tonawandaNyContent: CityHubContent = {
     title:
       'Moving to Tonawanda, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Tonawanda in Erie County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Niagara River waterfront near Buffalo, affordable housing, parks and trail networks. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Tonawanda in Erie County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Scenic Niagara River waterfront near Buffalo, affordable housing, parks and trail networks. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tonawanda ny',
       'tonawanda ny movers',
       'cost to move to tonawanda new york',
-      'best moving companies tonawanda ny',
+      'moving companies tonawanda ny',
       'relocating to erie county ny',
       'tonawanda ny interstate moving cost 2026',
       'buffalo metro tonawanda relocation',
@@ -81,15 +81,15 @@ export const tonawandaNyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Erie County as Downstate spillover buyers, Buffalo healthcare hiring, and family relocations before the school year compress I-90 schedules. Pennsylvania and Ohio origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Tonawanda suburban cul-de-sac shuttle staging, winter-weather delivery buffers November–March, and Niagara River waterfront long carries can add $300–$1,500 at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 14150 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Erie County as Downstate spillover buyers, Buffalo healthcare hiring, and family relocations before the school year compress I-90 schedules. Pennsylvania and Ohio origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Tonawanda suburban cul-de-sac shuttle staging, winter-weather delivery buffers November–March, and Niagara River waterfront long carries can add $300–$1,500 at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 14150 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Downstate spillover closings, Buffalo healthcare recruitment, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-90 Western New York routes. Book 6–10 weeks ahead for Ken-Ton school-district closings and summer peak when Erie County buyers compress schedules.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, Pennsylvania, Florida, and California consistently rank among the largest origin states for Tonawanda relocations, driven by Buffalo-metro affordability spillover, Niagara River waterfront lifestyle, healthcare and university employment access, and remote workers trading coastal housing premiums for four-season suburban space.',
+      title: 'Prominent Inbound States',
+      body: 'New York, Pennsylvania, Florida, and California are consistently among the largest origin states for Tonawanda relocations, driven by Buffalo-metro affordability spillover, Niagara River waterfront lifestyle, healthcare and university employment access, and remote workers trading coastal housing premiums for four-season suburban space.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const tonawandaNyContent: CityHubContent = {
       paragraphs: [
         'Erie County is the primary jurisdiction for Tonawanda (ZIP 14150), North Tonawanda, Kenmore, Cheektowaga, Buffalo, and the greater Niagara River Buffalo-metro corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle protocols, winter-weather scheduling, and Buffalo healthcare-corridor corporate relocations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the I-90 Western New York corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your cul-de-sac, canal-side street, or waterfront block requires it. Households still weighing Upstate corridors should cross-link to our Cheektowaga guide for budget-friendly Buffalo suburb comparison, our Greece guide for Rochester-area Lake Ontario alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14150.',
-        'Tonawanda\'s Niagara River greenway, Ellicott Creek trail networks, and Buffalo employment spillover shape neighborhood demand across Erie County. Downstate spillover buyers often target Ken-Ton and Brighton school corridors. Waterfront-oriented households cluster near Niagara River blocks and North Tonawanda canal villages. Healthcare professionals frequently choose Sheridan Park and Kenmore for Buffalo hospital commute access. Wherever you land in Erie County, equal cubic-footage quotes and written shuttle and winter-weather accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Tonawanda\'s Niagara River greenway, Ellicott Creek trail networks, and Buffalo employment spillover shape neighborhood demand across Erie County. Downstate spillover buyers often target Ken-Ton and Brighton school corridors. Waterfront-oriented households cluster near Niagara River blocks and North Tonawanda canal villages. Healthcare professionals frequently choose Sheridan Park and Kenmore for Buffalo hospital commute access. Wherever you land in Erie County, equal cubic-footage quotes and written shuttle and winter-weather accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const tonawandaNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const tonawandaNyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and outdoor recreation gear. Adjust expectations upward for suburban cul-de-sac shuttle trucks, Niagara River waterfront long carries, and winter-weather scheduling buffers on I-90 corridor deliveries.',
     },
     {
-      question: 'What is the best time of year to move to Tonawanda?',
+      question: 'When should I plan a move to Tonawanda?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into Erie County on I-90 routes. Summer aligns with Downstate spillover closings and family relocations before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter weather on Western New York corridors can extend transit windows from November through March.',
+        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into Erie County on I-90 routes. Summer aligns with Downstate spillover closings and family relocations before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter weather on Western New York corridors can extend transit windows from November through March.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const tonawandaNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Tonawanda?',
       answer:
-        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, suburban shuttle accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, suburban shuttle accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Tonawanda compare to Cheektowaga for moving costs?',

@@ -7,12 +7,12 @@ export const fayettevilleArContent: CityHubContent = {
     title:
       'Moving to Fayetteville, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fayetteville or Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. U of A college town, Dickson Street, historic square. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fayetteville or Washington County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. U of A college town, Dickson Street, historic square. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fayetteville ar',
       'fayetteville arkansas movers',
       'cost to move to fayetteville',
-      'best moving companies fayetteville ar',
+      'moving companies fayetteville ar',
       'relocating to northwest arkansas',
       'university of arkansas relocation',
       'fayetteville interstate moving cost 2026',
@@ -27,8 +27,8 @@ export const fayettevilleArContent: CityHubContent = {
   heroSubheadline:
     'Fayetteville brings University of Arkansas energy, Dickson Street\'s live-music and restaurant scene, a progressive college-town culture, and a walkable historic square — all within one of Northwest Arkansas\'s fastest-growing metros. Texas, California, Tennessee, and Missouri households relocate here for research-university jobs, arts and outdoor lifestyle, and affordability that undercuts Nashville and Austin while staying minutes from Bentonville\'s corporate corridor on I-49. Our independent directory lets you compare FMCSA-licensed interstate movers serving Washington County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Fayetteville ranks among the highest-intent inbound moving destinations in Washington County and the broader NWA corridor for 2026. Whether you are joining University of Arkansas faculty or staff, relocating from Dallas or Nashville for quality of life, or moving a family into a Johnson or east Fayetteville subdivision, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Fayetteville is among the highest-intent inbound moving destinations in Washington County and the broader NWA corridor for 2026. Whether you are joining University of Arkansas faculty or staff, relocating from Dallas or Nashville for quality of life, or moving a family into a Johnson or east Fayetteville subdivision, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Fayetteville, the historic square, Dickson Street corridor, Johnson, and surrounding Washington County communities. Interstate shipments into Fayetteville often involve college-town lease turnover peaks in late summer, historic-district narrow access, and shared NWA carrier lanes with Bentonville and Rogers — factors that affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const fayettevilleArContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Washington County. Late July through August sees elevated university-area lease turnover that can tighten local crew schedules. Texas and Missouri origins benefit from shorter I-49 corridor distances. Ranges reflect Texas, California, Tennessee, and Missouri origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Washington County. Late July through August sees elevated university-area lease turnover that can tighten local crew schedules. Texas and Missouri origins benefit from shorter I-49 corridor distances. Ranges reflect Texas, California, Tennessee, and Missouri origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Fayetteville, with an additional surge in late summer as University of Arkansas students, faculty, and staff rotate leases. Book 8–12 weeks ahead for summer closings. Shoulder seasons (October–April) offer better carrier availability outside academic move-in windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, California, Tennessee, and Missouri consistently rank among the largest origin states for Fayetteville relocations, driven by university hiring, progressive lifestyle seekers, remote-work inflows, and NWA affordability versus Nashville, Austin, and Kansas City.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, California, Tennessee, and Missouri are consistently among the largest origin states for Fayetteville relocations, driven by university hiring, progressive lifestyle seekers, remote-work inflows, and NWA affordability versus Nashville, Austin, and Kansas City.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const fayettevilleArContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Fayetteville in 2026',
       paragraphs: [
         'Fayetteville is Northwest Arkansas\'s cultural and academic anchor — a progressive college town where the University of Arkansas drives research employment, startup energy, and a steady pipeline of faculty and graduate-student relocations. Dickson Street forms the social heart of the city: live music venues, local breweries, farm-to-table restaurants, and festival weekends that give Fayetteville an identity distinct from Bentonville\'s corporate polish. The historic square offers walkable boutiques, farmers\' markets, and community gathering spaces that attract households who want urban texture without big-city congestion.',
-        'Strong growth extends well beyond campus boundaries. East Fayetteville and Johnson add family-oriented subdivisions with access to top-rated Washington County schools. Springdale, immediately north, provides affordable workforce housing for households employed across the NWA corridor. Compared to Bentonville\'s Walmart headquarters premium or Rogers\' Pinnacle Hills retail corridor, Fayetteville skews younger, more arts-forward, and more university-connected — a combination that draws Texas and California remote workers, Tennessee lifestyle migrants, and Missouri families seeking Ozark foothill access with a vibrant downtown.',
+        'Strong growth extends well beyond campus boundaries. East Fayetteville and Johnson add family-oriented subdivisions with access to well-regarded Washington County schools. Springdale, immediately north, provides affordable workforce housing for households employed across the NWA corridor. Compared to Bentonville\'s Walmart headquarters premium or Rogers\' Pinnacle Hills retail corridor, Fayetteville skews younger, more arts-forward, and more university-connected — a combination that draws Texas and California remote workers, Tennessee lifestyle migrants, and Missouri families seeking Ozark foothill access with a vibrant downtown.',
         'Inbound volume from Texas remains robust: Dallas and Austin households discover Fayetteville delivers meaningful housing savings with a four-season outdoor lifestyle anchored by the Ozark National Forest, Buffalo National River day trips, and the Razorback Greenway trail system. Tennessee origin moves often involve Nashville-to-Fayetteville lifestyle downshifts on manageable I-40 and I-49 corridors. California relocations carry longer linehaul costs but still pencil against Bay Area and Southern California rent burdens. Factor August lease-turnover congestion near campus, historic-square parking limits, and whether your carrier serves Washington County directly or routes through a regional consolidation point.',
         'If you are weighing Fayetteville against Bentonville or Rogers, Fayetteville offers the strongest arts, music, and university culture in NWA. Bentonville leads on corporate affluence and Crystal Bridges; Rogers balances family schools and Lake Atalanta recreation — each covered in our related Arkansas city guides linked from /moving-to/arkansas.',
       ],
@@ -154,7 +154,7 @@ export const fayettevilleArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const fayettevilleArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,400 comparing four FMCSA-verified carriers on the same inventory for our faculty relocation. The historic-square-area long carry was quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
+        'We saved $1,400 comparing four FMCSA-licensed carriers on the same inventory for our faculty relocation. The historic-square-area long carry was quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
       name: 'Dr. Elena & Tom R.',
       detail: 'University relocation from Tennessee to Fayetteville · August 2026',
     },
@@ -200,7 +200,7 @@ export const fayettevilleArContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include bookshelves, office furniture, and patio sets common in university-area homes. Adjust expectations upward for historic-district long carries, August lease-turnover scheduling premiums, and Johnson-area shuttle trucks on unfinished streets.',
     },
     {
-      question: 'What is the best time of year to move to Fayetteville?',
+      question: 'When should I plan a move to Fayetteville?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows outside the academic calendar. May through September is peak season with 15–25% higher pricing; late July through August adds university lease-turnover congestion near campus. If you must move in late summer, book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },
@@ -212,7 +212,7 @@ export const fayettevilleArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fayetteville?',
       answer:
-        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

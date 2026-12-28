@@ -7,12 +7,12 @@ export const mentorOhContent: CityHubContent = {
     title:
       'Moving to Mentor, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Mentor in Lake County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. #1 ranked OH city, Lake Erie shoreline, excellent value, job stability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Mentor in Lake County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. widely known OH city, Lake Erie shoreline, excellent value, job stability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to mentor oh',
       'mentor oh movers',
       'cost to move to mentor ohio',
-      'best moving companies mentor oh',
+      'moving companies mentor oh',
       'relocating to lake county oh',
       'mentor oh interstate moving cost 2026',
       'lake erie mentor relocation',
@@ -26,9 +26,9 @@ export const mentorOhContent: CityHubContent = {
       '2026 interstate moving costs to Mentor OH by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Mentor anchors Lake County as Ohio\'s #1 ranked inbound city — a Lake Erie shoreline destination where excellent housing value, job stability across healthcare and manufacturing, Headlands Beach State Park lakefront access, and safe suburban character draw households from Michigan, Pennsylvania, New York, and California in 2026. Buyers trading Cleveland urban premiums or Michigan shoreline costs discover Mentor as a Northeast Ohio relocation play: established tree-lined subdivisions, Mentor-on-the-Lake waterfront inventory, strong school reputation, and housing costs that keep Cleveland and Akron employment within a practical daily commute. Our independent directory lets you compare FMCSA-licensed interstate movers serving Mentor (ZIP 44060), Mentor-on-the-Lake, Headlands corridor, and surrounding Lake County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Mentor anchors Lake County as Ohio\'s widely known inbound city — a Lake Erie shoreline destination where excellent housing value, job stability across healthcare and manufacturing, Headlands Beach State Park lakefront access, and safe suburban character draw households from Michigan, Pennsylvania, New York, and California in 2026. Buyers trading Cleveland urban premiums or Michigan shoreline costs discover Mentor as a Northeast Ohio relocation play: established tree-lined subdivisions, Mentor-on-the-Lake waterfront inventory, strong school reputation, and housing costs that keep Cleveland and Akron employment within a practical daily commute. Our independent directory lets you compare FMCSA-licensed interstate movers serving Mentor (ZIP 44060), Mentor-on-the-Lake, Headlands corridor, and surrounding Lake County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Mentor has emerged as Lake County\'s highest-intent Great Lakes inbound market — a consistently #1-ranked Ohio city where Lake Erie shoreline living, excellent value, job stability, and family-friendly suburban inventory converge for households relocating from Michigan, Pennsylvania, New York, and California in 2026. Whether you are moving from Ann Arbor into a Headlands-area colonial, accepting a healthcare role along the I-90 corridor while targeting lakefront-adjacent inventory, relocating from Erie or Pittsburgh into a Mentor Heights subdivision, or downsizing from a California metro into a walkable retail corridor unit with genuine Lake County park access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Mentor has emerged as Lake County\'s highest-intent Great Lakes inbound market — a consistently widely known Ohio city where Lake Erie shoreline living, excellent value, job stability, and family-friendly suburban inventory converge for households relocating from Michigan, Pennsylvania, New York, and California in 2026. Whether you are moving from Ann Arbor into a Headlands-area colonial, accepting a healthcare role along the I-90 corridor while targeting lakefront-adjacent inventory, relocating from Erie or Pittsburgh into a Mentor Heights subdivision, or downsizing from a California metro into a walkable retail corridor unit with genuine Lake County park access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Mentor moves involve Lake County logistics that generic Midwest guides overlook: I-90 lake-effect winter routing, lakefront driveway and seawall access constraints, summer Route 2 tourism peaks, suburban cul-de-sac shuttle staging, and cross-border closing-date clusters from Michigan and Pennsylvania origins — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Mentor (ZIP 44060), Mentor-on-the-Lake, Headlands Beach corridor, Mentor Heights, and surrounding Lake County neighborhoods — with cross-links to Parma, Cleveland, and Columbus for households still comparing Ohio corridors. Interstate deliveries into lakefront properties, suburban colonials, and condo inventory frequently require shuttle trucks, long carries, and closing-date alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/ohio.',
   ],
@@ -81,15 +81,15 @@ export const mentorOhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lake County as Michigan and Pennsylvania cross-border closing clusters, summer lakefront relocations, and Route 2 tourism traffic compress I-90 schedules. Michigan and Pennsylvania origins benefit from moderate Great Lakes distances; California and Florida relocations involve longer transit windows. Mentor lakefront shuttle staging, suburban cul-de-sac long carries, and winter lake-effect scheduling can add $350–$2,600 at destination. Ranges reflect Michigan, Pennsylvania, New York, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 44060 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lake County as Michigan and Pennsylvania cross-border closing clusters, summer lakefront relocations, and Route 2 tourism traffic compress I-90 schedules. Michigan and Pennsylvania origins benefit from moderate Great Lakes distances; California and Florida relocations involve longer transit windows. Mentor lakefront shuttle staging, suburban cul-de-sac long carries, and winter lake-effect scheduling can add $350–$2,600 at destination. Ranges reflect Michigan, Pennsylvania, New York, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 44060 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Michigan and Pennsylvania cross-border closing clusters, lakefront summer relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-90 corridor routes. Book 6–10 weeks ahead for Headlands and Mentor-on-the-Lake closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Michigan, Pennsylvania, New York, and California consistently rank among the largest origin states for Mentor relocations, driven by #1-ranked livability reputation, Lake Erie shoreline value, job stability, excellent housing affordability, and households trading coastal or inner-ring premiums for Lake County suburban quality.',
+      title: 'Prominent Inbound States',
+      body: 'Michigan, Pennsylvania, New York, and California are consistently among the largest origin states for Mentor relocations, driven by widely known livability reputation, Lake Erie shoreline value, job stability, excellent housing affordability, and households trading coastal or inner-ring premiums for Lake County suburban quality.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,9 +100,9 @@ export const mentorOhContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Mentor in 2026',
       paragraphs: [
-        'Mentor has posted among Ohio\'s strongest Great Lakes inbound profiles — a #1-ranked growth story powered by Lake Erie shoreline access, excellent housing value, job stability, and suburban family character that makes Cleveland and Akron employment practical without urban price premiums. Buyers priced out of Michigan shoreline communities, Pittsburgh suburbs, or Cleveland\'s revitalizing core discover they can target Headlands-area colonials, Mentor Heights subdivisions, or Mentor-on-the-Lake waterfront inventory while keeping Northeast Ohio employment within a manageable daily commute.',
-        'The inbound mix reflects that lakefront value proposition. Michigan spillover households from Detroit, Ann Arbor, and the Thumb region target Mentor at meaningful housing discounts with genuine shoreline proximity. Pennsylvania buyers from Erie and Pittsburgh cross state lines for I-90-connected suburban homes with Lake Erie access. New York professionals join Northeast Ohio employment while choosing Lake County inventory. California remote workers trade sun-belt metros for four-season lakefront suburban living with Midwest affordability. Compared to Parma\'s Cleveland-suburb identity or Cleveland\'s urban reinvention energy, Mentor skews toward ranked suburban stability with lakefront lifestyle options.',
-        'Lake County\'s Mentor footprint extends well beyond ZIP 44060. Headlands Beach corridor delivers state-park lakefront access and established suburban blocks. Mentor-on-the-Lake captures direct waterfront inventory with marina-adjacent character. Mentor Heights attracts families wanting top-rated school zones near retail corridors. Each address type creates different final-mile logistics — a lakefront property with limited driveway access, a Headlands colonial, and a cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
+        'Mentor has posted among Ohio\'s strongest Great Lakes inbound profiles — a widely known growth story powered by Lake Erie shoreline access, excellent housing value, job stability, and suburban family character that makes Cleveland and Akron employment practical without urban price premiums. Buyers priced out of Michigan shoreline communities, Pittsburgh suburbs, or Cleveland\'s revitalizing core discover they can target Headlands-area colonials, Mentor Heights subdivisions, or Mentor-on-the-Lake waterfront inventory while keeping Northeast Ohio employment within a manageable daily commute.',
+        'The inbound mix reflects that lakefront value proposition. Michigan spillover households from Detroit, Ann Arbor, and the Thumb region target Mentor at meaningful housing discounts with genuine shoreline proximity. Pennsylvania buyers from Erie and Pittsburgh cross state lines for I-90-connected suburban homes with Lake Erie access. New York professionals join Northeast Ohio employment while choosing Lake County inventory. California remote workers trade sun-belt metros for four-season lakefront suburban living with Midwest affordability. Compared to Parma\'s Cleveland-suburb identity or Cleveland\'s urban reinvention energy, Mentor skews toward recognized suburban stability with lakefront lifestyle options.',
+        'Lake County\'s Mentor footprint extends well beyond ZIP 44060. Headlands Beach corridor delivers state-park lakefront access and established suburban blocks. Mentor-on-the-Lake captures direct waterfront inventory with marina-adjacent character. Mentor Heights attracts families wanting well-regarded school zones near retail corridors. Each address type creates different final-mile logistics — a lakefront property with limited driveway access, a Headlands colonial, and a cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Mentor against Parma, Cleveland, or Columbus, factor in Lake Erie commute math, shoreline access priorities, Michigan-border closing-date pressure, and whether your carrier maintains direct linehaul from your origin state on I-90 and I-271 corridors. Mentor\'s mix of lakefront properties, colonials, and suburban inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const mentorOhContent: CityHubContent = {
       paragraphs: [
         'Lake County is the primary jurisdiction for Mentor city (ZIP 44060), Willoughby, and Painesville. Our Lake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lakefront shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Michigan and Pennsylvania origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Michigan, Pennsylvania, New York, and California into the Mentor Lake Erie corridor. Pair a reputable interstate linehaul carrier with a Lake County local crew for final-mile shuttle service when your lakefront property, narrow street, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Parma guide for Cleveland-suburb comparison, our Cleveland guide for urban healthcare-hub living, our Columbus guide for Silicon Heartland growth, our Pennsylvania statewide hub, our Michigan statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 44060.',
-        'Lake Erie shoreline living, healthcare and manufacturing hiring, and ranked suburban stability shape neighborhood preferences across Mentor. Families often target Headlands and Mentor Heights for school reputation and park access. Lakefront buyers gravitate toward Mentor-on-the-Lake inventory with marina proximity. Professionals frequently choose established suburban blocks near I-90 corridor employment. Wherever you land in Mentor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Lake Erie shoreline living, healthcare and manufacturing hiring, and recognized suburban stability shape neighborhood preferences across Mentor. Families often target Headlands and Mentor Heights for school reputation and park access. Lakefront buyers gravitate toward Mentor-on-the-Lake inventory with marina proximity. Professionals frequently choose established suburban blocks near I-90 corridor employment. Wherever you land in Mentor, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const mentorOhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const mentorOhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for lakefront shuttle staging, suburban cul-de-sac long carries, and winter lake-effect scheduling on I-90.',
     },
     {
-      question: 'What is the best time of year to move to Mentor?',
+      question: 'When should I plan a move to Mentor?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Lake County on I-90 routes. Summer aligns with Michigan and Pennsylvania cross-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around lake-effect weather events that can delay I-90 corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Lake County on I-90 routes. Summer aligns with Michigan and Pennsylvania cross-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around lake-effect weather events that can delay I-90 corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -214,7 +214,7 @@ export const mentorOhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Mentor?',
       answer:
-        'From Michigan, Pennsylvania, New York, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakefront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Michigan, Pennsylvania, New York, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, lakefront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Mentor compare to Cleveland for moving costs?',

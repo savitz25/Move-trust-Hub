@@ -50,7 +50,7 @@ export default function ResourcesPage() {
         <Link href="/evidence" className="text-primary underline underline-offset-2">evidence inventory</Link>{' '}
         for official sources and the{' '}
         <Link href="/about/methodology" className="text-primary underline underline-offset-2">methodology</Link>{' '}
-        for how licensing, complaints, and reviews are shown. Not a ranking. You decide.
+        for how licensing, complaints, and reviews are shown separately. You decide.
       </p>
 
       <section className="mb-8 rounded-xl border bg-card p-5">

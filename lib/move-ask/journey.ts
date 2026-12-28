@@ -317,7 +317,7 @@ export function completeJourney(j: Journey): Journey {
         ? "Research vehicle-transport identity and source-native carrier/broker authority; household-goods status is not vehicle-shipping evidence."
         : "For interstate household goods, review source-native federal carrier/broker authority separately from the USDOT identity.",
     "Confirm pickup, delivery, route service and availability directly. Headquarters or recorded address does not establish service territory.",
-    "Review evidence dates and limitations. Missing complaint or enforcement observations are not a clean-history finding; no mover ranking or endorsement is made.",
+    "Review evidence dates and limitations. Missing complaint or enforcement observations are not a clean-history finding; no mover recommendation or endorsement is made. You decide.",
   ];
   return j;
 }

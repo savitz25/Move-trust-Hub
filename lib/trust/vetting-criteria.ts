@@ -34,7 +34,7 @@ export const MOVER_VETTING_CRITERIA: readonly VettingCriterion[] = [
     id: 'out-of-service',
     title: 'No active federal out-of-service order',
     detail:
-      'Carriers flagged out of service or with critical authority alerts are not presented as having a current FMCSA record check. Serious SAFER flags are highlighted when we detect them. Out-of-service status stays visible in the public record. We do not rank movers.',
+      'Carriers flagged out of service or with critical authority alerts are not presented as having a current FMCSA record check. Serious SAFER flags are highlighted when we detect them. Out-of-service status stays visible in the public record. You decide.',
   },
   {
     id: 'locality',

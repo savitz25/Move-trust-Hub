@@ -7,12 +7,12 @@ export const myrtleBeachScContent: CityHubContent = {
     title:
       'Moving to Myrtle Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Myrtle Beach or the greater Wilmington, NC area? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Neighborhood logistics for Carolina Forest, oceanfront towers, and gated communities. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Myrtle Beach or the greater Wilmington, NC area? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Neighborhood logistics for Carolina Forest, oceanfront towers, and gated communities. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to myrtle beach sc',
       'myrtle beach movers',
       'cost to move to myrtle beach',
-      'best moving companies myrtle beach',
+      'moving companies myrtle beach',
       'relocating to grand strand',
       'moving to wilmington nc from',
       'myrtle beach interstate moving cost 2026',
@@ -27,7 +27,7 @@ export const myrtleBeachScContent: CityHubContent = {
     'The Grand Strand continues to attract retirees, remote workers, and families seeking coastal living with lower taxes and year-round sunshine. Our independent directory lets you compare FMCSA-licensed interstate movers serving Horry County, SC and neighboring Brunswick & New Hanover Counties, NC (Wilmington area). Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Myrtle Beach and the surrounding Grand Strand corridor remain one of the highest-intent inbound moving markets in the United States for 2026. Whether you are relocating from the Northeast, Midwest, or another Sunbelt state, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Myrtle Beach and the full Grand Strand — including our eight hyper-local city hubs for North Myrtle Beach, Surfside Beach, Atlantic Beach, Garden City Beach, Little River, Murrells Inlet, Socastee, and Carolina Forest — plus the greater Wilmington, NC area across the state line. Interstate shipments into coastal Carolina often involve condo elevators, gated-community shuttle trucks, and seasonal demand swings — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -79,15 +79,15 @@ export const myrtleBeachScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates. Hurricane preparedness and off-peak scheduling (October–April) can improve carrier availability. Ranges reflect Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates. Hurricane preparedness and off-peak scheduling (October–April) can improve carrier availability. Ranges reflect Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Horry County. Book 8–12 weeks ahead for summer closings. Snowbird returns in October–November also tighten schedules southbound from the Northeast.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, and Ohio consistently rank among the largest origin states for Grand Strand relocations, driven by retirees, remote workers, and lower effective housing costs.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, and Ohio are consistently among the largest origin states for Grand Strand relocations, driven by retirees, remote workers, and lower effective housing costs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -128,7 +128,7 @@ export const myrtleBeachScContent: CityHubContent = {
       paragraphs: [
         'Myrtle Beach delivery logistics vary sharply by neighborhood type. Oceanfront towers along Ocean Boulevard and the Boardwalk district require freight elevator reservations, certificates of insurance naming the building, padded hallway protection, and loading-zone permits that property managers enforce strictly during peak summer weekends. Carolina Forest and Grande Dunes gated communities often prohibit 53-foot trailers past guard gates — carriers stage on US-501 or Carolina Forest Boulevard and shuttle goods via box trucks through winding cul-de-sacs. Surfside Beach and Garden City Beach pier villages add narrow A1A access and limited street parking that can force long carries from staging lots two blocks inland.',
         'Inland Conway and Socastee neighborhoods generally offer easier trailer access than oceanfront corridors, but HOA move-in certificates and designated weekday delivery windows still apply in master-planned subdivisions like River Oaks and Forestbrook. Murrells Inlet marsh-front homes along the Waccamaw Neck may need shuttle service when driveways cannot accommodate commercial vehicles. Ask your carrier whether they have delivered to your specific ZIP — Horry County spans dramatically different final-mile profiles between a downtown Myrtle Beach condo and a Carolina Forest single-family home.',
-        'Seasonal challenges compound neighborhood logistics on the Grand Strand. May through September brings 15–25% peak-season pricing, rental-turnover congestion, and hurricane preparedness windows that can delay southbound deliveries from Northeast origins. Snowbird returns in October and November tighten carrier schedules again. Book 8–12 weeks ahead for summer closings, confirm elevator and HOA paperwork two weeks before delivery, and avoid scheduling oceanfront moves during major event weekends unless your carrier has verified parking permits with building management.',
+        'Seasonal challenges compound neighborhood logistics on the Grand Strand. May through September brings 15–25% peak-season pricing, rental-turnover congestion, and hurricane preparedness windows that can delay southbound deliveries from Northeast origins. Snowbird returns in October and November tighten carrier schedules again. Book 8–12 weeks ahead for summer closings, confirm elevator and HOA paperwork two weeks before delivery, and avoid scheduling oceanfront moves during major event weekends unless your carrier has checked parking permits with building management.',
       ],
     },
     {
@@ -169,7 +169,7 @@ export const myrtleBeachScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const myrtleBeachScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include boxes, outdoor furniture, and garage contents. Adjust expectations upward for beach-access stairs, condo elevator reservations, or long carries from shuttle trucks in gated communities.',
     },
     {
-      question: 'What is the best time of year to move to Myrtle Beach?',
+      question: 'When should I plan a move to Myrtle Beach?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows, though winter coastal storms can occasionally delay transit. May through September is peak season with 15–25% higher pricing and tighter crew availability. If you must move in summer, book 8–12 weeks ahead and confirm hurricane contingency clauses in your bill of lading.',
     },
@@ -242,7 +242,7 @@ export const myrtleBeachScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Myrtle Beach?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to South Carolina?',

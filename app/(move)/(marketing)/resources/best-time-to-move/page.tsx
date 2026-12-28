@@ -23,9 +23,9 @@ import { GuideFooter } from '@/components/resources/guide-footer';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 
-const TITLE = 'Best Time to Move Interstate in 2026: Seasonal Pricing & Tips';
+const TITLE = 'When to Move Interstate in 2026: Seasonal Pricing & Tips';
 const DESCRIPTION =
-  'Discover the best time to move interstate in 2026. Compare peak vs off-peak pricing, weather risks, and booking windows. Use our free calculator and browse the mover directory on MoveTrustHub.com.';
+  'Compare times to move interstate in 2026, including peak vs off-peak pricing, weather risks, and booking windows. Use our free calculator and browse the mover directory on MoveTrustHub.com.';
 
 const quickReference = [
   {
@@ -38,7 +38,7 @@ const quickReference = [
     variable: 'Off-Peak Season (Oct–April)',
     cost: 'Low (baseline rates)',
     availability: 'Wide open',
-    recommendation: 'Best time for maximum cost savings',
+    recommendation: 'Lower-demand period for cost savings',
   },
   {
     variable: 'Mid-Month (4th–24th)',
@@ -56,7 +56,7 @@ const quickReference = [
     variable: 'Mid-Week (Tues–Thurs)',
     cost: 'Cheaper rates',
     availability: 'Good',
-    recommendation: 'Best weekly window to save money',
+    recommendation: 'Lower-demand weekly window',
   },
   {
     variable: 'Weekends (Fri–Mon)',
@@ -119,7 +119,7 @@ const seasons = [
       'Spring break and college move-out weeks create localized spikes',
       'Rates climb quickly after Memorial Day weekend',
     ],
-    tip: 'March and April balance mild weather with near-off-peak pricing — a top choice for families.',
+    tip: 'March and April balance mild weather with near-off-peak pricing — a common choice for families.',
   },
 ];
 
@@ -194,7 +194,7 @@ const fmcsaSteps = [
   'Visit the FMCSA Company Snapshot at fmcsa.dot.gov (or protectyourmove.gov)',
   'Verify operating authority status shows "Authorized" for Household Goods',
   'Review complaint ratios, safety ratings, and fleet size',
-  'Cross-reference the same USDOT on Move Trust Hub and read attributed reviews. There is no TrustHub score',
+  'Cross-reference the same USDOT on Move Trust Hub and read attributed reviews. Source records stay separate',
 ];
 
 const schoolScheduleTips = [
@@ -295,7 +295,7 @@ export default function BestTimeToMovePage() {
             </div>
 
             <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight leading-[1.15] text-balance">
-              Best Time to Move Interstate in 2026
+              When to Move Interstate in 2026
             </h1>
             <p className="mt-2 text-lg text-muted-foreground font-medium">
               Seasonal pricing, availability &amp; planning tips
@@ -314,7 +314,7 @@ export default function BestTimeToMovePage() {
               companies focus heavily on maximizing margins during peak windows. Industry operational
               reports indicate peak moving season can command a{' '}
               <strong className="text-foreground font-medium">15% to 30% pricing premium</strong>{' '}
-              over winter off-peak months. Understanding these seasonal dynamics is your best weapon
+              over winter off-peak months. Understanding these seasonal dynamics is a useful tool
               against overcharging.
             </p>
 
@@ -364,7 +364,7 @@ export default function BestTimeToMovePage() {
           {/* Quick reference table */}
           <section>
             <h2 className="text-2xl font-semibold tracking-tight mb-2">
-              Best time to move cross-country: quick reference
+              Cross-country moving windows: quick reference
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Use this table to compare timing variables at a glance. Combine an off-peak month with
@@ -594,7 +594,7 @@ export default function BestTimeToMovePage() {
             <p className="text-muted-foreground leading-relaxed mb-6">
               Move Trust Hub is a completely independent directory — we do not accept paid
               placements from moving carriers. Compare interstate movers using attributable reviews,
-              reported shipment volume, and FMCSA complaint records. We do not publish a score.
+              reported shipment volume, and FMCSA complaint records. Those records stay separate.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg" className="shadow-sm">
@@ -709,7 +709,7 @@ export default function BestTimeToMovePage() {
             <p className="text-muted-foreground leading-relaxed mb-1">
               Timing your move strategically is the easiest way to keep your hard-earned money in your
               bank account. By choosing a mid-month, mid-week date during the off-peak season, you
-              eliminate arbitrary surcharges and secure the industry&apos;s best crews.
+              eliminate arbitrary surcharges and secure experienced crews.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Let Move Trust Hub strip the stress out of your upcoming relocation. We do the heavy

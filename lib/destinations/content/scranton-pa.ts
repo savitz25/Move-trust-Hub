@@ -7,12 +7,12 @@ export const scrantonPaContent: CityHubContent = {
     title:
       'Moving to Scranton, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Scranton in Lackawanna County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Electric City, affordable housing, up-and-coming downtown, East Coast commutable. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Scranton in Lackawanna County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Electric City, affordable housing, up-and-coming downtown, East Coast commutable. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to scranton pa',
       'scranton pa movers',
       'cost to move to scranton pennsylvania',
-      'best moving companies scranton pa',
+      'moving companies scranton pa',
       'relocating to lackawanna county pa',
       'scranton pa interstate moving cost 2026',
       'lackawanna county pa movers',
@@ -81,15 +81,15 @@ export const scrantonPaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lackawanna County as New York and New Jersey spillover closings, summer family relocations, and Pocono-adjacent tourism traffic compress I-81 and I-476 schedules. New York and New Jersey origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Scranton\'s hillside neighborhoods, downtown loft conversions, and historic rowhome accessorials can add shuttle staging and long-carry fees at destination. Ranges reflect New York, New Jersey, Pennsylvania, Maryland, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 18503 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lackawanna County as New York and New Jersey spillover closings, summer family relocations, and Pocono-adjacent tourism traffic compress I-81 and I-476 schedules. New York and New Jersey origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Scranton\'s hillside neighborhoods, downtown loft conversions, and historic rowhome accessorials can add shuttle staging and long-carry fees at destination. Ranges reflect New York, New Jersey, Pennsylvania, Maryland, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 18503 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with New York and New Jersey spillover home closings, family relocations before the school year, and Pocono corridor summer traffic on I-81. Spring and fall offer more flexible carrier windows on Northeast PA routes. Book 6–10 weeks ahead for Clarks Summit builder closings and downtown Scranton loft move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, Maryland, and Florida consistently rank among the largest origin states for Scranton relocations, driven by affordable housing versus coastal metros, historic Electric City downtown revitalization, Geisinger and University of Scranton employment, and hybrid remote-and-commute households targeting East Coast career access along I-81 and I-476.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, Maryland, and Florida are consistently among the largest origin states for Scranton relocations, driven by affordable housing versus coastal metros, historic Electric City downtown revitalization, Geisinger and University of Scranton employment, and hybrid remote-and-commute households targeting East Coast career access along I-81 and I-476.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const scrantonPaContent: CityHubContent = {
       paragraphs: [
         'Scranton has posted among Northeast Pennsylvania\'s strongest up-and-coming inbound profiles — a Lackawanna County growth story powered by historic Electric City downtown revitalization, Geisinger Commonwealth School of Medicine and University of Scranton hiring, and affordable housing that makes New York and New Jersey spillover math work for hybrid commuters and remote workers alike. Buyers priced out of Queens, North Jersey, and Philadelphia suburbs discover they can afford a four-bedroom Clarks Summit or South Abington home for what a two-bedroom coastal listing costs, while keeping I-81 and I-476 corridor access toward Manhattan, Newark, and Philadelphia employment within a manageable drive or Amtrak Keystone corridor connection.',
         'The inbound mix reflects that affordability-and-commute value proposition. New York spillover households from Queens and the Bronx target downtown Scranton loft conversions and Dunmore rowhouse inventory at dramatic price discounts. New Jersey buyers cross state lines for suburban Lackawanna parcels with lower property taxes than Bergen and Essex counties. Healthcare professionals joining Geisinger Commonwealth and regional clinical networks appreciate established neighborhoods near the medical campus. Remote workers from Florida and California trade sun-belt metros for four-season Northeast living and a revitalizing arts scene anchored by the Electric City Trolley Museum and Steamtown National Historic Site corridor. Compared to Bethlehem\'s Lehigh Valley innovation play or Philadelphia\'s urban density premiums, Scranton skews toward historic character, extreme affordability, and East Coast commutable positioning.',
-        'Lackawanna County\'s development footprint extends well beyond downtown ZIP 18503. Clarks Summit and South Abington Township capture suburban growth with top school access and I-81 corridor convenience. Dunmore offers established residential inventory minutes from downtown. The Hill Section and Green Ridge deliver hillside neighborhoods with valley views and anthracite-era architectural character. Northern Lackawanna townships attract households wanting acreage and Pocono-adjacent outdoor access with Scranton amenities a short drive away. Each address type creates different final-mile logistics — a downtown Wyoming Avenue loft, a Green Ridge hillside property, and a northern township gravel-drive home should never share the same accessorial assumptions on a moving estimate.',
+        'Lackawanna County\'s development footprint extends well beyond downtown ZIP 18503. Clarks Summit and South Abington Township capture suburban growth with school access and I-81 corridor convenience. Dunmore offers established residential inventory minutes from downtown. The Hill Section and Green Ridge deliver hillside neighborhoods with valley views and anthracite-era architectural character. Northern Lackawanna townships attract households wanting acreage and Pocono-adjacent outdoor access with Scranton amenities a short drive away. Each address type creates different final-mile logistics — a downtown Wyoming Avenue loft, a Green Ridge hillside property, and a northern township gravel-drive home should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Scranton against Bethlehem, Philadelphia, or Elmira, factor in historic Electric City revitalization appeal, among Northeast PA\'s strongest affordability metrics, East Coast commute positioning, and whether your carrier maintains direct linehaul from your origin state on I-81, I-476, or I-84 corridors. Scranton\'s hillside and historic urban geography means delivery logistics vary dramatically between a downtown ZIP 18503 loft, a Clarks Summit suburban home, and a northern township acreage — document your exact address type when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const scrantonPaContent: CityHubContent = {
       paragraphs: [
         'Lackawanna County is the primary jurisdiction for Scranton city (ZIP 18503), Dunmore, Clarks Summit, South Abington Township, and the greater I-81 Northeast PA corridor. Our Lackawanna County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle staging, downtown loft deliveries, and historic rowhome accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Pennsylvania, Maryland, and Florida into the I-81 Scranton corridor. Pair a reputable interstate linehaul carrier with a Lackawanna County local crew for final-mile shuttle service when your hillside property, downtown loft, or suburban cul-de-sac requires it. Households still weighing Northeast Pennsylvania corridors should cross-link to our Bethlehem guide for Lehigh Valley comparison, our Philadelphia guide, our Elmira guide for Southern Tier alternatives, our New Jersey statewide hub, our New York statewide hub, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 18503.',
-        'Geisinger Commonwealth hiring, University of Scranton employment, and New York-New Jersey spillover demand shape neighborhood preferences across Lackawanna County. Healthcare professionals often target neighborhoods near the medical campus. New York and New Jersey spillover buyers frequently choose Clarks Summit and South Abington for school quality and suburban inventory. Downtown revitalization attracts loft buyers and remote workers seeking walkable Electric City amenities. Northern township buyers prioritize acreage and Pocono outdoor access. Wherever you land in Lackawanna County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Geisinger Commonwealth hiring, University of Scranton employment, and New York-New Jersey spillover demand shape neighborhood preferences across Lackawanna County. Healthcare professionals often target neighborhoods near the medical campus. New York and New Jersey spillover buyers frequently choose Clarks Summit and South Abington for school quality and suburban inventory. Downtown revitalization attracts loft buyers and remote workers seeking walkable Electric City amenities. Northern township buyers prioritize acreage and Pocono outdoor access. Wherever you land in Lackawanna County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const scrantonPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const scrantonPaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Green Ridge hillside shuttle trucks, downtown loft long carries, and historic rowhome stairwell accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Scranton?',
+      question: 'When should I plan a move to Scranton?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Lackawanna County on I-81 routes. Summer aligns with New York and New Jersey spillover closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Lackawanna County on I-81 routes. Summer aligns with New York and New Jersey spillover closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const scrantonPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Scranton?',
       answer:
-        'From New York, New Jersey, Pennsylvania, Maryland, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or loft accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Pennsylvania, Maryland, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or loft accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Scranton compare to Bethlehem for moving costs?',

@@ -7,12 +7,12 @@ export const richmondVaContent: CityHubContent = {
     title:
       'Moving to Richmond, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Richmond, Virginia\'s state capital? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Revitalized downtown, arts and food scene, healthcare and finance employment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Richmond, Virginia\'s state capital? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Revitalized downtown, arts and food scene, healthcare and finance employment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to richmond va',
       'richmond va movers',
       'cost to move to richmond virginia',
-      'best moving companies richmond va',
+      'moving companies richmond va',
       'relocating to richmond city va',
       'richmond interstate moving cost 2026',
       'state capital virginia movers',
@@ -29,7 +29,7 @@ export const richmondVaContent: CityHubContent = {
     'Richmond — Virginia\'s state capital and a Central Virginia economic anchor — combines a revitalized downtown along the James River, nationally recognized arts and restaurant corridors from the Fan District to Scott\'s Addition, and diversified healthcare, finance, and state-government employment that draws households from New York, New Jersey, Florida, North Carolina, and closer Northern Virginia at housing costs below the D.C. orbit. VCU\'s urban campus, Fortune 500 regional headquarters, and I-95 and I-64 interchange logistics make ZIP 23219 one of the Mid-Atlantic\'s strongest inbound city markets for 2026. Our independent directory lets you compare FMCSA-licensed interstate movers serving Richmond city and the greater metro footprint. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Richmond and the greater Central Virginia metro continue to attract young professionals, healthcare workers, state-government employees, remote workers, and families relocating from the Northeast, Florida, North Carolina, and Northern Virginia spillover corridors. Whether you are accepting a finance or healthcare role in the West End, moving into a Shockoe Bottom loft near the riverfront, or trading a D.C. commute for a Fan District rowhouse with walkable Carytown access, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Richmond households use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Richmond households use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Richmond (ZIP 23219), the Fan and Museum Districts, Carytown, Scott\'s Addition, Shockoe Bottom, Church Hill, Short Pump, and the city\'s full urban and suburban footprint — with Henrico and Chesterfield county spillover and cross-links to Fredericksburg, other Virginia hubs, and North Carolina and South Carolina corridors for households still comparing Mid-Atlantic and Southeast relocation markets. Interstate deliveries into Richmond often involve historic-rowhouse shuttle trucks, downtown loft elevator reservations, and legislative-session turnover that compresses spring schedules — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const richmondVaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Richmond\'s revitalized downtown and healthcare-sector hiring keep Central Virginia inbound volume elevated year-round — book 6–10 weeks ahead during summer corporate relocation season (May–August) and Virginia General Assembly legislative-session turnover in winter and spring. Downtown loft elevator fees, Fan District historic-rowhouse shuttle trucks, and Short Pump gated-community accessorials can add $250–$1,300 at destination. Ranges reflect New York, New Jersey, Florida, North Carolina, and Northern Virginia origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 23219 deliveries.',
+    'Richmond\'s revitalized downtown and healthcare-sector hiring keep Central Virginia inbound volume elevated year-round — book 6–10 weeks ahead during summer corporate relocation season (May–August) and Virginia General Assembly legislative-session turnover in winter and spring. Downtown loft elevator fees, Fan District historic-rowhouse shuttle trucks, and Short Pump gated-community accessorials can add $250–$1,300 at destination. Ranges reflect New York, New Jersey, Florida, North Carolina, and Northern Virginia origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 23219 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–August aligns with healthcare hiring cycles, fiscal-year corporate transfers, and family moves before the school year. Legislative-session turnover and state-government job changes also compress late-winter and spring schedules. Fall typically offers the most flexible carrier windows into Richmond city and Henrico County suburbs.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Florida, and North Carolina consistently rank among the largest origin states for Richmond relocations, with growing Northern Virginia spillover as households trade D.C.-orbit housing premiums for state-capital urban amenities, walkable Fan District inventory, and lower overall cost of living.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Florida, and North Carolina are consistently among the largest origin states for Richmond relocations, with growing Northern Virginia spillover as households trade D.C.-orbit housing premiums for state-capital urban amenities, walkable Fan District inventory, and lower overall cost of living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -117,7 +117,7 @@ export const richmondVaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Richmond metro',
       paragraphs: [
-        'Richmond city is an independent jurisdiction serving downtown ZIP 23219, the Fan and Museum Districts, Carytown, Scott\'s Addition, Shockoe Bottom, Church Hill, Oregon Hill, and the full urban footprint along the James River. Henrico County to the north and west captures Short Pump, Glen Allen, and West End suburban growth popular with healthcare and finance professionals seeking top-rated school districts. Chesterfield County to the south serves Midlothian, Brandermill, and master-planned suburban communities for families comparing Richmond proper against newer-build inventory with I-95 access. Goochland County to the west offers estate and rural alternatives for households prioritizing acreage within a reasonable commute of the state capital.',
+        'Richmond city is an independent jurisdiction serving downtown ZIP 23219, the Fan and Museum Districts, Carytown, Scott\'s Addition, Shockoe Bottom, Church Hill, Oregon Hill, and the full urban footprint along the James River. Henrico County to the north and west captures Short Pump, Glen Allen, and West End suburban growth popular with healthcare and finance professionals seeking well-regarded school districts. Chesterfield County to the south serves Midlothian, Brandermill, and master-planned suburban communities for families comparing Richmond proper against newer-build inventory with I-95 access. Goochland County to the west offers estate and rural alternatives for households prioritizing acreage within a reasonable commute of the state capital.',
         'Our Richmond directory lists local and regional movers with FMCSA licensing, Google ratings, and metro cost guides — including teams experienced with downtown high-rise protocols, Fan District historic-rowhouse deliveries, and Short Pump suburban access. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from New York, New Jersey, Florida, and North Carolina into the I-95 Richmond corridor. Pair a reputable interstate linehaul carrier with a Richmond-area local crew for final-mile shuttle service when your historic street, downtown loft, or gated community requires it.',
         'Households still weighing Mid-Atlantic and Southeast corridors should cross-link to our Fredericksburg guide for I-95 NoVA spillover alternatives 55 miles north, our Charlotte and Raleigh–Durham North Carolina guides for Piedmont employment markets, and our Greenville and Spartanburg South Carolina guides for lower Upstate housing costs. Richmond\'s VCU Medical Center campus, state-government employment base, and continued Scott\'s Addition and riverfront development also shape neighborhood demand — healthcare professionals often target the Fan and Museum Districts, finance workers cluster in Short Pump and the West End, and young professionals drawn to brewery-and-arts corridors frequently land in Scott\'s Addition warehouse conversions within walking distance of downtown.',
       ],
@@ -176,7 +176,7 @@ export const richmondVaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -217,9 +217,9 @@ export const richmondVaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for downtown loft elevator fees, Fan District historic-rowhouse shuttle trucks, and Short Pump gated-community accessorials in Henrico County.',
     },
     {
-      question: 'What is the best time of year to move to Richmond?',
+      question: 'When should I plan a move to Richmond?',
       answer:
-        'Fall (September–November) and late spring (April–May) typically offer the best carrier availability into Richmond city and surrounding counties. Summer aligns with healthcare hiring cycles and family moves before the school year (May–August) — book 6–10 weeks ahead during peak windows. Legislative-session turnover can also compress late-winter schedules for state-government relocations.',
+        'Fall (September–November) and late spring (April–May) typically offer greater carrier availability into Richmond city and surrounding counties. Summer aligns with healthcare hiring cycles and family moves before the school year (May–August) — book 6–10 weeks ahead during peak windows. Legislative-session turnover can also compress late-winter schedules for state-government relocations.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -229,7 +229,7 @@ export const richmondVaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Richmond?',
       answer:
-        'From New York, New Jersey, Florida, North Carolina, and Northern Virginia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, North Carolina, and Northern Virginia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or historic-district accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Richmond compare to Charlotte for moving costs?',

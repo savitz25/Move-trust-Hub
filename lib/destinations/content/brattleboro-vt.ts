@@ -7,12 +7,12 @@ export const brattleboroVtContent: CityHubContent = {
     title:
       'Moving to Brattleboro, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Brattleboro in Windham County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Artsy southern gateway, progressive vibe, Connecticut River. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Brattleboro in Windham County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Artsy southern gateway, progressive vibe, Connecticut River. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to brattleboro vt',
       'brattleboro vt movers',
       'cost to move to brattleboro vermont',
-      'best moving companies brattleboro vt',
+      'moving companies brattleboro vt',
       'relocating to windham county vt',
       'brattleboro vt interstate moving cost 2026',
       'connecticut river brattleboro relocation',
@@ -81,15 +81,15 @@ export const brattleboroVtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Windham County as Massachusetts and Rhode Island spillover closings, farmers-market season relocations, and summer family moves compress I-91 and Route 9 schedules. Massachusetts and Rhode Island origins benefit from shorter southern Vermont distances; New York relocations involve moderate Northeast corridor transit windows. Brattleboro walk-up stairwell carries, Main Street shuttle staging, and winter accessorials can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 05301 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Windham County as Massachusetts and Rhode Island spillover closings, farmers-market season relocations, and summer family moves compress I-91 and Route 9 schedules. Massachusetts and Rhode Island origins benefit from shorter southern Vermont distances; New York relocations involve moderate Northeast corridor transit windows. Brattleboro walk-up stairwell carries, Main Street shuttle staging, and winter accessorials can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 05301 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with farmers-market season relocations, Massachusetts and Rhode Island spillover closings, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-91 and Route 9 routes. Book 6–10 weeks ahead for Main Street closings and summer southern-gateway move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, Rhode Island, Florida, and California consistently rank among the largest origin states for Brattleboro relocations, driven by progressive arts culture, Connecticut River lifestyle appeal, creative-economy density, and households trading Boston and Albany premiums for southern Vermont gateway living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, Rhode Island, Florida, and California are consistently among the largest origin states for Brattleboro relocations, driven by progressive arts culture, Connecticut River lifestyle appeal, creative-economy density, and households trading Boston and Albany premiums for southern Vermont gateway living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const brattleboroVtContent: CityHubContent = {
       paragraphs: [
         'Windham County is the primary jurisdiction for Brattleboro town (ZIP 05301), Wilmington, Newfane, and surrounding southern Vermont communities. Our Windham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with walk-up deliveries, Main Street shuttle accessorial protocols, and Connecticut River corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Brattleboro southern gateway corridor. Pair a reputable interstate linehaul carrier with a Windham County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow historic street requires it. Households still weighing Vermont corridors should cross-link to our Middlebury guide for college-town charm, our Montpelier guide for capital-city living, our Rutland guide for affordable mountain access, our Burlington guide for Champlain Valley corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05301.',
-        'Progressive arts culture, creative-economy demand, and Massachusetts-Rhode Island spillover shape neighborhood preferences across Brattleboro. Creative professionals often target Main Street and West Brattleboro for walkable arts corridors. Remote-work buyers frequently choose Oak Grove and Fort Dummer inventory for quieter residential character. Connecticut River lifestyle buyers gravitate toward river-proximate properties. Wherever you land in Brattleboro, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Progressive arts culture, creative-economy demand, and Massachusetts-Rhode Island spillover shape neighborhood preferences across Brattleboro. Creative professionals often target Main Street and West Brattleboro for walkable arts corridors. Remote-work buyers frequently choose Oak Grove and Fort Dummer inventory for quieter residential character. Connecticut River lifestyle buyers gravitate toward river-proximate properties. Wherever you land in Brattleboro, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const brattleboroVtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const brattleboroVtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, patio furniture, and home-office setups. Adjust expectations upward for Main Street walk-up stairwell carries, West Brattleboro shuttle staging, and winter accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Brattleboro?',
+      question: 'When should I plan a move to Brattleboro?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Windham County on I-91 and Route 9 routes. Summer aligns with farmers-market season relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Windham County on I-91 and Route 9 routes. Summer aligns with farmers-market season relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const brattleboroVtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Brattleboro?',
       answer:
-        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or Victorian accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or Victorian accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Brattleboro compare to Middlebury for moving costs?',

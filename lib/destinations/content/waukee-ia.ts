@@ -7,12 +7,12 @@ export const waukeeIaContent: CityHubContent = {
     title:
       'Moving to Waukee, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Waukee in Dallas County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Safety-first suburb, Raccoon River trail network, Kettlestone growth, Dallas County value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Waukee in Dallas County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Safety-first suburb, Raccoon River trail network, Kettlestone growth, Dallas County value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to waukee ia',
       'waukee ia movers',
       'cost to move to waukee iowa',
-      'best moving companies waukee ia',
+      'moving companies waukee ia',
       'relocating to dallas county ia',
       'waukee ia interstate moving cost 2026',
       'kettlestone waukee relocation',
@@ -81,15 +81,15 @@ export const waukeeIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dallas County as Waukee builder closing clusters, Kettlestone move-in windows, and summer family relocations compress I-80 and Hickman Road schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many Waukee inbound moves are regional rather than cross-country. Kettlestone HOA move-day fees, Waukee Triangle elevator reservations, and Centennial Park corridor shuttle staging can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 50263 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dallas County as Waukee builder closing clusters, Kettlestone move-in windows, and summer family relocations compress I-80 and Hickman Road schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many Waukee inbound moves are regional rather than cross-country. Kettlestone HOA move-day fees, Waukee Triangle elevator reservations, and Centennial Park corridor shuttle staging can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 50263 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Waukee builder closing clusters, Waukee Community School District move-in dates, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-80 and western metro corridors. Book 6–10 weeks ahead for Kettlestone closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Wisconsin, California, and Texas consistently rank among the largest origin states for Waukee relocations, driven by trail-forward suburban lifestyle, Kettlestone master-planned growth, Waukee school demand, and households trading Chicagoland and coastal premiums for Dallas County family-suburb inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Wisconsin, California, and Texas are consistently among the largest origin states for Waukee relocations, driven by trail-forward suburban lifestyle, Kettlestone master-planned growth, Waukee school demand, and households trading Chicagoland and coastal premiums for Dallas County family-suburb inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const waukeeIaContent: CityHubContent = {
       paragraphs: [
         'Dallas County is the primary jurisdiction for Waukee (ZIP 50263) and western Des Moines metro communities bordering Polk County. Our Dallas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Kettlestone HOA protocols, Waukee Triangle mixed-use accessorials, and Centennial Park corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Dallas County. Pair a reputable interstate linehaul carrier with a Dallas County local crew for final-mile shuttle service when your Kettlestone townhome, Centennial Park cul-de-sac, or Waukee Triangle building requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Ankeny guide for Polk County school-suburb growth, our Des Moines guide for capital-city riverwalk culture, our Iowa City guide for university-town alternatives, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50263.',
-        'Trail-network lifestyle demand, Kettlestone development momentum, and Illinois buyer volume shape neighborhood preferences across Waukee. Active families often target Kettlestone and Centennial Park corridor inventory for trail access and school catchments. Young professionals frequently choose the Waukee Triangle for restaurant density with short commutes to West Des Moines corporate campuses. Minnesota and Wisconsin spillover buyers gravitate toward new-build inventory along the Raccoon River growth corridor. Wherever you land in Waukee, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Trail-network lifestyle demand, Kettlestone development momentum, and Illinois buyer volume shape neighborhood preferences across Waukee. Active families often target Kettlestone and Centennial Park corridor inventory for trail access and school catchments. Young professionals frequently choose the Waukee Triangle for restaurant density with short commutes to West Des Moines corporate campuses. Minnesota and Wisconsin spillover buyers gravitate toward new-build inventory along the Raccoon River growth corridor. Wherever you land in Waukee, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const waukeeIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const waukeeIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, bikes, outdoor gear, and patio furniture. Adjust expectations upward for Kettlestone HOA move-day fees, Centennial Park corridor shuttle truck staging, and Waukee Triangle elevator accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Waukee?',
+      question: 'When should I plan a move to Waukee?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Dallas County on I-80 and western metro routes. Summer aligns with builder closing season and Waukee school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Illinois and Minnesota origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Dallas County on I-80 and western metro routes. Summer aligns with builder closing season and Waukee school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Illinois and Minnesota origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const waukeeIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Waukee?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Kettlestone or Centennial Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Kettlestone or Centennial Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Waukee compare to West Des Moines for moving costs?',

@@ -7,12 +7,12 @@ export const iowaCityIaContent: CityHubContent = {
     title:
       'Moving to Iowa City, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Iowa City in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. UNESCO City of Literature, University of Iowa, cultural hub, Northside charm. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Iowa City in Johnson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. UNESCO City of Literature, University of Iowa, cultural hub, Northside charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to iowa city ia',
       'iowa city ia movers',
       'cost to move to iowa city iowa',
-      'best moving companies iowa city ia',
+      'moving companies iowa city ia',
       'relocating to johnson county ia',
       'iowa city ia interstate moving cost 2026',
       'university of iowa relocation movers',
@@ -81,15 +81,15 @@ export const iowaCityIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as University of Iowa academic hiring cycles, August student housing turnover, and summer family relocations compress I-80 schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many Iowa City inbound moves are regional rather than cross-country. Northside historic-accessorials, Goosetown narrow-street shuttle staging, and Hickory Hill long carries can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 52240 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as University of Iowa academic hiring cycles, August student housing turnover, and summer family relocations compress I-80 schedules. Illinois, Minnesota, and Wisconsin origins benefit from Upper Midwest corridor distances — many Iowa City inbound moves are regional rather than cross-country. Northside historic-accessorials, Goosetown narrow-street shuttle staging, and Hickory Hill long carries can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 52240 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with University of Iowa faculty hiring, student housing turnover, and family relocations before the academic year. Late July through mid-August is the tightest window — book 8–12 weeks ahead for Northside closings during university move-in season. Spring and fall offer more flexible carrier windows on I-80 corridors.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Wisconsin, California, and New York consistently rank among the largest origin states for Iowa City relocations, driven by University of Iowa academic hiring, UNESCO City of Literature culture, Big Ten university energy, and households trading coastal college-town premiums for Johnson County literary-community inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Wisconsin, California, and New York are consistently among the largest origin states for Iowa City relocations, driven by University of Iowa academic hiring, UNESCO City of Literature culture, Big Ten university energy, and households trading coastal college-town premiums for Johnson County literary-community inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const iowaCityIaContent: CityHubContent = {
       paragraphs: [
         'Johnson County is the primary jurisdiction for Iowa City (ZIP 52240), Coralville, North Liberty, and surrounding university-corridor communities. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Northside historic-district carries, Goosetown narrow-street accessorials, and University of Iowa calendar scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Northside Victorian, Goosetown duplex, or Hickory Hill cul-de-sac requires it. Households still weighing Iowa destinations should cross-link to our Des Moines guide for capital-city insurance-sector comparison, our Ankeny guide for Polk County school-suburb growth, our West Des Moines guide for Jordan Creek corporate corridors, our Waukee guide for Dallas County trail inventory, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52240.',
-        'University hiring volume, literary-community culture, and Illinois academic spillover shape neighborhood preferences across Iowa City. Faculty and staff often target Northside for walkable Victorian living near campus. Young professionals frequently choose Goosetown and downtown-adjacent corridors for duplex density and pedestrian-mall access. Families prioritizing schools gravitate toward Hickory Hill and Devonian corridor inventory. Wherever you land in Iowa City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'University hiring volume, literary-community culture, and Illinois academic spillover shape neighborhood preferences across Iowa City. Faculty and staff often target Northside for walkable Victorian living near campus. Young professionals frequently choose Goosetown and downtown-adjacent corridors for duplex density and pedestrian-mall access. Families prioritizing schools gravitate toward Hickory Hill and Devonian corridor inventory. Wherever you land in Iowa City, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const iowaCityIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const iowaCityIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and book collections. Adjust expectations upward for Northside historic-district carries, Goosetown shuttle truck staging, and Hickory Hill long carries.',
     },
     {
-      question: 'What is the best time of year to move to Iowa City?',
+      question: 'When should I plan a move to Iowa City?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Johnson County on I-80 routes. Late July through mid-August aligns with University of Iowa move-in season — book 8–12 weeks ahead during peak academic windows. Winter generally offers flexible scheduling except around January faculty start dates from Illinois and New York origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Johnson County on I-80 routes. Late July through mid-August aligns with University of Iowa move-in season — book 8–12 weeks ahead during peak academic windows. Winter generally offers flexible scheduling except around January faculty start dates from Illinois and New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const iowaCityIaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Iowa City?',
       answer:
-        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Northside or Hickory Hill accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Northside or Hickory Hill accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Iowa City compare to Des Moines for moving costs?',

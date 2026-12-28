@@ -7,12 +7,12 @@ export const modestoCaContent: CityHubContent = {
     title:
       'Moving to Modesto, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Modesto or Stanislaus County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Agribusiness hub, gateway between Bay Area and Yosemite. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Modesto or Stanislaus County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Agribusiness hub, gateway between Bay Area and Yosemite. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to modesto ca',
       'modesto movers',
       'cost to move to modesto',
-      'best moving companies modesto california',
+      'moving companies modesto california',
       'relocating to stanislaus county',
       'bay area to modesto moving',
       'modesto interstate moving cost 2026',
@@ -28,8 +28,8 @@ export const modestoCaContent: CityHubContent = {
   heroSubheadline:
     'Modesto anchors Stanislaus County at the geographic sweet spot between Bay Area spillover affordability and Yosemite gateway recreation — an agribusiness center where almond orchards, dairy operations, and Gallo wine heritage meet growing suburban demand in Ceres, Riverbank, and Turlock. Households from San Jose, Oakland, and Los Angeles trade coastal housing premiums for Highway 99 corridor value, CSU Stanislaus employment, and weekend drives to Sierra foothills and Yosemite National Park. Our independent directory lets you compare FMCSA-licensed interstate and intrastate movers serving Stanislaus County and the central San Joaquin Valley. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Modesto and its Turlock–Ceres suburbs rank among the most balanced Central Valley inbound destinations for 2026 — affordable enough to attract Bay Area spillover buyers yet positioned on Highway 99 between Sacramento, Stockton, and Fresno logistics corridors. Whether you are relocating intrastate from San Jose or Los Angeles on a family budget shift, or moving interstate from Texas, Arizona, Nevada, or the Pacific Northwest, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Modesto and its Turlock–Ceres suburbs are among the most balanced Central Valley inbound destinations for 2026 — affordable enough to attract Bay Area spillover buyers yet positioned on Highway 99 between Sacramento, Stockton, and Fresno logistics corridors. Whether you are relocating intrastate from San Jose or Los Angeles on a family budget shift, or moving interstate from Texas, Arizona, Nevada, or the Pacific Northwest, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Modesto, Turlock, Ceres, Riverbank, and surrounding Stanislaus County communities, with corridor context for San Joaquin and Merced counties on shared Highway 99 lanes. Shipments into the Modesto metro often involve agribusiness-property long carries, Altamont Pass congestion from Bay Area origins, summer Central Valley heat loading windows, and Yosemite-adjacent seasonal access considerations — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const modestoCaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to linehaul rates into Stanislaus County, and Central Valley summer heat often limits loading to early-morning windows. Bay Area intrastate origins over Altamont Pass benefit from moderate corridor distances. Agribusiness long carries, Ceres and Riverbank new-build shuttle trucks, and Yosemite-seasonal second-home inventory can add $200–$1,200 at destination. Ranges reflect Bay Area, Los Angeles, Sacramento, Texas, and Arizona origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to linehaul rates into Stanislaus County, and Central Valley summer heat often limits loading to early-morning windows. Bay Area intrastate origins over Altamont Pass benefit from moderate corridor distances. Agribusiness long carries, Ceres and Riverbank new-build shuttle trucks, and Yosemite-seasonal second-home inventory can add $200–$1,200 at destination. Ranges reflect Bay Area, Los Angeles, Sacramento, Texas, and Arizona origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Stanislaus County as Bay Area spillover buyers, agribusiness workforce relocations, and summer family moves converge. Book 6–10 weeks ahead for summer closings. Yosemite tourism season (May–October) can elevate regional traffic on Highway 99 and Highway 120 — factor corridor scheduling into your delivery window.',
     },
     {
-      title: 'Top Inbound Origins',
-      body: 'Bay Area metros (San Jose, Oakland, Fremont), Los Angeles County, Sacramento, Texas, and Arizona consistently rank among the largest origin markets for Modesto relocations, driven by housing cost relief, agribusiness and food-processing employment, CSU Stanislaus hiring, and Yosemite gateway lifestyle appeal.',
+      title: 'Prominent Inbound Origins',
+      body: 'Bay Area metros (San Jose, Oakland, Fremont), Los Angeles County, Sacramento, Texas, and Arizona are consistently among the largest origin markets for Modesto relocations, driven by housing cost relief, agribusiness and food-processing employment, CSU Stanislaus hiring, and Yosemite gateway lifestyle appeal.',
     },
     {
       title: 'Local vs. Interstate',
@@ -161,7 +161,7 @@ export const modestoCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -183,7 +183,7 @@ export const modestoCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our San Jose-to-Ceres relocation needed a tight summer closing window. Comparing four FMCSA-verified carriers on identical inventory saved us $1,300 — and the agribusiness shop equipment in our garage was listed on the binding estimate instead of triggering a reweigh surprise.',
+        'Our San Jose-to-Ceres relocation needed a tight summer closing window. Comparing four FMCSA-licensed carriers on identical inventory saved us $1,300 — and the agribusiness shop equipment in our garage was listed on the binding estimate instead of triggering a reweigh surprise.',
       name: 'Linda & Carlos V.',
       detail: 'Intra-California move from San Jose to Ceres · July 2026',
     },
@@ -207,7 +207,7 @@ export const modestoCaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, agribusiness shop equipment, and patio furniture common in Stanislaus County households. Adjust expectations upward for Ceres shuttle trucks, agricultural long carries, Yosemite cabin contents, or summer heat rescheduling fees.',
     },
     {
-      question: 'What is the best time of year to move to Modesto?',
+      question: 'When should I plan a move to Modesto?',
       answer:
         'October through April offers lower seasonal demand, milder Central Valley temperatures, and more flexible delivery windows — ideal for loading without heat constraints. May through September is peak season with 15–25% higher pricing and tighter crew availability as Bay Area spillover buyers and families converge on Stanislaus County. Yosemite tourism season can add Highway 99 and Highway 120 traffic. If you must move in summer, book 6–10 weeks ahead and confirm early-morning loading windows in your bill of lading.',
     },
@@ -219,7 +219,7 @@ export const modestoCaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Modesto?',
       answer:
-        'From Bay Area and Los Angeles intrastate origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $4,700 to $7,400 for full-service transport in 2026. From Texas, Arizona, and out-of-state origins, expect $6,400 to $9,000. Final price depends on exact volume, packing services, agribusiness accessorials, shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Bay Area and Los Angeles intrastate origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $4,700 to $7,400 for full-service transport in 2026. From Texas, Arizona, and out-of-state origins, expect $6,400 to $9,000. Final price depends on exact volume, packing services, agribusiness accessorials, shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Modesto\'s Yosemite gateway location affect moving?',

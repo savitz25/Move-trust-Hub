@@ -7,12 +7,12 @@ export const lehiUtContent: CityHubContent = {
     title:
       'Moving to Lehi, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lehi in Utah County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Silicon Slopes epicenter, Thanksgiving Point, tech corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lehi in Utah County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Silicon Slopes epicenter, Thanksgiving Point, tech corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lehi ut',
       'lehi utah movers',
       'cost to move to lehi utah',
-      'best moving companies lehi ut',
+      'moving companies lehi ut',
       'relocating to utah county ut',
       'lehi interstate moving cost 2026',
       'silicon slopes lehi relocation',
@@ -81,15 +81,15 @@ export const lehiUtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Utah County as school-year closing clusters, Traverse Mountain builder move-in windows, and California-Texas technology transfer relocations compress I-15 corridor schedules. Lehi commands Silicon Slopes premium tier pricing — linehaul and destination accessorials often exceed Saratoga Springs and American Fork from the same origin. Traverse Mountain cul-de-sac shuttle truck staging, Thanksgiving Point corridor long carries, and master-planned HOA move-day reservations can add $400–$3,500 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 84043 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Utah County as school-year closing clusters, Traverse Mountain builder move-in windows, and California-Texas technology transfer relocations compress I-15 corridor schedules. Lehi commands Silicon Slopes premium tier pricing — linehaul and destination accessorials often exceed Saratoga Springs and American Fork from the same origin. Traverse Mountain cul-de-sac shuttle truck staging, Thanksgiving Point corridor long carries, and master-planned HOA move-day reservations can add $400–$3,500 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 84043 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Utah County school-district closing clusters, Traverse Mountain builder move-in windows, and California-Texas technology transfer relocations. August school-year peaks compress carrier availability on I-15 and Thanksgiving Point corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Traverse Mountain closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Lehi relocations, driven by Silicon Slopes employment density, Thanksgiving Point corridor growth, nationally respected school outcomes, and households trading Bay Area, Phoenix, and coastal premiums for Utah County\'s tech-corridor inventory.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Lehi relocations, driven by Silicon Slopes employment density, Thanksgiving Point corridor growth, nationally respected school outcomes, and households trading Bay Area, Phoenix, and coastal premiums for Utah County\'s tech-corridor inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lehiUtContent: CityHubContent = {
       paragraphs: [
         'Utah County is the primary jurisdiction for Lehi (ZIP 84043), American Fork, Provo, Orem, and surrounding Silicon Slopes suburban communities. Our Utah County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Traverse Mountain cul-de-sac shuttle deliveries, Thanksgiving Point HOA protocols, and master-planned builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Lehi Utah County corridor. Pair a reputable interstate linehaul carrier with a Utah County local crew for final-mile shuttle service when your Traverse Mountain cul-de-sac, Thanksgiving Point townhome, or master-planned HOA-gated home requires it. Households still weighing Utah destinations should cross-link to our Salt Lake City guide for urban basecamp comparison, our Draper guide for upscale foothill SunCrest inventory, our American Fork guide for walkable hybrid living, our Provo & Orem guide for BYU-UVU academic culture, our Saratoga Springs & Eagle Mountain guide for Utah Lake master-planned growth, our Park City guide for alpine resort prestige, our St. George guide for southern desert value, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84043.',
-        'Silicon Slopes employment density, Utah County school-boundary demand, and California affordable-housing arbitrage shape neighborhood preferences across Lehi. Corporate technology professionals often target Thanksgiving Point and Traverse Mountain for school-outcome prestige and deliberate I-15 commute alignment. Families prioritizing established suburban character gravitate toward Lehi proper while preserving Utah County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Traverse Mountain corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Silicon Slopes premiums versus St. George or Ogden alternatives. Wherever you land in Lehi, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Silicon Slopes employment density, Utah County school-boundary demand, and California affordable-housing arbitrage shape neighborhood preferences across Lehi. Corporate technology professionals often target Thanksgiving Point and Traverse Mountain for school-outcome prestige and deliberate I-15 commute alignment. Families prioritizing established suburban character gravitate toward Lehi proper while preserving Utah County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Traverse Mountain corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Silicon Slopes premiums versus St. George or Ogden alternatives. Wherever you land in Lehi, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const lehiUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const lehiUtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Traverse Mountain cul-de-sac shuttle truck staging, Thanksgiving Point corridor long carries, and master-planned HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Lehi?',
+      question: 'When should I plan a move to Lehi?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Utah County on I-15 routes. Summer aligns with school-year closing clusters and Traverse Mountain builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Texas origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Utah County on I-15 routes. Summer aligns with school-year closing clusters and Traverse Mountain builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Texas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const lehiUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lehi?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Traverse Mountain or Thanksgiving Point accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Traverse Mountain or Thanksgiving Point accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lehi compare to Saratoga Springs for moving costs?',

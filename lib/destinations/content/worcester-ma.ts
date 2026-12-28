@@ -7,12 +7,12 @@ export const worcesterMaContent: CityHubContent = {
     title:
       'Moving to Worcester, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Worcester in Worcester County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Revitalizing hub, colleges, healthcare, affordable vs Boston. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Worcester in Worcester County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Revitalizing hub, colleges, healthcare, affordable vs Boston. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to worcester ma',
       'worcester ma movers',
       'cost to move to worcester massachusetts',
-      'best moving companies worcester ma',
+      'moving companies worcester ma',
       'relocating to worcester county ma',
       'worcester ma interstate moving cost 2026',
       'central mass worcester relocation',
@@ -81,15 +81,15 @@ export const worcesterMaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Worcester County as college semester transitions, healthcare hiring cycles, and summer family moves compress I-90 Pike corridor schedules. New York and New Jersey origins benefit from shorter Central Massachusetts corridor distances; California and Florida relocations involve longer transit windows. Worcester downtown loft long carries, triple-decker stairwell fees, and hillside shuttle staging can add $300–$2,000 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 01608 deliveries — typically 10–15% below comparable Greater Boston inner-ring destinations.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Worcester County as college semester transitions, healthcare hiring cycles, and summer family moves compress I-90 Pike corridor schedules. New York and New Jersey origins benefit from shorter Central Massachusetts corridor distances; California and Florida relocations involve longer transit windows. Worcester downtown loft long carries, triple-decker stairwell fees, and hillside shuttle staging can add $300–$2,000 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 01608 deliveries — typically 10–15% below comparable Greater Boston inner-ring destinations.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with college semester transitions, UMass Chan hiring, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-90 Pike routes. Book 6–10 weeks ahead for Greendale closings and August university move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, California, and Florida consistently rank among the largest origin states for Worcester relocations, driven by affordability versus Greater Boston, college and healthcare employment, Canal District revitalization, I-90 corridor access, and households trading Cambridge housing premiums for Central Massachusetts value.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, California, and Florida are consistently among the largest origin states for Worcester relocations, driven by affordability versus Greater Boston, college and healthcare employment, Canal District revitalization, I-90 corridor access, and households trading Cambridge housing premiums for Central Massachusetts value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const worcesterMaContent: CityHubContent = {
       paragraphs: [
         'Worcester County is the primary jurisdiction for Worcester city (ZIP 01608), Shrewsbury, Auburn, and the greater I-90 Central Massachusetts corridor. Our Worcester County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown loft deliveries, triple-decker accessorial protocols, and Pike corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the I-90 Worcester corridor. Pair a reputable interstate linehaul carrier with a Worcester County local crew for final-mile shuttle service when your downtown loft, triple-decker, or suburban cul-de-sac requires it. Households still weighing Central Massachusetts corridors should cross-link to our Framingham guide for MetroWest comparison, our Cambridge guide for Kendall Square innovation, our Lexington guide for Route 128 academics, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 01608.',
-        'UMass Chan hiring, college semester demand, and New York-New Jersey affordability spillover shape neighborhood preferences across Worcester County. Healthcare professionals often target neighborhoods near the medical campus. College faculty frequently choose West Side and Indian Lake for quieter residential inventory. New York and New Jersey spillover buyers gravitate toward Greendale and Tatnuck suburban parcels. Downtown revitalization attracts loft buyers and remote workers seeking Canal District walkability. Wherever you land in Worcester County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'UMass Chan hiring, college semester demand, and New York-New Jersey affordability spillover shape neighborhood preferences across Worcester County. Healthcare professionals often target neighborhoods near the medical campus. College faculty frequently choose West Side and Indian Lake for quieter residential inventory. New York and New Jersey spillover buyers gravitate toward Greendale and Tatnuck suburban parcels. Downtown revitalization attracts loft buyers and remote workers seeking Canal District walkability. Wherever you land in Worcester County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const worcesterMaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const worcesterMaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Canal District loft long carries, triple-decker stairwell accessorials, and hillside shuttle staging — but overall Worcester delivery costs typically run 10–15% below comparable Greater Boston inner-ring destinations.',
     },
     {
-      question: 'What is the best time of year to move to Worcester?',
+      question: 'When should I plan a move to Worcester?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Worcester County on I-90 routes. Summer aligns with college semester transitions, healthcare hiring, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Worcester County on I-90 routes. Summer aligns with college semester transitions, healthcare hiring, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const worcesterMaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Worcester?',
       answer:
-        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,200 for full-service interstate transport in 2026 — generally below comparable Cambridge or Brookline delivery from the same origin. Final price depends on exact volume, packing services, loft or triple-decker accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,200 for full-service interstate transport in 2026 — generally below comparable Cambridge or Brookline delivery from the same origin. Final price depends on exact volume, packing services, loft or triple-decker accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Worcester compare to Cambridge for moving costs?',

@@ -7,12 +7,12 @@ export const fortWayneInContent: CityHubContent = {
     title:
       'Moving to Fort Wayne, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fort Wayne in Allen County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Second-largest Indiana city, riverfront redevelopment, sustained inbound growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fort Wayne in Allen County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Second-largest Indiana city, riverfront redevelopment, sustained inbound growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fort wayne in',
       'fort wayne in movers',
       'cost to move to fort wayne indiana',
-      'best moving companies fort wayne in',
+      'moving companies fort wayne in',
       'relocating to allen county in',
       'fort wayne in interstate moving cost 2026',
       'fort wayne riverfront relocation',
@@ -81,15 +81,15 @@ export const fortWayneInContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Allen County as Michigan and Ohio cross-border closing clusters, riverfront summer relocations, and family moves before the school year compress I-69 schedules. Michigan and Ohio origins benefit from moderate Great Lakes distances; California and Florida relocations involve longer transit windows. Fort Wayne riverfront shuttle staging, Aboite suburban long carries, and winter northern-corridor scheduling can add $350–$2,500 at destination. Ranges reflect Michigan, Ohio, Illinois, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 46802 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Allen County as Michigan and Ohio cross-border closing clusters, riverfront summer relocations, and family moves before the school year compress I-69 schedules. Michigan and Ohio origins benefit from moderate Great Lakes distances; California and Florida relocations involve longer transit windows. Fort Wayne riverfront shuttle staging, Aboite suburban long carries, and winter northern-corridor scheduling can add $350–$2,500 at destination. Ranges reflect Michigan, Ohio, Illinois, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 46802 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Michigan and Ohio cross-border closing clusters, riverfront summer relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-69 corridor routes. Book 6–10 weeks ahead for downtown and Aboite closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Michigan, Ohio, Illinois, and California consistently rank among the largest origin states for Fort Wayne relocations, driven by second-city affordability, riverfront redevelopment momentum, healthcare and manufacturing hiring, and households trading larger-metro premiums for Northeast Indiana suburban quality.',
+      title: 'Prominent Inbound States',
+      body: 'Michigan, Ohio, Illinois, and California are consistently among the largest origin states for Fort Wayne relocations, driven by second-city affordability, riverfront redevelopment momentum, healthcare and manufacturing hiring, and households trading larger-metro premiums for Northeast Indiana suburban quality.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const fortWayneInContent: CityHubContent = {
       paragraphs: [
         'Fort Wayne has posted among Indiana\'s strongest sustained inbound profiles — a second-largest-city growth story powered by riverfront redevelopment, diversified manufacturing and healthcare hiring, and suburban inventory that makes Northeast Indiana careers practical without capital-city price premiums. Buyers priced out of Indianapolis, Chicago suburbs, or Michigan\'s larger metros discover they can target Aboite colonials, downtown riverfront condos near The Landing, or Jefferson Pointe corridor homes while keeping Parkview, Lutheran Health, and regional manufacturing employment within a manageable daily commute.',
         'The inbound mix reflects that riverfront-and-value proposition. Michigan spillover households from Detroit, Ann Arbor, and Kalamazoo corridors target Fort Wayne at meaningful housing discounts with genuine healthcare employment reach. Ohio buyers from Toledo and Lima cross state lines for I-69-connected suburban homes with lower effective cost than many comparable Ohio markets. Illinois professionals from Chicago suburbs join Northeast Indiana hiring while choosing Allen County inventory. California remote workers trade coastal metros for four-season Midwest living with unusually strong downtown momentum. Compared to Columbus IN\'s Cummins corporate identity or Bloomington\'s university-town character, Fort Wayne skews toward second-city scale with genuine riverfront reinvestment.',
-        'Allen County\'s Fort Wayne footprint extends well beyond ZIP 46802. Downtown and The Landing capture riverfront walkability and renewed residential inventory. Aboite attracts families wanting top suburban school zones near retail corridors. New Haven and Leo-Cedarville deliver exurban inventory with practical I-69 access. Each address type creates different final-mile logistics — a riverfront condo with elevator constraints, an Aboite cul-de-sac estate, and a downtown loft conversion should never share the same accessorial assumptions on a moving estimate.',
+        'Allen County\'s Fort Wayne footprint extends well beyond ZIP 46802. Downtown and The Landing capture riverfront walkability and renewed residential inventory. Aboite attracts families wanting prominent suburban school zones near retail corridors. New Haven and Leo-Cedarville deliver exurban inventory with practical I-69 access. Each address type creates different final-mile logistics — a riverfront condo with elevator constraints, an Aboite cul-de-sac estate, and a downtown loft conversion should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Fort Wayne against Columbus IN, Bloomington, Indianapolis, or Ohio corridors, factor in I-69 commute math, riverfront lifestyle priorities, Michigan-border closing-date pressure, and whether your carrier maintains direct linehaul from your origin state. Fort Wayne\'s mix of riverfront properties, suburban colonials, and downtown loft inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const fortWayneInContent: CityHubContent = {
       paragraphs: [
         'Allen County is the primary jurisdiction for Fort Wayne city (ZIP 46802), New Haven, and Huntertown. Our Allen County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with riverfront shuttle deliveries, Aboite suburban accessorial protocols, and cross-border closing coordination from Michigan and Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Michigan, Ohio, Illinois, and California into the Fort Wayne Northeast Indiana corridor. Pair a reputable interstate linehaul carrier with an Allen County local crew for final-mile shuttle service when your riverfront property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Columbus IN guide for Cummins corporate comparison, our Bloomington guide for university-town living, our Muncie and Evansville guides for affordable-tier markets, our Ohio statewide hub at /moving-to/ohio — including our Toledo-adjacent Cleveland and Mentor guides for lakefront comparison — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46802.',
-        'Riverfront redevelopment, healthcare network expansion, and Aboite suburban growth shape neighborhood preferences across Fort Wayne. Families often target Aboite and Jefferson Pointe corridors for school reputation and retail access. Downtown buyers gravitate toward The Landing and riverfront inventory with walkable amenities. Professionals frequently choose established suburban blocks near I-69 corridor employment. Wherever you land in Allen County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Riverfront redevelopment, healthcare network expansion, and Aboite suburban growth shape neighborhood preferences across Fort Wayne. Families often target Aboite and Jefferson Pointe corridors for school reputation and retail access. Downtown buyers gravitate toward The Landing and riverfront inventory with walkable amenities. Professionals frequently choose established suburban blocks near I-69 corridor employment. Wherever you land in Allen County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const fortWayneInContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const fortWayneInContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for riverfront shuttle staging, Aboite suburban long carries, and winter northern-corridor scheduling on I-69.',
     },
     {
-      question: 'What is the best time of year to move to Fort Wayne?',
+      question: 'When should I plan a move to Fort Wayne?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Allen County on I-69 routes. Summer aligns with Michigan and Ohio cross-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around lake-effect-adjacent weather events that can delay northern-origin deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Allen County on I-69 routes. Summer aligns with Michigan and Ohio cross-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around lake-effect-adjacent weather events that can delay northern-origin deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -214,7 +214,7 @@ export const fortWayneInContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fort Wayne?',
       answer:
-        'From Michigan, Ohio, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, riverfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Michigan, Ohio, Illinois, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, riverfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Fort Wayne compare to Indianapolis for moving costs?',

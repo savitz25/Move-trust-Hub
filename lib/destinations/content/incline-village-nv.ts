@@ -7,12 +7,12 @@ export const inclineVillageNvContent: CityHubContent = {
     title:
       'Moving to Incline Village, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Incline Village on Lake Tahoe\'s north shore? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-luxury alpine paradise, ski-in access, Crystal Bay, Tahoe Rim Trail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Incline Village on Lake Tahoe\'s north shore? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-luxury alpine paradise, ski-in access, Crystal Bay, Tahoe Rim Trail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to incline village nv',
       'incline village nevada movers',
       'cost to move to incline village nevada',
-      'best moving companies incline village nv',
+      'moving companies incline village nv',
       'relocating to lake tahoe north shore',
       'incline village nv interstate moving cost 2026',
       'washoe county tahoe alpine relocation',
@@ -81,15 +81,15 @@ export const inclineVillageNvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September and December–February ski-resort windows) typically adds 10–25% to interstate linehaul rates into Washoe County as school-year closing clusters, Crystal Bay lakefront move-in dates, and California spillover volume compress I-80 and US-50 mountain-pass schedules. Incline Village commands Tahoe north-shore ultra-luxury premium tier pricing — linehaul and destination accessorials often exceed Reno and Sparks from the same origin. Crystal Bay lakefront shuttle truck staging, ski-in-access steep-driveway long carries, mountain-pass winter contingency fees, and alpine HOA move-day reservations can add $600–$4,500 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 89451 deliveries.',
+    'Peak season (May–September and December–February ski-resort windows) typically adds 10–25% to interstate linehaul rates into Washoe County as school-year closing clusters, Crystal Bay lakefront move-in dates, and California spillover volume compress I-80 and US-50 mountain-pass schedules. Incline Village commands Tahoe north-shore ultra-luxury premium tier pricing — linehaul and destination accessorials often exceed Reno and Sparks from the same origin. Crystal Bay lakefront shuttle truck staging, ski-in-access steep-driveway long carries, mountain-pass winter contingency fees, and alpine HOA move-day reservations can add $600–$4,500 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 89451 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Washoe County school-district closing clusters, Crystal Bay lakefront move-in windows, and California spillover family relocations. December through February ski-resort peaks compress carrier availability on mountain-pass routes into Incline Village. Spring and fall offer more flexible scheduling — book 8–12 weeks ahead for lakefront closings and ski-season move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Arizona, Texas, Utah, New York, and Florida consistently rank among the largest origin states for Incline Village relocations, driven by ultra-luxury alpine inventory, Lake Tahoe north-shore lifestyle, no state income tax, ski-in-access recreation, and households trading coastal and Sun Belt premiums for Washoe County\'s Crystal Bay and Tahoe Rim corridor character.',
+      title: 'Prominent Inbound States',
+      body: 'California, Arizona, Texas, Utah, New York, and Florida are consistently among the largest origin states for Incline Village relocations, driven by ultra-luxury alpine inventory, Lake Tahoe north-shore lifestyle, no state income tax, ski-in-access recreation, and households trading coastal and Sun Belt premiums for Washoe County\'s Crystal Bay and Tahoe Rim corridor character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const inclineVillageNvContent: CityHubContent = {
       paragraphs: [
         'Washoe County is the primary jurisdiction for Incline Village (ZIP 89451), Reno, Sparks, and surrounding Reno-Tahoe metro communities. Our Washoe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crystal Bay lakefront shuttle deliveries, ski-in-access steep-driveway protocols, and Tahoe Rim corridor mountain-home accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Sierra Nevada lanes from California, Arizona, and Utah into the Incline Village north-shore corridor. Pair a reputable interstate linehaul carrier with a Washoe County local crew for final-mile shuttle service when your Crystal Bay lakefront home, ski-in-access chalet, or Tahoe Rim mountain property requires it. Households still weighing Nevada destinations should cross-link to our Reno guide for Biggest Little City tech-hub comparison, our Sparks guide for East-Reno accessibility, our Carson City guide for Eagle Valley capital stability, our Henderson guide for Clark County family gold standard, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89451.',
-        'Lake Tahoe north-shore lifestyle demand, California tax-spillover volume, and ski-resort employment shape neighborhood preferences across Incline Village. Affluent downsizers often target Crystal Bay for lakefront prestige and deliberate Tahoe Rim Trail recreation access. Ski-resort professionals gravitate toward ski-in-access neighborhoods while preserving north-shore catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Tahoe Rim corridor homes for mountain inventory at lower carrying costs than coastal metros — though still at Washoe-Tahoe ultra-premium tiers versus Reno alternatives. Wherever you land in Incline Village, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Lake Tahoe north-shore lifestyle demand, California tax-spillover volume, and ski-resort employment shape neighborhood preferences across Incline Village. Affluent downsizers often target Crystal Bay for lakefront prestige and deliberate Tahoe Rim Trail recreation access. Ski-resort professionals gravitate toward ski-in-access neighborhoods while preserving north-shore catchments. California, Texas, Utah, New York, and Florida remote workers frequently choose Tahoe Rim corridor homes for mountain inventory at lower carrying costs than coastal metros — though still at Washoe-Tahoe ultra-premium tiers versus Reno alternatives. Wherever you land in Incline Village, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const inclineVillageNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const inclineVillageNvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, ski equipment, home-office setups, and outdoor recreation gear. Adjust expectations upward for Crystal Bay lakefront shuttle truck staging, ski-in-access steep-driveway long carries, mountain-pass winter contingency fees, and alpine HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Incline Village?',
+      question: 'When should I plan a move to Incline Village?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into Washoe County on I-80 and US-50 routes. Summer aligns with school-year closing clusters and Crystal Bay lakefront move-in windows (May–September) — book 8–12 weeks ahead during peak windows. December–February ski-season peaks compress carrier schedules from California and Arizona origins; confirm mountain-pass winter contingency language in your contract.',
+        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into Washoe County on I-80 and US-50 routes. Summer aligns with school-year closing clusters and Crystal Bay lakefront move-in windows (May–September) — book 8–12 weeks ahead during peak windows. December–February ski-season peaks compress carrier schedules from California and Arizona origins; confirm mountain-pass winter contingency language in your contract.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -220,7 +220,7 @@ export const inclineVillageNvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Incline Village?',
       answer:
-        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Crystal Bay or ski-in-access accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Utah, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Crystal Bay or ski-in-access accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Incline Village compare to Reno for moving costs?',

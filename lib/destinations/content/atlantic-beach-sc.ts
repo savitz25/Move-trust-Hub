@@ -7,12 +7,12 @@ export const atlanticBeachScContent: CityHubContent = {
     title:
       'Moving to Atlantic Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Atlantic Beach? Compare FMCSA-verified movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Atlantic Beach? Compare FMCSA-licensed movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to atlantic beach sc',
       'atlantic beach sc movers',
       'cost to move to atlantic beach sc',
-      'best moving companies atlantic beach sc',
+      'moving companies atlantic beach sc',
       'relocating to historic atlantic beach',
       'atlantic beach sc interstate moving cost 2026',
       'horry county movers',
@@ -79,15 +79,15 @@ export const atlanticBeachScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Horry County. Atlantic Beach\'s compact oceanfront grid has limited truck parking during summer weekends — shuttle service from US-17 may add $250–$900. Ranges reflect 2026–2027 quote patterns from Northeast, Mid-Atlantic, and Midwest origins; data aggregated from FMCSA-licensed carriers and verified inbound Grand Strand shipments.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Horry County. Atlantic Beach\'s compact oceanfront grid has limited truck parking during summer weekends — shuttle service from US-17 may add $250–$900. Ranges reflect 2026–2027 quote patterns from Northeast, Mid-Atlantic, and Midwest origins; data aggregated from FMCSA-licensed carriers and checked inbound Grand Strand shipments.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September brings peak inbound volume and tight parking near Atlantic Beach\'s oceanfront blocks, especially when North Myrtle Beach events draw regional traffic. Book 8–12 weeks ahead for summer closings. Off-peak months offer more carrier flexibility.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, and Virginia consistently rank among the largest origin states for Atlantic Beach relocations, driven by retirees, families reconnecting with coastal heritage, and buyers seeking a historic beach-town alternative to high-rise Grand Strand corridors.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, and Virginia are consistently among the largest origin states for Atlantic Beach relocations, driven by retirees, families reconnecting with coastal heritage, and buyers seeking a historic beach-town alternative to high-rise Grand Strand corridors.',
     },
     {
       title: 'Local vs. Interstate',
@@ -150,7 +150,7 @@ export const atlanticBeachScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -206,7 +206,7 @@ export const atlanticBeachScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include porch furniture, garage contents, and specialty items. Adjust expectations upward for shuttle trucks on Atlantic Beach\'s compact grid, stair carries at older oceanfront cottages, and long carries from US-17 staging areas during peak summer weekends.',
     },
     {
-      question: 'What is the best time of year to move to Atlantic Beach?',
+      question: 'When should I plan a move to Atlantic Beach?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows with easier oceanfront parking. May through September is peak season with 15–25% higher pricing, tighter crew availability, and congested streets near North Myrtle Beach and Cherry Grove. Book 8–12 weeks ahead for summer closings and confirm hurricane contingency clauses in your bill of lading.',
     },
@@ -218,7 +218,7 @@ export const atlanticBeachScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Atlantic Beach?',
       answer:
-        'From Northeast, Mid-Atlantic, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle and stair accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast, Mid-Atlantic, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle and stair accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Why is parking challenging for Atlantic Beach moves in summer?',

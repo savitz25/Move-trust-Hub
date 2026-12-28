@@ -7,12 +7,12 @@ export const salemOrContent: CityHubContent = {
     title:
       'Moving to Salem, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Salem or the greater Marion and Polk county corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Salem or the greater Marion and Polk county corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to salem or',
       'salem movers',
       'cost to move to salem',
-      'best moving companies salem oregon',
+      'moving companies salem oregon',
       'relocating to marion county',
       'california to salem moving',
       'salem interstate moving cost 2026',
@@ -28,8 +28,8 @@ export const salemOrContent: CityHubContent = {
   heroSubheadline:
     'Salem continues to attract California, Washington, Colorado, and Texas households drawn to Oregon\'s state capital, stable government and healthcare employment, central Willamette Valley location between Portland and Eugene, and among the most affordable major-city housing in the Pacific Northwest. Our independent directory lets you compare FMCSA-licensed interstate movers serving Salem, Keizer, West Salem, and Marion and Polk counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Salem and the Marion–Polk county corridor rank among the most value-driven inbound markets in Oregon for 2026. Whether you are relocating from California, Washington, Colorado, or Texas for a state-agency role, healthcare employment, manufacturing, or affordable family living within an hour of Portland, Eugene, and the coast, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Salem and the Marion–Polk county corridor are among the most value-driven inbound markets in Oregon for 2026. Whether you are relocating from California, Washington, Colorado, or Texas for a state-agency role, healthcare employment, manufacturing, or affordable family living within an hour of Portland, Eugene, and the coast, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Salem, Keizer, West Salem across the Willamette River in Polk County, Silverton, Woodburn, and surrounding Marion and Polk communities. Interstate shipments into Salem often involve I-5 corridor scheduling, state-campus and Capitol Mall proximity logistics, rainy-season loading windows, and new-build subdivision shuttle requirements — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const salemOrContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to I-5 Willamette Valley linehaul rates. Salem\'s central corridor position often yields competitive pricing from California and Washington origins. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to I-5 Willamette Valley linehaul rates. Salem\'s central corridor position often yields competitive pricing from California and Washington origins. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Marion and Polk counties as families relocate before the school year and state-agency hiring cycles peak. Book 6–10 weeks ahead for summer closings. Washington-origin short-haul moves along I-5 can sometimes book on shorter notice.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Washington, Colorado, and Texas consistently rank among the largest origin states for Salem relocations, driven by Bay Area and Southern California outmigration seeking affordability, Seattle downsizing, Denver remote-work transfers, and Texas households targeting government-sector stability and central Willamette Valley location.',
+      title: 'Prominent Inbound States',
+      body: 'California, Washington, Colorado, and Texas are consistently among the largest origin states for Salem relocations, driven by Bay Area and Southern California outmigration seeking affordability, Seattle downsizing, Denver remote-work transfers, and Texas households targeting government-sector stability and central Willamette Valley location.',
     },
     {
       title: 'Local vs. Interstate',
@@ -150,7 +150,7 @@ export const salemOrContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const salemOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $3,400 comparing four FMCSA-verified carriers on the same inventory. The Keizer new-build shuttle fee was quoted upfront for our California-to-Salem relocation.',
+        'We saved $3,400 comparing four FMCSA-licensed carriers on the same inventory. The Keizer new-build shuttle fee was quoted upfront for our California-to-Salem relocation.',
       name: 'Jennifer & Rob T.',
       detail: 'Relocated from San Jose to Keizer · August 2026',
     },
@@ -201,7 +201,7 @@ export const salemOrContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups common in Marion and Polk county households. Adjust expectations upward for Keizer shuttle trucks, West Salem bridge-route logistics, or downtown parking permits.',
     },
     {
-      question: 'What is the best time of year to move to Salem?',
+      question: 'When should I plan a move to Salem?',
       answer:
         'June through September is peak season with 15–25% higher pricing and tighter crew availability. October through May offers lower seasonal demand but requires rainy-season contingency planning. State-agency hiring cycles can sustain shoulder-season volume — book 6–10 weeks ahead for summer closings and confirm delivery spread windows in your bill of lading.',
     },
@@ -213,7 +213,7 @@ export const salemOrContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Salem?',
       answer:
-        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,900 to $12,000 for full-service interstate transport in 2026. Salem\'s central I-5 position often yields competitive pricing relative to Portland or Bend. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,900 to $12,000 for full-service interstate transport in 2026. Salem\'s central I-5 position often yields competitive pricing relative to Portland or Bend. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Does West Salem fall under Marion or Polk County for movers?',

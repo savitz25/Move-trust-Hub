@@ -7,12 +7,12 @@ export const appletonWiContent: CityHubContent = {
     title:
       'Moving to Appleton, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Appleton in Outagamie County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fox Valley powerhouse, Lawrence University, downtown Appleton, College Avenue. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Appleton in Outagamie County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Fox Valley powerhouse, Lawrence University, downtown Appleton, College Avenue. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to appleton wi',
       'appleton wisconsin movers',
       'cost to move to appleton wisconsin',
-      'best moving companies appleton wi',
+      'moving companies appleton wi',
       'relocating to outagamie county wi',
       'appleton wi interstate moving cost 2026',
       'fox valley wisconsin movers',
@@ -81,15 +81,15 @@ export const appletonWiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Outagamie County as school-year closing clusters, Lawrence University semester transitions, Fox Valley manufacturing transfer windows, and Illinois-Minnesota spillover family relocations compress I-41 and Appleton corridor schedules. Appleton commands Fox Valley tier pricing — linehaul and destination accessorials typically undercut Milwaukee premium suburbs and Madison metro premiums from the same origin while exceeding western Wisconsin value corridors. Downtown Appleton narrow-street shuttle truck staging, College Avenue long carries, and Fox Valley cul-de-sac HOA move-day reservations can add $350–$2,800 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 54911 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Outagamie County as school-year closing clusters, Lawrence University semester transitions, Fox Valley manufacturing transfer windows, and Illinois-Minnesota spillover family relocations compress I-41 and Appleton corridor schedules. Appleton commands Fox Valley tier pricing — linehaul and destination accessorials typically undercut Milwaukee premium suburbs and Madison metro premiums from the same origin while exceeding western Wisconsin value corridors. Downtown Appleton narrow-street shuttle truck staging, College Avenue long carries, and Fox Valley cul-de-sac HOA move-day reservations can add $350–$2,800 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 54911 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Outagamie County school-district closing clusters, Lawrence University semester transitions, and Illinois-Minnesota spillover family relocations. August school-year peaks compress carrier availability on College Avenue corridors and downtown Appleton approaches. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Fox Valley closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida consistently rank among the largest origin states for Appleton relocations, driven by Fox Valley manufacturing and healthcare employment, Lawrence University culture, downtown Appleton walkability, and households trading Chicagoland, Twin Cities, and coastal premiums for Outagamie County\'s powerhouse community character.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida are consistently among the largest origin states for Appleton relocations, driven by Fox Valley manufacturing and healthcare employment, Lawrence University culture, downtown Appleton walkability, and households trading Chicagoland, Twin Cities, and coastal premiums for Outagamie County\'s powerhouse community character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const appletonWiContent: CityHubContent = {
       paragraphs: [
         'Outagamie County is the primary jurisdiction for Appleton (ZIP 54911) and surrounding Fox Valley communities including Green Bay in adjacent Brown County. Our Outagamie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Appleton narrow-street shuttle deliveries, College Avenue corridor protocols, and Fox Valley subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Appleton Fox Valley corridor. Pair a reputable interstate linehaul carrier with an Outagamie County local crew for final-mile shuttle service when your downtown walk-up, College Avenue corridor home, or Fox Valley HOA-gated subdivision requires it. Households still weighing Wisconsin destinations should cross-link to our Green Bay guide for Titletown affordability and Packers civic culture comparison, our Madison guide for UW-Madison isthmus lake culture, our Verona guide for Epic Systems tech sandbox, our Brookfield guide for Milwaukee premium West suburb inventory, our Eau Claire guide for creative western Wisconsin character, our La Crosse guide for Mississippi bluff lifestyle, our Sun Prairie guide for northeast Madison commuter-magnet growth, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 54911.',
-        'Fox Valley manufacturing and healthcare employment density, Lawrence University academic culture, and Illinois-Minnesota affordable-housing spillover shape neighborhood preferences across Appleton. Corporate professionals often target College Avenue and downtown corridors for walkability prestige and deliberate Fox Valley commute alignment. Families prioritizing established suburban inventory gravitate toward Fox Valley subdivisions while preserving Outagamie County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose Lawrence-adjacent bungalows and downtown condos for urban-walkable character at lower carrying costs than coastal metros — at Fox Valley tier pricing that typically undercuts Milwaukee premium suburbs. Wherever you land in Appleton, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Fox Valley manufacturing and healthcare employment density, Lawrence University academic culture, and Illinois-Minnesota affordable-housing spillover shape neighborhood preferences across Appleton. Corporate professionals often target College Avenue and downtown corridors for walkability prestige and deliberate Fox Valley commute alignment. Families prioritizing established suburban inventory gravitate toward Fox Valley subdivisions while preserving Outagamie County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose Lawrence-adjacent bungalows and downtown condos for urban-walkable character at lower carrying costs than coastal metros — at Fox Valley tier pricing that typically undercuts Milwaukee premium suburbs. Wherever you land in Appleton, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const appletonWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const appletonWiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for downtown Appleton shuttle truck staging, College Avenue long carries, and Fox Valley HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Appleton?',
+      question: 'When should I plan a move to Appleton?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Outagamie County on I-41 routes. Summer aligns with school-year closing clusters and Lawrence University semester transitions (May–September) — book 6–10 weeks ahead during peak windows. August school-year and university peaks compress carrier schedules from Illinois and Minnesota origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Outagamie County on I-41 routes. Summer aligns with school-year closing clusters and Lawrence University semester transitions (May–September) — book 6–10 weeks ahead during peak windows. August school-year and university peaks compress carrier schedules from Illinois and Minnesota origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const appletonWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Appleton?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Fox Valley accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Fox Valley accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Appleton compare to Green Bay for moving costs?',

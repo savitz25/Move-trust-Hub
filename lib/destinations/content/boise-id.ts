@@ -7,12 +7,12 @@ export const boiseIdContent: CityHubContent = {
     title:
       'Moving to Boise, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boise or the greater Treasure Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Boise or the greater Treasure Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to boise id',
       'boise movers',
       'cost to move to boise',
-      'best moving companies boise idaho',
+      'moving companies boise idaho',
       'relocating to treasure valley',
       'california to boise moving',
       'boise interstate moving cost 2026',
@@ -27,7 +27,7 @@ export const boiseIdContent: CityHubContent = {
     'Boise continues to attract California, Washington, Oregon, and Texas households drawn to Idaho\'s state capital, growing tech and healthcare sectors, Boise River Greenbelt lifestyle, and foothills trail access minutes from downtown. Our independent directory lets you compare FMCSA-licensed interstate movers serving Ada, Canyon, and Gem counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Boise and the greater Treasure Valley remain one of the highest-intent inbound moving markets in the western United States for 2026. Whether you are relocating from the Bay Area, Seattle, Portland, or Austin, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Boise, Garden City, Eagle, Meridian, and surrounding Ada County communities, with corridor context for Canyon and Gem counties. Interstate shipments into the Treasure Valley often involve new-build subdivision access, foothills driveways with limited trailer turnaround, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/idaho.',
   ],
   routeLinks: [
@@ -79,15 +79,15 @@ export const boiseIdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the Treasure Valley. Off-peak scheduling (October–April) can improve carrier availability. Ranges reflect California, Washington, Oregon, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the Treasure Valley. Off-peak scheduling (October–April) can improve carrier availability. Ranges reflect California, Washington, Oregon, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Ada County. Book 8–12 weeks ahead for summer closings. Boise\'s strong job market and remote-work inflow keep shoulder-season demand elevated compared to many mid-size metros.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Washington, Oregon, and Texas consistently rank among the largest origin states for Boise relocations, driven by tech transfers, healthcare hiring, lower effective housing costs, and Idaho\'s favorable tax treatment for many retirees.',
+      title: 'Prominent Inbound States',
+      body: 'California, Washington, Oregon, and Texas are consistently among the largest origin states for Boise relocations, driven by tech transfers, healthcare hiring, lower effective housing costs, and Idaho\'s favorable tax treatment for many retirees.',
     },
     {
       title: 'Local vs. Interstate',
@@ -146,7 +146,7 @@ export const boiseIdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -173,7 +173,7 @@ export const boiseIdContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $3,100 comparing four FMCSA-verified carriers on the same inventory. The foothills shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $3,100 comparing four FMCSA-licensed carriers on the same inventory. The foothills shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Amanda & Chris R.',
       detail: 'Relocated from Seattle to Boise · June 2026',
     },
@@ -197,7 +197,7 @@ export const boiseIdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include boxes, outdoor furniture, garage contents, and patio sets common in Treasure Valley homes. Adjust expectations upward for foothills long carries, shuttle trucks in new subdivisions, or downtown elevator reservations.',
     },
     {
-      question: 'What is the best time of year to move to Boise?',
+      question: 'When should I plan a move to Boise?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows, though winter weather on mountain passes can occasionally delay shipments from northern origins. May through September is peak season with 15–25% higher pricing and tighter crew availability. If you must move in summer, book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },
@@ -209,7 +209,7 @@ export const boiseIdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Boise?',
       answer:
-        'From California, Pacific Northwest, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $13,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Pacific Northwest, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $13,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Idaho?',

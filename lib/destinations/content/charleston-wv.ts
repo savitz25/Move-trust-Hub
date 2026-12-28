@@ -7,12 +7,12 @@ export const charlestonWvContent: CityHubContent = {
     title:
       'Moving to Charleston, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Charleston, West Virginia\'s state capital? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Government, healthcare, and finance employment with a growing arts and food scene along the Kanawha River. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Charleston, West Virginia\'s state capital? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Government, healthcare, and finance employment with a growing arts and food scene along the Kanawha River. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to charleston wv',
       'charleston wv movers',
       'cost to move to charleston west virginia',
-      'best moving companies charleston wv',
+      'moving companies charleston wv',
       'relocating to kanawha county wv',
       'charleston interstate moving cost 2026',
       'west virginia state capital movers',
@@ -81,15 +81,15 @@ export const charlestonWvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–August) typically adds 10–20% to interstate linehaul rates into Kanawha County as family relocations, state-agency transfers, and legislative-session housing turnover compress I-64 and I-77 schedules. Ohio and Kentucky origins benefit from shorter corridor distances; California relocations involve longer transit windows. Charleston\'s historic downtown properties, South Hills hillside homes, and Cross Lanes subdivisions can add shuttle staging, elevator fees, and long-carry charges at destination. Ranges reflect Virginia, Ohio, Kentucky, North Carolina, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 25301 deliveries.',
+    'Peak season (May–August) typically adds 10–20% to interstate linehaul rates into Kanawha County as family relocations, state-agency transfers, and legislative-session housing turnover compress I-64 and I-77 schedules. Ohio and Kentucky origins benefit from shorter corridor distances; California relocations involve longer transit windows. Charleston\'s historic downtown properties, South Hills hillside homes, and Cross Lanes subdivisions can add shuttle staging, elevator fees, and long-carry charges at destination. Ranges reflect Virginia, Ohio, Kentucky, North Carolina, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 25301 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with family relocations, state-government transfer windows, and legislative-session housing turnover near the Capitol Complex. January through March sees additional demand from session-adjacent staff relocations. Spring and fall offer more flexible carrier windows on I-64 routes. Book 6–10 weeks ahead for summer closings in South Hills and Cross Lanes.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Virginia, Ohio, Kentucky, North Carolina, and West Virginia consistently rank among the largest origin states for Charleston relocations, driven by state-government employment, regional healthcare hiring, I-64 corridor affordability, and households trading larger-metro costs for capital-city riverfront living.',
+      title: 'Prominent Inbound States',
+      body: 'Virginia, Ohio, Kentucky, North Carolina, and West Virginia are consistently among the largest origin states for Charleston relocations, driven by state-government employment, regional healthcare hiring, I-64 corridor affordability, and households trading larger-metro costs for capital-city riverfront living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const charlestonWvContent: CityHubContent = {
       paragraphs: [
         'Kanawha County is the primary jurisdiction for Charleston (ZIP 25301), South Hills, Kanawha City, Cross Lanes, Dunbar, and the greater I-64 central West Virginia corridor. Our Kanawha County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Capitol Complex session-season deliveries, historic East End shuttle protocols, and South Hills hillside staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Ohio, Kentucky, and North Carolina into the I-64 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Kanawha County local crew for final-mile shuttle service when your historic downtown property, hillside home, or condo building requires it. Households still weighing Appalachian urban corridors should cross-link to our Hurricane & Teays Valley guide for I-64 suburban family growth, our Morgantown guide for WVU research-market comparison, our Bridgeport guide for Harrison County schools, our Richmond guide for Virginia capital-city comparison, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25301.',
-        'Charleston\'s CAMC and Thomas Health campuses, Capitol Complex employment, and East End arts corridor shape neighborhood demand across Kanawha County. State employees often target downtown and South Hills proximity to government offices. Healthcare professionals cluster near hospital campuses in Kanawha City and South Hills. Young professionals and creatives favor East End walkability and riverfront trail access. Wherever you land in the county, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Charleston\'s CAMC and Thomas Health campuses, Capitol Complex employment, and East End arts corridor shape neighborhood demand across Kanawha County. State employees often target downtown and South Hills proximity to government offices. Healthcare professionals cluster near hospital campuses in Kanawha City and South Hills. Young professionals and creatives favor East End walkability and riverfront trail access. Wherever you land in the county, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const charlestonWvContent: CityHubContent = {
     },
     {
       title: 'Moving to Bridgeport guide',
-      description: 'Harrison County aerospace suburbs and top-school family communities.',
+      description: 'Harrison County aerospace suburbs and prominent-school family communities.',
       href: '/moving-to/west-virginia/bridgeport-wv',
     },
     {
@@ -187,7 +187,7 @@ export const charlestonWvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const charlestonWvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and loft furnishings. Adjust expectations upward for South Hills hillside shuttle trucks, historic East End street accessorials, and legislative-session delivery peaks.',
     },
     {
-      question: 'What is the best time of year to move to Charleston?',
+      question: 'When should I plan a move to Charleston?',
       answer:
-        'Late spring (April–May) and fall (September–November) typically offer the best carrier availability into Kanawha County on I-64 routes. Summer aligns with family relocations and state-agency transfer windows (May–August) — book 6–10 weeks ahead during peak windows. January through March sees additional Capitol Complex session-adjacent demand; winter generally offers flexible scheduling outside session turnover clusters.',
+        'Late spring (April–May) and fall (September–November) typically offer greater carrier availability into Kanawha County on I-64 routes. Summer aligns with family relocations and state-agency transfer windows (May–August) — book 6–10 weeks ahead during peak windows. January through March sees additional Capitol Complex session-adjacent demand; winter generally offers flexible scheduling outside session turnover clusters.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -240,7 +240,7 @@ export const charlestonWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Charleston?',
       answer:
-        'From Virginia, Ohio, Kentucky, North Carolina, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or historic accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Ohio, Kentucky, North Carolina, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,100 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or historic accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Charleston compare to Richmond for moving costs?',

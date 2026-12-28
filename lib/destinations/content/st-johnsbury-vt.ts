@@ -7,12 +7,12 @@ export const stJohnsburyVtContent: CityHubContent = {
     title:
       'Moving to St. Johnsbury, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to St. Johnsbury in Caledonia County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Northeast Kingdom gateway, scenic beauty. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to St. Johnsbury in Caledonia County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Northeast Kingdom gateway, scenic beauty. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to st johnsbury vt',
       'st johnsbury vt movers',
       'cost to move to st johnsbury vermont',
-      'best moving companies st johnsbury vt',
+      'moving companies st johnsbury vt',
       'relocating to caledonia county vt',
       'st johnsbury vt interstate moving cost 2026',
       'northeast kingdom st johnsbury relocation',
@@ -81,15 +81,15 @@ export const stJohnsburyVtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Caledonia County as Massachusetts and New York spillover closings, Kingdom Trail season relocations, and summer family moves compress I-91 and Route 2 schedules. New York and Massachusetts origins involve moderate Northeast corridor transit windows. St. Johnsbury Main Street shuttle staging, hillside driveway long carries, and winter accessorials can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 05819 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Caledonia County as Massachusetts and New York spillover closings, Kingdom Trail season relocations, and summer family moves compress I-91 and Route 2 schedules. New York and Massachusetts origins involve moderate Northeast corridor transit windows. St. Johnsbury Main Street shuttle staging, hillside driveway long carries, and winter accessorials can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 05819 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Kingdom Trail season relocations, Massachusetts and New York spillover closings, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-91 and Route 2 routes. Book 6–10 weeks ahead for Main Street closings and summer Kingdom move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, Rhode Island, Florida, and California consistently rank among the largest origin states for St. Johnsbury relocations, driven by affordable Kingdom housing demand, scenic beauty appeal, education and manufacturing employment, and households trading Boston and Albany premiums for Northeast Kingdom gateway living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, Rhode Island, Florida, and California are consistently among the largest origin states for St. Johnsbury relocations, driven by affordable Kingdom housing demand, scenic beauty appeal, education and manufacturing employment, and households trading Boston and Albany premiums for Northeast Kingdom gateway living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const stJohnsburyVtContent: CityHubContent = {
       paragraphs: [
         'Caledonia County is the primary jurisdiction for St. Johnsbury town (ZIP 05819), Lyndonville, Danville, and surrounding Northeast Kingdom communities. Our Caledonia County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, Main Street accessorial protocols, and Kingdom gateway staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the St. Johnsbury Kingdom corridor. Pair a reputable interstate linehaul carrier with a Caledonia County local crew for final-mile shuttle service when your hillside property, historic downtown home, or narrow Kingdom road requires it. Households still weighing Vermont corridors should cross-link to our Rutland guide for central mountain comparison, our Montpelier guide for capital-city living, our Burlington guide for Champlain Valley corridors, our Brattleboro guide for southern gateway access, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05819.',
-        'Affordable Kingdom housing demand, education employment, and Massachusetts-New York scenic-lifestyle spillover shape neighborhood preferences across St. Johnsbury. Education-focused families often target the Academy area and Main Street corridors. Outdoor lifestyle buyers frequently choose Passumpsic River and hillside inventory. Value-conscious professionals gravitate toward established downtown and corridor properties. Wherever you land in St. Johnsbury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Affordable Kingdom housing demand, education employment, and Massachusetts-New York scenic-lifestyle spillover shape neighborhood preferences across St. Johnsbury. Education-focused families often target the Academy area and Main Street corridors. Outdoor lifestyle buyers frequently choose Passumpsic River and hillside inventory. Value-conscious professionals gravitate toward established downtown and corridor properties. Wherever you land in St. Johnsbury, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const stJohnsburyVtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const stJohnsburyVtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, ski equipment, patio furniture, and home-office setups. Adjust expectations upward for hillside driveway long carries, Main Street shuttle staging, and winter accessorials.',
     },
     {
-      question: 'What is the best time of year to move to St. Johnsbury?',
+      question: 'When should I plan a move to St. Johnsbury?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Caledonia County on I-91 and Route 2 routes. Summer aligns with Kingdom Trail season relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ski-season peaks, though snow-related accessorials may apply.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Caledonia County on I-91 and Route 2 routes. Summer aligns with Kingdom Trail season relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ski-season peaks, though snow-related accessorials may apply.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const stJohnsburyVtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to St. Johnsbury?',
       answer:
-        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or downtown accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or downtown accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does St. Johnsbury compare to Rutland for moving costs?',

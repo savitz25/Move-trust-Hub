@@ -7,12 +7,12 @@ export const sanDiegoCaContent: CityHubContent = {
     title:
       'Moving to San Diego, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to San Diego or North County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Biotech, defense, beaches, Carlsbad, Oceanside, Escondido. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to San Diego or North County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Biotech, defense, beaches, Carlsbad, Oceanside, Escondido. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to san diego ca',
       'san diego movers',
       'cost to move to san diego',
-      'best moving companies san diego california',
+      'moving companies san diego california',
       'relocating to north county san diego',
       'carlsbad oceanside escondido movers',
       'san diego interstate moving cost 2026',
@@ -29,7 +29,7 @@ export const sanDiegoCaContent: CityHubContent = {
     'San Diego anchors Southern California\'s most balanced coastal metro — world-class biotech and defense hiring, Navy and Marine Corps installations, surf-and-trail lifestyle from La Jolla to Coronado, and a mild marine climate that stays comfortable while inland valleys bake. North County suburbs like Carlsbad, Oceanside, and Escondido absorb families seeking beach-town access, strong schools, and relative value versus coastal LA without surrendering California wages. Our independent directory lets you compare FMCSA-licensed interstate movers serving San Diego County and the greater I-5 corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'San Diego and North County remain among the highest-intent inbound California destinations for 2026 — drawing Texas, Arizona, Pacific Northwest, Midwest, and intrastate Bay Area households who want coastal quality of life with a more manageable housing ladder than Los Angeles or San Francisco. Whether you are relocating on a corporate transfer to Sorrento Valley biotech, a defense contractor role near General Atomics, or a military PCS to Naval Base San Diego or Camp Pendleton, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown San Diego, La Jolla, Point Loma, East County, and North County communities including Carlsbad, Oceanside, and Escondido — with corridor context for shared I-5 and I-15 delivery lanes. Interstate shipments into San Diego often involve coastal high-rise elevator reservations, HOA-governed master-planned communities, summer peak-season demand on western corridor routes, and the coastal-versus-inland climate split that affects garage contents and patio inventory. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const sanDiegoCaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into San Diego County. Texas and Arizona origins benefit from well-traveled I-10 and I-8 western corridors; Midwest and East Coast shipments involve longer transit windows. Coastal high-rise elevator fees, North County HOA move-in certificates, and shuttle trucks in new Carlsbad or Oceanside subdivisions can add $250–$1,500 at destination. Ranges reflect Texas, Arizona, Washington, and intrastate California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into San Diego County. Texas and Arizona origins benefit from well-traveled I-10 and I-8 western corridors; Midwest and East Coast shipments involve longer transit windows. Coastal high-rise elevator fees, North County HOA move-in certificates, and shuttle trucks in new Carlsbad or Oceanside subdivisions can add $250–$1,500 at destination. Ranges reflect Texas, Arizona, Washington, and intrastate California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to San Diego County as military PCS windows, corporate transferees, and summer family moves converge on I-5 and I-15 corridors. Book 8–12 weeks ahead for coastal closings. San Diego\'s year-round mild climate keeps shoulder-season demand elevated compared to many seasonal Sunbelt metros — carriers still fill quickly around school-year transitions.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Texas, Arizona, Washington, and Illinois consistently rank among the largest origin states for San Diego relocations, driven by defense and biotech hiring, military transfers, remote-work inflows from higher-cost coastal metros, and households choosing San Diego over Los Angeles for beach access and North County suburban value.',
+      title: 'Prominent Inbound States',
+      body: 'Texas, Arizona, Washington, and Illinois are consistently among the largest origin states for San Diego relocations, driven by defense and biotech hiring, military transfers, remote-work inflows from higher-cost coastal metros, and households choosing San Diego over Los Angeles for beach access and North County suburban value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -155,7 +155,7 @@ export const sanDiegoCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const sanDiegoCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our corporate transfer from Austin to Sorrento Valley required a tight closing window. Comparing four FMCSA-verified carriers on identical inventory saved us $2,100 — and the Carlsbad HOA move-in certificate fee was quoted upfront instead of surprising us on delivery day.',
+        'Our corporate transfer from Austin to Sorrento Valley required a tight closing window. Comparing four FMCSA-licensed carriers on identical inventory saved us $2,100 — and the Carlsbad HOA move-in certificate fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Michelle & James R.',
       detail: 'Corporate relocation from Texas to Carlsbad · June 2026',
     },
@@ -201,7 +201,7 @@ export const sanDiegoCaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, surfboards, and outdoor gear common in coastal San Diego households. Adjust expectations upward for downtown elevator reservations, North County shuttle trucks, and long carries at La Jolla or Point Loma properties with limited driveway access.',
     },
     {
-      question: 'What is the best time of year to move to San Diego?',
+      question: 'When should I plan a move to San Diego?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows, though winter rain can occasionally slow coastal loading. May through September is peak season with 15–25% higher pricing and tighter crew availability as military PCS moves, corporate transferees, and families converge on San Diego County. San Diego\'s mild coastal climate means year-round inbound interest — if you must move in summer, book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },
@@ -213,7 +213,7 @@ export const sanDiegoCaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to San Diego?',
       answer:
-        'From Texas, Arizona, Washington, and intrastate California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Washington, and intrastate California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to California?',

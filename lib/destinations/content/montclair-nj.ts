@@ -7,12 +7,12 @@ export const montclairNjContent: CityHubContent = {
     title:
       'Moving to Montclair, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Montclair in Essex County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural and arts hub, restaurant scene, NJ Transit Midtown Direct train. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Montclair in Essex County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural and arts hub, restaurant scene, NJ Transit Midtown Direct train. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to montclair nj',
       'montclair nj movers',
       'cost to move to montclair new jersey',
-      'best moving companies montclair nj',
+      'moving companies montclair nj',
       'relocating to essex county nj',
       'montclair interstate moving cost 2026',
       'midtown direct montclair relocation',
@@ -26,7 +26,7 @@ export const montclairNjContent: CityHubContent = {
       '2026 interstate moving costs to Montclair NJ by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Montclair stands as Essex County\'s cultural capital — an arts-and-dining suburb where the Montclair Art Museum, Wellmont Theater concerts, Watchung Avenue and Bloomfield Avenue restaurant rows, and NJ Transit Midtown Direct train service to Penn Station draw households from New York, Pennsylvania, Florida, and California in 2026. Buyers trading Manhattan or Brooklyn premiums discover Montclair as a lifestyle play: Victorian and Tudor homes on tree-lined blocks, a restaurant scene rivaling urban neighborhoods, top-rated Montclair Public Schools, and a commute window to Midtown that makes Essex County housing math work for creative professionals and corporate families alike. Our independent directory lets you compare FMCSA-licensed interstate movers serving Essex County (ZIP 07042 and surrounding Montclair neighborhoods). Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Montclair stands as Essex County\'s cultural capital — an arts-and-dining suburb where the Montclair Art Museum, Wellmont Theater concerts, Watchung Avenue and Bloomfield Avenue restaurant rows, and NJ Transit Midtown Direct train service to Penn Station draw households from New York, Pennsylvania, Florida, and California in 2026. Buyers trading Manhattan or Brooklyn premiums discover Montclair as a lifestyle play: Victorian and Tudor homes on tree-lined blocks, a restaurant scene rivaling urban neighborhoods, well-regarded Montclair Public Schools, and a commute window to Midtown that makes Essex County housing math work for creative professionals and corporate families alike. Our independent directory lets you compare FMCSA-licensed interstate movers serving Essex County (ZIP 07042 and surrounding Montclair neighborhoods). Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Montclair continues to attract creative professionals, media and publishing workers, finance commuters, young families, and arts-minded households relocating from New York, Pennsylvania, Florida, and California into one of northern New Jersey\'s most culturally distinctive suburbs. Whether you are moving into a Tudor home on Upper Montclair\'s tree-lined streets, accepting a Midtown Direct commuter role with a South End Victorian, relocating from California into a Watchung Avenue corridor property, or downsizing from a Florida metro into a walkable Bloomfield Avenue apartment, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Montclair moves involve Essex County logistics that generic suburban New Jersey guides overlook: historic Victorian and Tudor streets requiring shuttle trucks, walkable downtown blocks with limited trailer staging, Upper Montclair hillside properties with long driveway carries, NJ Transit station-adjacent parking limits, and summer school-district closing season that compresses carrier availability — all legitimate cost drivers that should appear in writing before booking.',
@@ -81,15 +81,15 @@ export const montclairNjContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Montclair\'s premium arts-and-commuter market keeps Essex County inbound volume elevated year-round — book 6–10 weeks ahead during summer school-district closing season (May–August) and corporate relocation windows. Historic Victorian shuttle trucks, Upper Montclair hillside long carries, and Watchung Avenue staging accessorials can add $300–$1,600 at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 07042 deliveries.',
+    'Montclair\'s premium arts-and-commuter market keeps Essex County inbound volume elevated year-round — book 6–10 weeks ahead during summer school-district closing season (May–August) and corporate relocation windows. Historic Victorian shuttle trucks, Upper Montclair hillside long carries, and Watchung Avenue staging accessorials can add $300–$1,600 at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 07042 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with school-district relocations, arts-and-culture venue season turnover, and family moves before the academic year. Wellmont Theater event weekends and summer downtown festivals can affect Watchung Avenue delivery scheduling. Fall typically offers the most flexible carrier windows into Essex County\'s cultural suburbs.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, Pennsylvania, Florida, and California consistently rank among the largest origin states for Montclair relocations, driven by Midtown Direct Penn Station commuter access, Montclair Art Museum and Wellmont Theater cultural amenities, nationally recognized restaurant corridors, top-rated public schools, and creative-economy professionals seeking suburban arts living.',
+      title: 'Prominent Inbound States',
+      body: 'New York, Pennsylvania, Florida, and California are consistently among the largest origin states for Montclair relocations, driven by Midtown Direct Penn Station commuter access, Montclair Art Museum and Wellmont Theater cultural amenities, nationally recognized restaurant corridors, well-regarded public schools, and creative-economy professionals seeking suburban arts living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const montclairNjContent: CityHubContent = {
       paragraphs: [
         'Essex County is the primary jurisdiction for Montclair (ZIP 07042), Newark, South Orange, Maplewood, and the greater Midtown Direct commuter corridor. Our Essex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian street shuttle protocols, Upper Montclair hillside staging, and school-season closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Essex County suburban corridor. Pair a reputable interstate linehaul carrier with an Essex County local crew for final-mile shuttle service when your Victorian street, hillside property, or mixed-use building requires it. Households still weighing Essex County corridors should cross-link to our Morristown guide for Morris County corporate-suburb comparison, our Jersey City guide for Hudson County PATH alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07042.',
-        'Montclair\'s Montclair Art Museum campus, Wellmont Theater programming, and Essex County\'s position as a creative-economy and Midtown Direct commuter hub shape neighborhood demand across the town. Creative and media professionals often target South End and Watchung Plaza walkable districts. Midtown Direct commuters frequently choose Upper Montclair and station-adjacent blocks. School-focused families cluster in established Victorian neighborhoods across the South End and Mountainside. Wherever you land in Essex County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Montclair\'s Montclair Art Museum campus, Wellmont Theater programming, and Essex County\'s position as a creative-economy and Midtown Direct commuter hub shape neighborhood demand across the town. Creative and media professionals often target South End and Watchung Plaza walkable districts. Midtown Direct commuters frequently choose Upper Montclair and station-adjacent blocks. School-focused families cluster in established Victorian neighborhoods across the South End and Mountainside. Wherever you land in Essex County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const montclairNjContent: CityHubContent = {
     },
     {
       title: 'Moving to Morristown guide',
-      description: 'Morris County historic downtown and top-ranked desirable suburb alternative.',
+      description: 'Morris County historic downtown and broadly recognized desirable suburb alternative.',
       href: '/moving-to/new-jersey/morristown-nj',
     },
     {
@@ -162,7 +162,7 @@ export const montclairNjContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const montclairNjContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, basement storage, patio furniture, and home-office equipment. Adjust expectations upward for South End Victorian shuttle trucks, Upper Montclair hillside long carries, and Watchung Avenue staging accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Montclair?',
+      question: 'When should I plan a move to Montclair?',
       answer:
-        'Fall (September–November) and late spring (April–May) typically offer the best carrier availability into Montclair and Essex County. Summer aligns with school-district closing clusters and family moves before the academic year (May–August) — book 6–10 weeks ahead during peak windows. Wellmont Theater event weekends can affect Watchung Avenue delivery scheduling in peak arts season.',
+        'Fall (September–November) and late spring (April–May) typically offer greater carrier availability into Montclair and Essex County. Summer aligns with school-district closing clusters and family moves before the academic year (May–August) — book 6–10 weeks ahead during peak windows. Wellmont Theater event weekends can affect Watchung Avenue delivery scheduling in peak arts season.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -215,7 +215,7 @@ export const montclairNjContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Montclair?',
       answer:
-        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Victorian or hillside accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Victorian or hillside accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Montclair compare to Morristown for moving costs?',

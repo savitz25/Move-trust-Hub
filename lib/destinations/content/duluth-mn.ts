@@ -7,12 +7,12 @@ export const duluthMnContent: CityHubContent = {
     title:
       'Moving to Duluth, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Duluth in St. Louis County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Superior rugged outdoor sanctuary, Aerial Lift Bridge, Canal Park, Lincoln Park craft district. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Duluth in St. Louis County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Lake Superior rugged outdoor sanctuary, Aerial Lift Bridge, Canal Park, Lincoln Park craft district. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to duluth mn',
       'duluth minnesota movers',
       'cost to move to duluth mn',
-      'best moving companies duluth mn',
+      'moving companies duluth mn',
       'relocating to st louis county mn',
       'duluth mn interstate moving cost 2026',
       'lake superior duluth relocation',
@@ -88,8 +88,8 @@ export const duluthMnContent: CityHubContent = {
       body: 'May through September aligns with North Shore tourism season, outdoor-recreation relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-35 and US-53 routes. Book 6–10 weeks ahead for Congdon Park closings and summer peak windows when lake-country inbound volume compresses carrier availability on steep Duluth hillside streets.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida consistently rank among the largest origin states for Duluth relocations, driven by Lake Superior outdoor lifestyle, craft-district neighborhood energy, hillside housing value, and households trading Twin Cities density and coastal premiums for genuine north-country living.',
+      title: 'Prominent Inbound States',
+      body: 'Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida are consistently among the largest origin states for Duluth relocations, driven by Lake Superior outdoor lifestyle, craft-district neighborhood energy, hillside housing value, and households trading Twin Cities density and coastal premiums for genuine north-country living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const duluthMnContent: CityHubContent = {
       paragraphs: [
         'St. Louis County is the primary jurisdiction for Duluth city (ZIP 55802) and surrounding north-country communities along the North Shore. Our St. Louis County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, Canal Park waterfront accessorial protocols, Congdon Park estate driveway coordination, and I-35 northbound staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into the Duluth Lake Superior corridor. Pair a reputable interstate linehaul carrier with a St. Louis County local crew for final-mile shuttle service when your hillside Victorian or Canal Park walk-up requires it. Households still weighing Minnesota corridors should cross-link to our Plymouth, Eden Prairie, Woodbury, Maple Grove, Edina, Eagan, Stillwater, Wayzata, and Rochester guides, plus our Minnesota statewide hub at /moving-to/minnesota, before you commit to ZIP 55802.',
-        'Lake Superior outdoor lifestyle, craft-district neighborhood energy, and Wisconsin-Illinois lake-country spillover shape preferences across Duluth. Outdoor enthusiasts often target Canal Park and Lakewalk-adjacent inventory for harbor walkability. Creative professionals frequently choose Lincoln Park for brewery corridor character and affordable bungalow stock. Families prioritizing hillside prestige gravitate toward Congdon Park estates with Superior views. West Duluth and Lakeside buyers value working-waterfront history with genuine neighborhood loyalty. Wherever you land in Duluth, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes on steep north-country streets.',
+        'Lake Superior outdoor lifestyle, craft-district neighborhood energy, and Wisconsin-Illinois lake-country spillover shape preferences across Duluth. Outdoor enthusiasts often target Canal Park and Lakewalk-adjacent inventory for harbor walkability. Creative professionals frequently choose Lincoln Park for brewery corridor character and affordable bungalow stock. Families prioritizing hillside prestige gravitate toward Congdon Park estates with Superior views. West Duluth and Lakeside buyers value working-waterfront history with genuine neighborhood loyalty. Wherever you land in Duluth, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes on steep north-country streets.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const duluthMnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const duluthMnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, outdoor recreation gear, kayak equipment, and patio furniture. Adjust expectations upward for hillside long carries, Canal Park shuttle constraints, Congdon Park estate driveway restrictions, and Lake Superior winter-weather accessorials.',
     },
     {
-      question: 'What is the best time of year to move to Duluth?',
+      question: 'When should I plan a move to Duluth?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into St. Louis County on I-35 and US-53 routes. Summer aligns with North Shore tourism season and family relocations before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but plan for Lake Superior snow-weather scheduling flexibility and tire-chain requirements on steep hillside streets.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into St. Louis County on I-35 and US-53 routes. Summer aligns with North Shore tourism season and family relocations before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but plan for Lake Superior snow-weather scheduling flexibility and tire-chain requirements on steep hillside streets.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -240,7 +240,7 @@ export const duluthMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Duluth?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or Canal Park accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or Canal Park accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Duluth compare to Twin Cities suburbs for moving costs?',

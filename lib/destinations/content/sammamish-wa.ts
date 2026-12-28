@@ -7,12 +7,12 @@ export const sammamishWaContent: CityHubContent = {
     title:
       'Moving to Sammamish, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sammamish in King County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Safe family King County living, Lake Sammamish, plateau neighborhoods, top schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sammamish in King County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Safe family King County living, Lake Sammamish, plateau neighborhoods, schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sammamish wa',
       'sammamish washington movers',
       'cost to move to sammamish washington',
-      'best moving companies sammamish wa',
+      'moving companies sammamish wa',
       'relocating to king county sammamish',
       'sammamish wa interstate moving cost 2026',
       'lake sammamish plateau relocation',
@@ -81,15 +81,15 @@ export const sammamishWaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into King County as school-year closing clusters, Klahanie builder move-in windows, and California-Oregon spillover family relocations compress I-90 and Eastside corridor schedules. Sammamish commands Puget Sound metro elite tier pricing — linehaul and destination accessorials often exceed Spokane Valley and Tri-Cities destinations from the same origin. Sahalee cul-de-sac shuttle truck staging, plateau steep-driveway long carries, and master-planned HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 98074 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into King County as school-year closing clusters, Klahanie builder move-in windows, and California-Oregon spillover family relocations compress I-90 and Eastside corridor schedules. Sammamish commands Puget Sound metro elite tier pricing — linehaul and destination accessorials often exceed Spokane Valley and Tri-Cities destinations from the same origin. Sahalee cul-de-sac shuttle truck staging, plateau steep-driveway long carries, and master-planned HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 98074 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with King County school-district closing clusters, Klahanie builder move-in windows, and California-Oregon spillover family relocations. August school-year peaks compress carrier availability on Sammamish and East Lake Sammamish corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Sahalee closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Oregon, Idaho, Texas, New York, and Florida consistently rank among the largest origin states for Sammamish relocations, driven by safe family suburb school outcomes, Eastside tech employment proximity, Lake Sammamish recreation culture, and households trading Bay Area, Portland, and coastal premiums for King County\'s elite plateau inventory.',
+      title: 'Prominent Inbound States',
+      body: 'California, Oregon, Idaho, Texas, New York, and Florida are consistently among the largest origin states for Sammamish relocations, driven by safe family suburb school outcomes, Eastside tech employment proximity, Lake Sammamish recreation culture, and households trading Bay Area, Portland, and coastal premiums for King County\'s elite plateau inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const sammamishWaContent: CityHubContent = {
       paragraphs: [
         'King County is the primary jurisdiction for Sammamish (ZIP 98074), Bellevue, Redmond, Kirkland, Issaquah, and surrounding Eastside suburban communities. Our King County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Sahalee cul-de-sac shuttle deliveries, Lake Sammamish plateau driveway protocols, and Klahanie builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled West Coast lanes from California, Oregon, Idaho, and Texas into the Sammamish King County corridor. Pair a reputable interstate linehaul carrier with a King County local crew for final-mile shuttle service when your Sahalee cul-de-sac, Lake Sammamish view home, or Klahanie HOA-gated home requires it. Households still weighing Washington destinations should cross-link to our Seattle guide for urban Puget Sound comparison, our Bellevue guide for Eastside corporate campus inventory, our Redmond guide for Microsoft corridor proximity, our Kirkland guide for lakefront premium neighborhoods, our Issaquah guide for I-90 gateway alternatives, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98074.',
-        'Eastside tech employment density, Lake Washington School District demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Sammamish. Corporate professionals often target Sahalee and Klahanie for school-outcome prestige and deliberate Bellevue-Redmond commute alignment. Families prioritizing Lake Sammamish recreation gravitate toward shoreline corridors while preserving plateau school catchments. California, Texas, Oregon, New York, and Florida remote workers frequently choose Pine Lake and Klahanie corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Puget Sound elite premiums versus Inland Northwest alternatives. Wherever you land in Sammamish, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Eastside tech employment density, Lake Washington School District demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Sammamish. Corporate professionals often target Sahalee and Klahanie for school-outcome prestige and deliberate Bellevue-Redmond commute alignment. Families prioritizing Lake Sammamish recreation gravitate toward shoreline corridors while preserving plateau school catchments. California, Texas, Oregon, New York, and Florida remote workers frequently choose Pine Lake and Klahanie corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Puget Sound elite premiums versus Inland Northwest alternatives. Wherever you land in Sammamish, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const sammamishWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const sammamishWaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Sahalee cul-de-sac shuttle truck staging, Lake Sammamish plateau steep-driveway long carries, and master-planned HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Sammamish?',
+      question: 'When should I plan a move to Sammamish?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into King County on I-90 routes. Summer aligns with school-year closing clusters and Klahanie builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into King County on I-90 routes. Summer aligns with school-year closing clusters and Klahanie builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const sammamishWaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Sammamish?',
       answer:
-        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Sahalee or Klahanie accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Sahalee or Klahanie accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Sammamish compare to Seattle for moving costs?',

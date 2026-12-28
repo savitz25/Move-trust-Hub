@@ -7,12 +7,12 @@ export const doverDeContent: CityHubContent = {
     title:
       'Moving to Dover, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Dover, Delaware\'s capital? Compare FMCSA-verified movers, estimate Kent County interstate costs with our free calculator, and research carriers in our independent directory. Capitol Green, Dover AFB, historic downtown. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Dover, Delaware\'s capital? Compare FMCSA-licensed movers, estimate Kent County interstate costs with our free calculator, and research carriers in our independent directory. Capitol Green, Dover AFB, historic downtown. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to dover de',
       'dover delaware movers',
       'cost to move to dover de',
-      'best moving companies dover delaware',
+      'moving companies dover delaware',
       'relocating to kent county de',
       'dover air force base relocation movers',
       'dover de interstate moving cost 2026',
@@ -81,15 +81,15 @@ export const doverDeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Kent County as Dover AFB PCS clusters, Route 1 summer beach traffic, and school-year closing windows compress carrier schedules. Pennsylvania and Maryland origins benefit from short Mid-Atlantic distances — many Dover inbound moves are regional rather than cross-country. Base housing gate coordination, Capitol Green loading restrictions, and North Dover shuttle staging can add $400–$2,500 at destination. Ranges reflect Pennsylvania, Maryland, New Jersey, Virginia, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19901 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Kent County as Dover AFB PCS clusters, Route 1 summer beach traffic, and school-year closing windows compress carrier schedules. Pennsylvania and Maryland origins benefit from short Mid-Atlantic distances — many Dover inbound moves are regional rather than cross-country. Base housing gate coordination, Capitol Green loading restrictions, and North Dover shuttle staging can add $400–$2,500 at destination. Ranges reflect Pennsylvania, Maryland, New Jersey, Virginia, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19901 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Dover Air Force Base PCS cycles, legislative-session adjournment relocations, and family moves before the academic year. Spring and fall offer more flexible carrier windows on Route 1 and US-13 corridors. Book 6–10 weeks ahead for base housing move-in dates and August school-district closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Pennsylvania, Maryland, New Jersey, Virginia, and Florida consistently rank among the largest origin states for Dover relocations, driven by military PCS volume, state government hiring, tax-advantaged Mid-Atlantic positioning, and households trading Philadelphia and Baltimore premiums for Kent County capital-city inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Pennsylvania, Maryland, New Jersey, Virginia, and Florida are consistently among the largest origin states for Dover relocations, driven by military PCS volume, state government hiring, tax-advantaged Mid-Atlantic positioning, and households trading Philadelphia and Baltimore premiums for Kent County capital-city inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const doverDeContent: CityHubContent = {
       paragraphs: [
         'Kent County is the primary jurisdiction for Dover (ZIP 19901), Milford, and Smyrna. Our Kent County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Dover AFB gate protocols, Capitol Green parking coordination, and North Dover shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Pennsylvania, Maryland, New Jersey, and Florida into Kent County. Pair a reputable interstate linehaul carrier with a Kent County local crew for final-mile shuttle service when your North Dover cul-de-sac, downtown historic row, or base housing unit requires it. Households still weighing Delaware destinations should cross-link to our Milford guide for Mispillion River arts-corridor comparison, our Smyrna guide for Route 1 commuter value, our Lewes guide for Cape Henlopen shoreline lifestyle, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19901.',
-        'Government employment stability, military rotation volume, and Pennsylvania spillover buying shape neighborhood preferences across Dover. State agency professionals often target Capitol Green and downtown for walkable capital-city living. PCS families frequently choose base housing corridor inventory or North Dover subdivisions for school access. Buyers prioritizing suburban space gravitate toward North Dover and western Kent County stock. Wherever you land in Dover, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Government employment stability, military rotation volume, and Pennsylvania spillover buying shape neighborhood preferences across Dover. State agency professionals often target Capitol Green and downtown for walkable capital-city living. PCS families frequently choose base housing corridor inventory or North Dover subdivisions for school access. Buyers prioritizing suburban space gravitate toward North Dover and western Kent County stock. Wherever you land in Dover, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const doverDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const doverDeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and military household goods. Adjust expectations upward for Dover AFB gate coordination, Capitol Green parking permits, and North Dover shuttle truck staging.',
     },
     {
-      question: 'What is the best time of year to move to Dover?',
+      question: 'When should I plan a move to Dover?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Kent County on Route 1 and US-13 routes. Summer aligns with PCS season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end legislative session transitions from Pennsylvania origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Kent County on Route 1 and US-13 routes. Summer aligns with PCS season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end legislative session transitions from Pennsylvania origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const doverDeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Dover?',
       answer:
-        'From Pennsylvania, Maryland, New Jersey, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, base housing or North Dover accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Pennsylvania, Maryland, New Jersey, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, base housing or North Dover accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Dover compare to Milford for moving costs?',

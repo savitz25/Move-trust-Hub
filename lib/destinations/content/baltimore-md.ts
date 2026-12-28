@@ -7,12 +7,12 @@ export const baltimoreMdContent: CityHubContent = {
     title:
       'Moving to Baltimore, MD (2026) — Fells Point & Federal Hill Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Baltimore in Baltimore City? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban value play, Fells Point cobblestones, Federal Hill harbor views, Canton rowhouses, Locust Point. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Baltimore in Baltimore City? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban value play, Fells Point cobblestones, Federal Hill harbor views, Canton rowhouses, Locust Point. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to baltimore md',
       'baltimore md movers',
       'cost to move to baltimore maryland',
-      'best moving companies baltimore md',
+      'moving companies baltimore md',
       'relocating to baltimore city md',
       'baltimore md interstate moving cost 2026',
       'fells point baltimore relocation',
@@ -81,15 +81,15 @@ export const baltimoreMdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Baltimore City as Johns Hopkins academic calendar move-in windows, harbor-event season, and neighborhood lease-turnover clusters compress I-95 and I-83 schedules. Virginia and Pennsylvania origins benefit from Mid-Atlantic corridor distances — many Baltimore inbound moves are regional rather than cross-country. Fells Point cobblestone shuttle fees, Federal Hill narrow-street long carries, Canton rowhouse stairwell protocols, and Locust Point elevator COI filings can add $400–$2,800 at destination. Ranges reflect Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 21231 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Baltimore City as Johns Hopkins academic calendar move-in windows, harbor-event season, and neighborhood lease-turnover clusters compress I-95 and I-83 schedules. Virginia and Pennsylvania origins benefit from Mid-Atlantic corridor distances — many Baltimore inbound moves are regional rather than cross-country. Fells Point cobblestone shuttle fees, Federal Hill narrow-street long carries, Canton rowhouse stairwell protocols, and Locust Point elevator COI filings can add $400–$2,800 at destination. Ranges reflect Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 21231 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Johns Hopkins academic calendar move-in dates, Baltimore harbor-event season, and neighborhood lease-turnover windows. Spring and fall offer more flexible carrier windows on I-95 and I-83 corridors. Book 6–10 weeks ahead for Canton closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Virginia, Pennsylvania, New York, California, Texas, Florida, and Washington D.C. spillover consistently rank among the largest origin corridors for Baltimore relocations, driven by Fells Point waterfront culture, Federal Hill harbor views, Johns Hopkins employment, and households trading Bethesda and Arlington premiums for Baltimore City urban value inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Virginia, Pennsylvania, New York, California, Texas, Florida, and Washington D.C. spillover are consistently among the largest origin corridors for Baltimore relocations, driven by Fells Point waterfront culture, Federal Hill harbor views, Johns Hopkins employment, and households trading Bethesda and Arlington premiums for Baltimore City urban value inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const baltimoreMdContent: CityHubContent = {
       paragraphs: [
         'Baltimore City is the primary jurisdiction for Baltimore (ZIP 21231), Fells Point, Federal Hill, Canton, Locust Point, and surrounding harbor neighborhoods. Our Baltimore City directory lists local and regional movers with FMCSA licensing, Google ratings, and city cost guides — including teams experienced with Fells Point cobblestone shuttle staging, Federal Hill narrow-street long carries, and Locust Point elevator COI protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic lanes from Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover into Baltimore City. Pair a reputable interstate linehaul carrier with a Baltimore City local crew for final-mile shuttle service when your Fells Point rowhouse, Federal Hill colonial, Canton family home, or Locust Point loft conversion requires it. Households still weighing Maryland destinations should cross-link to our Annapolis guide for Naval Academy waterfront culture, our Frederick guide for Catoctin mountain-town culture, our Easton guide for Eastern Shore arts pace, our Severna Park guide for Severn River peninsula prestige, our Bethesda guide for NIH corridor employment, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 21231.',
-        'Johns Hopkins employment, harbor-city lifestyle demand, and D.C. spillover volume shape neighborhood preferences across Baltimore. Healthcare and academic professionals often target Federal Hill and Locust Point for harbor views and employment proximity. Young professionals gravitate toward Fells Point for cobblestone walkability and waterfront culture. Families prioritizing rowhouse space gravitate toward Canton while preserving Baltimore City neighborhood identity. New York and California spillover households gravitate toward Federal Hill colonials for space at lower per-square-foot costs than coastal metros. Wherever you land in Baltimore, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Johns Hopkins employment, harbor-city lifestyle demand, and D.C. spillover volume shape neighborhood preferences across Baltimore. Healthcare and academic professionals often target Federal Hill and Locust Point for harbor views and employment proximity. Young professionals gravitate toward Fells Point for cobblestone walkability and waterfront culture. Families prioritizing rowhouse space gravitate toward Canton while preserving Baltimore City neighborhood identity. New York and California spillover households gravitate toward Federal Hill colonials for space at lower per-square-foot costs than coastal metros. Wherever you land in Baltimore, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const baltimoreMdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const baltimoreMdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and rowhouse stairwell contents. Adjust expectations upward for Fells Point cobblestone shuttle staging, Federal Hill narrow-street long carries, and Locust Point elevator COI filings.',
     },
     {
-      question: 'What is the best time of year to move to Baltimore?',
+      question: 'When should I plan a move to Baltimore?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Baltimore City on I-95 and I-83 routes. Summer aligns with Johns Hopkins academic calendar move-in windows and harbor-event season (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end Hopkins transfers from Virginia and D.C. spillover origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Baltimore City on I-95 and I-83 routes. Summer aligns with Johns Hopkins academic calendar move-in windows and harbor-event season (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end Hopkins transfers from Virginia and D.C. spillover origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const baltimoreMdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Baltimore?',
       answer:
-        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Fells Point or Federal Hill accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Pennsylvania, New York, California, Texas, Florida, and D.C. spillover origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Fells Point or Federal Hill accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Baltimore compare to Bethesda for moving costs?',

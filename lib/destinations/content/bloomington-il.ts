@@ -7,12 +7,12 @@ export const bloomingtonIlContent: CityHubContent = {
     title:
       'Moving to Bloomington, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bloomington in McLean County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Resilient central Illinois hub, State Farm headquarters, Illinois State University, I-55 corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bloomington in McLean County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Resilient central Illinois hub, State Farm headquarters, Illinois State University, I-55 corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bloomington il',
       'bloomington il movers',
       'cost to move to bloomington illinois',
-      'best moving companies bloomington il',
+      'moving companies bloomington il',
       'relocating to mclean county il',
       'bloomington il interstate moving cost 2026',
       'state farm bloomington relocation movers',
@@ -81,15 +81,15 @@ export const bloomingtonIlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into McLean County as Indiana and Wisconsin cross-border closing clusters, State Farm corporate relocations, ISU faculty hiring windows, and summer family moves compress I-55 schedules. Indiana origins benefit from moderate central-corridor distances; Michigan, California, and Florida relocations involve longer transit windows. Bloomington east-side cul-de-sac long carries, university-area elevator reservations, and twin-city bridge routing accessorials can add $350–$2,600 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 61701 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into McLean County as Indiana and Wisconsin cross-border closing clusters, State Farm corporate relocations, ISU faculty hiring windows, and summer family moves compress I-55 schedules. Indiana origins benefit from moderate central-corridor distances; Michigan, California, and Florida relocations involve longer transit windows. Bloomington east-side cul-de-sac long carries, university-area elevator reservations, and twin-city bridge routing accessorials can add $350–$2,600 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 61701 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with McLean County closing clusters, State Farm corporate relocations, ISU move-in windows, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-55 central-corridor routes. Book 6–10 weeks ahead for east-side and Uptown Normal closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Wisconsin, Indiana, Michigan, California, and Florida consistently rank among the largest origin states for Bloomington relocations, driven by State Farm headquarters employment stability, Illinois State University academic pipelines, central-Illinois housing affordability vs Chicagoland, I-55 corridor connectivity, and households trading suburban premiums for resilient Midwest hub living.',
+      title: 'Prominent Inbound States',
+      body: 'Wisconsin, Indiana, Michigan, California, and Florida are consistently among the largest origin states for Bloomington relocations, driven by State Farm headquarters employment stability, Illinois State University academic pipelines, central-Illinois housing affordability vs Chicagoland, I-55 corridor connectivity, and households trading suburban premiums for resilient Midwest hub living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const bloomingtonIlContent: CityHubContent = {
       paragraphs: [
         'McLean County is the primary jurisdiction for Bloomington city (ZIP 61701), Normal, and surrounding I-55 corridor communities. Our McLean County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Bloomington east-side suburban deliveries, Normal Uptown walk-up protocols, and university-area elevator coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Bloomington-Normal central-corridor market. Pair a reputable interstate linehaul carrier with a McLean County local crew for final-mile shuttle service when your walk-up, cul-de-sac, or university building requires it. Households still weighing Illinois corridors should cross-link to our Elgin guide for affordable Fox River suburb comparison, our Schaumburg guide for corporate-retail Chicagoland living, our Des Plaines guide for O\'Hare-proximate transit access, our Skokie guide for CTA-connected north-shore character, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 61701.',
-        'State Farm employment, ISU academic hiring, and central-Illinois affordability shape neighborhood preferences across Bloomington. Insurance-sector households often target east-side and west-side inventory near corporate campuses. University faculty gravitate toward Normal Uptown and ISU-adjacent corridors. Families frequently choose established suburban blocks near top-rated school zones. Wherever you land in Bloomington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'State Farm employment, ISU academic hiring, and central-Illinois affordability shape neighborhood preferences across Bloomington. Insurance-sector households often target east-side and west-side inventory near corporate campuses. University faculty gravitate toward Normal Uptown and ISU-adjacent corridors. Families frequently choose established suburban blocks near well-regarded school zones. Wherever you land in Bloomington, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const bloomingtonIlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -222,9 +222,9 @@ export const bloomingtonIlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for east-side cul-de-sac long carries, university-area elevator reservations, and twin-city bridge routing constraints.',
     },
     {
-      question: 'What is the best time of year to move to Bloomington?',
+      question: 'When should I plan a move to Bloomington?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into McLean County on I-55 routes. Summer aligns with Indiana and Wisconsin cross-border closing clusters, State Farm hiring relocations, and ISU move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Midwest origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into McLean County on I-55 routes. Summer aligns with Indiana and Wisconsin cross-border closing clusters, State Farm hiring relocations, and ISU move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Midwest origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -234,7 +234,7 @@ export const bloomingtonIlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bloomington?',
       answer:
-        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,500 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,500 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bloomington compare to Chicagoland suburbs for moving costs?',

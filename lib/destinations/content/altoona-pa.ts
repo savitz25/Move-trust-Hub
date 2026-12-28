@@ -7,12 +7,12 @@ export const altoonaPaContent: CityHubContent = {
     title:
       'Moving to Altoona, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Altoona in Blair County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Mountain setting, extremely budget-friendly, Allegheny Mountains access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Altoona in Blair County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Mountain setting, extremely budget-friendly, Allegheny Mountains access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to altoona pa',
       'altoona pa movers',
       'cost to move to altoona pennsylvania',
-      'best moving companies altoona pa',
+      'moving companies altoona pa',
       'relocating to blair county pa',
       'altoona pa interstate moving cost 2026',
       'blair county pa movers',
@@ -82,15 +82,15 @@ export const altoonaPaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Blair County as New York and New Jersey spillover closings, Penn State Altoona academic turnover, and family relocations before the school year compress I-99 schedules. Pittsburgh and Maryland origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Altoona\'s hillside neighborhoods, mountain-grade final-mile logistics, and rural Blair County shuttle requirements can add staging and long-carry fees at destination. Ranges reflect New York, New Jersey, Maryland, Virginia, Pennsylvania, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 16601 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Blair County as New York and New Jersey spillover closings, Penn State Altoona academic turnover, and family relocations before the school year compress I-99 schedules. Pittsburgh and Maryland origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Altoona\'s hillside neighborhoods, mountain-grade final-mile logistics, and rural Blair County shuttle requirements can add staging and long-carry fees at destination. Ranges reflect New York, New Jersey, Maryland, Virginia, Pennsylvania, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 16601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations, New York and New Jersey spillover home closings, and late-summer Penn State Altoona academic turnover. Spring and fall offer more flexible carrier windows on I-99 and US-22 mountain routes. Book 6–10 weeks ahead for Logan Township builder closings during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'New York, New Jersey, Maryland, and Virginia consistently rank among the largest origin states for Altoona relocations, driven by extremely budget-friendly Blair County housing, Allegheny Mountains outdoor access, UPMC healthcare employment, and buyers priced out of Northeast coastal and mountain metros.',
+      title: 'Prominent Inbound States',
+      body: 'New York, New Jersey, Maryland, and Virginia are consistently among the largest origin states for Altoona relocations, driven by extremely budget-friendly Blair County housing, Allegheny Mountains outdoor access, UPMC healthcare employment, and buyers priced out of Northeast coastal and mountain metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -121,7 +121,7 @@ export const altoonaPaContent: CityHubContent = {
       paragraphs: [
         'Blair County is the primary jurisdiction for Altoona city (ZIP 16601), Hollidaysburg, Duncansville, Tyrone, and the greater I-99 Allegheny Mountains corridor. Our Blair County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside deliveries, mountain-grade shuttle staging, and rural township protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the Blair County corridor. Pair a reputable interstate linehaul carrier with a Blair County local crew for final-mile shuttle service when your hillside property, historic borough street, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Pittsburgh guide for Western PA comparison, our Williamsport guide for north-central affordability, our Erie guide for Great Lakes waterfront, our Lancaster guide, our Chambersburg guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 16601.',
-        'UPMC Altoona, Penn State Altoona, and the county\'s position as an Allegheny Mountains logistics and healthcare hub shape neighborhood demand across Blair County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Logan Township and Duncansville subdivisions for space and value. Outdoor-recreation households cluster in Hollidaysburg and Tyrone. Rural foothill buyers prioritize acreage and mountain access. Wherever you land in Blair County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'UPMC Altoona, Penn State Altoona, and the county\'s position as an Allegheny Mountains logistics and healthcare hub shape neighborhood demand across Blair County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Logan Township and Duncansville subdivisions for space and value. Outdoor-recreation households cluster in Hollidaysburg and Tyrone. Rural foothill buyers prioritize acreage and mountain access. Wherever you land in Blair County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -188,7 +188,7 @@ export const altoonaPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -229,9 +229,9 @@ export const altoonaPaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for hillside long carries, Hollidaysburg shuttle trucks, and rural Blair County gravel-driveway staging.',
     },
     {
-      question: 'What is the best time of year to move to Altoona?',
+      question: 'When should I plan a move to Altoona?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Blair County on I-99 and US-22 routes. Summer aligns with New York and New Jersey spillover closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter mountain weather on I-99 can affect scheduling November–March — confirm contingency clauses with your carrier.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Blair County on I-99 and US-22 routes. Summer aligns with New York and New Jersey spillover closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter mountain weather on I-99 can affect scheduling November–March — confirm contingency clauses with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -241,7 +241,7 @@ export const altoonaPaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Altoona?',
       answer:
-        'From New York, New Jersey, Maryland, Virginia, Pennsylvania, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,100 to $9,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or rural accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Maryland, Virginia, Pennsylvania, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,100 to $9,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, hillside or rural accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Altoona compare to Pittsburgh for moving costs?',

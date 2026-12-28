@@ -7,12 +7,12 @@ export const edenPrairieMnContent: CityHubContent = {
     title:
       'Moving to Eden Prairie, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Eden Prairie in Hennepin County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Polished corporate suburb, Purgatory Creek trails, Flying Cloud Airport area, Eden Prairie Center retail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Eden Prairie in Hennepin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Polished corporate suburb, Purgatory Creek trails, Flying Cloud Airport area, Eden Prairie Center retail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to eden prairie mn',
       'eden prairie mn movers',
       'cost to move to eden prairie minnesota',
-      'best moving companies eden prairie mn',
+      'moving companies eden prairie mn',
       'relocating to hennepin county mn',
       'eden prairie mn interstate moving cost 2026',
       'purgatory creek eden prairie relocation',
@@ -81,15 +81,15 @@ export const edenPrairieMnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hennepin County as Eden Prairie corporate transfer season, I-494 closing clusters, and school-district move-in windows compress I-35, I-94, and I-494 schedules. Wisconsin and Iowa origins benefit from shorter Upper Midwest distances. Purgatory Creek shuttle staging, Flying Cloud corridor long carries, and Eden Prairie Center elevator COI fees can add $400–$3,000 at destination. Ranges reflect Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 55344 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hennepin County as Eden Prairie corporate transfer season, I-494 closing clusters, and school-district move-in windows compress I-35, I-94, and I-494 schedules. Wisconsin and Iowa origins benefit from shorter Upper Midwest distances. Purgatory Creek shuttle staging, Flying Cloud corridor long carries, and Eden Prairie Center elevator COI fees can add $400–$3,000 at destination. Ranges reflect Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 55344 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Fortune 500 transfer cycles, I-494 corporate closing clusters, Eden Prairie school-district move-in dates, and Purgatory Creek lease turnover. Spring and fall offer more flexible carrier windows on I-35 and I-494 corridors. Book 8–10 weeks ahead for August move-in dates and June corporate relocations during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida consistently rank among the largest origin states for Eden Prairie relocations, driven by corporate campus employment density, Purgatory Creek trail lifestyle, Flying Cloud corridor convenience, and households trading coastal and Chicagoland premiums for Minnesota\'s polished corporate-suburb standard.',
+      title: 'Prominent Inbound States',
+      body: 'Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida are consistently among the largest origin states for Eden Prairie relocations, driven by corporate campus employment density, Purgatory Creek trail lifestyle, Flying Cloud corridor convenience, and households trading coastal and Chicagoland premiums for Minnesota\'s polished corporate-suburb standard.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const edenPrairieMnContent: CityHubContent = {
       paragraphs: [
         'Hennepin County is the primary jurisdiction for Eden Prairie (ZIP 55344), Plymouth, Maple Grove, Wayzata, Edina, and surrounding Twin Cities west-metro communities. Our Hennepin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Purgatory Creek shuttle staging, Flying Cloud corridor deliveries, and Eden Prairie Center tower protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Hennepin County. Pair a reputable interstate linehaul carrier with a Hennepin County local crew for final-mile shuttle service when your Purgatory Creek cul-de-sac, Flying Cloud corridor estate, or Eden Prairie Center high-rise requires it. Households still weighing Minnesota destinations should cross-link to our Plymouth guide for Medicine Lake balanced-suburb comparison, our Maple Grove guide for Arbor Lakes family-corridor comparison, our Wayzata guide for Lake Minnetonka luxury inventory, our Edina guide for Galleria inner-ring prestige, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55344.',
-        'Corporate transfer volume, Fortune 500 campus adjacency, and Texas-California executive inbound shape neighborhood preferences across Eden Prairie. Twin Cities professionals often target Purgatory Creek and Eden Prairie Center for trail access and retail walkability. Aviation-adjacent executives gravitate toward Flying Cloud corridor townhomes. Illinois and New York spillover buyers frequently choose established Eden Prairie colonials for lower carrying costs than comparable suburban inventory in their origin metros. California and Texas transferees gravitate toward Eden Prairie Center condos for corporate-campus proximity. Wherever you land in Eden Prairie, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Corporate transfer volume, Fortune 500 campus adjacency, and Texas-California executive inbound shape neighborhood preferences across Eden Prairie. Twin Cities professionals often target Purgatory Creek and Eden Prairie Center for trail access and retail walkability. Aviation-adjacent executives gravitate toward Flying Cloud corridor townhomes. Illinois and New York spillover buyers frequently choose established Eden Prairie colonials for lower carrying costs than comparable suburban inventory in their origin metros. California and Texas transferees gravitate toward Eden Prairie Center condos for corporate-campus proximity. Wherever you land in Eden Prairie, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const edenPrairieMnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const edenPrairieMnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include home-office equipment, garage contents, and patio furniture. Adjust expectations upward for Purgatory Creek shuttle truck staging, Flying Cloud corridor long carries, and Eden Prairie Center elevator COI fees.',
     },
     {
-      question: 'What is the best time of year to move to Eden Prairie?',
+      question: 'When should I plan a move to Eden Prairie?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hennepin County on I-35 and I-494 routes. Summer aligns with corporate transfer season and school-district move-in windows (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Texas and California origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hennepin County on I-35 and I-494 routes. Summer aligns with corporate transfer season and school-district move-in windows (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Texas and California origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const edenPrairieMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Eden Prairie?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Purgatory Creek or Flying Cloud accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Purgatory Creek or Flying Cloud accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Eden Prairie compare to Plymouth for moving costs?',

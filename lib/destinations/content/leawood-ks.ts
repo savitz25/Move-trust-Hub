@@ -7,12 +7,12 @@ export const leawoodKsContent: CityHubContent = {
     title:
       'Moving to Leawood, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Leawood in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Premium Johnson County enclave, high-end estates, Town Center Plaza, Hallbrook and Mission Farms. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Leawood in Johnson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Premium Johnson County enclave, high-end estates, Town Center Plaza, Hallbrook and Mission Farms. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to leawood ks',
       'leawood ks movers',
       'cost to move to leawood kansas',
-      'best moving companies leawood ks',
+      'moving companies leawood ks',
       'relocating to johnson county ks',
       'leawood ks interstate moving cost 2026',
       'town center plaza leawood relocation',
@@ -81,15 +81,15 @@ export const leawoodKsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Leawood estate closing clusters, school-district move-in windows, and Kansas City executive transfer season compress State Line and I-435 schedules. Missouri origins benefit from short cross-state-line distances — many Leawood inbound moves are regional rather than cross-country. Hallbrook estate long carries, Town Center Plaza COI fees, and Mission Farms shuttle staging can add $500–$3,200 at destination — estate inventory with specialty items often exceeds standard suburban accessorial ranges. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 66206 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Leawood estate closing clusters, school-district move-in windows, and Kansas City executive transfer season compress State Line and I-435 schedules. Missouri origins benefit from short cross-state-line distances — many Leawood inbound moves are regional rather than cross-country. Hallbrook estate long carries, Town Center Plaza COI fees, and Mission Farms shuttle staging can add $500–$3,200 at destination — estate inventory with specialty items often exceeds standard suburban accessorial ranges. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 66206 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Leawood estate closing clusters, Johnson County school-district move-in dates, and executive transfer cycles. Spring and fall offer more flexible carrier windows on State Line and I-435 corridors. Book 8–12 weeks ahead for Hallbrook closings and August move-in dates during peak windows — estate inventory requires longer coordination.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Missouri, New York, Illinois, California, and Florida consistently rank among the largest origin states for Leawood relocations, driven by premium estate demand, Town Center Plaza walkability, State Line corridor prestige, executive transfer volume, and households trading coastal and North Shore premiums for Johnson County\'s most affluent residential addresses.',
+      title: 'Prominent Inbound States',
+      body: 'Missouri, New York, Illinois, California, and Florida are consistently among the largest origin states for Leawood relocations, driven by premium estate demand, Town Center Plaza walkability, State Line corridor prestige, executive transfer volume, and households trading coastal and North Shore premiums for Johnson County\'s most affluent residential addresses.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const leawoodKsContent: CityHubContent = {
       paragraphs: [
         'Johnson County is the primary jurisdiction for Leawood (ZIP 66206), Overland Park, Olathe, Lenexa, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hallbrook estate protocols, Town Center Plaza tower deliveries, and Mission Farms HOA coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Hallbrook estate, Town Center Plaza high-rise, or State Line corridor property requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Corporate Woods and Blue Valley comparison, our Olathe guide for Olathe USD 233 family inventory, our Lenexa guide for City Center walkability, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66206.',
-        'Executive transfer volume, estate closing demand, and State Line corridor prestige shape neighborhood preferences across Leawood. Finance and legal professionals often target Hallbrook and the State Line corridor for estate living with Prairie Village adjacency. Young executives frequently choose Mission Farms and Town Center Plaza for walkable town-center energy. Established families gravitate toward Leawood Gardens for mature neighborhood character with premium school access. Wherever you land in Leawood, equal cubic-footage quotes, specialty-item disclosure, and written accessorial line items remain the best defense against delivery-day disputes.',
+        'Executive transfer volume, estate closing demand, and State Line corridor prestige shape neighborhood preferences across Leawood. Finance and legal professionals often target Hallbrook and the State Line corridor for estate living with Prairie Village adjacency. Young executives frequently choose Mission Farms and Town Center Plaza for walkable town-center energy. Established families gravitate toward Leawood Gardens for mature neighborhood character with premium school access. Wherever you land in Leawood, equal cubic-footage quotes, specialty-item disclosure, and written accessorial line items remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const leawoodKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const leawoodKsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, wine cellars, art collections, and patio furniture. Adjust expectations upward for Hallbrook estate long carries, Town Center Plaza COI fees, and Mission Farms shuttle truck staging — estate inventory often exceeds standard suburban estimates.',
     },
     {
-      question: 'What is the best time of year to move to Leawood?',
+      question: 'When should I plan a move to Leawood?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Johnson County on State Line and I-435 routes. Summer aligns with estate closing season and school-district move-in windows (May–September) — book 8–12 weeks ahead during peak windows for Hallbrook and State Line corridor properties. Winter generally offers flexible scheduling except around year-end executive transfers from New York and Illinois origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Johnson County on State Line and I-435 routes. Summer aligns with estate closing season and school-district move-in windows (May–September) — book 8–12 weeks ahead during peak windows for Hallbrook and State Line corridor properties. Winter generally offers flexible scheduling except around year-end executive transfers from New York and Illinois origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const leawoodKsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Leawood?',
       answer:
-        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Hallbrook or Town Center Plaza accessorials, and season. Estate properties with above-average inventory may exceed these ranges — use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Missouri, Illinois, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,400 to $10,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Hallbrook or Town Center Plaza accessorials, and season. Estate properties with above-average inventory may exceed these ranges — use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Leawood compare to Overland Park for moving costs?',

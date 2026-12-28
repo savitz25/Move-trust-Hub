@@ -7,12 +7,12 @@ export const lexingtonKyContent: CityHubContent = {
     title:
       'Moving to Lexington, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lexington in Fayette County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Refined Bluegrass intellectual core, horse farms, University of Kentucky. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lexington in Fayette County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Refined Bluegrass intellectual core, horse farms, University of Kentucky. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lexington ky',
       'lexington ky movers',
       'cost to move to lexington kentucky',
-      'best moving companies lexington ky',
+      'moving companies lexington ky',
       'relocating to fayette county ky',
       'lexington ky interstate moving cost 2026',
       'chevy chase lexington relocation',
@@ -81,15 +81,15 @@ export const lexingtonKyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Fayette County as Lexington builder closing clusters, UK academic calendar move-in windows, and Keeneland corridor summer events compress I-64 and I-75 schedules. Ohio, Indiana, and Tennessee origins benefit from Upper South corridor distances — many Lexington inbound moves are regional rather than cross-country. Horse-farm long-driveway shuttle fees, Chevy Chase historic-district long carries, and Hamburg HOA move-day reservations can add $400–$2,800 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 40507 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Fayette County as Lexington builder closing clusters, UK academic calendar move-in windows, and Keeneland corridor summer events compress I-64 and I-75 schedules. Ohio, Indiana, and Tennessee origins benefit from Upper South corridor distances — many Lexington inbound moves are regional rather than cross-country. Horse-farm long-driveway shuttle fees, Chevy Chase historic-district long carries, and Hamburg HOA move-day reservations can add $400–$2,800 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 40507 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Lexington builder closing clusters, Fayette County school-district move-in dates, and Keeneland corridor event season. Spring and fall offer more flexible carrier windows on I-64 and I-75 corridors. Book 6–10 weeks ahead for Hamburg closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida consistently rank among the largest origin states for Lexington relocations, driven by University of Kentucky employment, horse-farm lifestyle demand, Bluegrass healthcare hiring, and households trading Cincinnati, Nashville, and coastal premiums for Fayette County intellectual-core inventory.',
+      title: 'Prominent Inbound States',
+      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida are consistently among the largest origin states for Lexington relocations, driven by University of Kentucky employment, horse-farm lifestyle demand, Bluegrass healthcare hiring, and households trading Cincinnati, Nashville, and coastal premiums for Fayette County intellectual-core inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lexingtonKyContent: CityHubContent = {
       paragraphs: [
         'Fayette County is the primary jurisdiction for Lexington (ZIP 40507), surrounding Bluegrass communities, and the Keeneland corridor. Our Fayette County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with horse-farm long-driveway protocols, Chevy Chase historic-district shuttle staging, and Hamburg HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Ohio Valley and Upper South lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Fayette County. Pair a reputable interstate linehaul carrier with a Fayette County local crew for final-mile shuttle service when your Chevy Chase condo, Ashland historic home, Hamburg cul-de-sac, or Keeneland corridor estate requires it. Households still weighing Kentucky destinations should cross-link to our Georgetown guide for Toyota manufacturing stability and Scott County value, our Louisville guide for Highlands culture and UPS Worldport employment, our Richmond guide for EKU commuter pricing, our Bowling Green guide for WKU and Corvette plant growth, our Covington guide for Cincinnati riverfront alternatives, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40507.',
-        'University employment, horse-farm lifestyle demand, and Ohio spillover volume shape neighborhood preferences across Lexington. UK and healthcare professionals often target Chevy Chase and Ashland for walkable amenities and historic character. Families prioritizing new-build inventory gravitate toward Hamburg while preserving Fayette County school access. Horse-country buyers frequently choose Keeneland corridor estates with deliberate long-driveway logistics planning. Illinois and California spillover households gravitate toward Ashland colonials for space at lower per-square-foot costs than coastal metros. Wherever you land in Lexington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'University employment, horse-farm lifestyle demand, and Ohio spillover volume shape neighborhood preferences across Lexington. UK and healthcare professionals often target Chevy Chase and Ashland for walkable amenities and historic character. Families prioritizing new-build inventory gravitate toward Hamburg while preserving Fayette County school access. Horse-country buyers frequently choose Keeneland corridor estates with deliberate long-driveway logistics planning. Illinois and California spillover households gravitate toward Ashland colonials for space at lower per-square-foot costs than coastal metros. Wherever you land in Lexington, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const lexingtonKyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const lexingtonKyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for horse-farm shuttle staging, Chevy Chase historic-district long carries, and Hamburg HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to Lexington?',
+      question: 'When should I plan a move to Lexington?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Fayette County on I-64 and I-75 routes. Summer aligns with builder closing season and Fayette County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end UK and healthcare transfers from Ohio and Indiana origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Fayette County on I-64 and I-75 routes. Summer aligns with builder closing season and Fayette County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end UK and healthcare transfers from Ohio and Indiana origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -230,7 +230,7 @@ export const lexingtonKyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lexington?',
       answer:
-        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Chevy Chase or Hamburg accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Chevy Chase or Hamburg accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lexington compare to Georgetown for moving costs?',

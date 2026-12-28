@@ -46,7 +46,7 @@ import { TrustMark } from '@/components/network/trust-mark';
 export const metadata = buildResourceMetadata(
   METHODOLOGY_PAGE_PATH,
   'Methodology — How We Check & Source Mover Data',
-  'Move Trust Hub methodology under The Ask Trust Hub Standard: the research evidence we show, FMCSA data use, review policy, independence, data sources, limitations, and corrections. No Trust Score.'
+  'Move Trust Hub methodology under The Ask Trust Hub Standard: the research evidence we show, FMCSA data use, review policy, independence, data sources, limitations, and corrections.'
 );
 
 export default async function HowWeScoreMoversPage() {
@@ -64,7 +64,7 @@ export default async function HowWeScoreMoversPage() {
               name: 'Move Trust Hub methodology',
               url: `${SITE_URL}${METHODOLOGY_PAGE_PATH}`,
               description:
-                'Move Trust Hub methodology under The Ask Trust Hub Standard: the evidence we show, review policy, FMCSA data use, independence, and corrections. No Trust Score.',
+                'Move Trust Hub methodology under The Ask Trust Hub Standard: the evidence we show, review policy, FMCSA data use, independence, and corrections.',
               isPartOf: { '@id': `${SITE_URL}/#website` },
             },
             {
@@ -261,7 +261,7 @@ export default async function HowWeScoreMoversPage() {
               <BarChart3 className="h-5 w-5 text-primary" aria-hidden="true" />
             </div>
             <div>
-              <h2 className="text-2xl font-semibold tracking-tight">Research evidence, not a score</h2>
+              <h2 className="text-2xl font-semibold tracking-tight">Research evidence, shown separately</h2>
               <p className="text-muted-foreground mt-2 leading-relaxed">{REPUTATION_SCORE_SUMMARY}</p>
             </div>
           </div>
@@ -281,7 +281,7 @@ export default async function HowWeScoreMoversPage() {
           </ul>
 
           <p className="text-sm text-muted-foreground mt-4 leading-relaxed">
-            No TrustHub score, grade, or ranking is calculated from this evidence — not a single
+            The sources stay separate and are not combined into a single
             total and not broken into per-factor points. Evidence refreshes when FMCSA data updates
             or new attributable reviews are published. Nothing here is a star average or an FMCSA
             endorsement.
@@ -289,10 +289,10 @@ export default async function HowWeScoreMoversPage() {
           <div className="mt-4 rounded-xl border border-amber-200/80 bg-amber-50/40 p-4 text-sm leading-relaxed text-muted-foreground">
             <p className="font-semibold text-foreground">What this evidence never includes</p>
             <ul className="mt-2 list-disc pl-5 space-y-1">
-              <li>Paid advertising, sponsorship, or lead-fee relationships (none buy rank)</li>
+              <li>Paid advertising, sponsorship, or lead-fee relationships (none influence listing order)</li>
               <li>Unattributed or fabricated reviews</li>
               <li>BBB or Google factors when no confirmed public profile is on file</li>
-              <li>Private contract terms, final price, or “best mover” guarantees</li>
+              <li>Private contract terms, final price, or guaranteed-mover claims</li>
             </ul>
           </div>
         </section>
@@ -354,7 +354,7 @@ export default async function HowWeScoreMoversPage() {
               <h2 className="text-2xl font-semibold tracking-tight">Independence</h2>
               <p className="text-muted-foreground mt-2 leading-relaxed">
                 Move Trust Hub is an independent research directory. We do not sell leads to movers
-                or accept paid placements. There is no TrustHub score and no paid ranking.
+                or accept paid placements. Sources remain separate, and paid relationships do not set listing order.
                 Contact tools help you reach carriers you choose — we are not a quote marketplace.
               </p>
             </div>
@@ -375,7 +375,7 @@ export default async function HowWeScoreMoversPage() {
               Google Places and BBB snapshots can lag or mismatch; always re-check official sources before booking.
             </li>
             <li>
-              This evidence is not a score and not a substitute for multiple written estimates and in-person diligence.
+              This evidence is a reference, not a substitute for multiple written estimates and in-person diligence.
             </li>
           </ul>
         </section>

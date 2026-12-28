@@ -7,12 +7,12 @@ export const wailukuHiContent: CityHubContent = {
     title:
       'Moving to Wailuku, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wailuku in Maui County? Compare FMCSA-verified movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Historic creative charm · mountain base · county seat. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wailuku in Maui County? Compare FMCSA-licensed movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Historic creative charm · mountain base · county seat. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wailuku hi',
       'wailuku hi movers',
       'cost to move to wailuku hawaii',
-      'best moving companies wailuku hi',
+      'moving companies wailuku hi',
       'relocating to maui county hi',
       'wailuku hi moving cost 2026',
       'moving from california to wailuku hi',
@@ -88,8 +88,8 @@ export const wailukuHiContent: CityHubContent = {
       body: 'May through September aligns with California and Washington corporate transfer clusters, military PCS relocations, and family moves before the school year — compressing Pacific port and Maui harbor drayage availability. Book 8–12 weeks ahead for Wailuku closings during peak windows. Neighbor-island schedules may require additional lead time for barge reservations.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'California, Washington, Texas, and Arizona consistently rank among the largest origin states for Wailuku relocations, driven by island lifestyle appeal, mild climate, historic creative charm · mountain base · county seat, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
+      title: 'Prominent Inbound States',
+      body: 'California, Washington, Texas, and Arizona are consistently among the largest origin states for Wailuku relocations, driven by island lifestyle appeal, mild climate, historic creative charm · mountain base · county seat, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
     },
     {
       title: 'Container vs. Local Movers',
@@ -104,7 +104,7 @@ export const wailukuHiContent: CityHubContent = {
         'Wailuku spans historic town-center inventory, Wailuku Heights hillside homes with valley views, and Kahului-adjacent corridors with airport employment access. Each address involves central Maui traffic patterns on Hana Highway and Dairy Road — factor commute destinations when comparing Wailuku against Kihei.',
         'The inbound mix reflects Hawaiʻi\'s broader migration pattern: California households from Los Angeles, San Francisco, and San Diego metros trade West Coast density for island climate and outdoor access; Washington and Oregon relocations leverage Pacific port proximity for efficient container routing; Texas and Arizona remote workers join Maui for mild winters and year-round recreation. Compared to Kihei for south-shore beach lifestyle, Honolulu for Oʻahu job-market depth, or Hilo for Big Island rainforest affordability.',
         'If you are comparing Wailuku against other Hawaiʻi destinations, factor in employment market alignment, island commute realities, ocean-transit timeline tolerance, and whether your carrier discloses port drayage and inter-island final-mile accessorials in writing. Wailuku\'s mix of property types means delivery logistics vary dramatically — document your exact address type, HOA requirements, and driveway access when requesting quotes.',
-        'Infrastructure and lifestyle investment across Maui continues to support Wailuku\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Wailuku delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability rankings often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
+        'Infrastructure and lifestyle investment across Maui continues to support Wailuku\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Wailuku delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability comparisons often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
       ],
     },
     {
@@ -174,7 +174,7 @@ export const wailukuHiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -209,9 +209,9 @@ export const wailukuHiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline carriers use for initial container estimates. Accuracy improves when you add items room-by-room and include lanai furniture, garage contents, and outdoor living setups. Adjust expectations upward for Maui harbor drayage, condo COI coordination, and peak-season Pacific port scheduling.',
     },
     {
-      question: 'What is the best time of year to move to Wailuku?',
+      question: 'When should I plan a move to Wailuku?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer the best Pacific port and Maui drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Confirm hurricane-season rescheduling clauses for June–November neighbor-island deliveries. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
+        'Spring (March–May) and fall (October–November) typically offer the Pacific port and Maui drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Confirm hurricane-season rescheduling clauses for June–November neighbor-island deliveries. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
     },
     {
       question: 'Do Hawaii moves use interstate trucks or ocean containers?',
@@ -221,7 +221,7 @@ export const wailukuHiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Wailuku?',
       answer:
-        'From California, Washington, Texas, and Arizona origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $11,500 – $20,500 for full-service container transport in 2026. Final price depends on volume, packing, harbor drayage, inter-island legs, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Texas, and Arizona origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $11,500 – $20,500 for full-service container transport in 2026. Final price depends on volume, packing, harbor drayage, inter-island legs, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Wailuku compare to Honolulu for moving costs?',

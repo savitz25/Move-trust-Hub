@@ -7,12 +7,12 @@ export const brunswickMeContent: CityHubContent = {
     title:
       'Moving to Brunswick, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Brunswick in Cumberland County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Bowdoin college town, walkable downtown, Amtrak Downeaster access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Brunswick in Cumberland County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Bowdoin college town, walkable downtown, Amtrak Downeaster access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to brunswick me',
       'brunswick maine movers',
       'cost to move to brunswick maine',
-      'best moving companies brunswick me',
+      'moving companies brunswick me',
       'relocating to cumberland county me',
       'brunswick me interstate moving cost 2026',
       'bowdoin college brunswick relocation',
@@ -81,15 +81,15 @@ export const brunswickMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New York spillover closings, Bowdoin semester transitions, and summer family relocations compress I-95 Midcoast schedules. Massachusetts origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Brunswick downtown walk-up carries, Federal Street shuttle staging, and historic Victorian long carries can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04011 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New York spillover closings, Bowdoin semester transitions, and summer family relocations compress I-95 Midcoast schedules. Massachusetts origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Brunswick downtown walk-up carries, Federal Street shuttle staging, and historic Victorian long carries can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04011 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Bowdoin faculty transitions, Massachusetts and New York spillover closings, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-95 Midcoast routes. Book 6–10 weeks ahead for downtown closings and August university move-in dates during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Massachusetts, New York, New Hampshire, Rhode Island, and California consistently rank among the largest origin states for Brunswick relocations, driven by Bowdoin College employment, walkable downtown culture, Amtrak Downeaster connectivity, and households trading Cambridge and Providence premiums for Brunswick college-town living.',
+      title: 'Prominent Inbound States',
+      body: 'Massachusetts, New York, New Hampshire, Rhode Island, and California are consistently among the largest origin states for Brunswick relocations, driven by Bowdoin College employment, walkable downtown culture, Amtrak Downeaster connectivity, and households trading Cambridge and Providence premiums for Brunswick college-town living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const brunswickMeContent: CityHubContent = {
       paragraphs: [
         'Cumberland County is the primary jurisdiction for Brunswick (ZIP 04011), Portland, Falmouth, Gorham, and South Portland. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, Federal Street Victorian accessorial protocols, and college-town shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Brunswick Midcoast corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your walk-up, Victorian conversion, or narrow historic street requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Falmouth guide for affluent coastal schools, our Gorham guide for suburban USM corridors, our Kittery guide for border coastal access, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04011.',
-        'Bowdoin hiring, Amtrak Downeaster commuter growth, and Massachusetts-Rhode Island creative-economy spillover shape neighborhood preferences across Brunswick. University faculty often target Federal Street and downtown corridors for campus proximity. Families frequently choose Cooks Corner for school-district value. Downtown culture buyers gravitate toward Maine Street walkable inventory. Wherever you land in Brunswick, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Bowdoin hiring, Amtrak Downeaster commuter growth, and Massachusetts-Rhode Island creative-economy spillover shape neighborhood preferences across Brunswick. University faculty often target Federal Street and downtown corridors for campus proximity. Families frequently choose Cooks Corner for school-district value. Downtown culture buyers gravitate toward Maine Street walkable inventory. Wherever you land in Brunswick, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const brunswickMeContent: CityHubContent = {
     },
     {
       title: 'Moving to Falmouth guide',
-      description: 'Affluent coastal suburb and top-school comparison.',
+      description: 'Affluent coastal suburb and prominent-school comparison.',
       href: '/moving-to/maine/falmouth-me',
     },
     {
@@ -187,7 +187,7 @@ export const brunswickMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const brunswickMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, patio furniture, and home-office setups. Adjust expectations upward for downtown walk-up stairwell carries, Federal Street shuttle staging, and historic Victorian long carries.',
     },
     {
-      question: 'What is the best time of year to move to Brunswick?',
+      question: 'When should I plan a move to Brunswick?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cumberland County on I-95 Midcoast routes. Summer aligns with Bowdoin faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cumberland County on I-95 Midcoast routes. Summer aligns with Bowdoin faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -240,7 +240,7 @@ export const brunswickMeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Brunswick?',
       answer:
-        'From Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or Victorian accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $13,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, walk-up or Victorian accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Brunswick compare to Portland for moving costs?',

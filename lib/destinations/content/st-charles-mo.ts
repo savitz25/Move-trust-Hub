@@ -7,12 +7,12 @@ export const stCharlesMoContent: CityHubContent = {
     title:
       'Moving to St. Charles, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to St. Charles on the Missouri River? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Main Street, Katy Trail access, French colonial heritage, First Missouri State Capitol. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to St. Charles on the Missouri River? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Main Street, Katy Trail access, French colonial heritage, First Missouri State Capitol. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to st charles mo',
       'st charles mo movers',
       'cost to move to st charles missouri',
-      'best moving companies st charles mo',
+      'moving companies st charles mo',
       'relocating to st charles county mo',
       'st charles mo interstate moving cost 2026',
       'katy trail st charles relocation',
@@ -81,15 +81,15 @@ export const stCharlesMoContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into St. Charles County as St. Louis metro family closing clusters, Lindenwood University move-in windows, and Katy Trail corridor builder deliveries compress I-70 and Highway 370 schedules. Illinois origins benefit from short cross-river distances — many St. Charles inbound moves are regional rather than cross-country. Historic Main Street stairwell long carries, Katy Trail bluff shuttle staging, and New Town HOA move-day reservations can add $400–$2,800 at destination. Ranges reflect Illinois, Kansas, Texas, California, Florida, and Arkansas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 63301 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into St. Charles County as St. Louis metro family closing clusters, Lindenwood University move-in windows, and Katy Trail corridor builder deliveries compress I-70 and Highway 370 schedules. Illinois origins benefit from short cross-river distances — many St. Charles inbound moves are regional rather than cross-country. Historic Main Street stairwell long carries, Katy Trail bluff shuttle staging, and New Town HOA move-day reservations can add $400–$2,800 at destination. Ranges reflect Illinois, Kansas, Texas, California, Florida, and Arkansas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 63301 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with St. Louis metro school-district move-in dates, Lindenwood University academic calendar peaks, New Town at St. Charles builder closing waves, and Historic Main Street lease turnover. Spring and fall offer more flexible carrier windows on I-70 and Highway 370 corridors. Book 8–10 weeks ahead for August move-in dates and summer closing clusters during peak windows.',
     },
     {
-      title: 'Top Inbound States',
-      body: 'Illinois, Kansas, Texas, California, Florida, and Arkansas consistently rank among the largest origin states for St. Charles relocations, driven by French colonial heritage appeal, Katy Trail outdoor access, Historic Main Street walkability, St. Charles County school quality, and households trading Chicagoland and coastal premiums for Missouri River small-city character.',
+      title: 'Prominent Inbound States',
+      body: 'Illinois, Kansas, Texas, California, Florida, and Arkansas are consistently among the largest origin states for St. Charles relocations, driven by French colonial heritage appeal, Katy Trail outdoor access, Historic Main Street walkability, St. Charles County school quality, and households trading Chicagoland and coastal premiums for Missouri River small-city character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const stCharlesMoContent: CityHubContent = {
       paragraphs: [
         'St. Charles has earned regional recognition as St. Charles County\'s historic inbound anchor — a Missouri River city powered by French colonial heritage, the First Missouri State Capitol, Katy Trail bluff recreation, and Historic Main Street brick-and-cobblestone walkability that keeps Chesterfield corporate corridors and downtown St. Louis employment within a practical I-70 commute. Buyers priced out of Chesterfield west-county premiums or O\'Fallon master-planned inventory discover they can target Historic Main Street condos, Katy Trail corridor colonials, New Town at St. Charles townhomes, or Lindenwood University-adjacent single-family stock while preserving St. Louis metro school access through a river city that functions as Missouri\'s most authentic colonial-era downtown.',
         'The inbound mix reflects that historic-and-family value proposition. Illinois spillover households from Belleville, Edwardsville, and the broader Metro East target St. Charles for short cross-river commutes and St. Charles County school districts at meaningful savings versus many Illinois alternatives — with the added draw of Katy Trail weekend recreation and Main Street festival culture. Kansas buyers from Johnson County and the broader KC orbit cross I-70 for river-city inventory at comparable school outcomes with St. Louis employment proximity. Texas and California corporate transferees relocate for BJC, Boeing, and regional healthcare employment density at lower per-square-foot costs than Dallas or coastal metros. Florida downsizers increasingly choose St. Charles when adult children anchor in the Chesterfield-and-O\'Fallon corporate ecosystem while parents prioritize walkable Main Street dining and Missouri River trail access.',
-        'St. Charles County\'s footprint extends well beyond ZIP 63301. Historic Main Street captures French colonial architecture, boutique retail density, and the city\'s most visible inbound condo-and-townhome pipeline along the Missouri River bluff. The Katy Trail corridor delivers established trail-adjacent inventory, mature tree canopy, and hillside driveways that frequently require shuttle logistics on narrow bluff roads. New Town at St. Charles serves families prioritizing planned-community amenities, top-rated school catchments, and deliberate Highway 370 corridor access toward Chesterfield. Lindenwood University adjacency anchors campus-town rentals, faculty housing, and semester-peak delivery windows that shape August scheduling. Each address type creates different final-mile requirements — a Main Street third-floor walk-up, a Katy Trail bluff shuttle unload, and a New Town HOA-gated delivery should never share the same accessorial assumptions.',
+        'St. Charles County\'s footprint extends well beyond ZIP 63301. Historic Main Street captures French colonial architecture, boutique retail density, and the city\'s most visible inbound condo-and-townhome pipeline along the Missouri River bluff. The Katy Trail corridor delivers established trail-adjacent inventory, mature tree canopy, and hillside driveways that frequently require shuttle logistics on narrow bluff roads. New Town at St. Charles serves families prioritizing planned-community amenities, well-regarded school catchments, and deliberate Highway 370 corridor access toward Chesterfield. Lindenwood University adjacency anchors campus-town rentals, faculty housing, and semester-peak delivery windows that shape August scheduling. Each address type creates different final-mile requirements — a Main Street third-floor walk-up, a Katy Trail bluff shuttle unload, and a New Town HOA-gated delivery should never share the same accessorial assumptions.',
         'If you are comparing St. Charles against O\'Fallon, Chesterfield, St. Louis, or Columbia across Missouri corridors, factor in St. Charles County school boundaries, Katy Trail recreation access, I-70 commute alignment, and whether your carrier maintains direct linehaul from your origin state on I-70, I-55, and I-44 corridors. St. Charles\'s mix of Historic Main Street walk-ups, Katy Trail bluff homes, New Town cul-de-sacs, and Lindenwood corridor inventory means delivery logistics vary dramatically between a Main Street long carry, a bluff driveway shuttle, and a New Town gate-coordinated unload — document your exact address type when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const stCharlesMoContent: CityHubContent = {
       paragraphs: [
         'St. Charles County is the primary jurisdiction for St. Charles (ZIP 63301), O\'Fallon, and surrounding St. Louis metro river communities. Our St. Charles County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Historic Main Street walk-up protocols, Katy Trail bluff shuttle staging, and New Town at St. Charles HOA-gated deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, California, and Florida into St. Charles County. Pair a reputable interstate linehaul carrier with a St. Charles County local crew for final-mile shuttle service when your Historic Main Street walk-up, Katy Trail bluff home, or New Town cul-de-sac requires it. Households still weighing Missouri destinations should cross-link to our O\'Fallon guide for master-planned family comparison, our Chesterfield guide for west-county corporate corridor inventory, our St. Louis guide for Central West End urban value, our Columbia guide for Mizzou intellectual culture, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to ZIP 63301.',
-        'Illinois cross-river volume, Katy Trail lifestyle appeal, and Chesterfield corporate spillover shape neighborhood preferences across St. Charles. Young professionals and empty nesters often target Historic Main Street for walk-to-dining proximity and festival-season community energy. Families prioritizing planned-community amenities gravitate toward New Town at St. Charles while preserving St. Charles County school catchments. Illinois spillover buyers frequently choose Katy Trail corridor homes for trail recreation and bluff views at lower carrying costs than Metro East alternatives. Texas and California transferees gravitate toward Lindenwood University corridor inventory for I-70 commute convenience. Wherever you land in St. Charles, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
+        'Illinois cross-river volume, Katy Trail lifestyle appeal, and Chesterfield corporate spillover shape neighborhood preferences across St. Charles. Young professionals and empty nesters often target Historic Main Street for walk-to-dining proximity and festival-season community energy. Families prioritizing planned-community amenities gravitate toward New Town at St. Charles while preserving St. Charles County school catchments. Illinois spillover buyers frequently choose Katy Trail corridor homes for trail recreation and bluff views at lower carrying costs than Metro East alternatives. Texas and California transferees gravitate toward Lindenwood University corridor inventory for I-70 commute convenience. Wherever you land in St. Charles, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const stCharlesMoContent: CityHubContent = {
     },
     {
       title: 'Moving to O\'Fallon guide',
-      description: 'Master-planned family powerhouse and top-school comparison.',
+      description: 'Master-planned family powerhouse and prominent-school comparison.',
       href: '/moving-to/missouri/ofallon-mo',
     },
     {
@@ -172,7 +172,7 @@ export const stCharlesMoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and practical deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const stCharlesMoContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, Katy Trail patio furniture, and home-office equipment. Adjust expectations upward for Historic Main Street stairwell long carries, Katy Trail bluff shuttle truck staging, and New Town HOA move-day reservations.',
     },
     {
-      question: 'What is the best time of year to move to St. Charles?',
+      question: 'When should I plan a move to St. Charles?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into St. Charles County on I-70 and Highway 370 routes. Summer aligns with St. Louis metro school-district move-in windows and Lindenwood University semester peaks (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Illinois and Texas origins.',
+        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into St. Charles County on I-70 and Highway 370 routes. Summer aligns with St. Louis metro school-district move-in windows and Lindenwood University semester peaks (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Illinois and Texas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -225,7 +225,7 @@ export const stCharlesMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to St. Charles?',
       answer:
-        'From Illinois, Kansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic Main Street or Katy Trail accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Historic Main Street or Katy Trail accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does St. Charles compare to O\'Fallon for moving costs?',
