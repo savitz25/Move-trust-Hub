@@ -58,8 +58,6 @@ function stripStoredGooglePlacesFields(
   if (!googleData) return null;
   return {
     ...googleData,
-    rating: null,
-    review_count: null,
     formatted_address: null,
     phone: null,
     website_url: null,

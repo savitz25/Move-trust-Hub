@@ -19,7 +19,7 @@ function company(partial: Partial<Company> = {}): Company {
   } as Company;
 }
 
-test('finalize strips stored Google Places and scraped BBB fields while keeping place ID', () => {
+test('finalize strips Google contact and review text while keeping place ID and rating identity', () => {
   const googleData: GooglePlacesData = {
     source: 'google_places_api',
     place_id: 'ChIJ123',
@@ -60,8 +60,8 @@ test('finalize strips stored Google Places and scraped BBB fields while keeping 
     company({ googleData, publicScrapeData })
   );
   assert.equal(finalized.googleData?.place_id, 'ChIJ123');
-  assert.equal(finalized.googleData?.rating, null);
-  assert.equal(finalized.googleData?.review_count, null);
+  assert.equal(finalized.googleData?.rating, 4.8);
+  assert.equal(finalized.googleData?.review_count, 41);
   assert.equal(finalized.googleData?.formatted_address, null);
   assert.equal(finalized.googleData?.phone, null);
   assert.equal(finalized.googleData?.website_url, null);
