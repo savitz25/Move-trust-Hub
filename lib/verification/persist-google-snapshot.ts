@@ -127,14 +127,6 @@ export async function persistGoogleSnapshot(
   review?: RatingReview | null;
   merged: GooglePlacesData | null;
 }> {
-  if (!isGooglePlacesIngestionEnabled()) {
-    return {
-      ok: true,
-      applied: false,
-      error: GOOGLE_PLACES_INGESTION_DISABLED_REASON,
-      merged: null,
-    };
-  }
   let row = options?.existingRow ?? null;
   if (!row) {
     const { data } = await admin
@@ -200,6 +192,17 @@ export async function persistGoogleSnapshot(
       placeId: incoming.place_id,
     });
     return { ok: true, applied: false, review: decision.review, merged: existing };
+  }
+
+  // Identity failures above keep their withheld reason. A would-be attach still
+  // does not write, and does not return a payload a caller could store.
+  if (!isGooglePlacesIngestionEnabled()) {
+    return {
+      ok: true,
+      applied: false,
+      error: GOOGLE_PLACES_INGESTION_DISABLED_REASON,
+      merged: null,
+    };
   }
 
   let candidate = incoming;

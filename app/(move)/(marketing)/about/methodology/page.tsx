@@ -327,7 +327,7 @@ export default async function HowWeScoreMoversPage() {
                 <CardTitle className="text-base">Third-party ratings (external)</CardTitle>
               </CardHeader>
               <CardContent className="text-sm text-muted-foreground leading-relaxed">
-                Google, BBB, and similar platforms are shown as <strong className="text-foreground">labeled external references</strong> with outbound links. We do not republish full third-party review body text. Count: {formatAttributedReviewsLabel(stats.attributableReviews)} historical references on file (not schema).
+                Google, BBB, and similar platforms are shown as <strong className="text-foreground">labeled external references</strong> with outbound links. We do not republish third-party review text. {formatAttributedReviewsLabel(stats.attributableReviews)}.
               </CardContent>
             </Card>
             <Card>

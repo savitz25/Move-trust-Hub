@@ -69,6 +69,12 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
     .map((raw): Company | null => {
       try {
         const c = omitUnsourcedSeedFields(applyShopperBrand(normalizeCompanyForDisplay(raw)));
+        const ratingWithheld = Boolean(c.ratingProvenance?.withheldReason);
+        const ratingProvenance = c.ratingProvenance
+          ? ratingWithheld
+            ? { ...c.ratingProvenance, rating: null, reviewCount: null }
+            : c.ratingProvenance
+          : c.ratingProvenance;
         return {
           id: c.id,
           slug: c.slug,
@@ -108,9 +114,9 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           powerUnits: c.powerUnits,
           bbbRating: c.bbbRating,
           bbbAccredited: c.bbbAccredited,
-          overallRating: c.overallRating,
-          reviewCount: c.reviewCount,
-          ratingProvenance: c.ratingProvenance,
+          overallRating: ratingWithheld ? 0 : c.overallRating,
+          reviewCount: ratingWithheld ? 0 : c.reviewCount,
+          ratingProvenance,
           reputationScore: 0,
           yearsInBusiness: c.yearsInBusiness,
           avgPricePerMove: c.avgPricePerMove,

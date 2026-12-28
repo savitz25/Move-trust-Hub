@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { ReviewHighlights } from '@/components/trust/review-highlights';
 import { publicReviewsFromLegacyRead } from '@/lib/trust/seed-review-quarantine';
+import { formatAttributedReviewsLabel } from '@/lib/trust/site-stats';
 import { reviewHighlights, testimonials } from '@/lib/trust/trust-data';
 import {
   buildCountyReviewBlock,
@@ -36,6 +38,26 @@ test('review highlights use a neutral empty state', () => {
   const html = renderToStaticMarkup(React.createElement(ReviewHighlights));
   assert.match(html, /Sample reviews are not shown/);
   assert.doesNotMatch(html, /Attributed Google|industry-reported/);
+});
+
+test('site statistics do not show an attributed Google review count', () => {
+  const zero = formatAttributedReviewsLabel(0);
+  const nonzero = formatAttributedReviewsLabel(12);
+  assert.equal(zero, 'Third-party review excerpts are not published on Move Trust Hub');
+  assert.equal(nonzero, zero);
+  assert.doesNotMatch(zero, /Google review|attributed/i);
+});
+
+test('public review headings and quote email do not claim attributed Google reviews', () => {
+  const heading = readFileSync('components/reviews/reviews-section.tsx', 'utf8');
+  const email = readFileSync('lib/emails/quote-confirmation.ts', 'utf8');
+  const community = readFileSync('components/reviews/legacy-company-user-reviews.tsx', 'utf8');
+  assert.doesNotMatch(heading, /Attributed Google Reviews/);
+  assert.match(heading, /External review references/);
+  assert.doesNotMatch(email, /Attributed Google Reviews/);
+  assert.match(email, /Community reviews are moderated/);
+  assert.match(community, /Be the first to share your experience\. Our team reads every review before it appears\./);
+  assert.match(community, /Moderated by Move Trust Hub/);
 });
 
 test('Places fetch does not call the network while ingestion is disabled', async () => {

@@ -92,16 +92,15 @@ export async function getDirectoryTrustStatsAsync(): Promise<DirectoryTrustStats
 }
 
 export const ATTRIBUTED_REVIEWS_EXPLANATION =
-  'Named Google customer review excerpts we publish on Move Trust Hub with reviewer attribution — not industry-wide totals and not written by the movers.';
+  'Move Trust Hub does not publish Google review excerpts. A missing excerpt is not a count of customer experiences.';
 
 /**
- * Secondary / methodology copy. Pass the live count from getDirectoryTrustStatsAsync.
+ * Site statistics do not show an attributed Google review count.
+ * The argument remains so existing methodology and audit callers keep one call.
  */
 export function formatAttributedReviewsLabel(count?: number): string {
-  const n = count ?? getSiteAttributableReviewCount();
-  if (n === 0) return 'Attributed Google reviews on-site';
-  if (n === 1) return '1 attributed Google review we published';
-  return `${n.toLocaleString()} attributed Google reviews we published`;
+  void (count ?? getSiteAttributableReviewCount());
+  return 'Third-party review excerpts are not published on Move Trust Hub';
 }
 
 export function formatDirectoryAvgRating(rating?: number): string {

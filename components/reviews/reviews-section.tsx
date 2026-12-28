@@ -47,10 +47,10 @@ export function ReviewsSection({ companyId, companyName, initialReviews }: Props
   return (
     <div>
       <div className="flex items-center justify-between mb-3">
-        <h3 className="font-semibold text-xl">Attributed Google Reviews</h3>
+        <h3 className="font-semibold text-xl">External review references</h3>
         <div className="flex gap-2 text-xs">
           <Button size="sm" variant="outline" onClick={() => setShowVerifiedOnly(!showVerifiedOnly)}>
-            {showVerifiedOnly ? 'Show All Attributed' : '5-Star Only'}
+            {showVerifiedOnly ? 'Show all' : '5-Star Only'}
           </Button>
         </div>
       </div>
@@ -70,7 +70,7 @@ export function ReviewsSection({ companyId, companyName, initialReviews }: Props
       <div className="space-y-3">
         {filtered.length === 0 && (
           <p className="text-muted-foreground py-6">
-            No attributed Google reviews on Move Trust Hub for this company yet.
+            Third-party review excerpts are not published on Move Trust Hub.
           </p>
         )}
 
@@ -102,7 +102,7 @@ export function ReviewsSection({ companyId, companyName, initialReviews }: Props
       {attributableOnly.length > 6 && filtered.length > 0 && (
         <div className="mt-3">
           <Button variant="outline" size="sm" onClick={loadMore} disabled={isLoadingMore}>
-            {isLoadingMore ? 'Loading...' : 'Load all attributed reviews'}
+            {isLoadingMore ? 'Loading...' : 'Load more reviews'}
           </Button>
         </div>
       )}

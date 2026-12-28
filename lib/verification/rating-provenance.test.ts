@@ -4,6 +4,7 @@ import path from 'node:path';
 import { describe, it } from 'node:test';
 import { pathToFileURL } from 'node:url';
 import { seedReviews } from '@/data/seed-reviews';
+import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
 import { mergeDirectoryCompanies, mergeEnrichmentOntoProfile } from '@/lib/directory/merge-directory';
 import { buildCompanyDirectorySchemaGraph } from '@/lib/seo/build-company-directory-schema';
 import { mapCompanyRow } from '@/lib/supabase/queries/companies';
@@ -179,7 +180,8 @@ describe('rating provenance fixtures', () => {
     assert.equal(merged.ratingProvenance?.source, 'google_places_api');
     assert.equal(merged.ratingProvenance?.sourceLabel, 'Google Places');
     assert.equal(merged.ratingProvenance?.scope, 'location');
-    assert.match(merged.ratingProvenance?.scopeLabel ?? '', /400 River Road, Boise, ID 83702/);
+    assert.match(merged.ratingProvenance?.scopeLabel ?? '', /Location listing · Cedar Bin Storage/);
+    assert.doesNotMatch(merged.ratingProvenance?.scopeLabel ?? '', /400 River Road/);
     assert.equal(merged.ratingProvenance?.observedAt, '2026-07-15T12:00:00.000Z');
     assert.equal(merged.ratingProvenance?.applicable, true);
     assert.equal(merged.googleData?.rating, 3.4);
@@ -741,6 +743,51 @@ describe('identity boundaries', () => {
     assert.equal(`${meta.headline} ${meta.detail}`.includes('verified Google'), false);
   });
 
+  it('does not repopulate a withheld rating on the public directory DTO', () => {
+    const withheld = applyRatingProvenance(
+      company({
+        overallRating: 4.9,
+        reviewCount: 80,
+        googleData: google({
+          place_id: 'place-cedar-boise',
+          name: 'Harbor Gate Movers',
+          formatted_address: '400 River Road, Boise, ID 83702',
+          rating: 4.9,
+          review_count: 80,
+        }),
+      }),
+      { storedRating: 4.9, storedReviewCount: 80, realBusiness: true }
+    );
+    assert.equal(withheld.ratingProvenance?.withheldReason, OWNERSHIP_UNPROVEN_REASON);
+    assert.equal(withheld.overallRating, 0);
+    assert.equal(withheld.reviewCount, 0);
+    assert.equal(withheld.ratingProvenance?.rating ?? null, null);
+    assert.equal(withheld.ratingProvenance?.reviewCount ?? null, null);
+    assert.doesNotMatch(withheld.ratingProvenance?.scopeLabel ?? '', /400 River Road/);
+    const again = applyRatingProvenance(
+      { ...withheld, overallRating: 4.9, reviewCount: 80 },
+      { storedRating: 4.9, storedReviewCount: 80, realBusiness: true }
+    );
+    assert.equal(again.overallRating, 0);
+    assert.equal(again.reviewCount, 0);
+    assert.equal(again.ratingProvenance?.rating ?? null, null);
+    const [card] = prepareCompaniesForDirectoryClient([
+      {
+        ...withheld,
+        overallRating: withheld.googleData?.rating ?? 4.9,
+        reviewCount: withheld.googleData?.review_count ?? 80,
+      },
+    ]);
+    assert.ok(card);
+    assert.equal(card?.overallRating, 0);
+    assert.equal(card?.reviewCount, 0);
+    assert.equal(card?.googleData, undefined);
+    assert.equal(card?.ratingProvenance?.rating ?? null, null);
+    assert.equal(card?.ratingProvenance?.reviewCount ?? null, null);
+    assert.equal(JSON.stringify(card).includes('4.9'), false);
+    assert.equal(JSON.stringify(card).includes('400 River Road'), false);
+  });
+
   it('keeps brand, location, missing dates, and nameless legacy data aligned on the card and profile', () => {
     const locationGoogle = {
       source: 'google_places_api',
@@ -814,7 +861,9 @@ describe('identity boundaries', () => {
     assert.equal(profile.overallRating, 3.4);
     assert.equal(card.ratingProvenance?.scope, 'location');
     assert.equal(profile.ratingProvenance?.scope, 'location');
-    assert.match(card.ratingProvenance?.scopeLabel ?? '', /400 River Road/);
+    assert.match(card.ratingProvenance?.scopeLabel ?? '', /Location listing · Cedar Bin Storage/);
+    assert.doesNotMatch(card.ratingProvenance?.scopeLabel ?? '', /400 River Road/);
+    assert.doesNotMatch(profile.ratingProvenance?.scopeLabel ?? '', /400 River Road/);
     assert.equal(card.ratingProvenance?.observedAt, profile.ratingProvenance?.observedAt);
     assert.equal(card.ratingProvenance?.source, profile.ratingProvenance?.source);
 
@@ -1235,6 +1284,43 @@ describe('write safety', () => {
     assert.equal(ambiguousWrite.applied, false);
     assert.match(ambiguousWrite.review?.reason ?? '', /enumeration is ambiguous/);
     assert.equal(ambiguousAdmin.updates.length, 0);
+  });
+
+  it('does not write or return a merged snapshot when identity would attach', async () => {
+    const incoming = google({
+      place_id: 'place-shared',
+      name: 'Harbor Gate Movers',
+      rating: 4.1,
+      review_count: 12,
+    });
+    const { admin, updates } = holderAdmin({ data: [], error: null });
+    const blocked = await persistGoogleSnapshot(admin as never, 'co-harbor', incoming, {
+      holders: [],
+      holderEnumeration: 'complete',
+      existingRow: {
+        id: 'co-harbor',
+        name: 'Harbor Gate Movers',
+        headquarters: 'Savannah, GA',
+        usdot_number: '1002003',
+        website: 'https://harborgate.example',
+        verification_sources: {
+          google: {
+            source: 'google_places_api',
+            status: 'ok',
+            place_id: 'place-shared',
+            name: 'Harbor Gate Movers',
+            rating: 4.1,
+            review_count: 12,
+          },
+        },
+        google_data: null,
+      },
+    });
+    assert.equal(blocked.applied, false);
+    assert.equal(blocked.merged, null);
+    assert.match(blocked.error ?? '', /ingestion is disabled/);
+    assert.equal(blocked.review ?? null, null);
+    assert.equal(updates.length, 0);
   });
 
   it('refreshes an association this company already holds and does not clear it on an incomplete read', () => {
