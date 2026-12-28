@@ -53,7 +53,7 @@ export function ReviewSubmissionForm({
         : 'write';
 
   const profileHref = carrier.inDatabase
-    ? `/company/${carrier.slug}`
+    ? `/companies/${carrier.slug}`
     : carrier.legacyProfileSlug
       ? `/companies/${carrier.legacyProfileSlug}`
       : null;

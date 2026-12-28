@@ -202,13 +202,13 @@ export function buildCalculatorSchemaGraph() {
       {
         '@type': 'WebApplication',
         '@id': `${SITE_URL}/moving-calculator#app`,
-        name: 'Move Trust Hub Free Moving Calculator',
+        name: 'Moving Truck Size & Cost Calculator',
         applicationCategory: 'UtilitiesApplication',
         operatingSystem: 'Any',
         browserRequirements: 'Requires JavaScript',
         url: `${SITE_URL}/moving-calculator`,
         description:
-          'Free room-by-room moving inventory calculator that estimates total cubic feet, weight, and recommended truck size for interstate moves.',
+          'Free room-by-room inventory calculator for cubic feet, weight, a truck size, and an interstate cost range. An estimate, not a quote.',
         offers: {
           '@type': 'Offer',
           price: '0',

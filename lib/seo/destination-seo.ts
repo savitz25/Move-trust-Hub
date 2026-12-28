@@ -11,10 +11,9 @@ export const DESTINATIONS_INDEX_DESCRIPTION =
   'Explore 480+ inbound moving guides for Myrtle Beach, South Florida, Texas, Arizona, and fast-growing relocation markets. Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory — no lead fees.';
 
 /** Refined homepage meta — brand suffix applied via formatDocumentTitle / absoluteDocumentTitle */
-export const HOMEPAGE_SEO_TITLE =
-  'Moving Company Research, FMCSA Authority & Moving Intelligence';
+export const HOMEPAGE_SEO_TITLE = 'Free Moving Company Research';
 export const HOMEPAGE_SEO_DESCRIPTION =
-  'Free tools to check a moving company\'s federal license, spot red flags in a moving estimate, and plan your interstate move. No lead forms, no paid rankings.';
+  'Free tools to check a moving company\'s federal license, spot red flags in a moving estimate, and plan your interstate move. No lead forms, no paid rankings. You decide.';
 
 export function buildCityHubMetadata(content: CityHubContent): Metadata {
   const canonical = `${SITE_URL}${content.seo.canonicalPath}`;
