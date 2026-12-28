@@ -161,7 +161,7 @@ export const richmondVaContent: CityHubContent = {
     },
     {
       title: 'Browse Richmond local movers',
-      description: '10+ vetted companies with downtown, Fan District, and suburban move experience.',
+      description: '10+ checked companies with downtown, Fan District, and suburban move experience.',
       href: '/local-movers/virginia/richmond',
     },
     {

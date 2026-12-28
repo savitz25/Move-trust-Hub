@@ -120,7 +120,7 @@ export const myrtleBeachScContent: CityHubContent = {
       heading: 'County-level mover coverage across the Grand Strand',
       paragraphs: [
         'Horry County is the primary jurisdiction for Myrtle Beach, Surfside Beach, Conway, and Aynor. Brunswick County, NC covers Southport, Leland, and coastal communities between Wilmington and the SC border. New Hanover County includes Wilmington proper and Wrightsville Beach.',
-        'Our county directories list 5–10 vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas.',
+        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas.',
       ],
     },
     {
@@ -159,7 +159,7 @@ export const myrtleBeachScContent: CityHubContent = {
     {
       title: '2026 Full Moving Guide to Myrtle Beach',
       description:
-        'Neighborhoods, timing, hurricane prep, and a printable mover-vetting checklist.',
+        'Neighborhoods, timing, hurricane prep, and a printable mover-checking checklist.',
       href: '/insurance/resources/guides/moving-to-myrtle-beach-2026',
     },
     {
@@ -174,7 +174,7 @@ export const myrtleBeachScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10 vetted companies with ratings, services, and county cost data.',
+      description: '10 checked companies with ratings, services, and county cost data.',
       href: '/local-movers/south-carolina/horry',
     },
     {

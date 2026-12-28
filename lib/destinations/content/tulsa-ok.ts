@@ -117,7 +117,7 @@ export const tulsaOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Tulsa metro',
       paragraphs: [
         'Tulsa County is the primary jurisdiction for Tulsa, Owasso, Bixby, and much of the urban core employers and remote workers rely on. Wagoner County covers Broken Arrow — the state\'s largest suburb and a major inbound destination for families seeking Rose District walkability and manufacturing-sector employment. Creek County includes Jenks and Sapulpa, popular with households who want Arkansas River waterfront access, top-rated schools, and upscale suburban amenities without downtown price premiums.',
-        'Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into northeast Oklahoma. Compare Tulsa against Broken Arrow for family-focused suburban value, Jenks for Riverwalk and aquarium-corridor lifestyle, and Oklahoma City for capital-city aerospace and MAPS revitalization alternatives linked from /moving-to/oklahoma.',
+        'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into northeast Oklahoma. Compare Tulsa against Broken Arrow for family-focused suburban value, Jenks for Riverwalk and aquarium-corridor lifestyle, and Oklahoma City for capital-city aerospace and MAPS revitalization alternatives linked from /moving-to/oklahoma.',
         'Pair a reputable interstate linehaul carrier with a Tulsa County local crew when your destination requires final-mile shuttle service — common in the Deco District, Brookside\'s oak-lined streets, and newer Broken Arrow cul-de-sacs built for residential traffic rather than tractor-trailers. Cross-link to our Broken Arrow and Jenks guides if you are still deciding between urban Tulsa and suburban alternatives before locking in a delivery address.',
       ],
     },
@@ -159,7 +159,7 @@ export const tulsaOkContent: CityHubContent = {
     },
     {
       title: 'Browse Tulsa County local movers',
-      description: '10 vetted companies with ratings, services, and county cost data.',
+      description: '10 checked companies with ratings, services, and county cost data.',
       href: '/local-movers/oklahoma/tulsa',
     },
     {

@@ -116,7 +116,7 @@ export const boiseIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Boise metro',
       paragraphs: [
         'Ada County is the primary jurisdiction for Boise, Garden City, Meridian, Eagle, and Star. Canyon County covers Nampa, Caldwell, and Middleton — many commuters live west of Boise while working Ada County employers. Gem County, east of Boise along the Boise River corridor, includes smaller communities like Emmett that attract buyers seeking rural acreage within an hour of the capital.',
-        'Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Pacific Northwest, and Texas into Idaho. Compare Boise against Meridian for family suburban demand, Eagle for premium properties, and Nampa–Caldwell for value-focused entry points linked from /moving-to/idaho.',
+        'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Pacific Northwest, and Texas into Idaho. Compare Boise against Meridian for family suburban demand, Eagle for premium properties, and Nampa–Caldwell for value-focused entry points linked from /moving-to/idaho.',
       ],
     },
   ],
@@ -151,7 +151,7 @@ export const boiseIdContent: CityHubContent = {
     },
     {
       title: 'Browse Ada County local movers',
-      description: '10 vetted companies with ratings, services, and county cost data.',
+      description: '10 checked companies with ratings, services, and county cost data.',
       href: '/local-movers/idaho/ada',
     },
     {

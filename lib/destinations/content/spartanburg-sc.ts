@@ -118,7 +118,7 @@ export const spartanburgScContent: CityHubContent = {
       heading: 'County-level mover coverage across the Spartanburg corridor',
       paragraphs: [
         'Spartanburg County is the primary jurisdiction for Spartanburg, Greer, Boiling Springs, Duncan, Lyman, Wellford, and the full I-85 automotive and logistics belt. Cherokee County to the east covers Gaffney and additional industrial spillover where Spartanburg and Greenville regional crews frequently cross county lines. Greenville County neighbors Spartanburg to the west — many households commute between counties, and interstate carriers often stage deliveries from shared Upstate hubs serving both markets.',
-        'Our Spartanburg County directory lists 5–10 vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides experienced with BMW-corridor corporate relocations and Greer subdivision deliveries. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and Ohio into the Carolinas Piedmont. Pair a reputable interstate linehaul carrier with a Spartanburg County local crew for final-mile shuttle service when your Greer subdivision or gated community requires it. Cross-link to our Greenville, Myrtle Beach, and Hilton Head guides if you are still deciding between Upstate manufacturing affordability, Grand Strand coastal living, and Lowcountry island retirement.',
+        'Our Spartanburg County directory lists 5–10 checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides experienced with BMW-corridor corporate relocations and Greer subdivision deliveries. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and Ohio into the Carolinas Piedmont. Pair a reputable interstate linehaul carrier with a Spartanburg County local crew for final-mile shuttle service when your Greer subdivision or gated community requires it. Cross-link to our Greenville, Myrtle Beach, and Hilton Head guides if you are still deciding between Upstate manufacturing affordability, Grand Strand coastal living, and Lowcountry island retirement.',
       ],
     },
   ],
@@ -159,7 +159,7 @@ export const spartanburgScContent: CityHubContent = {
     },
     {
       title: 'Browse Spartanburg County local movers',
-      description: '10 vetted companies with Greer, Spartanburg, and I-85 corridor experience.',
+      description: '10 checked companies with Greer, Spartanburg, and I-85 corridor experience.',
       href: '/local-movers/south-carolina/spartanburg',
     },
     {

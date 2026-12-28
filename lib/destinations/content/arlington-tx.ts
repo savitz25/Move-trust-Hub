@@ -25,7 +25,7 @@ export const arlingtonTxContent: CityHubContent = {
       '2026 interstate moving costs to Arlington TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Arlington — the entertainment capital of the Dallas–Fort Worth metro and home to AT&T Stadium, Globe Life Field, and Six Flags — combines central Tarrant County affordability, DFW spillover demand, and a family-friendly suburban core between Dallas and Fort Worth. California, Illinois, Louisiana, and Oklahoma consistently rank among the largest origin states for corporate transferees, entertainment-industry professionals, and households seeking DFW access without Plano or Frisco price premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Tarrant County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Arlington — the entertainment capital of the Dallas–Fort Worth metro and home to AT&T Stadium, Globe Life Field, and Six Flags — combines central Tarrant County affordability, DFW spillover demand, and a family-friendly suburban core between Dallas and Fort Worth. California, Illinois, Louisiana, and Oklahoma consistently rank among the largest origin states for corporate transferees, entertainment-industry professionals, and households seeking DFW access without Plano or Frisco price premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Tarrant County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into the DFW entertainment corridor, relocating from Los Angeles or Chicago for lower taxes and stronger purchasing power, or moving a young family from Louisiana into a south Arlington subdivision, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Arlington moves involve central DFW logistics that generic state guides overlook: stadium-event weekend traffic near the entertainment district, I-20 and I-30 merge congestion, new-construction shuttle trucks on narrow suburban streets, and corporate relocation season (May–August) that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const arlingtonTxContent: CityHubContent = {
     },
     {
       title: 'Browse Tarrant County local movers',
-      description: '10+ vetted companies with entertainment-district, suburban, and DFW move experience.',
+      description: '10+ checked companies with entertainment-district, suburban, and DFW move experience.',
       href: '/local-movers/texas/tarrant',
     },
     {

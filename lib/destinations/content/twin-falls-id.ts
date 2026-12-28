@@ -118,7 +118,7 @@ export const twinFallsIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Magic Valley',
       paragraphs: [
         'Twin Falls County is the primary jurisdiction for Twin Falls, Kimberly, Filer, and Hansen. Jerome County covers Jerome, Hazelton, and I-84 corridor industrial-residential communities. Cassia County includes Burley, Oakley, and agricultural towns along US-30 toward the Utah border.',
-        'Our county directories list 5–10 vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Utah into southern Idaho via I-84.',
+        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Utah into southern Idaho via I-84.',
         'If your destination is a canyon-rim custom home or rural agricultural property, confirm whether your carrier has experience with Snake River accessorials and whether local storage is available near Twin Falls if your closing date shifts. Magic Valley specialists understand valley logistics — generic national brokers sometimes underestimate canyon long-carry and driveway access costs.',
       ],
     },
@@ -127,7 +127,7 @@ export const twinFallsIdContent: CityHubContent = {
     {
       title: '2026 Full Moving Guide to Twin Falls',
       description:
-        'Neighborhoods, canyon-property timing, I-84 corridor prep, and a printable mover-vetting checklist.',
+        'Neighborhoods, canyon-property timing, I-84 corridor prep, and a printable mover-checking checklist.',
       href: '/insurance/resources/guides/moving-to-twin-falls-2026',
     },
     {
@@ -142,7 +142,7 @@ export const twinFallsIdContent: CityHubContent = {
     },
     {
       title: 'Browse Twin Falls County local movers',
-      description: '10 vetted companies with ratings, services, and Twin Falls cost data.',
+      description: '10 checked companies with ratings, services, and Twin Falls cost data.',
       href: '/local-movers/idaho/twin-falls',
     },
     {

@@ -25,7 +25,7 @@ export const mountJulietTnContent: CityHubContent = {
       '2026 interstate moving costs to Mount Juliet TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Mount Juliet — one of Wilson County\'s fastest-growing family suburbs and a top Nashville-adjacent inbound market in 2026 — combines Percy Priest Lake recreation, the Providence marketplace retail corridor, and highly rated schools within 25 minutes of downtown Nashville. Young families from Illinois, California, Georgia, and Ohio, plus remote workers seeking suburban amenities, consistently choose Mount Juliet for new construction, lake-access neighborhoods, and a family-friendly pace distinct from Williamson County premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Wilson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Mount Juliet — one of Wilson County\'s fastest-growing family suburbs and a top Nashville-adjacent inbound market in 2026 — combines Percy Priest Lake recreation, the Providence marketplace retail corridor, and highly rated schools within 25 minutes of downtown Nashville. Young families from Illinois, California, Georgia, and Ohio, plus remote workers seeking suburban amenities, consistently choose Mount Juliet for new construction, lake-access neighborhoods, and a family-friendly pace distinct from Williamson County premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wilson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a young family from Georgia into a Providence-area new build, moving from Ohio into a lake-access neighborhood near Percy Priest, or transferring a remote-work household from Illinois into a Mount Juliet subdivision with top-rated school zoning, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Mount Juliet moves involve Middle Tennessee logistics that generic Nashville guides overlook: Providence marketplace corridor traffic on Mt. Juliet Road, new-subdivision cul-de-sacs that cannot fit 53-foot trailers, lake-community access roads, and I-40 eastbound commuter congestion — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const mountJulietTnContent: CityHubContent = {
     },
     {
       title: 'Browse Wilson County local movers',
-      description: '10+ vetted companies with suburban, new-build, and lake-community move experience.',
+      description: '10+ checked companies with suburban, new-build, and lake-community move experience.',
       href: '/local-movers/tennessee/wilson',
     },
     {

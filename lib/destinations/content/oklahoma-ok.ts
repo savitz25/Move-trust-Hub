@@ -138,7 +138,7 @@ export const oklahomaClusterContent: OklahomaClusterContent = {
     },
     {
       title: 'Browse Oklahoma County local movers',
-      description: 'Oklahoma City metro vetted movers with FMCSA data.',
+      description: 'Oklahoma City metro checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/oklahoma',
     },
     {

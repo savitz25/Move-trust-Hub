@@ -45,7 +45,7 @@ import { TrustMark } from '@/components/network/trust-mark';
 
 export const metadata = buildResourceMetadata(
   METHODOLOGY_PAGE_PATH,
-  'Methodology — How We Vet & Source Mover Data',
+  'Methodology — How We Check & Source Mover Data',
   'Move Trust Hub methodology under The Ask Trust Hub Standard: the research evidence we show, FMCSA data use, review policy, independence, data sources, limitations, and corrections. No Trust Score.'
 );
 
@@ -102,7 +102,7 @@ export default async function HowWeScoreMoversPage() {
           <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
             {DIRECTORY_INDEPENDENCE_TAGLINE} Part of the Ask Trust Hub network — common ownership,
             separated research and listing order, no paid placements. This is the canonical
-            methodology for research evidence, review policy, FMCSA data use, and how we vet
+            methodology for research evidence, review policy, FMCSA data use, and how we check
             listings under The Ask Trust Hub Standard.
           </p>
           <div className="mt-4">
@@ -116,7 +116,7 @@ export default async function HowWeScoreMoversPage() {
             className="mt-5 flex flex-wrap gap-2 text-xs font-medium"
           >
             {[
-              { href: '#how-we-vet', label: 'How we vet' },
+              { href: '#how-we-vet', label: 'How we check' },
               { href: '#entity-matching', label: 'Entity matching' },
               { href: '#interstate-intrastate', label: 'Interstate vs local' },
               { href: '#reputation-score', label: 'Research evidence' },
@@ -156,14 +156,14 @@ export default async function HowWeScoreMoversPage() {
       </div>
 
       <div className="container mx-auto px-4 py-12 max-w-4xl space-y-12">
-        {/* How we vet */}
+        {/* Anchor retained for compatibility; visible wording uses "check." */}
         <section id="how-we-vet" className="scroll-mt-24">
           <div className="flex items-start gap-3 mb-6">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-emerald-500/10">
               <ClipboardCheck className="h-5 w-5 text-emerald-700" aria-hidden="true" />
             </div>
             <div>
-              <h2 className="text-2xl font-semibold tracking-tight">How we vet our movers</h2>
+              <h2 className="text-2xl font-semibold tracking-tight">How we check movers</h2>
               <p className="text-muted-foreground mt-2 leading-relaxed">{HOW_WE_VET_INTRO}</p>
             </div>
           </div>
@@ -224,7 +224,7 @@ export default async function HowWeScoreMoversPage() {
             </li>
           </ul>
           <p className="text-sm text-muted-foreground mt-4 leading-relaxed">
-            When we cannot confidently match a record, we do not invent “verified” status. Internal
+            When we cannot confidently match a record, we do not imply that it has been checked. Internal
             pipeline details stay operational; this page documents the consumer-facing standard only.
           </p>
         </section>
@@ -240,7 +240,7 @@ export default async function HowWeScoreMoversPage() {
               <p>
                 Primary evidence is FMCSA USDOT identity, operating authority, out-of-service and
                 safety context from SAFER / related public FMCSA systems. Authority status is the
-                floor for “FMCSA Verified” style presentation.
+                floor for an “FMCSA record checked” presentation.
               </p>
             </div>
             <div className="rounded-xl border bg-card p-5 text-sm leading-relaxed text-muted-foreground">

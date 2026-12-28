@@ -119,7 +119,7 @@ export const phoenixAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Phoenix metro',
       paragraphs: [
-        'Maricopa County is the primary jurisdiction for Phoenix, Scottsdale, Tempe, Mesa, Glendale, and the full Valley of the Sun urban footprint. Pinal County to the south — including Maricopa and Casa Grande — serves commuters seeking lower housing costs with I-10 access to Phoenix employers. Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides.',
+        'Maricopa County is the primary jurisdiction for Phoenix, Scottsdale, Tempe, Mesa, Glendale, and the full Valley of the Sun urban footprint. Pinal County to the south — including Maricopa and Casa Grande — serves commuters seeking lower housing costs with I-10 access to Phoenix employers. Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides.',
         'For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Midwest, Pacific Northwest, and Texas into Arizona on I-10 and I-17. Compare Phoenix against Scottsdale for luxury and golf-community deliveries, Tempe for ASU campus-area logistics, and Gilbert or Chandler for East Valley family suburban demand — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your gated community, downtown high-rise, or new-build subdivision requires final-mile shuttle service.',
       ],
     },
@@ -183,7 +183,7 @@ export const phoenixAzContent: CityHubContent = {
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Phoenix metro vetted companies with ratings, services, and county cost data.',
+      description: 'Phoenix metro checked companies with ratings, services, and county cost data.',
       href: '/local-movers/arizona/maricopa',
     },
     {

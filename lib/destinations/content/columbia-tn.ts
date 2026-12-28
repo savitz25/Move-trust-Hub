@@ -25,7 +25,7 @@ export const columbiaTnContent: CityHubContent = {
       '2026 interstate moving costs to Columbia TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Columbia — historic Mule Town on the Duck River, 45 minutes south of Nashville — offers one of Middle Tennessee\'s most affordable inbound markets in 2026, with walkable downtown charm, Maury County acreage, and housing costs well below Davidson and Williamson counties. Illinois, Georgia, Ohio, and Kentucky households increasingly choose Columbia as a value alternative to Nashville metro premiums while keeping I-65 corridor access to Music City jobs. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Maury County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Columbia — historic Mule Town on the Duck River, 45 minutes south of Nashville — offers one of Middle Tennessee\'s most affordable inbound markets in 2026, with walkable downtown charm, Maury County acreage, and housing costs well below Davidson and Williamson counties. Illinois, Georgia, Ohio, and Kentucky households increasingly choose Columbia as a value alternative to Nashville metro premiums while keeping I-65 corridor access to Music City jobs. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Maury County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from Chicago into a Columbia historic-district bungalow, relocating a family from Atlanta into a new-build subdivision off Bear Creek Pike, or moving a full household from Ohio to a Maury County property with barn and workshop space, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Columbia moves involve Middle Tennessee logistics that generic Nashville guides overlook: narrow streets in the historic Mule Town square, rural gravel driveways in southern Maury County, I-65 and I-840 interchange traffic, and Williamson County spillover for families comparing both sides of the Nashville corridor — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const columbiaTnContent: CityHubContent = {
     },
     {
       title: 'Browse Maury County local movers',
-      description: 'Vetted companies with historic-district, suburban, and rural move experience.',
+      description: 'Checked companies with historic-district, suburban, and rural move experience.',
       href: '/local-movers/tennessee/maury',
     },
     {

@@ -164,7 +164,7 @@ export const chandlerAzContent: CityHubContent = {
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Chandler and Silicon Desert vetted companies with ratings, services, and county cost data.',
+      description: 'Chandler and Silicon Desert checked companies with ratings, services, and county cost data.',
       href: '/local-movers/arizona/maricopa',
     },
     {

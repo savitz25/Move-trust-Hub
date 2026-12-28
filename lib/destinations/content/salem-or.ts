@@ -155,7 +155,7 @@ export const salemOrContent: CityHubContent = {
     },
     {
       title: 'Browse Marion County local movers',
-      description: 'Salem and Keizer vetted movers with ratings and county cost data.',
+      description: 'Salem and Keizer checked movers with ratings and county cost data.',
       href: '/local-movers/oregon/marion',
     },
     {

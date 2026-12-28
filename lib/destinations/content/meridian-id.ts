@@ -115,7 +115,7 @@ export const meridianIdContent: CityHubContent = {
       heading: 'Ada and Canyon County coverage for Meridian deliveries',
       paragraphs: [
         'Meridian sits in Ada County — the same jurisdiction as Boise and Eagle — so our Ada County local mover directory is your primary resource for last-mile and intrastate jobs. Canyon County, immediately west, covers Nampa and Caldwell where some Meridian commuters work or where dual-location households store overflow goods.',
-        'Interstate carriers serving Meridian typically run lanes from California, Washington, Oregon, and Utah year-round. Summer peaks can extend delivery spreads by several days; build flexibility into your closing timeline. If you are storing goods temporarily between closings, confirm whether your carrier offers warehouse-in-transit options or whether a local Canyon County company handles short-term storage near the I-84 corridor. Browse /local-movers/idaho/ada for vetted local companies and compare national interstate carriers through our /compare tool alongside FMCSA verification at /resources/fmcsa.',
+        'Interstate carriers serving Meridian typically run lanes from California, Washington, Oregon, and Utah year-round. Summer peaks can extend delivery spreads by several days; build flexibility into your closing timeline. If you are storing goods temporarily between closings, confirm whether your carrier offers warehouse-in-transit options or whether a local Canyon County company handles short-term storage near the I-84 corridor. Browse /local-movers/idaho/ada for checked local companies and compare national interstate carriers through our /compare tool alongside FMCSA verification at /resources/fmcsa.',
       ],
     },
   ],
@@ -147,7 +147,7 @@ export const meridianIdContent: CityHubContent = {
     },
     {
       title: 'Browse Ada County local movers',
-      description: 'Meridian, Boise, and Eagle vetted movers with FMCSA data.',
+      description: 'Meridian, Boise, and Eagle checked movers with FMCSA data.',
       href: '/local-movers/idaho/ada',
     },
     {

@@ -117,7 +117,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
       heading: 'County-level mover coverage across the Tucson metro and Marana corridor',
       paragraphs: [
         'Pima County covers Tucson, Marana, Oro Valley, and southern suburbs from desert floor to Catalina Foothills elevations. Marana\'s northwest I-10 corridor adds fast-growing master-planned options for families seeking newer construction below Phoenix price tags.',
-        'Our county directories list vetted movers with FMCSA licensing, Google ratings, and cost guides. Compare Tucson against Phoenix, Scottsdale, and Gilbert guides at /moving-to/arizona — Tucson wins on mountain scenery and lower costs; Phoenix wins on job density. Interstate shipments crossing state lines require FMCSA-licensed carriers; verify licensing before deposit.',
+        'Our county directories list checked movers with FMCSA licensing, Google ratings, and cost guides. Compare Tucson against Phoenix, Scottsdale, and Gilbert guides at /moving-to/arizona — Tucson wins on mountain scenery and lower costs; Phoenix wins on job density. Interstate shipments crossing state lines require FMCSA-licensed carriers; verify licensing before deposit.',
       ],
     },
   ],
@@ -158,7 +158,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     },
     {
       title: 'Browse Pima County local movers',
-      description: 'Tucson, Marana, and southern Arizona vetted companies with ratings and county cost data.',
+      description: 'Tucson, Marana, and southern Arizona checked companies with ratings and county cost data.',
       href: '/local-movers/arizona/pima',
     },
     {

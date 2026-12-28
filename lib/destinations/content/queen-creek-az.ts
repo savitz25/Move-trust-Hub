@@ -169,7 +169,7 @@ export const queenCreekAzContent: CityHubContent = {
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Queen Creek and East Valley vetted companies with ratings, services, and county cost data.',
+      description: 'Queen Creek and East Valley checked companies with ratings, services, and county cost data.',
       href: '/local-movers/arizona/maricopa',
     },
     {

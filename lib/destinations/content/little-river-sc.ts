@@ -24,7 +24,7 @@ export const littleRiverScContent: CityHubContent = {
       '2026 interstate moving costs to Little River SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Little River sits at the northern gateway to the Grand Strand — where Calabash-style seafood waterfront dining meets Intracoastal Waterway living and easy access to the North Carolina border. Retirees, second-home buyers, and families relocating from the Northeast and Midwest choose this quieter Horry County corridor for lower taxes, waterfront proximity, and a slower coastal pace than central Myrtle Beach. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Little River sits at the northern gateway to the Grand Strand — where Calabash-style seafood waterfront dining meets Intracoastal Waterway living and easy access to the North Carolina border. Retirees, second-home buyers, and families relocating from the Northeast and Midwest choose this quieter Horry County corridor for lower taxes, waterfront proximity, and a slower coastal pace than central Myrtle Beach. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a Pennsylvania rowhouse, relocating a full household from Ohio, or moving a waterfront condo inventory from New Jersey, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where Intracoastal homes, marina-adjacent properties, and NC-border spillover communities each carry different access rules that affect your delivery day.',
@@ -130,7 +130,7 @@ export const littleRiverScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and northern Strand move experience.',
+      description: '10+ checked companies with ratings, services, and northern Strand move experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {

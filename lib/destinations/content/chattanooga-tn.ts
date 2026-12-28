@@ -25,7 +25,7 @@ export const chattanoogaTnContent: CityHubContent = {
       '2026 interstate moving costs to Chattanooga TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Chattanooga — Tennessee\'s Gig City and a top inbound market for outdoor enthusiasts and remote tech workers in 2026 — pairs fiber-connected downtown innovation with Lookout Mountain trails, the Tennessee River, and neighborhoods like North Shore, Southside, and Signal Mountain at costs well below Nashville. EPB fiber, Volkswagen and Amazon logistics employment, and a progressive startup scene draw Atlanta transplants, Midwest remote workers, and Northeast professionals seeking mountain-and-river lifestyle without big-metro premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Hamilton County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Chattanooga — Tennessee\'s Gig City and a top inbound market for outdoor enthusiasts and remote tech workers in 2026 — pairs fiber-connected downtown innovation with Lookout Mountain trails, the Tennessee River, and neighborhoods like North Shore, Southside, and Signal Mountain at costs well below Nashville. EPB fiber, Volkswagen and Amazon logistics employment, and a progressive startup scene draw Atlanta transplants, Midwest remote workers, and Northeast professionals seeking mountain-and-river lifestyle without big-metro premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Hamilton County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Atlanta into a North Shore loft, moving a young family from Chicago into a Signal Mountain subdivision with trail access, or transferring a remote-work household from Detroit into a Southside mixed-use building steps from the Walnut Street Bridge, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Chattanooga moves involve East Tennessee logistics that generic Tennessee guides overlook: Lookout Mountain grade restrictions, riverfront parking on Market Street, narrow historic streets in St. Elmo, and bridge traffic on I-24 and I-75 — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const chattanoogaTnContent: CityHubContent = {
     },
     {
       title: 'Browse Hamilton County local movers',
-      description: '10+ vetted companies with mountain, riverfront, and suburban move experience.',
+      description: '10+ checked companies with mountain, riverfront, and suburban move experience.',
       href: '/local-movers/tennessee/hamilton',
     },
     {

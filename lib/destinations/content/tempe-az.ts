@@ -163,7 +163,7 @@ export const tempeAzContent: CityHubContent = {
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Tempe and Phoenix metro vetted companies with ratings and services.',
+      description: 'Tempe and Phoenix metro checked companies with ratings and services.',
       href: '/local-movers/arizona/maricopa',
     },
     {

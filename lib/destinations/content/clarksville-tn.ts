@@ -25,7 +25,7 @@ export const clarksvilleTnContent: CityHubContent = {
       '2026 interstate moving costs to Clarksville TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Clarksville — Tennessee\'s fifth-largest city and the civilian hub for Fort Campbell — combines military PCS volume, high affordability relative to Nashville and coastal metros, and a diverse inbound population from Texas, California, Georgia, and Kentucky. No state income tax, growing healthcare and logistics employment, and housing costs well below the Nashville metro draw military families, veterans, and value-seeking households in 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Montgomery County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Clarksville — Tennessee\'s fifth-largest city and the civilian hub for Fort Campbell — combines military PCS volume, high affordability relative to Nashville and coastal metros, and a diverse inbound population from Texas, California, Georgia, and Kentucky. No state income tax, growing healthcare and logistics employment, and housing costs well below the Nashville metro draw military families, veterans, and value-seeking households in 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Montgomery County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are executing a PCS order to Fort Campbell with household goods in transit, relocating from Texas or California for affordability and quality of life, or moving a family from Georgia into a Sango subdivision with room to grow, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Clarksville moves involve north Middle Tennessee logistics that generic guides overlook: PCS season delivery windows tied to base housing, I-24 corridor traffic between Nashville and Clarksville, new-construction subdivision access on narrow streets, and coordination with off-base landlords — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const clarksvilleTnContent: CityHubContent = {
     },
     {
       title: 'Browse Montgomery County local movers',
-      description: '10+ vetted companies with military PCS, suburban, and downtown move experience.',
+      description: '10+ checked companies with military PCS, suburban, and downtown move experience.',
       href: '/local-movers/tennessee/montgomery',
     },
     {

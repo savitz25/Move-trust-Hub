@@ -161,7 +161,7 @@ export const normanOkContent: CityHubContent = {
     },
     {
       title: 'Browse Cleveland County local movers',
-      description: 'Norman and south OKC metro vetted movers with FMCSA data.',
+      description: 'Norman and south OKC metro checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/cleveland',
     },
     {

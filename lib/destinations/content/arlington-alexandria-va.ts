@@ -169,7 +169,7 @@ export const arlingtonAlexandriaVaContent: CityHubContent = {
     },
     {
       title: 'Browse Arlington County local movers',
-      description: '10+ vetted companies with high-rise, Metro-adjacent, and Pentagon-corridor experience.',
+      description: '10+ checked companies with high-rise, Metro-adjacent, and Pentagon-corridor experience.',
       href: '/local-movers/virginia/arlington',
     },
     {

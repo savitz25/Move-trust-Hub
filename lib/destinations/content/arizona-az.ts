@@ -162,7 +162,7 @@ export const arizonaClusterContent: ArizonaClusterContent = {
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Phoenix metro vetted movers with FMCSA data.',
+      description: 'Phoenix metro checked movers with FMCSA data.',
       href: '/local-movers/arizona/maricopa',
     },
     {

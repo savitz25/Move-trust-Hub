@@ -154,7 +154,7 @@ export const roanokeVaContent: CityHubContent = {
     },
     {
       title: 'Browse Roanoke city local movers',
-      description: '10+ vetted companies with downtown, hillside, and valley move experience.',
+      description: '10+ checked companies with downtown, hillside, and valley move experience.',
       href: '/local-movers/virginia/roanoke',
     },
     {

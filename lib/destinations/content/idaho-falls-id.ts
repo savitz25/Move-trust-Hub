@@ -118,7 +118,7 @@ export const idahoFallsIdContent: CityHubContent = {
       heading: 'County-level mover coverage across eastern Idaho',
       paragraphs: [
         'Bonneville County is the primary jurisdiction for Idaho Falls, Ammon, Shelley, and Iona. Jefferson County covers Rigby, Roberts, and upper-valley agricultural-residential communities between Idaho Falls and Rexburg. Madison County includes Rexburg, Sugar City, and the BYU-Idaho university corridor with distinct academic-year turnover patterns.',
-        'Our county directories list 5–10 vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, Utah, and Texas into eastern Idaho via I-15 and US-20.',
+        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, Utah, and Texas into eastern Idaho via I-15 and US-20.',
         'If your relocation is employer-sponsored through INL or a regional hospital system, confirm whether your carrier coordinates with corporate relocation timelines and whether temporary storage near Idaho Falls is available if closing dates shift. Eastern Idaho specialists understand upper-valley logistics — generic national brokers sometimes underestimate rural accessorial costs.',
       ],
     },
@@ -127,7 +127,7 @@ export const idahoFallsIdContent: CityHubContent = {
     {
       title: '2026 Full Moving Guide to Idaho Falls',
       description:
-        'Neighborhoods, INL timing, Yellowstone corridor prep, and a printable mover-vetting checklist.',
+        'Neighborhoods, INL timing, Yellowstone corridor prep, and a printable mover-checking checklist.',
       href: '/insurance/resources/guides/moving-to-idaho-falls-2026',
     },
     {
@@ -142,7 +142,7 @@ export const idahoFallsIdContent: CityHubContent = {
     },
     {
       title: 'Browse Bonneville County local movers',
-      description: '10 vetted companies with ratings, services, and Idaho Falls cost data.',
+      description: '10 checked companies with ratings, services, and Idaho Falls cost data.',
       href: '/local-movers/idaho/bonneville',
     },
     {

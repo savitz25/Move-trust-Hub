@@ -155,7 +155,7 @@ export const corvallisOrContent: CityHubContent = {
     },
     {
       title: 'Browse Benton County local movers',
-      description: 'Corvallis vetted movers with ratings, services, and county cost data.',
+      description: 'Corvallis checked movers with ratings, services, and county cost data.',
       href: '/local-movers/oregon/benton',
     },
     {

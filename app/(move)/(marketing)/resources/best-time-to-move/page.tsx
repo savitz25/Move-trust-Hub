@@ -25,7 +25,7 @@ import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 
 const TITLE = 'Best Time to Move Interstate in 2026: Seasonal Pricing & Tips';
 const DESCRIPTION =
-  'Discover the best time to move interstate in 2026. Compare peak vs off-peak pricing, weather risks, and booking windows. Use our free calculator and browse verified movers on MoveTrustHub.com.';
+  'Discover the best time to move interstate in 2026. Compare peak vs off-peak pricing, weather risks, and booking windows. Use our free calculator and browse the mover directory on MoveTrustHub.com.';
 
 const quickReference = [
   {
@@ -171,7 +171,7 @@ const planningSteps = [
   },
   {
     step: '03',
-    title: 'Compare at least 3 verified movers',
+    title: 'Compare at least 3 movers',
     items: [
       'Never trust a phone estimate without a virtual or in-person survey',
       'Compare binding vs non-binding estimates side by side',
@@ -713,7 +713,7 @@ export default function BestTimeToMovePage() {
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Let Move Trust Hub strip the stress out of your upcoming relocation. We do the heavy
-              lifting of vetting carriers so you don&apos;t have to — with no paid placements and no
+              work of checking carrier records — with no paid placements and no
               affiliations.
             </p>
 

@@ -18,24 +18,24 @@ const HUB_BADGES: Record<HubId, { label: string; detail: string; href?: string }
       href: '/resources/fmcsa',
     },
     {
-      label: 'How we vet movers',
+      label: 'How we check movers',
       detail: 'USDOT, active authority, insurance, and out-of-service checks — curated, not scraped',
       href: '/about/methodology#how-we-vet',
     },
     {
-      label: 'No proprietary score',
-      detail: 'FMCSA records and attributed reviews are shown. There is no TrustHub score and no paid ranking.',
+      label: 'Source records, shown separately',
+      detail: 'FMCSA records and attributed reviews stay separate. You decide.',
       href: methodologyHref('vetting'),
     },
     { label: 'Verify Yourself', detail: 'Confirm licensing on FMCSA.gov before booking', href: '/verify-dot' },
   ],
   lender: [
-    { label: 'NMLS Verified', detail: 'License checks via NMLS Consumer Access' },
-    { label: 'FDIC BankFind Sourced', detail: 'Bank data verified against FDIC records' },
+    { label: 'NMLS record checked', detail: 'License checks via NMLS Consumer Access' },
+    { label: 'FDIC BankFind sourced', detail: 'Bank data checked against FDIC records' },
     { label: 'CFPB Data', detail: 'Complaint transparency from public CFPB records' },
   ],
   insurance: [
-    { label: 'DOI Verified', detail: 'State Department of Insurance license checks' },
+    { label: 'DOI license checked', detail: 'State Department of Insurance license checks' },
     { label: 'NAIC Standards', detail: 'Aligned with national insurance oversight' },
   ],
 };

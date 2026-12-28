@@ -152,7 +152,7 @@ export const bendOrContent: CityHubContent = {
     },
     {
       title: 'Browse Deschutes County local movers',
-      description: '10 vetted Bend-area companies with ratings, services, and county cost data.',
+      description: '10 checked Bend-area companies with ratings, services, and county cost data.',
       href: '/local-movers/oregon/deschutes',
     },
     {

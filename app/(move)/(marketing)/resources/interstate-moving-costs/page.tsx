@@ -276,7 +276,7 @@ export default function InterstateMovingCostsPage() {
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Costs vary significantly based on move specifics. The following figures represent
-              typical market ranges for 2026 based on industry data and verified mover reports.
+              typical market ranges for 2026 based on industry data and published mover reports.
               Actual prices require personalized quotes.
             </p>
 

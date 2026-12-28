@@ -25,7 +25,7 @@ export const houstonTxContent: CityHubContent = {
       '2026 interstate moving costs to Houston TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Houston — America\'s energy capital and the nation\'s most diverse major metro — combines global port logistics, Texas Medical Center employment, NASA Johnson Space Center proximity, and international communities across the Woodlands, Katy, and Sugar Land corridors with no state income tax in 2026. California, Louisiana, Illinois, and New York consistently rank among the largest origin states for energy-sector transferees, medical professionals, and families seeking Gulf Coast affordability. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Harris County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Houston — America\'s energy capital and the nation\'s most diverse major metro — combines global port logistics, Texas Medical Center employment, NASA Johnson Space Center proximity, and international communities across the Woodlands, Katy, and Sugar Land corridors with no state income tax in 2026. California, Louisiana, Illinois, and New York consistently rank among the largest origin states for energy-sector transferees, medical professionals, and families seeking Gulf Coast affordability. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Harris County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting an energy-sector transfer into Houston\'s corporate corridor, relocating from Los Angeles or Chicago for lower taxes and medical-center employment, or moving an international household from New York into a Katy or Sugar Land suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Houston moves involve Gulf Coast logistics that generic state guides overlook: I-10 and I-45 corridor congestion, hurricane-season contingency planning June through November, flood-zone elevation requirements in certain neighborhoods, and energy-sector relocation season that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const houstonTxContent: CityHubContent = {
     },
     {
       title: 'Browse Harris County local movers',
-      description: '10+ vetted companies with Medical Center, downtown, and suburban move experience.',
+      description: '10+ checked companies with Medical Center, downtown, and suburban move experience.',
       href: '/local-movers/texas/harris',
     },
     {

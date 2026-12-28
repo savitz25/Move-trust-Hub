@@ -117,7 +117,7 @@ export const oklahomaCityOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the OKC metro',
       paragraphs: [
         'Oklahoma County is the primary jurisdiction for Oklahoma City, Midwest City, Del City, and much of the urban core employers rely on. Canadian County covers Yukon, Mustang, Piedmont, and Edmond — many families live north of the capital while working OKC aerospace, energy, and healthcare employers. Cleveland County includes Norman, Moore, and south-metro communities popular with University of Oklahoma faculty, staff, and students who want campus proximity with suburban housing options.',
-        'Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into Oklahoma. Compare Oklahoma City against Edmond for top-ranked suburban schools, Norman for university-town lifestyle, and Tulsa for a Deco District and Gathering Place alternative linked from /moving-to/oklahoma.',
+        'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into Oklahoma. Compare Oklahoma City against Edmond for top-ranked suburban schools, Norman for university-town lifestyle, and Tulsa for a Deco District and Gathering Place alternative linked from /moving-to/oklahoma.',
         'Pair a reputable interstate linehaul carrier with an Oklahoma County local crew when your destination requires final-mile shuttle service — common in Bricktown, the Plaza District, and newer Edmond streets built for residential traffic rather than tractor-trailers. Cross-link to our Edmond and Norman guides if you are still deciding between urban OKC and suburban alternatives before locking in a delivery address.',
       ],
     },
@@ -159,7 +159,7 @@ export const oklahomaCityOkContent: CityHubContent = {
     },
     {
       title: 'Browse Oklahoma County local movers',
-      description: '10 vetted companies with ratings, services, and county cost data.',
+      description: '10 checked companies with ratings, services, and county cost data.',
       href: '/local-movers/oklahoma/oklahoma',
     },
     {

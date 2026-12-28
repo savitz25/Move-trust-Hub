@@ -154,7 +154,7 @@ export const stillwaterOkContent: CityHubContent = {
     },
     {
       title: 'Browse Payne County local movers',
-      description: 'Stillwater and OSU corridor vetted movers with FMCSA data.',
+      description: 'Stillwater and OSU corridor checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/payne',
     },
     {

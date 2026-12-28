@@ -159,7 +159,7 @@ export const bentonBryantArContent: CityHubContent = {
     },
     {
       title: 'Browse Saline County local movers',
-      description: 'Benton and Bryant vetted movers with FMCSA data and ratings.',
+      description: 'Benton and Bryant checked movers with FMCSA data and ratings.',
       href: '/local-movers/arkansas/saline',
     },
     {

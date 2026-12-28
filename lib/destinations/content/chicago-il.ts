@@ -173,7 +173,7 @@ export const chicagoIlContent: CityHubContent = {
     },
     {
       title: 'Browse Cook County local movers',
-      description: 'Chicago and Cook County vetted companies with urban and high-rise move experience.',
+      description: 'Chicago and Cook County checked companies with urban and high-rise move experience.',
       href: '/local-movers/illinois/cook',
     },
     {

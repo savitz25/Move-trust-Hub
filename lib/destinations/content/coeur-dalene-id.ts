@@ -118,7 +118,7 @@ export const coeurDaleneIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Idaho Panhandle',
       paragraphs: [
         "Kootenai County is the primary jurisdiction for Coeur d'Alene, Post Falls, Hayden, Rathdrum, and Spirit Lake. Benewah County covers St. Maries, Plummer, and rural lake communities along the lower Coeur d'Alene chain. Both counties share Spokane metro spillover demand and seasonal tourism traffic that can affect crew scheduling.",
-        'Our county directories list 5–10 vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90.',
+        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90.',
         "If your destination is a second home or seasonal property, confirm whether your carrier can accommodate off-season delivery windows and whether local storage is available near Coeur d'Alene if your closing date shifts. Panhandle movers with lake and mountain experience handle these scenarios routinely — generic national brokers sometimes underestimate accessorial costs.",
       ],
     },
@@ -127,7 +127,7 @@ export const coeurDaleneIdContent: CityHubContent = {
     {
       title: "2026 Full Moving Guide to Coeur d'Alene",
       description:
-        'Neighborhoods, lakefront timing, winter pass prep, and a printable mover-vetting checklist.',
+        'Neighborhoods, lakefront timing, winter pass prep, and a printable mover-checking checklist.',
       href: '/insurance/resources/guides/moving-to-coeur-dalene-2026',
     },
     {
@@ -142,7 +142,7 @@ export const coeurDaleneIdContent: CityHubContent = {
     },
     {
       title: 'Browse Kootenai County local movers',
-      description: "10 vetted companies with ratings, services, and Coeur d'Alene cost data.",
+      description: "10 checked companies with ratings, services, and Coeur d'Alene cost data.",
       href: '/local-movers/idaho/kootenai',
     },
     {

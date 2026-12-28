@@ -176,7 +176,7 @@ export const greenvilleScContent: CityHubContent = {
     },
     {
       title: 'Browse Greenville County local movers',
-      description: '10+ vetted companies with downtown, suburban, and historic-district move experience.',
+      description: '10+ checked companies with downtown, suburban, and historic-district move experience.',
       href: '/local-movers/south-carolina/greenville',
     },
     {

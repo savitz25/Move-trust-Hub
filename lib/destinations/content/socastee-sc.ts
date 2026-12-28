@@ -24,7 +24,7 @@ export const socasteeScContent: CityHubContent = {
       '2026 interstate moving costs to Socastee SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Socastee is the Grand Strand\'s practical inland suburb — an established Horry County community between Myrtle Beach and Conway where US-501 and Highway 17 connect affordable single-family neighborhoods to Intracoastal access without oceanfront condo premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Socastee for value-oriented housing, straightforward truck access, and a residential pace minutes from the beach. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Socastee is the Grand Strand\'s practical inland suburb — an established Horry County community between Myrtle Beach and Conway where US-501 and Highway 17 connect affordable single-family neighborhoods to Intracoastal access without oceanfront condo premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Socastee for value-oriented housing, straightforward truck access, and a residential pace minutes from the beach. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a three-bedroom suburban home from Pennsylvania, moving from a New Jersey townhouse, or downsizing from an Ohio ranch into a Socastee single-family neighborhood, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where US-501 summer traffic, Intracoastal-adjacent properties, and mixed-age housing stock each present different move logistics that brokers often underestimate.',
@@ -130,7 +130,7 @@ export const socasteeScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and inland Grand Strand move experience.',
+      description: '10+ checked companies with ratings, services, and inland Grand Strand move experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {

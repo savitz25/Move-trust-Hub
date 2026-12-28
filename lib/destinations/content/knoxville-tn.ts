@@ -31,7 +31,7 @@ export const knoxvilleTnContent: CityHubContent = {
       '2026 interstate moving costs to Knoxville TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Knoxville — posting a top-10 inbound ratio among mid-size metros in 2026 — combines University of Tennessee and Oak Ridge National Laboratory employment, Great Smoky Mountains access, and a cost of living well below Nashville with a revitalized Market Square downtown. Chicago, Detroit, Atlanta, and New York households increasingly choose Knoxville for research careers, remote work, and four-season outdoor living without coastal price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Knox and Anderson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Knoxville — posting a top-10 inbound ratio among mid-size metros in 2026 — combines University of Tennessee and Oak Ridge National Laboratory employment, Great Smoky Mountains access, and a cost of living well below Nashville with a revitalized Market Square downtown. Chicago, Detroit, Atlanta, and New York households increasingly choose Knoxville for research careers, remote work, and four-season outdoor living without coastal price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Knox and Anderson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating for a UT faculty appointment, transferring into ORNL\'s research corridor in Oak Ridge, moving a young family from Chicago into a Farragut subdivision, or downsizing from Detroit into a West Knoxville home with mountain views, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Knoxville moves involve East Tennessee logistics that generic statewide guides overlook: mountain-grade driveways in rural Knox County, UT campus-area turnover compressing summer delivery windows, I-40 and I-75 interchange traffic, and historic Fort Sanders street parking limits — all legitimate cost drivers that should appear in writing before you book.',
@@ -163,7 +163,7 @@ export const knoxvilleTnContent: CityHubContent = {
     },
     {
       title: '2026 Moving Guide to Knoxville',
-      description: 'Neighborhoods, timing, and mover-vetting checklist.',
+      description: 'Neighborhoods, timing, and mover-checking checklist.',
       href: '/insurance/resources/guides/moving-to-knoxville-2026',
     },
     {

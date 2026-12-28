@@ -163,7 +163,7 @@ export const scottsdaleAzContent: CityHubContent = {
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: 'Scottsdale and Phoenix metro vetted companies with ratings and services.',
+      description: 'Scottsdale and Phoenix metro checked companies with ratings and services.',
       href: '/local-movers/arizona/maricopa',
     },
     {

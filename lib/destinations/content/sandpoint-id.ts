@@ -118,7 +118,7 @@ export const sandpointIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Sandpoint corridor',
       paragraphs: [
         'Bonner County is the primary jurisdiction for Sandpoint, Ponderay, Dover, Priest River, and Clark Fork. Boundary County covers Bonners Ferry, Naples, and rural communities along the northern Panhandle. Both counties share seasonal tourism traffic and mountain terrain that distinguish them from Treasure Valley mover markets.',
-        'Our county directories list 5–10 vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90 and US-95.',
+        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Montana into the Idaho Panhandle via I-90 and US-95.',
         'If your destination is a Schweitzer-area vacation home or lakefront seasonal property, confirm whether your carrier can accommodate off-season delivery windows and whether local storage is available near Sandpoint if your closing date shifts. Panhandle specialists with mountain-road experience handle these scenarios routinely — generic national brokers sometimes underestimate shuttle and long-carry accessorials.',
       ],
     },
@@ -127,7 +127,7 @@ export const sandpointIdContent: CityHubContent = {
     {
       title: '2026 Full Moving Guide to Sandpoint',
       description:
-        'Neighborhoods, Schweitzer timing, winter pass prep, and a printable mover-vetting checklist.',
+        'Neighborhoods, Schweitzer timing, winter pass prep, and a printable mover-checking checklist.',
       href: '/insurance/resources/guides/moving-to-sandpoint-2026',
     },
     {
@@ -142,7 +142,7 @@ export const sandpointIdContent: CityHubContent = {
     },
     {
       title: 'Browse Bonner County local movers',
-      description: '10 vetted companies with ratings, services, and Sandpoint cost data.',
+      description: '10 checked companies with ratings, services, and Sandpoint cost data.',
       href: '/local-movers/idaho/bonner',
     },
     {

@@ -155,7 +155,7 @@ export const eugeneOrContent: CityHubContent = {
     },
     {
       title: 'Browse Lane County local movers',
-      description: 'Eugene and Springfield vetted movers with ratings and county cost data.',
+      description: 'Eugene and Springfield checked movers with ratings and county cost data.',
       href: '/local-movers/oregon/lane',
     },
     {

@@ -154,7 +154,7 @@ export const jenksOkContent: CityHubContent = {
     },
     {
       title: 'Browse Tulsa County local movers',
-      description: 'Jenks and Tulsa metro vetted movers with FMCSA data.',
+      description: 'Jenks and Tulsa metro checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/tulsa',
     },
     {

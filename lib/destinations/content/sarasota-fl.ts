@@ -26,7 +26,7 @@ export const sarasotaFlContent: CityHubContent = {
       '2026 interstate moving costs to Sarasota FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Sarasota blends Gulf Coast beaches, a world-class arts scene anchored by the Ringling Museum, and a walkable downtown where retirees and younger professionals converge in 2026 — from Siesta Key\'s powder-sand shores to Lakewood Ranch master-planned living in neighboring Manatee County. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Sarasota County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Sarasota blends Gulf Coast beaches, a world-class arts scene anchored by the Ringling Museum, and a walkable downtown where retirees and younger professionals converge in 2026 — from Siesta Key\'s powder-sand shores to Lakewood Ranch master-planned living in neighboring Manatee County. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Sarasota County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Chicago with a corporate transfer into a downtown Sarasota high-rise, moving a Michigan household into a Siesta Key waterfront condo, or downsizing from New York into a Gulf Coast bungalow near the opera house and Bayfront Park, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Sarasota moves involve Gulf Coast logistics that inland guides overlook: bridge traffic to barrier islands, HOA move windows in gated Lakewood Ranch communities, sand and salt-air protection for flooring, and snowbird-season scheduling that tightens southbound carrier availability October through April.',
@@ -131,7 +131,7 @@ export const sarasotaFlContent: CityHubContent = {
     },
     {
       title: 'Browse Sarasota County local movers',
-      description: '10+ vetted companies with island, waterfront, and downtown move experience.',
+      description: '10+ checked companies with island, waterfront, and downtown move experience.',
       href: '/local-movers/florida/sarasota',
     },
     {

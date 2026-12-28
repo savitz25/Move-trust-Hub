@@ -117,7 +117,7 @@ export const portlandOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Portland metro',
       paragraphs: [
         'Multnomah County is the primary jurisdiction for Portland, Gresham, and Troutdale. Washington County covers Beaverton, Hillsboro, Tigard, and Lake Oswego — many commuters live west of Portland while working urban employers or Silicon Forest campuses. Clackamas County, south and east along the I-205 corridor, includes Oregon City, Happy Valley, and Milwaukie for families seeking suburban schools with MAX and freeway commute access.',
-        'Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Portland against Hillsboro and Beaverton for Silicon Forest tech employment, and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
+        'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into Oregon. Compare Portland against Hillsboro and Beaverton for Silicon Forest tech employment, and Bend for outdoor-focused Central Oregon lifestyle linked from /moving-to/oregon.',
       ],
     },
   ],
@@ -152,7 +152,7 @@ export const portlandOrContent: CityHubContent = {
     },
     {
       title: 'Browse Multnomah County local movers',
-      description: '10 vetted Portland-area companies with ratings, services, and county cost data.',
+      description: '10 checked Portland-area companies with ratings, services, and county cost data.',
       href: '/local-movers/oregon/multnomah',
     },
     {

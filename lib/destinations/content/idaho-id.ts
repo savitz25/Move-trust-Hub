@@ -144,7 +144,7 @@ export const idahoClusterContent: IdahoClusterContent = {
     },
     {
       title: 'Browse Ada County local movers',
-      description: 'Boise, Meridian, and Eagle vetted movers with FMCSA data.',
+      description: 'Boise, Meridian, and Eagle checked movers with FMCSA data.',
       href: '/local-movers/idaho/ada',
     },
     {

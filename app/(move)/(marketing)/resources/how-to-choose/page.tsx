@@ -59,11 +59,11 @@ export default function HowToChoose() {
       <ul>
         <li>Active USDOT and MC numbers</li>
         <li>“Satisfactory” or “Conditional” safety rating (avoid “Unsatisfactory”)</li>
-        <li>Low complaint-to-shipment ratio (our directory shows this clearly)</li>
+        <li>The FMCSA complaint count, when a real count exists</li>
         <li>Proof of insurance on file</li>
       </ul>
       <p>
-        Our <Link href="/companies">Mover Directory</Link> already pulls and displays this data so you don’t have to hunt through government websites.
+        Our <Link href="/companies">Mover Directory</Link> shows these records when available and links you back to official sources for your own check.
       </p>
 
       <h2 id="reputation-score">3. Look at the Evidence, Not Just Star Ratings</h2>

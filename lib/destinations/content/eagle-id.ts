@@ -106,7 +106,7 @@ export const eagleIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Eagle delivery',
       paragraphs: [
-        'Premium destinations demand premium vetting. Start with FMCSA verification, then filter for carriers experienced with shuttle logistics, fragile goods handling, and multi-crew unload days. Move Trust Hub combines federal safety data with Google, BBB, and Trustpilot signals so you can research before sales calls begin.',
+        'Premium destinations demand premium checking. Start with FMCSA verification, then filter for carriers experienced with shuttle logistics, fragile goods handling, and multi-crew unload days. Move Trust Hub combines federal safety data with Google, BBB, and Trustpilot signals so you can research before sales calls begin.',
         'Walk your access path before quoting. Gated communities, curved foothill driveways, low tree canopies, and gravel approaches may prevent 53-foot trailers from reaching the garage. Reputable carriers document shuttle truck needs, long carries, and piano or safe handling in writing. Under-disclosed access is the leading cause of invoice disputes on Eagle deliveries.',
         'Consider valuation and packing tiers carefully. High-end furnishings justify full-value protection and professional packing for antiques, wine collections, and oversized art. Binding not-to-exceed estimates after a video survey are especially valuable when inventory volume and accessorials are both elevated. Read our scam avoidance guide before paying more than a modest booking deposit.',
       ],
@@ -115,7 +115,7 @@ export const eagleIdContent: CityHubContent = {
       heading: 'Ada and Gem County coverage for Eagle moves',
       paragraphs: [
         'Eagle is located in Ada County alongside Boise and Meridian — our Ada County local mover directory is the primary resource for intrastate and last-mile support. Gem County to the east includes rural parcels and hobby farms that some Eagle buyers maintain as secondary land holdings; those addresses may require separate logistics planning.',
-        'Interstate carriers on California, Pacific Northwest, and Colorado lanes serve Eagle year-round, but summer peak demand narrows delivery windows. Coordinate with HOAs, builders, and property managers for gate codes, COI requirements, and approved move hours. If your property includes a shop, barn, or casita, disclose those structures in your inventory — Eagle households frequently underestimate outbuilding contents until moving week. Browse /local-movers/idaho/ada for vetted local companies and use /compare to evaluate national interstate carriers on equal footing.',
+        'Interstate carriers on California, Pacific Northwest, and Colorado lanes serve Eagle year-round, but summer peak demand narrows delivery windows. Coordinate with HOAs, builders, and property managers for gate codes, COI requirements, and approved move hours. If your property includes a shop, barn, or casita, disclose those structures in your inventory — Eagle households frequently underestimate outbuilding contents until moving week. Browse /local-movers/idaho/ada for checked local companies and use /compare to evaluate national interstate carriers on equal footing.',
       ],
     },
   ],
@@ -147,7 +147,7 @@ export const eagleIdContent: CityHubContent = {
     },
     {
       title: 'Browse Ada County local movers',
-      description: 'Eagle, Boise, and Meridian vetted movers with FMCSA data.',
+      description: 'Eagle, Boise, and Meridian checked movers with FMCSA data.',
       href: '/local-movers/idaho/ada',
     },
     {

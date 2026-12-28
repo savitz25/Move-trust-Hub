@@ -25,7 +25,7 @@ export const jacksonvilleFlContent: CityHubContent = {
       '2026 interstate moving costs to Jacksonville FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Jacksonville — Florida\'s largest city by land area and a top-five inbound metro in 2026 — combines Atlantic beaches, a revitalized downtown along the St. Johns River, and neighborhoods like Riverside, San Marco, and Mandarin at price points well below South Florida. Naval Station Mayport, NAS Jacksonville, and a growing finance-and-logistics job base draw military families, remote workers, and Northeast transplants seeking space and value. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Duval County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Jacksonville — Florida\'s largest city by land area and a top-five inbound metro in 2026 — combines Atlantic beaches, a revitalized downtown along the St. Johns River, and neighborhoods like Riverside, San Marco, and Mandarin at price points well below South Florida. Naval Station Mayport, NAS Jacksonville, and a growing finance-and-logistics job base draw military families, remote workers, and Northeast transplants seeking space and value. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Duval County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are transferring with a military PCS order to NAS Jacksonville, relocating a corporate household from New York into a Riverside bungalow, or moving a young family from Ohio into a Mandarin subdivision with room for a boat on the St. Johns River, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Jacksonville moves involve northeast Florida logistics that generic Florida guides overlook: Dames Point and Buckman bridge traffic, beach-town parking on Atlantic Beach and Jax Beach, flood-zone awareness along the river, and military housing timelines that compress delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     },
     {
       title: 'Browse Duval County local movers',
-      description: '10+ vetted companies with military, beach, and suburban move experience.',
+      description: '10+ checked companies with military, beach, and suburban move experience.',
       href: '/local-movers/florida/duval',
     },
     {

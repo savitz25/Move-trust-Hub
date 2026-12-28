@@ -25,7 +25,7 @@ export const wendellZebulonNcContent: CityHubContent = {
       '2026 interstate moving costs to Wendell and Zebulon NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Wendell and Zebulon — among Wake County\'s fastest-growing municipalities in 2026 — capture Research Triangle spillover with mega-developments like Wendell Falls, new-build inventory at prices below closer-in Raleigh, and eastern Wake County access to RTP employment and RDU airport. New York, New Jersey, Florida, and California consistently rank among the largest origin states for young families, remote workers, and corporate transferees priced out of inner-Triangle neighborhoods. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Wake and Johnston County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Wendell and Zebulon — among Wake County\'s fastest-growing municipalities in 2026 — capture Research Triangle spillover with mega-developments like Wendell Falls, new-build inventory at prices below closer-in Raleigh, and eastern Wake County access to RTP employment and RDU airport. New York, New Jersey, Florida, and California consistently rank among the largest origin states for young families, remote workers, and corporate transferees priced out of inner-Triangle neighborhoods. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wake and Johnston County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from New Jersey into a Wendell Falls townhome, moving a young family from Florida into a Zebulon new-build subdivision, or accepting a Research Triangle corporate transfer while targeting eastern Wake County affordability, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Wendell and Zebulon moves involve eastern Wake County logistics that generic Raleigh guides overlook: Wendell Falls and master-planned community narrow-street shuttle trucks, new-construction HOA move-day scheduling, US-64 and I-540 corridor congestion, and late-spring tech hiring peaks that compress May–August delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     },
     {
       title: 'Browse Wake County local movers',
-      description: '10+ vetted companies with Wendell Falls and eastern Wake new-build experience.',
+      description: '10+ checked companies with Wendell Falls and eastern Wake new-build experience.',
       href: '/local-movers/north-carolina/wake',
     },
     {

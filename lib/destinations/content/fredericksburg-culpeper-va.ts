@@ -156,7 +156,7 @@ export const fredericksburgCulpeperVaContent: CityHubContent = {
     },
     {
       title: 'Browse Fredericksburg local movers',
-      description: '10+ vetted companies with historic-district, Stafford, and I-95 corridor experience.',
+      description: '10+ checked companies with historic-district, Stafford, and I-95 corridor experience.',
       href: '/local-movers/virginia/fredericksburg',
     },
     {

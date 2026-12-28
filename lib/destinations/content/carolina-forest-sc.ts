@@ -24,7 +24,7 @@ export const carolinaForestScContent: CityHubContent = {
       '2026 interstate moving costs to Carolina Forest SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Carolina Forest is Horry County\'s fastest-growing master-planned suburb — a family-oriented inland community built around golf courses, gated neighborhoods, and new-construction streets minutes from Myrtle Beach without oceanfront premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Carolina Forest for top-rated schools, community amenities, and suburban new-build inventory that inland Grand Strand markets struggle to match. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Carolina Forest is Horry County\'s fastest-growing master-planned suburb — a family-oriented inland community built around golf courses, gated neighborhoods, and new-construction streets minutes from Myrtle Beach without oceanfront premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Carolina Forest for top-rated schools, community amenities, and suburban new-build inventory that inland Grand Strand markets struggle to match. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a four-bedroom suburban home from New York, moving a golf-community household from Pennsylvania, or downsizing from a Midwest colonial into a Carolina Forest townhome, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where gated golf communities, new-build HOA rules, and still-paving streets can make or break your delivery day if a broker prices your move like a generic suburban drop-off.',
@@ -130,7 +130,7 @@ export const carolinaForestScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and master-planned community move experience.',
+      description: '10+ checked companies with ratings, services, and master-planned community move experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {

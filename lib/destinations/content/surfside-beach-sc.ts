@@ -24,7 +24,7 @@ export const surfsideBeachScContent: CityHubContent = {
       '2026 interstate moving costs to Surfside Beach SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Surfside Beach — officially nicknamed the Family Beach — offers a quieter Grand Strand alternative with a beloved fishing pier, walkable residential streets, and a town council that prioritizes family-friendly coastal living between Myrtle Beach and Garden City. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers serving Surfside Pier, the oceanfront grid, and inland neighborhoods along US-17 Business. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Surfside Beach — officially nicknamed the Family Beach — offers a quieter Grand Strand alternative with a beloved fishing pier, walkable residential streets, and a town council that prioritizes family-friendly coastal living between Myrtle Beach and Garden City. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers serving Surfside Pier, the oceanfront grid, and inland neighborhoods along US-17 Business. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from a Northeast suburban home into a Surfside Beach ranch near the pier, moving a rental turnover inventory for a vacation property, or delivering a full household from the Midwest into a canal-adjacent neighborhood, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where compact beach-town streets, summer parking restrictions near Surfside Pier, and Myrtle Beach spillover traffic can affect delivery logistics if your carrier has not scoped the route in advance.',
@@ -130,7 +130,7 @@ export const surfsideBeachScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and Family Beach delivery experience.',
+      description: '10+ checked companies with ratings, services, and Family Beach delivery experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {

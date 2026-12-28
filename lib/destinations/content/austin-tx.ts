@@ -25,7 +25,7 @@ export const austinTxContent: CityHubContent = {
       '2026 interstate moving costs to Austin TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Austin — Silicon Hills tech hub and the Live Music Capital of the World — combines venture-backed employment, Hill Country outdoor lifestyle, and a young-professional demographic with no state income tax in 2026. California, New York, Illinois, and Washington consistently rank among the largest origin states for tech transferees, remote workers, and creatives priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Travis County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Austin — Silicon Hills tech hub and the Live Music Capital of the World — combines venture-backed employment, Hill Country outdoor lifestyle, and a young-professional demographic with no state income tax in 2026. California, New York, Illinois, and Washington consistently rank among the largest origin states for tech transferees, remote workers, and creatives priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Travis County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a tech transfer into Austin\'s Silicon Hills corridor, relocating from San Francisco or Seattle for lower taxes and Hill Country access, or moving a young family from Brooklyn into a Round Rock or Cedar Park suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Austin moves involve Central Texas logistics that generic state guides overlook: I-35 corridor congestion, downtown high-rise COI requirements, Hill Country driveway access on steep grades, and SXSW-and-summer festival traffic that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -157,7 +157,7 @@ export const austinTxContent: CityHubContent = {
     },
     {
       title: 'Browse Travis County local movers',
-      description: '10+ vetted companies with downtown, East Austin, and Domain move experience.',
+      description: '10+ checked companies with downtown, East Austin, and Domain move experience.',
       href: '/local-movers/texas/travis',
     },
     {

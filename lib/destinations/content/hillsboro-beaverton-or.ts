@@ -152,7 +152,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     },
     {
       title: 'Browse Washington County local movers',
-      description: '10 vetted Hillsboro and Beaverton companies with ratings and county cost data.',
+      description: '10 checked Hillsboro and Beaverton companies with ratings and county cost data.',
       href: '/local-movers/oregon/washington',
     },
     {

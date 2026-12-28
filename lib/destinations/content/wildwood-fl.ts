@@ -24,7 +24,7 @@ export const wildwoodFlContent: CityHubContent = {
       '2026 interstate moving costs to Wildwood FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Wildwood sits at the center of one of Florida\'s fastest-growing suburban corridors — minutes from The Villages, along the I-75 and Florida Turnpike crossroads, with affordable housing drawing Midwest and Northeast households to new construction communities across Sumter County. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Sumter County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Wildwood sits at the center of one of Florida\'s fastest-growing suburban corridors — minutes from The Villages, along the I-75 and Florida Turnpike crossroads, with affordable housing drawing Midwest and Northeast households to new construction communities across Sumter County. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Sumter County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Michigan into a new-build home off CR-466, downsizing from Ohio into a 55+ community near Oxford, or moving a full household from New Jersey to a Wildwood subdivision with room for a golf cart garage, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Wildwood moves involve unique logistics: active-adult community move-day restrictions, new-construction streets still under county paving schedules, I-75 and Turnpike interchange traffic, and rapid suburban sprawl where GPS coordinates sometimes outpace postal addresses — all of which affect your final price if they are not disclosed upfront.',
@@ -128,7 +128,7 @@ export const wildwoodFlContent: CityHubContent = {
     },
     {
       title: 'Browse Sumter County local movers',
-      description: '10+ vetted companies with 55+ community, suburban, and new-build move experience.',
+      description: '10+ checked companies with 55+ community, suburban, and new-build move experience.',
       href: '/local-movers/florida/sumter',
     },
     {

@@ -132,7 +132,7 @@ export const oregonClusterContent: OregonClusterContent = {
     },
     {
       title: 'Browse Multnomah County local movers',
-      description: 'Portland vetted movers with FMCSA data.',
+      description: 'Portland checked movers with FMCSA data.',
       href: '/local-movers/oregon/multnomah',
     },
     {

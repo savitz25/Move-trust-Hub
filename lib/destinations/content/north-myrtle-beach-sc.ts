@@ -24,7 +24,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
       '2026 interstate moving costs to North Myrtle Beach SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'North Myrtle Beach anchors the northern Grand Strand — where shag dance halls line Main Street, Cherry Grove Pier stretches into the Atlantic, and family-friendly beaches draw retirees and second-home buyers from the Northeast and Midwest. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers serving Cherry Grove, Ocean Drive, Barefoot Resort, and the Little River corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'North Myrtle Beach anchors the northern Grand Strand — where shag dance halls line Main Street, Cherry Grove Pier stretches into the Atlantic, and family-friendly beaches draw retirees and second-home buyers from the Northeast and Midwest. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers serving Cherry Grove, Ocean Drive, Barefoot Resort, and the Little River corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a Cherry Grove oceanfront condo, downsizing from a Pennsylvania rowhouse into a Barefoot Resort villa, or moving a full household into a Main Street-adjacent neighborhood, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where summer rental turnover, gated-community shuttle rules, and shag-festival weekend traffic can complicate delivery scheduling if your carrier has not planned for Grand Strand logistics.',
@@ -150,7 +150,7 @@ export const northMyrtleBeachScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and Grand Strand delivery experience.',
+      description: '10+ checked companies with ratings, services, and Grand Strand delivery experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {

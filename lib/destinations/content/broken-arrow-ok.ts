@@ -154,7 +154,7 @@ export const brokenArrowOkContent: CityHubContent = {
     },
     {
       title: 'Browse Tulsa County local movers',
-      description: 'Broken Arrow and Tulsa metro vetted movers with FMCSA data.',
+      description: 'Broken Arrow and Tulsa metro checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/tulsa',
     },
     {

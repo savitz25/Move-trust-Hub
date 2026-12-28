@@ -25,7 +25,7 @@ export const naplesFlContent: CityHubContent = {
       '2026 interstate moving costs to Naples FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Naples — one of America\'s most affluent small-city markets — draws Northeast retirees, seasonal snowbirds, and luxury homebuyers to Gulf Coast beaches, championship golf communities, and white-tablecloth dining along 5th Avenue South and Third Street South. Collier County\'s premium coastal lifestyle commands higher moving budgets than most Florida metros, but delivers walkable downtown elegance, powder-sand shores, and gated estates unmatched on the southwest coast. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Collier County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Naples — one of America\'s most affluent small-city markets — draws Northeast retirees, seasonal snowbirds, and luxury homebuyers to Gulf Coast beaches, championship golf communities, and white-tablecloth dining along 5th Avenue South and Third Street South. Collier County\'s premium coastal lifestyle commands higher moving budgets than most Florida metros, but delivers walkable downtown elegance, powder-sand shores, and gated estates unmatched on the southwest coast. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Collier County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a Massachusetts estate into a Pelican Bay high-rise, relocating a Chicago household into a Grey Oaks golf community home, or moving art, wine, and antiques into a 5th Avenue South penthouse, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Naples moves involve southwest Florida logistics that inland guides overlook: gated-community shuttle requirements, golf-course-path restrictions, snowbird-season scheduling that books premium carriers months ahead, and white-glove expectations for high-value household goods — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const naplesFlContent: CityHubContent = {
     },
     {
       title: 'Browse Collier County local movers',
-      description: '10+ vetted companies with luxury, gated-community, and high-rise move experience.',
+      description: '10+ checked companies with luxury, gated-community, and high-rise move experience.',
       href: '/local-movers/florida/collier',
     },
     {

@@ -160,7 +160,7 @@ export const edmondOkContent: CityHubContent = {
     },
     {
       title: 'Browse Oklahoma County local movers',
-      description: 'Edmond and OKC metro vetted movers with FMCSA data and ratings.',
+      description: 'Edmond and OKC metro checked movers with FMCSA data and ratings.',
       href: '/local-movers/oklahoma/oklahoma',
     },
     {

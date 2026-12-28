@@ -427,7 +427,7 @@ export default function InterstateMovingInsurancePage() {
             </h2>
             <p className="mb-4 leading-relaxed text-muted-foreground">
               If damage or loss occurs, reputable movers maintain transparent claims processes.
-              Track records in FMCSA data and verified reviews help identify reliable partners.
+              FMCSA records and attributed reviews provide separate facts to compare before choosing.
             </p>
             <ol className="space-y-3">
               {claimsSteps.map((step, index) => (
@@ -482,7 +482,7 @@ export default function InterstateMovingInsurancePage() {
               <Link href="/companies" className="text-primary underline underline-offset-2">
                 mover directory
               </Link>{' '}
-              to research verified companies before booking.
+              to research listed companies before booking.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <Button asChild size="lg">

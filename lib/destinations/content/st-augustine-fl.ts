@@ -24,7 +24,7 @@ export const stAugustineFlContent: CityHubContent = {
       '2026 interstate moving costs to St. Augustine FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'St. Augustine — the oldest continuously occupied European-established city in the continental United States — draws Northeast retirees, remote workers, and history-minded families to its Spanish colonial streets, Castillo de San Marcos waterfront, and Atlantic beaches. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted St. Johns County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'St. Augustine — the oldest continuously occupied European-established city in the continental United States — draws Northeast retirees, remote workers, and history-minded families to its Spanish colonial streets, Castillo de San Marcos waterfront, and Atlantic beaches. Our independent directory lets you compare FMCSA-licensed interstate movers and checked St. Johns County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a Pennsylvania colonial into a Vilano Beach condo, relocating a corporate household from New Jersey to a Nocatee master-planned community, or moving antiques and artwork into a historic St. George Street carriage house, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. St. Augustine moves involve unique logistics: narrow colonial-era streets in the historic district, tourism-season traffic on US-1 and A1A, flood-zone awareness near the Matanzas River, and HOA rules in fast-growing suburbs like Nocatee and World Golf Village — all of which affect your final price if they are not disclosed upfront.',
@@ -128,7 +128,7 @@ export const stAugustineFlContent: CityHubContent = {
     },
     {
       title: 'Browse St. Johns County local movers',
-      description: '10+ vetted companies with historic-district, beach, and suburban move experience.',
+      description: '10+ checked companies with historic-district, beach, and suburban move experience.',
       href: '/local-movers/florida/st-johns',
     },
     {

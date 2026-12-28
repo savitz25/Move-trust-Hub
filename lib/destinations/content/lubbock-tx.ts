@@ -25,7 +25,7 @@ export const lubbockTxContent: CityHubContent = {
       '2026 interstate moving costs to Lubbock TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Lubbock — the Hub City of West Texas and home to Texas Tech University — combines prairie affordability, a growing healthcare sector, and a laid-back college-town lifestyle at price points well below Austin, DFW, and Houston. California, Oklahoma, New Mexico, and in-state Texas relocations consistently rank among the largest origin markets for faculty hires, medical professionals, and families seeking space without coastal housing premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Lubbock County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Lubbock — the Hub City of West Texas and home to Texas Tech University — combines prairie affordability, a growing healthcare sector, and a laid-back college-town lifestyle at price points well below Austin, DFW, and Houston. California, Oklahoma, New Mexico, and in-state Texas relocations consistently rank among the largest origin markets for faculty hires, medical professionals, and families seeking space without coastal housing premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Lubbock County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a Texas Tech faculty or staff position, relocating from California or Oklahoma for West Texas affordability, or moving a young family into a South Lubbock or Wolfforth suburban home, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Lubbock moves involve West Texas logistics that generic state guides overlook: I-27 and US-84 corridor routing, wind and dust-storm loading delays, limited 53-foot trailer access on older Tech Terrace streets, and August university move-in season that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const lubbockTxContent: CityHubContent = {
     },
     {
       title: 'Browse Lubbock County local movers',
-      description: '10+ vetted companies with university, suburban, and prairie move experience.',
+      description: '10+ checked companies with university, suburban, and prairie move experience.',
       href: '/local-movers/texas/lubbock',
     },
     {

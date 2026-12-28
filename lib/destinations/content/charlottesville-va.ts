@@ -154,7 +154,7 @@ export const charlottesvilleVaContent: CityHubContent = {
     },
     {
       title: 'Browse Albemarle County local movers',
-      description: '10+ vetted companies with Crozet, Keswick, and suburban move experience.',
+      description: '10+ checked companies with Crozet, Keswick, and suburban move experience.',
       href: '/local-movers/virginia/albemarle',
     },
     {

@@ -158,7 +158,7 @@ export const conwayArContent: CityHubContent = {
     },
     {
       title: 'Browse Faulkner County local movers',
-      description: 'Conway City of Colleges vetted movers with FMCSA data and ratings.',
+      description: 'Conway City of Colleges checked movers with FMCSA data and ratings.',
       href: '/local-movers/arkansas/faulkner',
     },
     {

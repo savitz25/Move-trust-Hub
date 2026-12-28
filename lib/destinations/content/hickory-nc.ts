@@ -25,7 +25,7 @@ export const hickoryNcContent: CityHubContent = {
       '2026 interstate moving costs to Hickory NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Hickory — Catawba County\'s Blue Ridge foothills hub and one of North Carolina\'s most affordable Charlotte alternatives in 2026 — combines mountain-access geography, furniture-and-manufacturing employment, and housing costs well below Mecklenburg County with four-season living minutes from Lake Hickory and the Pisgah corridor. Florida, New York, Ohio, and Georgia consistently rank among the largest origin states for retirees, remote workers, and families priced out of Charlotte Uptown and Lake Norman premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Catawba County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Hickory — Catawba County\'s Blue Ridge foothills hub and one of North Carolina\'s most affordable Charlotte alternatives in 2026 — combines mountain-access geography, furniture-and-manufacturing employment, and housing costs well below Mecklenburg County with four-season living minutes from Lake Hickory and the Pisgah corridor. Florida, New York, Ohio, and Georgia consistently rank among the largest origin states for retirees, remote workers, and families priced out of Charlotte Uptown and Lake Norman premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Catawba County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from Florida into a foothills ranch near Conover, relocating from Ohio into a Newton lakefront neighborhood, or accepting a Charlotte-area corporate transfer while targeting more affordable Catawba County inventory, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Hickory moves involve foothills logistics that generic Charlotte guides overlook: I-40 and US-321 mountain-grade congestion, rural driveway shuttle requirements in Burke and Alexander county spillover, lakefront narrow-road access near Lake Hickory, and fall leaf-season scheduling on Blue Ridge approach routes — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const hickoryNcContent: CityHubContent = {
     },
     {
       title: 'Browse Catawba County local movers',
-      description: '10+ vetted companies with foothills, lakefront, and suburban move experience.',
+      description: '10+ checked companies with foothills, lakefront, and suburban move experience.',
       href: '/local-movers/north-carolina/catawba',
     },
     {

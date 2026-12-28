@@ -148,7 +148,7 @@ export const bocaRatonFlContent: CityHubContent = {
     },
     {
       title: 'Browse Palm Beach County local movers',
-      description: '10+ vetted companies with ratings, services, and luxury-move experience.',
+      description: '10+ checked companies with ratings, services, and luxury-move experience.',
       href: '/local-movers/florida/palm-beach',
     },
     {

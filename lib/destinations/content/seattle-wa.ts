@@ -167,7 +167,7 @@ export const seattleWaContent: CityHubContent = {
     },
     {
       title: 'Browse King County local movers',
-      description: 'Seattle and King County vetted companies with hillside and urban move experience.',
+      description: 'Seattle and King County checked companies with hillside and urban move experience.',
       href: '/local-movers/washington/king',
     },
     {

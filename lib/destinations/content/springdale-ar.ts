@@ -158,7 +158,7 @@ export const springdaleArContent: CityHubContent = {
     },
     {
       title: 'Browse Washington County local movers',
-      description: 'Springdale and Fayetteville vetted movers with FMCSA data and ratings.',
+      description: 'Springdale and Fayetteville checked movers with FMCSA data and ratings.',
       href: '/local-movers/arkansas/washington',
     },
     {

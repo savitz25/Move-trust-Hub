@@ -24,7 +24,7 @@ export const hollywoodFlContent: CityHubContent = {
       '2026 interstate moving costs to Hollywood FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Hollywood, Florida offers classic South Florida beach living along the iconic Broadwalk — positioned between Fort Lauderdale and Miami with family-friendly neighborhoods, arts-district energy, and more accessible housing than either neighbor. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Broward County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Hollywood, Florida offers classic South Florida beach living along the iconic Broadwalk — positioned between Fort Lauderdale and Miami with family-friendly neighborhoods, arts-district energy, and more accessible housing than either neighbor. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Broward County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from the Midwest with a family household, downsizing from a Northeast suburban home into a Hollywood Beach condo, or moving into downtown Hollywood\'s ArtsPark district, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Hollywood moves involve Broadwalk-area condo protocols, snowbird-season scheduling, and Broward County traffic on I-95 and US-1 — factors that should appear on your written estimate before booking.',
@@ -128,7 +128,7 @@ export const hollywoodFlContent: CityHubContent = {
     },
     {
       title: 'Browse Broward County local movers',
-      description: '10+ vetted companies with beach and suburban move experience.',
+      description: '10+ checked companies with beach and suburban move experience.',
       href: '/local-movers/florida/broward',
     },
     {

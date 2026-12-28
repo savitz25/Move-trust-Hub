@@ -117,7 +117,7 @@ export const buckeyeAzContent: CityHubContent = {
       heading: 'Maricopa County mover coverage across the Buckeye corridor',
       paragraphs: [
         'Buckeye sits in Maricopa County\'s western growth band alongside Goodyear, Surprise, Avondale, and Litchfield Park — communities that share similar new-build logistics, summer heat scheduling, and I-10 / Loop 303 commute patterns into Phoenix, Tempe, and Chandler employers. Many inbound households compare Buckeye against Goodyear and Surprise for corporate-campus proximity or against Queen Creek and Gilbert for East Valley school reputations before locking a ZIP code.',
-        'Our county directories list vetted local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Midwest, and Texas into the Phoenix metro. Compare Buckeye against Goodyear & Surprise for West Valley corporate employment and ballpark-district amenities, and against Maricopa & Casa Grande in Pinal County for even lower housing price points with a longer Phoenix commute — each linked from /moving-to/arizona.',
+        'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Midwest, and Texas into the Phoenix metro. Compare Buckeye against Goodyear & Surprise for West Valley corporate employment and ballpark-district amenities, and against Maricopa & Casa Grande in Pinal County for even lower housing price points with a longer Phoenix commute — each linked from /moving-to/arizona.',
       ],
     },
   ],
@@ -152,7 +152,7 @@ export const buckeyeAzContent: CityHubContent = {
     },
     {
       title: 'Browse Maricopa County local movers',
-      description: '10 vetted West Valley and Phoenix metro companies with ratings and FMCSA data.',
+      description: '10 checked West Valley and Phoenix metro companies with ratings and FMCSA data.',
       href: '/local-movers/arizona/maricopa',
     },
     {

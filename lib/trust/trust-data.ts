@@ -47,14 +47,14 @@ export function buildTrustBadges(stats: DirectoryTrustStats): TrustBadgeItem[] {
     },
     {
       id: 'vetting',
-      label: 'How we vet movers',
+      label: 'How we check movers',
       description: 'USDOT, active authority, insurance, and out-of-service checks explained',
       href: HOW_WE_VET_HREF,
     },
     {
       id: 'methodology',
-      label: 'No proprietary score',
-      description: 'FMCSA records and attributed reviews are shown. There is no TrustHub score and no paid ranking.',
+      label: 'Source records, shown separately',
+      description: 'FMCSA records and attributed reviews stay separate. You decide.',
       href: methodologyHref('reputationScore'),
     },
   ];
@@ -97,7 +97,7 @@ export const reviewHighlights = verifiedDirectoryCompanies
 export const neutralTrustSignals = [
   {
     title: 'Verify FMCSA licensing yourself',
-    body: 'Verified listings include a USDOT number you can look up on the official FMCSA SAFER site before booking. FMCSA licenses movers for interstate (state-to-state) moves.',
+    body: 'Directory listings include a USDOT number you can look up on the official FMCSA SAFER site before booking. FMCSA licenses movers for interstate (state-to-state) moves.',
     href: '/resources/fmcsa',
   },
   {
