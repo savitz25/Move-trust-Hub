@@ -18,12 +18,12 @@ export const exampleMarketContent: CityHubContent = {
     title:
       'Moving to {City}, {ST} ({Year}) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to {City}? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. No lead fees. No paid placements.',
+      'Planning a move to {City}? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. No lead fees. No paid placements.',
     keywords: [
       'moving to {city} {st}',
       '{city} movers',
       'cost to move to {city}',
-      'moving companies {city} {st}',
+      'best moving companies {city} {st}',
     ],
     canonicalPath: '/moving-to/{slug}',
     ogImagePath: '/images/destinations/{slug}-cost-infographic.svg',
@@ -64,7 +64,7 @@ export const exampleMarketContent: CityHubContent = {
   costTableNote: '{peak season + data source note}',
   insightCards: [
     { title: 'Peak Moving Season', body: '{from market.peakSeasonNote}' },
-    { title: 'Prominent Inbound States', body: '{from market.topInboundOrigins.join}' },
+    { title: 'Top Inbound States', body: '{from market.topInboundOrigins.join}' },
     { title: 'Local vs. Interstate', body: '{market-specific}' },
   ],
   bodySections: [

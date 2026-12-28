@@ -7,12 +7,12 @@ export const rockvilleMdContent: CityHubContent = {
     title:
       'Moving to Rockville, MD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Rockville in Montgomery County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse tech/biotech hub, I-270 corridor employment, Rockville Town Square walkability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Rockville in Montgomery County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Diverse tech/biotech hub, I-270 corridor employment, Rockville Town Square walkability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to rockville md',
       'rockville md movers',
       'cost to move to rockville maryland',
-      'moving companies rockville md',
+      'best moving companies rockville md',
       'relocating to montgomery county md',
       'rockville md interstate moving cost 2026',
       'i-270 corridor rockville relocation',
@@ -81,15 +81,15 @@ export const rockvilleMdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Montgomery County as Rockville biotech hiring cycles, I-270 builder closing clusters, and school-district move-in windows compress carrier schedules. Virginia origins benefit from short cross-corridor distances — many Rockville inbound moves are regional rather than cross-country. Rockville Town Square elevator COI fees, King Farm HOA move-day reservations, and Fallsgrove shuttle staging can add $400–$2,800 at destination. Ranges reflect Virginia, Pennsylvania, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 20850 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Montgomery County as Rockville biotech hiring cycles, I-270 builder closing clusters, and school-district move-in windows compress carrier schedules. Virginia origins benefit from short cross-corridor distances — many Rockville inbound moves are regional rather than cross-country. Rockville Town Square elevator COI fees, King Farm HOA move-day reservations, and Fallsgrove shuttle staging can add $400–$2,800 at destination. Ranges reflect Virginia, Pennsylvania, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 20850 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with I-270 biotech hiring cycles, Montgomery County school-district move-in dates, and Rockville Town Square lease turnover. Spring and fall offer more flexible carrier windows on I-270 and I-495 corridors. Book 6–10 weeks ahead for Fallsgrove closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Virginia, Pennsylvania, New York, California, Texas, and Florida are consistently among the largest origin states for Rockville relocations, driven by I-270 biotech corridor employment, Rockville Town Square walkability, Montgomery County school demand, and households trading NoVA, Philadelphia, and coastal premiums for diverse suburban inventory.',
+      title: 'Top Inbound States',
+      body: 'Virginia, Pennsylvania, New York, California, Texas, and Florida consistently rank among the largest origin states for Rockville relocations, driven by I-270 biotech corridor employment, Rockville Town Square walkability, Montgomery County school demand, and households trading NoVA, Philadelphia, and coastal premiums for diverse suburban inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const rockvilleMdContent: CityHubContent = {
       paragraphs: [
         'Montgomery County is the primary jurisdiction for Rockville (ZIP 20850), Bethesda, Silver Spring, and surrounding D.C.-suburb communities on the Maryland side of the Metro corridor. Our Montgomery County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Rockville Town Square tower protocols, King Farm HOA move-day reservations, and Fallsgrove new-subdivision shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Mid-Atlantic and cross-country lanes from Virginia, Pennsylvania, New York, California, Texas, and Florida into Montgomery County. Pair a reputable interstate linehaul carrier with a Montgomery County local crew for final-mile shuttle service when your Rockville Town Square high-rise, King Farm cul-de-sac, or Fallsgrove gated community requires it. Households still weighing Maryland destinations should cross-link to our Bethesda guide for NIH corridor and highest-income comparison, our Silver Spring guide for transit-core diversity, our Columbia guide for Howard County master-planned schools, our Ellicott City guide for historic valley inventory, and our Maryland statewide hub at /moving-to/maryland for side-by-side comparison before you commit to ZIP 20850.',
-        'Biotech hiring volume, I-270 employment density, and Virginia cross-corridor spillover shape neighborhood preferences across Rockville. Technology and healthcare professionals often target Rockville Town Square and Twinbrook for Metro access and I-270 corridor proximity. Families prioritizing master-planned inventory gravitate toward King Farm while preserving Montgomery County school catchments. California and Texas transferees frequently choose Fallsgrove new-build colonials for space at lower per-square-foot costs than coastal metros. Pennsylvania and New York spillover buyers gravitate toward Twinbrook established neighborhoods for walkable amenities without Bethesda premiums. Wherever you land in Rockville, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Biotech hiring volume, I-270 employment density, and Virginia cross-corridor spillover shape neighborhood preferences across Rockville. Technology and healthcare professionals often target Rockville Town Square and Twinbrook for Metro access and I-270 corridor proximity. Families prioritizing master-planned inventory gravitate toward King Farm while preserving Montgomery County school catchments. California and Texas transferees frequently choose Fallsgrove new-build colonials for space at lower per-square-foot costs than coastal metros. Pennsylvania and New York spillover buyers gravitate toward Twinbrook established neighborhoods for walkable amenities without Bethesda premiums. Wherever you land in Rockville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const rockvilleMdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const rockvilleMdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Rockville Town Square COI fees, King Farm HOA move-day reservations, and Fallsgrove shuttle truck staging.',
     },
     {
-      question: 'When should I plan a move to Rockville?',
+      question: 'What is the best time of year to move to Rockville?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Montgomery County on I-270 and I-495 routes. Summer aligns with biotech hiring season and Montgomery County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end technology transfers from California and Texas origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Montgomery County on I-270 and I-495 routes. Summer aligns with biotech hiring season and Montgomery County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end technology transfers from California and Texas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

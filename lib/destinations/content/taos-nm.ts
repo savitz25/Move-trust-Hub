@@ -7,12 +7,12 @@ export const taosNmContent: CityHubContent = {
     title:
       'Moving to Taos, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Taos in Taos County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Artistic mountain town, historic adobe architecture, Taos Ski Valley, hiking and cultural heritage. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Taos in Taos County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Artistic mountain town, historic adobe architecture, Taos Ski Valley, hiking and cultural heritage. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to taos nm',
       'taos nm movers',
       'cost to move to taos new mexico',
-      'moving companies taos nm',
+      'best moving companies taos nm',
       'relocating to taos county nm',
       'taos nm interstate moving cost 2026',
       'taos ski valley relocation movers',
@@ -81,15 +81,15 @@ export const taosNmContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Taos County as Texas and Colorado relocation clusters, summer gallery-season traffic, and ski-valley shoulder-season moves compress carrier availability. Colorado origins benefit from shorter US-285 and US-64 corridor distances; California relocations involve longer transit windows. Taos historic-district shuttle requirements, mountain-grade driveway accessorials, ski-valley winter road constraints, and unpaved Arroyo Seco long carries can add $400–$2,600 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 87571 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Taos County as Texas and Colorado relocation clusters, summer gallery-season traffic, and ski-valley shoulder-season moves compress carrier availability. Colorado origins benefit from shorter US-285 and US-64 corridor distances; California relocations involve longer transit windows. Taos historic-district shuttle requirements, mountain-grade driveway accessorials, ski-valley winter road constraints, and unpaved Arroyo Seco long carries can add $400–$2,600 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 87571 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas and Colorado relocation clusters, Taos gallery and festival season traffic, and summer family moves before the school year. Spring and fall offer more flexible carrier windows on US-64 and NM 68 mountain routes. Book 6–10 weeks ahead for Plaza-area adobe closings during peak windows, and confirm winter delivery contingency language if your move spans November through March when ski-valley roads may require rescheduling.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, Arizona, Colorado, and California are consistently among the largest origin states for Taos relocations, driven by artistic mountain-town lifestyle appeal, Taos Ski Valley recreation access, creative-industry and remote-work migration, and households trading Front Range or coastal premiums for historic adobe character and Sangre de Cristo outdoor recreation.',
+      title: 'Top Inbound States',
+      body: 'Texas, Arizona, Colorado, and California consistently rank among the largest origin states for Taos relocations, driven by artistic mountain-town lifestyle appeal, Taos Ski Valley recreation access, creative-industry and remote-work migration, and households trading Front Range or coastal premiums for historic adobe character and Sangre de Cristo outdoor recreation.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const taosNmContent: CityHubContent = {
       paragraphs: [
         'Taos County is the primary jurisdiction for Taos city (ZIP 87571), Taos Ski Valley corridor addresses, and Arroyo Seco mountain parcels. Our Taos County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic adobe shuttle deliveries, mountain-grade long carries, and cross-state closing coordination from Texas and Colorado origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Taos Northern New Mexico corridor. Pair a reputable interstate linehaul carrier with a Taos County local crew for final-mile shuttle service when your property, narrow historic street, or mountain driveway requires it. Households still weighing New Mexico corridors should cross-link to our Santa Fe guide for arts-capital prestige, our Los Alamos guide for national-laboratory quality of life, our Ruidoso guide for Sierra Blanca resort retirement, our Rio Rancho guide for Intel corridor affordability, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87571.',
-        'Artistic mountain-town living, Taos Ski Valley recreation, and Rio Grande Gorge access shape neighborhood preferences across Taos. Creative professionals often target Plaza and Kit Carson corridors for gallery walkability and studio space. Outdoor enthusiasts gravitate toward ski-valley and Carson National Forest-adjacent blocks for hiking and winter sports access. Retirees frequently choose Ranchos de Taos and valley neighborhoods for adobe character with manageable maintenance. Wherever you land in Taos County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Artistic mountain-town living, Taos Ski Valley recreation, and Rio Grande Gorge access shape neighborhood preferences across Taos. Creative professionals often target Plaza and Kit Carson corridors for gallery walkability and studio space. Outdoor enthusiasts gravitate toward ski-valley and Carson National Forest-adjacent blocks for hiking and winter sports access. Retirees frequently choose Ranchos de Taos and valley neighborhoods for adobe character with manageable maintenance. Wherever you land in Taos County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -147,7 +147,7 @@ export const taosNmContent: CityHubContent = {
     },
     {
       title: 'Moving to Rio Rancho guide',
-      description: 'statewide New Mexico inbound market, Intel corridor, and Sandoval County affordability comparison.',
+      description: '#1 New Mexico inbound market, Intel corridor, and Sandoval County affordability comparison.',
       href: '/moving-to/new-mexico/rio-rancho-nm',
     },
     {
@@ -172,7 +172,7 @@ export const taosNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const taosNmContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include studio equipment, outdoor recreation gear, and home-office setups. Adjust expectations upward for historic-district shuttles, mountain driveway grades, and peak-season US-64 corridor scheduling.',
     },
     {
-      question: 'When should I plan a move to Taos?',
+      question: 'What is the best time of year to move to Taos?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer greater carrier availability into Taos County on mountain routes, outside peak winter snow on ski-valley roads. Summer aligns with Texas and Colorado relocation clusters and gallery-season traffic (May–September) — book 6–10 weeks ahead during peak windows. Winter moves may require contingency language for snow-delayed final-mile deliveries on mountain grades.',
+        'Spring (March–May) and fall (October–November) typically offer the best carrier availability into Taos County on mountain routes, outside peak winter snow on ski-valley roads. Summer aligns with Texas and Colorado relocation clusters and gallery-season traffic (May–September) — book 6–10 weeks ahead during peak windows. Winter moves may require contingency language for snow-delayed final-mile deliveries on mountain grades.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

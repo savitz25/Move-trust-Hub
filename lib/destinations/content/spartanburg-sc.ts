@@ -7,12 +7,12 @@ export const spartanburgScContent: CityHubContent = {
     title:
       'Moving to Spartanburg, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Spartanburg or the I-85 Upstate corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. BMW, Michelin, logistics jobs, Wofford & USC Upstate. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Spartanburg or the I-85 Upstate corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. BMW, Michelin, logistics jobs, Wofford & USC Upstate. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to spartanburg sc',
       'spartanburg movers',
       'cost to move to spartanburg',
-      'moving companies spartanburg',
+      'best moving companies spartanburg',
       'relocating to upstate south carolina',
       'bmw spartanburg relocation movers',
       'spartanburg interstate moving cost 2026',
@@ -28,8 +28,8 @@ export const spartanburgScContent: CityHubContent = {
   heroSubheadline:
     'Spartanburg anchors South Carolina\'s I-85 automotive and logistics corridor — home to BMW\'s largest U.S. manufacturing footprint in Greer, dense Michelin and GE supplier employment, and a growing warehousing sector that draws manufacturing professionals and families from Charlotte, Atlanta, and the Northeast at housing costs well below big-metro premiums. Wofford College, Converse University, and USC Upstate add a strong higher-education base, while Greer, Boiling Springs, and Duncan deliver affordable suburban living minutes from industrial employers. Our independent directory lets you compare FMCSA-licensed interstate movers serving Spartanburg County and the greater Greenville–Spartanburg Upstate. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Spartanburg and its I-85 suburbs are among the fastest-growing inbound moving destinations in South Carolina\'s Upstate for 2026. Whether you are relocating on a BMW or Michelin supplier transfer from New York or Ohio, accepting a logistics or manufacturing role along the Greer industrial corridor, or moving a young family from Florida into an affordable Boiling Springs subdivision, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why manufacturing families and corporate transferees use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Spartanburg and its I-85 suburbs rank among the fastest-growing inbound moving destinations in South Carolina\'s Upstate for 2026. Whether you are relocating on a BMW or Michelin supplier transfer from New York or Ohio, accepting a logistics or manufacturing role along the Greer industrial corridor, or moving a young family from Florida into an affordable Boiling Springs subdivision, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why manufacturing families and corporate transferees use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Spartanburg, Greer, Boiling Springs, Duncan, Lyman, and surrounding Spartanburg County communities — with corridor context for Greenville County spillover and Cherokee County (Gaffney) links along the same I-85 manufacturing belt. Interstate shipments into the Upstate often involve corporate relocation season scheduling, new-build subdivision shuttle requirements, and fiscal-year hiring peaks that tighten carrier availability — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/south-carolina.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const spartanburgScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the Upstate I-85 corridor. BMW and supplier corporate relocation windows and summer family moves compress delivery schedules — book 8–10 weeks ahead when possible. New-build Greer and Duncan subdivisions may require shuttle trucks from I-85 staging areas. Ranges reflect New York, New Jersey, Florida, and Ohio origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the Upstate I-85 corridor. BMW and supplier corporate relocation windows and summer family moves compress delivery schedules — book 8–10 weeks ahead when possible. New-build Greer and Duncan subdivisions may require shuttle trucks from I-85 staging areas. Ranges reflect New York, New Jersey, Florida, and Ohio origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Spartanburg County as manufacturing hiring cycles, supplier corporate transfers, and family moves converge on the I-85 corridor. Fiscal-year corporate relocations in spring and early fall also tighten schedules. Spartanburg\'s sustained automotive and logistics growth keeps shoulder-season demand elevated compared to many mid-size Southern metros.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Florida, and Ohio are consistently among the largest origin states for Spartanburg relocations, driven by BMW and Michelin supplier transfers, logistics and warehousing employment, affordable family housing relative to Charlotte and Atlanta, and retirees comparing Upstate SC against coastal premiums.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Florida, and Ohio consistently rank among the largest origin states for Spartanburg relocations, driven by BMW and Michelin supplier transfers, logistics and warehousing employment, affordable family housing relative to Charlotte and Atlanta, and retirees comparing Upstate SC against coastal premiums.',
     },
     {
       title: 'Local vs. Interstate',
@@ -154,7 +154,7 @@ export const spartanburgScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -186,7 +186,7 @@ export const spartanburgScContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our BMW supplier relocation from Ohio required inventory accuracy and a tight summer closing window. Comparing four FMCSA-licensed carriers on identical cubic footage saved us $1,900 — and the Greer subdivision shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'Our BMW supplier relocation from Ohio required inventory accuracy and a tight summer closing window. Comparing four carriers’ FMCSA records on identical cubic footage saved us $1,900 — and the Greer subdivision shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Rachel & David M.',
       detail: 'Manufacturing relocation from Ohio to Greer · June 2026',
     },
@@ -210,7 +210,7 @@ export const spartanburgScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups common in manufacturing and logistics households. Adjust expectations upward for Greer subdivision shuttle trucks, HOA-governed community accessorials, and corporate relocation timing that can affect delivery spread windows.',
     },
     {
-      question: 'When should I plan a move to Spartanburg?',
+      question: 'What is the best time of year to move to Spartanburg?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows into Spartanburg County, though winter weather on Appalachian-adjacent passes can occasionally delay shipments from northern origins. May through September is peak season with 15–25% higher pricing and tighter crew availability as BMW supplier transferees, logistics hiring cycles, and family moves converge on the I-85 corridor. If you must move in summer, book 8–10 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },

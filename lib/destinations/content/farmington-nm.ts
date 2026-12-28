@@ -7,12 +7,12 @@ export const farmingtonNmContent: CityHubContent = {
     title:
       'Moving to Farmington, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Farmington in San Juan County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Outdoor recreation, energy sector, affordable Northwest hub. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Farmington in San Juan County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Outdoor recreation, energy sector, affordable Northwest hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to farmington nm',
       'farmington nm movers',
       'cost to move to farmington new mexico',
-      'moving companies farmington nm',
+      'best moving companies farmington nm',
       'relocating to san juan county nm',
       'farmington nm interstate moving cost 2026',
       'four corners new mexico relocation',
@@ -81,15 +81,15 @@ export const farmingtonNmContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into San Juan County as Texas and Colorado corporate transfer clusters, summer family relocations before the school year, and Four Corners monsoon-season scheduling compress carrier availability. Colorado and Arizona origins benefit from moderate US-550 corridor distances; California relocations involve longer transit windows. Farmington acreage long carries, unpaved driveway accessorials, and winter-weather delivery spread adjustments can add $350–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 87401 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into San Juan County as Texas and Colorado corporate transfer clusters, summer family relocations before the school year, and Four Corners monsoon-season scheduling compress carrier availability. Colorado and Arizona origins benefit from moderate US-550 corridor distances; California relocations involve longer transit windows. Farmington acreage long carries, unpaved driveway accessorials, and winter-weather delivery spread adjustments can add $350–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 87401 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas and Colorado corporate transfer clusters, San Juan County school-year closings, and family moves before fall enrollment. Spring and fall offer more flexible carrier windows on US-550 corridor routes. Book 6–10 weeks ahead for Country Club and East Main closings during peak windows, and confirm winter-weather contingency language if your delivery falls between November and February on Four Corners routes.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, Arizona, Colorado, and California are consistently among the largest origin states for Farmington relocations, driven by Four Corners outdoor recreation access, energy-sector employment stability, affordable northwest New Mexico housing, and households trading Colorado Front Range or Arizona Sun Belt metros for high-desert value with genuine river-and-wilderness lifestyle.',
+      title: 'Top Inbound States',
+      body: 'Texas, Arizona, Colorado, and California consistently rank among the largest origin states for Farmington relocations, driven by Four Corners outdoor recreation access, energy-sector employment stability, affordable northwest New Mexico housing, and households trading Colorado Front Range or Arizona Sun Belt metros for high-desert value with genuine river-and-wilderness lifestyle.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const farmingtonNmContent: CityHubContent = {
       heading: 'County-level mover coverage across the Farmington corridor',
       paragraphs: [
         'San Juan County is the primary jurisdiction for Farmington city (ZIP 87401), Aztec, Bloomfield, and surrounding Four Corners communities. Our San Juan County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with acreage long carries, US-550 corridor shuttle deliveries, and cross-state corporate closing coordination from Colorado and Texas origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Farmington Four Corners corridor. Pair a reputable interstate linehaul carrier with a San Juan County local crew for final-mile shuttle service when your property, unpaved driveway, or winter-weather traffic window requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Rio Rancho guide for widely known master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Las Cruces guide for southern college-town affordability, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87401.',
-        'Outdoor recreation access, energy-sector employment, and Four Corners affordability shape neighborhood preferences across Farmington. Families often target Country Club and East Main corridors for school access and established community character. Energy-sector professionals gravitate toward employment-center-adjacent blocks for commute flexibility. Outdoor enthusiasts frequently choose west-side acreage and Navajo Lake-adjacent inventory with rafting, hiking, and wilderness access a short drive away. Wherever you land in Farmington, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Farmington Four Corners corridor. Pair a reputable interstate linehaul carrier with a San Juan County local crew for final-mile shuttle service when your property, unpaved driveway, or winter-weather traffic window requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro university and film-production diversity, our Rio Rancho guide for #1-ranked master-planned affordability, our Santa Fe guide for world-renowned arts capital prestige, our Las Cruces guide for southern college-town affordability, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87401.',
+        'Outdoor recreation access, energy-sector employment, and Four Corners affordability shape neighborhood preferences across Farmington. Families often target Country Club and East Main corridors for school access and established community character. Energy-sector professionals gravitate toward employment-center-adjacent blocks for commute flexibility. Outdoor enthusiasts frequently choose west-side acreage and Navajo Lake-adjacent inventory with rafting, hiking, and wilderness access a short drive away. Wherever you land in Farmington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const farmingtonNmContent: CityHubContent = {
     },
     {
       title: 'Moving to Rio Rancho guide',
-      description: 'statewide in New Mexico, Intel expansion, and master-planned community comparison.',
+      description: '#1 in New Mexico, Intel expansion, and master-planned community comparison.',
       href: '/moving-to/new-mexico/rio-rancho-nm',
     },
     {
@@ -172,7 +172,7 @@ export const farmingtonNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const farmingtonNmContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, outdoor recreation gear, and home-office setups. Adjust expectations upward for acreage long carries, unpaved driveway constraints, and peak-season US-550 corridor scheduling.',
     },
     {
-      question: 'When should I plan a move to Farmington?',
+      question: 'What is the best time of year to move to Farmington?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer greater carrier availability into San Juan County on US-550 routes, outside peak monsoon and winter-weather windows. Summer aligns with Texas and Colorado corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Confirm winter-weather contingency language for November–February deliveries on Four Corners routes.',
+        'Spring (March–May) and fall (October–November) typically offer the best carrier availability into San Juan County on US-550 routes, outside peak monsoon and winter-weather windows. Summer aligns with Texas and Colorado corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Confirm winter-weather contingency language for November–February deliveries on Four Corners routes.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const eaganMnContent: CityHubContent = {
     title:
       'Moving to Eagan, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Eagan in Dakota County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. South-metro hub, MSP airport access, premium outlets, Lebanon Hills recreation. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Eagan in Dakota County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. South-metro hub, MSP airport access, premium outlets, Lebanon Hills recreation. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to eagan mn',
       'eagan mn movers',
       'cost to move to eagan minnesota',
-      'moving companies eagan mn',
+      'best moving companies eagan mn',
       'relocating to dakota county mn',
       'eagan mn interstate moving cost 2026',
       'msp airport eagan relocation',
@@ -26,7 +26,7 @@ export const eaganMnContent: CityHubContent = {
       '2026 interstate moving costs to Eagan MN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Eagan anchors Dakota County as the Twin Cities south-metro\'s most practical employment-and-lifestyle hub — a suburb where Minneapolis-St. Paul International Airport adjacency, Eagan Premium Outlets retail energy, Lebanon Hills Regional Park trail networks, and nationally recognized school catchments draw households from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida in 2026. Buyers trading Dallas or Houston sprawl, Chicago suburban carrying costs, or coastal commute premiums for Dakota County family inventory discover Eagan as a deliberate south-metro play: I-35E and Highway 77 corridor access, Blue Cross Blue Shield and Thomson Reuters employment adjacency, and housing stock that balances established neighborhoods with deliberate new-build pipelines without inner-ring Hennepin price pressure. Our independent directory lets you compare FMCSA-licensed interstate movers serving Eagan (ZIP 55122), Lebanon Hills corridors, Eagan Town Centre, Pilot Knob, Cedar Grove, and surrounding Dakota County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Eagan anchors Dakota County as the Twin Cities south-metro\'s most practical employment-and-lifestyle hub — a suburb where Minneapolis-St. Paul International Airport adjacency, Eagan Premium Outlets retail energy, Lebanon Hills Regional Park trail networks, and nationally ranked school catchments draw households from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida in 2026. Buyers trading Dallas or Houston sprawl, Chicago suburban carrying costs, or coastal commute premiums for Dakota County family inventory discover Eagan as a deliberate south-metro play: I-35E and Highway 77 corridor access, Blue Cross Blue Shield and Thomson Reuters employment adjacency, and housing stock that balances established neighborhoods with deliberate new-build pipelines without inner-ring Hennepin price pressure. Our independent directory lets you compare FMCSA-licensed interstate movers serving Eagan (ZIP 55122), Lebanon Hills corridors, Eagan Town Centre, Pilot Knob, Cedar Grove, and surrounding Dakota County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Eagan has posted among Minnesota\'s strongest south-metro inbound profiles — a Dakota County growth story where MSP airport corridor convenience, Lebanon Hills recreation, Eagan Premium Outlets lifestyle retail, and corporate employment adjacency converge for households relocating from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida in 2026. Whether you are accepting a Blue Cross Blue Shield or Thomson Reuters transfer into a Lebanon Hills colonial, relocating a Texas family from Dallas into a Pilot Knob new-build, moving from Illinois into an Eagan Town Centre townhome, downsizing from a California metro into a Cedar Grove patio home, or joining a New York finance household targeting Dakota County school quality, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Eagan moves involve south-metro logistics that generic Twin Cities guides overlook: MSP airport corridor traffic and flight-path noise considerations for scheduling, Eagan Premium Outlets district parking restrictions, Lebanon Hills trail-corridor access, Pilot Knob builder closing clusters, Cedar Grove cul-de-sac shuttle staging, I-35E peak congestion, and summer school-district move-in windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -81,15 +81,15 @@ export const eaganMnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dakota County as Eagan builder closing clusters, MSP airport corridor traffic, and school-district move-in dates compress I-35E and Highway 77 schedules. Wisconsin, Iowa, and Illinois origins benefit from moderate Upper Midwest distances — many Eagan inbound moves are regional rather than fully cross-country. Lebanon Hills shuttle staging, Pilot Knob new-build accessorials, and Eagan Town Centre long carries can add $400–$2,800 at destination. Ranges reflect Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 55122 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dakota County as Eagan builder closing clusters, MSP airport corridor traffic, and school-district move-in dates compress I-35E and Highway 77 schedules. Wisconsin, Iowa, and Illinois origins benefit from moderate Upper Midwest distances — many Eagan inbound moves are regional rather than fully cross-country. Lebanon Hills shuttle staging, Pilot Knob new-build accessorials, and Eagan Town Centre long carries can add $400–$2,800 at destination. Ranges reflect Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 55122 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Dakota County school-district move-in dates, Pilot Knob builder closing clusters, MSP airport corridor corporate transfer windows, and summer family relocations from Texas and Illinois. Spring and fall offer more flexible carrier windows on I-35E and Highway 77 corridors. Book 8–10 weeks ahead for August move-in dates and Lebanon Hills closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida are consistently among the largest origin states for Eagan relocations, driven by MSP airport corridor convenience, Lebanon Hills recreation, Eagan Premium Outlets lifestyle retail, corporate employment adjacency, and households trading Texas and Chicagoland premiums for Dakota County family-suburb inventory.',
+      title: 'Top Inbound States',
+      body: 'Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida consistently rank among the largest origin states for Eagan relocations, driven by MSP airport corridor convenience, Lebanon Hills recreation, Eagan Premium Outlets lifestyle retail, corporate employment adjacency, and households trading Texas and Chicagoland premiums for Dakota County family-suburb inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const eaganMnContent: CityHubContent = {
       paragraphs: [
         'Dakota County is the primary jurisdiction for Eagan (ZIP 55122) and surrounding south-metro communities along the MSP airport and I-35E corridors. Our Dakota County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lebanon Hills estate shuttle staging, Pilot Knob new-build deliveries, and Eagan Town Centre parking-restricted access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida into Dakota County. Pair a reputable interstate linehaul carrier with a Dakota County local crew for final-mile shuttle service when your Lebanon Hills cul-de-sac, Pilot Knob new-build, or Eagan Town Centre mixed-use property requires it. Households still weighing Minnesota destinations should cross-link to our Woodbury guide for east-metro master-planned comparison, our Edina guide for Galleria prestige, our Stillwater guide for St. Croix River bluff inventory, our Plymouth guide for Medicine Lake west-metro balance, our Eden Prairie guide for corporate-campus polish, and our Minnesota statewide hub at /moving-to/minnesota for side-by-side comparison before you commit to ZIP 55122.',
-        'Corporate transfer volume, Texas spillover demand, and MSP airport corridor employment density shape neighborhood preferences across Eagan. Blue Cross Blue Shield and Thomson Reuters professionals often target Lebanon Hills and Eagan Town Centre for commute proximity and trail access. Texas spillover buyers frequently choose Pilot Knob and Cedar Grove new-builds for space at lower per-square-foot costs than comparable Dallas executive suburbs. Illinois and Wisconsin households gravitate toward established Lebanon Hills colonials with nationally recognized school catchments. Wherever you land in Eagan, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Corporate transfer volume, Texas spillover demand, and MSP airport corridor employment density shape neighborhood preferences across Eagan. Blue Cross Blue Shield and Thomson Reuters professionals often target Lebanon Hills and Eagan Town Centre for commute proximity and trail access. Texas spillover buyers frequently choose Pilot Knob and Cedar Grove new-builds for space at lower per-square-foot costs than comparable Dallas executive suburbs. Illinois and Wisconsin households gravitate toward established Lebanon Hills colonials with nationally ranked school catchments. Wherever you land in Eagan, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const eaganMnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const eaganMnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, basement storage, and patio furniture. Adjust expectations upward for Lebanon Hills shuttle truck staging, Pilot Knob builder-access coordination, and Eagan Town Centre long carries.',
     },
     {
-      question: 'When should I plan a move to Eagan?',
+      question: 'What is the best time of year to move to Eagan?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Dakota County on I-35E and Highway 77 routes. Summer aligns with builder closing season and Dakota County school-district move-in windows (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Texas and Illinois origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Dakota County on I-35E and Highway 77 routes. Summer aligns with builder closing season and Dakota County school-district move-in windows (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Texas and Illinois origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

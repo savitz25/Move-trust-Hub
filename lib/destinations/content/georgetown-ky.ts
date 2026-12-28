@@ -7,12 +7,12 @@ export const georgetownKyContent: CityHubContent = {
     title:
       'Moving to Georgetown, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Georgetown in Scott County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Stable family choice, Toyota manufacturing, Scott County value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Georgetown in Scott County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Stable family choice, Toyota manufacturing, Scott County value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to georgetown ky',
       'georgetown ky movers',
       'cost to move to georgetown kentucky',
-      'moving companies georgetown ky',
+      'best moving companies georgetown ky',
       'relocating to scott county ky',
       'georgetown ky interstate moving cost 2026',
       'toyota plant georgetown relocation',
@@ -81,15 +81,15 @@ export const georgetownKyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Scott County as Georgetown builder closing clusters, Toyota plant hiring cycles, and school-district move-in windows compress I-75 schedules. Ohio, Indiana, and Illinois origins benefit from Midwest corridor distances — many Georgetown inbound moves are regional rather than cross-country. Scott County HOA move-day fees, Toyota corridor new-build driveway accessorials, and downtown Georgetown historic-district long carries can add $350–$2,500 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 40324 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Scott County as Georgetown builder closing clusters, Toyota plant hiring cycles, and school-district move-in windows compress I-75 schedules. Ohio, Indiana, and Illinois origins benefit from Midwest corridor distances — many Georgetown inbound moves are regional rather than cross-country. Scott County HOA move-day fees, Toyota corridor new-build driveway accessorials, and downtown Georgetown historic-district long carries can add $350–$2,500 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 40324 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Georgetown builder closing clusters, Scott County school-district move-in dates, and Toyota plant hiring transfer cycles. Spring and fall offer more flexible carrier windows on I-75 corridors. Book 6–10 weeks ahead for Scott County subdivision closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida are consistently among the largest origin states for Georgetown relocations, driven by Toyota manufacturing employment, Scott County school demand, Lexington spillover pricing, and households trading Chicagoland and coastal premiums for stable family-suburb inventory.',
+      title: 'Top Inbound States',
+      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida consistently rank among the largest origin states for Georgetown relocations, driven by Toyota manufacturing employment, Scott County school demand, Lexington spillover pricing, and households trading Chicagoland and coastal premiums for stable family-suburb inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const georgetownKyContent: CityHubContent = {
       paragraphs: [
         'Scott County is the primary jurisdiction for Georgetown (ZIP 40324), Sadieville, Stamping Ground, and surrounding Bluegrass communities north of Lexington. Our Scott County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Toyota corridor HOA protocols, Scott County new-build accessorials, and downtown Georgetown historic-district scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Ohio Valley and Midwest lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Scott County. Pair a reputable interstate linehaul carrier with a Scott County local crew for final-mile shuttle service when your Toyota corridor townhome, downtown Georgetown historic home, or Scott County cul-de-sac requires it. Households still weighing Kentucky destinations should cross-link to our Lexington guide for UK intellectual culture and horse-farm inventory, our Louisville guide for Jefferson County cultural depth, our Richmond guide for EKU commuter pricing, our Bowling Green guide for WKU and Corvette plant growth, our Covington guide for Cincinnati riverfront alternatives, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 40324.',
-        'Toyota manufacturing employment, Scott County school demand, and Lexington spillover volume shape neighborhood preferences across Georgetown. Manufacturing and supply-chain professionals often target the Toyota plant corridor for commute alignment and new-build inventory. Families prioritizing small-town character gravitate toward downtown Georgetown while preserving Scott County school access. Illinois and Ohio spillover buyers frequently choose Scott County subdivisions for large-lot value at lower per-square-foot costs than origin-state suburbs. Wherever you land in Georgetown, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Toyota manufacturing employment, Scott County school demand, and Lexington spillover volume shape neighborhood preferences across Georgetown. Manufacturing and supply-chain professionals often target the Toyota plant corridor for commute alignment and new-build inventory. Families prioritizing small-town character gravitate toward downtown Georgetown while preserving Scott County school access. Illinois and Ohio spillover buyers frequently choose Scott County subdivisions for large-lot value at lower per-square-foot costs than origin-state suburbs. Wherever you land in Georgetown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const georgetownKyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const georgetownKyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Scott County HOA move-day fees, Toyota corridor shuttle truck staging, and downtown Georgetown historic-district accessorials.',
     },
     {
-      question: 'When should I plan a move to Georgetown?',
+      question: 'What is the best time of year to move to Georgetown?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Scott County on I-75 routes. Summer aligns with builder closing season and Scott County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end Toyota plant transfers from Ohio and Illinois origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Scott County on I-75 routes. Summer aligns with builder closing season and Scott County school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end Toyota plant transfers from Ohio and Illinois origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

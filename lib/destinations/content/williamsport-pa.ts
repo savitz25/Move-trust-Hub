@@ -7,12 +7,12 @@ export const williamsportPaContent: CityHubContent = {
     title:
       'Moving to Williamsport, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Williamsport in Lycoming County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Low commute times, Little League fame, affordable north-central PA. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Williamsport in Lycoming County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Low commute times, Little League fame, affordable north-central PA. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to williamsport pa',
       'williamsport pa movers',
       'cost to move to williamsport pennsylvania',
-      'moving companies williamsport pa',
+      'best moving companies williamsport pa',
       'relocating to lycoming county pa',
       'williamsport pa interstate moving cost 2026',
       'lycoming county pa movers',
@@ -82,15 +82,15 @@ export const williamsportPaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Lycoming County as New York and New Jersey spillover closings, Little League tournament traffic in August, and family relocations before the school year compress I-80 and I-180 schedules. New Jersey and New York origins benefit from shorter Northeast corridor distances; California and Texas relocations involve longer transit windows. Williamsport\'s hillside neighborhoods, Susquehanna bridge routing, and rural township shuttle requirements can add staging and long-carry fees at destination. Ranges reflect New York, New Jersey, Maryland, Virginia, Pennsylvania, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 17701 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Lycoming County as New York and New Jersey spillover closings, Little League tournament traffic in August, and family relocations before the school year compress I-80 and I-180 schedules. New Jersey and New York origins benefit from shorter Northeast corridor distances; California and Texas relocations involve longer transit windows. Williamsport\'s hillside neighborhoods, Susquehanna bridge routing, and rural township shuttle requirements can add staging and long-carry fees at destination. Ranges reflect New York, New Jersey, Maryland, Virginia, Pennsylvania, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 17701 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations, New York and New Jersey spillover home closings, and late-summer Little League tournament traffic on I-180. Spring and fall offer more flexible carrier windows on I-80 and US-15 routes. Book 6–10 weeks ahead for Loyalsock Township builder closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Maryland, and Virginia are consistently among the largest origin states for Williamsport relocations, driven by low commute times, north-central Pennsylvania affordability, Little League community appeal, UPMC healthcare employment, and buyers priced out of Philadelphia and Northern New Jersey housing markets.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Maryland, and Virginia consistently rank among the largest origin states for Williamsport relocations, driven by low commute times, north-central Pennsylvania affordability, Little League community appeal, UPMC healthcare employment, and buyers priced out of Philadelphia and Northern New Jersey housing markets.',
     },
     {
       title: 'Local vs. Interstate',
@@ -121,7 +121,7 @@ export const williamsportPaContent: CityHubContent = {
       paragraphs: [
         'Lycoming County is the primary jurisdiction for Williamsport city (ZIP 17701), South Williamsport, Loyalsock Township, Montoursville, and the greater I-80 and I-180 Susquehanna corridor. Our Lycoming County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside deliveries, downtown shuttle staging, and rural township protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the north-central Pennsylvania corridor. Pair a reputable interstate linehaul carrier with a Lycoming County local crew for final-mile shuttle service when your subdivision, hillside property, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Lancaster guide, our Chambersburg guide for Cumberland Valley comparison, our Altoona guide for Allegheny Mountains affordability, our Erie guide for Great Lakes waterfront, our Bethlehem guide, our Pittsburgh guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 17701.',
-        'UPMC Williamsport, Little League heritage, and the county\'s position as a north-central Pennsylvania commercial hub shape neighborhood demand across Lycoming County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Loyalsock Township and Montoursville subdivisions for school quality and commute convenience. Remote workers cluster in downtown Williamsport and walkable boroughs. Rural township buyers prioritize acreage and Susquehanna access. Wherever you land in Lycoming County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'UPMC Williamsport, Little League heritage, and the county\'s position as a north-central Pennsylvania commercial hub shape neighborhood demand across Lycoming County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Loyalsock Township and Montoursville subdivisions for school quality and commute convenience. Remote workers cluster in downtown Williamsport and walkable boroughs. Rural township buyers prioritize acreage and Susquehanna access. Wherever you land in Lycoming County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -188,7 +188,7 @@ export const williamsportPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -229,9 +229,9 @@ export const williamsportPaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for hillside long carries, downtown shuttle trucks, and rural Lycoming township staging on gravel driveways.',
     },
     {
-      question: 'When should I plan a move to Williamsport?',
+      question: 'What is the best time of year to move to Williamsport?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Lycoming County on I-80 and I-180 routes. Summer aligns with New York and New Jersey spillover closing clusters, family moves before the school year, and late-August Little League tournament traffic (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Lycoming County on I-80 and I-180 routes. Summer aligns with New York and New Jersey spillover closing clusters, family moves before the school year, and late-August Little League tournament traffic (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

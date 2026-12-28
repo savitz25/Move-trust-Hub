@@ -7,12 +7,12 @@ export const elkoNvContent: CityHubContent = {
     title:
       'Moving to Elko, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elko in Northeastern Nevada? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Mountainous rural workhorse, gold mining corridor, Jarbidge wilderness proximity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elko in Northeastern Nevada? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Mountainous rural workhorse, gold mining corridor, Jarbidge wilderness proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elko nv',
       'elko nevada movers',
       'cost to move to elko nevada',
-      'moving companies elko nv',
+      'best moving companies elko nv',
       'relocating to elko county nv',
       'elko nv interstate moving cost 2026',
       'northeastern nevada mining relocation',
@@ -81,15 +81,15 @@ export const elkoNvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September mining-transfer clusters and school-year closings) typically adds 10–20% to interstate linehaul rates into Elko County as gold-mining employment relocations, Utah spillover volume, and I-80 corridor scheduling compress carrier availability. Elko commands Northeastern Nevada rural-tier pricing — linehaul from Utah and California origins is often moderate, while New York and Florida cross-country shipments elevate totals. Ranch-country long carries, mining-transfer closing-date alignment, winter mountain-pass contingency fees on Jarbidge wilderness approaches, and rural driveway shuttle staging can add $400–$3,500 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 89801 deliveries.',
+    'Peak season (May–September mining-transfer clusters and school-year closings) typically adds 10–20% to interstate linehaul rates into Elko County as gold-mining employment relocations, Utah spillover volume, and I-80 corridor scheduling compress carrier availability. Elko commands Northeastern Nevada rural-tier pricing — linehaul from Utah and California origins is often moderate, while New York and Florida cross-country shipments elevate totals. Ranch-country long carries, mining-transfer closing-date alignment, winter mountain-pass contingency fees on Jarbidge wilderness approaches, and rural driveway shuttle staging can add $400–$3,500 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 89801 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Elko County mining-transfer closing clusters, school-year family relocations, and Utah spillover volume on I-80 routes. Winter months bring mountain-pass scheduling constraints on northeastern Nevada approaches toward Jarbidge wilderness. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for mining-employment closings and school-year move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Arizona, Texas, Utah, New York, and Florida are consistently among the largest origin states for Elko relocations, driven by gold-mining employment transfers, Northeastern Nevada affordability, ranch-country lifestyle, Jarbidge wilderness recreation access, and households trading coastal and Sun Belt premiums for Elko County\'s mountainous rural workhorse character.',
+      title: 'Top Inbound States',
+      body: 'California, Arizona, Texas, Utah, New York, and Florida consistently rank among the largest origin states for Elko relocations, driven by gold-mining employment transfers, Northeastern Nevada affordability, ranch-country lifestyle, Jarbidge wilderness recreation access, and households trading coastal and Sun Belt premiums for Elko County\'s mountainous rural workhorse character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const elkoNvContent: CityHubContent = {
       paragraphs: [
         'Elko County is the primary jurisdiction for Elko (ZIP 89801) and surrounding northeastern Nevada communities. Our Elko County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with ranch-country long carries, mining-transfer closing-date coordination, and downtown Elko neighborhood delivery protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-80 lanes from California, Utah, and Texas into the Elko northeastern Nevada corridor. Pair a reputable interstate linehaul carrier with an Elko County local crew for final-mile shuttle service when your ranch-country acreage, mining-transfer home, or rural driveway requires it. Households still weighing Nevada destinations should cross-link to our Reno guide for Biggest Little City tech-hub comparison, our Carson City guide for Eagle Valley capital stability, our Mesquite guide for Clark County retirement corridors, our Henderson guide for Las Vegas metro family inventory, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89801.',
-        'Gold-mining employment demand, Utah border-state spillover, and ranch-country lifestyle preferences shape neighborhood choices across Elko. Mining professionals often target downtown Elko and mining-transfer subdivisions for employment-aligned closing dates and I-80 corridor access. Ranch-country households gravitate toward acreage parcels with Jarbidge wilderness recreation proximity. California, Texas, Utah, New York, and Florida remote workers frequently choose Elko subdivisions for rural inventory at lower carrying costs than coastal metros — at genuine Northeastern Nevada affordability versus Reno or Las Vegas alternatives. Wherever you land in Elko, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Gold-mining employment demand, Utah border-state spillover, and ranch-country lifestyle preferences shape neighborhood choices across Elko. Mining professionals often target downtown Elko and mining-transfer subdivisions for employment-aligned closing dates and I-80 corridor access. Ranch-country households gravitate toward acreage parcels with Jarbidge wilderness recreation proximity. California, Texas, Utah, New York, and Florida remote workers frequently choose Elko subdivisions for rural inventory at lower carrying costs than coastal metros — at genuine Northeastern Nevada affordability versus Reno or Las Vegas alternatives. Wherever you land in Elko, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const elkoNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const elkoNvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage workshop equipment, ranch tools, outdoor recreation gear, and home-office setups. Adjust expectations upward for ranch-country long carries, mining-transfer closing-date alignment, rural driveway shuttle staging, and winter mountain-pass contingency fees on Jarbidge wilderness approaches.',
     },
     {
-      question: 'When should I plan a move to Elko?',
+      question: 'What is the best time of year to move to Elko?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into Elko County on I-80 routes. Summer aligns with mining-transfer closing clusters and school-year family relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter months require mountain-pass contingency planning on northeastern Nevada approaches toward Jarbidge wilderness.',
+        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into Elko County on I-80 routes. Summer aligns with mining-transfer closing clusters and school-year family relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter months require mountain-pass contingency planning on northeastern Nevada approaches toward Jarbidge wilderness.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

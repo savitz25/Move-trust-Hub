@@ -7,12 +7,12 @@ export const hamiltonOhContent: CityHubContent = {
     title:
       'Moving to Hamilton, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hamilton in Butler County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Creative Great Miami River city, Spooky Nook Sports, artistic downtown revival, Cincinnati-corridor affordability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hamilton in Butler County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Creative Great Miami River city, Spooky Nook Sports, artistic downtown revival, Cincinnati-corridor affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hamilton oh',
       'hamilton oh movers',
       'cost to move to hamilton ohio',
-      'moving companies hamilton oh',
+      'best moving companies hamilton oh',
       'relocating to butler county oh',
       'hamilton oh interstate moving cost 2026',
       'cincinnati corridor hamilton relocation',
@@ -82,15 +82,15 @@ export const hamiltonOhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Butler County as Cincinnati-corridor closing clusters, Spooky Nook Sports event weekends, and summer family moves compress I-75 and I-74 schedules. Illinois and Michigan origins benefit from shorter Midwest corridor distances; California and Florida relocations involve longer transit windows. Hamilton historic-downtown shuttle staging, Lindenwald walk-up stairwell carries, and Fairfield Township cul-de-sac accessorials can add $350–$2,600 at destination. Ranges reflect Illinois, Michigan, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 45011 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Butler County as Cincinnati-corridor closing clusters, Spooky Nook Sports event weekends, and summer family moves compress I-75 and I-74 schedules. Illinois and Michigan origins benefit from shorter Midwest corridor distances; California and Florida relocations involve longer transit windows. Hamilton historic-downtown shuttle staging, Lindenwald walk-up stairwell carries, and Fairfield Township cul-de-sac accessorials can add $350–$2,600 at destination. Ranges reflect Illinois, Michigan, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 45011 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Cincinnati-corridor closing clusters, Spooky Nook Sports tournament traffic, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-75 and I-74 Midwest routes. Book 6–10 weeks ahead for downtown and Lindenwald closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Michigan, Pennsylvania, Florida, and California are consistently among the largest origin states for Hamilton relocations, driven by Ohio Silicon Heartland affordability, Cincinnati-metro employment access, Spooky Nook Sports lifestyle appeal, creative downtown revival, and households trading coastal and Great Lakes housing premiums for Butler County value.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Michigan, Pennsylvania, Florida, and California consistently rank among the largest origin states for Hamilton relocations, driven by Ohio Silicon Heartland affordability, Cincinnati-metro employment access, Spooky Nook Sports lifestyle appeal, creative downtown revival, and households trading coastal and Great Lakes housing premiums for Butler County value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -121,7 +121,7 @@ export const hamiltonOhContent: CityHubContent = {
       paragraphs: [
         'Butler County is the primary jurisdiction for Hamilton city (ZIP 45011), Fairfield, Middletown spillover, and the greater Cincinnati-corridor market. Our Butler County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hamilton historic-downtown shuttle deliveries, Lindenwald bungalow accessorial protocols, and Cincinnati-corridor closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Hamilton I-75 corridor. Pair a reputable interstate linehaul carrier with a Butler County local crew for final-mile shuttle service when your walk-up, narrow historic street, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Springfield guide for Clark County logistics affordability, our Lima guide for Allen County budget comparison, our Lorain guide for Lake Erie waterfront living, our Sandusky guide for maritime tourism corridors, our Pennsylvania statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45011.',
-        'Cincinnati-corridor commuting, Spooky Nook Sports regional draw, and Ohio Silicon Heartland manufacturing spillover shape neighborhood preferences across Hamilton. Cincinnati-commuter households often target Lindenwald and Fairfield inventory for I-75 access. Downtown buyers gravitate toward riverfront walkable condos and mixed-use corridors near the Fitton Center. Families frequently choose established West Side blocks near well-regarded school zones. Wherever you land in Hamilton, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Cincinnati-corridor commuting, Spooky Nook Sports regional draw, and Ohio Silicon Heartland manufacturing spillover shape neighborhood preferences across Hamilton. Cincinnati-commuter households often target Lindenwald and Fairfield inventory for I-75 access. Downtown buyers gravitate toward riverfront walkable condos and mixed-use corridors near the Fitton Center. Families frequently choose established West Side blocks near top-rated school zones. Wherever you land in Hamilton, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -183,7 +183,7 @@ export const hamiltonOhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const hamiltonOhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for historic-downtown shuttle staging, Lindenwald walk-up stairwell carries, and Fairfield Township cul-de-sac long carries.',
     },
     {
-      question: 'When should I plan a move to Hamilton?',
+      question: 'What is the best time of year to move to Hamilton?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Butler County on I-75 routes. Summer aligns with Cincinnati-corridor closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Midwest origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Butler County on I-75 routes. Summer aligns with Cincinnati-corridor closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Midwest origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

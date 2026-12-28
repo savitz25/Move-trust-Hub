@@ -7,12 +7,12 @@ export const jacksonvilleFlContent: CityHubContent = {
     title:
       'Moving to Jacksonville, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jacksonville? Compare FMCSA-licensed movers serving Duval County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jacksonville? Compare movers’ FMCSA records for Duval County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jacksonville fl',
       'jacksonville movers',
       'cost to move to jacksonville',
-      'moving companies jacksonville',
+      'best moving companies jacksonville',
       'relocating to duval county',
       'jacksonville interstate moving cost 2026',
       'jax beach movers',
@@ -25,7 +25,7 @@ export const jacksonvilleFlContent: CityHubContent = {
       '2026 interstate moving costs to Jacksonville FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Jacksonville — Florida\'s largest city by land area and a prominent-five inbound metro in 2026 — combines Atlantic beaches, a revitalized downtown along the St. Johns River, and neighborhoods like Riverside, San Marco, and Mandarin at price points well below South Florida. Naval Station Mayport, NAS Jacksonville, and a growing finance-and-logistics job base draw military families, remote workers, and Northeast transplants seeking space and value. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Duval County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Jacksonville — Florida\'s largest city by land area and a top-five inbound metro in 2026 — combines Atlantic beaches, a revitalized downtown along the St. Johns River, and neighborhoods like Riverside, San Marco, and Mandarin at price points well below South Florida. Naval Station Mayport, NAS Jacksonville, and a growing finance-and-logistics job base draw military families, remote workers, and Northeast transplants seeking space and value. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Duval County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are transferring with a military PCS order to NAS Jacksonville, relocating a corporate household from New York into a Riverside bungalow, or moving a young family from Ohio into a Mandarin subdivision with room for a boat on the St. Johns River, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Jacksonville moves involve northeast Florida logistics that generic Florida guides overlook: Dames Point and Buckman bridge traffic, beach-town parking on Atlantic Beach and Jax Beach, flood-zone awareness along the river, and military housing timelines that compress delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const jacksonvilleFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Spring and fall typically offer greater carrier availability into Duval County, while summer PCS season and winter snowbird traffic can tighten schedules on I-95. Beach-community and riverfront accessorials — parking permits, shuttle trucks on narrow coastal streets, and military housing coordination — can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Northeast, Georgia, and Ohio origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Spring and fall typically offer the best carrier availability into Duval County, while summer PCS season and winter snowbird traffic can tighten schedules on I-95. Beach-community and riverfront accessorials — parking permits, shuttle trucks on narrow coastal streets, and military housing coordination — can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Northeast, Georgia, and Ohio origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with military PCS season and family relocations before the school year. Spring and fall offer the most flexible carrier windows on northeast Florida routes. Winter snowbird traffic on I-95 can add scheduling pressure — book 6–10 weeks ahead for peak periods.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Georgia, and Ohio are consistently among the largest origin states for Jacksonville relocations, driven by military transfers, growing finance and logistics employment, remote workers seeking affordability versus Miami, and retirees downsizing from larger Midwestern homes.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Georgia, and Ohio consistently rank among the largest origin states for Jacksonville relocations, driven by military transfers, growing finance and logistics employment, remote workers seeking affordability versus Miami, and retirees downsizing from larger Midwestern homes.',
     },
     {
       title: 'Local vs. Interstate',
@@ -125,7 +125,7 @@ export const jacksonvilleFlContent: CityHubContent = {
       paragraphs: [
         'The Beaches — Jacksonville Beach, Atlantic Beach, and Neptune Beach — form a distinct submarket connected to downtown by Butler Boulevard and Beach Boulevard. Surf culture, pier dining, and walkable town centers attract remote workers and retirees who want Atlantic sand without South Florida price tags. Moving here means planning around weekend beach traffic, limited trailer parking on coastal side streets, and condo associations that enforce move-in windows during tourist season.',
         'Riverside and San Marco sit south of downtown along the St. Johns River, offering bungalow-lined streets, Five Points dining, and the San Marco Square shopping district. These historic neighborhoods reward carriers who understand narrow driveways, mature oak canopies, and multi-story homes without modern freight elevators. Mandarin, farther south along the river, skews toward spacious subdivisions, dock access, and families who need full-size trailer delivery without downtown parking complications.',
-        'The Southside and Baymeadows corridor concentrates newer apartment complexes, medical-center employment, and suburban retail — straightforward logistics for most interstate carriers but still subject to I-95 and I-295 rush-hour delays. Downtown lofts and riverwalk condos are growing in popularity among young professionals; verify elevator reservations and loading-dock rules before booking. Wherever you land in Duval County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'The Southside and Baymeadows corridor concentrates newer apartment complexes, medical-center employment, and suburban retail — straightforward logistics for most interstate carriers but still subject to I-95 and I-295 rush-hour delays. Downtown lofts and riverwalk condos are growing in popularity among young professionals; verify elevator reservations and loading-dock rules before booking. Wherever you land in Duval County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const jacksonvilleFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, porch furniture, boat gear, and military household goods. Adjust expectations upward for beach-community parking permits, Riverside historic-district shuttle trucks, and military housing coordination fees.',
     },
     {
-      question: 'When should I plan a move to Jacksonville?',
+      question: 'What is the best time of year to move to Jacksonville?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Duval County. Summer aligns with PCS season and can tighten military-route schedules. Winter snowbird traffic on I-95 adds scheduling pressure for southbound deliveries. Book 6–10 weeks ahead during peak military and summer family-moving windows.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Duval County. Summer aligns with PCS season and can tighten military-route schedules. Winter snowbird traffic on I-95 adds scheduling pressure for southbound deliveries. Book 6–10 weeks ahead during peak military and summer family-moving windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

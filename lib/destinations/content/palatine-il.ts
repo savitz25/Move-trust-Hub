@@ -7,12 +7,12 @@ export const palatineIlContent: CityHubContent = {
     title:
       'Moving to Palatine, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Palatine in Cook County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Balanced suburban living, green space, reliable Chicago access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Palatine in Cook County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Balanced suburban living, green space, reliable Chicago access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to palatine il',
       'palatine il movers',
       'cost to move to palatine illinois',
-      'moving companies palatine il',
+      'best moving companies palatine il',
       'relocating to cook county il',
       'palatine il interstate moving cost 2026',
       'palatine suburban relocation',
@@ -81,15 +81,15 @@ export const palatineIlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cook County as Wisconsin and Indiana cross-border closing clusters, summer family relocations before the school year, and I-90 tollway congestion compress carrier schedules. Wisconsin origins benefit from short northern-border distances; Michigan, California, and Florida relocations involve longer transit windows. Palatine suburban cul-de-sac shuttle staging, Deer Grove corridor long carries, and Metra UP-NW accessorials can add $380–$2,800 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 60067 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cook County as Wisconsin and Indiana cross-border closing clusters, summer family relocations before the school year, and I-90 tollway congestion compress carrier schedules. Wisconsin origins benefit from short northern-border distances; Michigan, California, and Florida relocations involve longer transit windows. Palatine suburban cul-de-sac shuttle staging, Deer Grove corridor long carries, and Metra UP-NW accessorials can add $380–$2,800 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 60067 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Wisconsin and Indiana cross-border closing clusters, family moves before the school year, and summer inventory turnover across northwest Cook County. Spring and fall offer more flexible carrier windows on I-90 corridor routes. Book 6–10 weeks ahead for north neighborhood and Deer Grove-adjacent closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Wisconsin, Indiana, Michigan, California, and Florida are consistently among the largest origin states for Palatine relocations, driven by balanced suburban quality of life, abundant green space and park access, reliable Chicago corridor connectivity, accessible housing relative to Lake and DuPage premiums, and households trading urban or coastal costs for northwest Cook County stability.',
+      title: 'Top Inbound States',
+      body: 'Wisconsin, Indiana, Michigan, California, and Florida consistently rank among the largest origin states for Palatine relocations, driven by balanced suburban quality of life, abundant green space and park access, reliable Chicago corridor connectivity, accessible housing relative to Lake and DuPage premiums, and households trading urban or coastal costs for northwest Cook County stability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,9 +100,9 @@ export const palatineIlContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Palatine in 2026',
       paragraphs: [
-        'Palatine has posted among Illinois\'s strongest balanced-suburb inbound profiles — a green-space-forward growth story powered by Deer Grove Forest Preserve access, established neighborhood character, Metra UP-NW Line and I-90 expressway connectivity, and housing inventory that makes Chicago and Schaumburg employment practical without Lake or DuPage County price premiums. Buyers priced out of Buffalo Grove\'s affluent enclaves, Naperville\'s nationally recognized prestige, or downtown Chicago walk-ups discover they can target north Palatine colonials, south subdivision inventory, or downtown-adjacent townhomes while keeping professional employment within a manageable daily commute.',
-        'The inbound mix reflects that Premier Northwest balance proposition. Wisconsin spillover households from Milwaukee and Kenosha target Palatine at meaningful housing savings with genuine expressway and Metra access. Indiana buyers from Indianapolis and northwest Indiana cross state lines for northwest Cook County suburban homes with park-district amenities. Michigan professionals join Chicagoland employment while choosing accessible collar-county inventory. California remote workers trade sun-belt metros for four-season green-space suburban living with Chicago proximity. Florida households increasingly evaluate Palatine\'s park access and suburban stability against humid-climate trade-offs. Compared to Buffalo Grove\'s statewide Illinois profile or Arlington Heights\' walkable downtown energy, Palatine skews toward balanced suburban living with abundant green space and reliable city access.',
-        'Cook County\'s Palatine footprint extends well beyond ZIP 60067. North neighborhood blocks deliver established suburban character near well-regarded school zones and Deer Grove trail access. South subdivisions attract families wanting newer inventory with park-district programming. Downtown-adjacent corridors capture professionals seeking townhome density with Metra and retail proximity. Each address type creates different final-mile logistics — a north colonial near forest preserve trails, a south cul-de-sac subdivision, and a downtown townhome should never share the same accessorial assumptions on a moving estimate.',
+        'Palatine has posted among Illinois\'s strongest balanced-suburb inbound profiles — a green-space-forward growth story powered by Deer Grove Forest Preserve access, established neighborhood character, Metra UP-NW Line and I-90 expressway connectivity, and housing inventory that makes Chicago and Schaumburg employment practical without Lake or DuPage County price premiums. Buyers priced out of Buffalo Grove\'s affluent enclaves, Naperville\'s nationally ranked prestige, or downtown Chicago walk-ups discover they can target north Palatine colonials, south subdivision inventory, or downtown-adjacent townhomes while keeping professional employment within a manageable daily commute.',
+        'The inbound mix reflects that Premier Northwest balance proposition. Wisconsin spillover households from Milwaukee and Kenosha target Palatine at meaningful housing savings with genuine expressway and Metra access. Indiana buyers from Indianapolis and northwest Indiana cross state lines for northwest Cook County suburban homes with park-district amenities. Michigan professionals join Chicagoland employment while choosing accessible collar-county inventory. California remote workers trade sun-belt metros for four-season green-space suburban living with Chicago proximity. Florida households increasingly evaluate Palatine\'s park access and suburban stability against humid-climate trade-offs. Compared to Buffalo Grove\'s #1 Illinois ranking or Arlington Heights\' walkable downtown energy, Palatine skews toward balanced suburban living with abundant green space and reliable city access.',
+        'Cook County\'s Palatine footprint extends well beyond ZIP 60067. North neighborhood blocks deliver established suburban character near top-rated school zones and Deer Grove trail access. South subdivisions attract families wanting newer inventory with park-district programming. Downtown-adjacent corridors capture professionals seeking townhome density with Metra and retail proximity. Each address type creates different final-mile logistics — a north colonial near forest preserve trails, a south cul-de-sac subdivision, and a downtown townhome should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Palatine against Buffalo Grove, Naperville, or Arlington Heights, factor in green-space priorities, I-90 and Metra commute math, housing-budget trade-offs against Lake and DuPage premiums, and whether your carrier maintains direct linehaul from your origin state on I-90 corridors. Palatine\'s mix of colonials, townhomes, and subdivision inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -119,8 +119,8 @@ export const palatineIlContent: CityHubContent = {
       heading: 'County-level mover coverage across the Palatine corridor',
       paragraphs: [
         'Cook County is the primary jurisdiction for Palatine city (ZIP 60067), Arlington Heights, and Rolling Meadows. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban cul-de-sac shuttle deliveries, Deer Grove corridor accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Palatine Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your cul-de-sac, narrow driveway, or townhome stairwell requires it. Households still weighing Illinois corridors should cross-link to our Buffalo Grove guide for statewide Illinois profile comparison, our Naperville guide for nationally recognized riverwalk living, our Arlington Heights guide for walkable Metra downtown, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60067.',
-        'Green-space suburban living, park-district amenities, and reliable Chicago corridor access shape neighborhood preferences across Palatine. Families often target north neighborhood blocks for Deer Grove trail access and school reputation. Professionals gravitate toward downtown-adjacent townhomes for Metra and expressway commute efficiency. South subdivision buyers frequently choose newer inventory with park programming and cul-de-sac character. Wherever you land in Palatine, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Palatine Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your cul-de-sac, narrow driveway, or townhome stairwell requires it. Households still weighing Illinois corridors should cross-link to our Buffalo Grove guide for #1 Illinois ranking comparison, our Naperville guide for nationally ranked riverwalk living, our Arlington Heights guide for walkable Metra downtown, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60067.',
+        'Green-space suburban living, park-district amenities, and reliable Chicago corridor access shape neighborhood preferences across Palatine. Families often target north neighborhood blocks for Deer Grove trail access and school reputation. Professionals gravitate toward downtown-adjacent townhomes for Metra and expressway commute efficiency. South subdivision buyers frequently choose newer inventory with park programming and cul-de-sac character. Wherever you land in Palatine, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -132,12 +132,12 @@ export const palatineIlContent: CityHubContent = {
     },
     {
       title: 'Moving to Buffalo Grove guide',
-      description: 'widely known Illinois city and Lake County affluent suburb comparison.',
+      description: '#1 ranked Illinois city and Lake County affluent suburb comparison.',
       href: '/moving-to/illinois/buffalo-grove-il',
     },
     {
       title: 'Moving to Naperville guide',
-      description: 'Nationally recognized riverwalk downtown and DuPage County comparison.',
+      description: 'Nationally ranked riverwalk downtown and DuPage County comparison.',
       href: '/moving-to/illinois/naperville-il',
     },
     {
@@ -177,7 +177,7 @@ export const palatineIlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -194,7 +194,7 @@ export const palatineIlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We relocated from Kenosha when Palatine\'s green space and I-90 access made northwest Cook County the fit. Comparing four carriers on identical cubic footage saved us money — and the north neighborhood colonial delivery was quoted with cul-de-sac access clearly itemized.',
+        'We relocated from Kenosha when Palatine\'s green space and I-90 access made northwest Cook County the right fit. Comparing four carriers on identical cubic footage saved us money — and the north neighborhood colonial delivery was quoted with cul-de-sac access clearly itemized.',
       name: 'Steve & Maria G.',
       detail: 'Wisconsin spillover move to north Palatine · June 2026',
     },
@@ -212,9 +212,9 @@ export const palatineIlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, basement storage, patio furniture, and home-office setups. Adjust expectations upward for suburban cul-de-sac shuttle staging, Deer Grove corridor long carries, and townhome stairwell constraints.',
     },
     {
-      question: 'When should I plan a move to Palatine?',
+      question: 'What is the best time of year to move to Palatine?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cook County on I-90 routes. Summer aligns with Wisconsin and Indiana cross-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around lake-effect weather events on northern expressway corridors.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cook County on I-90 routes. Summer aligns with Wisconsin and Indiana cross-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around lake-effect weather events on northern expressway corridors.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

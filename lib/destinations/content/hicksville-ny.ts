@@ -7,12 +7,12 @@ export const hicksvilleNyContent: CityHubContent = {
     title:
       'Moving to Hicksville, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hicksville in Nassau County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Long Island transit hub, robust economy, excellent shopping, LIRR junction. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hicksville in Nassau County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Long Island transit hub, robust economy, excellent shopping, LIRR junction. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hicksville ny',
       'hicksville ny movers',
       'cost to move to hicksville new york',
-      'moving companies hicksville ny',
+      'best moving companies hicksville ny',
       'relocating to nassau county ny',
       'hicksville interstate moving cost 2026',
       'lirr hicksville junction movers',
@@ -81,15 +81,15 @@ export const hicksvilleNyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Nassau County as Long Island lease turnover, retail-corridor employment relocations, and summer family moves compress LIRR-junction schedules. New Jersey and Pennsylvania origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Hicksville LIRR-adjacent parking limits, parkway routing, and retail-corridor shuttle staging can add $350–$1,900 at destination. Ranges reflect New Jersey, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 11801 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Nassau County as Long Island lease turnover, retail-corridor employment relocations, and summer family moves compress LIRR-junction schedules. New Jersey and Pennsylvania origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Hicksville LIRR-adjacent parking limits, parkway routing, and retail-corridor shuttle staging can add $350–$1,900 at destination. Ranges reflect New Jersey, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 11801 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Long Island corporate transfers, LIRR-commuter lease turnover at month-end, and family relocations before the school year. Spring and fall offer more flexible carrier windows on Northern State Parkway routes. Book 6–10 weeks ahead for Hicksville closings near the LIRR junction and Broadway Mall corridor.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New Jersey, Florida, Pennsylvania, and California are consistently among the largest origin states for Hicksville relocations, driven by LIRR junction commuter access, robust local retail-and-service economy, diverse housing inventory, central Nassau connectivity, and buyers trading Downstate premiums for Long Island transit-hub convenience.',
+      title: 'Top Inbound States',
+      body: 'New Jersey, Florida, Pennsylvania, and California consistently rank among the largest origin states for Hicksville relocations, driven by LIRR junction commuter access, robust local retail-and-service economy, diverse housing inventory, central Nassau connectivity, and buyers trading Downstate premiums for Long Island transit-hub convenience.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const hicksvilleNyContent: CityHubContent = {
       paragraphs: [
         'Nassau County is the primary jurisdiction for Hicksville (ZIP 11801), Massapequa Park, and the greater central-and-South Shore LIRR corridor. Our Nassau County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with LIRR-adjacent parking protocols, parkway shuttle staging, and retail-corridor final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Long Island NYC-metro corridor. Pair a reputable interstate linehaul carrier with a Nassau County local crew for final-mile shuttle service when your LIRR station block, parkway routing, or retail-corridor address requires it. Households still weighing Long Island corridors should cross-link to our Massapequa Park guide for quiet village alternatives, our Lindenhurst guide for maritime South Shore comparison, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 11801.',
-        'Hicksville\'s LIRR junction connectivity, Broadway Mall retail economy, and Nassau County\'s position as central Long Island\'s primary transit hub shape neighborhood demand across the county. Commuters often target station-adjacent and parkway-access inventory. Retail-and-healthcare workers cluster near Route 106 commercial corridors. Remote workers from Florida and California frequently choose townhouses with home-office space and quick LIRR access. Wherever you land in Nassau County, equal cubic-footage quotes and written parking and shuttle disclosure remain a practical safeguard against delivery-day disputes.',
+        'Hicksville\'s LIRR junction connectivity, Broadway Mall retail economy, and Nassau County\'s position as central Long Island\'s primary transit hub shape neighborhood demand across the county. Commuters often target station-adjacent and parkway-access inventory. Retail-and-healthcare workers cluster near Route 106 commercial corridors. Remote workers from Florida and California frequently choose townhouses with home-office space and quick LIRR access. Wherever you land in Nassau County, equal cubic-footage quotes and written parking and shuttle disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -162,7 +162,7 @@ export const hicksvilleNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const hicksvilleNyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Northern State Parkway shuttle staging, LIRR-adjacent parking restrictions, and retail-corridor long carries.',
     },
     {
-      question: 'When should I plan a move to Hicksville?',
+      question: 'What is the best time of year to move to Hicksville?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Nassau County on Long Island routes. Summer aligns with corporate relocation season and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New Jersey origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Nassau County on Long Island routes. Summer aligns with corporate relocation season and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New Jersey origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const poolerGaContent: CityHubContent = {
     title:
       'Moving to Pooler, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Pooler in Chatham County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Coastal boomtown, Hyundai EV plant influence, I-95 corridor growth, rapid expansion. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Pooler in Chatham County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Coastal boomtown, Hyundai EV plant influence, I-95 corridor growth, rapid expansion. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to pooler ga',
       'pooler ga movers',
       'cost to move to pooler georgia',
-      'moving companies pooler ga',
+      'best moving companies pooler ga',
       'relocating to chatham county ga',
       'pooler ga interstate moving cost 2026',
       'hyundai ev plant pooler relocation',
@@ -82,15 +82,15 @@ export const poolerGaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Chatham County as Florida and Carolinas corporate transfer clusters, Hyundai EV plant hiring waves, and summer family relocations before the school year compress carrier availability on I-95. Florida origins benefit from moderate Southeast distances; Northeast and Texas relocations involve longer transit windows. New-construction cul-de-sac shuttle staging, I-95 interchange traffic peaks, and boomtown accessorials can add $300–$2,600 at destination. Ranges reflect Florida, South Carolina, New York, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 31322 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Chatham County as Florida and Carolinas corporate transfer clusters, Hyundai EV plant hiring waves, and summer family relocations before the school year compress carrier availability on I-95. Florida origins benefit from moderate Southeast distances; Northeast and Texas relocations involve longer transit windows. New-construction cul-de-sac shuttle staging, I-95 interchange traffic peaks, and boomtown accessorials can add $300–$2,600 at destination. Ranges reflect Florida, South Carolina, New York, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 31322 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Florida and Carolinas corporate transfer clusters, Hyundai EV plant hiring waves, and Chatham County school-year closings. Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for Godley Station and Pooler Parkway new-construction closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Florida, South Carolina, New York, and Texas are consistently among the largest origin states for Pooler relocations, driven by Hyundai EV plant spillover, I-95 corridor growth, new-construction affordability, and households trading Savannah historic premiums or Northeast housing costs for Chatham County boomtown inventory.',
+      title: 'Top Inbound States',
+      body: 'Florida, South Carolina, New York, and Texas consistently rank among the largest origin states for Pooler relocations, driven by Hyundai EV plant spillover, I-95 corridor growth, new-construction affordability, and households trading Savannah historic premiums or Northeast housing costs for Chatham County boomtown inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,8 +102,8 @@ export const poolerGaContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Pooler in 2026',
       paragraphs: [
         'Pooler has posted among Chatham County\'s strongest coastal boomtown inbound profiles — an I-95 corridor growth story powered by Hyundai Motor Group Metaplant America EV investment, rapid new-construction inventory, and suburban convenience that makes port logistics, aerospace, and manufacturing employment practical without Savannah Historic District price premiums. Buyers priced out of Savannah\'s Landmark District, South Florida, or Northeast metros discover they can target Godley Station townhomes, Pooler Parkway subdivisions, or West Chatham new builds while keeping EV-supplier, Gulfstream, and Garden City port employment within a manageable daily commute along I-95 and I-16.',
-        'The inbound mix reflects that growth-and-value proposition. Florida spillover households from Jacksonville, Orlando, and South Florida target Pooler at meaningful new-construction upgrades with genuine Chatham County school access and I-95 corridor connectivity. South Carolina households from Hilton Head, Beaufort, and Charleston spillover cross state lines for boomtown inventory at lower per-square-foot costs than many coastal peers. New York and New Jersey remote workers and logistics professionals trade Northeast winters for four-season coastal-adjacent living with Southeast affordability. Texas manufacturing and supply-chain professionals join Hyundai EV ecosystem employment while choosing recognized suburban inventory. Compared to Savannah\'s historic coastal character or Atlanta\'s BeltLine urban density, Pooler skews toward rapid expansion with EV-manufacturing economic momentum.',
-        'Chatham County\'s Pooler footprint extends well beyond ZIP 31322. Godley Station and Pooler Parkway corridors deliver master-planned subdivisions, Tanger Outlets retail access, and new townhome inventory with well-regarded school zones. West Chatham and Bloomingdale spillover capture established suburban inventory with I-95 interchange employment reach. Rice Hope and newer developments along the Hyundai corridor attract supplier-employment households wanting short commutes to Metaplant America. Each address type creates different final-mile logistics — a Godley Station townhome with construction-zone access, a Pooler Parkway cul-de-sac new build, and a West Chatham colonial should never share the same accessorial assumptions on a moving estimate.',
+        'The inbound mix reflects that growth-and-value proposition. Florida spillover households from Jacksonville, Orlando, and South Florida target Pooler at meaningful new-construction upgrades with genuine Chatham County school access and I-95 corridor connectivity. South Carolina households from Hilton Head, Beaufort, and Charleston spillover cross state lines for boomtown inventory at lower per-square-foot costs than many coastal peers. New York and New Jersey remote workers and logistics professionals trade Northeast winters for four-season coastal-adjacent living with Southeast affordability. Texas manufacturing and supply-chain professionals join Hyundai EV ecosystem employment while choosing ranked suburban inventory. Compared to Savannah\'s historic coastal character or Atlanta\'s BeltLine urban density, Pooler skews toward rapid expansion with EV-manufacturing economic momentum.',
+        'Chatham County\'s Pooler footprint extends well beyond ZIP 31322. Godley Station and Pooler Parkway corridors deliver master-planned subdivisions, Tanger Outlets retail access, and new townhome inventory with top-rated school zones. West Chatham and Bloomingdale spillover capture established suburban inventory with I-95 interchange employment reach. Rice Hope and newer developments along the Hyundai corridor attract supplier-employment households wanting short commutes to Metaplant America. Each address type creates different final-mile logistics — a Godley Station townhome with construction-zone access, a Pooler Parkway cul-de-sac new build, and a West Chatham colonial should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Pooler against Savannah, Hilton Head, or Jacksonville, factor in new-construction closing-date clusters, Hyundai EV employment proximity, Florida and Carolinas transfer pressure, and whether your carrier maintains direct linehaul from your origin state on I-95 corridors. Pooler\'s mix of boomtown subdivisions, townhome communities, and suburban colonials means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -121,7 +121,7 @@ export const poolerGaContent: CityHubContent = {
       paragraphs: [
         'Chatham County is the primary jurisdiction for Pooler city (ZIP 31322), Godley Station, West Chatham spillover, and Garden City port-logistics communities. Our Chatham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction shuttle deliveries, I-95 corridor accessorial protocols, and cross-state closing coordination from Florida and Carolinas origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, South Carolina, New York, and Texas into the Pooler coastal boomtown corridor. Pair a reputable interstate linehaul carrier with a Chatham County local crew for final-mile shuttle service when your new-construction community, cul-de-sac, or active construction zone requires it. Households still weighing Georgia corridors should cross-link to our Savannah guide for historic coastal comparison, our Hilton Head guide for Lowcountry lifestyle comparison, our Jacksonville guide for Florida coastal employment comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 31322.',
-        'Hyundai EV plant influence, I-95 corridor growth, and new-construction affordability shape neighborhood preferences across Pooler. EV-supplier and manufacturing professionals often target Rice Hope and Hyundai corridor developments for commute proximity. Families frequently choose Godley Station and Pooler Parkway subdivisions for school access and retail convenience. Value-focused buyers gravitate toward West Chatham for established inventory at lower costs than Savannah historic premiums. Wherever you land in Pooler, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Hyundai EV plant influence, I-95 corridor growth, and new-construction affordability shape neighborhood preferences across Pooler. EV-supplier and manufacturing professionals often target Rice Hope and Hyundai corridor developments for commute proximity. Families frequently choose Godley Station and Pooler Parkway subdivisions for school access and retail convenience. Value-focused buyers gravitate toward West Chatham for established inventory at lower costs than Savannah historic premiums. Wherever you land in Pooler, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -173,7 +173,7 @@ export const poolerGaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const poolerGaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for new-construction shuttle staging, I-95 interchange traffic peaks, and peak-season boomtown closing clusters.',
     },
     {
-      question: 'When should I plan a move to Pooler?',
+      question: 'What is the best time of year to move to Pooler?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Chatham County on I-95 routes. Summer aligns with Florida and Carolinas corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Hurricane season (June–November) may require contingency language in your contract for coastal corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Chatham County on I-95 routes. Summer aligns with Florida and Carolinas corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Hurricane season (June–November) may require contingency language in your contract for coastal corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

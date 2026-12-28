@@ -7,12 +7,12 @@ export const bismarckNdContent: CityHubContent = {
     title:
       'Moving to Bismarck, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bismarck in Burleigh County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital stability, Missouri River corridor, downtown, Cathedral District, North Hills, Lincoln Road. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bismarck in Burleigh County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. State capital stability, Missouri River corridor, downtown, Cathedral District, North Hills, Lincoln Road. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bismarck nd',
       'bismarck north dakota movers',
       'cost to move to bismarck north dakota',
-      'moving companies bismarck nd',
+      'best moving companies bismarck nd',
       'relocating to burleigh county nd',
       'bismarck nd interstate moving cost 2026',
       'bismarck capital region relocation',
@@ -81,15 +81,15 @@ export const bismarckNdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Burleigh County as school-year closing clusters, state-government transfer windows, and Minnesota-Montana spillover family relocations compress I-94 and Bismarck corridor schedules. Bismarck commands capital-corridor metro premium tier pricing — linehaul and destination accessorials often exceed Dickinson and rural Burleigh alternatives from the same origin. North Hills hillside shuttle truck staging, downtown narrow-block long carries, and Cathedral District historic-home accessorials can add $400–$3,000 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 58501 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Burleigh County as school-year closing clusters, state-government transfer windows, and Minnesota-Montana spillover family relocations compress I-94 and Bismarck corridor schedules. Bismarck commands capital-corridor metro premium tier pricing — linehaul and destination accessorials often exceed Dickinson and rural Burleigh alternatives from the same origin. North Hills hillside shuttle truck staging, downtown narrow-block long carries, and Cathedral District historic-home accessorials can add $400–$3,000 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 58501 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Burleigh County school-district closing clusters, state-government fiscal-year transfer windows, and Minnesota-Montana spillover family relocations along I-94. August school-year peaks compress carrier availability on State Street and Lincoln Road corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for North Hills closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida are consistently among the largest origin states for Bismarck relocations, driven by capital-region government employment, healthcare-sector density, Missouri River recreation culture, and households trading Twin Cities, Billings, and coastal premiums for Burleigh County\'s recession-resistant inventory.',
+      title: 'Top Inbound States',
+      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida consistently rank among the largest origin states for Bismarck relocations, driven by capital-region government employment, healthcare-sector density, Missouri River recreation culture, and households trading Twin Cities, Billings, and coastal premiums for Burleigh County\'s recession-resistant inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const bismarckNdContent: CityHubContent = {
       paragraphs: [
         'Burleigh County is the primary jurisdiction for Bismarck (ZIP 58501), Lincoln, and surrounding Missouri River capital communities. Our Burleigh County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with North Hills hillside shuttle deliveries, downtown narrow-street protocols, and Cathedral District historic-home accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains lanes from Minnesota, South Dakota, Montana, and Texas into the Bismarck Burleigh corridor. Pair a reputable interstate linehaul carrier with a Burleigh County local crew for final-mile shuttle service when your North Hills hillside home, downtown walk-up, or Cathedral District historic property requires it. Households still weighing North Dakota destinations should cross-link to our Mandan guide for historic western Missouri River alternative comparison, our Fargo guide for Red River Valley tech-and-culture corridors, our Dickinson guide for Badlands gateway energy employment, our Minot guide for Magic City Air Force corridor stability, our Williston guide for Bakken energy-sector comparison, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58501.',
-        'State-government employment density, healthcare-sector demand, and Minnesota-Montana affordable-housing spillover shape neighborhood preferences across Bismarck. Government professionals often target North Hills and Lincoln Road for school-outcome prestige and deliberate capital-core commute alignment. Families prioritizing downtown walkability gravitate toward State Street corridors while preserving Burleigh County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Lincoln Road and North Hills corridor ranches for established inventory at lower carrying costs than coastal metros — though still at capital-corridor premiums versus western energy alternatives. Wherever you land in Bismarck, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'State-government employment density, healthcare-sector demand, and Minnesota-Montana affordable-housing spillover shape neighborhood preferences across Bismarck. Government professionals often target North Hills and Lincoln Road for school-outcome prestige and deliberate capital-core commute alignment. Families prioritizing downtown walkability gravitate toward State Street corridors while preserving Burleigh County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Lincoln Road and North Hills corridor ranches for established inventory at lower carrying costs than coastal metros — though still at capital-corridor premiums versus western energy alternatives. Wherever you land in Bismarck, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const bismarckNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const bismarckNdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, snow blowers, and outdoor recreation gear. Adjust expectations upward for North Hills hillside shuttle truck staging, downtown narrow-block long carries, and Cathedral District historic-home accessorials.',
     },
     {
-      question: 'When should I plan a move to Bismarck?',
+      question: 'What is the best time of year to move to Bismarck?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Burleigh County on I-94 routes. Summer aligns with school-year closing clusters and state-government transfer windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Montana origins. Winter moves require cold-weather handling protocols and flexible delivery windows on Missouri Plateau routes.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Burleigh County on I-94 routes. Summer aligns with school-year closing clusters and state-government transfer windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Montana origins. Winter moves require cold-weather handling protocols and flexible delivery windows on Missouri Plateau routes.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

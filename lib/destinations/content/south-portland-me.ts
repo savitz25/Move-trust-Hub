@@ -7,12 +7,12 @@ export const southPortlandMeContent: CityHubContent = {
     title:
       'Moving to South Portland, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to South Portland in Cumberland County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Coastal commercial hub, waterfront parks, retail corridors, Portland proximity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to South Portland in Cumberland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Coastal commercial hub, waterfront parks, retail corridors, Portland proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to south portland me',
       'south portland maine movers',
       'cost to move to south portland maine',
-      'moving companies south portland me',
+      'best moving companies south portland me',
       'relocating to cumberland county me',
       'south portland me interstate moving cost 2026',
       'willard beach south portland relocation',
@@ -81,15 +81,15 @@ export const southPortlandMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New York spillover closings, summer tourism relocations, and family moves before the school year compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances. South Portland waterfront walk-up carries, Knightville shuttle staging, and Willard Beach neighborhood accessorials can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04106 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cumberland County as Massachusetts and New York spillover closings, summer tourism relocations, and family moves before the school year compress I-95 schedules. Massachusetts and New Hampshire origins benefit from shorter Gulf of Maine corridor distances. South Portland waterfront walk-up carries, Knightville shuttle staging, and Willard Beach neighborhood accessorials can add $450–$3,200 at destination. Ranges reflect Massachusetts, New York, New Hampshire, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04106 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and New York spillover closings, summer tourism relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for Willard Beach closings and August peak windows when coastal-commercial relocations compress carrier availability.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, New Hampshire, Rhode Island, and California are consistently among the largest origin states for South Portland relocations, driven by Portland employment proximity, waterfront parks access, retail-hub density, and households trading Boston and Brooklyn premiums for South Portland coastal-commercial living.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, New Hampshire, Rhode Island, and California consistently rank among the largest origin states for South Portland relocations, driven by Portland employment proximity, waterfront parks access, retail-hub density, and households trading Boston and Brooklyn premiums for South Portland coastal-commercial living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const southPortlandMeContent: CityHubContent = {
       paragraphs: [
         'Cumberland County is the primary jurisdiction for South Portland (ZIP 04106), Portland, Falmouth, Gorham, and Brunswick. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with waterfront neighborhood deliveries, Knightville shuttle accessorial protocols, and coastal staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Greater Portland corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your waterfront condo, village walk-up, or narrow coastal street requires it. Households still weighing Maine corridors should cross-link to our Portland guide for Old Port cultural comparison, our Falmouth guide for affluent coastal schools, our Gorham guide for suburban USM corridors, our Brunswick guide for Bowdoin college-town living, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04106.',
-        'Portland employment growth, waterfront recreation demand, and Massachusetts-New York coastal spillover shape neighborhood preferences across South Portland. Commuters often target Brick Hill and Thornton Heights for Portland proximity. Waterfront buyers gravitate toward Willard Beach and Bug Light Park corridors. Village-character households frequently choose Knightville walkable inventory. Wherever you land in South Portland, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Portland employment growth, waterfront recreation demand, and Massachusetts-New York coastal spillover shape neighborhood preferences across South Portland. Commuters often target Brick Hill and Thornton Heights for Portland proximity. Waterfront buyers gravitate toward Willard Beach and Bug Light Park corridors. Village-character households frequently choose Knightville walkable inventory. Wherever you land in South Portland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const southPortlandMeContent: CityHubContent = {
     },
     {
       title: 'Moving to Falmouth guide',
-      description: 'Affluent coastal suburb and prominent-school comparison.',
+      description: 'Affluent coastal suburb and top-school comparison.',
       href: '/moving-to/maine/falmouth-me',
     },
     {
@@ -187,7 +187,7 @@ export const southPortlandMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const southPortlandMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, outdoor recreation gear, and home-office setups. Adjust expectations upward for Willard Beach waterfront carries, Knightville shuttle staging, and coastal neighborhood accessorials.',
     },
     {
-      question: 'When should I plan a move to South Portland?',
+      question: 'What is the best time of year to move to South Portland?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cumberland County on I-95 routes. Summer aligns with Massachusetts spillover closings and summer tourism relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cumberland County on I-95 routes. Summer aligns with Massachusetts spillover closings and summer tourism relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,13 +7,13 @@ export const nampaCaldwellIdContent: CityHubContent = {
     title:
       'Moving to Nampa & Caldwell, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Nampa, Caldwell, or the affordable Treasure Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Nampa, Caldwell, or the affordable Treasure Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to nampa id',
       'moving to caldwell idaho',
       'nampa caldwell movers',
       'cost to move to nampa idaho',
-      'moving companies canyon county',
+      'best moving companies canyon county',
       'affordable treasure valley moving',
       'nampa interstate moving cost 2026',
       'canyon county movers',
@@ -79,15 +79,15 @@ export const nampaCaldwellIdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Nampa–Caldwell offers the lowest Treasure Valley cost bands in our Idaho hub, but summer heat and agricultural corridor traffic can influence delivery scheduling June–August. Ranges reflect California, Washington, Oregon, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Nampa–Caldwell offers the lowest Treasure Valley cost bands in our Idaho hub, but summer heat and agricultural corridor traffic can influence delivery scheduling June–August. Ranges reflect California, Washington, Oregon, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September is peak season across the Treasure Valley. Morning delivery windows are often preferred in Canyon County summer heat. Book 6–10 weeks ahead for June–August closings.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Oregon, and Texas are consistently among the largest origin states for Nampa and Caldwell relocations, driven by affordability seekers and Boise metro commuters.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Oregon, and Texas consistently rank among the largest origin states for Nampa and Caldwell relocations, driven by affordability seekers and Boise metro commuters.',
     },
     {
       title: 'Local vs. Interstate',
@@ -142,7 +142,7 @@ export const nampaCaldwellIdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -198,7 +198,7 @@ export const nampaCaldwellIdContent: CityHubContent = {
         'Interstate linehaul costs depend primarily on origin distance and shipment volume, not destination city name. However, Nampa–Caldwell deliveries often involve simpler last-mile access than Boise high-rises or Eagle foothills estates, which can reduce shuttle and long-carry accessorials. Housing savings are separate from moving invoices but motivate many inbound households.',
     },
     {
-      question: 'When should I plan a move to Nampa or Caldwell?',
+      question: 'What is the best time of year to move to Nampa or Caldwell?',
       answer:
         'March–May and September–October generally offer better carrier availability. Summer is peak season across the Treasure Valley. If you move June–August, request morning delivery windows and book early to secure crew availability.',
     },

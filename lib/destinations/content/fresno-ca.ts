@@ -7,12 +7,12 @@ export const fresnoCaContent: CityHubContent = {
     title:
       'Moving to Fresno, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fresno or the Central Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Agriculture hub, growing metro, affordable family living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fresno or the Central Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Agriculture hub, growing metro, affordable family living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fresno ca',
       'fresno movers',
       'cost to move to fresno',
-      'moving companies fresno california',
+      'best moving companies fresno california',
       'relocating to central valley',
       'bay area to fresno moving',
       'fresno interstate moving cost 2026',
@@ -28,8 +28,8 @@ export const fresnoCaContent: CityHubContent = {
   heroSubheadline:
     'Fresno anchors California\'s San Joaquin Valley — an agriculture powerhouse drawing Bay Area, Los Angeles, and out-of-state households seeking affordable family living, growing healthcare and logistics employment, and Central Valley lifestyle without coastal housing premiums. Clovis, North Fresno, and Fig Garden suburbs expand daily as spillover buyers trade San Francisco and San Jose price tags for four-bedroom yards and short drives to Sierra foothills recreation. Our independent directory lets you compare FMCSA-licensed interstate and intrastate movers serving Fresno County and the greater Central Valley corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Fresno and its Clovis suburbs are among the fastest-growing affordable California inbound destinations for 2026. Whether you are relocating intrastate from Oakland, San Jose, or Los Angeles on a remote-work or family budget shift, or moving interstate from Texas, Arizona, Washington, or Nevada, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Fresno and its Clovis suburbs rank among the fastest-growing affordable California inbound destinations for 2026. Whether you are relocating intrastate from Oakland, San Jose, or Los Angeles on a remote-work or family budget shift, or moving interstate from Texas, Arizona, Washington, or Nevada, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Fresno, Clovis, Sanger, Selma, and surrounding Fresno County communities, with corridor context for Madera, Kings, and Tulare counties on shared Highway 99 and I-5 lanes. Shipments into the Central Valley often involve summer heat loading windows above 100°F, agricultural-property long carries, new-build subdivision shuttle requirements, and peak-season demand on I-5 and Highway 99 — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const fresnoCaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to linehaul rates into Fresno County, and Central Valley summer heat often limits loading and unloading to early-morning windows to protect crews and belongings. Bay Area and Los Angeles intrastate origins benefit from shorter Highway 99 and I-5 corridor distances. Agricultural-property long carries, Clovis new-build shuttle trucks, and HOA move-in certificates can add $200–$1,200 at destination. Ranges reflect Bay Area, Los Angeles, Texas, Arizona, and Washington origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to linehaul rates into Fresno County, and Central Valley summer heat often limits loading and unloading to early-morning windows to protect crews and belongings. Bay Area and Los Angeles intrastate origins benefit from shorter Highway 99 and I-5 corridor distances. Agricultural-property long carries, Clovis new-build shuttle trucks, and HOA move-in certificates can add $200–$1,200 at destination. Ranges reflect Bay Area, Los Angeles, Texas, Arizona, and Washington origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Fresno County as Bay Area spillover buyers, summer family relocations, and agricultural-season workforce moves converge. Book 6–10 weeks ahead for summer closings. Central Valley heat above 100°F routinely shifts loading to 6–10 a.m. windows — confirm scheduling language in your estimate.',
     },
     {
-      title: 'Prominent Inbound Origins',
-      body: 'Bay Area metros (San Francisco, Oakland, San Jose), Los Angeles County, Texas, Arizona, and Washington are consistently among the largest origin markets for Fresno relocations, driven by housing cost relief, remote-work flexibility, healthcare hiring at Community Regional Medical Center, and Central Valley family lifestyle appeal.',
+      title: 'Top Inbound Origins',
+      body: 'Bay Area metros (San Francisco, Oakland, San Jose), Los Angeles County, Texas, Arizona, and Washington consistently rank among the largest origin markets for Fresno relocations, driven by housing cost relief, remote-work flexibility, healthcare hiring at Community Regional Medical Center, and Central Valley family lifestyle appeal.',
     },
     {
       title: 'Local vs. Interstate',
@@ -101,7 +101,7 @@ export const fresnoCaContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Fresno in 2026',
       paragraphs: [
         'Fresno has evolved from a quiet agricultural center into one of California\'s most practical affordability destinations. Bay Area and Los Angeles households increasingly target Fresno and Clovis for median home values well below coastal premiums while keeping California wages, schools, and state residency. The metro\'s healthcare sector — anchored by Community Regional Medical Center and UCSF Fresno — draws nurses, physicians, and allied health professionals from higher-cost metros. Logistics employment along Highway 99 and proximity to I-5 distribution corridors add warehouse and transportation jobs that support family relocations without requiring a Bay Area commute.',
-        'The growth story extends well beyond Fresno city limits. Clovis captures spillover buyers seeking well-regarded schools, master-planned communities, and Old Town Clovis walkability minutes from Sierra National Forest access. North Fresno and Fig Garden offer established neighborhoods with larger lots and mature tree canopy. Agricultural households and agribusiness professionals often need specialized handling for shop equipment, irrigation supplies, and rural-property long carries — logistics that differ materially from downtown loft deliveries near Fulton Street or high-rise moves in other California metros.',
+        'The growth story extends well beyond Fresno city limits. Clovis captures spillover buyers seeking top-rated schools, master-planned communities, and Old Town Clovis walkability minutes from Sierra National Forest access. North Fresno and Fig Garden offer established neighborhoods with larger lots and mature tree canopy. Agricultural households and agribusiness professionals often need specialized handling for shop equipment, irrigation supplies, and rural-property long carries — logistics that differ materially from downtown loft deliveries near Fulton Street or high-rise moves in other California metros.',
         'Inbound volume from the Bay Area remains especially strong: San Jose and Oakland households frequently target Fresno for four-bedroom suburban living at price points impossible on the Peninsula or East Bay. Los Angeles origin moves involve moderate intrastate linehaul on I-5, while Texas and Arizona interstate shipments involve longer transit windows and higher linehaul components. Factor peak-season premiums, Central Valley heat scheduling, agricultural accessorials, and whether your carrier runs direct Fresno lanes or consolidates through a Sacramento or Bakersfield hub before final delivery.',
         'If you are weighing Fresno against Stockton or Modesto, Fresno skews more agricultural and healthcare-focused with strong Clovis suburban demand and Sierra gateway recreation. Stockton offers port logistics and Delta lifestyle closer to the Bay Area; Modesto sits between Bay Area spillover and Yosemite access on Highway 99 — each covered in our related California city guides linked from /moving-to/california.',
       ],
@@ -161,7 +161,7 @@ export const fresnoCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -183,7 +183,7 @@ export const fresnoCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our San Jose-to-Clovis relocation needed a tight summer closing window. Comparing four FMCSA-licensed carriers on identical inventory saved us $1,400 — and the early-morning heat scheduling was confirmed in writing instead of surprising us on a 105-degree loading day.',
+        'Our San Jose-to-Clovis relocation needed a tight summer closing window. Comparing four carriers’ FMCSA records on identical inventory saved us $1,400 — and the early-morning heat scheduling was confirmed in writing instead of surprising us on a 105-degree loading day.',
       name: 'Maria & James R.',
       detail: 'Intra-California move from San Jose to Clovis · July 2026',
     },
@@ -207,7 +207,7 @@ export const fresnoCaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and shop equipment common in Central Valley households. Adjust expectations upward for Clovis shuttle trucks, agricultural long carries, rural driveway access, or summer heat rescheduling fees.',
     },
     {
-      question: 'When should I plan a move to Fresno?',
+      question: 'What is the best time of year to move to Fresno?',
       answer:
         'October through April offers lower seasonal demand, milder temperatures, and more flexible delivery windows — ideal for loading without Central Valley heat constraints. May through September is peak season with 15–25% higher pricing and tighter crew availability as Bay Area spillover buyers and families converge on Fresno County. If you must move in summer, book 6–10 weeks ahead, confirm early-morning loading windows, and verify delivery spread language in your bill of lading.',
     },

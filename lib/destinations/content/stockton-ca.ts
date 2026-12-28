@@ -7,12 +7,12 @@ export const stocktonCaContent: CityHubContent = {
     title:
       'Moving to Stockton, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Stockton or San Joaquin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Port logistics, Delta waterways, Bay Area spillover affordability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Stockton or San Joaquin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Port logistics, Delta waterways, Bay Area spillover affordability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to stockton ca',
       'stockton movers',
       'cost to move to stockton',
-      'moving companies stockton california',
+      'best moving companies stockton california',
       'relocating to san joaquin county',
       'bay area to stockton moving',
       'stockton interstate moving cost 2026',
@@ -28,8 +28,8 @@ export const stocktonCaContent: CityHubContent = {
   heroSubheadline:
     'Stockton sits at the crossroads of California\'s inland waterways and logistics economy — a San Joaquin County hub where Port of Stockton freight corridors, Delta boating lifestyle, and Bay Area spillover affordability converge for households priced out of Oakland, San Francisco, and San Jose. Manteca, Tracy, and Lodi suburbs capture commuters who want Central Valley housing costs with reasonable drives to Silicon Valley and East Bay employers. Our independent directory lets you compare FMCSA-licensed interstate and intrastate movers serving San Joaquin County and the greater Delta corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Stockton and its Manteca–Tracy suburbs are among the highest-volume Bay Area spillover destinations in California for 2026. Whether you are relocating intrastate from Oakland, Fremont, or San Jose to escape coastal housing premiums, or moving interstate from Texas, Arizona, Nevada, or the Pacific Northwest, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Stockton and its Manteca–Tracy suburbs rank among the highest-volume Bay Area spillover destinations in California for 2026. Whether you are relocating intrastate from Oakland, Fremont, or San Jose to escape coastal housing premiums, or moving interstate from Texas, Arizona, Nevada, or the Pacific Northwest, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov (and California PUC authority for pure intrastate shipments), and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Stockton, Lodi, Manteca, Tracy, and surrounding San Joaquin County communities, with corridor context for Sacramento and Stanislaus counties on shared I-5 and Highway 99 lanes. Shipments into the Stockton metro often involve Altamont Pass congestion from Bay Area origins, port-adjacent logistics scheduling, Delta waterfront property access, and summer Central Valley heat — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const stocktonCaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to linehaul rates into San Joaquin County. Bay Area intrastate origins over Altamont Pass benefit from the shortest Central Valley distances — often same-day or next-day delivery. Port-adjacent scheduling, Delta waterfront long carries, Manteca new-build shuttle trucks, and summer heat loading windows can add $200–$1,300 at destination. Ranges reflect Bay Area, Sacramento, Los Angeles, Texas, and Arizona origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to linehaul rates into San Joaquin County. Bay Area intrastate origins over Altamont Pass benefit from the shortest Central Valley distances — often same-day or next-day delivery. Port-adjacent scheduling, Delta waterfront long carries, Manteca new-build shuttle trucks, and summer heat loading windows can add $200–$1,300 at destination. Ranges reflect Bay Area, Sacramento, Los Angeles, Texas, and Arizona origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to San Joaquin County as Bay Area spillover buyers, port and logistics workforce relocations, and summer family moves converge. Book 6–10 weeks ahead for summer closings. Altamont Pass traffic from East Bay origins can affect pickup timing — confirm corridor scheduling with your carrier.',
     },
     {
-      title: 'Prominent Inbound Origins',
-      body: 'Bay Area metros (Oakland, San Francisco, San Jose, Fremont), Sacramento, Los Angeles, Texas, and Arizona are consistently among the largest origin markets for Stockton relocations, driven by housing cost relief, Port of Stockton logistics employment, University of the Pacific and healthcare hiring, and Delta recreation lifestyle.',
+      title: 'Top Inbound Origins',
+      body: 'Bay Area metros (Oakland, San Francisco, San Jose, Fremont), Sacramento, Los Angeles, Texas, and Arizona consistently rank among the largest origin markets for Stockton relocations, driven by housing cost relief, Port of Stockton logistics employment, University of the Pacific and healthcare hiring, and Delta recreation lifestyle.',
     },
     {
       title: 'Local vs. Interstate',
@@ -161,7 +161,7 @@ export const stocktonCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -183,7 +183,7 @@ export const stocktonCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our Oakland-to-Tracy relocation needed a tight summer closing window. Comparing four FMCSA-licensed carriers on identical inventory saved us $1,200 — and the Altamont Pass pickup timing was coordinated upfront instead of delaying our load behind commuter traffic.',
+        'Our Oakland-to-Tracy relocation needed a tight summer closing window. Comparing four carriers’ FMCSA records on identical inventory saved us $1,200 — and the Altamont Pass pickup timing was coordinated upfront instead of delaying our load behind commuter traffic.',
       name: 'Priya & Daniel L.',
       detail: 'Intra-California move from Oakland to Tracy · August 2026',
     },
@@ -207,7 +207,7 @@ export const stocktonCaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, Delta patio furniture, and boat equipment common in San Joaquin County households. Adjust expectations upward for Manteca shuttle trucks, Delta waterfront long carries, Altamont Pass scheduling delays, or summer heat rescheduling fees.',
     },
     {
-      question: 'When should I plan a move to Stockton?',
+      question: 'What is the best time of year to move to Stockton?',
       answer:
         'October through April offers lower seasonal demand, milder Central Valley temperatures, and more flexible delivery windows. May through September is peak season with 15–25% higher pricing and tighter crew availability as Bay Area spillover buyers and families converge on San Joaquin County. If you must move in summer, book 6–10 weeks ahead, confirm early-morning loading windows for heat protection, and verify delivery spread language in your bill of lading.',
     },
@@ -224,7 +224,7 @@ export const stocktonCaContent: CityHubContent = {
     {
       question: 'How does Bay Area spillover affect Stockton moving demand?',
       answer:
-        'Stockton sits among the closest affordable Central Valley metros to Bay Area employment centers, making it a prominent intrastate destination for households priced out of Oakland, Fremont, and San Jose. High spillover volume keeps carrier demand elevated year-round compared to more remote Valley cities, which can tighten summer availability and elevate shuttle fees in Manteca and Tracy master-planned communities. Book early and compare multiple carriers on identical inventory.',
+        'Stockton sits among the closest affordable Central Valley metros to Bay Area employment centers, making it a top intrastate destination for households priced out of Oakland, Fremont, and San Jose. High spillover volume keeps carrier demand elevated year-round compared to more remote Valley cities, which can tighten summer availability and elevate shuttle fees in Manteca and Tracy master-planned communities. Book early and compare multiple carriers on identical inventory.',
     },
     {
       question: 'What access rules affect Stockton-area moves?',

@@ -7,12 +7,12 @@ export const draperUtContent: CityHubContent = {
     title:
       'Moving to Draper, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Draper in Salt Lake County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale foothill haven, Flight Park, SunCrest, Corner Canyon. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Draper in Salt Lake County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Upscale foothill haven, Flight Park, SunCrest, Corner Canyon. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to draper ut',
       'draper utah movers',
       'cost to move to draper utah',
-      'moving companies draper ut',
+      'best moving companies draper ut',
       'relocating to salt lake county ut',
       'draper ut interstate moving cost 2026',
       'suncrest draper relocation',
@@ -81,15 +81,15 @@ export const draperUtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Salt Lake County as school-year closing clusters, SunCrest builder move-in windows, and California-Arizona spillover family relocations compress I-15 Point of the Mountain schedules. Draper commands Salt Lake Metro premium tier pricing — linehaul and destination accessorials often exceed Ogden and Farmington from the same origin. SunCrest steep-driveway shuttle truck staging, Corner Canyon HOA move-day reservations, and foothill long carries can add $500–$3,500 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 84020 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Salt Lake County as school-year closing clusters, SunCrest builder move-in windows, and California-Arizona spillover family relocations compress I-15 Point of the Mountain schedules. Draper commands Salt Lake Metro premium tier pricing — linehaul and destination accessorials often exceed Ogden and Farmington from the same origin. SunCrest steep-driveway shuttle truck staging, Corner Canyon HOA move-day reservations, and foothill long carries can add $500–$3,500 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 84020 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Salt Lake County school-district closing clusters, SunCrest builder move-in windows, and California-Arizona spillover family relocations. August school-year peaks compress carrier availability on I-15 Point of the Mountain corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for SunCrest closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Arizona, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Draper relocations, driven by Silicon Slopes employment proximity, Flight Park recreation culture, SunCrest luxury inventory demand, and households trading coastal and Sun Belt premiums for Salt Lake Metro foothill living.',
+      title: 'Top Inbound States',
+      body: 'California, Arizona, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Draper relocations, driven by Silicon Slopes employment proximity, Flight Park recreation culture, SunCrest luxury inventory demand, and households trading coastal and Sun Belt premiums for Salt Lake Metro foothill living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const draperUtContent: CityHubContent = {
       paragraphs: [
         'Salt Lake County is the primary jurisdiction for Draper (ZIP 84020), Sandy, South Jordan, and surrounding southeastern metro communities. Our Salt Lake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with SunCrest steep-driveway shuttle deliveries, Corner Canyon HOA protocols, and Flight Park narrow-street accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from California, Arizona, Colorado, and Texas into the Draper Salt Lake corridor. Pair a reputable interstate linehaul carrier with a Salt Lake County local crew for final-mile shuttle service when your SunCrest estate, Corner Canyon cul-de-sac, or Flight Park corridor home requires it. Households still weighing Utah destinations should cross-link to our Salt Lake City guide for urban basecamp and Sugar House comparison, our Lehi guide for Silicon Slopes epicenter inventory, our Farmington guide for Davis County FrontRunner connectivity, our American Fork guide for Utah County walkable hybrid living, our Ogden guide for northern Weber County value, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84020.',
-        'Silicon Slopes employment density, Salt Lake County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Draper. Corporate professionals often target SunCrest and Corner Canyon for school-outcome prestige and deliberate Lehi commute alignment. Families prioritizing Flight Park recreation culture gravitate toward canyon-adjacent corridors while preserving Salt Lake County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Point of the Mountain corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Salt Lake Metro premiums versus northern Utah alternatives. Wherever you land in Draper, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Silicon Slopes employment density, Salt Lake County school-boundary demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Draper. Corporate professionals often target SunCrest and Corner Canyon for school-outcome prestige and deliberate Lehi commute alignment. Families prioritizing Flight Park recreation culture gravitate toward canyon-adjacent corridors while preserving Salt Lake County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Point of the Mountain corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Salt Lake Metro premiums versus northern Utah alternatives. Wherever you land in Draper, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const draperUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const draperUtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, ski gear, patio furniture, and outdoor recreation equipment. Adjust expectations upward for SunCrest steep-driveway shuttle truck staging, Corner Canyon cul-de-sac long carries, and master-planned HOA move-day reservations.',
     },
     {
-      question: 'When should I plan a move to Draper?',
+      question: 'What is the best time of year to move to Draper?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Salt Lake County on I-15 routes. Summer aligns with school-year closing clusters and SunCrest builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Salt Lake County on I-15 routes. Summer aligns with school-year closing clusters and SunCrest builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

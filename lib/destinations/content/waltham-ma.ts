@@ -7,12 +7,12 @@ export const walthamMaContent: CityHubContent = {
     title:
       'Moving to Waltham, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Waltham in Middlesex County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Watch City tech hub, Moody Street dining, Route 128 life sciences. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Waltham in Middlesex County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Watch City tech hub, Moody Street dining, Route 128 life sciences. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to waltham ma',
       'waltham ma movers',
       'cost to move to waltham massachusetts',
-      'moving companies waltham ma',
+      'best moving companies waltham ma',
       'relocating to middlesex county ma',
       'waltham ma interstate moving cost 2026',
       'watch city waltham relocation',
@@ -81,15 +81,15 @@ export const walthamMaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Middlesex County as Route 128 corporate relocations, university hiring cycles, and summer family moves compress commuter-rail corridor schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Waltham downtown loft long carries, triple-decker stairwell accessorials, and Route 128 shuttle staging can add $350–$2,200 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02451 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Middlesex County as Route 128 corporate relocations, university hiring cycles, and summer family moves compress commuter-rail corridor schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Waltham downtown loft long carries, triple-decker stairwell accessorials, and Route 128 shuttle staging can add $350–$2,200 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02451 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Route 128 biotech hiring, university semester transitions, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-95 and Pike corridor routes. Book 6–10 weeks ahead for Moody Street loft closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, California, and Florida are consistently among the largest origin states for Waltham relocations, driven by Route 128 life-sciences employment, Moody Street dining and nightlife, university hiring at Bentley and Brandeis, commuter-rail Boston access, and households trading Cambridge housing premiums for Watch City value.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, California, and Florida consistently rank among the largest origin states for Waltham relocations, driven by Route 128 life-sciences employment, Moody Street dining and nightlife, university hiring at Bentley and Brandeis, commuter-rail Boston access, and households trading Cambridge housing premiums for Watch City value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const walthamMaContent: CityHubContent = {
       paragraphs: [
         'Middlesex County is the primary jurisdiction for Waltham city (ZIP 02451), Cambridge, Newton, Lexington, Framingham, and Malden. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown loft deliveries, triple-decker accessorial protocols, and Route 128 corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and California into the Route 128 belt. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your downtown loft, triple-decker, or suburban cul-de-sac requires it. Households still weighing Greater Boston employment corridors should cross-link to our Cambridge guide for Kendall Square comparison, our Newton guide for Garden City schools, our Framingham guide for MetroWest commuter-rail access, our Lexington guide for historic-town academics, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02451.',
-        'Route 128 biotech hiring, university employment, and New York-New Jersey spillover demand shape neighborhood preferences across Waltham. Life-sciences professionals often target South Waltham and Cedarwood for campus proximity. Moody Street loft buyers prioritize walkable downtown amenities. New York and New Jersey spillover households frequently choose established triple-decker inventory with commuter-rail access. Wherever you land in Waltham, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Route 128 biotech hiring, university employment, and New York-New Jersey spillover demand shape neighborhood preferences across Waltham. Life-sciences professionals often target South Waltham and Cedarwood for campus proximity. Moody Street loft buyers prioritize walkable downtown amenities. New York and New Jersey spillover households frequently choose established triple-decker inventory with commuter-rail access. Wherever you land in Waltham, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const walthamMaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const walthamMaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Moody Street loft long carries, triple-decker stairwell accessorials, and Route 128 corridor shuttle staging.',
     },
     {
-      question: 'When should I plan a move to Waltham?',
+      question: 'What is the best time of year to move to Waltham?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Middlesex County on I-95 and Pike routes. Summer aligns with Route 128 corporate hiring, university transitions, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Middlesex County on I-95 and Pike routes. Summer aligns with Route 128 corporate hiring, university transitions, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

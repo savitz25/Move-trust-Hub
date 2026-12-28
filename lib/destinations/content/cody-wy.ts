@@ -7,12 +7,12 @@ export const codyWyContent: CityHubContent = {
     title:
       'Moving to Cody, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cody in Park County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic frontier gate, Yellowstone gateway, Sheridan Avenue, Buffalo Bill Center, Wapiti corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cody in Park County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic frontier gate, Yellowstone gateway, Sheridan Avenue, Buffalo Bill Center, Wapiti corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cody wy',
       'cody wyoming movers',
       'cost to move to cody wyoming',
-      'moving companies cody wy',
+      'best moving companies cody wy',
       'relocating to park county wy',
       'cody wy interstate moving cost 2026',
       'yellowstone gateway cody relocation',
@@ -81,15 +81,15 @@ export const codyWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Park County as school-year closing clusters, Yellowstone summer tourism, Buffalo Bill Rodeo festival traffic, and Montana-Idaho spillover family relocations compress gateway corridor schedules. Cody commands Wyoming\'s Yellowstone gateway tier — linehaul and destination accessorials exceed Casper and Cheyenne practical corridors while undercutting Jackson Hole premium inventory from the same origin. Wapiti corridor mountain-road shuttle staging, Sheridan Avenue downtown narrow-block long carries, and Buffalo Bill Center-adjacent accessorials can add $450–$3,500 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 82414 deliveries.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Park County as school-year closing clusters, Yellowstone summer tourism, Buffalo Bill Rodeo festival traffic, and Montana-Idaho spillover family relocations compress gateway corridor schedules. Cody commands Wyoming\'s Yellowstone gateway tier — linehaul and destination accessorials exceed Casper and Cheyenne practical corridors while undercutting Jackson Hole premium inventory from the same origin. Wapiti corridor mountain-road shuttle staging, Sheridan Avenue downtown narrow-block long carries, and Buffalo Bill Center-adjacent accessorials can add $450–$3,500 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 82414 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Park County school-district closing clusters, Yellowstone summer tourism, and Buffalo Bill Rodeo festival traffic. August school-year peaks compress carrier availability on Sheridan Avenue and Wapiti corridor approaches. Spring and fall offer more flexible scheduling — book 8–10 weeks ahead for gateway-corridor closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida are consistently among the largest origin states for Cody relocations, driven by Yellowstone gateway lifestyle appeal, Buffalo Bill heritage culture, no state income tax advantages, and households trading Jackson Hole, Bozeman, and coastal premiums for Park County frontier inventory.',
+      title: 'Top Inbound States',
+      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida consistently rank among the largest origin states for Cody relocations, driven by Yellowstone gateway lifestyle appeal, Buffalo Bill heritage culture, no state income tax advantages, and households trading Jackson Hole, Bozeman, and coastal premiums for Park County frontier inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const codyWyContent: CityHubContent = {
       paragraphs: [
         'Park County is the primary jurisdiction for Cody (ZIP 82414) and surrounding Yellowstone gateway Wyoming communities. Our Park County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wapiti corridor mountain-road shuttle deliveries, Sheridan Avenue downtown narrow-street protocols, and Buffalo Bill Center-adjacent accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled gateway lanes from Montana, Colorado, Utah, and Idaho into the Cody Park corridor. Pair a reputable interstate linehaul carrier with a Park County local crew for final-mile shuttle service when your Wapiti corridor scenic home, Sheridan Avenue walk-up, or Shoshone River ranch requires it. Households still weighing Wyoming destinations should cross-link to our Sheridan guide for refined Bighorn foothills comparison, our Buffalo guide for base-of-the-Bighorns value play, our Jackson guide for Jackson Hole alpine premium comparison, our Casper guide for North Platte practical hub inventory, our Cheyenne guide for capital-region Front Range adjacency, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82414.',
-        'Yellowstone gateway recreation demand, Park County school-boundary stability, and Montana-Idaho affordable-housing spillover shape neighborhood preferences across Cody. Hospitality professionals often target Sheridan Avenue and Buffalo Bill Center corridors for walkability prestige and deliberate downtown commute alignment. Families prioritizing Wapiti scenic corridor access gravitate toward gateway approaches while preserving Park County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Sheridan Avenue and Wapiti corridor inventory for frontier-town character at lower carrying costs than Jackson Hole — though still at Park County premiums versus central-basin alternatives. Wherever you land in Cody, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Yellowstone gateway recreation demand, Park County school-boundary stability, and Montana-Idaho affordable-housing spillover shape neighborhood preferences across Cody. Hospitality professionals often target Sheridan Avenue and Buffalo Bill Center corridors for walkability prestige and deliberate downtown commute alignment. Families prioritizing Wapiti scenic corridor access gravitate toward gateway approaches while preserving Park County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Sheridan Avenue and Wapiti corridor inventory for frontier-town character at lower carrying costs than Jackson Hole — though still at Park County premiums versus central-basin alternatives. Wherever you land in Cody, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const codyWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -218,9 +218,9 @@ export const codyWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, horse tack, patio furniture, and outdoor recreation gear. Adjust expectations upward for Wapiti corridor mountain-road shuttle truck staging, Sheridan Avenue downtown narrow-block long carries, and Yellowstone tourism-season accessorials.',
     },
     {
-      question: 'When should I plan a move to Cody?',
+      question: 'What is the best time of year to move to Cody?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Park County on gateway corridor routes. Summer aligns with school-year closing clusters and Yellowstone tourism peaks (June–September) — book 8–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Montana and Idaho origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Park County on gateway corridor routes. Summer aligns with school-year closing clusters and Yellowstone tourism peaks (June–September) — book 8–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Montana and Idaho origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

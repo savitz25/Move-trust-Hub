@@ -7,12 +7,12 @@ export const waipahuHiContent: CityHubContent = {
     title:
       'Moving to Waipahu, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Waipahu in Honolulu County? Compare FMCSA-licensed movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Affordable Oʻahu entry · diverse cuisine · suburban value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Waipahu in Honolulu County? Compare movers’ FMCSA records, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Affordable Oʻahu entry · diverse cuisine · suburban value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to waipahu hi',
       'waipahu hi movers',
       'cost to move to waipahu hawaii',
-      'moving companies waipahu hi',
+      'best moving companies waipahu hi',
       'relocating to honolulu county hi',
       'waipahu hi moving cost 2026',
       'moving from california to waipahu hi',
@@ -88,8 +88,8 @@ export const waipahuHiContent: CityHubContent = {
       body: 'May through September aligns with California and Washington corporate transfer clusters, military PCS relocations, and family moves before the school year — compressing Pacific port and Oahu harbor drayage availability. Book 8–12 weeks ahead for Waipahu closings during peak windows. Neighbor-island schedules may require additional lead time for barge reservations.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Texas, and Arizona are consistently among the largest origin states for Waipahu relocations, driven by island lifestyle appeal, mild climate, affordable oʻahu entry · diverse cuisine · suburban value, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Texas, and Arizona consistently rank among the largest origin states for Waipahu relocations, driven by island lifestyle appeal, mild climate, affordable oʻahu entry · diverse cuisine · suburban value, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
     },
     {
       title: 'Container vs. Local Movers',
@@ -104,7 +104,7 @@ export const waipahuHiContent: CityHubContent = {
         'Waipahu spans ZIP 96797 neighborhoods from Waikele planned communities to central Waipahu established blocks with strong local food culture. Royal Kunia and Village Park subdivisions attract families seeking west-side value. Each area involves H-1 commute planning for Honolulu employment — document your workplace location when comparing Waipahu against Pearl City or Kapolei.',
         'The inbound mix reflects Hawaiʻi\'s broader migration pattern: California households from Los Angeles, San Francisco, and San Diego metros trade West Coast density for island climate and outdoor access; Washington and Oregon relocations leverage Pacific port proximity for efficient container routing; Texas and Arizona remote workers join Oahu for mild winters and year-round recreation. Compared to Kapolei for newer master-planned inventory, Pearl City for central transit, or Hilo on the Big Island for more affordable neighbor-island rainforest living.',
         'If you are comparing Waipahu against other Hawaiʻi destinations, factor in employment market alignment, island commute realities, ocean-transit timeline tolerance, and whether your carrier discloses port drayage and final-mile accessorials in writing. Waipahu\'s mix of property types means delivery logistics vary dramatically — document your exact address type, HOA requirements, and driveway access when requesting quotes.',
-        'Infrastructure and lifestyle investment across Oahu continues to support Waipahu\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Waipahu delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability comparisons often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
+        'Infrastructure and lifestyle investment across Oahu continues to support Waipahu\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Waipahu delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability rankings often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
       ],
     },
     {
@@ -174,7 +174,7 @@ export const waipahuHiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -209,9 +209,9 @@ export const waipahuHiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline carriers use for initial container estimates. Accuracy improves when you add items room-by-room and include lanai furniture, garage contents, and outdoor living setups. Adjust expectations upward for Oahu harbor drayage, condo COI coordination, and peak-season Pacific port scheduling.',
     },
     {
-      question: 'When should I plan a move to Waipahu?',
+      question: 'What is the best time of year to move to Waipahu?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer the Pacific port and Oahu drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
+        'Spring (March–May) and fall (October–November) typically offer the best Pacific port and Oahu drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
     },
     {
       question: 'Do Hawaii moves use interstate trucks or ocean containers?',

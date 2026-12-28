@@ -7,12 +7,12 @@ export const vermillionSdContent: CityHubContent = {
     title:
       'Moving to Vermillion, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Vermillion in Clay County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Riverfront academic hub, University of South Dakota, Missouri River, Prentis Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Vermillion in Clay County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Riverfront academic hub, University of South Dakota, Missouri River, Prentis Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to vermillion sd',
       'vermillion south dakota movers',
       'cost to move to vermillion south dakota',
-      'moving companies vermillion sd',
+      'best moving companies vermillion sd',
       'relocating to clay county sd',
       'vermillion sd interstate moving cost 2026',
       'university of south dakota relocation movers',
@@ -81,15 +81,15 @@ export const vermillionSdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clay County as USD semester closing clusters, August move-in turnover, and Nebraska-Iowa spillover family relocations compress I-29 and Vermillion corridor schedules. Vermillion commands college-town tier pricing — linehaul and destination accessorials often exceed rural southeastern-SD alternatives from the same origin. USD campus-district long carries, Prentis Park cul-de-sac shuttle staging, and Missouri River bluff driveway accessorials can add $350–$2,500 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 57069 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clay County as USD semester closing clusters, August move-in turnover, and Nebraska-Iowa spillover family relocations compress I-29 and Vermillion corridor schedules. Vermillion commands college-town tier pricing — linehaul and destination accessorials often exceed rural southeastern-SD alternatives from the same origin. USD campus-district long carries, Prentis Park cul-de-sac shuttle staging, and Missouri River bluff driveway accessorials can add $350–$2,500 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 57069 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Clay County closing clusters, USD faculty hiring windows, August move-in turnover, and Nebraska-Iowa spillover family relocations. August university peaks compress carrier availability on Cherry Street and Prentis Park corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Prentis Park closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Vermillion relocations, driven by University of South Dakota employment, Missouri River recreation culture, no state income tax appeal, and households trading Omaha, Des Moines, and coastal premiums for Clay County\'s riverfront academic inventory.',
+      title: 'Top Inbound States',
+      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Vermillion relocations, driven by University of South Dakota employment, Missouri River recreation culture, no state income tax appeal, and households trading Omaha, Des Moines, and coastal premiums for Clay County\'s riverfront academic inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const vermillionSdContent: CityHubContent = {
       paragraphs: [
         'Clay County is the primary jurisdiction for Vermillion (ZIP 57069) and surrounding southeastern South Dakota Missouri River communities along the I-29 corridor. Our Clay County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with USD campus-district street-access constraints, Prentis Park shuttle staging, and Missouri River bluff driveway logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-29 corridor lanes from Nebraska, Iowa, Minnesota, Colorado, Texas, California, New York, and Florida into Clay County. Pair a reputable interstate linehaul carrier with a Clay County local crew for final-mile shuttle service when your USD campus apartment, Prentis Park cul-de-sac, or Missouri River bluff home requires it. Households still weighing South Dakota destinations should cross-link to our Sioux Falls guide for Minnehaha County economic powerhouse comparison, our Yankton guide for Missouri River regional hub inventory, our Brookings guide for SDSU college-town culture, our Watertown guide for Lake Kampeska recreation corridors, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57069.',
-        'USD enrollment pipelines, health-sciences hiring, and Nebraska commuter demand shape neighborhood preferences across Vermillion. Faculty and young professionals often target the campus district and downtown corridors for walkable density. Nebraska and Iowa spillover buyers frequently choose Prentis Park colonials for space at lower per-square-foot costs. Families prioritizing Missouri River recreation gravitate toward bluff inventory while preserving Clay County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Prentis Park corridor ranches for established family inventory at lower carrying costs than coastal metros — though still at college-town premiums versus rural southeastern-SD alternatives. Wherever you land in Vermillion, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'USD enrollment pipelines, health-sciences hiring, and Nebraska commuter demand shape neighborhood preferences across Vermillion. Faculty and young professionals often target the campus district and downtown corridors for walkable density. Nebraska and Iowa spillover buyers frequently choose Prentis Park colonials for space at lower per-square-foot costs. Families prioritizing Missouri River recreation gravitate toward bluff inventory while preserving Clay County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Prentis Park corridor ranches for established family inventory at lower carrying costs than coastal metros — though still at college-town premiums versus rural southeastern-SD alternatives. Wherever you land in Vermillion, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const vermillionSdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const vermillionSdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for USD campus-district long carries, Prentis Park shuttle truck staging, and Missouri River bluff driveway accessorials.',
     },
     {
-      question: 'When should I plan a move to Vermillion?',
+      question: 'What is the best time of year to move to Vermillion?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Clay County on I-29 routes. Summer aligns with USD move-in season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. August university peaks compress carrier schedules from Nebraska and Iowa origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Clay County on I-29 routes. Summer aligns with USD move-in season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. August university peaks compress carrier schedules from Nebraska and Iowa origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

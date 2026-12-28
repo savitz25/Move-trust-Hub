@@ -7,12 +7,12 @@ export const brandonSdContent: CityHubContent = {
     title:
       'Moving to Brandon, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Brandon in Minnehaha County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Premium school enclave, Brandon Valley Schools, cul-de-sac family inventory, Sioux Falls metro growth suburb. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Brandon in Minnehaha County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Premium school enclave, Brandon Valley Schools, cul-de-sac family inventory, Sioux Falls metro growth suburb. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to brandon sd',
       'brandon south dakota movers',
       'cost to move to brandon south dakota',
-      'moving companies brandon sd',
+      'best moving companies brandon sd',
       'relocating to minnehaha county sd',
       'brandon sd interstate moving cost 2026',
       'brandon valley schools relocation',
@@ -81,15 +81,15 @@ export const brandonSdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Minnehaha County as school-year closing clusters, Brandon Valley district move-in windows, builder subdivision closings, and Minnesota-Iowa spillover family relocations compress I-29 and Brandon corridor schedules. Brandon commands Sioux Falls metro growth-suburb premium tier pricing — linehaul and destination accessorials often exceed Tea and rural Minnehaha alternatives from the same origin. Cul-de-sac shuttle truck staging, tree-canopy long carries, and master-planned HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 57005 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Minnehaha County as school-year closing clusters, Brandon Valley district move-in windows, builder subdivision closings, and Minnesota-Iowa spillover family relocations compress I-29 and Brandon corridor schedules. Brandon commands Sioux Falls metro growth-suburb premium tier pricing — linehaul and destination accessorials often exceed Tea and rural Minnehaha alternatives from the same origin. Cul-de-sac shuttle truck staging, tree-canopy long carries, and master-planned HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 57005 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Minnehaha County school-district closing clusters, Brandon Valley move-in windows, and Minnesota-Iowa spillover family relocations along I-29. August school-year peaks compress carrier availability on Brandon and Sioux Falls corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for cul-de-sac closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Brandon relocations, driven by Brandon Valley Schools prestige, Sioux Falls employment proximity, cul-de-sac family inventory, and households trading Twin Cities, Des Moines, and coastal premiums for Minnehaha County\'s elite district inventory.',
+      title: 'Top Inbound States',
+      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Brandon relocations, driven by Brandon Valley Schools prestige, Sioux Falls employment proximity, cul-de-sac family inventory, and households trading Twin Cities, Des Moines, and coastal premiums for Minnehaha County\'s elite district inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const brandonSdContent: CityHubContent = {
       paragraphs: [
         'Brandon has earned statewide and regional recognition as South Dakota\'s premium school enclave within the Sioux Falls metro — a Minnehaha County powerhouse powered by nationally respected Brandon Valley Schools outcomes, cul-de-sac family inventory density, mature tree-canopy neighborhoods, and housing stock that trades urban Sioux Falls density for genuine suburb character at price points that still undercut Minneapolis-St. Paul, Denver Front Range, and many coastal metros. Buyers priced out of west-side Sioux Falls premiums, Harrisburg builder-inventory waitlists, or Iowa and Minnesota suburban carrying costs discover they can target established cul-de-sac colonials, patio ranches, golf-corridor inventory, or newer builder subdivisions while preserving Fortune 500 Sioux Falls employment access, healthcare density, and professional career paths within a compact Minnehaha County footprint.',
         'The inbound mix reflects that school-and-suburb proposition. Minnesota spillover households from Minneapolis-St. Paul, Rochester, and Mankato corridors target Brandon for I-29-connected Minnehaha County living with Sioux Falls employment proximity and Brandon Valley school outcomes at meaningful value versus many Minnesota alternatives. Iowa buyers from Des Moines, Sioux City, and Cedar Rapids cross state lines for Minnehaha County inventory and established cul-de-sac neighborhood energy. Nebraska transferees from Omaha and Lincoln join Sioux Falls healthcare, finance, and technology corridors with established relocation patterns. Wyoming and Colorado households increasingly choose Brandon when employer flexibility allows Upper Midwest stability without sacrificing school-boundary prestige. Texas and Florida remote workers gravitate toward Brandon Valley corridors when adult children anchor in the Sioux Falls economic ecosystem or when no-income-tax South Dakota carrying costs unlock meaningful savings versus Sun Belt metros.',
-        'Minnehaha County\'s Brandon footprint extends well beyond ZIP 57005. Established cul-de-sac corridors capture the community\'s signature family inventory — mature tree canopy, dead-end street density, and school-boundary prestige that shapes household preferences across the Sioux Falls metro\'s eastern edge. Brandon Valley school district boundaries define relocation intent for families prioritizing nationally recognized outcomes over raw square footage. Newer builder subdivisions on Brandon\'s growth perimeter deliver patio ranches, colonials, and HOA-governed move-day rules that frequently require shuttle logistics on lanes that cannot accommodate 53-foot trailers. Golf-corridor and patio-home inventory serves downsizers and empty-nesters who want Brandon Valley catchments without full cul-de-sac maintenance burdens. Each address type creates different final-mile requirements — a cul-de-sac shuttle staging, a builder-subdivision gate-coordinated delivery, and a patio-home long carry should never share the same accessorial assumptions.',
+        'Minnehaha County\'s Brandon footprint extends well beyond ZIP 57005. Established cul-de-sac corridors capture the community\'s signature family inventory — mature tree canopy, dead-end street density, and school-boundary prestige that shapes household preferences across the Sioux Falls metro\'s eastern edge. Brandon Valley school district boundaries define relocation intent for families prioritizing nationally ranked outcomes over raw square footage. Newer builder subdivisions on Brandon\'s growth perimeter deliver patio ranches, colonials, and HOA-governed move-day rules that frequently require shuttle logistics on lanes that cannot accommodate 53-foot trailers. Golf-corridor and patio-home inventory serves downsizers and empty-nesters who want Brandon Valley catchments without full cul-de-sac maintenance burdens. Each address type creates different final-mile requirements — a cul-de-sac shuttle staging, a builder-subdivision gate-coordinated delivery, and a patio-home long carry should never share the same accessorial assumptions.',
         'If you are comparing Brandon against Sioux Falls, Tea, Harrisburg, or Brookings, factor in Brandon Valley school boundaries, Sioux Falls commute alignment, I-29 corridor access, and whether your carrier maintains direct linehaul from your origin state on Upper Midwest routes. Brandon\'s mix of cul-de-sac colonials, patio ranches, builder inventory, and golf-corridor homes means delivery logistics vary dramatically between a tree-canopy shuttle staging, an HOA-gated new-build unload, and a mature-lot long carry — document your exact address type when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const brandonSdContent: CityHubContent = {
       paragraphs: [
         'Minnehaha County is the primary jurisdiction for Brandon (ZIP 57005), Sioux Falls, and surrounding eastern South Dakota metro communities. Our Minnehaha County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Brandon cul-de-sac shuttle deliveries, builder-subdivision HOA protocols, and golf-corridor accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-29 lanes from Minnesota, Iowa, Nebraska, and Colorado into the Brandon Minnehaha corridor. Pair a reputable interstate linehaul carrier with a Minnehaha County local crew for final-mile shuttle service when your cul-de-sac colonial, builder-subdivision ranch, or patio-home delivery requires it. Households still weighing South Dakota destinations should cross-link to our Sioux Falls guide for economic powerhouse and downtown comparison, our Tea guide for neighborly commuter safe-haven inventory, our Harrisburg guide for explosive Lincoln County master-planned growth, our Brookings guide for SDSU college-town culture, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57005.',
-        'Brandon Valley school-boundary demand, Sioux Falls employment density, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Brandon. Corporate professionals often target established cul-de-sac corridors for school-outcome prestige and deliberate Sioux Falls commute alignment. Families prioritizing newer-build inventory gravitate toward Brandon\'s growth-perimeter subdivisions while preserving Brandon Valley catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose patio ranches and golf-corridor inventory for mature-lot character at lower carrying costs than coastal metros — though still at Minnehaha County metro premiums versus rural South Dakota alternatives. Wherever you land in Brandon, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Brandon Valley school-boundary demand, Sioux Falls employment density, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Brandon. Corporate professionals often target established cul-de-sac corridors for school-outcome prestige and deliberate Sioux Falls commute alignment. Families prioritizing newer-build inventory gravitate toward Brandon\'s growth-perimeter subdivisions while preserving Brandon Valley catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose patio ranches and golf-corridor inventory for mature-lot character at lower carrying costs than coastal metros — though still at Minnehaha County metro premiums versus rural South Dakota alternatives. Wherever you land in Brandon, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const brandonSdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const brandonSdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for cul-de-sac shuttle truck staging, tree-canopy long carries, and master-planned HOA move-day reservations.',
     },
     {
-      question: 'When should I plan a move to Brandon?',
+      question: 'What is the best time of year to move to Brandon?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Minnehaha County on I-29 routes. Summer aligns with school-year closing clusters and Brandon Valley move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Minnehaha County on I-29 routes. Summer aligns with school-year closing clusters and Brandon Valley move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const roswellGaContent: CityHubContent = {
     title:
       'Moving to Roswell, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Roswell in Fulton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic river community, walkable Canton Street, Chattahoochee River access, North Fulton schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Roswell in Fulton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic river community, walkable Canton Street, Chattahoochee River access, North Fulton schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to roswell ga',
       'roswell ga movers',
       'cost to move to roswell georgia',
-      'moving companies roswell ga',
+      'best moving companies roswell ga',
       'relocating to fulton county ga',
       'roswell ga interstate moving cost 2026',
       'canton street roswell relocation',
@@ -28,7 +28,7 @@ export const roswellGaContent: CityHubContent = {
   heroSubheadline:
     'Roswell anchors North Fulton as a historic river community — a walkable suburban destination where Canton Street restaurant and retail density, Chattahoochee River National Recreation Area access, antebellum heritage character, and strong Fulton schools draw households from Florida, New York, California, and the Carolinas in 2026. Buyers trading coastal or Northeast premiums discover Roswell as a Metro Atlanta relocation play: Canton Street loft and townhouse inventory, established subdivisions along the GA-9 corridor, riverfront trail connectivity, and Atlanta employment reach without Midtown congestion. Our independent directory lets you compare FMCSA-licensed interstate movers serving Roswell (ZIP 30075), Historic Roswell, East Roswell, and surrounding North Fulton neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Roswell has emerged as Fulton County\'s highest-intent historic-suburban inbound market — a river-community destination where Canton Street walkability, Chattahoochee River recreation access, antebellum heritage character, and North Fulton school reputation converge for households relocating from Florida, New York, California, and the Carolinas in 2026. Whether you are moving from Jacksonville into a Historic Roswell bungalow, accepting an Atlanta corporate role while targeting Canton Street walkable units, relocating from Charlotte into a Roswell subdivision with well-regarded Fulton schools, or downsizing from a Northeast metro into an East Roswell townhome with genuine Chattahoochee trail access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Roswell has emerged as Fulton County\'s highest-intent historic-suburban inbound market — a river-community destination where Canton Street walkability, Chattahoochee River recreation access, antebellum heritage character, and North Fulton school reputation converge for households relocating from Florida, New York, California, and the Carolinas in 2026. Whether you are moving from Jacksonville into a Historic Roswell bungalow, accepting an Atlanta corporate role while targeting Canton Street walkable units, relocating from Charlotte into a Roswell subdivision with top-rated Fulton schools, or downsizing from a Northeast metro into an East Roswell townhome with genuine Chattahoochee trail access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Roswell moves involve North Fulton logistics that generic Southeast guides overlook: Canton Street narrow-street shuttle constraints, historic-district parking limitations, Chattahoochee corridor driveway access, summer school-year closing clusters, and GA-400 beltway scheduling peaks on final-mile routes — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Roswell (ZIP 30075), Historic Roswell, Canton Street corridor, East Roswell, and surrounding North Fulton neighborhoods — with cross-links to Johns Creek, Alpharetta, Atlanta, and Decatur for households still comparing Metro Atlanta corridors. Interstate deliveries into Canton Street townhomes, historic bungalows, and suburban colonials frequently require shuttle trucks, long carries, and closing-date alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/georgia.',
   ],
@@ -81,15 +81,15 @@ export const roswellGaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Fulton County as Florida and Carolinas corporate transfer clusters, summer family relocations before the school year, and Canton Street corridor scheduling peaks compress carrier availability. Florida and Carolinas origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Canton Street shuttle staging, historic-district long carries, and premium North Fulton accessorials can add $400–$2,800 at destination. Ranges reflect Florida, New York, California, and Carolinas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 30075 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Fulton County as Florida and Carolinas corporate transfer clusters, summer family relocations before the school year, and Canton Street corridor scheduling peaks compress carrier availability. Florida and Carolinas origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Canton Street shuttle staging, historic-district long carries, and premium North Fulton accessorials can add $400–$2,800 at destination. Ranges reflect Florida, New York, California, and Carolinas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 30075 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Florida and Carolinas corporate transfer clusters, Fulton County school-year closings, and family moves before fall enrollment. Spring and fall offer more flexible carrier windows on GA-400 and I-285 corridor routes. Book 6–10 weeks ahead for Canton Street and Historic Roswell closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Florida, New York, California, and the Carolinas are consistently among the largest origin states for Roswell relocations, driven by Canton Street walkability, Chattahoochee recreation access, historic community character, North Fulton school districts, and households trading coastal or Northeast premiums for river-community suburban stability.',
+      title: 'Top Inbound States',
+      body: 'Florida, New York, California, and the Carolinas consistently rank among the largest origin states for Roswell relocations, driven by Canton Street walkability, Chattahoochee recreation access, historic community character, North Fulton school districts, and households trading coastal or Northeast premiums for river-community suburban stability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -101,8 +101,8 @@ export const roswellGaContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Roswell in 2026',
       paragraphs: [
         'Roswell has posted among Georgia\'s strongest historic-suburban inbound profiles — a river-community growth story powered by Canton Street walkable restaurant and retail density, Chattahoochee River National Recreation Area trail access, antebellum heritage character, and North Fulton school reputation that makes Atlanta corporate careers practical without intown price premiums. Buyers priced out of South Florida suburbs, Northeast walkable metros, or Charlotte inner-ring inventory discover they can target Historic Roswell bungalows, Canton Street townhomes, or established East Roswell subdivisions while keeping Atlanta employment within a manageable daily commute along GA-400 and GA-9.',
-        'The inbound mix reflects that premium walkable-suburban value proposition. Florida spillover households from Jacksonville, Orlando, and Tampa target Roswell at meaningful quality-of-life upgrades with genuine river-recreation access. New York and New Jersey remote workers trade Northeast metros for four-season suburban living with Canton Street walkability. Carolinas buyers from Charlotte and Raleigh cross state lines for North Fulton suburban homes with historic community character nearby. California households join Metro Atlanta employment while choosing recognized suburban inventory with Chattahoochee trail connectivity. Compared to Johns Creek\'s Georgia-wide elite stability or Alpharetta\'s Technology City energy, Roswell skews toward historic river-community character with genuine walkable density.',
-        'Fulton County\'s Roswell footprint extends well beyond ZIP 30075. Canton Street delivers restaurant walkability, boutique retail density, and mixed-use loft and townhouse inventory along narrow village streets. Historic Roswell attracts buyers wanting antebellum architecture, Bulloch Hall heritage, and genuine small-town character within Metro Atlanta reach. East Roswell and GA-9 corridor subdivisions capture families wanting well-regarded Fulton schools near Chattahoochee greenway trails. Holcomb Bridge and Mansell Road corridors serve professional households with flexible commute options. Each address type creates different final-mile logistics — a Canton Street townhouse with narrow-street constraints, a Historic Roswell bungalow, and an East Roswell colonial should never share the same accessorial assumptions on a moving estimate.',
+        'The inbound mix reflects that premium walkable-suburban value proposition. Florida spillover households from Jacksonville, Orlando, and Tampa target Roswell at meaningful quality-of-life upgrades with genuine river-recreation access. New York and New Jersey remote workers trade Northeast metros for four-season suburban living with Canton Street walkability. Carolinas buyers from Charlotte and Raleigh cross state lines for North Fulton suburban homes with historic community character nearby. California households join Metro Atlanta employment while choosing ranked suburban inventory with Chattahoochee trail connectivity. Compared to Johns Creek\'s #1-in-Georgia elite stability or Alpharetta\'s Technology City energy, Roswell skews toward historic river-community character with genuine walkable density.',
+        'Fulton County\'s Roswell footprint extends well beyond ZIP 30075. Canton Street delivers restaurant walkability, boutique retail density, and mixed-use loft and townhouse inventory along narrow village streets. Historic Roswell attracts buyers wanting antebellum architecture, Bulloch Hall heritage, and genuine small-town character within Metro Atlanta reach. East Roswell and GA-9 corridor subdivisions capture families wanting top-rated Fulton schools near Chattahoochee greenway trails. Holcomb Bridge and Mansell Road corridors serve professional households with flexible commute options. Each address type creates different final-mile logistics — a Canton Street townhouse with narrow-street constraints, a Historic Roswell bungalow, and an East Roswell colonial should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Roswell against Johns Creek, Alpharetta, or Atlanta, factor in Canton Street walkability preferences, Chattahoochee recreation priorities, Florida and Carolinas closing-date pressure, and whether your carrier maintains direct linehaul from your origin state on I-75 and I-85 corridors. Roswell\'s mix of historic bungalows, Canton Street townhomes, and suburban colonials means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -119,8 +119,8 @@ export const roswellGaContent: CityHubContent = {
       heading: 'County-level mover coverage across the Roswell corridor',
       paragraphs: [
         'Fulton County is the primary jurisdiction for Roswell city (ZIP 30075), Johns Creek, Alpharetta, and Atlanta. Our Fulton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Canton Street shuttle deliveries, historic-district accessorial protocols, and cross-state corporate closing coordination from Florida and Carolinas origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and the Carolinas into the Roswell North Fulton corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your Canton Street property, historic bungalow, or narrow street requires it. Households still weighing Georgia corridors should cross-link to our Johns Creek guide for Georgia-wide elite comparison, our Alpharetta guide for Technology City living, our Atlanta guide for BeltLine capital-city density, our Greenville guide for Carolinas suburban comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30075.',
-        'Historic river-community character, Canton Street walkability, and Chattahoochee recreation access shape neighborhood preferences across Roswell. Families often target East Roswell and GA-9 corridor subdivisions for Fulton County Schools access and greenway trail connectivity. Walkability-focused buyers gravitate toward Canton Street and Historic Roswell for restaurant and retail density. Corporate professionals frequently choose Holcomb Bridge corridor blocks with Atlanta commute flexibility. Wherever you land in Roswell, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and the Carolinas into the Roswell North Fulton corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your Canton Street property, historic bungalow, or narrow street requires it. Households still weighing Georgia corridors should cross-link to our Johns Creek guide for #1-in-Georgia elite comparison, our Alpharetta guide for Technology City living, our Atlanta guide for BeltLine capital-city density, our Greenville guide for Carolinas suburban comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30075.',
+        'Historic river-community character, Canton Street walkability, and Chattahoochee recreation access shape neighborhood preferences across Roswell. Families often target East Roswell and GA-9 corridor subdivisions for Fulton County Schools access and greenway trail connectivity. Walkability-focused buyers gravitate toward Canton Street and Historic Roswell for restaurant and retail density. Corporate professionals frequently choose Holcomb Bridge corridor blocks with Atlanta commute flexibility. Wherever you land in Roswell, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const roswellGaContent: CityHubContent = {
     },
     {
       title: 'Moving to Johns Creek guide',
-      description: 'statewide in Georgia, elite schools, medical facilities, and high-income suburban comparison.',
+      description: '#1 in Georgia, elite schools, medical facilities, and high-income suburban comparison.',
       href: '/moving-to/georgia/johns-creek-ga',
     },
     {
@@ -167,7 +167,7 @@ export const roswellGaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const roswellGaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for Canton Street shuttle staging, historic-district long carries, and peak-season GA-400 corridor scheduling.',
     },
     {
-      question: 'When should I plan a move to Roswell?',
+      question: 'What is the best time of year to move to Roswell?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Fulton County on GA-400 and I-285 routes. Summer aligns with Florida and Carolinas corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay Perimeter corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Fulton County on GA-400 and I-285 routes. Summer aligns with Florida and Carolinas corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay Perimeter corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

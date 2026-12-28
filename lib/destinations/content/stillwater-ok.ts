@@ -7,12 +7,12 @@ export const stillwaterOkContent: CityHubContent = {
     title:
       'Moving to Stillwater, OK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Stillwater or Payne County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Stillwater or Payne County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to stillwater ok',
       'stillwater oklahoma movers',
       'cost to move to stillwater',
-      'moving companies stillwater ok',
+      'best moving companies stillwater ok',
       'relocating to payne county',
       'oklahoma state university moving',
       'stillwater interstate moving cost 2026',
@@ -27,8 +27,8 @@ export const stillwaterOkContent: CityHubContent = {
   heroSubheadline:
     'Stillwater continues to attract Texas, California, Colorado, and Missouri households drawn to Oklahoma State University employment, some of the most affordable stable housing in northeast Oklahoma, the Red Dirt music scene, and a laid-back college-town character that balances campus energy with family-friendly neighborhoods. Our independent directory lets you compare FMCSA-licensed interstate movers serving Stillwater and Payne County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Stillwater and Payne County are among the most stable university-town inbound markets in Oklahoma for 2026. Whether you are relocating from Texas, California, Colorado, or Missouri for OSU faculty roles, extension research, athletics administration, or a deliberately affordable community with strong schools and low crime, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Stillwater and Payne County rank among the most stable university-town inbound markets in Oklahoma for 2026. Whether you are relocating from Texas, California, Colorado, or Missouri for OSU faculty roles, extension research, athletics administration, or a deliberately affordable community with strong schools and low crime, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Stillwater, campus-adjacent neighborhoods, and surrounding Payne County communities. Interstate shipments into Stillwater often involve OSU academic-calendar turnover peaks, summer heat loading windows, tornado-season contingency planning, and Cimarron Turnpike / US-177 routing from I-35 — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const stillwaterOkContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Stillwater offers among the lowest Tulsa–OKC corridor moving costs in Oklahoma thanks to affordable housing stock and straightforward suburban access. Peak season (May–September) adds 15–25% to linehaul rates; August OSU move-ins create a secondary spike. Ranges reflect Texas, California, Colorado, and Missouri origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Stillwater offers among the lowest Tulsa–OKC corridor moving costs in Oklahoma thanks to affordable housing stock and straightforward suburban access. Peak season (May–September) adds 15–25% to linehaul rates; August OSU move-ins create a secondary spike. Ranges reflect Texas, California, Colorado, and Missouri origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Payne County, with August OSU faculty and student housing turnover creating concentrated demand. Book 8–12 weeks ahead for summer closings. Texas-origin moves can sometimes book on shorter notice given I-35 proximity.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, California, Colorado, and Missouri are consistently among the largest origin states for Stillwater relocations, driven by OSU hiring, extension and research transfers, families seeking affordable stable housing, and buyers drawn to Red Dirt music culture without Tulsa or OKC price premiums.',
+      title: 'Top Inbound States',
+      body: 'Texas, California, Colorado, and Missouri consistently rank among the largest origin states for Stillwater relocations, driven by OSU hiring, extension and research transfers, families seeking affordable stable housing, and buyers drawn to Red Dirt music culture without Tulsa or OKC price premiums.',
     },
     {
       title: 'Local vs. Interstate',
@@ -149,7 +149,7 @@ export const stillwaterOkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const stillwaterOkContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We compared three FMCSA-licensed carriers and saved $1,600 on our Texas-to-Stillwater move. The OSU-area move-in window requirement was flagged before we signed.',
+        'We compared three carriers’ FMCSA records and saved $1,600 on our Texas-to-Stillwater move. The OSU-area move-in window requirement was flagged before we signed.',
       name: 'Dr. Patricia & Tom N.',
       detail: 'Relocated from Austin to Stillwater · August 2026',
     },
@@ -200,7 +200,7 @@ export const stillwaterOkContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage workshop tools, patio furniture, and agricultural or lawn equipment common in Payne County households. Adjust expectations upward for rural driveway shuttles, OSU-area elevator fees, or August peak-season surcharges.',
     },
     {
-      question: 'When should I plan a move to Stillwater?',
+      question: 'What is the best time of year to move to Stillwater?',
       answer:
         'June through early September is peak season with 15–25% higher pricing. August around the OSU academic calendar creates additional demand even as weather remains hot. October through May offers lower seasonal rates but requires tornado-season contingency planning April through June. Book summer and early-fall moves 8–12 weeks ahead.',
     },

@@ -12,12 +12,12 @@ export const knoxvilleTnContent: CityHubContent = {
     title:
       'Moving to Knoxville, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Knoxville? Compare FMCSA-licensed movers serving Knox and Anderson counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Knoxville? Compare movers’ FMCSA records for Knox and Anderson counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to knoxville tn',
       'knoxville movers',
       'cost to move to knoxville',
-      'moving companies knoxville tn',
+      'best moving companies knoxville tn',
       'relocating to knoxville',
       'knox county movers',
       'knoxville interstate moving cost 2026',
@@ -31,7 +31,7 @@ export const knoxvilleTnContent: CityHubContent = {
       '2026 interstate moving costs to Knoxville TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Knoxville — posting a prominent-10 inbound ratio among mid-size metros in 2026 — combines University of Tennessee and Oak Ridge National Laboratory employment, Great Smoky Mountains access, and a cost of living well below Nashville with a revitalized Market Square downtown. Chicago, Detroit, Atlanta, and New York households increasingly choose Knoxville for research careers, remote work, and four-season outdoor living without coastal price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Knox and Anderson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Knoxville — posting a top-10 inbound ratio among mid-size metros in 2026 — combines University of Tennessee and Oak Ridge National Laboratory employment, Great Smoky Mountains access, and a cost of living well below Nashville with a revitalized Market Square downtown. Chicago, Detroit, Atlanta, and New York households increasingly choose Knoxville for research careers, remote work, and four-season outdoor living without coastal price tags. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Knox and Anderson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating for a UT faculty appointment, transferring into ORNL\'s research corridor in Oak Ridge, moving a young family from Chicago into a Farragut subdivision, or downsizing from Detroit into a West Knoxville home with mountain views, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Knoxville moves involve East Tennessee logistics that generic statewide guides overlook: mountain-grade driveways in rural Knox County, UT campus-area turnover compressing summer delivery windows, I-40 and I-75 interchange traffic, and historic Fort Sanders street parking limits — all legitimate cost drivers that should appear in writing before you book.',
@@ -40,22 +40,22 @@ export const knoxvilleTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Chicago → Knoxville',
-      href: '/from-chicago-to-knoxville',
+      href: '/moving-to/tennessee/knoxville-tn',
       miles: '≈520 miles',
     },
     {
       label: 'Detroit → Knoxville',
-      href: '/from-detroit-to-knoxville',
+      href: '/moving-to/tennessee/knoxville-tn',
       miles: '≈580 miles',
     },
     {
       label: 'Atlanta → Knoxville',
-      href: '/from-atlanta-to-knoxville',
+      href: '/moving-to/tennessee/knoxville-tn',
       miles: '≈250 miles',
     },
     {
       label: 'New York → Knoxville',
-      href: '/from-new-york-to-knoxville',
+      href: '/moving-to/tennessee/knoxville-tn',
       miles: '≈720 miles',
     },
   ],
@@ -86,15 +86,15 @@ export const knoxvilleTnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Spring and fall typically offer greater carrier availability in East Tennessee, while summer UT and ORNL turnover tightens schedules June–August. Mountain and university accessorials — shuttle trucks on steep Farragut driveways, Fort Sanders street parking limits, and Oak Ridge security-coordination windows — can add $300–$1,100 at destination. Ranges reflect 2026–2027 quote patterns from Midwest and Northeast origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Spring and fall typically offer the best carrier availability in East Tennessee, while summer UT and ORNL turnover tightens schedules June–August. Mountain and university accessorials — shuttle trucks on steep Farragut driveways, Fort Sanders street parking limits, and Oak Ridge security-coordination windows — can add $300–$1,100 at destination. Ranges reflect 2026–2027 quote patterns from Midwest and Northeast origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'March through May and September through November offer the most flexible carrier windows into Knox County. Summer aligns with UT and ORNL hiring and housing turnover that can extend delivery windows June–August. Book 6–10 weeks ahead for peak university and research-institute relocation periods.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Chicago, Detroit, Atlanta, and New York are consistently among the largest origin metros for Knoxville relocations, driven by established inbound ratios, lower cost of living versus Nashville, UT and ORNL employment, Smoky Mountain recreation, and remote workers seeking four-season Tennessee living.',
+      title: 'Top Inbound States',
+      body: 'Chicago, Detroit, Atlanta, and New York consistently rank among the largest origin metros for Knoxville relocations, driven by top-tier inbound ratios, lower cost of living versus Nashville, UT and ORNL employment, Smoky Mountain recreation, and remote workers seeking four-season Tennessee living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -130,8 +130,8 @@ export const knoxvilleTnContent: CityHubContent = {
       heading: 'Knoxville neighborhoods: from Market Square to the Smokies foothills',
       paragraphs: [
         'Downtown Knoxville and the Market Square district have undergone sustained revitalization with dining, festivals, and growing loft inventory along the Tennessee River. Moving here means planning around Fort Sanders street parking, walk-up apartments near UT campus, and weekend event traffic on Gay Street. Young professionals and faculty households increasingly choose downtown for walkability before upgrading to suburban Farragut or West Knoxville.',
-        'Farragut and West Knoxville concentrate well-regarded schools, newer subdivisions, and family-oriented suburban growth with straightforward trailer access in most cul-de-sacs — though hillside properties toward the Smokies foothills may still require shuttle coordination. Powell and northern Knox County offer additional value pockets with I-75 corridor access for households commuting to ORNL or downtown.',
-        'Oak Ridge in Anderson County maintains a distinct research-community identity with mid-century neighborhoods, DOE-campus proximity, and suburban spillover toward Clinton. Rural Knox and Anderson County addresses feature acreage, mountain views, and gravel driveways — logistics that frequently require long carries and smaller equipment. Wherever you land in the Knoxville metro, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Farragut and West Knoxville concentrate top-rated schools, newer subdivisions, and family-oriented suburban growth with straightforward trailer access in most cul-de-sacs — though hillside properties toward the Smokies foothills may still require shuttle coordination. Powell and northern Knox County offer additional value pockets with I-75 corridor access for households commuting to ORNL or downtown.',
+        'Oak Ridge in Anderson County maintains a distinct research-community identity with mid-century neighborhoods, DOE-campus proximity, and suburban spillover toward Clinton. Rural Knox and Anderson County addresses feature acreage, mountain views, and gravel driveways — logistics that frequently require long carries and smaller equipment. Wherever you land in the Knoxville metro, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -163,8 +163,8 @@ export const knoxvilleTnContent: CityHubContent = {
     },
     {
       title: '2026 Moving Guide to Knoxville',
-      description: 'Neighborhoods, timing, and mover-checking checklist.',
-      href: '/insurance/resources/guides/moving-to-knoxville-2026',
+      description: 'Neighborhoods, timing, and checklist for checking movers.',
+      href: 'https://www.insurancetrusthub.com/resources/guides/moving-to-knoxville-2026',
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
@@ -173,7 +173,7 @@ export const knoxvilleTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -209,7 +209,7 @@ export const knoxvilleTnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage, outdoor, basement, and home-office items common in Midwest-to-Knoxville relocations. Adjust expectations upward for mountain-access shuttle trucks, UT campus-area long carries, and Oak Ridge delivery-coordination fees not reflected in cubic footage alone.',
     },
     {
-      question: 'When should I plan a move to Knoxville?',
+      question: 'What is the best time of year to move to Knoxville?',
       answer:
         'March through May and September through November typically offer better pricing and crew availability. June through August aligns with university and ORNL hiring cycles and can tighten schedules around UT housing turnover. Book 6–10 weeks ahead during peak summer research and faculty relocation windows.',
     },

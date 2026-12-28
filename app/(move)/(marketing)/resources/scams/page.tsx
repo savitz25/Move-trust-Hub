@@ -86,7 +86,7 @@ export default function Scams() {
       <h2>How to Protect Yourself</h2>
       <ul>
         <li>Use our <Link href="/moving-calculator">moving calculator</Link> first so you know your approximate volume.</li>
-        <li>Get at least three written estimates and check each company’s FMCSA authority yourself, then use <Link href="/tools/move-quote-check">Move Quote Check</Link> and <Link href="/tools/move-quote-check/compare">Compare Two Estimates</Link>. Research only. You decide.</li>
+        <li>Get at least three written estimates and check each company’s FMCSA authority yourself, then use <Link href="/tools/move-quote-check">Move Quote Check</Link> and <Link href="/tools/move-quote-check/compare">Compare Two Estimates</Link>. Research only — no ranking.</li>
         <li>Verify USDOT and MC numbers on fmcsa.dot.gov.</li>
         <li>Never pay large deposits via untraceable methods.</li>
         <li>Read the contract carefully before signing.</li>

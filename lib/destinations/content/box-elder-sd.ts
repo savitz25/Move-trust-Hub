@@ -7,12 +7,12 @@ export const boxElderSdContent: CityHubContent = {
     title:
       'Moving to Box Elder, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Box Elder in Pennington County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Booming military corridor, Ellsworth Air Force Base, B-1 bomber community. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Box Elder in Pennington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Booming military corridor, Ellsworth Air Force Base, B-1 bomber community. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to box elder sd',
       'box elder south dakota movers',
       'cost to move to box elder south dakota',
-      'moving companies box elder sd',
+      'best moving companies box elder sd',
       'relocating to pennington county sd',
       'box elder sd interstate moving cost 2026',
       'ellsworth air force base relocation movers',
@@ -81,15 +81,15 @@ export const boxElderSdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Pennington County as Ellsworth AFB PCS turnover peaks, Liberty Boulevard builder move-in windows, and summer Black Hills tourism compress I-90 and Box Elder corridor schedules. Box Elder commands growth-and-military tier pricing — linehaul and destination accessorials often exceed rural eastern-SD alternatives from the same origin. B-1 bomber community cul-de-sac shuttle truck staging, Ellsworth AFB housing office coordination fees, and Liberty Boulevard HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 57719 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Pennington County as Ellsworth AFB PCS turnover peaks, Liberty Boulevard builder move-in windows, and summer Black Hills tourism compress I-90 and Box Elder corridor schedules. Box Elder commands growth-and-military tier pricing — linehaul and destination accessorials often exceed rural eastern-SD alternatives from the same origin. B-1 bomber community cul-de-sac shuttle truck staging, Ellsworth AFB housing office coordination fees, and Liberty Boulevard HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 57719 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Pennington County PCS turnover clusters, Liberty Boulevard builder move-in windows, and summer Black Hills tourism-season compressions. June and July Ellsworth AFB transfer peaks compress carrier availability on I-90 and Box Elder corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for PCS closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Box Elder relocations, driven by Ellsworth Air Force Base PCS orders, B-1 bomber community housing demand, no state income tax appeal, and households trading Cheyenne, Denver, and coastal premiums for Pennington County\'s military-corridor inventory.',
+      title: 'Top Inbound States',
+      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Box Elder relocations, driven by Ellsworth Air Force Base PCS orders, B-1 bomber community housing demand, no state income tax appeal, and households trading Cheyenne, Denver, and coastal premiums for Pennington County\'s military-corridor inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const boxElderSdContent: CityHubContent = {
       paragraphs: [
         'Pennington County is the primary jurisdiction for Box Elder (ZIP 57719), Rapid City, and surrounding Black Hills gateway communities along the I-90 corridor. Our Pennington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Ellsworth AFB housing office coordination, B-1 bomber community cul-de-sac shuttle deliveries, and Liberty Boulevard builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled western lanes from Wyoming, Colorado, Nebraska, and Texas into the Box Elder Pennington corridor. Pair a reputable interstate linehaul carrier with a Pennington County local crew for final-mile shuttle service when your B-1 bomber community cul-de-sac, Ellsworth AFB housing unit, or Liberty Boulevard HOA-gated home requires it. Households still weighing South Dakota destinations should cross-link to our Rapid City guide for Black Hills gateway and Mount Rushmore corridor comparison, our Spearfish guide for northern Black Hills alpine sanctuary inventory, our Sioux Falls guide for Minnehaha County economic powerhouse alternatives, our Watertown guide for eastern Glacial Lakes recreation corridors, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57719.',
-        'Ellsworth AFB employment density, B-1 bomber community housing demand, and Wyoming-Colorado affordable-housing spillover shape neighborhood preferences across Box Elder. Military families often target base-adjacent housing and B-1 bomber community subdivisions for squadron proximity and deliberate school-boundary alignment. Wyoming and Colorado spillover buyers frequently choose Liberty Boulevard colonials for newer-build inventory at meaningful value versus Front Range alternatives. California, Texas, Colorado, New York, and Florida remote workers increasingly choose Rapid City-adjacent townhomes for Black Hills recreation access at lower carrying costs than coastal metros — though still at growth-and-military premiums versus rural eastern-SD alternatives. Wherever you land in Box Elder, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Ellsworth AFB employment density, B-1 bomber community housing demand, and Wyoming-Colorado affordable-housing spillover shape neighborhood preferences across Box Elder. Military families often target base-adjacent housing and B-1 bomber community subdivisions for squadron proximity and deliberate school-boundary alignment. Wyoming and Colorado spillover buyers frequently choose Liberty Boulevard colonials for newer-build inventory at meaningful value versus Front Range alternatives. California, Texas, Colorado, New York, and Florida remote workers increasingly choose Rapid City-adjacent townhomes for Black Hills recreation access at lower carrying costs than coastal metros — though still at growth-and-military premiums versus rural eastern-SD alternatives. Wherever you land in Box Elder, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const boxElderSdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const boxElderSdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and military household goods. Adjust expectations upward for B-1 bomber community cul-de-sac shuttle truck staging, Ellsworth AFB housing office coordination, and Liberty Boulevard HOA move-day reservations.',
     },
     {
-      question: 'When should I plan a move to Box Elder?',
+      question: 'What is the best time of year to move to Box Elder?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Pennington County on I-90 routes. Summer aligns with Ellsworth AFB PCS peak seasons and Liberty Boulevard builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. June and July PCS peaks compress carrier schedules from Wyoming and Colorado origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Pennington County on I-90 routes. Summer aligns with Ellsworth AFB PCS peak seasons and Liberty Boulevard builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. June and July PCS peaks compress carrier schedules from Wyoming and Colorado origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

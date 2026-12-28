@@ -7,12 +7,12 @@ export const stGeorgeUtContent: CityHubContent = {
     title:
       'Moving to St. George, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to St. George in Washington County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Sun-drenched desert oasis, Snow Canyon, Zion gateway, retirement corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to St. George in Washington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Sun-drenched desert oasis, Snow Canyon, Zion gateway, retirement corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to st george ut',
       'st george utah movers',
       'cost to move to st george utah',
-      'moving companies st george ut',
+      'best moving companies st george ut',
       'relocating to washington county ut',
       'st george interstate moving cost 2026',
       'snow canyon st george relocation',
@@ -81,15 +81,15 @@ export const stGeorgeUtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (October–April) often compresses carrier availability into Washington County as retirement-corridor and snowbird inbound relocations surge alongside golf-community closing clusters. Summer heat (June–August) adds scheduling considerations for temperature-sensitive items on I-15 southern corridor routes. St. George commands southern Utah value-tier pricing — linehaul and destination accessorials typically fall below Salt Lake City and Lehi premiums from the same origin. Snow Canyon hillside shuttle truck staging, golf-community HOA move-day reservations, and desert subdivision long carries can add $350–$2,800 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 84770 deliveries.',
+    'Peak season (October–April) often compresses carrier availability into Washington County as retirement-corridor and snowbird inbound relocations surge alongside golf-community closing clusters. Summer heat (June–August) adds scheduling considerations for temperature-sensitive items on I-15 southern corridor routes. St. George commands southern Utah value-tier pricing — linehaul and destination accessorials typically fall below Salt Lake City and Lehi premiums from the same origin. Snow Canyon hillside shuttle truck staging, golf-community HOA move-day reservations, and desert subdivision long carries can add $350–$2,800 at destination. Ranges reflect California, Arizona, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 84770 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April aligns with retirement-corridor and snowbird inbound relocations into Washington County, compressing carrier availability on I-15 southern routes. Spring builder closings (March–May) and fall move-in windows offer more flexible scheduling for non-retirement transfers. Summer heat requires planning for temperature-sensitive items — book 6–10 weeks ahead during peak snowbird windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Arizona, Texas, Colorado, New York, and Florida are consistently among the largest origin states for St. George relocations, driven by desert recreation access, Snow Canyon and Zion gateway culture, retirement-corridor affordability, and households trading coastal and Phoenix premiums for Washington County\'s sun-drenched inventory.',
+      title: 'Top Inbound States',
+      body: 'California, Arizona, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for St. George relocations, driven by desert recreation access, Snow Canyon and Zion gateway culture, retirement-corridor affordability, and households trading coastal and Phoenix premiums for Washington County\'s sun-drenched inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const stGeorgeUtContent: CityHubContent = {
       paragraphs: [
         'Washington County is the primary jurisdiction for St. George (ZIP 84770) and surrounding southern Utah desert communities. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Snow Canyon hillside shuttle deliveries, Washington Fields golf-community HOA protocols, and desert master-planned subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-15 southern lanes from California, Arizona, Nevada, and Texas into the St. George Washington County corridor. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your Snow Canyon hillside home, Washington Fields golf-community property, or master-planned desert subdivision requires it. Households still weighing Utah destinations should cross-link to our Salt Lake City guide for urban basecamp comparison, our Lehi guide for Silicon Slopes tech-corridor inventory, our Saratoga Springs & Eagle Mountain guide for Utah Lake master-planned growth, our Park City guide for alpine resort prestige, our Ogden guide for historic northern value, our Draper guide for upscale foothill SunCrest living, and our Utah statewide hub at /moving-to/utah for side-by-side comparison before you commit to ZIP 84770.',
-        'Retirement-corridor demand, Zion gateway tourism employment, and California-Arizona affordable-housing arbitrage shape neighborhood preferences across St. George. Snowbird and retirement households often target Washington Fields for golf-community amenities and deliberate warm-winter culture. Recreation-focused buyers gravitate toward Snow Canyon for red-rock trailhead proximity while preserving Washington County catchments. California, Arizona, Texas, Colorado, New York, and Florida remote workers frequently choose St. George master-planned ranches for desert lifestyle inventory at lower carrying costs than Wasatch Front metros — though retirement-season peaks can compress carrier availability October through April. Wherever you land in St. George, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Retirement-corridor demand, Zion gateway tourism employment, and California-Arizona affordable-housing arbitrage shape neighborhood preferences across St. George. Snowbird and retirement households often target Washington Fields for golf-community amenities and deliberate warm-winter culture. Recreation-focused buyers gravitate toward Snow Canyon for red-rock trailhead proximity while preserving Washington County catchments. California, Arizona, Texas, Colorado, New York, and Florida remote workers frequently choose St. George master-planned ranches for desert lifestyle inventory at lower carrying costs than Wasatch Front metros — though retirement-season peaks can compress carrier availability October through April. Wherever you land in St. George, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const stGeorgeUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const stGeorgeUtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, golf equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Snow Canyon hillside shuttle truck staging, Washington Fields golf-community HOA reservations, and desert subdivision long carries.',
     },
     {
-      question: 'When should I plan a move to St. George?',
+      question: 'What is the best time of year to move to St. George?',
       answer:
-        'March through May and September through November typically offer greater carrier availability into Washington County on I-15 southern routes outside peak snowbird windows. October through April aligns with retirement-corridor inbound surges — book 6–10 weeks ahead during those windows. Summer heat (June–August) requires planning for temperature-sensitive items during loading and unloading.',
+        'March through May and September through November typically offer the best carrier availability into Washington County on I-15 southern routes outside peak snowbird windows. October through April aligns with retirement-corridor inbound surges — book 6–10 weeks ahead during those windows. Summer heat (June–August) requires planning for temperature-sensitive items during loading and unloading.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

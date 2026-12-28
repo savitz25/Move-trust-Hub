@@ -7,12 +7,12 @@ export const boulderCityNvContent: CityHubContent = {
     title:
       'Moving to Boulder City, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boulder City in Clark County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Casino-free sanctuary, Hoover Dam, historic downtown, no gaming ordinance. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Boulder City in Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Casino-free sanctuary, Hoover Dam, historic downtown, no gaming ordinance. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to boulder city nv',
       'boulder city movers',
       'cost to move to boulder city nevada',
-      'moving companies boulder city',
+      'best moving companies boulder city',
       'relocating to clark county nv',
       'boulder city nv interstate moving cost 2026',
       'hoover dam boulder city relocation',
@@ -81,15 +81,15 @@ export const boulderCityNvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, Hoover Dam tourism corridor traffic, and California-Arizona spillover relocations compress US-93 and I-11 schedules. Boulder City commands rural-tier pricing below Henderson and Summerlin — though historic downtown shuttle staging and rural-lot long carries can narrow that gap at destination. Hoover Dam corridor shuttle truck staging, historic downtown narrow-block long carries, and summer heat early-morning loading windows can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 89005 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, Hoover Dam tourism corridor traffic, and California-Arizona spillover relocations compress US-93 and I-11 schedules. Boulder City commands rural-tier pricing below Henderson and Summerlin — though historic downtown shuttle staging and rural-lot long carries can narrow that gap at destination. Hoover Dam corridor shuttle truck staging, historic downtown narrow-block long carries, and summer heat early-morning loading windows can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 89005 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Clark County school-district closing clusters, Hoover Dam tourism corridor traffic peaks, and California-Arizona spillover family relocations. Summer heat restricts loading crews to early-morning slots June through August. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for historic downtown closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Arizona, Texas, Utah, New York, and Florida are consistently among the largest origin states for Boulder City relocations, driven by casino-free sanctuary appeal, Hoover Dam heritage lifestyle, historic downtown charm, and households trading coastal and Sun Belt premiums for Clark County small-town character with Las Vegas metro access.',
+      title: 'Top Inbound States',
+      body: 'California, Arizona, Texas, Utah, New York, and Florida consistently rank among the largest origin states for Boulder City relocations, driven by casino-free sanctuary appeal, Hoover Dam heritage lifestyle, historic downtown charm, and households trading coastal and Sun Belt premiums for Clark County small-town character with Las Vegas metro access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const boulderCityNvContent: CityHubContent = {
       paragraphs: [
         'Clark County is the primary jurisdiction for Boulder City (ZIP 89005), Henderson, Summerlin, North Las Vegas, Mesquite, and surrounding Las Vegas metro communities. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic downtown narrow-street shuttle deliveries, Hoover Dam corridor rural-lot protocols, and desert-heat scheduling requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Western Sun Belt lanes from California, Arizona, Texas, and Utah into the Boulder City Clark corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your historic downtown bungalow, Hoover Dam corridor ranch, or Eldorado Valley rural lot requires it. Households still weighing Nevada destinations should cross-link to our Henderson guide for Green Valley family gold standard comparison, our Summerlin guide for Red Rock Canyon luxury master-plan inventory, our North Las Vegas guide for first-time buyer value corridors, our Mesquite guide for sun-drenched retirement golf living, our Reno guide for Biggest Little City tech-hub reinvention, our Carson City guide for Eagle Valley capital stability, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89005.',
-        'Hoover Dam tourism employment, no-gaming community demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Boulder City. Retirees and federal contractors often target historic downtown for walkable small-town culture and deliberate distance from gaming corridors. Recreation-focused households gravitate toward Hoover Dam corridor and Lake Mead adjacency for boat-launch access and desert-lot spacing. California, Texas, Utah, New York, and Florida remote workers frequently choose Eldorado Valley spillover for acreage inventory at lower carrying costs than coastal metros — though rural-lot long carries may offset linehaul savings at destination. Wherever you land in Boulder City, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Hoover Dam tourism employment, no-gaming community demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across Boulder City. Retirees and federal contractors often target historic downtown for walkable small-town culture and deliberate distance from gaming corridors. Recreation-focused households gravitate toward Hoover Dam corridor and Lake Mead adjacency for boat-launch access and desert-lot spacing. California, Texas, Utah, New York, and Florida remote workers frequently choose Eldorado Valley spillover for acreage inventory at lower carrying costs than coastal metros — though rural-lot long carries may offset linehaul savings at destination. Wherever you land in Boulder City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const boulderCityNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const boulderCityNvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, boat gear, and outdoor recreation equipment. Adjust expectations upward for historic downtown narrow-street shuttle staging, Hoover Dam corridor rural-lot long carries, and summer heat early-morning scheduling fees.',
     },
     {
-      question: 'When should I plan a move to Boulder City?',
+      question: 'What is the best time of year to move to Boulder City?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Clark County on US-93 and I-11 routes with comfortable loading temperatures. Summer aligns with school-year closing clusters and Hoover Dam tourism peaks (May–September) — book 6–10 weeks ahead during peak windows. June–August heat restricts loading to early-morning slots.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Clark County on US-93 and I-11 routes with comfortable loading temperatures. Summer aligns with school-year closing clusters and Hoover Dam tourism peaks (May–September) — book 6–10 weeks ahead during peak windows. June–August heat restricts loading to early-morning slots.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

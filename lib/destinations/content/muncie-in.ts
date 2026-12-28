@@ -7,12 +7,12 @@ export const muncieInContent: CityHubContent = {
     title:
       'Moving to Muncie, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Muncie in Delaware County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Ball State university town, healthcare jobs, low cost of living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Muncie in Delaware County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable Ball State university town, healthcare jobs, low cost of living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to muncie in',
       'muncie indiana movers',
       'cost to move to muncie indiana',
-      'moving companies muncie in',
+      'best moving companies muncie in',
       'relocating to delaware county in',
       'muncie in interstate moving cost 2026',
       'ball state university muncie relocation',
@@ -81,15 +81,15 @@ export const muncieInContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Delaware County as Ball State faculty hiring clusters, Ohio cross-border closings, and summer family relocations compress I-69 schedules. Ohio origins benefit from short regional distances; California and Northeast relocations involve longer transit windows. Muncie downtown shuttle staging, Yorktown suburban long carries, and August academic-calendar peaks can add $250–$2,200 at destination. Ranges reflect Ohio, Illinois, Kentucky, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 47302 deliveries.',
+    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Delaware County as Ball State faculty hiring clusters, Ohio cross-border closings, and summer family relocations compress I-69 schedules. Ohio origins benefit from short regional distances; California and Northeast relocations involve longer transit windows. Muncie downtown shuttle staging, Yorktown suburban long carries, and August academic-calendar peaks can add $250–$2,200 at destination. Ranges reflect Ohio, Illinois, Kentucky, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 47302 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Ball State faculty hiring, Ohio cross-border closing clusters, and family moves before the school year — with August student move-in creating tighter carrier windows. Spring and fall offer more flexible scheduling on I-69 corridor routes. Book 5–8 weeks ahead for Yorktown and downtown closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Ohio, Illinois, Kentucky, and California are consistently among the largest origin states for Muncie relocations, driven by among Indiana\'s lowest housing costs, Ball State and healthcare hiring, and households trading larger-metro premiums for affordable East Central Indiana quality of life.',
+      title: 'Top Inbound States',
+      body: 'Ohio, Illinois, Kentucky, and California consistently rank among the largest origin states for Muncie relocations, driven by among Indiana\'s lowest housing costs, Ball State and healthcare hiring, and households trading larger-metro premiums for affordable East Central Indiana quality of life.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const muncieInContent: CityHubContent = {
       paragraphs: [
         'Delaware County is the primary jurisdiction for Muncie city (ZIP 47302), Yorktown, and Selma. Our Delaware County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown shuttle deliveries, Yorktown suburban accessorial protocols, and cross-border closing coordination from Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Ohio, Illinois, Kentucky, and California into the Muncie East Central Indiana corridor. Pair a reputable interstate linehaul carrier with a Delaware County local crew for final-mile shuttle service when your downtown property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Bloomington guide for IU comparison, our Evansville guide for affordable tri-state comparison, our Columbus IN and Fort Wayne guides for mid-tier markets, our Ohio statewide hub at /moving-to/ohio — including our Dayton-adjacent Cincinnati guide — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 47302.',
-        'Ball State hiring, healthcare network expansion, and Yorktown suburban growth shape neighborhood preferences across Muncie. Faculty and staff often target campus-adjacent and West Side neighborhoods for affordability. Healthcare professionals gravitate toward Yorktown and northwest corridors for suburban school access. Value-focused buyers frequently choose established downtown-adjacent bungalows with renovation upside. Wherever you land in Delaware County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Ball State hiring, healthcare network expansion, and Yorktown suburban growth shape neighborhood preferences across Muncie. Faculty and staff often target campus-adjacent and West Side neighborhoods for affordability. Healthcare professionals gravitate toward Yorktown and northwest corridors for suburban school access. Value-focused buyers frequently choose established downtown-adjacent bungalows with renovation upside. Wherever you land in Delaware County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const muncieInContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const muncieInContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for downtown shuttle staging, Yorktown suburban long carries, and August Ball State move-in peaks on I-69.',
     },
     {
-      question: 'When should I plan a move to Muncie?',
+      question: 'What is the best time of year to move to Muncie?',
       answer:
-        'Spring (March–May) and early summer (June) typically offer greater carrier availability into Delaware County before August Ball State move-in compresses schedules. Fall (September–November) offers strong availability after student move-in peaks. Winter generally provides flexible scheduling on affordable-tier routes with occasional weather delays.',
+        'Spring (March–May) and early summer (June) typically offer the best carrier availability into Delaware County before August Ball State move-in compresses schedules. Fall (September–November) offers strong availability after student move-in peaks. Winter generally provides flexible scheduling on affordable-tier routes with occasional weather delays.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

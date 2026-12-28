@@ -7,12 +7,12 @@ export const sandpointIdContent: CityHubContent = {
     title:
       'Moving to Sandpoint, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sandpoint or the greater Bonner County Panhandle? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sandpoint or the greater Bonner County Panhandle? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sandpoint id',
       'sandpoint movers',
       'cost to move to sandpoint',
-      'moving companies sandpoint id',
+      'best moving companies sandpoint id',
       'relocating to lake pend oreille',
       'bonner county movers',
       'sandpoint interstate moving cost 2026',
@@ -27,8 +27,8 @@ export const sandpointIdContent: CityHubContent = {
   heroSubheadline:
     'Sandpoint continues to attract outdoor enthusiasts, remote workers, and retirees seeking small-town Panhandle charm on Lake Pend Oreille with Schweitzer Mountain ski access, boating, and hiking at their doorstep. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bonner and Boundary counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Sandpoint and the surrounding Bonner County corridor are among the most distinctive inbound lifestyle markets in northern Idaho for 2026. Whether you are relocating from California, Washington, Oregon, or Montana, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Sandpoint and the surrounding Bonner County corridor rank among the most distinctive inbound lifestyle markets in northern Idaho for 2026. Whether you are relocating from California, Washington, Oregon, or Montana, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Sandpoint, Ponderay, Dover, Priest River, and lakefront communities across Bonner and Boundary counties. Interstate shipments into the northern Panhandle often involve mountain terrain shuttle trucks, seasonal ski-resort traffic, and winter pass delays on US-95 and I-90 — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const sandpointIdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (June–September) and winter ski season (December–March) can both tighten Sandpoint carrier schedules. Mountain terrain and lakefront access may add shuttle fees not reflected in base linehaul. Ranges reflect California, Washington, Oregon, and Montana origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (June–September) and winter ski season (December–March) can both tighten Sandpoint carrier schedules. Mountain terrain and lakefront access may add shuttle fees not reflected in base linehaul. Ranges reflect California, Washington, Oregon, and Montana origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'Summer lake season and winter Schweitzer ski season both drive inbound volume. Book 8–12 weeks ahead for June–August closings and confirm winter pass contingency language for December–February deliveries over northern Idaho mountain corridors.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Oregon, and Montana are consistently among the largest origin states for Sandpoint relocations, driven by remote workers, outdoor-lifestyle buyers, and retirees seeking Lake Pend Oreille living with small-town character.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Oregon, and Montana consistently rank among the largest origin states for Sandpoint relocations, driven by remote workers, outdoor-lifestyle buyers, and retirees seeking Lake Pend Oreille living with small-town character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -127,8 +127,8 @@ export const sandpointIdContent: CityHubContent = {
     {
       title: '2026 Full Moving Guide to Sandpoint',
       description:
-        'Neighborhoods, Schweitzer timing, winter pass prep, and a printable mover-checking checklist.',
-      href: '/insurance/resources/guides/moving-to-sandpoint-2026',
+        'Neighborhoods, Schweitzer timing, winter pass prep, and a printable checklist for checking movers.',
+      href: 'https://www.insurancetrusthub.com/resources/guides/moving-to-sandpoint-2026',
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
@@ -137,7 +137,7 @@ export const sandpointIdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -169,7 +169,7 @@ export const sandpointIdContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,600 comparing four FMCSA-licensed carriers on identical inventory. The shuttle-truck disclosure upfront prevented a nasty surprise at our lakefront driveway.',
+        'We saved $2,600 comparing four carriers’ FMCSA records on identical inventory. The shuttle-truck disclosure upfront prevented a nasty surprise at our lakefront driveway.',
       name: 'Greg & Susan L.',
       detail: 'Relocated from California to Sandpoint · June 2026',
     },
@@ -193,9 +193,9 @@ export const sandpointIdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include boxes, outdoor furniture, garage contents, and ski or boat equipment. Adjust expectations upward for mountain shuttle trucks, lakefront long carries, and winter pass weather delays on US-95 and I-90.',
     },
     {
-      question: 'When should I plan a move to Sandpoint?',
+      question: 'What is the best time of year to move to Sandpoint?',
       answer:
-        'April–May and September–October offer a useful balance of carrier availability and pass conditions. June–August is peak lake season with 15–25% higher pricing. December–March brings ski-season traffic and potential pass closures — build flexibility into your bill of lading and book carriers with documented Panhandle winter experience.',
+        'April–May and September–October offer the best balance of carrier availability and pass conditions. June–August is peak lake season with 15–25% higher pricing. December–March brings ski-season traffic and potential pass closures — build flexibility into your bill of lading and book carriers with documented Panhandle winter experience.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

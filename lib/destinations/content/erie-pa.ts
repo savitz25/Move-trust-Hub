@@ -7,12 +7,12 @@ export const eriePaContent: CityHubContent = {
     title:
       'Moving to Erie, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Erie in Erie County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Lakeside maritime community, Great Lakes access, affordable waterfront. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Erie in Erie County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Lakeside maritime community, Great Lakes access, affordable waterfront. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to erie pa',
       'erie pa movers',
       'cost to move to erie pennsylvania',
-      'moving companies erie pa',
+      'best moving companies erie pa',
       'relocating to erie county pa',
       'erie pa interstate moving cost 2026',
       'erie county pa movers',
@@ -82,15 +82,15 @@ export const eriePaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Erie County as Presque Isle summer tourism traffic, New York and New Jersey spillover closings, and family relocations before the school year compress I-90 schedules. Ohio and Western New York origins benefit from shorter Great Lakes corridor distances; California and Texas relocations involve longer transit windows. Erie\'s bayfront condo COI filings, Presque Isle Parkway routing, and lake-effect winter weather can add shuttle staging and scheduling fees at destination. Ranges reflect New York, New Jersey, Maryland, Virginia, Pennsylvania, Ohio, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 16501 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Erie County as Presque Isle summer tourism traffic, New York and New Jersey spillover closings, and family relocations before the school year compress I-90 schedules. Ohio and Western New York origins benefit from shorter Great Lakes corridor distances; California and Texas relocations involve longer transit windows. Erie\'s bayfront condo COI filings, Presque Isle Parkway routing, and lake-effect winter weather can add shuttle staging and scheduling fees at destination. Ranges reflect New York, New Jersey, Maryland, Virginia, Pennsylvania, Ohio, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 16501 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations, Presque Isle tourism traffic on the parkway, and New York spillover home closings. Spring and fall offer more flexible carrier windows on I-90 Great Lakes routes. Book 6–10 weeks ahead for Millcreek Township builder closings and bayfront condo move-in reservations during summer peak.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Maryland, and Virginia are consistently among the largest origin states for Erie relocations, driven by affordable Great Lakes waterfront living, UPMC Hamot healthcare employment, Presque Isle recreation access, and buyers priced out of Northeast coastal and larger Great Lakes metros.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Maryland, and Virginia consistently rank among the largest origin states for Erie relocations, driven by affordable Great Lakes waterfront living, UPMC Hamot healthcare employment, Presque Isle recreation access, and buyers priced out of Northeast coastal and larger Great Lakes metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -121,7 +121,7 @@ export const eriePaContent: CityHubContent = {
       paragraphs: [
         'Erie County is the primary jurisdiction for Erie city (ZIP 16501), Millcreek Township, Harborcreek, Lawrence Park, and the greater I-90 Great Lakes corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with bayfront COI protocols, Presque Isle Parkway routing, and suburban shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, Ohio, and Pennsylvania into the Erie County corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your bayfront building, downtown property, or tight suburban street requires it. Households still weighing Pennsylvania corridors should cross-link to our Pittsburgh guide for Western PA tech comparison, our Altoona guide for Allegheny Mountains affordability, our Williamsport guide for north-central value, our Lancaster guide, our Chambersburg guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 16501.',
-        'UPMC Hamot, Erie\'s maritime downtown revitalization, and the county\'s position as Pennsylvania\'s only Great Lakes port city shape neighborhood demand across Erie County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Millcreek Township and Harborcreek subdivisions for school quality and lake access. Remote workers cluster in downtown bayfront conversions. Lake-adjacent buyers prioritize Presque Isle trail and beach proximity. Wherever you land in Erie County, equal cubic-footage quotes and written COI and accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'UPMC Hamot, Erie\'s maritime downtown revitalization, and the county\'s position as Pennsylvania\'s only Great Lakes port city shape neighborhood demand across Erie County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Millcreek Township and Harborcreek subdivisions for school quality and lake access. Remote workers cluster in downtown bayfront conversions. Lake-adjacent buyers prioritize Presque Isle trail and beach proximity. Wherever you land in Erie County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -188,7 +188,7 @@ export const eriePaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -229,9 +229,9 @@ export const eriePaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for bayfront condo COI filings, freight elevator fees, downtown shuttle trucks, and Presque Isle Parkway seasonal routing.',
     },
     {
-      question: 'When should I plan a move to Erie?',
+      question: 'What is the best time of year to move to Erie?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Erie County on I-90 routes, avoiding peak Presque Isle summer tourism and lake-effect snow windows. Summer aligns with family relocations and waterfront closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter lake-effect weather can affect I-90 scheduling November–March — confirm contingency clauses with your carrier.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Erie County on I-90 routes, avoiding peak Presque Isle summer tourism and lake-effect snow windows. Summer aligns with family relocations and waterfront closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter lake-effect weather can affect I-90 scheduling November–March — confirm contingency clauses with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

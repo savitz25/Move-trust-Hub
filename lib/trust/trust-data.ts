@@ -53,8 +53,8 @@ export function buildTrustBadges(stats: DirectoryTrustStats): TrustBadgeItem[] {
     },
     {
       id: 'methodology',
-      label: 'Source records, shown separately',
-      description: 'FMCSA records and attributed reviews stay separate. You decide.',
+      label: 'No proprietary score',
+      description: 'FMCSA records and attributed reviews are shown. There is no TrustHub score and no paid ranking.',
       href: methodologyHref('reputationScore'),
     },
   ];
@@ -75,7 +75,7 @@ export const testimonials = homepageReviews.map((review) => ({
   toolsUsed: ['companies'] as const,
 }));
 
-/** Newest attributed reviews, then display name A–Z. Source facts stay separate. */
+/** Newest attributed reviews, then display name A–Z. Not a score and not a quality rank. */
 export const reviewHighlights = verifiedDirectoryCompanies
   .filter((c) => homepageReviews.some((r) => r.companySlug === c.slug))
   .sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id))

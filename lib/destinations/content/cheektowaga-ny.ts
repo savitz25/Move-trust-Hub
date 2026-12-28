@@ -7,12 +7,12 @@ export const cheektowagaNyContent: CityHubContent = {
     title:
       'Moving to Cheektowaga, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cheektowaga in Erie County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Budget-friendly Buffalo suburb, low cost of living, family-friendly parks. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cheektowaga in Erie County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Budget-friendly Buffalo suburb, low cost of living, family-friendly parks. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cheektowaga ny',
       'cheektowaga ny movers',
       'cost to move to cheektowaga new york',
-      'moving companies cheektowaga ny',
+      'best moving companies cheektowaga ny',
       'relocating to erie county ny',
       'cheektowaga interstate moving cost 2026',
       'buffalo suburb movers cheektowaga',
@@ -81,15 +81,15 @@ export const cheektowagaNyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Erie County as summer family moves and Buffalo-area employment relocations compress suburban schedules. Pennsylvania origins benefit from shorter I-90 corridor distances; New Jersey, California, and Florida relocations involve longer transit windows. Cheektowaga suburban shuttle staging and winter-weather delivery buffers can add $250–$1,400 at destination. Ranges reflect New Jersey, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 14225 deliveries.',
+    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Erie County as summer family moves and Buffalo-area employment relocations compress suburban schedules. Pennsylvania origins benefit from shorter I-90 corridor distances; New Jersey, California, and Florida relocations involve longer transit windows. Cheektowaga suburban shuttle staging and winter-weather delivery buffers can add $250–$1,400 at destination. Ranges reflect New Jersey, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 14225 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Buffalo-area family relocations, healthcare hiring cycles, and summer home purchases before the school year. Spring and fall offer more flexible carrier windows on I-90 corridor routes. Book 5–8 weeks ahead for Cheektowaga closings; allow extra buffer November–March for lake-effect snow delivery windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New Jersey, Florida, Pennsylvania, and California are consistently among the largest origin states for Cheektowaga relocations, driven by budget-friendly housing, family-friendly parks, low cost of living, Buffalo healthcare and logistics employment, and buyers trading Downstate or coastal premiums for Erie County four-season affordability.',
+      title: 'Top Inbound States',
+      body: 'New Jersey, Florida, Pennsylvania, and California consistently rank among the largest origin states for Cheektowaga relocations, driven by budget-friendly housing, family-friendly parks, low cost of living, Buffalo healthcare and logistics employment, and buyers trading Downstate or coastal premiums for Erie County four-season affordability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const cheektowagaNyContent: CityHubContent = {
       paragraphs: [
         'Erie County is the primary jurisdiction for Cheektowaga (ZIP 14225), Tonawanda, Buffalo, and the greater Niagara Frontier employment corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle staging, winter-weather scheduling, and Buffalo-metro final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Buffalo I-90 corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your cul-de-sac, extended driveway, or tight post-war street grid requires it. Households still weighing Upstate corridors should cross-link to our Greece guide for Rochester-area comparison, our Tonawanda guide for Niagara waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14225.',
-        'Cheektowaga\'s budget-friendly housing stock, Cheektowaga Town Park recreation, and Erie County\'s position as Buffalo\'s primary affordable suburban market shape neighborhood demand across the county. Healthcare professionals often target Walden corridor and airport-adjacent inventory. Budget-conscious families from Florida and New Jersey cluster in post-war ranch neighborhoods. First-time Upstate buyers frequently choose colonials near well-regarded school corridors. Wherever you land in Erie County, equal cubic-footage quotes and written shuttle and winter-weather disclosure remain a practical safeguard against delivery-day disputes.',
+        'Cheektowaga\'s budget-friendly housing stock, Cheektowaga Town Park recreation, and Erie County\'s position as Buffalo\'s primary affordable suburban market shape neighborhood demand across the county. Healthcare professionals often target Walden corridor and airport-adjacent inventory. Budget-conscious families from Florida and New Jersey cluster in post-war ranch neighborhoods. First-time Upstate buyers frequently choose colonials near top-rated school corridors. Wherever you land in Erie County, equal cubic-footage quotes and written shuttle and winter-weather disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -162,7 +162,7 @@ export const cheektowagaNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const cheektowagaNyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include basement storage, garage contents, and patio furniture. Adjust expectations upward for suburban shuttle trucks, extended driveway long carries, and winter-weather scheduling buffers November–March.',
     },
     {
-      question: 'When should I plan a move to Cheektowaga?',
+      question: 'What is the best time of year to move to Cheektowaga?',
       answer:
-        'Late spring (April–June) and early fall (September–October) typically offer greater carrier availability into Erie County on I-90 corridor routes with milder weather. Summer aligns with family relocation season — book 5–8 weeks ahead during peak windows. Winter moves are feasible but require lake-effect snow contingency planning; confirm delivery spread windows with your carrier.',
+        'Late spring (April–June) and early fall (September–October) typically offer the best carrier availability into Erie County on I-90 corridor routes with milder weather. Summer aligns with family relocation season — book 5–8 weeks ahead during peak windows. Winter moves are feasible but require lake-effect snow contingency planning; confirm delivery spread windows with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

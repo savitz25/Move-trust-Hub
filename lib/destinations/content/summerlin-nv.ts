@@ -7,12 +7,12 @@ export const summerlinNvContent: CityHubContent = {
     title:
       'Moving to Summerlin, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Summerlin in Clark County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Elite master-plan, Red Rock Canyon, luxury living, The Trails, The Paseos, Downtown Summerlin. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Summerlin in Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Elite master-plan, Red Rock Canyon, luxury living, The Trails, The Paseos, Downtown Summerlin. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to summerlin nv',
       'summerlin nevada movers',
       'cost to move to summerlin nevada',
-      'moving companies summerlin nv',
+      'best moving companies summerlin nv',
       'relocating to clark county nv',
       'summerlin nv interstate moving cost 2026',
       'red rock canyon summerlin relocation',
@@ -81,15 +81,15 @@ export const summerlinNvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, The Paseos builder move-in windows, and California-New York spillover luxury relocations compress I-215 and Summerlin Parkway schedules. Summerlin commands Clark County\'s highest inbound premiums — linehaul and destination accessorials often exceed Henderson and North Las Vegas from the same origin. Red Rock corridor hillside shuttle truck staging, Downtown Summerlin narrow-block long carries, and Summerlin HOA move-day reservations can add $500–$4,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 89135 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, The Paseos builder move-in windows, and California-New York spillover luxury relocations compress I-215 and Summerlin Parkway schedules. Summerlin commands Clark County\'s highest inbound premiums — linehaul and destination accessorials often exceed Henderson and North Las Vegas from the same origin. Red Rock corridor hillside shuttle truck staging, Downtown Summerlin narrow-block long carries, and Summerlin HOA move-day reservations can add $500–$4,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 89135 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Clark County school-district closing clusters, The Paseos builder move-in windows, and California-New York spillover luxury relocations. August school-year peaks and summer heat compress carrier availability on Summerlin Parkway and Red Rock corridor routes. Spring and fall offer more flexible scheduling — book 8–12 weeks ahead for Red Rock hillside closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Arizona, Texas, Utah, New York, and Florida are consistently among the largest origin states for Summerlin relocations, driven by elite master-planned luxury, Red Rock Canyon recreation access, no state income tax, and households trading Los Angeles, Manhattan, and coastal premiums for Clark County\'s highest-tier suburban inventory.',
+      title: 'Top Inbound States',
+      body: 'California, Arizona, Texas, Utah, New York, and Florida consistently rank among the largest origin states for Summerlin relocations, driven by elite master-planned luxury, Red Rock Canyon recreation access, no state income tax, and households trading Los Angeles, Manhattan, and coastal premiums for Clark County\'s highest-tier suburban inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const summerlinNvContent: CityHubContent = {
       paragraphs: [
         'Clark County is the primary jurisdiction for Summerlin (ZIP 89135), Henderson, North Las Vegas, Boulder City, and surrounding Las Vegas metro communities. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Red Rock corridor hillside shuttle deliveries, Downtown Summerlin narrow-street protocols, and The Paseos builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Western lanes from California, Arizona, Texas, and New York into the Summerlin Clark corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your Red Rock hillside home, Downtown Summerlin walk-up, or The Trails HOA-gated cul-de-sac requires it. Households still weighing Nevada destinations should cross-link to our Henderson guide for gold-standard family suburb comparison, our North Las Vegas guide for first-time buyer value corridors, our Boulder City guide for casino-free Hoover Dam sanctuary living, our Reno guide for Biggest Little City tech-hub reinvention, our Sparks guide for East-Reno affordability, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89135.',
-        'Las Vegas employment density, Clark County school-boundary demand, and California-New York luxury spillover shape neighborhood preferences across Summerlin. Corporate professionals often target The Trails and Downtown Summerlin for walk-to-retail proximity and deliberate Las Vegas commute alignment. Families prioritizing Red Rock recreation access gravitate toward The Paseos and Red Rock corridor estates while preserving Clark County catchments. California, Texas, New York, and Florida remote workers frequently choose Summerlin corridor homes for master-planned luxury inventory at lower carrying costs than coastal metros — though still at Clark\'s highest premium tier. Wherever you land in Summerlin, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Las Vegas employment density, Clark County school-boundary demand, and California-New York luxury spillover shape neighborhood preferences across Summerlin. Corporate professionals often target The Trails and Downtown Summerlin for walk-to-retail proximity and deliberate Las Vegas commute alignment. Families prioritizing Red Rock recreation access gravitate toward The Paseos and Red Rock corridor estates while preserving Clark County catchments. California, Texas, New York, and Florida remote workers frequently choose Summerlin corridor homes for master-planned luxury inventory at lower carrying costs than coastal metros — though still at Clark\'s highest premium tier. Wherever you land in Summerlin, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const summerlinNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const summerlinNvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, pool-area furnishings, and wine collections. Adjust expectations upward for Red Rock corridor hillside shuttle truck staging, Downtown Summerlin narrow-block long carries, and Summerlin HOA move-day reservations.',
     },
     {
-      question: 'When should I plan a move to Summerlin?',
+      question: 'What is the best time of year to move to Summerlin?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Clark County on I-215 routes. Summer aligns with school-year closing clusters and The Paseos builder move-in windows (May–September) — book 8–12 weeks ahead during peak windows. I-215 summer heat can affect loading schedules from California and Arizona origins — confirm contingency language for June through September deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Clark County on I-215 routes. Summer aligns with school-year closing clusters and The Paseos builder move-in windows (May–September) — book 8–12 weeks ahead during peak windows. I-215 summer heat can affect loading schedules from California and Arizona origins — confirm contingency language for June through September deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

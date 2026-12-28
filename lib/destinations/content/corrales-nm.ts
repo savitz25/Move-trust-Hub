@@ -7,12 +7,12 @@ export const corralesNmContent: CityHubContent = {
     title:
       'Moving to Corrales, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Corrales in Bernalillo County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic rural-urban balance, Rio Grande Bosque, equestrian lifestyle minutes from Albuquerque. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Corrales in Bernalillo County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic rural-urban balance, Rio Grande Bosque, equestrian lifestyle minutes from Albuquerque. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to corrales nm',
       'corrales nm movers',
       'cost to move to corrales new mexico',
-      'moving companies corrales nm',
+      'best moving companies corrales nm',
       'relocating to bernalillo county nm',
       'corrales nm interstate moving cost 2026',
       'rio grande bosque relocation',
@@ -81,15 +81,15 @@ export const corralesNmContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Bernalillo County as Texas and Colorado corporate transfer clusters, summer family relocations before the school year, and Intel corridor hiring windows compress carrier availability. Arizona and Colorado origins benefit from moderate I-25 corridor distances; California relocations involve longer transit windows. Corrales equestrian property long carries, Bosque unpaved driveway accessorials, narrow village lane shuttle requirements, and barn-equipment weight additions can add $400–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 87048 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Bernalillo County as Texas and Colorado corporate transfer clusters, summer family relocations before the school year, and Intel corridor hiring windows compress carrier availability. Arizona and Colorado origins benefit from moderate I-25 corridor distances; California relocations involve longer transit windows. Corrales equestrian property long carries, Bosque unpaved driveway accessorials, narrow village lane shuttle requirements, and barn-equipment weight additions can add $400–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 87048 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas and Colorado corporate transfer clusters, Bernalillo County school-year closings, and Intel corridor hiring cycles. Spring and fall offer more flexible carrier windows on I-25 and I-40 corridor routes. Book 6–10 weeks ahead for Bosque acreage closings during peak windows, and disclose equestrian equipment and barn contents when building your inventory for accurate weight estimates.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, Arizona, Colorado, and California are consistently among the largest origin states for Corrales relocations, driven by Rio Grande Bosque lifestyle appeal, equestrian property demand, Albuquerque employment spillover, and households trading suburban sprawl for historic village character with acreage and horse-barn access.',
+      title: 'Top Inbound States',
+      body: 'Texas, Arizona, Colorado, and California consistently rank among the largest origin states for Corrales relocations, driven by Rio Grande Bosque lifestyle appeal, equestrian property demand, Albuquerque employment spillover, and households trading suburban sprawl for historic village character with acreage and horse-barn access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const corralesNmContent: CityHubContent = {
       paragraphs: [
         'Bernalillo County is the primary jurisdiction for Corrales village (ZIP 87048) and adjacent Albuquerque metro addresses. Our Bernalillo County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with equestrian property deliveries, Bosque long carries, narrow village lane shuttles, and cross-state closing coordination from Texas and Colorado origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Corrales Rio Grande Metro corridor. Pair a reputable interstate linehaul carrier with a Bernalillo County local crew for final-mile shuttle service when your property, narrow lane, or Bosque driveway requires it. Households still weighing New Mexico corridors should cross-link to our Albuquerque guide for major-metro employment diversity, our Rio Rancho guide for Intel corridor affordability, our Santa Fe guide for arts-capital prestige, our Los Alamos guide for national-laboratory quality of life, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87048.',
-        'Equestrian lifestyle, Bosque recreation, and Albuquerque employment proximity shape neighborhood preferences across Corrales. Horse families often target irrigated acreage parcels for barn access and pasture inventory. Creative professionals gravitate toward village center adobes with walkable dining and gallery culture. Remote workers frequently choose Alameda corridor lots with Sandia views and airport flexibility. Wherever you land in Corrales, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Equestrian lifestyle, Bosque recreation, and Albuquerque employment proximity shape neighborhood preferences across Corrales. Horse families often target irrigated acreage parcels for barn access and pasture inventory. Creative professionals gravitate toward village center adobes with walkable dining and gallery culture. Remote workers frequently choose Alameda corridor lots with Sandia views and airport flexibility. Wherever you land in Corrales, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const corralesNmContent: CityHubContent = {
     },
     {
       title: 'Moving to Rio Rancho guide',
-      description: 'statewide New Mexico inbound market, Intel corridor, and Sandoval County affordability comparison.',
+      description: '#1 New Mexico inbound market, Intel corridor, and Sandoval County affordability comparison.',
       href: '/moving-to/new-mexico/rio-rancho-nm',
     },
     {
@@ -172,7 +172,7 @@ export const corralesNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const corralesNmContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include barn equipment, tack room contents, garage workshop tools, and patio furniture. Adjust expectations upward for Bosque acreage long carries, equestrian property gate access, and peak-season I-25 corridor scheduling.',
     },
     {
-      question: 'When should I plan a move to Corrales?',
+      question: 'What is the best time of year to move to Corrales?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer greater carrier availability into Bernalillo County on I-25 routes, outside peak monsoon mud on unpaved Bosque driveways. Summer aligns with Texas and Colorado corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Avoid scheduling heavy equipment deliveries during July–September monsoon peaks on irrigated acreage parcels.',
+        'Spring (March–May) and fall (October–November) typically offer the best carrier availability into Bernalillo County on I-25 routes, outside peak monsoon mud on unpaved Bosque driveways. Summer aligns with Texas and Colorado corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Avoid scheduling heavy equipment deliveries during July–September monsoon peaks on irrigated acreage parcels.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

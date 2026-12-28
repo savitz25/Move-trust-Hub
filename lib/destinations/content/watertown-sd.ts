@@ -7,12 +7,12 @@ export const watertownSdContent: CityHubContent = {
     title:
       'Moving to Watertown, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Watertown in Codington County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Lakeside recreational retreat, Lake Kampeska, Bramble Park Zoo, Glacial Lakes corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Watertown in Codington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Lakeside recreational retreat, Lake Kampeska, Bramble Park Zoo, Glacial Lakes corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to watertown sd',
       'watertown south dakota movers',
       'cost to move to watertown south dakota',
-      'moving companies watertown sd',
+      'best moving companies watertown sd',
       'relocating to codington county sd',
       'watertown sd interstate moving cost 2026',
       'lake kampeska relocation movers',
@@ -81,15 +81,15 @@ export const watertownSdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Codington County as school-year closing clusters, Lake Kampeska summer lake-season move-in windows, and Minnesota-Iowa spillover family relocations compress I-29 and Watertown corridor schedules. Watertown commands college-and-recreation tier pricing — linehaul and destination accessorials often exceed rural central-SD alternatives from the same origin. Lake Kampeska narrow-lot shuttle truck staging, downtown Watertown long carries, and Glacial Lakes seasonal-home accessorials can add $350–$2,800 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 57201 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Codington County as school-year closing clusters, Lake Kampeska summer lake-season move-in windows, and Minnesota-Iowa spillover family relocations compress I-29 and Watertown corridor schedules. Watertown commands college-and-recreation tier pricing — linehaul and destination accessorials often exceed rural central-SD alternatives from the same origin. Lake Kampeska narrow-lot shuttle truck staging, downtown Watertown long carries, and Glacial Lakes seasonal-home accessorials can add $350–$2,800 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 57201 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Codington County school-district closing clusters, Lake Kampeska summer recreation move-in windows, and Minnesota-Iowa spillover family relocations. August school-year peaks compress carrier availability on I-29 and Watertown corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for lakefront closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Watertown relocations, driven by Lake Kampeska recreation culture, Bramble Park Zoo family amenities, no state income tax appeal, and households trading Twin Cities, Des Moines, and coastal premiums for Codington County\'s lakeside inventory.',
+      title: 'Top Inbound States',
+      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Watertown relocations, driven by Lake Kampeska recreation culture, Bramble Park Zoo family amenities, no state income tax appeal, and households trading Twin Cities, Des Moines, and coastal premiums for Codington County\'s lakeside inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const watertownSdContent: CityHubContent = {
       paragraphs: [
         'Codington County is the primary jurisdiction for Watertown (ZIP 57201) and surrounding eastern South Dakota lake-country communities along the I-29 and Glacial Lakes corridors. Our Codington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lake Kampeska shoreline shuttle deliveries, downtown Watertown narrow-street protocols, and Glacial Lakes seasonal-home accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Minnesota, Iowa, Nebraska, and Colorado into the Watertown Codington corridor. Pair a reputable interstate linehaul carrier with a Codington County local crew for final-mile shuttle service when your Lake Kampeska shoreline lot, downtown walk-up, or Glacial Lakes HOA-gated home requires it. Households still weighing South Dakota destinations should cross-link to our Brookings guide for SDSU college-town comparison, our Sioux Falls guide for Minnehaha County economic powerhouse inventory, our Aberdeen guide for Brown County regional hub stability, our Vermillion guide for USD riverfront academic culture, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57201.',
-        'I-29 manufacturing employment, Lake Kampeska recreation demand, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Watertown. Corporate professionals often target downtown Watertown and I-29 corridor subdivisions for deliberate Brookings and Sioux Falls commute alignment. Families prioritizing lake access gravitate toward Lake Kampeska shoreline inventory while preserving Codington County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Bramble Park corridor ranches for established family inventory at lower carrying costs than coastal metros — though still at college-and-recreation premiums versus rural central-SD alternatives. Wherever you land in Watertown, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'I-29 manufacturing employment, Lake Kampeska recreation demand, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Watertown. Corporate professionals often target downtown Watertown and I-29 corridor subdivisions for deliberate Brookings and Sioux Falls commute alignment. Families prioritizing lake access gravitate toward Lake Kampeska shoreline inventory while preserving Codington County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Bramble Park corridor ranches for established family inventory at lower carrying costs than coastal metros — though still at college-and-recreation premiums versus rural central-SD alternatives. Wherever you land in Watertown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const watertownSdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const watertownSdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Lake Kampeska shoreline shuttle truck staging, downtown Watertown narrow-block long carries, and Glacial Lakes seasonal-home accessorials.',
     },
     {
-      question: 'When should I plan a move to Watertown?',
+      question: 'What is the best time of year to move to Watertown?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Codington County on I-29 routes. Summer aligns with school-year closing clusters and Lake Kampeska summer move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Codington County on I-29 routes. Summer aligns with school-year closing clusters and Lake Kampeska summer move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

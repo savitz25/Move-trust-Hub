@@ -7,12 +7,12 @@ export const stAugustineFlContent: CityHubContent = {
     title:
       'Moving to St. Augustine, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to St. Augustine? Compare FMCSA-licensed movers serving St. Johns County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to St. Augustine? Compare movers’ FMCSA records for St. Johns County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to st augustine fl',
       'st augustine movers',
       'cost to move to st augustine',
-      'moving companies st augustine',
+      'best moving companies st augustine',
       'relocating to st johns county',
       'st augustine interstate moving cost 2026',
       'historic district movers st augustine',
@@ -79,15 +79,15 @@ export const stAugustineFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Tourism and snowbird season (October–April) typically adds 8–18% to southbound interstate linehaul rates into St. Johns County. Historic-district accessorials — shuttle trucks on narrow colonial streets, parking permits, and building COI processing — can add $300–$1,200 at destination. Ranges reflect Northeast, Georgia, and Midwest origins; 2026–2027 data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Tourism and snowbird season (October–April) typically adds 8–18% to southbound interstate linehaul rates into St. Johns County. Historic-district accessorials — shuttle trucks on narrow colonial streets, parking permits, and building COI processing — can add $300–$1,200 at destination. Ranges reflect Northeast, Georgia, and Midwest origins; 2026–2027 data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April is snowbird peak for St. Augustine and Vilano Beach. Book 8–12 weeks ahead for winter closings near the historic district. Summer offers more carrier flexibility but overlaps with hurricane season and heavy tourism — confirm contingency clauses and downtown delivery windows in your contract.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Georgia, and Pennsylvania are consistently among the largest origin states for St. Augustine relocations, driven by retirees seeking Spanish colonial charm, remote workers drawn to coastal lifestyle, and families targeting St. Johns County schools and master-planned communities.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Georgia, and Pennsylvania consistently rank among the largest origin states for St. Augustine relocations, driven by retirees seeking Spanish colonial charm, remote workers drawn to coastal lifestyle, and families targeting St. Johns County schools and master-planned communities.',
     },
     {
       title: 'Local vs. Interstate',
@@ -153,7 +153,7 @@ export const stAugustineFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -189,7 +189,7 @@ export const stAugustineFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include porch furniture, garage storage, and specialty antiques common in Northeast-to-Florida downsizing moves. Adjust expectations upward for historic-district shuttle trucks, beach-condo elevator fees, and gated-community access in Ponte Vedra and Nocatee.',
     },
     {
-      question: 'When should I plan a move to St. Augustine?',
+      question: 'What is the best time of year to move to St. Augustine?',
       answer:
         'May through September offers lower snowbird demand and more flexible delivery windows, though hurricane season runs June through November and tourism peaks on summer weekends. October through April is snowbird season with tighter southbound schedules and 8–18% higher pricing. Book 8–12 weeks ahead for winter closings, especially near the historic district and Anastasia Island beaches.',
     },

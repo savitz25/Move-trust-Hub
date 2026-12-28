@@ -7,12 +7,12 @@ export const kiheiHiContent: CityHubContent = {
     title:
       'Moving to Kihei, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kihei in Maui County? Compare FMCSA-licensed movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Sun-drenched beaches · snorkeling · dining corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kihei in Maui County? Compare movers’ FMCSA records, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Sun-drenched beaches · snorkeling · dining corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kihei hi',
       'kihei hi movers',
       'cost to move to kihei hawaii',
-      'moving companies kihei hi',
+      'best moving companies kihei hi',
       'relocating to maui county hi',
       'kihei hi moving cost 2026',
       'moving from california to kihei hi',
@@ -88,8 +88,8 @@ export const kiheiHiContent: CityHubContent = {
       body: 'May through September aligns with California and Washington corporate transfer clusters, military PCS relocations, and family moves before the school year — compressing Pacific port and Maui harbor drayage availability. Book 8–12 weeks ahead for Kihei closings during peak windows. Neighbor-island schedules may require additional lead time for barge reservations.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Texas, and Arizona are consistently among the largest origin states for Kihei relocations, driven by island lifestyle appeal, mild climate, sun-drenched beaches · snorkeling · dining corridor, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Texas, and Arizona consistently rank among the largest origin states for Kihei relocations, driven by island lifestyle appeal, mild climate, sun-drenched beaches · snorkeling · dining corridor, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
     },
     {
       title: 'Container vs. Local Movers',
@@ -104,7 +104,7 @@ export const kiheiHiContent: CityHubContent = {
         'Kihei inventory spans beach-adjacent condos along South Kihei Road, Kihei Town Center walkable corridors, and Piʻilani Highway subdivisions with ocean views. Wailea spillover attracts households wanting resort-adjacent amenities at Kihei pricing. Document condo COI requirements and beach-corridor parking constraints for final-mile crews.',
         'The inbound mix reflects Hawaiʻi\'s broader migration pattern: California households from Los Angeles, San Francisco, and San Diego metros trade West Coast density for island climate and outdoor access; Washington and Oregon relocations leverage Pacific port proximity for efficient container routing; Texas and Arizona remote workers join Maui for mild winters and year-round recreation. Compared to Wailuku for historic Maui county-seat charm, Honolulu for Oʻahu employment depth, or Lihue on Kauaʻi for quieter neighbor-island alternatives.',
         'If you are comparing Kihei against other Hawaiʻi destinations, factor in employment market alignment, island commute realities, ocean-transit timeline tolerance, and whether your carrier discloses port drayage and inter-island final-mile accessorials in writing. Kihei\'s mix of property types means delivery logistics vary dramatically — document your exact address type, HOA requirements, and driveway access when requesting quotes.',
-        'Infrastructure and lifestyle investment across Maui continues to support Kihei\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Kihei delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability comparisons often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
+        'Infrastructure and lifestyle investment across Maui continues to support Kihei\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Kihei delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability rankings often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
       ],
     },
     {
@@ -174,7 +174,7 @@ export const kiheiHiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -209,9 +209,9 @@ export const kiheiHiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline carriers use for initial container estimates. Accuracy improves when you add items room-by-room and include lanai furniture, garage contents, and outdoor living setups. Adjust expectations upward for Maui harbor drayage, condo COI coordination, and peak-season Pacific port scheduling.',
     },
     {
-      question: 'When should I plan a move to Kihei?',
+      question: 'What is the best time of year to move to Kihei?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer the Pacific port and Maui drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Confirm hurricane-season rescheduling clauses for June–November neighbor-island deliveries. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
+        'Spring (March–May) and fall (October–November) typically offer the best Pacific port and Maui drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Confirm hurricane-season rescheduling clauses for June–November neighbor-island deliveries. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
     },
     {
       question: 'Do Hawaii moves use interstate trucks or ocean containers?',

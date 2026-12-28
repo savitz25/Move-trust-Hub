@@ -30,12 +30,12 @@ export const oregonClusterContent: OregonClusterContent = {
     title:
       'Moving to Oregon (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Oregon inbound moving guides for Portland, Bend, Hillsboro, Beaverton, Eugene, Corvallis, and Salem. Tech growth, outdoor lifestyle, FMCSA-licensed movers, free calculator. Independent directory.',
+      'Explore Oregon inbound moving guides for Portland, Bend, Hillsboro, Beaverton, Eugene, Corvallis, and Salem. Tech growth, outdoor lifestyle, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to oregon',
       'oregon movers',
       'portland bend eugene movers',
-      'cities to consider to move to in oregon 2026',
+      'best cities to move to in oregon 2026',
       'silicon forest hillsboro beaverton',
       'oregon interstate moving costs',
       'california to oregon moving',
@@ -44,7 +44,7 @@ export const oregonClusterContent: OregonClusterContent = {
     canonicalPath: '/moving-to/oregon',
   },
   heroSubheadline:
-    'Oregon is among the prominent Pacific Northwest inbound destinations in 2026 — drawing California, Washington, and Colorado households with outdoor lifestyle access, Silicon Forest tech employment, progressive culture, and diverse climates from the coast through the Willamette Valley to Bend\'s high desert. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and listed mover research tools.',
+    'Oregon ranks among the top Pacific Northwest inbound destinations in 2026 — drawing California, Washington, and Colorado households with outdoor lifestyle access, Silicon Forest tech employment, progressive culture, and diverse climates from the coast through the Willamette Valley to Bend\'s high desert. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Portland\'s creative urban neighborhoods, Hillsboro and Beaverton\'s Silicon Forest suburbs, Bend\'s outdoor capital lifestyle, Eugene and Corvallis university corridors, or affordable Salem state-capital living, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Oregon moves involve Pacific Northwest logistics that generic guides overlook: rainy-season loading windows, narrow Portland street access and elevator protocols, Cascade Pass winter delays for Central Oregon deliveries, and HOA move-day scheduling in fast-growing Washington County suburbs — factors our city guides surface so you can plan with confidence.',
@@ -61,7 +61,7 @@ export const oregonClusterContent: OregonClusterContent = {
       slug: 'hillsboro-beaverton-or',
       displayName: 'Hillsboro & Beaverton',
       zip: '97123',
-      tagline: 'Silicon Forest · Intel & Nike corridor · MAX light-rail · schools',
+      tagline: 'Silicon Forest · Intel & Nike corridor · MAX light-rail · top schools',
     },
   ],
   willametteValleyCorridor: [
@@ -96,7 +96,7 @@ export const oregonClusterContent: OregonClusterContent = {
     {
       heading: 'Why families and professionals are moving to Oregon in 2026',
       paragraphs: [
-        'Oregon consistently is among the highest net-inbound Pacific Northwest states, driven by California outmigration seeking quality of life, outdoor access, and tech employment without Bay Area housing premiums. Portland anchors creative and food-centric urban demand; Washington County\'s Silicon Forest draws Intel, Nike, and semiconductor supply-chain relocations; Bend attracts remote workers and outdoor enthusiasts willing to pay a premium for high-desert sunshine; and the Willamette Valley offers university-town stability at lower costs than Portland or Bend.',
+        'Oregon consistently ranks among the highest net-inbound Pacific Northwest states, driven by California outmigration seeking quality of life, outdoor access, and tech employment without Bay Area housing premiums. Portland anchors creative and food-centric urban demand; Washington County\'s Silicon Forest draws Intel, Nike, and semiconductor supply-chain relocations; Bend attracts remote workers and outdoor enthusiasts willing to pay a premium for high-desert sunshine; and the Willamette Valley offers university-town stability at lower costs than Portland or Bend.',
         'Compared to Seattle or the Bay Area, Oregon offers relative value in Eugene, Corvallis, and Salem — while Portland and Bend command higher price points reflecting job-market strength and lifestyle demand. Interstate lanes from California, Washington, and Colorado are well-traveled; book early for summer peak season and build rainy-season contingency language into your bill of lading for Willamette Valley deliveries.',
         'No two Oregon corridors move alike. Portland high-rises need elevator reservations; Hillsboro new-build streets may require shuttle trucks; Bend foothill driveways can limit trailer access; Eugene and Corvallis bike-lane neighborhoods favor morning delivery windows. Compare quotes on identical inventory rather than choosing the lowest phone estimate.',
       ],
@@ -113,7 +113,7 @@ export const oregonClusterContent: OregonClusterContent = {
     {
       heading: 'Regional Oregon moving corridors at a glance',
       paragraphs: [
-        'Portland metro (Multnomah, Washington, and Clackamas counties) handles the highest urban inbound volume. Portland proper draws creative professionals and food-centric lifestyle buyers; Hillsboro and Beaverton serve Silicon Forest tech families with MAX light-rail commute access and well-regarded Washington County schools.',
+        'Portland metro (Multnomah, Washington, and Clackamas counties) handles the highest urban inbound volume. Portland proper draws creative professionals and food-centric lifestyle buyers; Hillsboro and Beaverton serve Silicon Forest tech families with MAX light-rail commute access and top-rated Washington County schools.',
         'Willamette Valley (Lane, Benton, Marion, and Polk counties) offers university and government employment anchors. Eugene\'s University of Oregon corridor attracts progressive, bike-friendly households; Corvallis combines Oregon State research culture with a tight-knit safe community; Salem provides affordable state-capital living within an hour of Portland, Eugene, and the coast.',
         'Central Oregon (Deschutes County) centers on Bend — the outdoor capital with Mt. Bachelor skiing, Deschutes River recreation, craft beer culture, and a strong remote-worker base. Expect higher cost of living than the Willamette Valley, offset by 300+ days of sunshine and immediate trail access.',
       ],
@@ -127,7 +127,7 @@ export const oregonClusterContent: OregonClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

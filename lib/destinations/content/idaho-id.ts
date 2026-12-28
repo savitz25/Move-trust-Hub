@@ -30,12 +30,12 @@ export const idahoClusterContent: IdahoClusterContent = {
     title:
       'Moving to Idaho (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Idaho inbound moving guides for Boise, Meridian, Eagle, Nampa, Coeur d\'Alene, Sandpoint, Idaho Falls, and Twin Falls. No retirement income tax, FMCSA-licensed movers, free calculator. Independent directory.',
+      'Explore Idaho inbound moving guides for Boise, Meridian, Eagle, Nampa, Coeur d\'Alene, Sandpoint, Idaho Falls, and Twin Falls. No retirement income tax, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to idaho',
       'idaho movers',
       'boise treasure valley movers',
-      'cities to consider to move to in idaho 2026',
+      'best cities to move to in idaho 2026',
       'idaho retirement relocation',
       'coeur d alene sandpoint movers',
       'idaho interstate moving costs',
@@ -44,7 +44,7 @@ export const idahoClusterContent: IdahoClusterContent = {
     canonicalPath: '/moving-to/idaho',
   },
   heroSubheadline:
-    'Idaho is among the prominent western inbound states in 2026 — drawing California, Washington, and Oregon households with no state income tax on retirement benefits, strong job growth in tech and healthcare, and an outdoor lifestyle spanning Treasure Valley urban living, Panhandle lakes, and Snake River canyon country. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and listed mover research tools.',
+    'Idaho ranks among the top western inbound states in 2026 — drawing California, Washington, and Oregon households with no state income tax on retirement benefits, strong job growth in tech and healthcare, and an outdoor lifestyle spanning Treasure Valley urban living, Panhandle lakes, and Snake River canyon country. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Boise\'s state capital corridor, Meridian\'s fastest-growing family suburbs, affordable Nampa and Caldwell entry points, lakeside Coeur d\'Alene and Sandpoint, or eastern Idaho\'s Idaho Falls and Twin Falls growth markets, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Idaho moves involve western logistics that generic guides overlook: summer peak-season demand in the Treasure Valley, winter mountain-pass delays on I-90 into the Panhandle, Idaho National Laboratory security coordination in eastern Idaho, and canyon-edge accessorials near Twin Falls — factors our city guides surface so you can plan with confidence.',
@@ -61,7 +61,7 @@ export const idahoClusterContent: IdahoClusterContent = {
       slug: 'meridian-id',
       displayName: 'Meridian',
       zip: '83642',
-      tagline: 'Fastest-growing · family-friendly · schools · low crime',
+      tagline: 'Fastest-growing · family-friendly · top schools · low crime',
     },
     {
       slug: 'eagle-id',
@@ -108,7 +108,7 @@ export const idahoClusterContent: IdahoClusterContent = {
     {
       heading: 'Why families and retirees are moving to Idaho in 2026',
       paragraphs: [
-        'Idaho consistently is among the highest net-inbound western states, driven by California outmigration seeking lower housing costs, no state income tax on retirement benefits, and four-season outdoor access without coastal hurricane exposure. The Treasure Valley anchors the majority of inbound volume — Boise, Meridian, and Eagle attract tech transfers, healthcare professionals, and remote workers who want urban amenities with foothills trail access minutes from downtown.',
+        'Idaho consistently ranks among the highest net-inbound western states, driven by California outmigration seeking lower housing costs, no state income tax on retirement benefits, and four-season outdoor access without coastal hurricane exposure. The Treasure Valley anchors the majority of inbound volume — Boise, Meridian, and Eagle attract tech transfers, healthcare professionals, and remote workers who want urban amenities with foothills trail access minutes from downtown.',
         'Northern Idaho\'s Panhandle draws a different profile: retirees and outdoor enthusiasts relocating to Coeur d\'Alene\'s lake lifestyle or Sandpoint\'s small-town mountain character. Eastern Idaho\'s Idaho Falls corridor benefits from Idaho National Laboratory employment and gateway access to Yellowstone and Grand Teton national parks. Southern Idaho\'s Twin Falls offers manufacturing and food-production job growth with dramatic Snake River Canyon scenery at a lower price point than Ada County.',
         'Compared to Phoenix or Denver, Idaho offers relative affordability with strong inbound demand — which means carrier availability tightens in summer. Book early, confirm winter pass contingency language for Panhandle deliveries, and compare quotes on identical inventory rather than choosing the lowest phone estimate.',
       ],
@@ -139,7 +139,7 @@ export const idahoClusterContent: IdahoClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

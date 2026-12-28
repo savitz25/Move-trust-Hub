@@ -7,12 +7,12 @@ export const kapoleiHiContent: CityHubContent = {
     title:
       'Moving to Kapolei, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kapolei in Honolulu County? Compare FMCSA-licensed movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Oahu\'s Second City · master-planned housing & retail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kapolei in Honolulu County? Compare movers’ FMCSA records, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Oahu\'s Second City · master-planned housing & retail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kapolei hi',
       'kapolei hi movers',
       'cost to move to kapolei hawaii',
-      'moving companies kapolei hi',
+      'best moving companies kapolei hi',
       'relocating to honolulu county hi',
       'kapolei hi moving cost 2026',
       'moving from california to kapolei hi',
@@ -81,15 +81,15 @@ export const kapoleiHiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to mainland-to-Oahu container rates as California and Washington corporate transfer clusters, military PCS windows, and summer family relocations compress Honolulu port drayage availability. West Coast origins (California, Washington, Oregon) benefit from shortest Pacific shipping lanes via Oakland, Long Beach, or Seattle; Texas, Arizona, and Colorado relocations involve longer port-to-port windows. Honolulu high-rise COI coordination, hillside long carries, and Waikīkī shuttle staging can add $600–$3,500 at destination. Ranges reflect California, Washington, Texas, and Arizona origins; data aggregated from FMCSA-licensed carriers and documented quote patterns. Hawaii-bound household goods ship by ocean container — not over-the-road interstate trucking.',
+    'Peak season (May–September) typically adds 15–25% to mainland-to-Oahu container rates as California and Washington corporate transfer clusters, military PCS windows, and summer family relocations compress Honolulu port drayage availability. West Coast origins (California, Washington, Oregon) benefit from shortest Pacific shipping lanes via Oakland, Long Beach, or Seattle; Texas, Arizona, and Colorado relocations involve longer port-to-port windows. Honolulu high-rise COI coordination, hillside long carries, and Waikīkī shuttle staging can add $600–$3,500 at destination. Ranges reflect California, Washington, Texas, and Arizona origins; data aggregated from FMCSA-licensed carriers and verified quote patterns. Hawaii-bound household goods ship by ocean container — not over-the-road interstate trucking.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with California and Washington corporate transfer clusters, military PCS relocations, and family moves before the school year — compressing Pacific port and Oahu harbor drayage availability. Book 8–12 weeks ahead for Kapolei closings during peak windows. Neighbor-island schedules may require additional lead time for barge reservations.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Texas, and Arizona are consistently among the largest origin states for Kapolei relocations, driven by island lifestyle appeal, mild climate, oahu\'s second city · master-planned housing & retail, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Texas, and Arizona consistently rank among the largest origin states for Kapolei relocations, driven by island lifestyle appeal, mild climate, oahu\'s second city · master-planned housing & retail, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
     },
     {
       title: 'Container vs. Local Movers',
@@ -104,7 +104,7 @@ export const kapoleiHiContent: CityHubContent = {
         'Kapolei\'s growth corridors span ZIP 96707 and surrounding west Oʻahu communities. Makakilo delivers hillside views with newer subdivision inventory. Ewa Beach and Ewa Gentry capture family-oriented master-planned density near beaches. Ko Olina resort corridor attracts hospitality and healthcare professionals. Campbell Industrial Park adjacent areas serve logistics and energy-sector workers. New-build driveway access and HOA move-in scheduling are routine — document subdivision requirements when requesting quotes.',
         'The inbound mix reflects Hawaiʻi\'s broader migration pattern: California households from Los Angeles, San Francisco, and San Diego metros trade West Coast density for island climate and outdoor access; Washington and Oregon relocations leverage Pacific port proximity for efficient container routing; Texas and Arizona remote workers join Oahu for mild winters and year-round recreation. Compared to Honolulu for urban capital amenities, Waipahu for more affordable west-side entry, or Pearl City for central Oʻahu transit convenience.',
         'If you are comparing Kapolei against other Hawaiʻi destinations, factor in employment market alignment, island commute realities, ocean-transit timeline tolerance, and whether your carrier discloses port drayage and final-mile accessorials in writing. Kapolei\'s mix of property types means delivery logistics vary dramatically — document your exact address type, HOA requirements, and driveway access when requesting quotes.',
-        'Infrastructure and lifestyle investment across Oahu continues to support Kapolei\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Kapolei delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability comparisons often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
+        'Infrastructure and lifestyle investment across Oahu continues to support Kapolei\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Kapolei delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability rankings often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
       ],
     },
     {
@@ -174,7 +174,7 @@ export const kapoleiHiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -209,9 +209,9 @@ export const kapoleiHiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline carriers use for initial container estimates. Accuracy improves when you add items room-by-room and include lanai furniture, garage contents, and outdoor living setups. Adjust expectations upward for Oahu harbor drayage, condo COI coordination, and peak-season Pacific port scheduling.',
     },
     {
-      question: 'When should I plan a move to Kapolei?',
+      question: 'What is the best time of year to move to Kapolei?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer the Pacific port and Oahu drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
+        'Spring (March–May) and fall (October–November) typically offer the best Pacific port and Oahu drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
     },
     {
       question: 'Do Hawaii moves use interstate trucks or ocean containers?',

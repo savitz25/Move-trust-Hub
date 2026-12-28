@@ -13,7 +13,7 @@ type ReviewHighlightsProps = {
 
 export function ReviewHighlights({
   title = 'Interstate movers with attributed reviews',
-  subtitle = 'Alphabetical sample of movers with an attributed on-site review. Source evidence only. You decide.',
+  subtitle = 'Alphabetical sample of movers with an attributed on-site review. Not a score and not a ranking.',
   className,
   compact = false,
 }: ReviewHighlightsProps) {

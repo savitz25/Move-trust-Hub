@@ -7,12 +7,12 @@ export const fortCollinsCoContent: CityHubContent = {
     title:
       'Moving to Fort Collins, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fort Collins? Compare FMCSA-licensed movers serving Larimer County, estimate interstate costs with our free calculator, and research carriers in our independent directory. CSU, Old Town, craft beer, bike trails. Independent directory. No affiliation with listed companies.',
+      'Planning a move to Fort Collins? Compare movers’ FMCSA records for Larimer County, estimate interstate costs with our free calculator, and research carriers in our independent directory. CSU, Old Town, craft beer, bike trails. Independent directory. No affiliation with listed companies.',
     keywords: [
       'moving to fort collins co',
       'fort collins movers',
       'cost to move to fort collins colorado',
-      'moving companies fort collins',
+      'best moving companies fort collins',
       'relocating to larimer county',
       'fort collins interstate moving cost 2026',
       'csu relocation movers',
@@ -25,7 +25,7 @@ export const fortCollinsCoContent: CityHubContent = {
       '2026 interstate moving costs to Fort Collins CO by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Fort Collins wears its college-town credentials proudly — a Larimer County city where Colorado State University pipelines, Old Town\'s brick-lined restaurant rows, 300+ miles of paved bike trails, Horsetooth Reservoir recreation, and a craft-beer culture anchored by New Belgium and Odell draw California remote workers, Texas young families, Florida retirees, and New York professionals seeking a slower Front Range rhythm without sacrificing mountain access. Northern Colorado\'s most bike-friendly address sits 65 miles north of Denver on I-25, with genuine small-city charm and a quality-of-life measure that consistently outranks larger metros. Our independent directory lets you compare FMCSA-licensed interstate movers serving Fort Collins (ZIP 80521) and surrounding Larimer County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Fort Collins wears its college-town credentials proudly — a Larimer County city where Colorado State University pipelines, Old Town\'s brick-lined restaurant rows, 300+ miles of paved bike trails, Horsetooth Reservoir recreation, and a craft-beer culture anchored by New Belgium and Odell draw California remote workers, Texas young families, Florida retirees, and New York professionals seeking a slower Front Range rhythm without sacrificing mountain access. Northern Colorado\'s most bike-friendly address sits 65 miles north of Denver on I-25, with genuine small-city charm and a quality-of-life score that consistently outranks larger metros. Our independent directory lets you compare FMCSA-licensed interstate movers serving Fort Collins (ZIP 80521) and surrounding Larimer County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are moving for a CSU faculty appointment into an Old Town Victorian, accepting a Hewlett Packard Enterprise or Woodward role while targeting south Fort Collins subdivisions, relocating from Austin into a bike-trail-adjacent townhome, or downsizing from a California coastal metro into Larimer County where Horsetooth is a Tuesday evening paddle, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Fort Collins moves involve Larimer County logistics that generic Colorado guides overlook: I-25 northern Front Range scheduling, Old Town historic-district parking restrictions, Horsetooth foothill driveway grades, university move-in week congestion in August, and summer wildfire-season carrier routing — all legitimate cost drivers that should appear in writing before you book.',
@@ -87,8 +87,8 @@ export const fortCollinsCoContent: CityHubContent = {
       body: 'May through September aligns with university hiring, tech-sector relocations, and family moves before Poudre School District enrollment. Mid-August CSU move-in week compresses Old Town and Campus West delivery windows — book 8–10 weeks ahead for closings that overlap university traffic. Fall and spring offer the most flexible carrier schedules on northern I-25 routes.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Texas, Florida, and New York are consistently among the largest origin states for Fort Collins relocations, driven by CSU and employer pipelines, craft-beer and outdoor lifestyle appeal, remote-work flexibility, and households seeking a bike-friendly college town without Denver or Boulder housing premiums.',
+      title: 'Top Inbound States',
+      body: 'California, Texas, Florida, and New York consistently rank among the largest origin states for Fort Collins relocations, driven by CSU and employer pipelines, craft-beer and outdoor lifestyle appeal, remote-work flexibility, and households seeking a bike-friendly college town without Denver or Boulder housing premiums.',
     },
     {
       title: 'Local vs. Interstate',
@@ -124,8 +124,8 @@ export const fortCollinsCoContent: CityHubContent = {
       heading: 'Fort Collins neighborhoods: from Old Town patios to Horsetooth foothills',
       paragraphs: [
         'Old Town and the downtown core deliver walkable restaurant culture, historic Victorian and bungalow inventory, and a density that supports car-free living — popular with CSU faculty, brewery employees, and remote workers who want urban energy without Denver scale. Moving here means planning around narrow historic streets, limited trailer access, and August move-in congestion when university traffic peaks.',
-        'Campus West and mid-city neighborhoods serve students, young professionals, and families who want proximity to CSU, city parks, and the Mason Trail connector. South Fort Collins and Timnath concentrate newer suburban inventory, well-regarded schools, and bike-trail access that defines the city\'s brand. Deliveries are generally more straightforward than Old Town blocks, though HOA move-day rules still apply in master-planned sections.',
-        'West Fort Collins and Horsetooth corridor homes attract households prioritizing foothill views, reservoir recreation, and larger lots. Graded driveways, long carries, and limited winter access on some roads create accessorial costs that should appear on your estimate upfront. Whichever Fort Collins address you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises.',
+        'Campus West and mid-city neighborhoods serve students, young professionals, and families who want proximity to CSU, city parks, and the Mason Trail connector. South Fort Collins and Timnath concentrate newer suburban inventory, top-rated schools, and bike-trail access that defines the city\'s brand. Deliveries are generally more straightforward than Old Town blocks, though HOA move-day rules still apply in master-planned sections.',
+        'West Fort Collins and Horsetooth corridor homes attract households prioritizing foothill views, reservoir recreation, and larger lots. Graded driveways, long carries, and limited winter access on some roads create accessorial costs that should appear on your estimate upfront. Whichever Fort Collins address you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const fortCollinsCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const fortCollinsCoContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and bike equipment. Adjust expectations upward for Old Town shuttle trucks, Horsetooth foothill long carries, and CSU move-in week scheduling premiums.',
     },
     {
-      question: 'When should I plan a move to Fort Collins?',
+      question: 'What is the best time of year to move to Fort Collins?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability on I-25 northern routes into Larimer County. Avoid mid-August if possible — CSU move-in week compresses Old Town and Campus West delivery windows. Summer family moves (May–September) require 6–10 weeks advance booking.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability on I-25 northern routes into Larimer County. Avoid mid-August if possible — CSU move-in week compresses Old Town and Campus West delivery windows. Summer family moves (May–September) require 6–10 weeks advance booking.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

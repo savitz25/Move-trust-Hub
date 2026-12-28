@@ -7,12 +7,12 @@ export const florenceKyContent: CityHubContent = {
     title:
       'Moving to Florence, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Florence in Boone County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Northern Kentucky logistics hub, I-75 corridor, CVG airport access, Mall Road retail spine. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Florence in Boone County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Northern Kentucky logistics hub, I-75 corridor, CVG airport access, Mall Road retail spine. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to florence ky',
       'florence ky movers',
       'cost to move to florence kentucky',
-      'moving companies florence ky',
+      'best moving companies florence ky',
       'relocating to boone county ky',
       'florence ky interstate moving cost 2026',
       'cvg airport florence relocation',
@@ -81,15 +81,15 @@ export const florenceKyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Boone County as Florence builder closing clusters, Mall Road corridor move-in windows, CVG airport hiring surges, and I-75 summer travel congestion compress carrier schedules. Ohio origins benefit from very short cross-river distances — many Florence inbound moves are regional rather than cross-country. Mall Road corridor apartment COI fees, Union spillover HOA move-day reservations, and Turfway cul-de-sac shuttle staging can add $400–$2,800 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 41042 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Boone County as Florence builder closing clusters, Mall Road corridor move-in windows, CVG airport hiring surges, and I-75 summer travel congestion compress carrier schedules. Ohio origins benefit from very short cross-river distances — many Florence inbound moves are regional rather than cross-country. Mall Road corridor apartment COI fees, Union spillover HOA move-day reservations, and Turfway cul-de-sac shuttle staging can add $400–$2,800 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 41042 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Boone County builder closing clusters, Mall Road corridor employment hiring cycles, CVG airport transfer season, and Cincinnati spillover school-district move-in dates. Spring and fall offer more flexible carrier windows on I-75 and I-71 routes. Book 6–10 weeks ahead for Union spillover closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida are consistently among the largest origin states for Florence relocations, driven by Cincinnati metro spillover, I-75 logistics employment, CVG airport corridor convenience, Kentucky-side tax positioning, and households trading Ohio and coastal premiums for Boone County suburban inventory.',
+      title: 'Top Inbound States',
+      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida consistently rank among the largest origin states for Florence relocations, driven by Cincinnati metro spillover, I-75 logistics employment, CVG airport corridor convenience, Kentucky-side tax positioning, and households trading Ohio and coastal premiums for Boone County suburban inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const florenceKyContent: CityHubContent = {
       paragraphs: [
         'Boone County is the primary jurisdiction for Florence (ZIP 41042), Union, Burlington, and surrounding Northern Kentucky I-75 communities. Our Boone County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Mall Road corridor apartment protocols, Union spillover HOA move-day reservations, and Turfway cul-de-sac shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Boone County. Pair a reputable interstate linehaul carrier with a Boone County local crew for final-mile shuttle service when your Mall Road corridor apartment, Union spillover cul-de-sac, or Turfway subdivision requires it. Households still weighing Kentucky destinations should cross-link to our Covington guide for Ohio Riverfront historic charm comparison, our Louisville guide for metro cultural density, our Lexington guide for Bluegrass horse-country alternatives, our Cincinnati guide for Ohio-side suburb benchmarking, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 41042.',
-        'CVG airport corridor hiring, I-75 logistics employment, and Cincinnati metro spillover shape neighborhood preferences across Florence. Distribution and airport-adjacent professionals often target Mall Road corridor and Union spillover inventory for employment proximity and new-build catchments. Ohio spillover buyers frequently choose Turfway and Union colonials for space at lower per-square-foot costs than Cincinnati suburbs. Families prioritizing HOA-gated new construction gravitate toward Union spillover while preserving Mall Road employment access. Wherever you land in Florence, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'CVG airport corridor hiring, I-75 logistics employment, and Cincinnati metro spillover shape neighborhood preferences across Florence. Distribution and airport-adjacent professionals often target Mall Road corridor and Union spillover inventory for employment proximity and new-build catchments. Ohio spillover buyers frequently choose Turfway and Union colonials for space at lower per-square-foot costs than Cincinnati suburbs. Families prioritizing HOA-gated new construction gravitate toward Union spillover while preserving Mall Road employment access. Wherever you land in Florence, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const florenceKyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const florenceKyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Mall Road corridor COI fees, Union spillover HOA move-day reservations, and Turfway shuttle truck staging.',
     },
     {
-      question: 'When should I plan a move to Florence?',
+      question: 'What is the best time of year to move to Florence?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Boone County on I-75 and I-71 routes. Summer aligns with builder closing season, CVG hiring surges, and Cincinnati spillover school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Ohio and Indiana origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Boone County on I-75 and I-71 routes. Summer aligns with builder closing season, CVG hiring surges, and Cincinnati spillover school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Ohio and Indiana origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -23,9 +23,9 @@ import { GuideFooter } from '@/components/resources/guide-footer';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildResourceMetadata } from '@/lib/seo/resource-metadata';
 
-const TITLE = 'When to Move Interstate in 2026: Seasonal Pricing & Tips';
+const TITLE = 'Best Time to Move Interstate in 2026: Seasonal Pricing & Tips';
 const DESCRIPTION =
-  'Compare times to move interstate in 2026, including peak vs off-peak pricing, weather risks, and booking windows. Use our free calculator and browse the mover directory on MoveTrustHub.com.';
+  'Discover the best time to move interstate in 2026. Compare peak vs off-peak pricing, weather risks, and booking windows. Use our free calculator and browse the mover directory on MoveTrustHub.com.';
 
 const quickReference = [
   {
@@ -38,7 +38,7 @@ const quickReference = [
     variable: 'Off-Peak Season (Oct–April)',
     cost: 'Low (baseline rates)',
     availability: 'Wide open',
-    recommendation: 'Lower-demand period for cost savings',
+    recommendation: 'Best time for maximum cost savings',
   },
   {
     variable: 'Mid-Month (4th–24th)',
@@ -56,7 +56,7 @@ const quickReference = [
     variable: 'Mid-Week (Tues–Thurs)',
     cost: 'Cheaper rates',
     availability: 'Good',
-    recommendation: 'Lower-demand weekly window',
+    recommendation: 'Best weekly window to save money',
   },
   {
     variable: 'Weekends (Fri–Mon)',
@@ -194,7 +194,7 @@ const fmcsaSteps = [
   'Visit the FMCSA Company Snapshot at fmcsa.dot.gov (or protectyourmove.gov)',
   'Verify operating authority status shows "Authorized" for Household Goods',
   'Review complaint ratios, safety ratings, and fleet size',
-  'Cross-reference the same USDOT on Move Trust Hub and read attributed reviews. Source records stay separate',
+  'Cross-reference the same USDOT on Move Trust Hub and read attributed reviews. There is no TrustHub score',
 ];
 
 const schoolScheduleTips = [
@@ -295,7 +295,7 @@ export default function BestTimeToMovePage() {
             </div>
 
             <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight leading-[1.15] text-balance">
-              When to Move Interstate in 2026
+              Best Time to Move Interstate in 2026
             </h1>
             <p className="mt-2 text-lg text-muted-foreground font-medium">
               Seasonal pricing, availability &amp; planning tips
@@ -364,7 +364,7 @@ export default function BestTimeToMovePage() {
           {/* Quick reference table */}
           <section>
             <h2 className="text-2xl font-semibold tracking-tight mb-2">
-              Cross-country moving windows: quick reference
+              Best time to move cross-country: quick reference
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Use this table to compare timing variables at a glance. Combine an off-peak month with
@@ -594,7 +594,7 @@ export default function BestTimeToMovePage() {
             <p className="text-muted-foreground leading-relaxed mb-6">
               Move Trust Hub is a completely independent directory — we do not accept paid
               placements from moving carriers. Compare interstate movers using attributable reviews,
-              reported shipment volume, and FMCSA complaint records. Those records stay separate.
+              reported shipment volume, and FMCSA complaint records. We do not publish a score.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg" className="shadow-sm">

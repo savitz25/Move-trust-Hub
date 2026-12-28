@@ -7,12 +7,12 @@ export const losAlamosNmContent: CityHubContent = {
     title:
       'Moving to Los Alamos, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Los Alamos in Los Alamos County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. High-income mesa community, Los Alamos National Laboratory, exceptional quality of life. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Los Alamos in Los Alamos County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-income mesa community, Los Alamos National Laboratory, exceptional quality of life. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to los alamos nm',
       'los alamos nm movers',
       'cost to move to los alamos new mexico',
-      'moving companies los alamos nm',
+      'best moving companies los alamos nm',
       'relocating to los alamos county nm',
       'los alamos nm interstate moving cost 2026',
       'lanl relocation movers los alamos',
@@ -26,9 +26,9 @@ export const losAlamosNmContent: CityHubContent = {
       '2026 interstate moving costs to Los Alamos NM by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Los Alamos sits atop the Pajarito Plateau as one of New Mexico\'s highest-income and most quality-of-life-focused inbound destinations — a mesa community where Los Alamos National Laboratory employment, broadly recognized public schools, Jemez Mountain recreation, and Bandelier-adjacent outdoor access converge without Santa Fe arts-capital premiums or Albuquerque metro sprawl in 2026. Buyers trading Texas, Arizona, Colorado, or California metros discover Los Alamos as a Northern New Mexico relocation play: established canyon-and-mesa neighborhoods, White Rock spillover inventory, LANL contractor and federal-research career pipelines, and genuine small-town safety with Santa Fe cultural access roughly 35 miles south. Our independent directory lets you compare FMCSA-licensed interstate movers serving Los Alamos (ZIP 87544), White Rock, and surrounding Los Alamos County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Los Alamos sits atop the Pajarito Plateau as one of New Mexico\'s highest-income and most quality-of-life-focused inbound destinations — a mesa community where Los Alamos National Laboratory employment, top-ranked public schools, Jemez Mountain recreation, and Bandelier-adjacent outdoor access converge without Santa Fe arts-capital premiums or Albuquerque metro sprawl in 2026. Buyers trading Texas, Arizona, Colorado, or California metros discover Los Alamos as a Northern New Mexico relocation play: established canyon-and-mesa neighborhoods, White Rock spillover inventory, LANL contractor and federal-research career pipelines, and genuine small-town safety with Santa Fe cultural access roughly 35 miles south. Our independent directory lets you compare FMCSA-licensed interstate movers serving Los Alamos (ZIP 87544), White Rock, and surrounding Los Alamos County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Los Alamos has emerged as Los Alamos County\'s highest-intent Northern New Mexico inbound market — a mesa-community destination where Los Alamos National Laboratory employment, among the state\'s strongest household incomes, broadly recognized school reputation, Jemez Mountain trail access, and Bandelier National Monument proximity converge for households relocating from Texas, Arizona, Colorado, and California in 2026. Whether you are moving from Denver into a Pajarito Plateau home for a LANL research role, accepting a federal-contractor position while targeting White Rock canyon inventory, relocating from Phoenix into a Los Alamos mesa subdivision with genuine outdoor recreation at your doorstep, or downsizing from a California metro into a Northern New Mexico community where quality-of-life metrics consistently outrank statewide averages, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Los Alamos has emerged as Los Alamos County\'s highest-intent Northern New Mexico inbound market — a mesa-community destination where Los Alamos National Laboratory employment, among the state\'s strongest household incomes, top-ranked school reputation, Jemez Mountain trail access, and Bandelier National Monument proximity converge for households relocating from Texas, Arizona, Colorado, and California in 2026. Whether you are moving from Denver into a Pajarito Plateau home for a LANL research role, accepting a federal-contractor position while targeting White Rock canyon inventory, relocating from Phoenix into a Los Alamos mesa subdivision with genuine outdoor recreation at your doorstep, or downsizing from a California metro into a Northern New Mexico community where quality-of-life metrics consistently outrank statewide averages, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Los Alamos moves involve Pajarito Plateau logistics that generic Southwest guides overlook: NM 502 and NM 4 canyon-grade final-mile access, winter snow and ice on mesa roads, LANL security-clearance relocation timelines, limited dedicated Northern New Mexico carrier lanes compared with I-25 Albuquerque corridors, and summer monsoon mud on unpaved White Rock driveways — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Los Alamos (ZIP 87544), downtown Los Alamos, White Rock, canyon-adjacent neighborhoods, and surrounding Los Alamos County parcels — with cross-links to Santa Fe, Taos, Rio Rancho, and Albuquerque for households still comparing New Mexico corridors. Interstate deliveries into mesa homes, canyon lots, and laboratory-corridor addresses frequently require long carries, driveway grade planning, and closing-date alignment around LANL hiring cycles — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/new-mexico.',
   ],
@@ -81,15 +81,15 @@ export const losAlamosNmContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Los Alamos County as Texas and Colorado corporate transfer clusters, summer family relocations before the school year, and LANL hiring-cycle scheduling compress carrier availability. Colorado origins benefit from shorter I-25 corridor distances; California relocations involve longer transit windows. Los Alamos mesa driveway grades, canyon long carries, White Rock unpaved accessorials, and winter snow-season delivery constraints can add $350–$2,200 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 87544 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Los Alamos County as Texas and Colorado corporate transfer clusters, summer family relocations before the school year, and LANL hiring-cycle scheduling compress carrier availability. Colorado origins benefit from shorter I-25 corridor distances; California relocations involve longer transit windows. Los Alamos mesa driveway grades, canyon long carries, White Rock unpaved accessorials, and winter snow-season delivery constraints can add $350–$2,200 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 87544 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas and Colorado corporate transfer clusters, Los Alamos school-year closings, and LANL contractor hiring windows. Spring and fall offer more flexible carrier windows on I-25 and US-84 corridor routes. Book 6–10 weeks ahead for Pajarito Plateau closings during peak windows, and confirm winter delivery contingency language if your move spans November through March when mesa roads may require rescheduling.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, Arizona, Colorado, and California are consistently among the largest origin states for Los Alamos relocations, driven by LANL and federal-research employment pipelines, Colorado Front Range quality-of-life spillover, Texas engineering and energy-sector transfers, and California remote workers trading coastal premiums for mesa-community safety and outdoor recreation access.',
+      title: 'Top Inbound States',
+      body: 'Texas, Arizona, Colorado, and California consistently rank among the largest origin states for Los Alamos relocations, driven by LANL and federal-research employment pipelines, Colorado Front Range quality-of-life spillover, Texas engineering and energy-sector transfers, and California remote workers trading coastal premiums for mesa-community safety and outdoor recreation access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,9 +100,9 @@ export const losAlamosNmContent: CityHubContent = {
     {
       heading: 'Why researchers and professionals are moving to Los Alamos in 2026',
       paragraphs: [
-        'Los Alamos has posted among New Mexico\'s strongest inbound profiles for high-income households — a Pajarito Plateau growth story powered by Los Alamos National Laboratory employment, broadly recognized public schools, exceptional safety metrics, Jemez Mountain and Bandelier recreation access, and housing value that delivers genuine quality-of-life upgrades relative to Denver, Phoenix, Dallas, or California metros. Buyers priced out of Colorado Front Range suburbs, Arizona Sun Belt corridors, Texas inner-ring markets, or coastal California discover they can target mesa homes with canyon views, White Rock neighborhoods along the Rio Grande gorge, or established Los Alamos subdivisions while keeping federal-research, contractor, healthcare, and education careers within a tight community footprint.',
-        'The inbound mix reflects that premium mesa-community value proposition. Colorado spillover households from Denver, Boulder, and Colorado Springs target Los Alamos at meaningful quality-of-life upgrades with shorter commutes to outdoor recreation and lower ongoing housing pressure than many Front Range corridors. Texas buyers from Houston, Dallas, and Austin trade Sun Belt sprawl for LANL-adjacent stability with Jemez trail access and school comparisons. Arizona households from Phoenix and Tucson cross state lines for cooler high-desert summers and national-laboratory employment depth. California remote workers and tech professionals cross country for mesa homes with Bandelier hiking, ski-country proximity, and manageable cost-of-living math. Compared to Santa Fe\'s arts-capital premiums or Albuquerque\'s major-metro sprawl, Los Alamos skews toward research-community stability with the state\'s strongest household-income profile.',
-        'Los Alamos County\'s footprint extends well beyond ZIP 87544. Downtown Los Alamos delivers walkable mesa-prominent neighborhoods with laboratory-corridor employment and community character built around LANL culture. White Rock along the Rio Grande gorge attracts households wanting canyon views and slightly lower elevation with still-strong school access. Pajarito Plateau acreage parcels capture buyers seeking privacy with Jemez Mountain trailheads minutes away. Each address type creates different final-mile logistics — a downtown mesa ranch, a White Rock canyon property with steep driveway grade, and a plateau acreage parcel with unpaved access should never share the same accessorial assumptions on a moving estimate.',
+        'Los Alamos has posted among New Mexico\'s strongest inbound profiles for high-income households — a Pajarito Plateau growth story powered by Los Alamos National Laboratory employment, top-ranked public schools, exceptional safety metrics, Jemez Mountain and Bandelier recreation access, and housing value that delivers genuine quality-of-life upgrades relative to Denver, Phoenix, Dallas, or California metros. Buyers priced out of Colorado Front Range suburbs, Arizona Sun Belt corridors, Texas inner-ring markets, or coastal California discover they can target mesa homes with canyon views, White Rock neighborhoods along the Rio Grande gorge, or established Los Alamos subdivisions while keeping federal-research, contractor, healthcare, and education careers within a tight community footprint.',
+        'The inbound mix reflects that premium mesa-community value proposition. Colorado spillover households from Denver, Boulder, and Colorado Springs target Los Alamos at meaningful quality-of-life upgrades with shorter commutes to outdoor recreation and lower ongoing housing pressure than many Front Range corridors. Texas buyers from Houston, Dallas, and Austin trade Sun Belt sprawl for LANL-adjacent stability with Jemez trail access and top school rankings. Arizona households from Phoenix and Tucson cross state lines for cooler high-desert summers and national-laboratory employment depth. California remote workers and tech professionals cross country for mesa homes with Bandelier hiking, ski-country proximity, and manageable cost-of-living math. Compared to Santa Fe\'s arts-capital premiums or Albuquerque\'s major-metro sprawl, Los Alamos skews toward research-community stability with the state\'s strongest household-income profile.',
+        'Los Alamos County\'s footprint extends well beyond ZIP 87544. Downtown Los Alamos delivers walkable mesa-top neighborhoods with laboratory-corridor employment and community character built around LANL culture. White Rock along the Rio Grande gorge attracts households wanting canyon views and slightly lower elevation with still-strong school access. Pajarito Plateau acreage parcels capture buyers seeking privacy with Jemez Mountain trailheads minutes away. Each address type creates different final-mile logistics — a downtown mesa ranch, a White Rock canyon property with steep driveway grade, and a plateau acreage parcel with unpaved access should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Los Alamos against Santa Fe, Taos, Rio Rancho, or Albuquerque, factor in LANL employment proximity, school-district priorities, Colorado and Texas closing-date pressure, mesa winter-road disclosure, and whether your carrier maintains direct linehaul from your origin state on I-25 and US-84 corridors. Los Alamos\'s mix of mesa homes, canyon lots, and laboratory-corridor inventory means delivery logistics vary dramatically — document your exact address type, driveway grade, and any HOA or security-clearance move-in requirements when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const losAlamosNmContent: CityHubContent = {
       paragraphs: [
         'Los Alamos County is the primary jurisdiction for Los Alamos city (ZIP 87544) and White Rock. Our Los Alamos County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mesa driveway grades, canyon long carries, and cross-state corporate closing coordination from Texas and Colorado origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Los Alamos Northern New Mexico corridor. Pair a reputable interstate linehaul carrier with a Los Alamos County local crew for final-mile shuttle service when your property, canyon driveway, or winter-road window requires it. Households still weighing New Mexico corridors should cross-link to our Santa Fe guide for arts-capital prestige, our Taos guide for artistic mountain-town character, our Rio Rancho guide for Intel corridor affordability, our Albuquerque guide for major-metro employment diversity, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 87544.',
-        'High-income mesa living, LANL employment stability, and Jemez Mountain recreation shape neighborhood preferences across Los Alamos. Research families often target downtown Los Alamos subdivisions for school access and laboratory-corridor commute flexibility. Outdoor enthusiasts gravitate toward White Rock and canyon-adjacent blocks for Rio Grande gorge access. Remote workers frequently choose Pajarito Plateau inventory with Bandelier trailheads and Santa Fe cultural outings a short drive away. Wherever you land in Los Alamos County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'High-income mesa living, LANL employment stability, and Jemez Mountain recreation shape neighborhood preferences across Los Alamos. Research families often target downtown Los Alamos subdivisions for school access and laboratory-corridor commute flexibility. Outdoor enthusiasts gravitate toward White Rock and canyon-adjacent blocks for Rio Grande gorge access. Remote workers frequently choose Pajarito Plateau inventory with Bandelier trailheads and Santa Fe cultural outings a short drive away. Wherever you land in Los Alamos County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const losAlamosNmContent: CityHubContent = {
     },
     {
       title: 'Moving to Rio Rancho guide',
-      description: 'statewide New Mexico inbound market, Intel corridor, and Sandoval County affordability comparison.',
+      description: '#1 New Mexico inbound market, Intel corridor, and Sandoval County affordability comparison.',
       href: '/moving-to/new-mexico/rio-rancho-nm',
     },
     {
@@ -172,7 +172,7 @@ export const losAlamosNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -189,7 +189,7 @@ export const losAlamosNmContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We relocated from Boulder when LANL offered a research role and Los Alamos school comparisons sealed the decision. Comparing four carriers on identical cubic footage saved us money — and the Pajarito Plateau mesa delivery was quoted with driveway grade clearly itemized.',
+        'We relocated from Boulder when LANL offered a research role and Los Alamos school rankings sealed the decision. Comparing four carriers on identical cubic footage saved us money — and the Pajarito Plateau mesa delivery was quoted with driveway grade clearly itemized.',
       name: 'Sarah & David K.',
       detail: 'Colorado spillover move to Los Alamos · March 2026',
     },
@@ -207,9 +207,9 @@ export const losAlamosNmContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, outdoor recreation equipment, and home-office setups. Adjust expectations upward for mesa driveway grades, canyon long carries, and peak-season I-25 corridor scheduling.',
     },
     {
-      question: 'When should I plan a move to Los Alamos?',
+      question: 'What is the best time of year to move to Los Alamos?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer greater carrier availability into Los Alamos County on I-25 and US-84 routes, outside peak winter snow on mesa roads. Summer aligns with Texas and Colorado corporate transfer clusters and LANL hiring cycles (May–September) — book 6–10 weeks ahead during peak windows. Winter moves may require contingency language for snow-delayed final-mile deliveries.',
+        'Spring (March–May) and fall (October–November) typically offer the best carrier availability into Los Alamos County on I-25 and US-84 routes, outside peak winter snow on mesa roads. Summer aligns with Texas and Colorado corporate transfer clusters and LANL hiring cycles (May–September) — book 6–10 weeks ahead during peak windows. Winter moves may require contingency language for snow-delayed final-mile deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
@@ -224,7 +224,7 @@ export const losAlamosNmContent: CityHubContent = {
     {
       question: 'How does Los Alamos compare to Santa Fe for moving costs?',
       answer:
-        'Interstate linehaul to Los Alamos is often comparable to Santa Fe delivery from the same origin — similar Northern New Mexico distances with marginally different inbound pressure by season. Santa Fe historic-district shuttle requirements may add destination accessorials that mesa-prominent Los Alamos deliveries avoid. Request quotes for each destination ZIP if you are comparing Los Alamos against Santa Fe or Taos markets.',
+        'Interstate linehaul to Los Alamos is often comparable to Santa Fe delivery from the same origin — similar Northern New Mexico distances with marginally different inbound pressure by season. Santa Fe historic-district shuttle requirements may add destination accessorials that mesa-top Los Alamos deliveries avoid. Request quotes for each destination ZIP if you are comparing Los Alamos against Santa Fe or Taos markets.',
     },
     {
       question: 'What logistics should Colorado relocations plan for?',

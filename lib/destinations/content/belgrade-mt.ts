@@ -7,12 +7,12 @@ export const belgradeMtContent: CityHubContent = {
     title:
       'Moving to Belgrade, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Belgrade in Gallatin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Suburban growth outlet, Bozeman affordability valve, Gallatin Airport corridor, and Amsterdam neighborhood inventory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Belgrade in Gallatin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Suburban growth outlet, Bozeman affordability valve, Gallatin Airport corridor, and Amsterdam neighborhood inventory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to belgrade mt',
       'belgrade montana movers',
       'cost to move to belgrade montana',
-      'moving companies belgrade mt',
+      'best moving companies belgrade mt',
       'relocating to gallatin county mt',
       'belgrade mt interstate moving cost 2026',
       'bozeman airport corridor relocation',
@@ -81,15 +81,15 @@ export const belgradeMtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Gallatin County as Bozeman spillover builder closing clusters, MSU semester peaks, and western family relocations compress I-90 schedules. Washington and Idaho origins benefit from moderate Pacific Northwest corridor distances. Gallatin Airport corridor shuttle truck staging, Amsterdam HOA move-day coordination, and new-build subdivision long carries can add $350–$2,600 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 59714 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Gallatin County as Bozeman spillover builder closing clusters, MSU semester peaks, and western family relocations compress I-90 schedules. Washington and Idaho origins benefit from moderate Pacific Northwest corridor distances. Gallatin Airport corridor shuttle truck staging, Amsterdam HOA move-day coordination, and new-build subdivision long carries can add $350–$2,600 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 59714 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Gallatin Valley builder closing clusters, MSU academic calendar spillover from Bozeman, and western family relocations. August semester peaks compress carrier availability on I-90 and airport-corridor roads. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Amsterdam closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Belgrade relocations, driven by Bozeman affordability spillover, Gallatin Airport corridor growth, Bridger Bowl outdoor access, and households trading Seattle, Denver, and coastal premiums for Gallatin County suburban inventory.',
+      title: 'Top Inbound States',
+      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Belgrade relocations, driven by Bozeman affordability spillover, Gallatin Airport corridor growth, Bridger Bowl outdoor access, and households trading Seattle, Denver, and coastal premiums for Gallatin County suburban inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const belgradeMtContent: CityHubContent = {
       paragraphs: [
         'Gallatin County is the primary jurisdiction for Belgrade (ZIP 59714), the Gallatin Airport corridor, Amsterdam, and surrounding suburban communities along the Bozeman affordability valve. Our Gallatin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Amsterdam HOA-coordinated deliveries, airport-corridor new-build accessorial protocols, and Belgrade suburban shuttle requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest and Mountain West lanes from Washington, Idaho, California, and Texas into the Belgrade Gallatin Valley corridor. Pair a reputable interstate linehaul carrier with a Gallatin County local crew for final-mile shuttle service when your Amsterdam cul-de-sac, airport-corridor new-build, or valley ranch driveway requires it. Households still weighing Montana destinations should cross-link to our Bozeman guide for downtown-and-Bridger Bowl comparison, our Livingston guide for Yellowstone River gateway character, our Helena guide for state-capital stability, our Missoula guide for Clark Fork cultural capital, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59714.',
-        'Bozeman employment spillover, Gallatin Airport corridor growth, and western affordable-housing demand shape neighborhood preferences across Belgrade. Tech and professional households often target Amsterdam and airport-corridor inventory for Bozeman commute value without core-city premiums. Families prioritizing suburban new-build inventory gravitate toward Gallatin Airport corridor subdivisions while preserving Gallatin County school catchments. Washington, Idaho, California, Texas, Colorado, New York, and Florida remote workers frequently choose Belgrade ranches for lower carrying costs than Bozeman core neighborhoods. Wherever you land in Belgrade, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Bozeman employment spillover, Gallatin Airport corridor growth, and western affordable-housing demand shape neighborhood preferences across Belgrade. Tech and professional households often target Amsterdam and airport-corridor inventory for Bozeman commute value without core-city premiums. Families prioritizing suburban new-build inventory gravitate toward Gallatin Airport corridor subdivisions while preserving Gallatin County school catchments. Washington, Idaho, California, Texas, Colorado, New York, and Florida remote workers frequently choose Belgrade ranches for lower carrying costs than Bozeman core neighborhoods. Wherever you land in Belgrade, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const belgradeMtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const belgradeMtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, skis, bikes, and outdoor recreation gear. Adjust expectations upward for Amsterdam HOA shuttle truck staging, airport-corridor new-build long carries, and valley ranch driveway restrictions.',
     },
     {
-      question: 'When should I plan a move to Belgrade?',
+      question: 'What is the best time of year to move to Belgrade?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Gallatin County on I-90 routes. Summer aligns with builder closing clusters and MSU semester move-in spillover from Bozeman (May–September) — book 6–10 weeks ahead during peak windows. I-90 winter pass closures from Washington and Idaho origins require flexible delivery windows October through April.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Gallatin County on I-90 routes. Summer aligns with builder closing clusters and MSU semester move-in spillover from Bozeman (May–September) — book 6–10 weeks ahead during peak windows. I-90 winter pass closures from Washington and Idaho origins require flexible delivery windows October through April.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

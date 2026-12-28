@@ -7,12 +7,12 @@ export const sanduskyOhContent: CityHubContent = {
     title:
       'Moving to Sandusky, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sandusky in Erie County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Maritime tourist city, Cedar Point, revitalized downtown, Sandusky Bay waterfront. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sandusky in Erie County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Maritime tourist city, Cedar Point, revitalized downtown, Sandusky Bay waterfront. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sandusky oh',
       'sandusky oh movers',
       'cost to move to sandusky ohio',
-      'moving companies sandusky oh',
+      'best moving companies sandusky oh',
       'relocating to erie county oh',
       'sandusky oh interstate moving cost 2026',
       'cedar point sandusky relocation',
@@ -82,15 +82,15 @@ export const sanduskyOhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 12–20% to interstate linehaul rates into Erie County as Cedar Point summer tourism traffic, Sandusky Bay festival weekends, and family relocations before the school year compress US-6 and Route 2 schedules. Michigan and Pennsylvania origins benefit from shorter Great Lakes corridor distances; California and Florida relocations involve longer transit windows. Sandusky waterfront condo shuttle staging, marina-district routing, and lake-effect winter weather can add $400–$2,700 at destination. Ranges reflect Illinois, Michigan, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 44870 deliveries.',
+    'Peak season (May–September) typically adds 12–20% to interstate linehaul rates into Erie County as Cedar Point summer tourism traffic, Sandusky Bay festival weekends, and family relocations before the school year compress US-6 and Route 2 schedules. Michigan and Pennsylvania origins benefit from shorter Great Lakes corridor distances; California and Florida relocations involve longer transit windows. Sandusky waterfront condo shuttle staging, marina-district routing, and lake-effect winter weather can add $400–$2,700 at destination. Ranges reflect Illinois, Michigan, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 44870 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Cedar Point tourism traffic, Sandusky Bay festival weekends, and family moves before the school year. Spring and fall offer more flexible carrier windows on Lake Erie corridor routes. Book 8–12 weeks ahead for downtown and Perkins Township closings during summer peak when tourism compresses local schedules.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Michigan, Pennsylvania, Florida, and California are consistently among the largest origin states for Sandusky relocations, driven by maritime tourism lifestyle, Cedar Point regional draw, revitalized downtown character, Ohio Silicon Heartland affordability, and households trading coastal vacation-town premiums for Erie County bay living.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Michigan, Pennsylvania, Florida, and California consistently rank among the largest origin states for Sandusky relocations, driven by maritime tourism lifestyle, Cedar Point regional draw, revitalized downtown character, Ohio Silicon Heartland affordability, and households trading coastal vacation-town premiums for Erie County bay living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -121,7 +121,7 @@ export const sanduskyOhContent: CityHubContent = {
       paragraphs: [
         'Erie County is the primary jurisdiction for Sandusky city (ZIP 44870), Huron, Milan, Castalia, and the greater Lake Erie tourism corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Sandusky waterfront shuttle deliveries, Perkins Township suburban accessorial protocols, and Cedar Point corridor seasonal scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Sandusky US-6 corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your waterfront property, marina-district building, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Lorain guide for Lorain County lake-port comparison, our Hamilton guide for Butler County creative-river living, our Springfield guide for Clark County affordability, our Lima guide for Allen County budget positioning, our Pennsylvania Erie guide for cross-state Great Lakes comparison, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 44870.',
-        'Cedar Point regional draw, Sandusky Bay maritime recreation, and Ohio Silicon Heartland tourism employment shape neighborhood preferences across Erie County. Hospitality and tourism professionals often target downtown and Perkins Township inventory for bay and park proximity. Families gravitate toward Perkins Township subdivisions with school access and Cedar Point corridor convenience. Bayfront buyers prioritize Huron and downtown waterfront corridors. Wherever you land in Sandusky, equal cubic-footage quotes and written seasonal accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Cedar Point regional draw, Sandusky Bay maritime recreation, and Ohio Silicon Heartland tourism employment shape neighborhood preferences across Erie County. Hospitality and tourism professionals often target downtown and Perkins Township inventory for bay and park proximity. Families gravitate toward Perkins Township subdivisions with school access and Cedar Point corridor convenience. Bayfront buyers prioritize Huron and downtown waterfront corridors. Wherever you land in Sandusky, equal cubic-footage quotes and written seasonal accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -188,7 +188,7 @@ export const sanduskyOhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -223,9 +223,9 @@ export const sanduskyOhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for waterfront condo shuttle staging, marina-district routing, and Cedar Point corridor seasonal traffic.',
     },
     {
-      question: 'When should I plan a move to Sandusky?',
+      question: 'What is the best time of year to move to Sandusky?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Erie County on Lake Erie routes, avoiding peak Cedar Point summer tourism and lake-effect snow windows. Summer aligns with tourism traffic and family relocations (May–September) — book 8–12 weeks ahead during peak windows. Winter lake-effect weather can affect Route 2 scheduling November–March — confirm contingency clauses with your carrier.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Erie County on Lake Erie routes, avoiding peak Cedar Point summer tourism and lake-effect snow windows. Summer aligns with tourism traffic and family relocations (May–September) — book 8–12 weeks ahead during peak windows. Winter lake-effect weather can affect Route 2 scheduling November–March — confirm contingency clauses with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

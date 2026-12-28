@@ -7,12 +7,12 @@ export const jacksonMsContent: CityHubContent = {
     title:
       'Moving to Jackson, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jackson in Hinds County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Mississippi state capital, historic cultural heart, government and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jackson in Hinds County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Mississippi state capital, historic cultural heart, government and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jackson ms',
       'jackson ms movers',
       'cost to move to jackson mississippi',
-      'moving companies jackson ms',
+      'best moving companies jackson ms',
       'relocating to hinds county ms',
       'jackson ms interstate moving cost 2026',
       'mississippi state capital relocation',
@@ -82,15 +82,15 @@ export const jacksonMsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hinds County as Louisiana and Alabama corporate transfer clusters, state-government relocation windows, and summer family moves compress carrier availability on I-55 corridors. Louisiana and Alabama origins benefit from moderate Southeast distances; Texas and Florida relocations involve longer transit windows. Jackson historic-district shuttle staging, downtown loft long carries, and capital-city accessorials can add $300–$2,400 at destination. Ranges reflect Louisiana, Alabama, Tennessee, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 39201 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hinds County as Louisiana and Alabama corporate transfer clusters, state-government relocation windows, and summer family moves compress carrier availability on I-55 corridors. Louisiana and Alabama origins benefit from moderate Southeast distances; Texas and Florida relocations involve longer transit windows. Jackson historic-district shuttle staging, downtown loft long carries, and capital-city accessorials can add $300–$2,400 at destination. Ranges reflect Louisiana, Alabama, Tennessee, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 39201 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Louisiana and Alabama corporate transfer clusters, state-legislative session adjournment relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-55 corridor routes. Book 6–10 weeks ahead for Belhaven and Fondren historic-district closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Louisiana, Alabama, Tennessee, Texas, and Florida are consistently among the largest origin states for Jackson relocations, driven by state-government and UMMC healthcare employment, historic cultural amenities, capital-city affordability, and households trading coastal or Birmingham premiums for Mississippi stability.',
+      title: 'Top Inbound States',
+      body: 'Louisiana, Alabama, Tennessee, Texas, and Florida consistently rank among the largest origin states for Jackson relocations, driven by state-government and UMMC healthcare employment, historic cultural amenities, capital-city affordability, and households trading coastal or Birmingham premiums for Mississippi stability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -121,7 +121,7 @@ export const jacksonMsContent: CityHubContent = {
       paragraphs: [
         'Hinds County is the primary jurisdiction for Jackson city (ZIP 39201), Clinton, Byram, and surrounding capital-region communities. Our Hinds County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle deliveries, downtown loft accessorial protocols, and cross-state government closing coordination from Louisiana and Alabama origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Louisiana, Alabama, Tennessee, Texas, and Florida into the Jackson capital corridor. Pair a reputable interstate linehaul carrier with a Hinds County local crew for final-mile shuttle service when your historic property, narrow street, or downtown loft requires it. Households still weighing Mississippi corridors should cross-link to our Madison guide for A+ school suburb comparison, our Ridgeland guide for upscale reservoir living, our Flowood guide for healthcare-commercial suburb context, our Brandon guide for lakeside family community value, our Oxford guide for Ole Miss college-town sophistication, and our Mississippi statewide hub at /moving-to/mississippi for side-by-side comparison before you commit to ZIP 39201.',
-        'State-capital employment, UMMC healthcare corridors, and historic neighborhood character shape preferences across Jackson. Government professionals often target Downtown and Belhaven for State Capitol proximity and walkable amenities. Medical staff gravitate toward UMMC-adjacent inventory for employment flexibility. Creative professionals frequently choose Fondren for restaurant, gallery, and cultural-institution density. Families comparing suburban spillover cross-link to Madison, Ridgeland, Flowood, and Brandon guides for Jackson Metro alternatives. Wherever you land in Jackson, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'State-capital employment, UMMC healthcare corridors, and historic neighborhood character shape preferences across Jackson. Government professionals often target Downtown and Belhaven for State Capitol proximity and walkable amenities. Medical staff gravitate toward UMMC-adjacent inventory for employment flexibility. Creative professionals frequently choose Fondren for restaurant, gallery, and cultural-institution density. Families comparing suburban spillover cross-link to Madison, Ridgeland, Flowood, and Brandon guides for Jackson Metro alternatives. Wherever you land in Jackson, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -183,7 +183,7 @@ export const jacksonMsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const jacksonMsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, historic-home furnishings, and home-office setups. Adjust expectations upward for historic-district shuttle staging, downtown loft long carries, and peak-season state-government relocation windows.',
     },
     {
-      question: 'When should I plan a move to Jackson?',
+      question: 'What is the best time of year to move to Jackson?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hinds County on I-55 routes. Summer aligns with Louisiana and Alabama corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Legislative session adjournment periods can add scheduling pressure for state-government relocations.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hinds County on I-55 routes. Summer aligns with Louisiana and Alabama corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Legislative session adjournment periods can add scheduling pressure for state-government relocations.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

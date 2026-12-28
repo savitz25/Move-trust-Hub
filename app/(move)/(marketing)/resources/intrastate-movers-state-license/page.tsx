@@ -3,8 +3,8 @@ import { ArticleSchema } from "@/components/resources/article-schema";
 import { GuideFooter } from "@/components/resources/guide-footer";
 import { buildResourceMetadata } from "@/lib/seo/resource-metadata";
 import {
-  STATE_LICENSE_DATA_AS_OF,
   STATE_LICENSE_ROWS,
+  UNCONFIRMED_AGENCY_LABEL,
 } from "./state-license-data";
 
 const PATH = "/resources/intrastate-movers-state-license";
@@ -35,12 +35,15 @@ export default function IntrastateMoverStateLicenseGuide() {
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
             Start with the state agency for a move that begins and ends in one
-            state. The table uses only regulatory information already recorded
-            in Move Trust Hub&apos;s state intelligence, and it says when that
-            evidence has not established a statewide requirement.
+            state. The table uses regulatory information already recorded in
+            Move Trust Hub&apos;s state modules and the August 21, 2026 matrix.
+            When that source does not support a yes-or-no claim, the row says
+            so.
           </p>
           <p className="mt-3 text-sm text-muted-foreground">
-            State intelligence reviewed as of {STATE_LICENSE_DATA_AS_OF}.
+            Each row uses the date recorded on its checked-in source. Newer
+            state modules and state pages are used ahead of the August 21, 2026
+            matrix.
           </p>
         </header>
 
@@ -71,15 +74,15 @@ export default function IntrastateMoverStateLicenseGuide() {
               State-by-state sources
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              “Not established” means the current site evidence does not support
-              a yes-or-no claim. Confirm requirements with the agency before
-              booking. A source link is a research aid, not an endorsement. You
+              “Not yet confirmed by MoveTrustHub” means the checked-in source
+              does not support a yes-or-no claim. An unconfirmed agency is not
+              named. A source link is a research aid, not an endorsement. You
               decide.
             </p>
           </div>
 
           <div className="mt-5 overflow-x-auto rounded-xl border">
-            <table className="w-full min-w-[940px] border-collapse text-left text-sm">
+            <table className="w-full min-w-[1100px] border-collapse text-left text-sm">
               <thead className="bg-muted/60">
                 <tr>
                   <th scope="col" className="px-4 py-3 font-semibold">
@@ -96,6 +99,9 @@ export default function IntrastateMoverStateLicenseGuide() {
                   </th>
                   <th scope="col" className="px-4 py-3 font-semibold">
                     Move Trust Hub lookup
+                  </th>
+                  <th scope="col" className="px-4 py-3 font-semibold">
+                    Recorded date
                   </th>
                 </tr>
               </thead>
@@ -115,7 +121,7 @@ export default function IntrastateMoverStateLicenseGuide() {
                       {state.requirement}
                     </td>
                     <td className="px-4 py-3 text-muted-foreground">
-                      {state.agency}
+                      {state.agency ?? UNCONFIRMED_AGENCY_LABEL}
                     </td>
                     <td className="px-4 py-3">
                       {state.officialLookup ? (
@@ -144,6 +150,9 @@ export default function IntrastateMoverStateLicenseGuide() {
                       ) : (
                         <span className="text-muted-foreground">—</span>
                       )}
+                    </td>
+                    <td className="px-4 py-3 text-muted-foreground">
+                      {state.recordedDate}
                     </td>
                   </tr>
                 ))}

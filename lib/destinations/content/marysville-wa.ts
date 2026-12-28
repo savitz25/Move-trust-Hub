@@ -7,12 +7,12 @@ export const marysvilleWaContent: CityHubContent = {
     title:
       'Moving to Marysville, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Marysville in Snohomish County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. North-Sound expansion outlet, Smokey Point, Getchell, Lakewood. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Marysville in Snohomish County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. North-Sound expansion outlet, Smokey Point, Getchell, Lakewood. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to marysville wa',
       'marysville washington movers',
       'cost to move to marysville washington',
-      'moving companies marysville wa',
+      'best moving companies marysville wa',
       'relocating to snohomish county marysville',
       'marysville wa interstate moving cost 2026',
       'smokey point marysville relocation',
@@ -81,15 +81,15 @@ export const marysvilleWaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Snohomish County as school-year closing clusters, Smokey Point builder move-in windows, and California-Oregon spillover family relocations compress I-5 and North Sound corridor schedules. Marysville commands Puget Sound growth-suburb premium tier pricing — linehaul and destination accessorials often exceed Spokane Valley and Pasco from the same origin while remaining below Bellevue and downtown Seattle tower COI extremes. Smokey Point cul-de-sac shuttle truck staging, Getchell new-build long carries, and master-planned HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 98270 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Snohomish County as school-year closing clusters, Smokey Point builder move-in windows, and California-Oregon spillover family relocations compress I-5 and North Sound corridor schedules. Marysville commands Puget Sound growth-suburb premium tier pricing — linehaul and destination accessorials often exceed Spokane Valley and Pasco from the same origin while remaining below Bellevue and downtown Seattle tower COI extremes. Smokey Point cul-de-sac shuttle truck staging, Getchell new-build long carries, and master-planned HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 98270 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Snohomish County school-district closing clusters, Smokey Point builder move-in windows, and California-Oregon spillover family relocations along I-5. August school-year peaks compress carrier availability on 88th Street and Getchell corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Lakewood closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Oregon, Idaho, Texas, New York, and Florida are consistently among the largest origin states for Marysville relocations, driven by North Sound affordability spillover, Everett aerospace employment proximity, Smokey Point builder inventory, and households trading Bay Area, Portland, and coastal premiums for Snohomish County\'s expansion-outlet value.',
+      title: 'Top Inbound States',
+      body: 'California, Oregon, Idaho, Texas, New York, and Florida consistently rank among the largest origin states for Marysville relocations, driven by North Sound affordability spillover, Everett aerospace employment proximity, Smokey Point builder inventory, and households trading Bay Area, Portland, and coastal premiums for Snohomish County\'s expansion-outlet value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const marysvilleWaContent: CityHubContent = {
       paragraphs: [
         'Marysville has earned statewide recognition as Snohomish County\'s North-Sound expansion outlet — a Puget Sound growth corridor powered by Smokey Point retail-and-builder density, Getchell master-planned subdivision pipelines, Lakewood family inventory, and housing stock that trades King County premiums for genuine space-and-value character at price points that still undercut many coastal and Sun Belt metros. Buyers priced out of Shoreline transit premiums, Lynnwood spillover inventory, or California suburban carrying costs discover they can target Getchell new-build colonials, Lakewood cul-de-sac ranches, Smokey Point townhomes, or downtown Marysville established inventory while preserving Boeing, healthcare, and Seattle employment access within a deliberate I-5 commute.',
         'The inbound mix reflects that expansion-and-value proposition. California spillover households from the Bay Area, Los Angeles, and Inland Empire corridors target Marysville for I-5-connected North Sound living with Puget Sound proximity and no state income tax on wages at meaningful value versus many California alternatives. Oregon buyers from Portland and Salem cross state lines for Snohomish County inventory and Smokey Point corridor neighborhood energy. Idaho transferees join Everett aerospace and Seattle tech spillover corridors with established relocation patterns from Boise metros. Texas and Florida households increasingly choose Marysville when employer flexibility allows Pacific Northwest stability without sacrificing Getchell builder-subdivision lifestyle. New York downsizers gravitate toward Lakewood and downtown Marysville when adult children anchor in the Puget Sound economic ecosystem.',
-        'Snohomish County\'s Marysville footprint extends well beyond ZIP 98270. Smokey Point delivers the corridor\'s most visible inbound builder pipeline — big-box retail density, new townhome and single-family inventory, and HOA-governed move-day culture for households prioritizing fresh construction without Eastside price tags. Getchell serves households wanting master-planned cul-de-sac density, well-regarded school-zone proximity, and deliberate Arlington and Marysville employment reach. Lakewood captures established family inventory, tree-canopy recreation access, and hillside parcels that frequently require shuttle logistics on grades that cannot accommodate 53-foot trailers. Downtown Marysville anchors mid-century ranch stock, civic corridor walkability, and Tulalip spillover access for households comparing North Sound village pace against Everett urban density. Each address type creates different final-mile requirements — a Smokey Point HOA-gated delivery, a Getchell cul-de-sac shuttle staging, and a Lakewood hillside unload should never share the same accessorial assumptions.',
+        'Snohomish County\'s Marysville footprint extends well beyond ZIP 98270. Smokey Point delivers the corridor\'s most visible inbound builder pipeline — big-box retail density, new townhome and single-family inventory, and HOA-governed move-day culture for households prioritizing fresh construction without Eastside price tags. Getchell serves households wanting master-planned cul-de-sac density, top-rated school-zone proximity, and deliberate Arlington and Marysville employment reach. Lakewood captures established family inventory, tree-canopy recreation access, and hillside parcels that frequently require shuttle logistics on grades that cannot accommodate 53-foot trailers. Downtown Marysville anchors mid-century ranch stock, civic corridor walkability, and Tulalip spillover access for households comparing North Sound village pace against Everett urban density. Each address type creates different final-mile requirements — a Smokey Point HOA-gated delivery, a Getchell cul-de-sac shuttle staging, and a Lakewood hillside unload should never share the same accessorial assumptions.',
         'If you are comparing Marysville against Everett, Lynnwood, Shoreline, Arlington, or Lake Stevens, factor in I-5 commute alignment, Smokey Point builder closing clusters, Getchell HOA requirements, and whether your carrier maintains direct linehaul from your origin state on Pacific Northwest routes. Marysville\'s mix of new-build colonials, Smokey Point townhomes, Lakewood cul-de-sac inventory, and downtown Marysville ranches means delivery logistics vary dramatically between a builder-subdivision gate coordination, a fresh-grading shuttle staging, and a tree-canopy long carry — document your exact address type when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const marysvilleWaContent: CityHubContent = {
       paragraphs: [
         'Snohomish County is the primary jurisdiction for Marysville (ZIP 98270), Everett spillover, Arlington, Lake Stevens, and surrounding North Sound suburban communities. Our Snohomish County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Smokey Point builder-subdivision shuttle deliveries, Getchell cul-de-sac protocols, and Lakewood hillside accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest lanes from California, Oregon, Idaho, and Texas into the Marysville North Sound corridor. Pair a reputable interstate linehaul carrier with a Snohomish County local crew for final-mile shuttle service when your Smokey Point HOA-gated home, Getchell cul-de-sac property, or Lakewood hillside ranch requires it. Households still weighing Washington destinations should cross-link to our Everett guide for aerospace and port-economy comparison, our Lynnwood guide for King County spillover value, our Shoreline guide for Sound Transit gateway culture, our Arlington guide for rural North Sound inventory, our Sammamish guide for Eastside family-king alternatives, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98270.',
-        'Everett aerospace employment density, Smokey Point builder-corridor demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Marysville. Corporate professionals often target Getchell and Smokey Point for deliberate I-5 employment reach and newer construction inventory. Families prioritizing Lakewood walkability gravitate toward tree-canopy corridors while preserving Snohomish County school catchments. California, Texas, New York, and Florida remote workers frequently choose Smokey Point and Getchell subdivisions for master-planned inventory at lower carrying costs than coastal metros — though still at Puget Sound growth-suburb premiums versus eastern Washington alternatives. Wherever you land in Marysville, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Everett aerospace employment density, Smokey Point builder-corridor demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Marysville. Corporate professionals often target Getchell and Smokey Point for deliberate I-5 employment reach and newer construction inventory. Families prioritizing Lakewood walkability gravitate toward tree-canopy corridors while preserving Snohomish County school catchments. California, Texas, New York, and Florida remote workers frequently choose Smokey Point and Getchell subdivisions for master-planned inventory at lower carrying costs than coastal metros — though still at Puget Sound growth-suburb premiums versus eastern Washington alternatives. Wherever you land in Marysville, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const marysvilleWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const marysvilleWaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, boats, and outdoor recreation gear. Adjust expectations upward for Smokey Point cul-de-sac shuttle truck staging, Getchell HOA gate coordination, and Lakewood hillside long carries.',
     },
     {
-      question: 'When should I plan a move to Marysville?',
+      question: 'What is the best time of year to move to Marysville?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Snohomish County on I-5 routes. Summer aligns with school-year closing clusters and Smokey Point builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Snohomish County on I-5 routes. Summer aligns with school-year closing clusters and Smokey Point builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

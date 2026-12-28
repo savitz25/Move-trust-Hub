@@ -7,12 +7,12 @@ export const redmondWaContent: CityHubContent = {
     title:
       'Moving to Redmond, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Redmond in King County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Innovation hub, Microsoft campus, Overlake, Bear Creek, Education Hill. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Redmond in King County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Innovation hub, Microsoft campus, Overlake, Bear Creek, Education Hill. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to redmond wa',
       'redmond washington movers',
       'cost to move to redmond washington',
-      'moving companies redmond wa',
+      'best moving companies redmond wa',
       'relocating to king county redmond',
       'redmond wa interstate moving cost 2026',
       'microsoft campus relocation movers',
@@ -26,7 +26,7 @@ export const redmondWaContent: CityHubContent = {
       '2026 interstate moving costs to Redmond WA by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Redmond anchors King County\'s Silicon Forest as Washington\'s innovation hub — a Microsoft campus-powered relocation magnet where Overlake corporate inventory, Bear Creek trail culture, Education Hill family subdivisions, and nationally recognized Lake Washington School District outcomes draw households from California, Oregon, Idaho, Texas, New York, and Florida in 2026. Buyers trading Bay Area tech premiums, Portland suburban carrying costs, or coastal metro price tags discover Redmond as a deliberate Puget Sound Eastside play: Fortune 500 campus employment within minutes, no state income tax on wages, and housing inventory that commands metro-elite premiums because the fundamentals justify them. Our independent directory lets you compare FMCSA-licensed interstate movers serving Redmond (ZIP 98052), Overlake, Bear Creek, Education Hill, and surrounding King County Eastside neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Redmond anchors King County\'s Silicon Forest as Washington\'s innovation hub — a Microsoft campus-powered relocation magnet where Overlake corporate inventory, Bear Creek trail culture, Education Hill family subdivisions, and nationally ranked Lake Washington School District outcomes draw households from California, Oregon, Idaho, Texas, New York, and Florida in 2026. Buyers trading Bay Area tech premiums, Portland suburban carrying costs, or coastal metro price tags discover Redmond as a deliberate Puget Sound Eastside play: Fortune 500 campus employment within minutes, no state income tax on wages, and housing inventory that commands metro-elite premiums because the fundamentals justify them. Our independent directory lets you compare FMCSA-licensed interstate movers serving Redmond (ZIP 98052), Overlake, Bear Creek, Education Hill, and surrounding King County Eastside neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Redmond has posted among Washington\'s highest-intent King County inbound profiles — an innovation-hub growth story where Microsoft and regional tech corridor hiring, Overlake campus proximity, and consistent relocation from California, Oregon, Idaho, Texas, New York, and Florida metros converge for households seeking Puget Sound Eastside stability without sacrificing elite school outcomes in 2026. Whether you are accepting a Microsoft campus transfer into an Overlake townhome, relocating a California family from the Peninsula into Bear Creek inventory, moving from Oregon into an Education Hill cul-de-sac colonial, downsizing from a New York metro into a Redmond Town Center condo, or joining a Texas technology household targeting Lake Washington School District boundaries, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Redmond moves involve King County Eastside logistics that generic Washington guides overlook: Overlake corporate-campus closing clusters, Bear Creek trail-adjacent HOA move-day reservations, Education Hill cul-de-sac shuttle staging, SR-520 toll corridor congestion, school-year closing peaks in May and August, and California origin scheduling windows on I-5 — all legitimate cost drivers that should appear in writing before you book.',
@@ -81,15 +81,15 @@ export const redmondWaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into King County as Microsoft campus hiring cycles, Education Hill school-year closing clusters, and California-Oregon spillover family relocations compress SR-520 and I-405 corridor schedules. Redmond commands Puget Sound metro-elite tier pricing — linehaul and destination accessorials often exceed Tacoma and Spokane Valley from the same origin. Overlake cul-de-sac shuttle truck staging, Bear Creek HOA move-day reservations, and Education Hill narrow-block long carries can add $400–$3,200 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 98052 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into King County as Microsoft campus hiring cycles, Education Hill school-year closing clusters, and California-Oregon spillover family relocations compress SR-520 and I-405 corridor schedules. Redmond commands Puget Sound metro-elite tier pricing — linehaul and destination accessorials often exceed Tacoma and Spokane Valley from the same origin. Overlake cul-de-sac shuttle truck staging, Bear Creek HOA move-day reservations, and Education Hill narrow-block long carries can add $400–$3,200 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 98052 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with King County school-district closing clusters, Microsoft campus relocation windows, and California spillover family moves. August school-year peaks compress carrier availability on SR-520 and Redmond Way corridors. Spring and fall offer more flexible scheduling — book 8–12 weeks ahead for Overlake closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Oregon, Idaho, Texas, New York, and Florida are consistently among the largest origin states for Redmond relocations, driven by Microsoft campus hiring, Lake Washington School District outcomes, Bear Creek trail culture, and households trading Bay Area, Portland, and coastal premiums for King County\'s innovation-hub inventory.',
+      title: 'Top Inbound States',
+      body: 'California, Oregon, Idaho, Texas, New York, and Florida consistently rank among the largest origin states for Redmond relocations, driven by Microsoft campus hiring, Lake Washington School District outcomes, Bear Creek trail culture, and households trading Bay Area, Portland, and coastal premiums for King County\'s innovation-hub inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const redmondWaContent: CityHubContent = {
       paragraphs: [
         'King County is the primary jurisdiction for Redmond (ZIP 98052), Bellevue, Kirkland, and surrounding Puget Sound Eastside communities. Our King County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Education Hill cul-de-sac shuttle deliveries, Overlake campus-adjacent protocols, and Bear Creek HOA-gated accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest lanes from California, Oregon, Idaho, and Texas into the Redmond Eastside corridor. Pair a reputable interstate linehaul carrier with a King County local crew for final-mile shuttle service when your Education Hill cul-de-sac, Overlake townhome, or Bear Creek HOA-gated home requires it. Households still weighing Washington destinations should cross-link to our Bellevue guide for tech-and-luxury Eastside comparison, our Seattle guide for urban Puget Sound flagship inventory, our Tacoma guide for gritty-chic maritime affordability, our Vancouver guide for Columbia River tax-straddling sanctuary living, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98052.',
-        'Microsoft campus employment density, Lake Washington School District demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Redmond. Corporate professionals often target Overlake and Education Hill for school-outcome prestige and deliberate campus commute alignment. Families prioritizing Bear Creek trail culture gravitate toward recreation-adjacent corridors while preserving King County catchments. California, Texas, New York, and Florida remote workers frequently choose campus-adjacent ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Puget Sound metro-elite premiums versus Tacoma or Spokane Valley alternatives. Wherever you land in Redmond, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Microsoft campus employment density, Lake Washington School District demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Redmond. Corporate professionals often target Overlake and Education Hill for school-outcome prestige and deliberate campus commute alignment. Families prioritizing Bear Creek trail culture gravitate toward recreation-adjacent corridors while preserving King County catchments. California, Texas, New York, and Florida remote workers frequently choose campus-adjacent ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Puget Sound metro-elite premiums versus Tacoma or Spokane Valley alternatives. Wherever you land in Redmond, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const redmondWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const redmondWaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Education Hill cul-de-sac shuttle truck staging, Overlake campus-adjacent long carries, and Bear Creek HOA move-day reservations.',
     },
     {
-      question: 'When should I plan a move to Redmond?',
+      question: 'What is the best time of year to move to Redmond?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into King County on I-5 and SR-520 routes. Summer aligns with school-year closing clusters and Microsoft campus relocation windows (May–September) — book 8–12 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into King County on I-5 and SR-520 routes. Summer aligns with school-year closing clusters and Microsoft campus relocation windows (May–September) — book 8–12 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

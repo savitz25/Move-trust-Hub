@@ -7,12 +7,12 @@ export const jerseyCityNjContent: CityHubContent = {
     title:
       'Moving to Jersey City, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jersey City in Hudson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. PATH and ferry access, Manhattan skyline views, diverse dining corridors. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jersey City in Hudson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. PATH and ferry access, Manhattan skyline views, diverse dining corridors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jersey city nj',
       'jersey city nj movers',
       'cost to move to jersey city new jersey',
-      'moving companies jersey city nj',
+      'best moving companies jersey city nj',
       'relocating to hudson county nj',
       'jersey city interstate moving cost 2026',
       'newport jersey city relocation',
@@ -81,15 +81,15 @@ export const jerseyCityNjContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hudson County as NYC-metro lease turnover, corporate relocations, and summer family moves compress PATH-corridor schedules. New York and Pennsylvania origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Jersey City high-rise COI filings, freight elevator fees, and Newport waterfront shuttle staging can add $400–$2,000 at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 07302 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hudson County as NYC-metro lease turnover, corporate relocations, and summer family moves compress PATH-corridor schedules. New York and Pennsylvania origins benefit from shorter corridor distances; California and Florida relocations involve longer transit windows. Jersey City high-rise COI filings, freight elevator fees, and Newport waterfront shuttle staging can add $400–$2,000 at destination. Ranges reflect New York, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 07302 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with NYC-metro corporate transfers, PATH-commuter lease turnover at month-end, and family relocations before the school year. Spring and fall offer more flexible carrier windows on Hudson River corridor routes. Book 6–10 weeks ahead for Newport high-rise closings and Journal Square co-op move-in dates.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, Pennsylvania, Florida, and California are consistently among the largest origin states for Jersey City relocations, driven by Manhattan-proximity value, PATH and ferry commuter access, diverse dining and cultural corridors, finance and tech employment spillover, and remote workers trading urban congestion for Gold Coast waterfront living.',
+      title: 'Top Inbound States',
+      body: 'New York, Pennsylvania, Florida, and California consistently rank among the largest origin states for Jersey City relocations, driven by Manhattan-proximity value, PATH and ferry commuter access, diverse dining and cultural corridors, finance and tech employment spillover, and remote workers trading urban congestion for Gold Coast waterfront living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const jerseyCityNjContent: CityHubContent = {
       paragraphs: [
         'Hudson County is the primary jurisdiction for Jersey City (ZIP 07302), Hoboken, Union City, Bayonne, and the greater Gold Coast PATH corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, waterfront shuttle staging, and narrow-street final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Hudson River NYC-metro corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your high-rise building, historic brownstone, or tight downtown street requires it. Households still weighing Hudson County corridors should cross-link to our Hoboken guide for walkable nightlife alternatives, our Newark guide for Essex County comparison, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07302.',
-        'Jersey City\'s Goldman Sachs and JP Morgan Chase campus adjacency, expanding Newport and Journal Square residential towers, and Hudson County\'s position as Manhattan\'s most transit-connected neighbor shape neighborhood demand across the county. Finance and tech professionals often target Newport and Exchange Place waterfront towers. PATH commuters frequently choose Journal Square and downtown for walkable transit access. Families seeking brownstone character cluster in the Heights and Paulus Hook. Wherever you land in Hudson County, equal cubic-footage quotes and written COI and accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Jersey City\'s Goldman Sachs and JP Morgan Chase campus adjacency, expanding Newport and Journal Square residential towers, and Hudson County\'s position as Manhattan\'s most transit-connected neighbor shape neighborhood demand across the county. Finance and tech professionals often target Newport and Exchange Place waterfront towers. PATH commuters frequently choose Journal Square and downtown for walkable transit access. Families seeking brownstone character cluster in the Heights and Paulus Hook. Wherever you land in Hudson County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const jerseyCityNjContent: CityHubContent = {
     },
     {
       title: 'Moving to Morristown guide',
-      description: 'Morris County historic downtown and broadly recognized suburban alternative.',
+      description: 'Morris County historic downtown and top-ranked suburban alternative.',
       href: '/moving-to/new-jersey/morristown-nj',
     },
     {
@@ -162,7 +162,7 @@ export const jerseyCityNjContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const jerseyCityNjContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Newport high-rise COI filings, freight elevator fees, and Paulus Hook or Heights shuttle trucks on narrower streets.',
     },
     {
-      question: 'When should I plan a move to Jersey City?',
+      question: 'What is the best time of year to move to Jersey City?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hudson County on NYC-metro routes. Summer aligns with corporate relocation season and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hudson County on NYC-metro routes. Summer aligns with corporate relocation season and month-end lease turnover clusters — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

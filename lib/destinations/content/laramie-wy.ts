@@ -7,12 +7,12 @@ export const laramieWyContent: CityHubContent = {
     title:
       'Moving to Laramie, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Laramie in Albany County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Brainy mountain valley, University of Wyoming, Downtown Laramie, West Laramie, Snowy Range, Grand Avenue. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Laramie in Albany County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Brainy mountain valley, University of Wyoming, Downtown Laramie, West Laramie, Snowy Range, Grand Avenue. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to laramie wy',
       'laramie wyoming movers',
       'cost to move to laramie wyoming',
-      'moving companies laramie wy',
+      'best moving companies laramie wy',
       'relocating to albany county wy',
       'laramie wy interstate moving cost 2026',
       'university of wyoming relocation movers',
@@ -81,15 +81,15 @@ export const laramieWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Albany County as school-year closing clusters, UW semester transitions, and Colorado Front Range spillover family relocations compress I-80 schedules. Laramie commands Wyoming\'s practical mountain-valley tier — linehaul and destination accessorials often exceed rural basin alternatives while undercutting Jackson Hole premium corridors from the same origin. West Laramie cul-de-sac shuttle staging, Downtown Laramie narrow-block long carries, Grand Avenue corridor driveway restrictions, and Snowy Range mountain-road accessorials can add $400–$3,200 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 82070 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Albany County as school-year closing clusters, UW semester transitions, and Colorado Front Range spillover family relocations compress I-80 schedules. Laramie commands Wyoming\'s practical mountain-valley tier — linehaul and destination accessorials often exceed rural basin alternatives while undercutting Jackson Hole premium corridors from the same origin. West Laramie cul-de-sac shuttle staging, Downtown Laramie narrow-block long carries, Grand Avenue corridor driveway restrictions, and Snowy Range mountain-road accessorials can add $400–$3,200 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 82070 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Albany County school-district closing clusters, UW semester transitions, and Colorado Front Range spillover family relocations. August school-year and university peaks compress carrier availability on Grand Avenue and Downtown Laramie corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for West Laramie closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida are consistently among the largest origin states for Laramie relocations, driven by University of Wyoming employment, Snowy Range recreation culture, no state income tax advantages, and households trading Front Range and coastal premiums for Albany County mountain-valley inventory.',
+      title: 'Top Inbound States',
+      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida consistently rank among the largest origin states for Laramie relocations, driven by University of Wyoming employment, Snowy Range recreation culture, no state income tax advantages, and households trading Front Range and coastal premiums for Albany County mountain-valley inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const laramieWyContent: CityHubContent = {
       paragraphs: [
         'Albany County is the primary jurisdiction for Laramie (ZIP 82070) and surrounding southeast Wyoming mountain-valley communities. Our Albany County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with West Laramie cul-de-sac shuttle deliveries, Downtown Laramie narrow-street protocols, and Snowy Range mountain-road accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-80 lanes from Colorado, Montana, Utah, and Idaho into the Laramie Albany corridor. Pair a reputable interstate linehaul carrier with an Albany County local crew for final-mile shuttle service when your West Laramie cul-de-sac, Downtown Laramie walk-up, or Snowy Range-adjacent home requires it. Households still weighing Wyoming destinations should cross-link to our Cheyenne guide for capital-region Front Range adjacency, our Casper guide for North Platte practical hub comparison, our Sheridan guide for refined Bighorn foothills inventory, our Cody guide for Yellowstone gateway culture, our Jackson guide for Jackson Hole alpine premium comparison, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82070.',
-        'University of Wyoming employment density, Snowy Range recreation demand, and Colorado Front Range affordable-housing spillover shape neighborhood preferences across Laramie. UW professionals often target Downtown Laramie and Grand Avenue for walkability prestige and deliberate campus commute alignment. Families prioritizing Snowy Range recreation gravitate toward West Laramie corridors while preserving Albany County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose West Laramie corridor ranches for established neighborhood character at lower carrying costs than coastal metros — though still at Albany County premiums versus rural Wyoming alternatives. Wherever you land in Laramie, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'University of Wyoming employment density, Snowy Range recreation demand, and Colorado Front Range affordable-housing spillover shape neighborhood preferences across Laramie. UW professionals often target Downtown Laramie and Grand Avenue for walkability prestige and deliberate campus commute alignment. Families prioritizing Snowy Range recreation gravitate toward West Laramie corridors while preserving Albany County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose West Laramie corridor ranches for established neighborhood character at lower carrying costs than coastal metros — though still at Albany County premiums versus rural Wyoming alternatives. Wherever you land in Laramie, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const laramieWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -218,9 +218,9 @@ export const laramieWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, ski gear, patio furniture, and outdoor recreation gear. Adjust expectations upward for West Laramie cul-de-sac shuttle truck staging, Downtown Laramie narrow-block long carries, and Snowy Range mountain-road accessorials.',
     },
     {
-      question: 'When should I plan a move to Laramie?',
+      question: 'What is the best time of year to move to Laramie?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Albany County on I-80 routes. Summer aligns with school-year closing clusters and UW semester transitions (May–September) — book 6–10 weeks ahead during peak windows. August school-year and university peaks compress carrier schedules from Colorado and Utah origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Albany County on I-80 routes. Summer aligns with school-year closing clusters and UW semester transitions (May–September) — book 6–10 weeks ahead during peak windows. August school-year and university peaks compress carrier schedules from Colorado and Utah origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

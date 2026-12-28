@@ -7,12 +7,12 @@ export const corvallisOrContent: CityHubContent = {
     title:
       'Moving to Corvallis, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Corvallis or Benton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Corvallis or Benton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to corvallis or',
       'corvallis movers',
       'cost to move to corvallis',
-      'moving companies corvallis oregon',
+      'best moving companies corvallis oregon',
       'relocating to benton county',
       'california to corvallis moving',
       'corvallis interstate moving cost 2026',
@@ -28,8 +28,8 @@ export const corvallisOrContent: CityHubContent = {
   heroSubheadline:
     'Corvallis continues to attract California, Washington, Colorado, and Texas households drawn to Oregon State University research culture, one of the nation\'s most educated metro populations, exceptional bikeability, low crime, and agribusiness and forestry employment across the central Willamette Valley. Our independent directory lets you compare FMCSA-licensed interstate movers serving Corvallis, Philomath, and Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Corvallis and Benton County are among the most stable university-town inbound markets in Oregon for 2026. Whether you are relocating from California, Washington, Colorado, or Texas for OSU faculty roles, HP and semiconductor supply-chain employment, agribusiness research, or a safe bikeable community with strong schools, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Corvallis and Benton County rank among the most stable university-town inbound markets in Oregon for 2026. Whether you are relocating from California, Washington, Colorado, or Texas for OSU faculty roles, HP and semiconductor supply-chain employment, agribusiness research, or a safe bikeable community with strong schools, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Corvallis, Philomath, Adair Village, and surrounding Benton County communities. Interstate shipments into Corvallis often involve rainy-season loading windows, OSU-area lease turnover peaks, narrow historic-home staircases, and I-5 corridor routing through the central Willamette Valley — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const corvallisOrContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to Willamette Valley linehaul rates. OSU academic-calendar turnover tightens September availability. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to Willamette Valley linehaul rates. OSU academic-calendar turnover tightens September availability. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Benton County, with September OSU move-ins creating a secondary spike. Book 8–12 weeks ahead for summer closings. Washington and northern California origin moves can sometimes book on shorter notice given I-5 corridor proximity.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Colorado, and Texas are consistently among the largest origin states for Corvallis relocations, driven by Bay Area tech downsizing, Seattle quality-of-life transfers, Denver remote-work moves, and Texas households seeking an educated, safe university town with agribusiness and research employment.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Colorado, and Texas consistently rank among the largest origin states for Corvallis relocations, driven by Bay Area tech downsizing, Seattle quality-of-life transfers, Denver remote-work moves, and Texas households seeking an educated, safe university town with agribusiness and research employment.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const corvallisOrContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Corvallis in 2026',
       paragraphs: [
-        'Corvallis combines Oregon State University research prestige with a tight-knit community consistently recognized among the safest and most educated small metros in the United States. Faculty, extension researchers, and graduate students anchor steady housing demand, while HP\'s Corvallis campus, semiconductor supply-chain employers, and a robust agribusiness and forestry sector sustain professional relocations year-round. The city\'s extensive bike infrastructure — including a gold-level Bicycle Friendly Community designation — makes daily car-free commuting realistic for many households.',
+        'Corvallis combines Oregon State University research prestige with a tight-knit community consistently ranked among the safest and most educated small metros in the United States. Faculty, extension researchers, and graduate students anchor steady housing demand, while HP\'s Corvallis campus, semiconductor supply-chain employers, and a robust agribusiness and forestry sector sustain professional relocations year-round. The city\'s extensive bike infrastructure — including a gold-level Bicycle Friendly Community designation — makes daily car-free commuting realistic for many households.',
         'Neighborhoods like the Old Town Historic District, South Corvallis, and the OSU campus fringe attract buyers who want walkable blocks, farmers\' markets, and strong public schools. Philomath west along US-20 offers more affordable entry with quick access to the Coast Range. Adair Village north of town provides newer suburban options near I-5. Compared to Eugene 45 minutes south, Corvallis trades larger-city amenities for a smaller, research-focused identity and exceptionally low crime rates. Compared to Portland or Bend, housing and moving costs remain meaningfully lower.',
         'Inbound volume from California reflects Bay Area and Sacramento households seeking university-town stability without Portland\'s urban intensity. Washington origin moves are common among tech professionals downsizing from Seattle or Vancouver while keeping Pacific Northwest outdoor access. Colorado and Texas relocations often involve remote-work normalization and buyers drawn to Corvallis\'s innovation culture — OSU\'s engineering, forestry, and agricultural sciences programs feed a regional ecosystem that values educated, sustainability-minded residents.',
         'Agribusiness ties run deep: Benton County sits in the heart of Oregon\'s Willamette Valley farming corridor, with hazelnuts, grass seed, wine grapes, and specialty crops supporting both research employment and rural-residential demand on acreage properties. If you are moving to a farmette or timbered lot outside city limits, disclose driveway access, gate codes, and equipment-shed contents in your inventory — rural Benton County deliveries create different accessorial profiles than downtown bungalows.',
@@ -150,7 +150,7 @@ export const corvallisOrContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -172,7 +172,7 @@ export const corvallisOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We compared three FMCSA-licensed carriers and saved $2,400 on our Bay Area-to-Corvallis move. The OSU-area elevator reservation requirement was flagged before we signed.',
+        'We compared three carriers’ FMCSA records and saved $2,400 on our Bay Area-to-Corvallis move. The OSU-area elevator reservation requirement was flagged before we signed.',
       name: 'Dr. Anita & Mark W.',
       detail: 'Relocated from Oakland to Corvallis · July 2026',
     },
@@ -196,7 +196,7 @@ export const corvallisOrContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage workshop equipment, patio sets, and farm or garden tools common in Benton County households. Adjust expectations upward for rural driveway shuttles, OSU-area elevator fees, or historic-home stair carries.',
     },
     {
-      question: 'When should I plan a move to Corvallis?',
+      question: 'What is the best time of year to move to Corvallis?',
       answer:
         'June through early September is peak season with 15–25% higher pricing. September around the OSU academic calendar creates additional demand even as weather cools. October through May offers lower seasonal rates but requires rainy-season contingency planning. Book summer and early-fall moves 8–12 weeks ahead.',
     },
@@ -223,7 +223,7 @@ export const corvallisOrContent: CityHubContent = {
     {
       question: 'Is Corvallis a good fit for families prioritizing safety and schools?',
       answer:
-        'Corvallis consistently is among the safest mid-size cities in Oregon with strong public schools and a highly educated population driven by OSU employment. Interstate moves into family neighborhoods often include garage sports equipment, backyard play structures, and home-office setups — document all of these in your inventory for accurate cubic-footage quotes.',
+        'Corvallis consistently ranks among the safest mid-size cities in Oregon with strong public schools and a highly educated population driven by OSU employment. Interstate moves into family neighborhoods often include garage sports equipment, backyard play structures, and home-office setups — document all of these in your inventory for accurate cubic-footage quotes.',
     },
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',

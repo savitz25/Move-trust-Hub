@@ -7,12 +7,12 @@ export const omahaNeContent: CityHubContent = {
     title:
       'Moving to Omaha, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Omaha in Douglas County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Economic powerhouse, Henry Doorly Zoo, College World Series, Old Market, Dundee, Aksarben. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Omaha in Douglas County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Economic powerhouse, Henry Doorly Zoo, College World Series, Old Market, Dundee, Aksarben. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to omaha ne',
       'omaha nebraska movers',
       'cost to move to omaha nebraska',
-      'moving companies omaha ne',
+      'best moving companies omaha ne',
       'relocating to douglas county ne',
       'omaha ne interstate moving cost 2026',
       'old market omaha relocation',
@@ -81,15 +81,15 @@ export const omahaNeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Douglas County as College World Series June closing clusters, summer corporate transfer season, and Iowa-Kansas spillover family relocations compress I-80 and Dodge Street schedules. Iowa and Kansas origins benefit from moderate Great Plains corridor distances — many Omaha inbound moves are regional rather than cross-country. Downtown tower COI accessorials, Old Market shuttle truck staging, and Dundee historic-street long carries can add $400–$3,200 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 68102 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Douglas County as College World Series June closing clusters, summer corporate transfer season, and Iowa-Kansas spillover family relocations compress I-80 and Dodge Street schedules. Iowa and Kansas origins benefit from moderate Great Plains corridor distances — many Omaha inbound moves are regional rather than cross-country. Downtown tower COI accessorials, Old Market shuttle truck staging, and Dundee historic-street long carries can add $400–$3,200 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 68102 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with corporate transfer season, College World Series June closing clusters, and Iowa-Kansas spillover family relocations. June CWS peaks compress carrier availability on Dodge Street and Old Market corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for downtown tower closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Omaha relocations, driven by Fortune 500 employment density, Henry Doorly Zoo cultural appeal, College World Series civic energy, and households trading Des Moines, Kansas City, and coastal premiums for Douglas County\'s economic powerhouse inventory.',
+      title: 'Top Inbound States',
+      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Omaha relocations, driven by Fortune 500 employment density, Henry Doorly Zoo cultural appeal, College World Series civic energy, and households trading Des Moines, Kansas City, and coastal premiums for Douglas County\'s economic powerhouse inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const omahaNeContent: CityHubContent = {
       heading: 'County-level mover coverage across the Omaha corridor',
       paragraphs: [
         'Douglas County is the primary jurisdiction for Omaha (ZIP 68102), Elkhorn, and surrounding metro communities along the Missouri River and I-80 corridors. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown tower COI deliveries, Old Market shuttle staging, and Aksarben corridor suburban accessorial protocols.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Omaha Douglas corridor. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your downtown tower, Old Market walk-up, or Dundee narrow street requires it. Households still weighing Nebraska destinations should cross-link to our Papillion guide for broadly recognized Sarpy County suburb comparison, our Elkhorn guide for West Omaha premium school enclave inventory, our Gretna guide for explosive growth gateway corridors, our La Vista guide for City Centre civic innovation, our Lincoln guide for brainy capital UNL culture, our Kearney guide for central I-80 hub stability, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68102.',
-        'Fortune 500 employment density, Henry Doorly Zoo cultural appeal, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Omaha. Corporate professionals often target downtown towers and Aksarben for walk-to-employment proximity and corridor retail culture. Families prioritizing historic character gravitate toward Dundee and Benson while preserving Douglas County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Aksarben corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Omaha, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Omaha Douglas corridor. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your downtown tower, Old Market walk-up, or Dundee narrow street requires it. Households still weighing Nebraska destinations should cross-link to our Papillion guide for top-ranked Sarpy County suburb comparison, our Elkhorn guide for West Omaha premium school enclave inventory, our Gretna guide for explosive growth gateway corridors, our La Vista guide for City Centre civic innovation, our Lincoln guide for brainy capital UNL culture, our Kearney guide for central I-80 hub stability, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68102.',
+        'Fortune 500 employment density, Henry Doorly Zoo cultural appeal, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Omaha. Corporate professionals often target downtown towers and Aksarben for walk-to-employment proximity and corridor retail culture. Families prioritizing historic character gravitate toward Dundee and Benson while preserving Douglas County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Aksarben corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Omaha, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const omahaNeContent: CityHubContent = {
     },
     {
       title: 'Moving to Papillion guide',
-      description: 'Broadly recognized Sarpy County suburb and historic downtown comparison.',
+      description: 'Top-ranked Sarpy County suburb and historic downtown comparison.',
       href: '/moving-to/nebraska/papillion-ne',
     },
     {
@@ -182,7 +182,7 @@ export const omahaNeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const omahaNeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for downtown tower COI accessorials, Old Market shuttle truck staging, and Dundee historic-street long carries.',
     },
     {
-      question: 'When should I plan a move to Omaha?',
+      question: 'What is the best time of year to move to Omaha?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Douglas County on I-80 routes. Summer aligns with College World Series June closing clusters and corporate transfer season (May–September) — book 6–10 weeks ahead during peak windows. June CWS peaks compress carrier schedules from Iowa and Kansas origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Douglas County on I-80 routes. Summer aligns with College World Series June closing clusters and corporate transfer season (May–September) — book 6–10 weeks ahead during peak windows. June CWS peaks compress carrier schedules from Iowa and Kansas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

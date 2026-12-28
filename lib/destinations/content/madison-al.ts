@@ -7,12 +7,12 @@ export const madisonAlContent: CityHubContent = {
     title:
       'Moving to Madison, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Madison, Alabama? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Schools, safety, affluent Huntsville suburb. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Madison, Alabama? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Top schools, safety, affluent Huntsville suburb. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to madison al',
       'madison alabama movers',
       'cost to move to madison al',
-      'moving companies madison alabama',
+      'best moving companies madison alabama',
       'relocating to madison city schools',
       'madison county al movers',
       'madison al interstate moving cost 2026',
@@ -26,31 +26,31 @@ export const madisonAlContent: CityHubContent = {
       '2026 interstate moving costs to Madison AL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Madison — the premier family suburb west of Huntsville — combines nationally recognized Madison City Schools, consistently low crime rates, master-planned communities like Clift\'s Cove and Rainbow Mountain, and the Town Madison retail corridor within minutes of Redstone Arsenal and Cummings Research Park employers. Defense contractors, aerospace engineers, and young families from California, Texas, Florida, and Georgia choose Madison for established education, HOA-managed neighborhood safety, and competitive housing relative to coastal metros — even as spillover demand pushes some buyers toward Athens\' affordable Limestone County subdivisions. Our independent directory lets you compare FMCSA-licensed interstate movers serving Madison County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Madison — the premier family suburb west of Huntsville — combines nationally ranked Madison City Schools, consistently low crime rates, master-planned communities like Clift\'s Cove and Rainbow Mountain, and the Town Madison retail corridor within minutes of Redstone Arsenal and Cummings Research Park employers. Defense contractors, aerospace engineers, and young families from California, Texas, Florida, and Georgia choose Madison for top-tier education, HOA-managed neighborhood safety, and competitive housing relative to coastal metros — even as spillover demand pushes some buyers toward Athens\' affordable Limestone County subdivisions. Our independent directory lets you compare FMCSA-licensed interstate movers serving Madison County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Madison is among the most sought-after inbound suburbs in North Alabama for 2026 — a destination where school district reputation, neighborhood safety, and Research Park commute convenience converge. Whether you are relocating on a defense contractor transfer from Southern California, moving a young family from Dallas into a Clift\'s Cove subdivision, downsizing from Tampa into a Town Madison townhome, or accepting an aerospace role that places you in Madison City Schools zoning, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
+    'Madison ranks among the most sought-after inbound suburbs in North Alabama for 2026 — a destination where school district reputation, neighborhood safety, and Research Park commute convenience converge. Whether you are relocating on a defense contractor transfer from Southern California, moving a young family from Dallas into a Clift\'s Cove subdivision, downsizing from Tampa into a Town Madison townhome, or accepting an aerospace role that places you in Madison City Schools zoning, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Madison moves involve suburban logistics that generic Huntsville guides overlook: HOA move-in certificates and gate codes, cul-de-sac shuttle requirements in new-build communities, Town Madison corridor traffic on Hughes Road, and builder closing-date alignment on active construction streets — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Madison, Huntsville, and surrounding Madison County communities — with Limestone County context for households comparing Athens spillover options. Interstate deliveries into master-planned subdivisions, gated communities, and Town Madison townhome complexes frequently require shuttle trucks, HOA coordination, and school-year timing — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
     {
       label: 'California → Madison',
-      href: '/from-california-to-madison',
+      href: '/moving-to/alabama/madison-al',
       miles: '≈2,100 miles',
     },
     {
       label: 'Texas → Madison',
-      href: '/from-texas-to-madison',
+      href: '/moving-to/alabama/madison-al',
       miles: '≈650 miles',
     },
     {
       label: 'Florida → Madison',
-      href: '/from-florida-to-madison',
+      href: '/moving-to/alabama/madison-al',
       miles: '≈550 miles',
     },
     {
       label: 'Georgia → Madison',
-      href: '/from-georgia-to-madison',
+      href: '/moving-to/alabama/madison-al',
       miles: '≈190 miles',
     },
   ],
@@ -81,15 +81,15 @@ export const madisonAlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Madison County. Georgia origins benefit from shorter corridor distances; California relocations involve longer transit windows. Madison\'s master-planned communities and HOA-governed neighborhoods can elevate shuttle staging and move-in coordination fees compared to standard residential deliveries. Ranges reflect California, Texas, Florida, and Georgia origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Madison County. Georgia origins benefit from shorter corridor distances; California relocations involve longer transit windows. Madison\'s master-planned communities and HOA-governed neighborhoods can elevate shuttle staging and move-in coordination fees compared to standard residential deliveries. Ranges reflect California, Texas, Florida, and Georgia origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with family relocations before the school year and defense contractor hiring cycles that tighten Madison County schedules. Spring and fall offer more flexible carrier windows on North Alabama routes. Book 8–12 weeks ahead for Madison City Schools enrollment deadlines and builder closing peaks.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Texas, Florida, and Georgia are consistently among the largest origin states for Madison relocations, driven by defense and aerospace contractor transfers, Madison City Schools reputation, family-oriented neighborhood safety, and engineers seeking Rocket City salaries with premier suburban amenities.',
+      title: 'Top Inbound States',
+      body: 'California, Texas, Florida, and Georgia consistently rank among the largest origin states for Madison relocations, driven by defense and aerospace contractor transfers, Madison City Schools reputation, family-oriented neighborhood safety, and engineers seeking Rocket City salaries with premier suburban amenities.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const madisonAlContent: CityHubContent = {
     {
       heading: 'Why families are moving to Madison in 2026',
       paragraphs: [
-        'Madison draws defense and aerospace families who want Rocket City employment access without Huntsville\'s urban density. Madison City Schools, metro crime-rate records, HOA-governed communities like Clift\'s Cove, Rainbow Mountain, and the Heritage Plantation corridor, and Town Madison retail are separate facts households can compare.',
+        'Madison has become the default address for defense and aerospace families who want Rocket City employment access without Huntsville\'s urban density. Madison City Schools — consistently ranked among Alabama\'s best public districts — anchor the inbound narrative for households with school-age children. Crime rates remain among the lowest in the metro, HOA-governed communities like Clift\'s Cove, Rainbow Mountain, and the Heritage Plantation corridor deliver manicured suburban living, and the Town Madison retail and dining district along Hughes Road provides walkable amenities that young families from California, Texas, Florida, and Georgia expect from premium suburbs.',
         'The employment connection is direct. Madison sits minutes from Redstone Arsenal gates, Cummings Research Park employers, and NASA Marshall Space Flight Center contractor offices via I-565 and Research Park Boulevard. High-earning engineers and program managers who could afford Huntsville proper often choose Madison for school zoning, neighborhood safety ratings, and newer construction inventory. Compared to Athens\' affordable historic charm or Huntsville\'s downtown loft scene, Madison skews toward four-bedroom family homes on cul-de-sacs with community pools, tennis courts, and active PTA networks — a profile that shapes moving inventory toward play structures, home offices, and garage workshop equipment.',
         'Inbound volume from California and Texas remains especially strong as aerospace and defense households discover that Madison median values still undercut San Diego, Los Angeles, and Austin comparables while preserving six-figure salary access. Florida retirees and remote workers add seasonal demand, while Georgia families leverage short I-85 corridor distances for manageable linehaul costs. Factor peak-season premiums, HOA move-in windows, and whether your carrier maintains direct North Alabama linehaul or consolidates through a Nashville hub before Madison County final delivery.',
         'If you are comparing Madison against Huntsville or Athens, Madison delivers the strongest school-and-safety proposition at a premium price point within Madison County. Huntsville offers more urban diversity and downtown culture; Athens captures Limestone County affordability with historic square charm — each covered in our related Alabama city guides linked from /moving-to/alabama.',
@@ -161,7 +161,7 @@ export const madisonAlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const madisonAlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, play structures, and home-office setups. Adjust expectations upward for cul-de-sac shuttle trucks, HOA move-in coordination fees, Town Madison elevator reservations, and builder closing-date alignment on active construction streets.',
     },
     {
-      question: 'When should I plan a move to Madison?',
+      question: 'What is the best time of year to move to Madison?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Madison County. Summer aligns with family-moving season and defense contractor hiring cycles that can tighten schedules before Madison City Schools enrollment. Book 8–12 weeks ahead during peak May–August windows, especially for HOA-governed subdivision addresses.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Madison County. Summer aligns with family-moving season and defense contractor hiring cycles that can tighten schedules before Madison City Schools enrollment. Book 8–12 weeks ahead during peak May–August windows, especially for HOA-governed subdivision addresses.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

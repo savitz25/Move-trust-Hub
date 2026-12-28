@@ -7,12 +7,12 @@ export const spearfishSdContent: CityHubContent = {
     title:
       'Moving to Spearfish, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Spearfish in Lawrence County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Alpine sanctuary, northern Black Hills, Spearfish Canyon, Black Hills State University. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Spearfish in Lawrence County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Alpine sanctuary, northern Black Hills, Spearfish Canyon, Black Hills State University. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to spearfish sd',
       'spearfish south dakota movers',
       'cost to move to spearfish south dakota',
-      'moving companies spearfish sd',
+      'best moving companies spearfish sd',
       'relocating to lawrence county sd',
       'spearfish sd interstate moving cost 2026',
       'northern black hills relocation',
@@ -81,15 +81,15 @@ export const spearfishSdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lawrence County as school-year closing clusters, BHSU semester move-in windows, Sturgis Rally corridor traffic, and Wyoming-Colorado spillover outdoor relocations compress I-90 and Spearfish schedules. Spearfish commands northern Black Hills college-outdoor premium tier pricing — linehaul and destination accessorials often exceed Watertown and eastern corridor alternatives from the same origin but remain below many Colorado mountain-town deliveries. Spearfish Canyon shuttle truck staging, hillside driveway long carries, and downtown Main Street narrow-block access can add $400–$3,500 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 57783 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lawrence County as school-year closing clusters, BHSU semester move-in windows, Sturgis Rally corridor traffic, and Wyoming-Colorado spillover outdoor relocations compress I-90 and Spearfish schedules. Spearfish commands northern Black Hills college-outdoor premium tier pricing — linehaul and destination accessorials often exceed Watertown and eastern corridor alternatives from the same origin but remain below many Colorado mountain-town deliveries. Spearfish Canyon shuttle truck staging, hillside driveway long carries, and downtown Main Street narrow-block access can add $400–$3,500 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 57783 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Lawrence County school-district closing clusters, BHSU semester move-in windows, and Wyoming-Colorado outdoor-lifestyle relocations along I-90. August school-year peaks and late-summer tourism traffic compress carrier availability on Spearfish Canyon and downtown corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for canyon-adjacent closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Spearfish relocations, driven by alpine sanctuary outdoor culture, BHSU academic spillover, Spearfish Canyon recreation access, and households trading Denver, Cheyenne, and coastal premiums for Lawrence County\'s mountain-adjacent inventory.',
+      title: 'Top Inbound States',
+      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Spearfish relocations, driven by alpine sanctuary outdoor culture, BHSU academic spillover, Spearfish Canyon recreation access, and households trading Denver, Cheyenne, and coastal premiums for Lawrence County\'s mountain-adjacent inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const spearfishSdContent: CityHubContent = {
       paragraphs: [
         'Lawrence County is the primary jurisdiction for Spearfish (ZIP 57783), Lead, and surrounding northern Black Hills communities. Our Lawrence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Spearfish Canyon shuttle deliveries, hillside driveway protocols, and downtown Main Street narrow-street accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-90 lanes from Wyoming, Colorado, Nebraska, and Minnesota into the Spearfish Lawrence corridor. Pair a reputable interstate linehaul carrier with a Lawrence County local crew for final-mile shuttle service when your Spearfish Canyon address, hillside colonial, or downtown Main Street walk-up requires it. Households still weighing South Dakota destinations should cross-link to our Rapid City guide for Pennington County gateway and Mount Rushmore corridor comparison, our Box Elder guide for Ellsworth AFB military-corridor inventory, our statewide hub at /moving-to/south-dakota for side-by-side corridor comparison, and our Nebraska guide for Omaha-Lincoln spillover context before you commit to ZIP 57783.',
-        'BHSU academic density, Spearfish Canyon outdoor culture, and Wyoming-Colorado affordable-housing spillover shape neighborhood preferences across Spearfish. Faculty and staff households often target campus-adjacent corridors and downtown Main Street for walkability and deliberate BHSU proximity. Outdoor-forward families gravitate toward Spearfish Canyon and northern Black Hills hillside inventory for trailhead access and canyon views. California, Texas, Colorado, New York, and Florida remote workers frequently choose downtown condos and established ranches for lower carrying costs than coastal and Front Range metros — though still at Lawrence County northern Black Hills premiums versus eastern South Dakota alternatives. Wherever you land in Spearfish, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'BHSU academic density, Spearfish Canyon outdoor culture, and Wyoming-Colorado affordable-housing spillover shape neighborhood preferences across Spearfish. Faculty and staff households often target campus-adjacent corridors and downtown Main Street for walkability and deliberate BHSU proximity. Outdoor-forward families gravitate toward Spearfish Canyon and northern Black Hills hillside inventory for trailhead access and canyon views. California, Texas, Colorado, New York, and Florida remote workers frequently choose downtown condos and established ranches for lower carrying costs than coastal and Front Range metros — though still at Lawrence County northern Black Hills premiums versus eastern South Dakota alternatives. Wherever you land in Spearfish, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const spearfishSdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const spearfishSdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, skis, and outdoor recreation gear. Adjust expectations upward for Spearfish Canyon shuttle truck staging, hillside driveway long carries, and downtown Main Street narrow-block accessorials.',
     },
     {
-      question: 'When should I plan a move to Spearfish?',
+      question: 'What is the best time of year to move to Spearfish?',
       answer:
-        'Spring (March–May) and fall (September–October) typically offer greater carrier availability into Lawrence County on I-90 routes. Summer aligns with school-year closing clusters and BHSU semester move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter moves (November–March) require cold-weather handling protocols and flexible delivery windows when I-90 mountain passes face snow delays.',
+        'Spring (March–May) and fall (September–October) typically offer the best carrier availability into Lawrence County on I-90 routes. Summer aligns with school-year closing clusters and BHSU semester move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter moves (November–March) require cold-weather handling protocols and flexible delivery windows when I-90 mountain passes face snow delays.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

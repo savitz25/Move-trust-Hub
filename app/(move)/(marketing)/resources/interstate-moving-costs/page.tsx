@@ -140,7 +140,7 @@ const costBreakdown = [
 
 const platformFeatures = [
   'Free, no-obligation quotes you request from licensed interstate movers',
-  'Side-by-side comparisons of pricing, services, and FMCSA records. Sources stay separate.',
+  'Side-by-side comparisons of pricing, services, and FMCSA records. No proprietary score.',
   'Moving Calculator for accurate size/weight estimates',
   'Transparent FMCSA licensing and review information',
 ];
@@ -416,7 +416,7 @@ export default function InterstateMovingCostsPage() {
                   Move Trust Hub
                 </Link>{' '}
                 by services and read FMCSA complaint records next to shipment volume. There is no
-                combined grade.
+                TrustHub score.
               </p>
             </div>
           </section>

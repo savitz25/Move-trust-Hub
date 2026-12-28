@@ -31,13 +31,13 @@ export const delawareClusterContent: DelawareClusterContent = {
     title:
       'Moving to Delaware (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Delaware inbound moving guides for Wilmington, Newark, Rehoboth Beach, Lewes, Middletown, Dover, and more. No sales tax, low property taxes, corporate north, beach south. FMCSA-licensed movers, free calculator. Independent directory.',
+      'Explore Delaware inbound moving guides for Wilmington, Newark, Rehoboth Beach, Lewes, Middletown, Dover, and more. No sales tax, low property taxes, corporate north, beach south. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to delaware',
       'delaware movers',
       'wilmington de movers',
       'rehoboth beach relocation',
-      'cities to consider to move to in delaware',
+      'best cities to move to in delaware',
       'delaware no sales tax relocation',
       'delaware interstate moving costs',
       'moving from new york to delaware',
@@ -46,7 +46,7 @@ export const delawareClusterContent: DelawareClusterContent = {
     canonicalPath: '/moving-to/delaware',
   },
   heroSubheadline:
-    'Delaware is among the Mid-Atlantic\'s most tax-advantaged inbound states in 2026 — drawing New York, New Jersey, Pennsylvania, California, Texas, and Florida households to Wilmington\'s Riverfront revival, Newark\'s University of Delaware energy, Rehoboth Beach\'s boardwalk summer culture, and Lewes\'s quiet Cape Henlopen luxury. Zero state sales tax, comparatively low property taxes, and I-95 corridor convenience create a relocation calculus that generic Mid-Atlantic guides rarely capture with city-level precision. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and listed mover research tools.',
+    'Delaware ranks among the Mid-Atlantic\'s most tax-advantaged inbound states in 2026 — drawing New York, New Jersey, Pennsylvania, California, Texas, and Florida households to Wilmington\'s Riverfront revival, Newark\'s University of Delaware energy, Rehoboth Beach\'s boardwalk summer culture, and Lewes\'s quiet Cape Henlopen luxury. Zero state sales tax, comparatively low property taxes, and I-95 corridor convenience create a relocation calculus that generic Mid-Atlantic guides rarely capture with city-level precision. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are accepting a Wilmington banking transfer along the Christina River, relocating a family from Philadelphia into Middletown\'s Appoquinimink school corridor, downsizing from Manhattan into Lewes historic lanes, or choosing Milton\'s Dogfish Head craft-beer village over Hamptons pricing, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Delaware moves involve Mid-Atlantic logistics that statewide guides overlook: Route 1 summer beach traffic, Wilmington high-rise COI protocols, Hockessin wooded driveway clearance, Dover Air Force Base rotation timing, and Rehoboth boardwalk-season delivery windows — factors our city guides surface so you can plan with confidence.',
@@ -124,7 +124,7 @@ export const delawareClusterContent: DelawareClusterContent = {
     {
       heading: 'Why Delaware leads tax-friendly Mid-Atlantic inbound migration in 2026',
       paragraphs: [
-        'Delaware offers a combination rare among Northeast-adjacent states: no state sales tax on everyday purchases, comparatively modest property tax burdens, and I-95 corridor access that keeps Philadelphia, Baltimore, and New York City within deliberate commuter range. New York, New Jersey, Pennsylvania, California, Texas, and Florida are consistently among the largest origin states for Delaware relocations — driven by tax arbitrage, corporate headquarters density in Wilmington, and southern Sussex County shoreline lifestyle.',
+        'Delaware offers a combination rare among Northeast-adjacent states: no state sales tax on everyday purchases, comparatively modest property tax burdens, and I-95 corridor access that keeps Philadelphia, Baltimore, and New York City within deliberate commuter range. New York, New Jersey, Pennsylvania, California, Texas, and Florida consistently rank among the largest origin states for Delaware relocations — driven by tax arbitrage, corporate headquarters density in Wilmington, and southern Sussex County shoreline lifestyle.',
         'New Castle County anchors the highest inbound volume — Wilmington banking and legal employment, Newark\'s university-town rental and family demand, Hockessin\'s Pennsylvania-border estate inventory, and Middletown\'s master-planned suburban explosion along Route 301. Kent County serves stable capital-government and military households around Dover and creative riverfront buyers in Milford. Sussex County draws retirees and second-home buyers to Lewes, Rehoboth Beach, and Milton without Cape Cod or Hamptons price tags.',
         'Our ten Delaware city hubs include 2026–2027 cost tables, calculator prefill by ZIP, county mover directories, and cross-links to Pennsylvania, New Jersey, Maryland, and Virginia for households comparing tri-state and Mid-Atlantic relocation corridors.',
       ],

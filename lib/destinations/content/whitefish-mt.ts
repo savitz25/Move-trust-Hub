@@ -7,12 +7,12 @@ export const whitefishMtContent: CityHubContent = {
     title:
       'Moving to Whitefish, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Whitefish in Flathead County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Luxury ski enclave, Big Mountain, Whitefish Lake, downtown Whitefish, and Whitefish Mountain Resort access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Whitefish in Flathead County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Luxury ski enclave, Big Mountain, Whitefish Lake, downtown Whitefish, and Whitefish Mountain Resort access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to whitefish mt',
       'whitefish montana movers',
       'cost to move to whitefish montana',
-      'moving companies whitefish mt',
+      'best moving companies whitefish mt',
       'relocating to flathead county mt',
       'whitefish mt interstate moving cost 2026',
       'big mountain whitefish relocation',
@@ -81,15 +81,15 @@ export const whitefishMtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September and December–March ski windows) typically adds 15–25% to interstate linehaul rates into Flathead County as Big Mountain resort-season demand, Whitefish Lake waterfront closings, and luxury spillover relocations compress US-93 and resort-road schedules. Washington and Idaho origins benefit from moderate Pacific Northwest corridor distances, but Whitefish premium accessorials — shuttle trucks, lakefront dock coordination, and hillside long carries — sit above Kalispell value-tier averages. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 59937 deliveries.',
+    'Peak season (May–September and December–March ski windows) typically adds 15–25% to interstate linehaul rates into Flathead County as Big Mountain resort-season demand, Whitefish Lake waterfront closings, and luxury spillover relocations compress US-93 and resort-road schedules. Washington and Idaho origins benefit from moderate Pacific Northwest corridor distances, but Whitefish premium accessorials — shuttle trucks, lakefront dock coordination, and hillside long carries — sit above Kalispell value-tier averages. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 59937 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'June through September and December through March align with Whitefish Mountain Resort season peaks, lakefront closing clusters, and luxury inbound relocations. Ski-season and summer tourism compress carrier availability on resort roads and downtown Whitefish corridors. Shoulder seasons offer more flexible scheduling — book 8–12 weeks ahead for Big Mountain adjacency closings and peak resort windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Whitefish relocations, driven by Big Mountain ski luxury demand, Whitefish Lake waterfront lifestyle, remote-work flexibility, and households trading Aspen, Vail, Seattle, and coastal premiums for Flathead County resort inventory.',
+      title: 'Top Inbound States',
+      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Whitefish relocations, driven by Big Mountain ski luxury demand, Whitefish Lake waterfront lifestyle, remote-work flexibility, and households trading Aspen, Vail, Seattle, and coastal premiums for Flathead County resort inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const whitefishMtContent: CityHubContent = {
       paragraphs: [
         'Flathead County is the primary jurisdiction for Whitefish (ZIP 59937), downtown Whitefish, Big Mountain adjacency, Whitefish Lake waterfront, and surrounding resort communities along the Whitefish Mountain Resort corridor. Our Flathead County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Whitefish shuttle deliveries, Big Mountain resort-road accessorial protocols, and Whitefish Lake waterfront dock coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest and Mountain West lanes from Washington, California, Colorado, and Texas into the Whitefish luxury corridor. Pair a reputable interstate linehaul carrier with a Flathead County local crew for final-mile shuttle service when your downtown walk-up, Big Mountain hillside driveway, or lakefront dock requires it. Households still weighing Montana destinations should cross-link to our Kalispell guide for Glacier gateway value comparison, our Bozeman guide for Gallatin tech-and-outdoor corridors, our Missoula guide for Clark Fork cultural capital, our Helena guide for state-capital stability, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59937.',
-        'Hospitality employment, Whitefish Mountain Resort seasonality, and luxury spillover from coastal and resort metros shape neighborhood preferences across Whitefish. Resort professionals often target downtown Whitefish and Big Mountain adjacency for walk-to-lift proximity and lake access. Families prioritizing waterfront inventory gravitate toward Whitefish Lake while preserving Flathead County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose resort-town inventory when employer flexibility allows ski-and-lake lifestyle without Aspen-level carrying costs. Wherever you land in Whitefish, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Hospitality employment, Whitefish Mountain Resort seasonality, and luxury spillover from coastal and resort metros shape neighborhood preferences across Whitefish. Resort professionals often target downtown Whitefish and Big Mountain adjacency for walk-to-lift proximity and lake access. Families prioritizing waterfront inventory gravitate toward Whitefish Lake while preserving Flathead County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose resort-town inventory when employer flexibility allows ski-and-lake lifestyle without Aspen-level carrying costs. Wherever you land in Whitefish, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const whitefishMtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const whitefishMtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, skis, boats, and lake gear. Adjust expectations upward for downtown Whitefish shuttle truck staging, Big Mountain hillside long carries, and Whitefish Lake dock coordination — Whitefish premium accessorials sit above Kalispell value-tier averages.',
     },
     {
-      question: 'When should I plan a move to Whitefish?',
+      question: 'What is the best time of year to move to Whitefish?',
       answer:
-        'April through May and October through November typically offer greater carrier availability into Flathead County on I-90 and US-93 routes outside peak resort windows. Summer (June–September) and ski season (December–March) align with Whitefish Mountain Resort peaks — book 8–12 weeks ahead during those windows. I-90 Lookout Pass winter closures from Washington and Idaho origins require flexible delivery windows.',
+        'April through May and October through November typically offer the best carrier availability into Flathead County on I-90 and US-93 routes outside peak resort windows. Summer (June–September) and ski season (December–March) align with Whitefish Mountain Resort peaks — book 8–12 weeks ahead during those windows. I-90 Lookout Pass winter closures from Washington and Idaho origins require flexible delivery windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

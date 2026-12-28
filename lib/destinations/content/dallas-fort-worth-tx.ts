@@ -7,12 +7,12 @@ export const dallasFortWorthTxContent: CityHubContent = {
     title:
       'Moving to Dallas–Fort Worth, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Dallas–Fort Worth? Compare FMCSA-licensed movers serving Dallas, Tarrant, and Collin counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Dallas–Fort Worth? Compare movers’ FMCSA records for Dallas, Tarrant, and Collin counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to dallas fort worth tx',
       'dfw movers',
       'cost to move to dallas',
-      'moving companies dallas fort worth',
+      'best moving companies dallas fort worth',
       'relocating to north texas',
       'dallas interstate moving cost 2026',
       'fort worth movers',
@@ -25,7 +25,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
       '2026 interstate moving costs to Dallas–Fort Worth TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Dallas–Fort Worth — America\'s fourth-largest metro and Texas\'s highest-volume inbound corridor in 2026 — combines corporate headquarters density, DFW International Airport logistics, Cowboys and Rangers sports culture, and explosive suburban growth in Frisco, Plano, and McKinney with no state income tax. California, Illinois, New York, and Florida are consistently among the largest origin states for finance professionals, tech transferees, and families seeking Collin County master-planned communities. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Dallas, Tarrant, and Collin County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Dallas–Fort Worth — America\'s fourth-largest metro and Texas\'s highest-volume inbound corridor in 2026 — combines corporate headquarters density, DFW International Airport logistics, Cowboys and Rangers sports culture, and explosive suburban growth in Frisco, Plano, and McKinney with no state income tax. California, Illinois, New York, and Florida consistently rank among the largest origin states for finance professionals, tech transferees, and families seeking Collin County master-planned communities. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Dallas, Tarrant, and Collin County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into Dallas\'s finance-and-tech corridor, relocating from Los Angeles or Chicago for lower taxes and stronger purchasing power in a Plano or Frisco suburb, or moving a young family from New York into a McKinney new-build, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. DFW moves involve north Texas logistics that generic state guides overlook: I-35E and I-35W merge congestion, DFW Airport-adjacent high-rise COI requirements in Irving and Las Colinas, narrow new-build streets in Collin County, and corporate relocation season (May–August) that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const dallasFortWorthTxContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Corporate relocation season (May–August) tightens carrier availability into Dallas, Tarrant, and Collin counties — book 8–10 weeks ahead during peak windows. Uptown and Las Colinas high-rise elevator fees, Collin County new-build shuttle trucks, and Arlington stadium-event traffic accessorials can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from California, Illinois, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Corporate relocation season (May–August) tightens carrier availability into Dallas, Tarrant, and Collin counties — book 8–10 weeks ahead during peak windows. Uptown and Las Colinas high-rise elevator fees, Collin County new-build shuttle trucks, and Arlington stadium-event traffic accessorials can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from California, Illinois, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with corporate relocation season and family moves before the school year. Spring and fall offer the most flexible carrier windows on north Texas routes. Winter holiday corporate transfers can still compress schedules — book early when your employer sets a fixed start date.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Illinois, New York, and Florida are consistently among the largest origin states for DFW relocations, driven by corporate headquarters growth, no state income tax, suburban space in Frisco and Plano, and finance and tech professionals seeking purchasing power relative to coastal metros.',
+      title: 'Top Inbound States',
+      body: 'California, Illinois, New York, and Florida consistently rank among the largest origin states for DFW relocations, driven by corporate headquarters growth, no state income tax, suburban space in Frisco and Plano, and finance and tech professionals seeking purchasing power relative to coastal metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Dallas–Fort Worth in 2026',
       paragraphs: [
-        'The Dallas–Fort Worth metro anchors Texas\'s highest net inbound volume — a region that absorbed record corporate headquarters relocations, finance-sector expansion, and logistics growth around DFW International Airport while preserving distinct urban identities in Dallas, Fort Worth, and the Collin County suburban boomtowns. Downtown Dallas and Uptown draw young professionals into walkable high-rise cores; Deep Ellum and Bishop Arts offer creative inbound corridors; Frisco, Plano, and McKinney serve families with well-regarded schools and master-planned communities. For California and Illinois transplants, the combination of no state income tax, lower housing costs than San Francisco or Chicago, and a diversified employer base makes DFW a prominent-three Texas destination in 2026 migration data.',
+        'The Dallas–Fort Worth metro anchors Texas\'s highest net inbound volume — a region that absorbed record corporate headquarters relocations, finance-sector expansion, and logistics growth around DFW International Airport while preserving distinct urban identities in Dallas, Fort Worth, and the Collin County suburban boomtowns. Downtown Dallas and Uptown draw young professionals into walkable high-rise cores; Deep Ellum and Bishop Arts offer creative inbound corridors; Frisco, Plano, and McKinney serve families with top-rated schools and master-planned communities. For California and Illinois transplants, the combination of no state income tax, lower housing costs than San Francisco or Chicago, and a diversified employer base makes DFW a top-three Texas destination in 2026 migration data.',
         'The inbound mix reflects that value proposition. Corporate transferees from New York and California discover they can afford a four-bedroom home in Collin County for what a coastal condo costs. Florida households move west on I-20 seeking four-season living without Florida humidity premiums. Compared to Austin\'s Silicon Hills tech premium or Houston\'s energy-sector cyclicality, DFW skews toward finance, corporate HQ, logistics, and the highest-volume interstate linehaul demand in Texas.',
         'If you are comparing DFW against Austin or Houston, factor in stronger corporate relocation volume (and tighter summer schedules), more Collin County new-build shuttle requirements, and whether your carrier maintains direct north Texas linehaul from your origin state. DFW\'s growth means delivery logistics vary dramatically between an Uptown loft, a Fort Worth historic bungalow, and a Frisco gated estate — document your exact address type when requesting quotes.',
       ],
@@ -125,7 +125,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
       paragraphs: [
         'Uptown, Victory Park, and downtown Dallas form the city\'s corporate inbound corridor — high-rise condos, walkable dining, and a younger demographic that skews toward finance and tech professionals. Moving here means planning around elevator reservations, building COI filings, and weekend move-in windows enforced by property management. Deep Ellum and Bishop Arts offer creative loft inventory with historic-district parking constraints.',
         'Fort Worth\'s Sundance Square, West 7th, and Cultural District serve households seeking urban walkability with a distinct western-metro identity and generally lower housing costs than Dallas proper. Arlington bridges both counties with entertainment-district proximity and strong family suburban inventory. Carriers experienced with Tarrant County historic homes and stadium-event traffic save delivery-day disputes.',
-        'Frisco, Plano, McKinney, and Allen concentrate the Collin County suburban boom — new-build subdivisions, well-regarded schools, and narrow streets that frequently require shuttle trucks. Whichever DFW neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Texas statewide hub to compare DFW with Austin, Houston, and San Antonio before finalizing your destination.',
+        'Frisco, Plano, McKinney, and Allen concentrate the Collin County suburban boom — new-build subdivisions, top-rated schools, and narrow streets that frequently require shuttle trucks. Whichever DFW neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Texas statewide hub to compare DFW with Austin, Houston, and San Antonio before finalizing your destination.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const dallasFortWorthTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const dallasFortWorthTxContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, and home-office equipment. Adjust expectations upward for Uptown high-rise elevator fees, Collin County new-build shuttle trucks, and Tarrant County gated-community accessorials.',
     },
     {
-      question: 'When should I plan a move to Dallas–Fort Worth?',
+      question: 'What is the best time of year to move to Dallas–Fort Worth?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Dallas, Tarrant, and Collin counties. Summer aligns with corporate relocation season (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak corporate transfer periods. Winter generally offers more flexible scheduling except around year-end corporate moves.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Dallas, Tarrant, and Collin counties. Summer aligns with corporate relocation season (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak corporate transfer periods. Winter generally offers more flexible scheduling except around year-end corporate moves.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

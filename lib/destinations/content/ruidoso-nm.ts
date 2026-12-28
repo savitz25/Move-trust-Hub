@@ -7,12 +7,12 @@ export const ruidosoNmContent: CityHubContent = {
     title:
       'Moving to Ruidoso, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ruidoso in Lincoln County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Sierra Blanca mountain resort, skiing, cabin-style retirement living, Lincoln National Forest access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ruidoso in Lincoln County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Sierra Blanca mountain resort, skiing, cabin-style retirement living, Lincoln National Forest access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ruidoso nm',
       'ruidoso nm movers',
       'cost to move to ruidoso new mexico',
-      'moving companies ruidoso nm',
+      'best moving companies ruidoso nm',
       'relocating to lincoln county nm',
       'ruidoso nm interstate moving cost 2026',
       'sierra blanca mountain resort moving',
@@ -81,15 +81,15 @@ export const ruidosoNmContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lincoln County as Texas and Arizona retirement relocation clusters, summer second-home closings, and Ski Apache shoulder-season moves compress carrier availability. Texas origins benefit from moderate US-70 corridor distances; California relocations involve longer transit windows. Ruidoso mountain-grade driveway accessorials, canyon long carries, cabin narrow-road shuttle requirements, and winter snow-season delivery constraints can add $350–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 88345 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lincoln County as Texas and Arizona retirement relocation clusters, summer second-home closings, and Ski Apache shoulder-season moves compress carrier availability. Texas origins benefit from moderate US-70 corridor distances; California relocations involve longer transit windows. Ruidoso mountain-grade driveway accessorials, canyon long carries, cabin narrow-road shuttle requirements, and winter snow-season delivery constraints can add $350–$2,400 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 88345 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas and Arizona retirement relocation clusters, summer second-home closings, and family moves before the school year. Spring and fall offer more flexible carrier windows on US-70 and NM 48 mountain routes. Book 6–10 weeks ahead for Alto Lakes and Upper Canyon closings during peak windows, and confirm winter delivery contingency language if your move spans November through March when Sierra Blanca roads may require rescheduling.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, Arizona, Colorado, and California are consistently among the largest origin states for Ruidoso relocations, driven by cabin-style retirement living appeal, Ski Apache recreation access, second-home and early-retirement migration, and households trading Colorado resort premiums or Arizona Sun Belt costs for Sierra Blanca mountain value.',
+      title: 'Top Inbound States',
+      body: 'Texas, Arizona, Colorado, and California consistently rank among the largest origin states for Ruidoso relocations, driven by cabin-style retirement living appeal, Ski Apache recreation access, second-home and early-retirement migration, and households trading Colorado resort premiums or Arizona Sun Belt costs for Sierra Blanca mountain value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const ruidosoNmContent: CityHubContent = {
       paragraphs: [
         'Lincoln County is the primary jurisdiction for Ruidoso city (ZIP 88345), Alto, and Capitan corridor addresses. Our Lincoln County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain-grade cabin deliveries, canyon long carries, and cross-state retirement closing coordination from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Ruidoso Sierra Blanca corridor. Pair a reputable interstate linehaul carrier with a Lincoln County local crew for final-mile shuttle service when your property, canyon driveway, or winter-road window requires it. Households still weighing New Mexico corridors should cross-link to our Alamogordo guide for White Sands military-family desert living, our Taos guide for artistic mountain-town character, our Las Cruces guide for southern college-town affordability, our Rio Rancho guide for Intel corridor growth, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 88345.',
-        'Cabin-style retirement living, Ski Apache recreation, and Lincoln National Forest access shape neighborhood preferences across Ruidoso. Retirees often target Alto Lakes and Upper Canyon for mountain views and recreation proximity. Second-home buyers gravitate toward midtown Ruidoso for walkable entertainment and easier final-mile logistics. Outdoor enthusiasts frequently choose Capitan and forest-edge parcels with trailhead access. Wherever you land in Lincoln County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Cabin-style retirement living, Ski Apache recreation, and Lincoln National Forest access shape neighborhood preferences across Ruidoso. Retirees often target Alto Lakes and Upper Canyon for mountain views and recreation proximity. Second-home buyers gravitate toward midtown Ruidoso for walkable entertainment and easier final-mile logistics. Outdoor enthusiasts frequently choose Capitan and forest-edge parcels with trailhead access. Wherever you land in Lincoln County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -147,7 +147,7 @@ export const ruidosoNmContent: CityHubContent = {
     },
     {
       title: 'Moving to Rio Rancho guide',
-      description: 'statewide New Mexico inbound market, Intel corridor, and Sandoval County affordability comparison.',
+      description: '#1 New Mexico inbound market, Intel corridor, and Sandoval County affordability comparison.',
       href: '/moving-to/new-mexico/rio-rancho-nm',
     },
     {
@@ -172,7 +172,7 @@ export const ruidosoNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const ruidosoNmContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include patio furniture, outdoor recreation equipment, and second-home furnishings. Adjust expectations upward for mountain-grade driveways, canyon long carries, and peak-season US-70 corridor scheduling.',
     },
     {
-      question: 'When should I plan a move to Ruidoso?',
+      question: 'What is the best time of year to move to Ruidoso?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer greater carrier availability into Lincoln County on mountain routes, outside peak winter snow on Sierra Blanca roads. Summer aligns with Texas and Arizona retirement relocation clusters and second-home closings (May–September) — book 6–10 weeks ahead during peak windows. Winter moves may require contingency language for snow-delayed final-mile deliveries on canyon grades.',
+        'Spring (March–May) and fall (October–November) typically offer the best carrier availability into Lincoln County on mountain routes, outside peak winter snow on Sierra Blanca roads. Summer aligns with Texas and Arizona retirement relocation clusters and second-home closings (May–September) — book 6–10 weeks ahead during peak windows. Winter moves may require contingency language for snow-delayed final-mile deliveries on canyon grades.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

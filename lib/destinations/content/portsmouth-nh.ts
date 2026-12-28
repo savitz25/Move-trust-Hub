@@ -7,12 +7,12 @@ export const portsmouthNhContent: CityHubContent = {
     title:
       'Moving to Portsmouth, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Portsmouth in Rockingham County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale coastal seaport, historic Market Square, premium Seacoast living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Portsmouth in Rockingham County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Upscale coastal seaport, historic Market Square, premium Seacoast living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to portsmouth nh',
       'portsmouth nh movers',
       'cost to move to portsmouth new hampshire',
-      'moving companies portsmouth nh',
+      'best moving companies portsmouth nh',
       'relocating to rockingham county nh',
       'portsmouth nh interstate moving cost 2026',
       'seacoast portsmouth relocation',
@@ -81,15 +81,15 @@ export const portsmouthNhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Rockingham County as Seacoast prestige closings, summer waterfront move-ins, and tourism traffic compress I-95 and Route 1 schedules. Massachusetts origins benefit from shorter Seacoast corridor distances; New York, Connecticut, and California relocations involve longer transit windows. Portsmouth historic-district shuttle staging, waterfront long carries, and narrow downtown accessorials can add $500–$3,200 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 03801 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Rockingham County as Seacoast prestige closings, summer waterfront move-ins, and tourism traffic compress I-95 and Route 1 schedules. Massachusetts origins benefit from shorter Seacoast corridor distances; New York, Connecticut, and California relocations involve longer transit windows. Portsmouth historic-district shuttle staging, waterfront long carries, and narrow downtown accessorials can add $500–$3,200 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 03801 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Seacoast prestige closings, summer waterfront move-ins, and tourism traffic along Route 1 and I-95. Spring and fall offer more flexible carrier windows on Seacoast corridor routes. Book 8–12 weeks ahead for downtown and waterfront closings during peak summer windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, Connecticut, and California are consistently among the largest origin states for Portsmouth relocations, driven by upscale Seacoast lifestyle, Market Square walkability, strong school reputation, biotech and healthcare corridor employment, and households trading shoreline premiums for tax-advantaged coastal prestige.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, Connecticut, and California consistently rank among the largest origin states for Portsmouth relocations, driven by upscale Seacoast lifestyle, Market Square walkability, strong school reputation, biotech and healthcare corridor employment, and households trading shoreline premiums for tax-advantaged coastal prestige.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const portsmouthNhContent: CityHubContent = {
       paragraphs: [
         'Rockingham County is the primary jurisdiction for Portsmouth city (ZIP 03801) and surrounding Seacoast communities. Our Rockingham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Portsmouth historic-district shuttle deliveries, waterfront accessorial protocols, and summer tourism scheduling coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Portsmouth Seacoast corridor. Pair a reputable interstate linehaul carrier with a Rockingham County local crew for final-mile shuttle service when your historic walk-up, narrow downtown street, or waterfront property requires it. Households still weighing New Hampshire corridors should cross-link to our Nashua guide for border-commuter comparison, our Manchester guide for urban Millyard living, our Concord guide for capital-region stability, our Rhode Island statewide hub for coastal comparison, our Massachusetts statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03801.',
-        'Seacoast lifestyle demand, biotech corridor hiring, and Massachusetts North Shore spillover shape neighborhood preferences across Portsmouth. Waterfront buyers often target South End and downtown-adjacent inventory. Families frequently choose West End Victorians for school proximity and neighborhood character. Hybrid commuters gravitate toward Pease Tradeport corridor subdivisions. Wherever you land in Portsmouth, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Seacoast lifestyle demand, biotech corridor hiring, and Massachusetts North Shore spillover shape neighborhood preferences across Portsmouth. Waterfront buyers often target South End and downtown-adjacent inventory. Families frequently choose West End Victorians for school proximity and neighborhood character. Hybrid commuters gravitate toward Pease Tradeport corridor subdivisions. Wherever you land in Portsmouth, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const portsmouthNhContent: CityHubContent = {
     },
     {
       title: 'Moving to Nashua guide',
-      description: 'widely known border city and Boston-commuter comparison.',
+      description: '#1 ranked border city and Boston-commuter comparison.',
       href: '/moving-to/new-hampshire/nashua-nh',
     },
     {
@@ -142,7 +142,7 @@ export const portsmouthNhContent: CityHubContent = {
     },
     {
       title: 'Moving to Bedford guide',
-      description: 'Affluent suburb and prominent-school southern-border comparison.',
+      description: 'Affluent suburb and top-school southern-border comparison.',
       href: '/moving-to/new-hampshire/bedford-nh',
     },
     {
@@ -167,7 +167,7 @@ export const portsmouthNhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const portsmouthNhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and waterfront equipment. Adjust expectations upward for historic-district shuttle staging, waterfront long carries, and narrow downtown accessorials.',
     },
     {
-      question: 'When should I plan a move to Portsmouth?',
+      question: 'What is the best time of year to move to Portsmouth?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Rockingham County on I-95 routes. Summer aligns with Seacoast prestige closings and waterfront move-ins (May–September) — book 8–12 weeks ahead during peak tourism windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Rockingham County on I-95 routes. Summer aligns with Seacoast prestige closings and waterfront move-ins (May–September) — book 8–12 weeks ahead during peak tourism windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

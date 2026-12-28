@@ -7,12 +7,12 @@ export const queenCreekAzContent: CityHubContent = {
     title:
       'Moving to Queen Creek, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Queen Creek or the fast-growing East Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Queen Creek or the fast-growing East Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to queen creek az',
       'queen creek movers',
       'cost to move to queen creek',
-      'moving companies queen creek arizona',
+      'best moving companies queen creek arizona',
       'relocating to east valley queen creek',
       'california to queen creek moving',
       'queen creek interstate moving cost 2026',
@@ -27,7 +27,7 @@ export const queenCreekAzContent: CityHubContent = {
   heroSubheadline:
     'Queen Creek — one of the fastest-growing family destinations in the East Valley — draws California, Illinois, Washington, and Texas households with upscale suburban neighborhoods, strong community identity, excellent schools, and a small-town feel minutes from Chandler\'s Silicon Desert employers and Gilbert\'s heritage district charm. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Queen Creek is among the highest-growth inbound suburbs in Maricopa County for 2026, attracting families who want newer construction, larger lots, and a tight-knit community atmosphere without sacrificing East Valley employment access. Whether you are relocating from Los Angeles, Minneapolis, Seattle, or Dallas to a Sossaman Estates home, a Hastings Farms subdivision, or a San Tan Valley corridor property, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Queen Creek ranks among the highest-growth inbound suburbs in Maricopa County for 2026, attracting families who want newer construction, larger lots, and a tight-knit community atmosphere without sacrificing East Valley employment access. Whether you are relocating from Los Angeles, Minneapolis, Seattle, or Dallas to a Sossaman Estates home, a Hastings Farms subdivision, or a San Tan Valley corridor property, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Queen Creek moves involve fast-growth suburban logistics that generic Arizona guides overlook: new-build streets that prohibit 53-foot trailers, active construction zones near expanding corridors, summer heat limiting crew hours, and HOA move-day scheduling across master-planned communities — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Queen Creek proper, San Tan Valley corridor communities, Schnepf Farms area neighborhoods, and the broader Maricopa County East Valley footprint. Interstate shipments into Queen Creek frequently involve shuttle trucks, HOA move-in certificates, and early-morning summer scheduling — factors that affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
@@ -85,15 +85,15 @@ export const queenCreekAzContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Queen Creek\'s fast-growth housing stock — newer four-bedroom floor plans, three-car garages, and desert landscaping packages — often pushes cubic footage above established Gilbert or Tempe averages while remaining below Scottsdale luxury premiums. Peak season (May–September) adds 15–25% to interstate linehaul rates, and summer heat limits loading to early-morning windows. Shuttle trucks on new-build streets, HOA move-in certificates, and construction-zone access delays can add $300–$1,600 at destination. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Queen Creek\'s fast-growth housing stock — newer four-bedroom floor plans, three-car garages, and desert landscaping packages — often pushes cubic footage above established Gilbert or Tempe averages while remaining below Scottsdale luxury premiums. Peak season (May–September) adds 15–25% to interstate linehaul rates, and summer heat limits loading to early-morning windows. Shuttle trucks on new-build streets, HOA move-in certificates, and construction-zone access delays can add $300–$1,600 at destination. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Queen Creek and the East Valley. Book 8–12 weeks ahead for summer closings in fast-growing subdivisions where delivery windows compete with ongoing construction traffic. June–August heat restricts loading crews to early-morning slots. October–April offers more flexible scheduling for family moves.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Illinois, Washington, and Texas are consistently among the largest origin states for Queen Creek relocations, driven by family migration seeking upscale suburban living, Chandler and Gilbert employment proximity, Midwest outmigration chasing warmth and community, and remote workers drawn to newer construction at East Valley price points.',
+      title: 'Top Inbound States',
+      body: 'California, Illinois, Washington, and Texas consistently rank among the largest origin states for Queen Creek relocations, driven by family migration seeking upscale suburban living, Chandler and Gilbert employment proximity, Midwest outmigration chasing warmth and community, and remote workers drawn to newer construction at East Valley price points.',
     },
     {
       title: 'Local vs. Interstate',
@@ -122,7 +122,7 @@ export const queenCreekAzContent: CityHubContent = {
       heading: 'County-level mover coverage across the Queen Creek corridor',
       paragraphs: [
         'Queen Creek sits within Maricopa County at the southeastern edge of the East Valley, bordered by Gilbert to the north, Chandler to the west, and expanding development corridors toward San Tan Valley and Pinal County. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the shuttle-truck and HOA logistics common in Queen Creek\'s master-planned communities.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Queen Creek against Gilbert for heritage-district charm and broadly recognized schools, Chandler for Silicon Desert tech-employment proximity, and Buckeye or Maricopa for West Valley and Pinal County affordability alternatives — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your new-build subdivision, gated community, or construction-adjacent street requires final-mile shuttle service.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Queen Creek against Gilbert for heritage-district charm and top-ranked schools, Chandler for Silicon Desert tech-employment proximity, and Buckeye or Maricopa for West Valley and Pinal County affordability alternatives — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your new-build subdivision, gated community, or construction-adjacent street requires final-mile shuttle service.',
       ],
     },
   ],
@@ -136,7 +136,7 @@ export const queenCreekAzContent: CityHubContent = {
     {
       title: 'Moving to Gilbert, AZ',
       description:
-        'A suburb to consider with heritage district character and school context north of Queen Creek.',
+        'Best Places to Live suburb with heritage district charm and top-tier schools north of Queen Creek.',
       href: '/moving-to/arizona/gilbert-az',
     },
     {
@@ -164,7 +164,7 @@ export const queenCreekAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -186,7 +186,7 @@ export const queenCreekAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,100 comparing four FMCSA-licensed carriers on the same inventory. The Hastings Farms shuttle truck fee was quoted upfront — our cul-de-sac could not fit a 53-foot trailer and we knew that before booking.',
+        'We saved $2,100 comparing four carriers’ FMCSA records on the same inventory. The Hastings Farms shuttle truck fee was quoted upfront — our cul-de-sac could not fit a 53-foot trailer and we knew that before booking.',
       name: 'Amanda & Derek S.',
       detail: 'Relocated from Los Angeles to Queen Creek · June 2026',
     },
@@ -210,7 +210,7 @@ export const queenCreekAzContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include patio furniture, garage contents, backyard play structures, and desert landscaping items common in Queen Creek\'s newer homes. Adjust expectations upward for shuttle trucks on new-build streets, HOA accessorials, summer heat scheduling, and construction-zone delays.',
     },
     {
-      question: 'When should I plan a move to Queen Creek?',
+      question: 'What is the best time of year to move to Queen Creek?',
       answer:
         'October through April offers lower seasonal demand, more flexible delivery windows, and comfortable loading temperatures — ideal for family moves into fast-growing subdivisions. May through September is peak season with 15–25% higher pricing and tighter crew availability. June–August heat often restricts loading to early-morning slots. If you must move in summer, book 8–12 weeks ahead and confirm heat-scheduling and shuttle-truck language in your estimate.',
     },

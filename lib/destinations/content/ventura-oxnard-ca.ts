@@ -7,13 +7,13 @@ export const venturaOxnardCaContent: CityHubContent = {
     title:
       'Moving to Ventura & Oxnard, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ventura or Oxnard? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Coastal Ventura County, agriculture, aerospace, between LA and Santa Barbara. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ventura or Oxnard? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Coastal Ventura County, agriculture, aerospace, between LA and Santa Barbara. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ventura ca',
       'moving to oxnard ca',
       'ventura county movers',
       'cost to move to ventura oxnard',
-      'moving companies ventura california',
+      'best moving companies ventura california',
       'relocating to ventura county',
       'oxnard port city moving',
       'ventura oxnard interstate moving cost 2026',
@@ -28,8 +28,8 @@ export const venturaOxnardCaContent: CityHubContent = {
   heroSubheadline:
     'Ventura and Oxnard anchor coastal Ventura County — a corridor that blends Pacific shoreline, fertile agricultural flatlands, and aerospace heritage between Los Angeles and Santa Barbara. Households priced out of LA County\'s western suburbs find beach-town character in Ventura\'s downtown and pier district, port-logistics employment in Oxnard, and Camarillo-to-Thousand Oaks suburban balance along the 101 freeway. Naval Base Ventura County, strawberry fields, and Channel Islands views define a market that keeps California coastal living accessible without San Diego or Bay Area price tags. Our independent directory lets you compare FMCSA-licensed interstate movers serving Ventura County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Ventura and Oxnard are among the most strategic affordable-coastal inbound destinations in Southern California for 2026. Whether you are relocating from Los Angeles for housing relief, from the Bay Area for a slower coastal pace, from Texas on an aerospace or logistics transfer, or from the Central Valley for ocean proximity, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Ventura and Oxnard rank among the most strategic affordable-coastal inbound destinations in Southern California for 2026. Whether you are relocating from Los Angeles for housing relief, from the Bay Area for a slower coastal pace, from Texas on an aerospace or logistics transfer, or from the Central Valley for ocean proximity, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Ventura, Oxnard, Camarillo, Thousand Oaks, and surrounding Ventura County communities along Highway 101 and the Pacific Coast Highway corridor. Interstate shipments into Ventura County often involve agricultural-property long carries, coastal fog-season loading windows, port-adjacent industrial deliveries, and LA spillover demand on shared I-5 and 101 lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const venturaOxnardCaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Ventura County. Intrastate moves from Los Angeles and the Bay Area involve shorter linehaul but competitive carrier demand on Highway 101. Agricultural-property long carries, Oxnard port-area access constraints, and coastal hillside driveways in Ventura can add $200–$1,200 at destination. Ranges reflect Texas, Arizona, intrastate California, and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Ventura County. Intrastate moves from Los Angeles and the Bay Area involve shorter linehaul but competitive carrier demand on Highway 101. Agricultural-property long carries, Oxnard port-area access constraints, and coastal hillside driveways in Ventura can add $200–$1,200 at destination. Ranges reflect Texas, Arizona, intrastate California, and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Ventura County as LA spillover buyers, summer family moves, and agricultural-season employment transitions converge on the 101 corridor. Book 8–12 weeks ahead for coastal closings. June Gloom coastal fog can occasionally affect morning loading windows — confirm scheduling flexibility in your estimate.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California (intrastate from LA and Bay Area), Texas, Arizona, and Oregon are consistently among the largest origin states for Ventura/Oxnard relocations, driven by coastal housing relief versus Los Angeles, aerospace and port-logistics hiring, agricultural industry employment, and households staying in-state rather than leaving for Texas or Arizona.',
+      title: 'Top Inbound States',
+      body: 'California (intrastate from LA and Bay Area), Texas, Arizona, and Oregon consistently rank among the largest origin states for Ventura/Oxnard relocations, driven by coastal housing relief versus Los Angeles, aerospace and port-logistics hiring, agricultural industry employment, and households staying in-state rather than leaving for Texas or Arizona.',
     },
     {
       title: 'Local vs. Interstate',
@@ -155,7 +155,7 @@ export const venturaOxnardCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const venturaOxnardCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We left the San Fernando Valley for Ventura and compared four FMCSA-licensed carriers on identical inventory. The hillside long-carry fee at our new place was quoted upfront — no delivery-day surprises on the pier-adjacent street.',
+        'We left the San Fernando Valley for Ventura and compared four carriers’ FMCSA records on identical inventory. The hillside long-carry fee at our new place was quoted upfront — no delivery-day surprises on the pier-adjacent street.',
       name: 'Elena & Roberto V.',
       detail: 'Intrastate move from LA to Ventura · June 2026',
     },
@@ -201,7 +201,7 @@ export const venturaOxnardCaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and agricultural-equipment storage common in Ventura County households. Adjust expectations upward for hillside long carries in Ventura, Oxnard Plain driveway distances, and Camarillo HOA shuttle requirements.',
     },
     {
-      question: 'When should I plan a move to Ventura County?',
+      question: 'What is the best time of year to move to Ventura County?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows, though winter rain can occasionally affect coastal loading. May through September is peak season with 15–25% higher pricing and tighter crew availability as LA spillover buyers and summer family moves converge on the 101 corridor. June coastal fog may limit morning loading — if you must move in summer, book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },

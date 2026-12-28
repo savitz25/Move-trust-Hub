@@ -7,12 +7,12 @@ export const tacomaWaContent: CityHubContent = {
     title:
       'Moving to Tacoma, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Tacoma in Pierce County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Gritty-chic maritime, Stadium District, Proctor, North End, Ruston Way. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Tacoma in Pierce County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Gritty-chic maritime, Stadium District, Proctor, North End, Ruston Way. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tacoma wa',
       'tacoma washington movers',
       'cost to move to tacoma washington',
-      'moving companies tacoma wa',
+      'best moving companies tacoma wa',
       'relocating to pierce county tacoma',
       'tacoma wa interstate moving cost 2026',
       'stadium district tacoma movers',
@@ -81,15 +81,15 @@ export const tacomaWaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Pierce County as school-year closing clusters, Ruston Way summer waterfront move-in windows, and California-Oregon spillover family relocations compress I-5 South Sound schedules. Tacoma commands Puget Sound value-tier pricing — linehaul and destination accessorials typically run below Bellevue and Redmond from the same origin while exceeding inland Spokane Valley corridors. Stadium District narrow-block shuttle staging, Ruston Way waterfront long carries, and North End hillside driveway accessorials can add $350–$2,800 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 98402 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Pierce County as school-year closing clusters, Ruston Way summer waterfront move-in windows, and California-Oregon spillover family relocations compress I-5 South Sound schedules. Tacoma commands Puget Sound value-tier pricing — linehaul and destination accessorials typically run below Bellevue and Redmond from the same origin while exceeding inland Spokane Valley corridors. Stadium District narrow-block shuttle staging, Ruston Way waterfront long carries, and North End hillside driveway accessorials can add $350–$2,800 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 98402 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Pierce County school-district closing clusters, Ruston Way waterfront move-in windows, and California spillover family relocations. August school-year peaks compress carrier availability on I-5 and Tacoma Narrows corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for North End closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Oregon, Idaho, Texas, New York, and Florida are consistently among the largest origin states for Tacoma relocations, driven by gritty-chic maritime culture, Pierce County value-tier affordability, Stadium District walkability, and households trading Seattle-Bellevue premiums, Portland costs, and coastal metro price tags for South Sound inventory.',
+      title: 'Top Inbound States',
+      body: 'California, Oregon, Idaho, Texas, New York, and Florida consistently rank among the largest origin states for Tacoma relocations, driven by gritty-chic maritime culture, Pierce County value-tier affordability, Stadium District walkability, and households trading Seattle-Bellevue premiums, Portland costs, and coastal metro price tags for South Sound inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const tacomaWaContent: CityHubContent = {
       paragraphs: [
         'Pierce County is the primary jurisdiction for Tacoma (ZIP 98402), Lakewood, Puyallup, and surrounding South Sound communities. Our Pierce County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with North End hillside shuttle deliveries, Stadium District narrow-street protocols, and Ruston Way waterfront accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest lanes from California, Oregon, Idaho, and Texas into the Tacoma South Sound corridor. Pair a reputable interstate linehaul carrier with a Pierce County local crew for final-mile shuttle service when your North End hillside home, Stadium District walk-up, or Ruston Way waterfront condo requires it. Households still weighing Washington destinations should cross-link to our Seattle guide for urban Puget Sound comparison, our Bellevue guide for tech-and-luxury Eastside inventory, our Redmond guide for Microsoft campus corridors, our Vancouver guide for Columbia River tax-straddling sanctuary living, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98402.',
-        'Port-economy employment density, Pierce County school-boundary demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Tacoma. Healthcare and logistics professionals often target North End and Proctor for school-outcome prestige and deliberate South Sound commute alignment. Families prioritizing Stadium District arts culture gravitate toward walkable restaurant corridors while preserving Pierce County catchments. California, Texas, New York, and Florida remote workers frequently choose Ruston Way and Proctor corridor homes for craftsman and waterfront inventory at lower carrying costs than King County metros — Tacoma\'s value-tier positioning is a deliberate trade-off households model before booking movers. Wherever you land in Tacoma, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Port-economy employment density, Pierce County school-boundary demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Tacoma. Healthcare and logistics professionals often target North End and Proctor for school-outcome prestige and deliberate South Sound commute alignment. Families prioritizing Stadium District arts culture gravitate toward walkable restaurant corridors while preserving Pierce County catchments. California, Texas, New York, and Florida remote workers frequently choose Ruston Way and Proctor corridor homes for craftsman and waterfront inventory at lower carrying costs than King County metros — Tacoma\'s value-tier positioning is a deliberate trade-off households model before booking movers. Wherever you land in Tacoma, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const tacomaWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const tacomaWaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for North End hillside shuttle truck staging, Stadium District narrow-block long carries, and Ruston Way waterfront building coordination fees.',
     },
     {
-      question: 'When should I plan a move to Tacoma?',
+      question: 'What is the best time of year to move to Tacoma?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Pierce County on I-5 routes. Summer aligns with school-year closing clusters and Ruston Way waterfront move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Pierce County on I-5 routes. Summer aligns with school-year closing clusters and Ruston Way waterfront move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const harrisburgSdContent: CityHubContent = {
     title:
       'Moving to Harrisburg, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Harrisburg in Lincoln County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive master-planned growth, Liberty Elementary corridor, new subdivisions, Sioux Falls metro spillover. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Harrisburg in Lincoln County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Explosive master-planned growth, Liberty Elementary corridor, new subdivisions, Sioux Falls metro spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to harrisburg sd',
       'harrisburg south dakota movers',
       'cost to move to harrisburg south dakota',
-      'moving companies harrisburg sd',
+      'best moving companies harrisburg sd',
       'relocating to lincoln county sd',
       'harrisburg sd interstate moving cost 2026',
       'sioux falls metro harrisburg relocation',
@@ -26,7 +26,7 @@ export const harrisburgSdContent: CityHubContent = {
       '2026 interstate moving costs to Harrisburg SD by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Harrisburg anchors Lincoln County as South Dakota\'s fastest-building suburban corridor — an explosive master-planned growth market where Liberty Elementary school-boundary prestige, new-subdivision builder inventory, I-29 Sioux Falls metro spillover, and nationally recognized family outcomes draw households from Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida in 2026. Buyers trading Twin Cities carrying costs, Des Moines suburban premiums, or coastal metro price tags discover Harrisburg as a deliberate growth-suburb play: newer-build colonials, HOA-governed move-day culture, and housing inventory that commands growth-tier premiums because Lincoln County fundamentals justify them. Our independent directory lets you compare FMCSA-licensed interstate movers serving Harrisburg (ZIP 57032), Liberty Elementary corridor neighborhoods, new subdivisions, and surrounding Lincoln County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Harrisburg anchors Lincoln County as South Dakota\'s fastest-building suburban corridor — an explosive master-planned growth market where Liberty Elementary school-boundary prestige, new-subdivision builder inventory, I-29 Sioux Falls metro spillover, and nationally ranked family outcomes draw households from Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida in 2026. Buyers trading Twin Cities carrying costs, Des Moines suburban premiums, or coastal metro price tags discover Harrisburg as a deliberate growth-suburb play: newer-build colonials, HOA-governed move-day culture, and housing inventory that commands growth-tier premiums because Lincoln County fundamentals justify them. Our independent directory lets you compare FMCSA-licensed interstate movers serving Harrisburg (ZIP 57032), Liberty Elementary corridor neighborhoods, new subdivisions, and surrounding Lincoln County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Harrisburg has posted among South Dakota\'s highest-intent suburban inbound profiles — an explosive growth story where master-planned builder activity, Liberty Elementary corridor demand, and consistent spillover from Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida metros converge for households seeking Mount Rushmore State school quality without sacrificing Sioux Falls employment access in 2026. Whether you are accepting a Sioux Falls corporate transfer into a new-subdivision colonial, relocating a Minnesota family from the Twin Cities into a Liberty Elementary corridor ranch, moving from Iowa into a Harrisburg master-planned cul-de-sac, downsizing from a New York metro into a patio-home inventory, or joining a Texas technology household targeting Lincoln County school outcomes, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Harrisburg moves involve Lincoln County logistics that generic South Dakota guides overlook: master-planned HOA move-day reservations, builder closing clusters on the Sioux Falls corridor, cul-de-sac shuttle staging on new subdivisions, Liberty Elementary corridor gate coordination, and August school-year closing compression — all legitimate cost drivers that should appear in writing before you book.',
@@ -81,15 +81,15 @@ export const harrisburgSdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lincoln County as school-year closing clusters, Harrisburg builder move-in windows, and Minnesota-Iowa spillover family relocations compress I-29 and Sioux Falls corridor schedules. Harrisburg commands growth-suburb premium tier pricing — linehaul and destination accessorials often exceed Brookings and Watertown from the same origin. Liberty Elementary corridor cul-de-sac shuttle truck staging, new-subdivision HOA move-day reservations, and builder closing-date alignment can add $400–$3,000 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 57032 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lincoln County as school-year closing clusters, Harrisburg builder move-in windows, and Minnesota-Iowa spillover family relocations compress I-29 and Sioux Falls corridor schedules. Harrisburg commands growth-suburb premium tier pricing — linehaul and destination accessorials often exceed Brookings and Watertown from the same origin. Liberty Elementary corridor cul-de-sac shuttle truck staging, new-subdivision HOA move-day reservations, and builder closing-date alignment can add $400–$3,000 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 57032 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Lincoln County school-district closing clusters, Harrisburg builder move-in windows, and Minnesota-Iowa spillover family relocations. August school-year peaks compress carrier availability on I-29 and Harrisburg Boulevard corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for new-subdivision closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Harrisburg relocations, driven by explosive master-planned growth, Liberty Elementary school outcomes, Sioux Falls employment proximity, and households trading Twin Cities, Des Moines, and coastal premiums for Lincoln County\'s newest-build suburban inventory.',
+      title: 'Top Inbound States',
+      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Harrisburg relocations, driven by explosive master-planned growth, Liberty Elementary school outcomes, Sioux Falls employment proximity, and households trading Twin Cities, Des Moines, and coastal premiums for Lincoln County\'s newest-build suburban inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const harrisburgSdContent: CityHubContent = {
       paragraphs: [
         'Lincoln County is the primary jurisdiction for Harrisburg (ZIP 57032), Tea, and surrounding Sioux Falls metro suburban communities. Our Lincoln County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-subdivision cul-de-sac shuttle deliveries, Liberty Elementary corridor HOA protocols, and master-planned builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Minnesota, Iowa, Nebraska, and Colorado into the Harrisburg Lincoln corridor. Pair a reputable interstate linehaul carrier with a Lincoln County local crew for final-mile shuttle service when your new-subdivision cul-de-sac, Liberty Elementary corridor HOA-gated home, or builder inventory requires it. Households still weighing South Dakota destinations should cross-link to our Sioux Falls guide for economic powerhouse and Big Sioux River comparison, our Tea guide for neighborly commuter safe-haven corridors, our Brandon guide for premium Brandon Valley school enclave inventory, our Rapid City guide for Black Hills gateway living, our Brookings guide for SDSU brainy college-town culture, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57032.',
-        'Sioux Falls employment density, Liberty Elementary school-boundary demand, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Harrisburg. Corporate professionals often target new subdivisions and Liberty Elementary corridor inventory for school-outcome prestige and deliberate Sioux Falls commute alignment. Families prioritizing newest-build inventory gravitate toward master-planned cul-de-sacs while preserving Lincoln County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Harrisburg builder corridors for newer-build inventory at lower carrying costs than coastal metros — though still at growth-suburb premiums versus eastern South Dakota college-town alternatives. Wherever you land in Harrisburg, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Sioux Falls employment density, Liberty Elementary school-boundary demand, and Minnesota-Iowa affordable-housing spillover shape neighborhood preferences across Harrisburg. Corporate professionals often target new subdivisions and Liberty Elementary corridor inventory for school-outcome prestige and deliberate Sioux Falls commute alignment. Families prioritizing newest-build inventory gravitate toward master-planned cul-de-sacs while preserving Lincoln County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Harrisburg builder corridors for newer-build inventory at lower carrying costs than coastal metros — though still at growth-suburb premiums versus eastern South Dakota college-town alternatives. Wherever you land in Harrisburg, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const harrisburgSdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const harrisburgSdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for new-subdivision cul-de-sac shuttle truck staging, Liberty Elementary corridor HOA move-day reservations, and builder closing-date alignment accessorials.',
     },
     {
-      question: 'When should I plan a move to Harrisburg?',
+      question: 'What is the best time of year to move to Harrisburg?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Lincoln County on I-29 routes. Summer aligns with school-year closing clusters and Harrisburg builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Lincoln County on I-29 routes. Summer aligns with school-year closing clusters and Harrisburg builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Iowa origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const dubuqueIaContent: CityHubContent = {
     title:
       'Moving to Dubuque, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Dubuque in Dubuque County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Mississippi River jewel, historic architecture, Cable Car district, riverfront living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Dubuque in Dubuque County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Mississippi River jewel, historic architecture, Cable Car district, riverfront living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to dubuque ia',
       'dubuque ia movers',
       'cost to move to dubuque iowa',
-      'moving companies dubuque ia',
+      'best moving companies dubuque ia',
       'relocating to dubuque county ia',
       'dubuque ia interstate moving cost 2026',
       'mississippi river dubuque relocation',
@@ -26,11 +26,11 @@ export const dubuqueIaContent: CityHubContent = {
       '2026 interstate moving costs to Dubuque IA by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Dubuque anchors Dubuque County as Iowa\'s Mississippi River jewel — a bluff-prominent city where historic Cable Car district architecture, Washington Street restaurant corridors, Eagle Point riverfront views, and tri-state border access draw households from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida in 2026. Buyers trading Chicagoland or coastal premiums discover Dubuque as a deliberate river-city relocation play: limestone bluff character, National Mississippi River Museum culture, and housing stock from Victorian Cable Car rowhomes to Eagle Point estates without major-metro carrying costs. Our independent directory lets you compare FMCSA-licensed interstate movers serving Dubuque (ZIP 52001), the Cable Car district, Washington Street, Eagle Point, and surrounding Dubuque County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Dubuque anchors Dubuque County as Iowa\'s Mississippi River jewel — a bluff-top city where historic Cable Car district architecture, Washington Street restaurant corridors, Eagle Point riverfront views, and tri-state border access draw households from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida in 2026. Buyers trading Chicagoland or coastal premiums discover Dubuque as a deliberate river-city relocation play: limestone bluff character, National Mississippi River Museum culture, and housing stock from Victorian Cable Car rowhomes to Eagle Point estates without major-metro carrying costs. Our independent directory lets you compare FMCSA-licensed interstate movers serving Dubuque (ZIP 52001), the Cable Car district, Washington Street, Eagle Point, and surrounding Dubuque County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Dubuque has emerged as Dubuque County\'s highest-volume inbound market — a Mississippi bluff city where riverfront recreation, historic architecture preservation, and tri-state border employment converge for households relocating from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida in 2026. Whether you are accepting a healthcare or manufacturing transfer along the river corridor, relocating from Chicago into a Cable Car district Victorian, moving a Wisconsin family into an Eagle Point colonial, or downsizing from a California metro into a Washington Street condo, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Dubuque moves involve Dubuque County logistics that generic Iowa guides overlook: bluff-street shuttle staging on steep grades, Cable Car district narrow-block parking restrictions, Mississippi River bridge corridor congestion, Washington Street loading-zone windows, and Eagle Point driveway accessorials on hillside lots — all legitimate cost drivers that should appear in writing before you book.',
-    'This guide covers movers serving Dubuque (ZIP 52001), the Cable Car district, Washington Street, Eagle Point, and surrounding Dubuque County neighborhoods — with cross-links to Cedar Rapids, Decorah, Iowa City, and Des Moines for households still comparing Iowa corridors. Interstate deliveries into Victorian rowhomes, riverfront condos, and bluff-prominent colonials frequently require shuttle trucks, long carries, and closing-date alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/iowa.',
+    'This guide covers movers serving Dubuque (ZIP 52001), the Cable Car district, Washington Street, Eagle Point, and surrounding Dubuque County neighborhoods — with cross-links to Cedar Rapids, Decorah, Iowa City, and Des Moines for households still comparing Iowa corridors. Interstate deliveries into Victorian rowhomes, riverfront condos, and bluff-top colonials frequently require shuttle trucks, long carries, and closing-date alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/iowa.',
   ],
   routeLinks: [
     {
@@ -81,15 +81,15 @@ export const dubuqueIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dubuque County as tri-state border closing clusters, river-corridor transfer cycles, and summer family relocations compress bluff-street delivery schedules. Illinois and Wisconsin origins benefit from short eastern-Iowa distances — many Dubuque inbound moves are regional rather than fully cross-country. Cable Car district long carries, Washington Street loading-zone accessorials, and Eagle Point bluff-street shuttle staging can add $400–$2,800 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 52001 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dubuque County as tri-state border closing clusters, river-corridor transfer cycles, and summer family relocations compress bluff-street delivery schedules. Illinois and Wisconsin origins benefit from short eastern-Iowa distances — many Dubuque inbound moves are regional rather than fully cross-country. Cable Car district long carries, Washington Street loading-zone accessorials, and Eagle Point bluff-street shuttle staging can add $400–$2,800 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 52001 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Dubuque County closing clusters, river-corridor corporate relocations, and family moves before the academic year. Spring and fall offer more flexible carrier windows on US-20 and US-61 corridors. Book 6–10 weeks ahead for Cable Car district and Eagle Point closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Wisconsin, Minnesota, California, Texas, New York, and Florida are consistently among the largest origin states for Dubuque relocations, driven by Mississippi River lifestyle appeal, historic architecture inventory, tri-state border employment, healthcare and manufacturing hiring, and households trading coastal and Chicagoland premiums for Dubuque County bluff-city character.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Wisconsin, Minnesota, California, Texas, New York, and Florida consistently rank among the largest origin states for Dubuque relocations, driven by Mississippi River lifestyle appeal, historic architecture inventory, tri-state border employment, healthcare and manufacturing hiring, and households trading coastal and Chicagoland premiums for Dubuque County bluff-city character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,10 +100,10 @@ export const dubuqueIaContent: CityHubContent = {
     {
       heading: 'Why river-city enthusiasts and tri-state commuters are moving to Dubuque in 2026',
       paragraphs: [
-        'Dubuque has posted among Iowa\'s strongest eastern-river inbound profiles — a Dubuque County growth story powered by Mississippi bluff architecture, National Mississippi River Museum cultural density, and tri-state border access that keeps Illinois and Wisconsin careers within practical commuting distance. Buyers priced out of Chicagoland, Milwaukee corridors, and coastal metros discover they can target Cable Car district Victorians, Washington Street condos, or Eagle Point bluff-prominent colonials while preserving career flexibility through a city that functions as Iowa\'s most architecturally distinctive river community.',
+        'Dubuque has posted among Iowa\'s strongest eastern-river inbound profiles — a Dubuque County growth story powered by Mississippi bluff architecture, National Mississippi River Museum cultural density, and tri-state border access that keeps Illinois and Wisconsin careers within practical commuting distance. Buyers priced out of Chicagoland, Milwaukee corridors, and coastal metros discover they can target Cable Car district Victorians, Washington Street condos, or Eagle Point bluff-top colonials while preserving career flexibility through a city that functions as Iowa\'s most architecturally distinctive river community.',
         'The inbound mix reflects that river-city-and-heritage value proposition. Illinois spillover households from Chicagoland and Quad Cities corridors target Dubuque for US-20 convenience and housing at meaningful discounts versus comparable river towns. Wisconsin buyers cross the border for Dubuque County bluff architecture with shorter commutes than many Milwaukee alternatives. Healthcare and manufacturing professionals joining corridor employers appreciate Washington Street walkability and riverfront trail access. Remote workers from California, Texas, New York, and Florida trade coastal metros for a city that still feels connected to Midwest river culture while offering Eagle Point views and genuine small-city intentionality.',
         'Dubuque County\'s city footprint extends well beyond ZIP 52001. The Cable Car district captures Victorian limestone architecture, historic funicular adjacency, and the city\'s most visible inbound heritage character. Washington Street delivers downtown restaurant corridors, adaptive-reuse condos, and walkable urban energy along the bluff. Eagle Point serves established families with river-view inventory, hillside lot accessorials, and proximity to Julien Dubuque Monument trails. Each address type creates different final-mile requirements — a Cable Car district narrow-street carry, a Washington Street loading-zone delivery, and an Eagle Point bluff-street shuttle truck should never share the same accessorial assumptions.',
-        'If you are comparing Dubuque against Cedar Rapids, Decorah, or Galena-area alternatives, factor in bluff-street grade constraints, tri-state border commute alignment, river-corridor flood awareness, and whether your carrier maintains direct linehaul from your origin state on US-20 or US-61 corridors. Dubuque\'s mix of Victorian rowhomes, downtown condos, and bluff-prominent colonials means delivery logistics vary dramatically between a Cable Car district long carry, a Washington Street shuttle staging point, and an Eagle Point hillside driveway delivery — document your exact address type when requesting quotes.',
+        'If you are comparing Dubuque against Cedar Rapids, Decorah, or Galena-area alternatives, factor in bluff-street grade constraints, tri-state border commute alignment, river-corridor flood awareness, and whether your carrier maintains direct linehaul from your origin state on US-20 or US-61 corridors. Dubuque\'s mix of Victorian rowhomes, downtown condos, and bluff-top colonials means delivery logistics vary dramatically between a Cable Car district long carry, a Washington Street shuttle staging point, and an Eagle Point hillside driveway delivery — document your exact address type when requesting quotes.',
       ],
     },
     {
@@ -120,7 +120,7 @@ export const dubuqueIaContent: CityHubContent = {
       paragraphs: [
         'Dubuque County is the primary jurisdiction for Dubuque (ZIP 52001) and surrounding Mississippi bluff communities along the tri-state border. Our Dubuque County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Cable Car district street-access constraints, Washington Street loading-zone protocols, and Eagle Point bluff-street shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated US-20 corridor lanes from Illinois, Wisconsin, Minnesota, California, Texas, New York, and Florida into Dubuque County. Pair a reputable interstate linehaul carrier with a Dubuque County local crew for final-mile shuttle service when your Cable Car district Victorian, Washington Street condo, or Eagle Point hillside lot requires it. Households still weighing Iowa destinations should cross-link to our Cedar Rapids guide for Five Seasons manufacturing-hub comparison, our Decorah guide for Driftless Region outdoor living, our Iowa City guide for university-town culture, our Des Moines guide for capital-city corporate corridor inventory, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52001.',
-        'Tri-state commuter demand, river-corridor transfer volume, and historic-architecture buying shape neighborhood preferences across Dubuque. Young professionals and creatives often target Washington Street and the Cable Car district for walkable density. Illinois and Wisconsin spillover buyers frequently choose Eagle Point colonials for bluff views at lower per-square-foot costs than comparable river towns. Families prioritizing schools and views gravitate toward Eagle Point inventory. Wherever you land in Dubuque, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Tri-state commuter demand, river-corridor transfer volume, and historic-architecture buying shape neighborhood preferences across Dubuque. Young professionals and creatives often target Washington Street and the Cable Car district for walkable density. Illinois and Wisconsin spillover buyers frequently choose Eagle Point colonials for bluff views at lower per-square-foot costs than comparable river towns. Families prioritizing schools and views gravitate toward Eagle Point inventory. Wherever you land in Dubuque, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const dubuqueIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const dubuqueIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Cable Car district long carries, Washington Street loading-zone accessorials, and Eagle Point bluff-street shuttle truck staging.',
     },
     {
-      question: 'When should I plan a move to Dubuque?',
+      question: 'What is the best time of year to move to Dubuque?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Dubuque County on US-20 and US-61 routes. Summer aligns with tri-state border closing clusters and school-year move windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate hiring from Illinois and Wisconsin origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Dubuque County on US-20 and US-61 routes. Summer aligns with tri-state border closing clusters and school-year move windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate hiring from Illinois and Wisconsin origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

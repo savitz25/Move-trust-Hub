@@ -7,12 +7,12 @@ export const bocaRatonFlContent: CityHubContent = {
     title:
       'Moving to Boca Raton, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boca Raton? Compare FMCSA-licensed movers serving Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Mizner Park, West Boca gated estates, and A1A tower logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Boca Raton? Compare movers’ FMCSA records for Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Mizner Park, West Boca gated estates, and A1A tower logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to boca raton fl',
       'boca raton movers',
       'cost to move to boca raton',
-      'moving companies boca raton',
+      'best moving companies boca raton',
       'relocating to palm beach county',
       'boca raton interstate moving cost 2026',
       'palm beach county movers',
@@ -24,7 +24,7 @@ export const bocaRatonFlContent: CityHubContent = {
       '2026 interstate moving costs to Boca Raton FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Boca Raton remains one of South Florida\'s most sought-after relocation destinations — combining Mizner Park walkability, well-regarded schools, and a concentration of luxury high-rises and gated estates along the Palm Beach County coast. Our independent directory lets you compare FMCSA-licensed interstate movers and Palm Beach County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Boca Raton remains one of South Florida\'s most sought-after relocation destinations — combining Mizner Park walkability, top-rated schools, and a concentration of luxury high-rises and gated estates along the Palm Beach County coast. Our independent directory lets you compare FMCSA-licensed interstate movers and Palm Beach County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a Northeast estate, relocating a corporate household from Chicago, or moving a condo full of art and antiques into a Mizner Boulevard tower, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where white-glove expectations, building certificates of insurance, and snowbird-season scheduling can make or break your delivery day.',
@@ -79,15 +79,15 @@ export const bocaRatonFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates into Palm Beach County. Luxury high-rise accessorials — COI processing, elevator fees, and shuttle service — can add $400–$1,500 at destination. Ranges reflect Northeast, Midwest, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Snowbird season (October–April) typically adds 10–20% to southbound interstate linehaul rates into Palm Beach County. Luxury high-rise accessorials — COI processing, elevator fees, and shuttle service — can add $400–$1,500 at destination. Ranges reflect Northeast, Midwest, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April is snowbird peak for Boca Raton and Palm Beach County. Book 8–12 weeks ahead for winter closings. Summer offers more carrier flexibility but overlaps with hurricane season — confirm contingency clauses in your contract.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Massachusetts, and Illinois are consistently among the largest origin states for Boca Raton relocations, driven by affluent retirees, finance professionals, and remote executives seeking Florida\'s tax advantages and coastal lifestyle.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Massachusetts, and Illinois consistently rank among the largest origin states for Boca Raton relocations, driven by affluent retirees, finance professionals, and remote executives seeking Florida\'s tax advantages and coastal lifestyle.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const bocaRatonFlContent: CityHubContent = {
     {
       heading: 'Why families are moving to Boca Raton in 2026',
       paragraphs: [
-        'Boca Raton sits at the heart of Palm Beach County\'s affluent coastal corridor, offering a rare combination of well-regarded public and private schools, Mizner Park cultural amenities, and direct access to both Atlantic beaches and inland executive housing in West Boca. The city draws a steady stream of Northeast and Midwest households seeking lower effective tax burdens, year-round outdoor living, and proximity to Palm Beach International Airport and the Tri-Rail commuter line.',
+        'Boca Raton sits at the heart of Palm Beach County\'s affluent coastal corridor, offering a rare combination of top-rated public and private schools, Mizner Park cultural amenities, and direct access to both Atlantic beaches and inland executive housing in West Boca. The city draws a steady stream of Northeast and Midwest households seeking lower effective tax burdens, year-round outdoor living, and proximity to Palm Beach International Airport and the Tri-Rail commuter line.',
         'Neighborhoods range from oceanfront towers along A1A and the Boca Inlet to master-planned communities like Boca West, Mission Bay, and the Polo Club — each with distinct HOA move rules, golf-cart paths, and gate-access logistics that affect how carriers deliver your shipment. Compared to Delray Beach or Boynton Beach, Boca Raton skews toward higher property values and stricter building management protocols, which directly influences moving costs at the destination.',
         'If you are comparing Boca Raton against Naples or Sarasota on Florida\'s Gulf Coast, factor in Atlantic hurricane exposure, I-95 corridor traffic for long-distance crews, and whether your carrier maintains direct southbound linehaul into Palm Beach County or uses a third-party warehouse at the destination.',
       ],
@@ -163,7 +163,7 @@ export const bocaRatonFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const bocaRatonFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include lanai furniture, garage storage, and high-value specialty items. Adjust expectations upward for luxury high-rise elevator fees, COI processing, and shuttle trucks in gated West Boca communities.',
     },
     {
-      question: 'When should I plan a move to Boca Raton?',
+      question: 'What is the best time of year to move to Boca Raton?',
       answer:
         'May through September offers lower snowbird-season demand and more flexible delivery windows, though it overlaps with Atlantic hurricane season — confirm contingency clauses in your bill of lading. October through April is peak snowbird season with tighter southbound carrier schedules and 10–20% higher pricing. Book 8–12 weeks ahead for winter closings.',
     },

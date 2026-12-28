@@ -7,12 +7,12 @@ export const jenksOkContent: CityHubContent = {
     title:
       'Moving to Jenks, OK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jenks or the Arkansas River corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jenks or the Arkansas River corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jenks ok',
       'jenks oklahoma movers',
       'cost to move to jenks',
-      'moving companies jenks ok',
+      'best moving companies jenks ok',
       'relocating to tulsa metro',
       'jenks riverwalk moving',
       'jenks interstate moving cost 2026',
@@ -25,10 +25,10 @@ export const jenksOkContent: CityHubContent = {
       '2026 interstate moving costs to Jenks OK by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Jenks continues to attract Texas, California, Colorado, and Missouri households drawn to an upscale waterfront suburb along the Arkansas River, consistently broadly recognized Jenks Public Schools, the Oklahoma Aquarium, and Jenks Riverwalk dining and summer concert programming minutes from Tulsa employers. Our independent directory lets you compare FMCSA-licensed interstate movers serving Tulsa, Creek, and Wagoner counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Jenks continues to attract Texas, California, Colorado, and Missouri households drawn to an upscale waterfront suburb along the Arkansas River, consistently top-ranked Jenks Public Schools, the Oklahoma Aquarium, and Jenks Riverwalk dining and summer concert programming minutes from Tulsa employers. Our independent directory lets you compare FMCSA-licensed interstate movers serving Tulsa, Creek, and Wagoner counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Jenks and the Arkansas River corridor are among the most desirable inbound suburbs in northeast Oklahoma for 2026. Whether you are relocating from Dallas, Houston, Denver, Kansas City, or coastal California for Tulsa-metro employment, school quality, or riverfront lifestyle, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Jenks and the Arkansas River corridor rank among the most desirable inbound suburbs in northeast Oklahoma for 2026. Whether you are relocating from Dallas, Houston, Denver, Kansas City, or coastal California for Tulsa-metro employment, school quality, or riverfront lifestyle, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Jenks, the Riverwalk district, south Tulsa commute corridors, and surrounding Creek County communities. Interstate shipments into Jenks often involve HOA-governed waterfront neighborhoods, summer peak-season demand, Oklahoma heat loading windows, and premium white-glove expectations at higher price points — all of which affect your final invoice if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const jenksOkContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Jenks commands a modest premium over Broken Arrow on both housing and interstate accessorials due to waterfront HOA logistics and larger average home sizes. Peak season (May–September) adds 15–25% to Tulsa metro linehaul rates. Ranges reflect Texas, California, Colorado, and Missouri origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Jenks commands a modest premium over Broken Arrow on both housing and interstate accessorials due to waterfront HOA logistics and larger average home sizes. Peak season (May–September) adds 15–25% to Tulsa metro linehaul rates. Ranges reflect Texas, California, Colorado, and Missouri origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
-      body: 'June–August aligns with school transitions and summer Riverwalk event season in Jenks. Book 8–12 weeks ahead for closings near school zones. September shoulder season often offers better carrier availability before late-fall demand picks up.',
+      body: 'June–August aligns with school transitions and summer Riverwalk event season in Jenks. Book 8–12 weeks ahead for closings near top school zones. September shoulder season often offers better carrier availability before late-fall demand picks up.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, California, Colorado, and Missouri are consistently among the largest origin states for Jenks relocations, driven by aerospace and energy transfers, families prioritizing Jenks Public Schools, and buyers seeking Tulsa-metro waterfront lifestyle at prices below many Texas lakefront suburbs.',
+      title: 'Top Inbound States',
+      body: 'Texas, California, Colorado, and Missouri consistently rank among the largest origin states for Jenks relocations, driven by aerospace and energy transfers, families prioritizing Jenks Public Schools, and buyers seeking Tulsa-metro waterfront lifestyle at prices below many Texas lakefront suburbs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const jenksOkContent: CityHubContent = {
     {
       heading: 'Why families are moving to Jenks in 2026',
       paragraphs: [
-        'Jenks has become the default landing zone for Tulsa-metro families who want broadly recognized public schools, Arkansas River waterfront access, and an upscale suburban environment without relocating into Dallas or Denver premium corridors. Jenks Public Schools are consistently among Oklahoma\'s stronger options, drawing households from across the state and from out-of-state transfers who research school boundaries before they sign a lease or purchase contract.',
+        'Jenks has become the default landing zone for Tulsa-metro families who want top-ranked public schools, Arkansas River waterfront access, and an upscale suburban environment without relocating into Dallas or Denver premium corridors. Jenks Public Schools consistently rank among the best in Oklahoma, drawing households from across the state and from out-of-state transfers who research school boundaries before they sign a lease or purchase contract.',
         'The Oklahoma Aquarium anchors Jenks\'s identity as more than a bedroom community. Families visit year-round, but the aquarium also signals the city\'s investment in tourism, education, and riverfront placemaking that supports property values along the corridor. Jenks Riverwalk extends that appeal with restaurants, patios, boutique shopping, and a summer concert series that gives residents a walkable entertainment district rare among Oklahoma suburbs.',
         'Waterfront and near-water neighborhoods along the Arkansas River attract buyers who want views, trail access, and a polished suburban scale. Compared to Broken Arrow, Jenks commands higher housing costs but delivers school prestige and riverfront amenities Broken Arrow cannot replicate. Compared to Tulsa proper, Jenks offers quieter streets, newer construction in many zones, and school districts that families frequently cite as a primary relocation driver. Compared to comparable Texas suburbs on lake corridors, Jenks often wins on total cost of living and interstate moving economics.',
         'Inbound volume from Texas remains especially strong: Dallas–Fort Worth and Houston households frequently target Jenks for Tulsa-metro aerospace and energy employment with a family-first school culture. Colorado and California origin moves reflect remote-work normalization and lifestyle buyers drawn to Gathering Place access, Cain\'s Ballroom music heritage, and a green Tulsa landscape that surprises coastal transplants. Factor peak-season premiums, HOA move-in requirements, and whether your carrier runs direct Tulsa lanes or consolidates through regional warehouses.',
@@ -149,7 +149,7 @@ export const jenksOkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const jenksOkContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We compared three FMCSA-licensed carriers and saved $2,200 on our Dallas-to-Jenks move. The riverfront HOA move-in packet we shared upfront prevented a gate-access delay on delivery day.',
+        'We compared three carriers’ FMCSA records and saved $2,200 on our Dallas-to-Jenks move. The riverfront HOA move-in packet we shared upfront prevented a gate-access delay on delivery day.',
       name: 'Lauren & James K.',
       detail: 'Relocated from Dallas to Jenks · July 2026',
     },
@@ -200,7 +200,7 @@ export const jenksOkContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include basement furnishings, patio kitchens, garage gym equipment, and water-sport gear common in Jenks households. Adjust expectations upward for riverfront shuttle trucks, HOA long carries, and multi-level stair fees.',
     },
     {
-      question: 'When should I plan a move to Jenks?',
+      question: 'What is the best time of year to move to Jenks?',
       answer:
         'October through April offers lower seasonal demand, though winter weather on northern origin routes can occasionally delay shipments. May through September is peak season with 15–25% higher pricing, especially June–August when school transitions and Riverwalk event traffic tighten local scheduling. Book summer closings 8–12 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },
@@ -227,7 +227,7 @@ export const jenksOkContent: CityHubContent = {
     {
       question: 'Is Jenks a good fit for families prioritizing schools?',
       answer:
-        'Jenks Public Schools are consistently among Oklahoma\'s prominent districts, making school boundaries a primary driver of inbound relocations. Interstate moves into family neighborhoods often include play structures, sports equipment, and home-office setups — document all of these in your inventory for accurate cubic-footage quotes and binding estimate protection.',
+        'Jenks Public Schools consistently rank among Oklahoma\'s top districts, making school boundaries a primary driver of inbound relocations. Interstate moves into family neighborhoods often include play structures, sports equipment, and home-office setups — document all of these in your inventory for accurate cubic-footage quotes and binding estimate protection.',
     },
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',

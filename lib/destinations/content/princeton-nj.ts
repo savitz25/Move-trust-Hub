@@ -7,12 +7,12 @@ export const princetonNjContent: CityHubContent = {
     title:
       'Moving to Princeton, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Princeton in Mercer County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Ivy League prestige, upscale Nassau Street downtown, Princeton Junction rail access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Princeton in Mercer County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Ivy League prestige, upscale Nassau Street downtown, Princeton Junction rail access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to princeton nj',
       'princeton nj movers',
       'cost to move to princeton new jersey',
-      'moving companies princeton nj',
+      'best moving companies princeton nj',
       'relocating to mercer county nj',
       'princeton university relocation 2026',
       'princeton junction nj movers',
@@ -26,7 +26,7 @@ export const princetonNjContent: CityHubContent = {
       '2026 interstate moving costs to Princeton NJ by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Princeton anchors Mercer County as New Jersey\'s Ivy League prestige address — a walkable Nassau Street destination where Princeton University academics, Institute for Advanced Study researchers, and corporate professionals along Route 1 converge for inbound households in 2026. Buyers seeking established school reputation, McCarter Theatre culture, Palmer Square dining, and Princeton Junction NJ Transit access discover a market where historic borough charm, West Windsor and Lawrence Township subdivisions, and Hopewell Valley spillover deliver suburban depth within an hour of Manhattan. Our independent directory lets you compare FMCSA-licensed interstate movers serving Princeton (ZIP 08540), Princeton Junction, and surrounding Mercer County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Princeton anchors Mercer County as New Jersey\'s Ivy League prestige address — a walkable Nassau Street destination where Princeton University academics, Institute for Advanced Study researchers, and corporate professionals along Route 1 converge for inbound households in 2026. Buyers seeking top-tier school reputation, McCarter Theatre culture, Palmer Square dining, and Princeton Junction NJ Transit access discover a market where historic borough charm, West Windsor and Lawrence Township subdivisions, and Hopewell Valley spillover deliver suburban depth within an hour of Manhattan. Our independent directory lets you compare FMCSA-licensed interstate movers serving Princeton (ZIP 08540), Princeton Junction, and surrounding Mercer County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Princeton has emerged as Mercer County\'s flagship inbound relocation destination — an Ivy League prestige market where university employment, Route 1 pharmaceutical and technology corridors, and upscale downtown walkability converge for inbound households in 2026. Whether you are relocating from New York into a West Windsor master-plan community, moving from Pennsylvania for a Princeton University faculty role, accepting a corporate assignment near Princeton Meadows, or downsizing from a northern New Jersey suburb into a Nassau Street-area historic property, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Princeton moves involve Mercer County logistics that generic Central Jersey guides overlook: Nassau Street and borough historic-district parking constraints, Princeton Junction rail-yard adjacency affecting delivery windows, tree-lined colonial streets requiring shuttle staging, and academic-year turnover compressing August carrier schedules — all legitimate cost drivers that should appear in writing before you book.',
@@ -81,15 +81,15 @@ export const princetonNjContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Mercer County as academic-year closings, Princeton University faculty turnover, and Route 1 corporate transfers compress Northeast corridor schedules. New York and Pennsylvania origins benefit from shorter distances; California and Texas relocations involve longer transit windows. Princeton borough historic properties and Nassau Street staging can add shuttle trucks, parking permits, and long-carry fees at destination. Ranges reflect New York, Pennsylvania, New Jersey, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 08540 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Mercer County as academic-year closings, Princeton University faculty turnover, and Route 1 corporate transfers compress Northeast corridor schedules. New York and Pennsylvania origins benefit from shorter distances; California and Texas relocations involve longer transit windows. Princeton borough historic properties and Nassau Street staging can add shuttle trucks, parking permits, and long-carry fees at destination. Ranges reflect New York, Pennsylvania, New Jersey, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 08540 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations, Princeton University academic-year turnover, and Route 1 corporate hiring cycles. Late August is especially compressed as faculty and graduate students arrive before the fall semester. Book 6–10 weeks ahead for borough historic closings and West Windsor builder schedules.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, Pennsylvania, New Jersey, California, and Florida are consistently among the largest origin states for Princeton relocations, driven by Ivy League employment, Institute for Advanced Study appointments, Route 1 pharmaceutical and technology hiring, and households trading urban congestion for Nassau Street walkability with Princeton Junction rail access.',
+      title: 'Top Inbound States',
+      body: 'New York, Pennsylvania, New Jersey, California, and Florida consistently rank among the largest origin states for Princeton relocations, driven by Ivy League employment, Institute for Advanced Study appointments, Route 1 pharmaceutical and technology hiring, and households trading urban congestion for Nassau Street walkability with Princeton Junction rail access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const princetonNjContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Princeton in 2026',
       paragraphs: [
-        'Princeton has posted among Mercer County\'s strongest inbound profiles — an Ivy League prestige growth story powered by Princeton University employment, Institute for Advanced Study research appointments, and Route 1 corridor corporate hiring. Buyers priced out of Westchester, northern Bergen County, and closer Manhattan suburbs discover Princeton borough inventory and West Windsor subdivisions where Nassau Street culture, school reputation, and Princeton Junction NJ Transit access deliver meaningfully better livability while keeping New York employment within a manageable commute. Palmer Square retail, McCarter Theatre programming, and the Delaware and Raritan Canal trail network give the borough depth beyond pure academic economics.',
+        'Princeton has posted among Mercer County\'s strongest inbound profiles — an Ivy League prestige growth story powered by Princeton University employment, Institute for Advanced Study research appointments, and Route 1 corridor corporate hiring. Buyers priced out of Westchester, northern Bergen County, and closer Manhattan suburbs discover Princeton borough inventory and West Windsor subdivisions where Nassau Street culture, top school reputation, and Princeton Junction NJ Transit access deliver meaningfully better livability while keeping New York employment within a manageable commute. Palmer Square retail, McCarter Theatre programming, and the Delaware and Raritan Canal trail network give the borough depth beyond pure academic economics.',
         'The inbound mix reflects that prestige proposition. New York and northern New Jersey spillover families discover they can access Ivy League school reputation and walkable downtown dining without Manhattan housing costs. Princeton University faculty, researchers, and graduate students appreciate borough and Lawrence Township proximity with institutional employment stability. Route 1 pharmaceutical and technology professionals target West Windsor and Plainsboro subdivisions for corporate campus access. Compared to Trenton\'s urban logistics scale or Vineland\'s South Jersey affordability play, Princeton skews toward academics, corporate professionals, and buyers prioritizing Nassau Street character alongside suburban school quality.',
         'Mercer County\'s development footprint extends well beyond Princeton borough limits. West Windsor captures Route 1 frontage growth with newer retail and residential inventory near Princeton Meadows. Lawrence Township offers established neighborhoods and canal-trail access. Hopewell Valley and Pennington attract buyers who want historic small-town character with Princeton school proximity. Each address type creates different final-mile logistics — a Nassau Street historic property near ZIP 08540, a Princeton Junction condo, and a West Windsor cul-de-sac should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Princeton against Lawrenceville, West Windsor, or northern New Jersey suburbs, factor in among Central Jersey\'s strongest academic-and-prestige appeal, higher property taxes than many South Jersey comparables, and whether your carrier maintains direct Northeast corridor linehaul from your origin state. Princeton\'s historic borough streets and tree-canopied neighborhoods mean delivery logistics vary dramatically between a downtown Nassau Street property, a university-area rental, and a suburban new-build — document your exact address type when requesting quotes.',
@@ -120,7 +120,7 @@ export const princetonNjContent: CityHubContent = {
       paragraphs: [
         'Mercer County is the primary jurisdiction for Princeton (ZIP 08540), Princeton Junction, Lawrence Township, West Windsor, and the greater Route 1 corridor. Our Mercer County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Northeast corridor deliveries, historic-borough shuttle protocols, and academic relocation timing.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Central Jersey corridor. Pair a reputable interstate linehaul carrier with a Mercer County local crew for final-mile shuttle service when your historic property, tree-lined street, or tight borough access requires it. Households still weighing New Jersey corridors should cross-link to our Union City guide for Hudson County comparison, our Vineland guide for South Jersey affordability, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 08540.',
-        'Princeton\'s university campus, expanding Route 1 corporate footprint, and Mercer County\'s position as Central Jersey\'s academic prestige anchor shape neighborhood demand across the county. Healthcare and research professionals often target established neighborhoods near Princeton Medical Center. Corporate commuters frequently choose West Windsor and Plainsboro subdivisions for Route 1 access. University affiliates cluster in borough walkable districts and Lawrence Township. Wherever you land in Mercer County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Princeton\'s university campus, expanding Route 1 corporate footprint, and Mercer County\'s position as Central Jersey\'s academic prestige anchor shape neighborhood demand across the county. Healthcare and research professionals often target established neighborhoods near Princeton Medical Center. Corporate commuters frequently choose West Windsor and Plainsboro subdivisions for Route 1 access. University affiliates cluster in borough walkable districts and Lawrence Township. Wherever you land in Mercer County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const princetonNjContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const princetonNjContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for borough historic shuttle trucks, Nassau Street parking permits, and tree-lined residential long-carry accessorials.',
     },
     {
-      question: 'When should I plan a move to Princeton?',
+      question: 'What is the best time of year to move to Princeton?',
       answer:
-        'Spring (March–May) and early summer (June) typically offer greater carrier availability into Mercer County on Northeast routes. Late August aligns with Princeton University academic-year turnover — book 6–10 weeks ahead during that window. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
+        'Spring (March–May) and early summer (June) typically offer the best carrier availability into Mercer County on Northeast routes. Late August aligns with Princeton University academic-year turnover — book 6–10 weeks ahead during that window. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const middleburyVtContent: CityHubContent = {
     title:
       'Moving to Middlebury, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Middlebury in Addison County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Charming college town, farmland, Middlebury College culture. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Middlebury in Addison County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Charming college town, farmland, Middlebury College culture. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to middlebury vt',
       'middlebury vt movers',
       'cost to move to middlebury vermont',
-      'moving companies middlebury vt',
+      'best moving companies middlebury vt',
       'relocating to addison county vt',
       'middlebury vt interstate moving cost 2026',
       'middlebury college relocation',
@@ -81,15 +81,15 @@ export const middleburyVtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Addison County as Massachusetts and New York spillover closings, Middlebury College semester transitions, and summer family relocations compress Route 7 schedules. New York origins benefit from moderate western Vermont distances; Massachusetts and Rhode Island relocations involve Northeast corridor transit windows. Middlebury walk-up stairwell carries, Town Green shuttle staging, and winter accessorials can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 05753 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Addison County as Massachusetts and New York spillover closings, Middlebury College semester transitions, and summer family relocations compress Route 7 schedules. New York origins benefit from moderate western Vermont distances; Massachusetts and Rhode Island relocations involve Northeast corridor transit windows. Middlebury walk-up stairwell carries, Town Green shuttle staging, and winter accessorials can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 05753 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Middlebury College faculty transitions, Massachusetts and New York spillover closings, and family relocations before the school year. Spring and fall offer more flexible carrier windows on Route 7 routes. Book 6–10 weeks ahead for Town Green closings and August university move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, Rhode Island, Florida, and California are consistently among the largest origin states for Middlebury relocations, driven by Middlebury College employment, farmland lifestyle appeal, charming village culture, and households trading Boston and Albany premiums for Addison County college-town living.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, Rhode Island, Florida, and California consistently rank among the largest origin states for Middlebury relocations, driven by Middlebury College employment, farmland lifestyle appeal, charming village culture, and households trading Boston and Albany premiums for Addison County college-town living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const middleburyVtContent: CityHubContent = {
       paragraphs: [
         'Addison County is the primary jurisdiction for Middlebury town (ZIP 05753), Vergennes, Bristol, and surrounding western Vermont communities. Our Addison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian walk-up deliveries, Town Green shuttle accessorial protocols, and village staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Middlebury Addison County corridor. Pair a reputable interstate linehaul carrier with an Addison County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow village street requires it. Households still weighing Vermont corridors should cross-link to our Burlington guide for Champlain Valley comparison, our Montpelier guide for capital-city living, our Rutland guide for affordable mountain access, our Brattleboro guide for southern gateway corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05753.',
-        'Middlebury College hiring, nonprofit sector demand, and Massachusetts-New York arts spillover shape neighborhood preferences across Middlebury. University faculty often target college hill and Town Green corridors for campus proximity. Creative professionals frequently choose East Middlebury and village walkable inventory. Farmland-lifestyle buyers gravitate toward Route 7 corridor properties with agricultural views. Wherever you land in Middlebury, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Middlebury College hiring, nonprofit sector demand, and Massachusetts-New York arts spillover shape neighborhood preferences across Middlebury. University faculty often target college hill and Town Green corridors for campus proximity. Creative professionals frequently choose East Middlebury and village walkable inventory. Farmland-lifestyle buyers gravitate toward Route 7 corridor properties with agricultural views. Wherever you land in Middlebury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const middleburyVtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const middleburyVtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, patio furniture, and home-office setups. Adjust expectations upward for college hill walk-up stairwell carries, Town Green shuttle staging, and winter accessorials.',
     },
     {
-      question: 'When should I plan a move to Middlebury?',
+      question: 'What is the best time of year to move to Middlebury?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Addison County on Route 7 routes. Summer aligns with Middlebury College faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Addison County on Route 7 routes. Summer aligns with Middlebury College faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const fishersInContent: CityHubContent = {
     title:
       'Moving to Fishers, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fishers in Hamilton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. #2 recognized U.S. city, tech and entrepreneurial hub, Geist Reservoir, family-friendly corridors. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fishers in Hamilton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. #2 ranked U.S. city, tech and entrepreneurial hub, Geist Reservoir, family-friendly corridors. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fishers in',
       'fishers in movers',
       'cost to move to fishers indiana',
-      'moving companies fishers in',
+      'best moving companies fishers in',
       'relocating to hamilton county in',
       'fishers in interstate moving cost 2026',
       'geist reservoir fishers relocation',
@@ -26,9 +26,9 @@ export const fishersInContent: CityHubContent = {
       '2026 interstate moving costs to Fishers IN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Fishers anchors Hamilton County\'s tech-and-entrepreneurial corridor as America\'s #2 recognized inbound city — a family-friendly suburban destination where startup density, Geist Reservoir waterfront living, Nickel Plate District walkability, and strong Hamilton Southeastern school reputation draw households from Illinois, California, Ohio, and Florida in 2026. Buyers trading Chicago or coastal premiums discover Fishers as an Indianapolis-metro relocation play: entrepreneurial employment along I-69 and I-465, new-construction subdivisions with trail connectivity, Geist-adjacent lakefront inventory, and corporate reach across northside healthcare and tech campuses without downtown congestion. Our independent directory lets you compare FMCSA-licensed interstate movers serving Fishers (ZIP 46038), Geist corridor, Nickel Plate District, and surrounding Hamilton County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Fishers anchors Hamilton County\'s tech-and-entrepreneurial corridor as America\'s #2 ranked inbound city — a family-friendly suburban destination where startup density, Geist Reservoir waterfront living, Nickel Plate District walkability, and strong Hamilton Southeastern school reputation draw households from Illinois, California, Ohio, and Florida in 2026. Buyers trading Chicago or coastal premiums discover Fishers as an Indianapolis-metro relocation play: entrepreneurial employment along I-69 and I-465, new-construction subdivisions with trail connectivity, Geist-adjacent lakefront inventory, and corporate reach across northside healthcare and tech campuses without downtown congestion. Our independent directory lets you compare FMCSA-licensed interstate movers serving Fishers (ZIP 46038), Geist corridor, Nickel Plate District, and surrounding Hamilton County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Fishers has emerged as Hamilton County\'s fastest-growing tech-and-family inbound market — a consistently #2-recognized U.S. city where entrepreneurial employment, Geist Reservoir lifestyle, Nickel Plate District revitalization, and well-regarded school corridors converge for households relocating from Illinois, California, Ohio, and Florida in 2026. Whether you are moving from Chicago into a Geist-adjacent subdivision, accepting a northside tech or healthcare role while targeting Nickel Plate walkability, relocating from Columbus into a Fishers new-build with trail access, or downsizing from a California metro into a family-friendly corridor townhome with genuine reservoir proximity, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Fishers has emerged as Hamilton County\'s fastest-growing tech-and-family inbound market — a consistently #2-ranked U.S. city where entrepreneurial employment, Geist Reservoir lifestyle, Nickel Plate District revitalization, and top-rated school corridors converge for households relocating from Illinois, California, Ohio, and Florida in 2026. Whether you are moving from Chicago into a Geist-adjacent subdivision, accepting a northside tech or healthcare role while targeting Nickel Plate walkability, relocating from Columbus into a Fishers new-build with trail access, or downsizing from a California metro into a family-friendly corridor townhome with genuine reservoir proximity, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Fishers moves involve Hamilton County logistics that generic Midwest guides overlook: I-69 and I-465 beltway scheduling peaks, Geist Reservoir driveway and waterfront access constraints, new-construction cul-de-sac shuttle staging, summer school-year closing clusters, and cross-state corporate transfer windows from Illinois and California origins — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Fishers (ZIP 46038), Geist Reservoir corridor, Nickel Plate District, Fall Creek Township, and surrounding Hamilton County neighborhoods — with cross-links to Carmel, Indianapolis, and Noblesville for households still comparing Indiana corridors. Interstate deliveries into Geist waterfront properties, new-build suburban homes, and Nickel Plate mixed-use inventory frequently require shuttle trucks, long carries, and closing-date alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/indiana.',
   ],
@@ -81,15 +81,15 @@ export const fishersInContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hamilton County as Illinois and California corporate transfer clusters, Geist Reservoir summer relocations, and school-year closing dates compress I-69 and I-465 schedules. Illinois and Ohio origins benefit from moderate Midwest distances; California and Florida relocations involve longer transit windows. Fishers Geist waterfront shuttle staging, new-construction cul-de-sac long carries, and Nickel Plate District accessorials can add $400–$2,800 at destination. Ranges reflect Illinois, California, Ohio, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 46038 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hamilton County as Illinois and California corporate transfer clusters, Geist Reservoir summer relocations, and school-year closing dates compress I-69 and I-465 schedules. Illinois and Ohio origins benefit from moderate Midwest distances; California and Florida relocations involve longer transit windows. Fishers Geist waterfront shuttle staging, new-construction cul-de-sac long carries, and Nickel Plate District accessorials can add $400–$2,800 at destination. Ranges reflect Illinois, California, Ohio, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 46038 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Illinois and California corporate transfer clusters, Geist Reservoir summer closings, and family moves before Hamilton Southeastern school enrollment. Spring and fall offer more flexible carrier windows on I-69 corridor routes. Book 6–10 weeks ahead for Geist and Nickel Plate District closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, California, Ohio, and Florida are consistently among the largest origin states for Fishers relocations, driven by #2-recognized livability reputation, tech-and-entrepreneurial employment, Geist Reservoir lifestyle, family-friendly suburban inventory, and households trading Chicago or coastal premiums for Hamilton County growth.',
+      title: 'Top Inbound States',
+      body: 'Illinois, California, Ohio, and Florida consistently rank among the largest origin states for Fishers relocations, driven by #2-ranked livability reputation, tech-and-entrepreneurial employment, Geist Reservoir lifestyle, family-friendly suburban inventory, and households trading Chicago or coastal premiums for Hamilton County growth.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,8 +100,8 @@ export const fishersInContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Fishers in 2026',
       paragraphs: [
-        'Fishers has posted among Indiana\'s strongest Indianapolis-metro inbound profiles — a #2-recognized U.S. city growth story powered by tech-and-entrepreneurial employment, Geist Reservoir waterfront living, Nickel Plate District revitalization, and Hamilton Southeastern school reputation that makes northside Indianapolis careers practical without downtown price premiums. Buyers priced out of Chicago suburbs, California tech corridors, or Columbus inner-ring inventory discover they can target Geist-adjacent subdivisions, Nickel Plate walkable units, or new-build Fishers corridors while keeping northside healthcare, logistics, and startup employment within a manageable daily commute along I-69 and I-465.',
-        'The inbound mix reflects that entrepreneurial family value proposition. Illinois spillover households from Chicago and the collar counties target Fishers at meaningful quality-of-life upgrades with genuine reservoir and school access. California remote workers and tech professionals trade coastal metros for four-season suburban living with Midwest affordability and startup density. Ohio buyers from Columbus cross state lines for Hamilton County new-build inventory with trail connectivity. Florida households join Indianapolis-metro employment while choosing recognized suburban growth corridors. Compared to Carmel\'s master-planned polish or Indianapolis\' capital-city momentum, Fishers skews toward entrepreneurial energy with Geist Reservoir lifestyle options.',
+        'Fishers has posted among Indiana\'s strongest Indianapolis-metro inbound profiles — a #2-ranked U.S. city growth story powered by tech-and-entrepreneurial employment, Geist Reservoir waterfront living, Nickel Plate District revitalization, and Hamilton Southeastern school reputation that makes northside Indianapolis careers practical without downtown price premiums. Buyers priced out of Chicago suburbs, California tech corridors, or Columbus inner-ring inventory discover they can target Geist-adjacent subdivisions, Nickel Plate walkable units, or new-build Fishers corridors while keeping northside healthcare, logistics, and startup employment within a manageable daily commute along I-69 and I-465.',
+        'The inbound mix reflects that entrepreneurial family value proposition. Illinois spillover households from Chicago and the collar counties target Fishers at meaningful quality-of-life upgrades with genuine reservoir and school access. California remote workers and tech professionals trade coastal metros for four-season suburban living with Midwest affordability and startup density. Ohio buyers from Columbus cross state lines for Hamilton County new-build inventory with trail connectivity. Florida households join Indianapolis-metro employment while choosing ranked suburban growth corridors. Compared to Carmel\'s master-planned polish or Indianapolis\' capital-city momentum, Fishers skews toward entrepreneurial energy with Geist Reservoir lifestyle options.',
         'Hamilton County\'s Fishers footprint extends well beyond ZIP 46038. Geist Reservoir corridor delivers waterfront-adjacent inventory with marina and trail access. Nickel Plate District captures walkable restaurant, retail, and mixed-use character along revitalized downtown Fishers blocks. Fall Creek Township and I-69 corridor subdivisions attract families wanting Hamilton Southeastern school zones near new construction. Each address type creates different final-mile logistics — a Geist waterfront property with limited driveway access, a Nickel Plate condo, and a new-build cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Fishers against Carmel, Indianapolis, or Noblesville, factor in Geist Reservoir proximity, entrepreneurial employment corridors, Illinois and California closing-date pressure, and whether your carrier maintains direct linehaul from your origin state on I-65 and I-70 corridors. Fishers\' mix of Geist waterfront properties, new-build suburban homes, and Nickel Plate inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
@@ -119,8 +119,8 @@ export const fishersInContent: CityHubContent = {
       heading: 'County-level mover coverage across the Fishers corridor',
       paragraphs: [
         'Hamilton County is the primary jurisdiction for Fishers city (ZIP 46038), Carmel, and Noblesville. Our Hamilton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Geist Reservoir shuttle deliveries, new-construction cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and California origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, California, Ohio, and Florida into the Fishers Indianapolis-metro corridor. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your Geist waterfront property, narrow street, or new-build cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Carmel guide for widely known master-planned comparison, our Indianapolis guide for capital-city living, our Noblesville guide for historic county-seat character, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46038.',
-        'Tech-and-entrepreneurial employment, Geist Reservoir lifestyle, and family-friendly suburban growth shape neighborhood preferences across Fishers. Families often target Fall Creek Township and I-69 corridor subdivisions for Hamilton Southeastern school access and trail connectivity. Waterfront buyers gravitate toward Geist-adjacent inventory with marina proximity. Professionals frequently choose Nickel Plate District blocks near revitalized downtown walkability. Wherever you land in Fishers, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, California, Ohio, and Florida into the Fishers Indianapolis-metro corridor. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your Geist waterfront property, narrow street, or new-build cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Carmel guide for #1-ranked master-planned comparison, our Indianapolis guide for capital-city living, our Noblesville guide for historic county-seat character, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46038.',
+        'Tech-and-entrepreneurial employment, Geist Reservoir lifestyle, and family-friendly suburban growth shape neighborhood preferences across Fishers. Families often target Fall Creek Township and I-69 corridor subdivisions for Hamilton Southeastern school access and trail connectivity. Waterfront buyers gravitate toward Geist-adjacent inventory with marina proximity. Professionals frequently choose Nickel Plate District blocks near revitalized downtown walkability. Wherever you land in Fishers, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const fishersInContent: CityHubContent = {
     },
     {
       title: 'Moving to Carmel guide',
-      description: 'widely known city, master-planned communities, and Arts District comparison.',
+      description: '#1 ranked city, master-planned communities, and Arts District comparison.',
       href: '/moving-to/indiana/carmel-in',
     },
     {
@@ -167,7 +167,7 @@ export const fishersInContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -184,7 +184,7 @@ export const fishersInContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We relocated from Chicago when Fishers school comparisons and Geist Reservoir access made the math work. Comparing four carriers on identical cubic footage saved us money — and the Fall Creek subdivision delivery was quoted with new-build cul-de-sac access clearly itemized.',
+        'We relocated from Chicago when Fishers school rankings and Geist Reservoir access made the math work. Comparing four carriers on identical cubic footage saved us money — and the Fall Creek subdivision delivery was quoted with new-build cul-de-sac access clearly itemized.',
       name: 'Rachel & Tom H.',
       detail: 'Illinois spillover move to Fall Creek corridor · June 2026',
     },
@@ -202,9 +202,9 @@ export const fishersInContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for Geist Reservoir shuttle staging, new-construction cul-de-sac long carries, and peak-season I-69 corridor scheduling.',
     },
     {
-      question: 'When should I plan a move to Fishers?',
+      question: 'What is the best time of year to move to Fishers?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hamilton County on I-69 and I-465 routes. Summer aligns with Illinois and California corporate transfer clusters, Geist Reservoir relocations, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay beltway corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hamilton County on I-69 and I-465 routes. Summer aligns with Illinois and California corporate transfer clusters, Geist Reservoir relocations, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay beltway corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

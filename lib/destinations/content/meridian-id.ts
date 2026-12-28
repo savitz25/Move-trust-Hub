@@ -7,12 +7,12 @@ export const meridianIdContent: CityHubContent = {
     title:
       'Moving to Meridian, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Meridian or the Treasure Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Meridian or the Treasure Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to meridian id',
       'meridian idaho movers',
       'cost to move to meridian',
-      'moving companies meridian id',
+      'best moving companies meridian id',
       'relocating to treasure valley',
       'meridian id schools moving',
       'meridian interstate moving cost 2026',
@@ -24,9 +24,9 @@ export const meridianIdContent: CityHubContent = {
       '2026 interstate moving costs to Meridian ID by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Meridian is the fastest-growing city in the Treasure Valley — drawing California, Washington, Oregon, and Utah families with well-regarded schools, low crime, master-planned neighborhoods, and quick access to Boise employers. Compare FMCSA-licensed interstate movers serving Ada and Canyon counties, then request 2–3 personalized quotes in under 24 hours.',
+    'Meridian is the fastest-growing city in the Treasure Valley — drawing California, Washington, Oregon, and Utah families with top-rated schools, low crime, master-planned neighborhoods, and quick access to Boise employers. Compare FMCSA-licensed interstate movers serving Ada and Canyon counties, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Meridian recognized among the most searched Treasure Valley relocation destinations in 2026, outpacing many peer suburbs nationwide for net inbound household growth. Whether you are moving for a Boise-area job transfer, remote work, or a deliberate step into Idaho\'s family-friendly school districts, the research fundamentals are identical: document your inventory, verify USDOT and MC numbers on FMCSA.gov, and compare quotes on equal cubic footage.',
+    'Meridian ranked among the most searched Treasure Valley relocation destinations in 2026, outpacing many peer suburbs nationwide for net inbound household growth. Whether you are moving for a Boise-area job transfer, remote work, or a deliberate step into Idaho\'s family-friendly school districts, the research fundamentals are identical: document your inventory, verify USDOT and MC numbers on FMCSA.gov, and compare quotes on equal cubic footage.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That transparency helps you evaluate public records and FMCSA safety data without pressure from any single carrier.',
     'This guide covers movers serving Meridian, surrounding West Ada communities, and Canyon County commute corridors. Interstate deliveries into Meridian\'s expanding subdivisions frequently involve narrow new streets, HOA move-in rules, and summer peak-season scheduling — factors that change your final invoice if they are not disclosed before booking. See /moving-to/idaho for statewide context and links to Boise, Eagle, and Nampa–Caldwell guides.',
   ],
@@ -79,15 +79,15 @@ export const meridianIdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Meridian\'s summer closing season (May–August) tightens carrier availability across Ada County. New-build communities may add shuttle fees when full-size trailers cannot reach the curb. Ranges reflect California, Washington, Oregon, and Utah origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Meridian\'s summer closing season (May–August) tightens carrier availability across Ada County. New-build communities may add shuttle fees when full-size trailers cannot reach the curb. Ranges reflect California, Washington, Oregon, and Utah origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'June–August aligns with school-year transitions and new-home closings in Meridian subdivisions. Book 8–12 weeks ahead. September shoulder season often offers better pricing before late-fall demand picks up.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Oregon, and Utah are consistently among the largest origin states for Meridian relocations, driven by family buyers seeking schools, low crime, and Treasure Valley job access.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Oregon, and Utah consistently rank among the largest origin states for Meridian relocations, driven by family buyers seeking top schools, low crime, and Treasure Valley job access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -142,7 +142,7 @@ export const meridianIdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -193,7 +193,7 @@ export const meridianIdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you document every room, garage, shed, and patio set — common in Meridian single-family homes. Add shuttle or long-carry expectations if your subdivision restricts full-size trailers.',
     },
     {
-      question: 'When should I plan a move to Meridian?',
+      question: 'What is the best time of year to move to Meridian?',
       answer:
         'March–May and September–October typically offer better carrier availability than peak summer. June–August competes with school transitions and new-home closings across Ada County. Book early if your lease or closing falls in July or August.',
     },

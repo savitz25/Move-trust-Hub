@@ -7,12 +7,12 @@ export const warwickRiContent: CityHubContent = {
     title:
       'Moving to Warwick, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Warwick in Kent County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Practical coastal-suburban value, T.F. Green Airport access, MBTA commuter rail to Boston. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Warwick in Kent County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Practical coastal-suburban value, T.F. Green Airport access, MBTA commuter rail to Boston. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to warwick ri',
       'warwick ri movers',
       'cost to move to warwick rhode island',
-      'moving companies warwick ri',
+      'best moving companies warwick ri',
       'relocating to kent county ri',
       'warwick ri interstate moving cost 2026',
       'tf green airport warwick relocation',
@@ -81,15 +81,15 @@ export const warwickRiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kent County as New York and New Jersey spillover closings, summer family relocations, and coastal tourism traffic compress I-95 and Route 4 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Warwick coastal accessorials, split-level stairwell carries, and airport-corridor shuttle staging can add $400–$2,800 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02886 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kent County as New York and New Jersey spillover closings, summer family relocations, and coastal tourism traffic compress I-95 and Route 4 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Warwick coastal accessorials, split-level stairwell carries, and airport-corridor shuttle staging can add $400–$2,800 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02886 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with New York and New Jersey spillover home closings, family relocations before the school year, and summer coastal traffic on I-95. Spring and fall offer more flexible carrier windows on Northeast corridor routes. Book 6–10 weeks ahead for Cowesett builder closings and MBTA commuter-rail move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Massachusetts, Florida, and California are consistently among the largest origin states for Warwick relocations, driven by T.F. Green Airport corridor employment, MBTA Providence Line Boston access, Oakland Beach coastal living, and households trading Greater Boston and tri-state premiums for Kent County suburban value.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Massachusetts, Florida, and California consistently rank among the largest origin states for Warwick relocations, driven by T.F. Green Airport corridor employment, MBTA Providence Line Boston access, Oakland Beach coastal living, and households trading Greater Boston and tri-state premiums for Kent County suburban value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const warwickRiContent: CityHubContent = {
       paragraphs: [
         'Kent County is the primary jurisdiction for Warwick city (ZIP 02886), East Greenwich, and West Warwick. Our Kent County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with coastal cape deliveries, split-level stairwell accessorial protocols, and airport-corridor shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Warwick Kent County corridor. Pair a reputable interstate linehaul carrier with a Kent County local crew for final-mile shuttle service when your coastal property, split-level, or narrow suburban street requires it. Households still weighing Rhode Island corridors should cross-link to our Cranston guide for Providence-border comparison, our East Greenwich guide for upscale Main Street living, our Providence guide for urban cultural capital, our Lincoln guide for peaceful historic value, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02886.',
-        'T.F. Green Airport hiring, MBTA commuter rail expansion, and New York-New Jersey spillover demand shape neighborhood preferences across Warwick. Airport corridor professionals often target Post Road and Apponaug for employment proximity. Boston commuters frequently choose Conimicut and Cowesett for rail access. Coastal buyers gravitate toward Oakland Beach waterfront inventory. Wherever you land in Warwick, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'T.F. Green Airport hiring, MBTA commuter rail expansion, and New York-New Jersey spillover demand shape neighborhood preferences across Warwick. Airport corridor professionals often target Post Road and Apponaug for employment proximity. Boston commuters frequently choose Conimicut and Cowesett for rail access. Coastal buyers gravitate toward Oakland Beach waterfront inventory. Wherever you land in Warwick, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const warwickRiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const warwickRiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and basement storage. Adjust expectations upward for Oakland Beach coastal shuttle staging, Conimicut split-level stairwell carries, and summer I-95 corridor peak-season surcharges.',
     },
     {
-      question: 'When should I plan a move to Warwick?',
+      question: 'What is the best time of year to move to Warwick?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Kent County on I-95 routes. Summer aligns with New York and New Jersey spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Kent County on I-95 routes. Summer aligns with New York and New Jersey spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

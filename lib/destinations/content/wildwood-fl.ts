@@ -7,12 +7,12 @@ export const wildwoodFlContent: CityHubContent = {
     title:
       'Moving to Wildwood, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wildwood? Compare FMCSA-licensed movers serving Sumter County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wildwood? Compare movers’ FMCSA records for Sumter County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wildwood fl',
       'wildwood florida movers',
       'cost to move to wildwood',
-      'moving companies wildwood fl',
+      'best moving companies wildwood fl',
       'relocating to sumter county',
       'wildwood interstate moving cost 2026',
       'the villages area movers',
@@ -79,15 +79,15 @@ export const wildwoodFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Snowbird and 55+ community turnover season (October–April) typically adds 8–15% to southbound interstate linehaul rates into Sumter County. Active-adult community accessorials — gate coordination, golf-cart-path clearance checks, and shuttle trucks on narrow new-build streets — can add $250–$900 at destination. Ranges reflect Northeast, Midwest, and Ohio Valley origins; 2026–2027 data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Snowbird and 55+ community turnover season (October–April) typically adds 8–15% to southbound interstate linehaul rates into Sumter County. Active-adult community accessorials — gate coordination, golf-cart-path clearance checks, and shuttle trucks on narrow new-build streets — can add $250–$900 at destination. Ranges reflect Northeast, Midwest, and Ohio Valley origins; 2026–2027 data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April is peak season for Wildwood and The Villages corridor as snowbirds and 55+ households close on winter homes. Book 8–12 weeks ahead for Q4 and Q1 closings. Summer offers more carrier flexibility but midday heat limits loading hours — schedule morning delivery windows and confirm hurricane-season contingency clauses.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Michigan, and Ohio are consistently among the largest origin states for Wildwood relocations, driven by affordable housing relative to South Florida, proximity to The Villages amenities, and central Florida\'s position between Orlando and Tampa employment corridors.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Michigan, and Ohio consistently rank among the largest origin states for Wildwood relocations, driven by affordable housing relative to South Florida, proximity to The Villages amenities, and central Florida\'s position between Orlando and Tampa employment corridors.',
     },
     {
       title: 'Local vs. Interstate',
@@ -158,7 +158,7 @@ export const wildwoodFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -182,7 +182,7 @@ export const wildwoodFlContent: CityHubContent = {
     },
     {
       quote:
-        'New Jersey to central Florida in snowbird season looked expensive until we checked carriers on FMCSA and compared binding estimates. We saved over $1,400 versus the lowest phone quote and delivered into our Wildwood subdivision on a cool March morning.',
+        'New Jersey to central Florida in snowbird season looked expensive until we verified carriers on FMCSA and compared binding estimates. We saved over $1,400 versus the lowest phone quote and delivered into our Wildwood subdivision on a cool March morning.',
       name: 'Linda & James P.',
       detail: 'Relocated from New Jersey to Wildwood · December 2025',
     },
@@ -194,7 +194,7 @@ export const wildwoodFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include basement storage, garage workshop equipment, and patio furniture common in Midwest-to-Florida downsizing moves. Adjust expectations upward for 55+ community gate fees, shuttle trucks on narrow new-build streets, and summer heat scheduling in Sumter County.',
     },
     {
-      question: 'When should I plan a move to Wildwood?',
+      question: 'What is the best time of year to move to Wildwood?',
       answer:
         'May through September offers lower snowbird demand and more flexible delivery windows, though summer heat limits afternoon loading hours. October through April is peak season for The Villages corridor with tighter southbound schedules and 8–15% higher pricing. Book 8–12 weeks ahead for winter closings in active-adult communities that restrict weekend move days.',
     },

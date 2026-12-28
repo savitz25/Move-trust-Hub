@@ -7,12 +7,12 @@ export const smyrnaDeContent: CityHubContent = {
     title:
       'Moving to Smyrna, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Smyrna in Kent County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing Route 1 commuter bargain, Clayton proximity, downtown charm. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Smyrna in Kent County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing Route 1 commuter bargain, Clayton proximity, downtown charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to smyrna de',
       'smyrna de movers',
       'cost to move to smyrna delaware',
-      'moving companies smyrna de',
+      'best moving companies smyrna de',
       'relocating to kent county de',
       'smyrna de interstate moving cost 2026',
       'route 1 smyrna de relocation',
@@ -81,15 +81,15 @@ export const smyrnaDeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kent County as Route 1 beach-traffic congestion, summer family relocations, and Dover-area military rotation cycles compress delivery schedules. Philadelphia and Baltimore origins benefit from moderate Mid-Atlantic distances — many Smyrna inbound moves are regional rather than cross-country. Downtown Smyrna narrow-street shuttle fees, Clayton HOA coordination, and Route 1 construction detours can add $250–$2,000 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19977 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kent County as Route 1 beach-traffic congestion, summer family relocations, and Dover-area military rotation cycles compress delivery schedules. Philadelphia and Baltimore origins benefit from moderate Mid-Atlantic distances — many Smyrna inbound moves are regional rather than cross-country. Downtown Smyrna narrow-street shuttle fees, Clayton HOA coordination, and Route 1 construction detours can add $250–$2,000 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19977 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Route 1 beach-traffic congestion, summer family relocations, and Dover-area employment cycles. Spring and fall offer more flexible carrier windows on US-13 and Route 1 corridors. Book 6–10 weeks ahead for June–August closings when shore-bound traffic affects delivery routing.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Pennsylvania, Maryland, New Jersey, California, and Texas are consistently among the largest origin states for Smyrna relocations, driven by Route 1 commuter economics, Clayton subdivision value, no-sales-tax advantage, remote-work affordability, and households trading New Castle County premiums for Kent County growth-corridor inventory.',
+      title: 'Top Inbound States',
+      body: 'Pennsylvania, Maryland, New Jersey, California, and Texas consistently rank among the largest origin states for Smyrna relocations, driven by Route 1 commuter economics, Clayton subdivision value, no-sales-tax advantage, remote-work affordability, and households trading New Castle County premiums for Kent County growth-corridor inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const smyrnaDeContent: CityHubContent = {
       paragraphs: [
         'Kent County is the primary jurisdiction for Smyrna (ZIP 19977), Dover, and surrounding central Delaware communities. Our Kent County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Smyrna narrow-street deliveries, Clayton subdivision HOA coordination, and Route 1 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 and Route 1 corridor lanes from Pennsylvania, Maryland, New Jersey, Florida, California, and Texas into Kent County. Pair a reputable interstate linehaul carrier with a Kent County local crew for final-mile shuttle service when your downtown Smyrna property, Clayton cul-de-sac, or Route 1 townhome requires it. Households still weighing Delaware growth corridors should cross-link to our Middletown guide for Appoquinimink school-district comparison, our Wilmington guide for corporate urban living, our Dover guide for state-capital employment, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19977.',
-        'Route 1 commuter demand, remote-work affordability, and Clayton subdivision growth shape neighborhood preferences across Smyrna. Budget-conscious families often target Clayton proximity for newer construction value. Buyers seeking walkable small-town character gravitate toward downtown Smyrna renovations. Commuters wanting retail convenience choose Route 1 corridor townhomes. Wherever you land in Smyrna, equal cubic-footage quotes, beach-season routing disclosure, and written accessorial line items remain a practical safeguard against delivery-day disputes.',
+        'Route 1 commuter demand, remote-work affordability, and Clayton subdivision growth shape neighborhood preferences across Smyrna. Budget-conscious families often target Clayton proximity for newer construction value. Buyers seeking walkable small-town character gravitate toward downtown Smyrna renovations. Commuters wanting retail convenience choose Route 1 corridor townhomes. Wherever you land in Smyrna, equal cubic-footage quotes, beach-season routing disclosure, and written accessorial line items remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const smyrnaDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const smyrnaDeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for downtown Smyrna shuttle fees, Clayton HOA coordination, and Route 1 summer-traffic routing adjustments.',
     },
     {
-      question: 'When should I plan a move to Smyrna?',
+      question: 'What is the best time of year to move to Smyrna?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Kent County on Route 1 and US-13 routes. Summer aligns with beach-traffic congestion and family relocations — book 6–10 weeks ahead and confirm Route 1 delivery routing during June–August peak windows. Winter generally offers flexible scheduling with fewer shore-traffic complications.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Kent County on Route 1 and US-13 routes. Summer aligns with beach-traffic congestion and family relocations — book 6–10 weeks ahead and confirm Route 1 delivery routing during June–August peak windows. Winter generally offers flexible scheduling with fewer shore-traffic complications.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const jonesboroArContent: CityHubContent = {
     title:
       'Moving to Jonesboro, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jonesboro or Craighead County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. NE Arkansas hub, Arkansas State University, agriculture and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jonesboro or Craighead County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. NE Arkansas hub, Arkansas State University, agriculture and healthcare employment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jonesboro ar',
       'jonesboro arkansas movers',
       'cost to move to jonesboro',
-      'moving companies jonesboro ar',
+      'best moving companies jonesboro ar',
       'relocating to northeast arkansas',
       'jonesboro ar asu relocation',
       'jonesboro interstate moving cost 2026',
@@ -29,7 +29,7 @@ export const jonesboroArContent: CityHubContent = {
     'Jonesboro anchors northeast Arkansas as a regional hub — with Arkansas State University, NEA Baptist and St. Bernards healthcare expansion, agriculture-adjacent employment, and spillover affordability from Memphis and Missouri corridors — without Nashville or Dallas metro price curves. Texas, Tennessee, Missouri, and Oklahoma households relocate here for university-town culture, medical careers, and family-friendly suburban growth in Brookland, Valley View, and west Jonesboro. Our independent directory lets you compare FMCSA-licensed interstate movers serving Craighead County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Jonesboro and the greater Craighead County corridor remain one of the highest-intent inbound moving markets in northeast Arkansas for 2026. Whether you are relocating from Memphis, Dallas, Nashville, Kansas City, Tulsa, or Little Rock for healthcare hiring, Arkansas State University transfers, agriculture and food-processing employment, or remote-work affordability, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Jonesboro, Brookland, Valley View, Bono, Lake City, and surrounding Craighead County communities along the I-555 and US-63 northeast Arkansas corridor. Interstate shipments into Jonesboro often involve ASU student lease turnover peaks, new-build subdivision shuttle requirements, fewer direct carrier lanes than Dallas or Memphis routes, and summer peak-season demand on regional consolidation hubs — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const jonesboroArContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to northeast Arkansas linehaul rates into Craighead County. Tennessee and Missouri origins benefit from shorter I-55 and US-63 corridor distances. ASU-area apartment complexes and west Jonesboro new-build subdivisions may require shuttle trucks or advance scheduling during late-summer lease turnover. Ranges reflect Texas, Tennessee, Missouri, and Oklahoma origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to northeast Arkansas linehaul rates into Craighead County. Tennessee and Missouri origins benefit from shorter I-55 and US-63 corridor distances. ASU-area apartment complexes and west Jonesboro new-build subdivisions may require shuttle trucks or advance scheduling during late-summer lease turnover. Ranges reflect Texas, Tennessee, Missouri, and Oklahoma origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Jonesboro as families align moves with the school calendar and healthcare transferees close on Brookland and west-side subdivisions. Late August through early September is especially tight as Arkansas State University students rotate leases. Book 8–12 weeks ahead for summer closings — shoulder-season scheduling in October–April can improve carrier availability.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, Tennessee, Missouri, and Oklahoma are consistently among the largest origin states for Jonesboro relocations, driven by NEA Baptist and St. Bernards healthcare hiring, Arkansas State University employment, agriculture and food-processing jobs, Memphis metro spillover affordability, and lower effective housing costs versus Dallas and Nashville.',
+      title: 'Top Inbound States',
+      body: 'Texas, Tennessee, Missouri, and Oklahoma consistently rank among the largest origin states for Jonesboro relocations, driven by NEA Baptist and St. Bernards healthcare hiring, Arkansas State University employment, agriculture and food-processing jobs, Memphis metro spillover affordability, and lower effective housing costs versus Dallas and Nashville.',
     },
     {
       title: 'Local vs. Interstate',
@@ -133,7 +133,7 @@ export const jonesboroArContent: CityHubContent = {
     {
       title: 'Moving to Conway, AR',
       description:
-        'City of Colleges tech growth and well-regarded schools on the I-40 central corridor.',
+        'City of Colleges tech growth and top-rated schools on the I-40 central corridor.',
       href: '/moving-to/arkansas/conway-ar',
     },
     {
@@ -155,7 +155,7 @@ export const jonesboroArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const jonesboroArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,700 comparing four FMCSA-licensed carriers on the same inventory for our Brookland closing. The west Jonesboro shuttle truck requirement was quoted upfront instead of surprising us on delivery day.',
+        'We saved $1,700 comparing four carriers’ FMCSA records on the same inventory for our Brookland closing. The west Jonesboro shuttle truck requirement was quoted upfront instead of surprising us on delivery day.',
       name: 'Sarah & Michael T.',
       detail: 'Relocated from Texas to Jonesboro · July 2026',
     },
@@ -201,7 +201,7 @@ export const jonesboroArContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and backyard play structures common in Jonesboro family homes. Adjust expectations upward for subdivision shuttle trucks, ASU-area elevator reservations, rural Craighead County long carries, and regional hub consolidation fees when carriers do not run direct northeast Arkansas lanes.',
     },
     {
-      question: 'When should I plan a move to Jonesboro?',
+      question: 'What is the best time of year to move to Jonesboro?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows outside the ASU lease turnover crunch. May through September is peak season with 15–25% higher pricing and tighter crew availability as families align with the school calendar. Late August through early September is especially competitive near Arkansas State University — book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },

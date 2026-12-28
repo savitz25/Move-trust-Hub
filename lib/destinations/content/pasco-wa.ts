@@ -7,12 +7,12 @@ export const pascoWaContent: CityHubContent = {
     title:
       'Moving to Pasco (Tri-Cities), WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Pasco in Franklin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Tri-Cities sun-drenched growth engine, energy and agriculture corridors, Columbia Basin value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Pasco in Franklin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tri-Cities sun-drenched growth engine, energy and agriculture corridors, Columbia Basin value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to pasco wa',
       'pasco tri cities washington movers',
       'cost to move to pasco washington',
-      'moving companies pasco wa',
+      'best moving companies pasco wa',
       'relocating to franklin county pasco',
       'pasco wa interstate moving cost 2026',
       'tri cities columbia basin relocation',
@@ -81,15 +81,15 @@ export const pascoWaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Franklin County as school-year closing clusters, Chiawana builder move-in windows, and California-Oregon spillover family relocations compress I-82 and Tri-Cities corridor schedules. Pasco (Tri-Cities) commands Columbia Basin value-and-growth tier pricing — linehaul and destination accessorials often undercut Puget Sound metros from the same origin while reflecting sustained inbound demand from energy and agriculture hiring. Road 68 corridor shuttle staging, Columbia River bridge traffic timing, and agricultural-acreage long carries can add $300–$2,800 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 99301 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Franklin County as school-year closing clusters, Chiawana builder move-in windows, and California-Oregon spillover family relocations compress I-82 and Tri-Cities corridor schedules. Pasco (Tri-Cities) commands Columbia Basin value-and-growth tier pricing — linehaul and destination accessorials often undercut Puget Sound metros from the same origin while reflecting sustained inbound demand from energy and agriculture hiring. Road 68 corridor shuttle staging, Columbia River bridge traffic timing, and agricultural-acreage long carries can add $300–$2,800 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 99301 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Franklin County school-district closing clusters, Chiawana builder move-in windows, and California-Oregon spillover family relocations. August school-year peaks compress carrier availability on Road 68 and Columbia River bridge corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Tri-Cities closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Oregon, Idaho, Texas, New York, and Florida are consistently among the largest origin states for Pasco (Tri-Cities) relocations, driven by sun-drenched basin affordability, Hanford-adjacent energy employment, agriculture corridor stability, and households trading Seattle, Portland, and coastal premiums for Franklin County\'s value-and-growth inventory.',
+      title: 'Top Inbound States',
+      body: 'California, Oregon, Idaho, Texas, New York, and Florida consistently rank among the largest origin states for Pasco (Tri-Cities) relocations, driven by sun-drenched basin affordability, Hanford-adjacent energy employment, agriculture corridor stability, and households trading Seattle, Portland, and coastal premiums for Franklin County\'s value-and-growth inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const pascoWaContent: CityHubContent = {
       paragraphs: [
         'Franklin County is the primary jurisdiction for Pasco (ZIP 99301) and the eastern Tri-Cities growth footprint. Benton County covers Kennewick and Richland across the Columbia River — together forming the Tri-Cities metro that shares energy-sector employment, agriculture corridors, and basin-wide relocation demand. Our Franklin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Chiawana cul-de-sac shuttle deliveries, Road 68 corridor commercial-zone protocols, and agricultural-acreage long-carry requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Columbia Basin lanes from California, Oregon, Idaho, and Texas into the Pasco (Tri-Cities) corridor. Pair a reputable interstate linehaul carrier with a Franklin County local crew for final-mile shuttle service when your Chiawana cul-de-sac, Road 68 corridor townhome, or basin ranch property requires it. Households still weighing Washington destinations should cross-link to our Kennewick guide for Tri-Cities retail-and-riverfront comparison, our Richland guide for Hanford science-corridor inventory, our Spokane Valley guide for Inland Northwest value-tier alternatives, our Seattle guide for Puget Sound premium tier context, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 99301.',
-        'Hanford-adjacent energy employment, Franklin County school-boundary demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Pasco (Tri-Cities). Energy and agriculture professionals often target Road 68 and Chiawana for school-outcome value and deliberate Tri-Cities commute alignment. Families prioritizing Columbia River recreation gravitate toward waterfront corridors while preserving basin school catchments. California, Texas, Oregon, New York, and Florida remote workers frequently choose Chiawana and Road 68 corridor ranches for newer-build inventory at lower carrying costs than coastal metros — with genuine sun-drenched basin growth momentum versus Puget Sound alternatives. Wherever you land in Pasco (Tri-Cities), equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Hanford-adjacent energy employment, Franklin County school-boundary demand, and California-Oregon affordable-housing spillover shape neighborhood preferences across Pasco (Tri-Cities). Energy and agriculture professionals often target Road 68 and Chiawana for school-outcome value and deliberate Tri-Cities commute alignment. Families prioritizing Columbia River recreation gravitate toward waterfront corridors while preserving basin school catchments. California, Texas, Oregon, New York, and Florida remote workers frequently choose Chiawana and Road 68 corridor ranches for newer-build inventory at lower carrying costs than coastal metros — with genuine sun-drenched basin growth momentum versus Puget Sound alternatives. Wherever you land in Pasco (Tri-Cities), equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const pascoWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const pascoWaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Chiawana cul-de-sac shuttle truck staging, Road 68 corridor commercial-zone long carries, and agricultural-acreage driveway accessorials.',
     },
     {
-      question: 'When should I plan a move to Pasco (Tri-Cities)?',
+      question: 'What is the best time of year to move to Pasco (Tri-Cities)?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Franklin County on I-82 routes. Summer aligns with school-year closing clusters and Chiawana builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Franklin County on I-82 routes. Summer aligns with school-year closing clusters and Chiawana builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Oregon origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

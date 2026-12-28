@@ -7,12 +7,12 @@ export const lincolnNeContent: CityHubContent = {
     title:
       'Moving to Lincoln, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lincoln in Lancaster County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Brainy capital, University of Nebraska, Haymarket, Near South, Irvingdale, Bethany. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lincoln in Lancaster County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Brainy capital, University of Nebraska, Haymarket, Near South, Irvingdale, Bethany. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lincoln ne',
       'lincoln nebraska movers',
       'cost to move to lincoln nebraska',
-      'moving companies lincoln ne',
+      'best moving companies lincoln ne',
       'relocating to lancaster county ne',
       'lincoln ne interstate moving cost 2026',
       'unl lincoln relocation',
@@ -81,15 +81,15 @@ export const lincolnNeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lancaster County as UNL semester closing clusters, summer family relocations, and Iowa-Kansas spillover closings compress I-80 schedules. Iowa and Kansas origins benefit from moderate Great Plains corridor distances — many Lincoln inbound moves are regional rather than cross-country. Haymarket walk-up stairwell carries, Near South shuttle truck staging, and Irvingdale tree-canopy long carries can add $350–$2,800 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 68508 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lancaster County as UNL semester closing clusters, summer family relocations, and Iowa-Kansas spillover closings compress I-80 schedules. Iowa and Kansas origins benefit from moderate Great Plains corridor distances — many Lincoln inbound moves are regional rather than cross-country. Haymarket walk-up stairwell carries, Near South shuttle truck staging, and Irvingdale tree-canopy long carries can add $350–$2,800 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 68508 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with UNL academic calendar move-in windows, Lancaster County school-district closing clusters, and Iowa-Kansas spillover family relocations. August semester peaks compress carrier availability on O Street and Haymarket corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Near South closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Lincoln relocations, driven by University of Nebraska employment density, Haymarket downtown culture, brainy capital affordability, and households trading Des Moines, Kansas City, and coastal premiums for Lancaster County\'s university-town inventory.',
+      title: 'Top Inbound States',
+      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Lincoln relocations, driven by University of Nebraska employment density, Haymarket downtown culture, brainy capital affordability, and households trading Des Moines, Kansas City, and coastal premiums for Lancaster County\'s university-town inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const lincolnNeContent: CityHubContent = {
       heading: 'County-level mover coverage across the Lincoln corridor',
       paragraphs: [
         'Lancaster County is the primary jurisdiction for Lincoln (ZIP 68508) and surrounding capital-city communities along the UNL and I-80 corridors. Our Lancaster County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Haymarket walk-up deliveries, Near South shuttle staging, and Irvingdale corridor suburban accessorial protocols.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Lincoln Lancaster corridor. Pair a reputable interstate linehaul carrier with a Lancaster County local crew for final-mile shuttle service when your Haymarket walk-up, Near South narrow street, or Irvingdale cul-de-sac requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse comparison, our Papillion guide for broadly recognized Sarpy County suburb inventory, our Gretna guide for explosive growth gateway corridors, our Kearney guide for central I-80 hub stability, our Hastings guide for college-town value comparison, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68508.',
-        'UNL employment density, state-government stability, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Lincoln. University professionals often target Near South and Haymarket for walk-to-campus proximity and downtown retail culture. Families prioritizing suburban inventory gravitate toward Irvingdale and Bethany while preserving Lancaster County school catchments. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Lincoln, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Lincoln Lancaster corridor. Pair a reputable interstate linehaul carrier with a Lancaster County local crew for final-mile shuttle service when your Haymarket walk-up, Near South narrow street, or Irvingdale cul-de-sac requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse comparison, our Papillion guide for top-ranked Sarpy County suburb inventory, our Gretna guide for explosive growth gateway corridors, our Kearney guide for central I-80 hub stability, our Hastings guide for college-town value comparison, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68508.',
+        'UNL employment density, state-government stability, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Lincoln. University professionals often target Near South and Haymarket for walk-to-campus proximity and downtown retail culture. Families prioritizing suburban inventory gravitate toward Irvingdale and Bethany while preserving Lancaster County school catchments. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Lincoln, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const lincolnNeContent: CityHubContent = {
     },
     {
       title: 'Moving to Papillion guide',
-      description: 'Broadly recognized Sarpy County suburb and historic downtown comparison.',
+      description: 'Top-ranked Sarpy County suburb and historic downtown comparison.',
       href: '/moving-to/nebraska/papillion-ne',
     },
     {
@@ -182,7 +182,7 @@ export const lincolnNeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const lincolnNeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Haymarket walk-up stairwell carries, Near South shuttle truck staging, and Irvingdale tree-canopy long carries.',
     },
     {
-      question: 'When should I plan a move to Lincoln?',
+      question: 'What is the best time of year to move to Lincoln?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Lancaster County on I-80 routes. Summer aligns with UNL semester move-in windows and Lancaster County school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. August semester peaks compress carrier schedules from Iowa and Kansas origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Lancaster County on I-80 routes. Summer aligns with UNL semester move-in windows and Lancaster County school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. August semester peaks compress carrier schedules from Iowa and Kansas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

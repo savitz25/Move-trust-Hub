@@ -7,12 +7,12 @@ export const dickinsonNdContent: CityHubContent = {
     title:
       'Moving to Dickinson, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Dickinson in Stark County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Gateway to the Badlands, Theodore Roosevelt National Park proximity, energy sector hub, West Dickinson. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Dickinson in Stark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Gateway to the Badlands, Theodore Roosevelt National Park proximity, energy sector hub, West Dickinson. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to dickinson nd',
       'dickinson north dakota movers',
       'cost to move to dickinson north dakota',
-      'moving companies dickinson nd',
+      'best moving companies dickinson nd',
       'relocating to stark county nd',
       'dickinson nd interstate moving cost 2026',
       'badlands gateway dickinson relocation',
@@ -81,15 +81,15 @@ export const dickinsonNdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Stark County as energy-sector transfer closing clusters, school-year family relocations, Theodore Roosevelt National Park tourism-season traffic, and summer construction inventory compress I-94 western corridor schedules. Dickinson commands energy-western tier pricing — moderate from Montana and South Dakota origins, higher from California, Texas, New York, and Florida cross-country routes. West Dickinson cul-de-sac shuttle staging, Badlands-adjacent rural long carries, and downtown walk-up accessorials can add $400–$3,500 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 58601 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Stark County as energy-sector transfer closing clusters, school-year family relocations, Theodore Roosevelt National Park tourism-season traffic, and summer construction inventory compress I-94 western corridor schedules. Dickinson commands energy-western tier pricing — moderate from Montana and South Dakota origins, higher from California, Texas, New York, and Florida cross-country routes. West Dickinson cul-de-sac shuttle staging, Badlands-adjacent rural long carries, and downtown walk-up accessorials can add $400–$3,500 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 58601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with energy-sector transfer windows, school-year closing clusters, Theodore Roosevelt National Park tourism peaks, and West Dickinson builder move-in dates. Summer energy-corridor relocations compress carrier availability on I-94 western routes into Dickinson. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for energy-transfer closings and Dickinson State University semester move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Montana, South Dakota, Minnesota, Texas, California, New York, and Florida are consistently among the largest origin states for Dickinson relocations, driven by Badlands gateway recreation access, energy-sector employment, West Dickinson suburban growth, and households trading Billings, Sioux Falls, and coastal premiums for Stark County\'s western landscape lifestyle.',
+      title: 'Top Inbound States',
+      body: 'Montana, South Dakota, Minnesota, Texas, California, New York, and Florida consistently rank among the largest origin states for Dickinson relocations, driven by Badlands gateway recreation access, energy-sector employment, West Dickinson suburban growth, and households trading Billings, Sioux Falls, and coastal premiums for Stark County\'s western landscape lifestyle.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const dickinsonNdContent: CityHubContent = {
       paragraphs: [
         'Stark County is the primary jurisdiction for Dickinson (ZIP 58601) and surrounding Badlands gateway communities. Our Stark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with West Dickinson cul-de-sac shuttle deliveries, Badlands-adjacent rural access protocols, and downtown Dickinson walk-up accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains western lanes from Montana, South Dakota, Texas, and Minnesota into the Dickinson Stark corridor. Pair a reputable interstate linehaul carrier with a Stark County local crew for final-mile shuttle service when your West Dickinson cul-de-sac, Badlands-adjacent ranch, or downtown walk-up requires it. Households still weighing North Dakota destinations should cross-link to our Williston guide for Bakken energy king comparison, our Minot guide for Magic City and Air Force Base corridor living, our Bismarck guide for polished capital core stability, our Mandan guide for historic western Missouri River character, our Fargo guide for Red River Valley tech-and-culture pioneer inventory, our Horace guide for explosive growth south of Fargo, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58601.',
-        'Energy-sector employment density, Theodore Roosevelt National Park recreation demand, and Montana-South Dakota western spillover shape neighborhood preferences across Dickinson. Energy professionals often target downtown corridors for established inventory and deliberate service proximity. Families prioritizing newer-build subdivisions gravitate toward West Dickinson cul-de-sacs while preserving Stark County school catchments. California, Texas, Montana, New York, and Florida transferees frequently choose Badlands-adjacent acreage for outdoor recreation access at lower carrying costs than coastal metros. Wherever you land in Dickinson, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Energy-sector employment density, Theodore Roosevelt National Park recreation demand, and Montana-South Dakota western spillover shape neighborhood preferences across Dickinson. Energy professionals often target downtown corridors for established inventory and deliberate service proximity. Families prioritizing newer-build subdivisions gravitate toward West Dickinson cul-de-sacs while preserving Stark County school catchments. California, Texas, Montana, New York, and Florida transferees frequently choose Badlands-adjacent acreage for outdoor recreation access at lower carrying costs than coastal metros. Wherever you land in Dickinson, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const dickinsonNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const dickinsonNdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, workshop equipment, snow blowers, patio furniture, hunting gear, and outdoor recreation equipment. Adjust expectations upward for West Dickinson cul-de-sac shuttle truck staging, Badlands-adjacent rural long carries, and downtown walk-up accessorials.',
     },
     {
-      question: 'When should I plan a move to Dickinson?',
+      question: 'What is the best time of year to move to Dickinson?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Stark County on I-94 western routes. Summer aligns with energy-sector transfer closing clusters, Theodore Roosevelt National Park tourism peaks, and school-year relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter moves require cold-weather handling, flexible delivery spreads, and carrier experience with I-94 western weather delays.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Stark County on I-94 western routes. Summer aligns with energy-sector transfer closing clusters, Theodore Roosevelt National Park tourism peaks, and school-year relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter moves require cold-weather handling, flexible delivery spreads, and carrier experience with I-94 western weather delays.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

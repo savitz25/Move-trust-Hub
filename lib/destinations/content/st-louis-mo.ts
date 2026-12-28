@@ -7,12 +7,12 @@ export const stLouisMoContent: CityHubContent = {
     title:
       'Moving to St. Louis, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to St. Louis city proper? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Urban value play, Central West End, Forest Park, Barnes-Jewish, Soulard, Tower Grove, Dutchtown brick neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to St. Louis city proper? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Urban value play, Central West End, Forest Park, Barnes-Jewish, Soulard, Tower Grove, Dutchtown brick neighborhoods. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to st louis mo',
       'st louis mo movers',
       'cost to move to st louis missouri',
-      'moving companies st louis mo',
+      'best moving companies st louis mo',
       'relocating to st louis city mo',
       'st louis mo interstate moving cost 2026',
       'central west end st louis relocation',
@@ -81,15 +81,15 @@ export const stLouisMoContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into St. Louis City as urban lease turnover, Washington University academic calendar peaks, and South City rehab closing clusters compress I-64 and I-44 schedules. Illinois origins benefit from short cross-river distances — many St. Louis inbound moves are regional rather than cross-country. Central West End elevator COI fees, South City brick walk-up long carries, and Soulard alley shuttle staging can add $350–$2,500 at destination. Ranges reflect Illinois, Kansas, Texas, California, Florida, and Arkansas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 63108 and surrounding city deliveries.',
+    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into St. Louis City as urban lease turnover, Washington University academic calendar peaks, and South City rehab closing clusters compress I-64 and I-44 schedules. Illinois origins benefit from short cross-river distances — many St. Louis inbound moves are regional rather than cross-country. Central West End elevator COI fees, South City brick walk-up long carries, and Soulard alley shuttle staging can add $350–$2,500 at destination. Ranges reflect Illinois, Kansas, Texas, California, Florida, and Arkansas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 63108 and surrounding city deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with St. Louis lease turnover, Washington University move-in windows, Soulard and Tower Grove festival seasons, and South City rehab closing waves. Spring and fall offer more flexible carrier windows on I-64 and I-44 corridors. Book 8–10 weeks ahead for August move-in dates and summer closing clusters during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Kansas, Texas, California, Florida, and Arkansas are consistently among the largest origin states for St. Louis city relocations, driven by Central West End medical employment, Forest Park cultural amenities, South City brick-home affordability, and households trading Chicagoland, coastal, and Sun Belt premiums for genuine urban value.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Kansas, Texas, California, Florida, and Arkansas consistently rank among the largest origin states for St. Louis city relocations, driven by Central West End medical employment, Forest Park cultural amenities, South City brick-home affordability, and households trading Chicagoland, coastal, and Sun Belt premiums for genuine urban value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const stLouisMoContent: CityHubContent = {
       paragraphs: [
         'St. Louis City is the primary jurisdiction for Central West End (ZIP 63108), Soulard, Tower Grove, Dutchtown, and surrounding urban neighborhoods. Our St. Louis City directory lists local and regional movers with FMCSA licensing, Google ratings, and city cost guides — including teams experienced with Central West End tower protocols, South City brick walk-up deliveries, and Soulard alley shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Illinois, Kansas, Texas, California, and Florida into St. Louis City. Pair a reputable interstate linehaul carrier with a St. Louis City local crew for final-mile shuttle service when your Central West End high-rise, Soulard alley-access loft, or Tower Grove brick walk-up requires it. Households still weighing Missouri destinations should cross-link to our Chesterfield guide for west-county corporate corridor comparison, our O\'Fallon guide for master-planned family inventory, our St. Charles guide for Katy Trail river-city character, our Columbia guide for Mizzou intellectual culture, and our Missouri statewide hub at /moving-to/missouri for side-by-side comparison before you commit to St. Louis city proper.',
-        'Illinois cross-river volume, Barnes-Jewish employment density, and urban affordability shape neighborhood preferences across St. Louis. Medical professionals and Washington University affiliates often target Central West End for walk-to-work proximity and Forest Park access. Young professionals gravitate toward Soulard loft culture and festival-season community energy. Families prioritizing park adjacency choose Tower Grove while preserving South City brick-home character. Texas and California transferees gravitate toward Dutchtown rehab inventory for urban authenticity at dramatically lower carrying costs than coastal metros. Wherever you land in St. Louis, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Illinois cross-river volume, Barnes-Jewish employment density, and urban affordability shape neighborhood preferences across St. Louis. Medical professionals and Washington University affiliates often target Central West End for walk-to-work proximity and Forest Park access. Young professionals gravitate toward Soulard loft culture and festival-season community energy. Families prioritizing park adjacency choose Tower Grove while preserving South City brick-home character. Texas and California transferees gravitate toward Dutchtown rehab inventory for urban authenticity at dramatically lower carrying costs than coastal metros. Wherever you land in St. Louis, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const stLouisMoContent: CityHubContent = {
     },
     {
       title: 'Moving to O\'Fallon guide',
-      description: 'Master-planned family powerhouse and prominent-school comparison.',
+      description: 'Master-planned family powerhouse and top-school comparison.',
       href: '/moving-to/missouri/ofallon-mo',
     },
     {
@@ -172,7 +172,7 @@ export const stLouisMoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const stLouisMoContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, vintage furniture, and home-office equipment. Adjust expectations upward for Central West End COI fees, South City brick walk-up long carries, and Soulard alley shuttle truck staging.',
     },
     {
-      question: 'When should I plan a move to St. Louis?',
+      question: 'What is the best time of year to move to St. Louis?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into St. Louis City on I-64 and I-44 routes. Summer aligns with lease turnover, Washington University move-in windows, and festival seasons in Soulard and Tower Grove (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Illinois and Texas origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into St. Louis City on I-64 and I-44 routes. Summer aligns with lease turnover, Washington University move-in windows, and festival seasons in Soulard and Tower Grove (May–September) — book 8–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Illinois and Texas origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

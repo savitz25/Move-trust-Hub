@@ -7,12 +7,12 @@ export const hockessinDeContent: CityHubContent = {
     title:
       'Moving to Hockessin, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hockessin in New Castle County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affluent wooded sanctuary, PA border estates, Limestone Hills. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hockessin in New Castle County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affluent wooded sanctuary, PA border estates, Limestone Hills. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hockessin de',
       'hockessin de movers',
       'cost to move to hockessin delaware',
-      'moving companies hockessin de',
+      'best moving companies hockessin de',
       'relocating to new castle county estates',
       'hockessin de interstate moving cost 2026',
       'limestone hills hockessin relocation',
@@ -26,7 +26,7 @@ export const hockessinDeContent: CityHubContent = {
       '2026 interstate moving costs to Hockessin DE by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Hockessin stands apart in New Castle County as northern Delaware\'s most affluent wooded enclave — a Pennsylvania-border sanctuary where Limestone Hills estate lots, Valley Road corridor mansions, and canopy-lined driveways draw households from New York, New Jersey, Pennsylvania, California, Texas, and Florida in 2026. Executives trading Main Line or Chester County premiums discover Hockessin as a tax-advantaged estate market: no Delaware sales tax, well-regarded Red Clay school access, and custom-home inventory on acreage that Philadelphia\'s western suburbs rarely match at comparable price-per-acre. Our independent directory lets you compare FMCSA-licensed interstate movers serving Hockessin (ZIP 19707), Limestone Hills, the Valley Road corridor, and Pennsylvania spillover neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Hockessin stands apart in New Castle County as northern Delaware\'s most affluent wooded enclave — a Pennsylvania-border sanctuary where Limestone Hills estate lots, Valley Road corridor mansions, and canopy-lined driveways draw households from New York, New Jersey, Pennsylvania, California, Texas, and Florida in 2026. Executives trading Main Line or Chester County premiums discover Hockessin as a tax-advantaged estate market: no Delaware sales tax, top-rated Red Clay school access, and custom-home inventory on acreage that Philadelphia\'s western suburbs rarely match at comparable price-per-acre. Our independent directory lets you compare FMCSA-licensed interstate movers serving Hockessin (ZIP 19707), Limestone Hills, the Valley Road corridor, and Pennsylvania spillover neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Hockessin has emerged as New Castle County\'s premier estate inbound corridor — a Pennsylvania-border community where wooded acreage, Limestone Hills custom builds, and Valley Road prestige addresses converge for households relocating from New York, New Jersey, Pennsylvania, California, Texas, and Florida in 2026. Whether you are relocating from the Main Line into a Limestone Hills contemporary, moving a Pennsylvania family into a Valley Road colonial on multi-acre lot, accepting a Wilmington corporate transfer while prioritizing school quality, or downsizing from a California estate into Hockessin\'s quieter canopy, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Hockessin moves involve New Castle County logistics that generic suburban guides overlook: Limestone Hills gated-driveway clearance for 53-foot trailers, Valley Road tree-canopy overhead constraints, long gravel-drive carries from staging points on Route 41, Pennsylvania spillover address confusion on border properties, and estate contents with wine cellars, pool houses, and workshop equipment — all legitimate cost drivers that should appear in writing before you book.',
@@ -81,15 +81,15 @@ export const hockessinDeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into New Castle County as estate closing clusters, private-school calendar relocations, and summer family moves compress Route 41 and Limestone Road schedules. Pennsylvania Main Line origins benefit from short regional distances, though Hockessin\'s premium inventory often carries higher cubic-footage and specialty-item surcharges than typical suburban deliveries. Limestone Hills long-drive carries, Valley Road shuttle staging, and multi-structure estate accessorials can add $600–$4,000 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19707 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into New Castle County as estate closing clusters, private-school calendar relocations, and summer family moves compress Route 41 and Limestone Road schedules. Pennsylvania Main Line origins benefit from short regional distances, though Hockessin\'s premium inventory often carries higher cubic-footage and specialty-item surcharges than typical suburban deliveries. Limestone Hills long-drive carries, Valley Road shuttle staging, and multi-structure estate accessorials can add $600–$4,000 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19707 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Hockessin estate closing clusters, private-school family relocations, and summer renovation move-ins. Spring and fall offer more flexible carrier windows on Route 41 and Valley Road corridors. Book 8–12 weeks ahead for Limestone Hills closings and multi-acre property deliveries during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Pennsylvania, New Jersey, New York, California, and Texas are consistently among the largest origin states for Hockessin relocations, driven by Main Line and Chester County estate trade-downs, Wilmington executive hiring with school-priority housing, no-sales-tax advantage on high-ticket furnishings, and households seeking wooded acreage within Delaware tax structures.',
+      title: 'Top Inbound States',
+      body: 'Pennsylvania, New Jersey, New York, California, and Texas consistently rank among the largest origin states for Hockessin relocations, driven by Main Line and Chester County estate trade-downs, Wilmington executive hiring with school-priority housing, no-sales-tax advantage on high-ticket furnishings, and households seeking wooded acreage within Delaware tax structures.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const hockessinDeContent: CityHubContent = {
       paragraphs: [
         'New Castle County is the primary jurisdiction for Hockessin (ZIP 19707), Wilmington, Newark, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Limestone Hills long-drive deliveries, Valley Road shuttle staging, and Pennsylvania-border property access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 and Route 41 corridor lanes from Pennsylvania, New Jersey, New York, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Limestone Hills estate, Valley Road colonial, or Pennsylvania spillover property requires staged delivery. Households still weighing northern Delaware destinations should cross-link to our Wilmington guide for urban corporate comparison, our Newark guide for college-town walkability, our Middletown guide for master-planned family growth, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19707.',
-        'Executive hiring volume, Main Line trade-down buying, and private-school family relocations shape neighborhood preferences across Hockessin. Finance and legal professionals often target Limestone Hills for gated privacy and contemporary builds. Established families frequently choose Valley Road corridor colonials for acreage and Red Clay school access. Pennsylvania spillover buyers gravitate toward Route 41 properties that straddle state-line convenience. Wherever you land in Hockessin, equal cubic-footage quotes, written driveway-access disclosure, and specialty-item line items remain a practical safeguard against delivery-day disputes.',
+        'Executive hiring volume, Main Line trade-down buying, and private-school family relocations shape neighborhood preferences across Hockessin. Finance and legal professionals often target Limestone Hills for gated privacy and contemporary builds. Established families frequently choose Valley Road corridor colonials for acreage and Red Clay school access. Pennsylvania spillover buyers gravitate toward Route 41 properties that straddle state-line convenience. Wherever you land in Hockessin, equal cubic-footage quotes, written driveway-access disclosure, and specialty-item line items remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const hockessinDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const hockessinDeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include every outbuilding, garage, wine cellar, and patio inventory. Adjust expectations upward for Limestone Hills long-drive carries, Valley Road shuttle staging, and specialty-item handling on estate deliveries.',
     },
     {
-      question: 'When should I plan a move to Hockessin?',
+      question: 'What is the best time of year to move to Hockessin?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into New Castle County on Route 41 and Valley Road routes. Summer aligns with estate closing clusters and private-school family relocations — book 8–12 weeks ahead during peak windows. Winter can complicate gravel-drive access; confirm weather contingency plans with your carrier.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into New Castle County on Route 41 and Valley Road routes. Summer aligns with estate closing clusters and private-school family relocations — book 8–12 weeks ahead during peak windows. Winter can complicate gravel-drive access; confirm weather contingency plans with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const unionCityNjContent: CityHubContent = {
     title:
       'Moving to Union City, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Union City in Hudson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse community, iconic Manhattan skyline views, fast NYC commutes. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Union City in Hudson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Diverse community, iconic Manhattan skyline views, fast NYC commutes. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to union city nj',
       'union city nj movers',
       'cost to move to union city new jersey',
-      'moving companies union city nj',
+      'best moving companies union city nj',
       'relocating to hudson county nj',
       'union city manhattan views movers 2026',
       'bergenline avenue union city relocation',
@@ -81,15 +81,15 @@ export const unionCityNjContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hudson County as NYC-metro lease turnover, summer family relocations, and palisades closing clusters compress Bergenline corridor schedules. New York origins benefit from very short corridor distances; California and Texas relocations involve longer transit windows. Union City walk-up apartments, steep palisades streets, and multi-family stair carries can add shuttle staging and floor-accessorials at destination. Ranges reflect New York, New Jersey, Pennsylvania, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 07087 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hudson County as NYC-metro lease turnover, summer family relocations, and palisades closing clusters compress Bergenline corridor schedules. New York origins benefit from very short corridor distances; California and Texas relocations involve longer transit windows. Union City walk-up apartments, steep palisades streets, and multi-family stair carries can add shuttle staging and floor-accessorials at destination. Ranges reflect New York, New Jersey, Pennsylvania, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 07087 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with NYC-metro lease turnover, summer family relocations, and Hudson County closing clusters along the palisades. Late August is especially active as households settle before the school year. Book 4–8 weeks ahead for walk-up closings and multi-family move-in windows on steep streets.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, Florida, and California are consistently among the largest origin states for Union City relocations, driven by Manhattan skyline appeal, Bergenline Avenue cultural vibrancy, fast Port Authority bus commutes, diverse community character, and households trading outer-borough rent for Hudson County ownership with river views.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, Florida, and California consistently rank among the largest origin states for Union City relocations, driven by Manhattan skyline appeal, Bergenline Avenue cultural vibrancy, fast Port Authority bus commutes, diverse community character, and households trading outer-borough rent for Hudson County ownership with river views.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const unionCityNjContent: CityHubContent = {
       paragraphs: [
         'Hudson County is the primary jurisdiction for Union City (ZIP 07087), West New York, Weehawken, and the greater palisades commuter corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NYC-metro deliveries, walk-up stair-carry protocols, and palisades shuttle staging requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Hudson County corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your walk-up, steep palisades street, or multi-family access requires it. Households still weighing New Jersey corridors should cross-link to our Bayonne guide for peninsula affordability comparison, our Passaic & Elizabeth guide for transportation-hub alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07087.',
-        'Union City\'s Bergenline Avenue commercial spine, palisades overlook parks, and Hudson County\'s position as a NYC-metro diversity anchor shape neighborhood demand across the city. Manhattan commuters often target Summit Avenue and upper-palisades properties for skyline views. Multi-generational families cluster along Bergenline\'s established commercial blocks. West New York spillover households choose Kennedy Boulevard corridors for transit access. Wherever you land in Union City, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Union City\'s Bergenline Avenue commercial spine, palisades overlook parks, and Hudson County\'s position as a NYC-metro diversity anchor shape neighborhood demand across the city. Manhattan commuters often target Summit Avenue and upper-palisades properties for skyline views. Multi-generational families cluster along Bergenline\'s established commercial blocks. West New York spillover households choose Kennedy Boulevard corridors for transit access. Wherever you land in Union City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const unionCityNjContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const unionCityNjContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include basement storage, compact urban layouts, and deck furniture. Adjust expectations upward for walk-up stair carries, palisades shuttle trucks, and steep-street staging accessorials.',
     },
     {
-      question: 'When should I plan a move to Union City?',
+      question: 'What is the best time of year to move to Union City?',
       answer:
-        'Spring (March–May) and early fall (September) typically offer greater carrier availability into Hudson County on palisades routes. Summer aligns with NYC-metro lease turnover and family moves before the school year (May–September) — book 4–8 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end transfers from New York origins.',
+        'Spring (March–May) and early fall (September) typically offer the best carrier availability into Hudson County on palisades routes. Summer aligns with NYC-metro lease turnover and family moves before the school year (May–September) — book 4–8 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end transfers from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

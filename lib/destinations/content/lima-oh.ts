@@ -7,12 +7,12 @@ export const limaOhContent: CityHubContent = {
     title:
       'Moving to Lima, OH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lima in Allen County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Extremely budget-friendly manufacturing anchor, Ohio Silicon Heartland affordability, I-75 corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lima in Allen County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Extremely budget-friendly manufacturing anchor, Ohio Silicon Heartland affordability, I-75 corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lima oh',
       'lima oh movers',
       'cost to move to lima ohio',
-      'moving companies lima oh',
+      'best moving companies lima oh',
       'relocating to allen county oh',
       'lima oh interstate moving cost 2026',
       'budget friendly lima ohio relocation',
@@ -82,15 +82,15 @@ export const limaOhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–16% to interstate linehaul rates into Allen County as I-75 corridor closing clusters, manufacturing employment transfers, and summer family moves compress schedules. Michigan origins benefit from the shortest Midwest corridor distances; California and Florida relocations involve longer transit windows. Lima downtown shuttle staging, Shawnee walk-up carries, and rural Allen County long-driveway accessorials can add $250–$2,200 at destination. Ranges reflect Illinois, Michigan, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 45801 deliveries.',
+    'Peak season (May–September) typically adds 10–16% to interstate linehaul rates into Allen County as I-75 corridor closing clusters, manufacturing employment transfers, and summer family moves compress schedules. Michigan origins benefit from the shortest Midwest corridor distances; California and Florida relocations involve longer transit windows. Lima downtown shuttle staging, Shawnee walk-up carries, and rural Allen County long-driveway accessorials can add $250–$2,200 at destination. Ranges reflect Illinois, Michigan, Pennsylvania, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 45801 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with I-75 corridor closing clusters, manufacturing employment transfers, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-75 Midwest routes. Book 6–10 weeks ahead for Shawnee and Elmwood closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Michigan, Pennsylvania, Florida, and California are consistently among the largest origin states for Lima relocations, driven by extreme Ohio Silicon Heartland affordability, manufacturing anchor employment, I-75 logistics positioning, and households trading coastal and Great Lakes housing premiums for Allen County budget value.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Michigan, Pennsylvania, Florida, and California consistently rank among the largest origin states for Lima relocations, driven by extreme Ohio Silicon Heartland affordability, manufacturing anchor employment, I-75 logistics positioning, and households trading coastal and Great Lakes housing premiums for Allen County budget value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -121,7 +121,7 @@ export const limaOhContent: CityHubContent = {
       paragraphs: [
         'Allen County is the primary jurisdiction for Lima city (ZIP 45801), Delphos, Spencerville spillover, and the greater I-75 Northwest Ohio market. Our Allen County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lima downtown shuttle deliveries, Shawnee suburban accessorial protocols, and rural Allen County long-driveway coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Lima I-75 corridor. Pair a reputable interstate linehaul carrier with an Allen County local crew for final-mile shuttle service when your walk-up, rural property, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Hamilton guide for Butler County creative-river comparison, our Springfield guide for Clark County historic affordability, our Lorain guide for Lake Erie waterfront living, our Sandusky guide for maritime tourism corridors, our Pennsylvania statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45801.',
-        'Manufacturing anchor employment, Rhodes State College workforce pipelines, and Ohio Silicon Heartland spillover shape neighborhood preferences across Lima. Manufacturing professionals often target Shawnee and Elmwood inventory for plant-campus proximity. Budget-conscious families gravitate toward ranch and colonial inventory at Allen County\'s lowest price points. Rural buyers prioritize acreage with Lima amenity access. Wherever you land in Lima, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Manufacturing anchor employment, Rhodes State College workforce pipelines, and Ohio Silicon Heartland spillover shape neighborhood preferences across Lima. Manufacturing professionals often target Shawnee and Elmwood inventory for plant-campus proximity. Budget-conscious families gravitate toward ranch and colonial inventory at Allen County\'s lowest price points. Rural buyers prioritize acreage with Lima amenity access. Wherever you land in Lima, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -183,7 +183,7 @@ export const limaOhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const limaOhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for downtown shuttle staging, Shawnee walk-up stairwell carries, and rural Allen County long-driveway accessorials.',
     },
     {
-      question: 'When should I plan a move to Lima?',
+      question: 'What is the best time of year to move to Lima?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Allen County on I-75 routes. Summer aligns with corridor closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end manufacturing employment transfers.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Allen County on I-75 routes. Summer aligns with corridor closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end manufacturing employment transfers.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

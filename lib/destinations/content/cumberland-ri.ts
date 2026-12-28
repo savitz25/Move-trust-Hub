@@ -7,12 +7,12 @@ export const cumberlandRiContent: CityHubContent = {
     title:
       'Moving to Cumberland, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cumberland in Providence County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. High-growth MA border suburb, Blackstone Valley heritage, strong commuter value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cumberland in Providence County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-growth MA border suburb, Blackstone Valley heritage, strong commuter value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cumberland ri',
       'cumberland ri movers',
       'cost to move to cumberland rhode island',
-      'moving companies cumberland ri',
+      'best moving companies cumberland ri',
       'relocating to providence county ri',
       'cumberland ri interstate moving cost 2026',
       'blackstone valley cumberland relocation',
@@ -26,7 +26,7 @@ export const cumberlandRiContent: CityHubContent = {
       '2026 interstate moving costs to Cumberland RI by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Cumberland anchors Providence County as Rhode Island\'s high-growth Massachusetts-border relocation market — a Blackstone Valley community where Valley Falls mill-village character, Ashton historic corridors, Cumberland Hill suburban inventory, and commuter value toward Providence and Greater Boston draw households from New York, New Jersey, Massachusetts, and Florida in 2026. Buyers trading Cambridge or Worcester premiums discover Cumberland as a border-commute value play: Diamond Hill State Park trails, I-295 and Route 146 corridor access, affordable colonials versus eastern Massachusetts pricing, and neighborhoods that keep Providence employment and Attleboro-line rail connections within a practical daily routine. Our independent directory lets you compare FMCSA-licensed interstate movers serving Cumberland (ZIP 02864), Valley Falls, and surrounding Providence County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Cumberland anchors Providence County as Rhode Island\'s high-growth Massachusetts-border relocation market — a Blackstone Valley community where Valley Falls mill-village character, Ashton historic corridors, Cumberland Hill suburban inventory, and commuter value toward Providence and Greater Boston draw households from New York, New Jersey, Massachusetts, and Florida in 2026. Buyers trading Cambridge or Worcester premiums discover Cumberland as a border-commute value play: Diamond Hill State Park trails, I-295 and Route 146 corridor access, affordable colonials versus eastern Massachusetts pricing, and neighborhoods that keep Providence employment and Attleboro-line rail connections within a practical daily routine. Our independent directory lets you compare interstate movers’ FMCSA records for Cumberland (ZIP 02864), Valley Falls, and surrounding Providence County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Cumberland has emerged as Providence County\'s highest-intent commuter-value inbound market — a Massachusetts-border destination where Blackstone Valley heritage, I-295 corridor growth, and consistent spillover from New York, New Jersey, and Massachusetts metros converge for households seeking Providence-and-Boston access without eastern Massachusetts housing extremes in 2026. Whether you are relocating from Worcester into a Cumberland Hill colonial, moving from North Jersey into a Valley Falls village home, accepting a Providence healthcare role while targeting border-suburb inventory, or downsizing from a Queens apartment into an Ashton corridor ranch at meaningful tri-state discounts, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Cumberland moves involve Providence County logistics that generic Rhode Island guides overlook: narrow Valley Falls mill-village streets, Cumberland Hill hillside driveways, Route 146 and I-295 corridor traffic, and summer closing clusters along the MA border — all legitimate cost drivers that should appear in writing before you book.',
@@ -81,15 +81,15 @@ export const cumberlandRiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Providence County as New York and New Jersey spillover closings, family relocations before the school year, and I-295 corridor traffic compress Route 146 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Cumberland Valley Falls village shuttle staging, Cumberland Hill hillside long carries, and MA-border corridor accessorials can add $350–$2,500 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02864 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Providence County as New York and New Jersey spillover closings, family relocations before the school year, and I-295 corridor traffic compress Route 146 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Cumberland Valley Falls village shuttle staging, Cumberland Hill hillside long carries, and MA-border corridor accessorials can add $350–$2,500 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02864 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with New York and New Jersey spillover home closings, family relocations before the school year, and I-295 corridor summer traffic. Spring and fall offer more flexible carrier windows on Northeast corridor routes. Book 6–10 weeks ahead for Cumberland Hill builder closings and Valley Falls move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, New Jersey, Florida, and California are consistently among the largest origin states for Cumberland relocations, driven by MA-border commuter value, Blackstone Valley heritage character, I-295 corridor growth, and households trading Worcester and tri-state premiums for Providence County border-suburb access.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, New Jersey, Florida, and California consistently rank among the largest origin states for Cumberland relocations, driven by MA-border commuter value, Blackstone Valley heritage character, I-295 corridor growth, and households trading Worcester and tri-state premiums for Providence County border-suburb access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const cumberlandRiContent: CityHubContent = {
       paragraphs: [
         'Providence County is the primary jurisdiction for Cumberland town (ZIP 02864), Lincoln, Providence, and Cranston. Our Providence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Valley Falls village deliveries, Cumberland Hill hillside accessorial protocols, and I-295 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Cumberland Providence County corridor. Pair a reputable interstate linehaul carrier with a Providence County local crew for final-mile shuttle service when your village property, hillside driveway, or narrow border-suburb street requires it. Households still weighing Rhode Island corridors should cross-link to our Lincoln guide for peaceful historic value, our Providence guide for cultural capital access, our Cranston guide for Providence-border bustle, our Warwick guide for airport-corridor practicality, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02864.',
-        'Massachusetts-border commuter demand, Blackstone Valley revitalization, and New York-New Jersey value inbound demand shape neighborhood preferences across Cumberland. Worcester and Attleboro commuters often target Ashton and Cumberland Hill for Route 146 access. Families frequently choose Diamond Hill corridors for park proximity. Heritage-focused buyers gravitate toward Valley Falls village inventory. Wherever you land in Cumberland, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Massachusetts-border commuter demand, Blackstone Valley revitalization, and New York-New Jersey value inbound demand shape neighborhood preferences across Cumberland. Worcester and Attleboro commuters often target Ashton and Cumberland Hill for Route 146 access. Families frequently choose Diamond Hill corridors for park proximity. Heritage-focused buyers gravitate toward Valley Falls village inventory. Wherever you land in Cumberland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const cumberlandRiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const cumberlandRiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and basement storage. Adjust expectations upward for Valley Falls village shuttle staging, Cumberland Hill hillside long carries, and summer Route 146 peak-season surcharges.',
     },
     {
-      question: 'When should I plan a move to Cumberland?',
+      question: 'What is the best time of year to move to Cumberland?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Providence County on Route 146 and I-295 routes. Summer aligns with New York and New Jersey spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Providence County on Route 146 and I-295 routes. Summer aligns with New York and New Jersey spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

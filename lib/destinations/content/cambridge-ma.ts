@@ -7,12 +7,12 @@ export const cambridgeMaContent: CityHubContent = {
     title:
       'Moving to Cambridge, MA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cambridge in Middlesex County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Harvard/MIT innovation hub, vibrant squares, Kendall Square biotech. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cambridge in Middlesex County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Harvard/MIT innovation hub, vibrant squares, Kendall Square biotech. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cambridge ma',
       'cambridge ma movers',
       'cost to move to cambridge massachusetts',
-      'moving companies cambridge ma',
+      'best moving companies cambridge ma',
       'relocating to middlesex county ma',
       'cambridge ma interstate moving cost 2026',
       'kendall square cambridge relocation',
@@ -81,15 +81,15 @@ export const cambridgeMaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Middlesex County as Kendall Square biotech hiring, university faculty transitions, and summer family moves compress Red Line corridor schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Cambridge high-rise COI fees, walk-up stairwell carries, and Kendall Square shuttle staging can add $450–$3,000 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02139 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Middlesex County as Kendall Square biotech hiring, university faculty transitions, and summer family moves compress Red Line corridor schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Cambridge high-rise COI fees, walk-up stairwell carries, and Kendall Square shuttle staging can add $450–$3,000 at destination. Ranges reflect New York, New Jersey, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02139 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Kendall Square biotech hiring, university semester transitions, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-93 and Red Line routes. Book 6–10 weeks ahead for Kendall Square closings and August faculty move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, California, and Florida are consistently among the largest origin states for Cambridge relocations, driven by Harvard and MIT employment, Kendall Square biotech hiring, startup ecosystem density, Red Line transit access, and households trading Manhattan and Silicon Valley premiums for Cambridge innovation-hub living.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, California, and Florida consistently rank among the largest origin states for Cambridge relocations, driven by Harvard and MIT employment, Kendall Square biotech hiring, startup ecosystem density, Red Line transit access, and households trading Manhattan and Silicon Valley premiums for Cambridge innovation-hub living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const cambridgeMaContent: CityHubContent = {
       paragraphs: [
         'Middlesex County is the primary jurisdiction for Cambridge city (ZIP 02139), Somerville, Newton, Waltham, and Lexington. Our Middlesex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI deliveries, Victorian walk-up accessorial protocols, and Kendall Square shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, California, and Florida into the Kendall Square Cambridge corridor. Pair a reputable interstate linehaul carrier with a Middlesex County local crew for final-mile shuttle service when your high-rise, walk-up, or narrow square property requires it. Households still weighing Greater Boston innovation corridors should cross-link to our Somerville guide for GLX urban comparison, our Brookline guide for prestigious urban-suburban schools, our Newton guide for Garden City villages, our Waltham guide for Route 128 employment, our New Jersey statewide hub, our New York statewide hub, and our Massachusetts statewide hub at /moving-to/massachusetts for side-by-side comparison before you commit to ZIP 02139.',
-        'Kendall Square biotech hiring, Harvard and MIT faculty appointments, and California-New York tech spillover demand shape neighborhood preferences across Cambridge. Biotech professionals often target Kendall Square and East Cambridge for campus proximity. University faculty frequently choose Porter Square and North Cambridge for quieter residential inventory. New York and California spillover buyers gravitate toward Central Square and Inman Square walkable corridors. Wherever you land in Cambridge, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Kendall Square biotech hiring, Harvard and MIT faculty appointments, and California-New York tech spillover demand shape neighborhood preferences across Cambridge. Biotech professionals often target Kendall Square and East Cambridge for campus proximity. University faculty frequently choose Porter Square and North Cambridge for quieter residential inventory. New York and California spillover buyers gravitate toward Central Square and Inman Square walkable corridors. Wherever you land in Cambridge, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const cambridgeMaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const cambridgeMaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, lab equipment, patio furniture, and home-office setups. Adjust expectations upward for Kendall Square high-rise COI fees, Inman Square walk-up stairwell carries, and Central Square shuttle staging.',
     },
     {
-      question: 'When should I plan a move to Cambridge?',
+      question: 'What is the best time of year to move to Cambridge?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Middlesex County on I-93 routes. Summer aligns with Kendall Square biotech hiring, university transitions, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast and West Coast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Middlesex County on I-93 routes. Summer aligns with Kendall Square biotech hiring, university transitions, and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast and West Coast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

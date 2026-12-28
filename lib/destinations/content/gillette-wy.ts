@@ -7,12 +7,12 @@ export const gilletteWyContent: CityHubContent = {
     title:
       'Moving to Gillette, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Gillette in Campbell County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Powder River Basin industrial workhorse, Gillette Avenue downtown, Country Club Estates, Sleepy Hollow. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Gillette in Campbell County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Powder River Basin industrial workhorse, Gillette Avenue downtown, Country Club Estates, Sleepy Hollow. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to gillette wy',
       'gillette wyoming movers',
       'cost to move to gillette wyoming',
-      'moving companies gillette wy',
+      'best moving companies gillette wy',
       'relocating to campbell county wy',
       'gillette wy interstate moving cost 2026',
       'powder river basin relocation',
@@ -81,15 +81,15 @@ export const gilletteWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Campbell County as school-year closing clusters, Powder River Basin crew rotations, and Colorado-Montana spillover family relocations compress I-90 schedules. Gillette commands practical central-basin pricing — linehaul and destination accessorials typically undercut Jackson Hole and Sheridan premium corridors from the same origin. Country Club Estates cul-de-sac shuttle staging, Gillette Avenue downtown narrow-block long carries, and Sleepy Hollow tree-canopy driveway restrictions can add $350–$2,800 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 82716 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Campbell County as school-year closing clusters, Powder River Basin crew rotations, and Colorado-Montana spillover family relocations compress I-90 schedules. Gillette commands practical central-basin pricing — linehaul and destination accessorials typically undercut Jackson Hole and Sheridan premium corridors from the same origin. Country Club Estates cul-de-sac shuttle staging, Gillette Avenue downtown narrow-block long carries, and Sleepy Hollow tree-canopy driveway restrictions can add $350–$2,800 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 82716 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Campbell County school-district closing clusters, Powder River Basin crew-change rotations, and Colorado-Montana spillover family relocations. August school-year peaks compress carrier availability on I-90 and Gillette Avenue corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Country Club Estates closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida are consistently among the largest origin states for Gillette relocations, driven by Powder River Basin energy employment, no state income tax arbitrage, Gillette Avenue downtown culture, and households trading Front Range and coastal premiums for Campbell County practical inventory.',
+      title: 'Top Inbound States',
+      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida consistently rank among the largest origin states for Gillette relocations, driven by Powder River Basin energy employment, no state income tax arbitrage, Gillette Avenue downtown culture, and households trading Front Range and coastal premiums for Campbell County practical inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const gilletteWyContent: CityHubContent = {
       paragraphs: [
         'Campbell County is the primary jurisdiction for Gillette (ZIP 82716) and surrounding Powder River Basin communities. Our Campbell County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Country Club Estates cul-de-sac shuttle deliveries, Gillette Avenue downtown narrow-street protocols, and Sleepy Hollow tree-canopy accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-90 lanes from Colorado, Montana, Utah, and Texas into the Gillette Campbell corridor. Pair a reputable interstate linehaul carrier with a Campbell County local crew for final-mile shuttle service when your Country Club Estates cul-de-sac, Gillette Avenue walk-up, or Sleepy Hollow ranch requires it. Households still weighing Wyoming destinations should cross-link to our Casper guide for North Platte practical hub comparison, our Cheyenne guide for capital-region Front Range adjacency, our Sheridan guide for refined Bighorn foothills inventory, our Cody guide for Yellowstone gateway culture, our Buffalo guide for Old West Bighorn value play, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82716.',
-        'Powder River Basin energy employment, Campbell County school-boundary demand, and Colorado-Montana affordable-housing spillover shape neighborhood preferences across Gillette. Energy professionals often target Country Club Estates and Sleepy Hollow for established inventory and deliberate I-90 commute alignment. Families prioritizing Gillette Avenue walkability gravitate toward downtown corridors while preserving Campbell County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Sleepy Hollow corridor ranches for practical inventory at lower carrying costs than coastal metros — though still at Campbell premiums versus rural Wyoming alternatives. Wherever you land in Gillette, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Powder River Basin energy employment, Campbell County school-boundary demand, and Colorado-Montana affordable-housing spillover shape neighborhood preferences across Gillette. Energy professionals often target Country Club Estates and Sleepy Hollow for established inventory and deliberate I-90 commute alignment. Families prioritizing Gillette Avenue walkability gravitate toward downtown corridors while preserving Campbell County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Sleepy Hollow corridor ranches for practical inventory at lower carrying costs than coastal metros — though still at Campbell premiums versus rural Wyoming alternatives. Wherever you land in Gillette, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const gilletteWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const gilletteWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, workshop equipment, outdoor recreation gear, and horse tack. Adjust expectations upward for Country Club Estates cul-de-sac shuttle truck staging, Gillette Avenue downtown narrow-block long carries, and Sleepy Hollow tree-canopy driveway restrictions.',
     },
     {
-      question: 'When should I plan a move to Gillette?',
+      question: 'What is the best time of year to move to Gillette?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Campbell County on I-90 routes. Summer aligns with school-year closing clusters and Powder River Basin crew rotations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Colorado and Montana origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Campbell County on I-90 routes. Summer aligns with school-year closing clusters and Powder River Basin crew rotations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Colorado and Montana origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

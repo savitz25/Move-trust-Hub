@@ -7,12 +7,12 @@ export const helenaMtContent: CityHubContent = {
     title:
       'Moving to Helena, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Helena in Lewis and Clark County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic state capital, Last Chance Gulch, Carroll College, and East Helena corridor inventory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Helena in Lewis and Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic state capital, Last Chance Gulch, Carroll College, and East Helena corridor inventory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to helena mt',
       'helena montana movers',
       'cost to move to helena montana',
-      'moving companies helena mt',
+      'best moving companies helena mt',
       'relocating to lewis and clark county mt',
       'helena mt interstate moving cost 2026',
       'montana state capital relocation',
@@ -81,15 +81,15 @@ export const helenaMtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lewis and Clark County as state legislative session adjacency, Carroll College semester peaks, and western spillover family relocations compress I-15 schedules. Colorado and Washington origins benefit from moderate Mountain West corridor distances. Last Chance Gulch shuttle truck staging, East Helena corridor long carries, and hillside driveway restrictions can add $350–$2,600 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 59601 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lewis and Clark County as state legislative session adjacency, Carroll College semester peaks, and western spillover family relocations compress I-15 schedules. Colorado and Washington origins benefit from moderate Mountain West corridor distances. Last Chance Gulch shuttle truck staging, East Helena corridor long carries, and hillside driveway restrictions can add $350–$2,600 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 59601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Carroll College academic calendar move-in windows, Lewis and Clark County school-district closing clusters, and western spillover family relocations. January legislative session peaks and August semester windows compress carrier availability on I-15 and Last Chance Gulch corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for East Helena closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Helena relocations, driven by state-agency employment density, Last Chance Gulch downtown culture, central Montana affordability, and households trading Seattle, Denver, and coastal premiums for Lewis and Clark County\'s historic capital inventory.',
+      title: 'Top Inbound States',
+      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Helena relocations, driven by state-agency employment density, Last Chance Gulch downtown culture, central Montana affordability, and households trading Seattle, Denver, and coastal premiums for Lewis and Clark County\'s historic capital inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const helenaMtContent: CityHubContent = {
       paragraphs: [
         'Lewis and Clark County is the primary jurisdiction for Helena (ZIP 59601), Last Chance Gulch, Carroll College adjacency, East Helena, and surrounding central Montana communities along the state-capital corridor. Our Lewis and Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Last Chance Gulch shuttle deliveries, Carroll College walk-up protocols, and East Helena corridor suburban accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, California, Colorado, and Texas into the Helena capital corridor. Pair a reputable interstate linehaul carrier with a Lewis and Clark County local crew for final-mile shuttle service when your Last Chance Gulch walk-up, Carroll College narrow street, or East Helena cul-de-sac requires it. Households still weighing Montana destinations should cross-link to our Great Falls guide for Missouri River budget comparison, our Bozeman guide for Gallatin tech-and-outdoor corridors, our Missoula guide for Clark Fork cultural capital, our Kalispell guide for Glacier gateway living, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59601.',
-        'State-agency employment density, Carroll College hiring, and western affordable-housing spillover shape neighborhood preferences across Helena. Agency professionals often target Last Chance Gulch and Carroll College adjacency for walk-to-downtown proximity and campus culture. Families prioritizing suburban inventory gravitate toward East Helena while preserving Lewis and Clark County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose capital-region ranches for lower carrying costs than coastal metros. Wherever you land in Helena, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'State-agency employment density, Carroll College hiring, and western affordable-housing spillover shape neighborhood preferences across Helena. Agency professionals often target Last Chance Gulch and Carroll College adjacency for walk-to-downtown proximity and campus culture. Families prioritizing suburban inventory gravitate toward East Helena while preserving Lewis and Clark County school catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose capital-region ranches for lower carrying costs than coastal metros. Wherever you land in Helena, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const helenaMtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const helenaMtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Last Chance Gulch shuttle truck staging, Carroll College stairwell carries, and East Helena corridor long carries.',
     },
     {
-      question: 'When should I plan a move to Helena?',
+      question: 'What is the best time of year to move to Helena?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Lewis and Clark County on I-15 routes. Summer aligns with Carroll College semester move-in windows and county school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. January legislative session peaks can compress downtown carrier schedules from western origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Lewis and Clark County on I-15 routes. Summer aligns with Carroll College semester move-in windows and county school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. January legislative session peaks can compress downtown carrier schedules from western origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,13 +7,13 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     title:
       'Moving to Wilmington & Leland, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wilmington or Leland? Compare FMCSA-licensed movers serving New Hanover and Brunswick counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wilmington or Leland? Compare movers’ FMCSA records for New Hanover and Brunswick counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wilmington nc',
       'moving to leland nc',
       'wilmington leland movers',
       'cost to move to coastal north carolina',
-      'moving companies wilmington nc',
+      'best moving companies wilmington nc',
       'brunswick county nc movers',
       'wilmington nc interstate moving cost 2026',
       'leland nc relocation',
@@ -25,7 +25,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
       '2026 interstate moving costs to Wilmington and Leland NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Wilmington and Leland — coastal North Carolina\'s port-city hub and Brunswick County\'s fastest-growing spillover corridor in 2026 — combine Atlantic beaches, historic downtown riverfront living, UNCW and film-industry employment, and master-planned Leland communities at prices below New Hanover\'s premium waterfront inventory. New York, New Jersey, Virginia, and Ohio are consistently among the largest origin states for retirees, remote workers, military-adjacent households, and families seeking coastal Carolinas lifestyle without Florida density. Our independent directory lets you compare FMCSA-licensed interstate movers and checked New Hanover and Brunswick County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Wilmington and Leland — coastal North Carolina\'s port-city hub and Brunswick County\'s fastest-growing spillover corridor in 2026 — combine Atlantic beaches, historic downtown riverfront living, UNCW and film-industry employment, and master-planned Leland communities at prices below New Hanover\'s premium waterfront inventory. New York, New Jersey, Virginia, and Ohio consistently rank among the largest origin states for retirees, remote workers, military-adjacent households, and families seeking coastal Carolinas lifestyle without Florida density. Our independent directory lets you compare FMCSA-licensed interstate movers and checked New Hanover and Brunswick County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from New York into a Wilmington historic-district home, moving a retiree household from Ohio into a Leland master-planned community, or accepting a coastal Carolina transfer while targeting Brunswick County spillover affordability, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Wilmington and Leland moves involve coastal Carolina logistics that generic state guides overlook: hurricane-season delivery contingency planning (June–November), beach-access and riverfront property shuttle trucks, Cape Fear Memorial Bridge corridor congestion, and Leland mega-development HOA scheduling — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Hurricane season (June–November) requires flexible delivery clauses and early booking for coastal Carolina properties. Leland master-planned community shuttle trucks, Wilmington historic-district access constraints, and beach-corridor elevator fees can add $350–$1,600 at destination. Ranges reflect 2026–2027 quote patterns from New York, New Jersey, Virginia, and Ohio origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Hurricane season (June–November) requires flexible delivery clauses and early booking for coastal Carolina properties. Leland master-planned community shuttle trucks, Wilmington historic-district access constraints, and beach-corridor elevator fees can add $350–$1,600 at destination. Ranges reflect 2026–2027 quote patterns from New York, New Jersey, Virginia, and Ohio origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
-      body: 'Spring (March–May) and fall (September–November) typically offer greater carrier availability into coastal North Carolina outside hurricane season. Summer draws retiree and remote-worker relocations but overlaps with storm-risk windows — book 8–12 weeks ahead and confirm hurricane contingency language in your contract.',
+      body: 'Spring (March–May) and fall (September–November) typically offer the best carrier availability into coastal North Carolina outside hurricane season. Summer draws retiree and remote-worker relocations but overlaps with storm-risk windows — book 8–12 weeks ahead and confirm hurricane contingency language in your contract.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Virginia, and Ohio are consistently among the largest origin states for Wilmington and Leland relocations, driven by coastal lifestyle appeal, Brunswick County spillover affordability, UNCW and healthcare employment, and retirees seeking Atlantic beach access without Northeast winters.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Virginia, and Ohio consistently rank among the largest origin states for Wilmington and Leland relocations, driven by coastal lifestyle appeal, Brunswick County spillover affordability, UNCW and healthcare employment, and retirees seeking Atlantic beach access without Northeast winters.',
     },
     {
       title: 'Local vs. Interstate',
@@ -125,7 +125,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
       paragraphs: [
         'Downtown Wilmington and the Historic District along the Cape Fear River form the region\'s most distinctive inbound corridor — antebellum architecture, riverwalk dining, and walkable urban coastal living that draws Northeast and Midwest transplants. Moving here means planning around narrow historic streets, festival weekends, and properties where shuttle staging on adjacent corridors is routine rather than optional.',
         'Wrightsville Beach and Carolina Beach corridors concentrate coastal condo inventory, elevated homes, and beach-access properties where elevator fees, parking restrictions, and hurricane-season scheduling dominate move logistics. Carriers experienced with New Hanover beach deliveries understand salt-air property access and seasonal demand swings.',
-        'Leland\'s Brunswick County mega-developments — including large-scale master-planned communities along the US-17 corridor — capture the region\'s fastest population growth with new-build townhomes and single-family inventory priced below Wilmington proper. HOA move-in windows, community entrance shuttle requirements, and Cape Fear Memorial Bridge congestion affect delivery scheduling. Whichever Cape Fear address you choose, equal cubic-footage quotes, FMCSA verification, and written hurricane contingency clauses remain a practical safeguard against delivery-day surprises.',
+        'Leland\'s Brunswick County mega-developments — including large-scale master-planned communities along the US-17 corridor — capture the region\'s fastest population growth with new-build townhomes and single-family inventory priced below Wilmington proper. HOA move-in windows, community entrance shuttle requirements, and Cape Fear Memorial Bridge congestion affect delivery scheduling. Whichever Cape Fear address you choose, equal cubic-footage quotes, FMCSA verification, and written hurricane contingency clauses remain the best defense against delivery-day surprises.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const wilmingtonLelandNcContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const wilmingtonLelandNcContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include patio furniture, garage storage, and downsized retiree inventories. Adjust expectations upward for beach-corridor elevator fees, Wilmington historic-district shuttle trucks, and Leland HOA move-day accessorials.',
     },
     {
-      question: 'When should I plan a move to Wilmington or Leland?',
+      question: 'What is the best time of year to move to Wilmington or Leland?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability outside peak hurricane season. If you must move June through November, book early and confirm written hurricane contingency and rescheduling clauses. Winter generally offers flexible scheduling except around year-end holidays.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability outside peak hurricane season. If you must move June through November, book early and confirm written hurricane contingency and rescheduling clauses. Winter generally offers flexible scheduling except around year-end holidays.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

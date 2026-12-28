@@ -7,12 +7,12 @@ export const fortSmithArContent: CityHubContent = {
     title:
       'Moving to Fort Smith, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fort Smith or Sebastian County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Border-city logistics, historic downtown revival, Chaffee Crossing growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fort Smith or Sebastian County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Border-city logistics, historic downtown revival, Chaffee Crossing growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fort smith ar',
       'fort smith arkansas movers',
       'cost to move to fort smith',
-      'moving companies fort smith ar',
+      'best moving companies fort smith ar',
       'relocating to western arkansas',
       'fort smith ar logistics jobs moving',
       'fort smith interstate moving cost 2026',
@@ -29,7 +29,7 @@ export const fortSmithArContent: CityHubContent = {
     'Fort Smith anchors western Arkansas as a border-city logistics and manufacturing hub — with historic downtown revival along Garrison Avenue, Chaffee Crossing redevelopment, and I-40 access to Tulsa, Dallas, and Little Rock — at housing costs well below Northwest Arkansas premiums. Texas, Oklahoma, Missouri, and Tennessee households relocate here for industrial employment, healthcare expansion, and a walkable riverfront core without Oklahoma City or Dallas metro price curves. Our independent directory lets you compare FMCSA-licensed interstate movers serving Sebastian County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fort Smith and the greater Sebastian County corridor remain one of the highest-intent inbound moving markets in western Arkansas for 2026. Whether you are relocating from Dallas, Oklahoma City, Tulsa, Kansas City, Memphis, or Nashville for logistics transfers, manufacturing hiring, healthcare expansion, or border-state affordability, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Fort Smith, Van Buren, Greenwood, Barling, Chaffee Crossing, and surrounding Sebastian County communities along the Arkansas River and I-40 western corridor. Interstate shipments into Fort Smith often involve historic downtown narrow-street access, Chaffee Crossing new-build shuttle requirements, Arkansas River bridge traffic windows, and summer peak-season demand on shared South Central carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const fortSmithArContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to South Central corridor linehaul rates into Sebastian County. Oklahoma and Texas origins benefit from shorter I-40 and US-71 distances. Historic downtown Fort Smith deliveries and Chaffee Crossing new-build communities may require shuttle trucks or advance scheduling during summer family relocation windows. Ranges reflect Texas, Oklahoma, Missouri, and Tennessee origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to South Central corridor linehaul rates into Sebastian County. Oklahoma and Texas origins benefit from shorter I-40 and US-71 distances. Historic downtown Fort Smith deliveries and Chaffee Crossing new-build communities may require shuttle trucks or advance scheduling during summer family relocation windows. Ranges reflect Texas, Oklahoma, Missouri, and Tennessee origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Fort Smith as families align moves with the school calendar and manufacturing transferees close on Chaffee Crossing and south-side subdivisions. Book 8–12 weeks ahead for summer closings. Fort Smith\'s border-city affordability and logistics employment base keep shoulder-season demand elevated across Sebastian County.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, Oklahoma, Missouri, and Tennessee are consistently among the largest origin states for Fort Smith relocations, driven by I-40 corridor logistics hiring, manufacturing and distribution employment, lower effective housing costs versus Dallas and Tulsa metros, and historic downtown lifestyle investment along the Oklahoma border.',
+      title: 'Top Inbound States',
+      body: 'Texas, Oklahoma, Missouri, and Tennessee consistently rank among the largest origin states for Fort Smith relocations, driven by I-40 corridor logistics hiring, manufacturing and distribution employment, lower effective housing costs versus Dallas and Tulsa metros, and historic downtown lifestyle investment along the Oklahoma border.',
     },
     {
       title: 'Local vs. Interstate',
@@ -133,7 +133,7 @@ export const fortSmithArContent: CityHubContent = {
     {
       title: 'Moving to Conway, AR',
       description:
-        'City of Colleges tech growth and well-regarded schools on the I-40 central corridor.',
+        'City of Colleges tech growth and top-rated schools on the I-40 central corridor.',
       href: '/moving-to/arkansas/conway-ar',
     },
     {
@@ -155,7 +155,7 @@ export const fortSmithArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const fortSmithArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,500 comparing four FMCSA-licensed carriers on the same inventory for our Chaffee Crossing closing. The shuttle truck requirement for our new-build street was quoted upfront — no surprise fees when the crew arrived from Dallas.',
+        'We saved $1,500 comparing four carriers’ FMCSA records on the same inventory for our Chaffee Crossing closing. The shuttle truck requirement for our new-build street was quoted upfront — no surprise fees when the crew arrived from Dallas.',
       name: 'Marcus & Jenna H.',
       detail: 'Relocated from Texas to Fort Smith · June 2026',
     },
@@ -201,7 +201,7 @@ export const fortSmithArContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage tools, workshop equipment, and patio furniture common in Fort Smith family homes. Adjust expectations upward for historic downtown shuttle fees, Chaffee Crossing HOA move-in requirements, Fianna Hills long carries, and Arkansas River bridge routing delays.',
     },
     {
-      question: 'When should I plan a move to Fort Smith?',
+      question: 'What is the best time of year to move to Fort Smith?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows. May through September is peak season with 15–25% higher pricing as families align moves with the school calendar and manufacturing transferees close on summer homes. If you must move in summer, book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading — Chaffee Crossing communities may have restricted weekend move-in hours.',
     },

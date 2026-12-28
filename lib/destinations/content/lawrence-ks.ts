@@ -7,12 +7,12 @@ export const lawrenceKsContent: CityHubContent = {
     title:
       'Moving to Lawrence, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lawrence in Douglas County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Progressive cultural capital, University of Kansas, Mass Street vibrancy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lawrence in Douglas County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Progressive cultural capital, University of Kansas, Mass Street vibrancy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lawrence ks',
       'lawrence ks movers',
       'cost to move to lawrence kansas',
-      'moving companies lawrence ks',
+      'best moving companies lawrence ks',
       'relocating to douglas county ks',
       'lawrence ks interstate moving cost 2026',
       'university of kansas relocation movers',
@@ -81,15 +81,15 @@ export const lawrenceKsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Douglas County as Lawrence builder closing clusters, University of Kansas August turnover, and summer family relocations compress I-70 and K-10 schedules. Missouri and Illinois origins benefit from regional corridor distances — many Lawrence inbound moves are Midwest regional rather than cross-country. Old West Lawrence long carries, Oread hillside shuttle staging, and Pinckney historic-lane accessorials can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 66044 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Douglas County as Lawrence builder closing clusters, University of Kansas August turnover, and summer family relocations compress I-70 and K-10 schedules. Missouri and Illinois origins benefit from regional corridor distances — many Lawrence inbound moves are Midwest regional rather than cross-country. Old West Lawrence long carries, Oread hillside shuttle staging, and Pinckney historic-lane accessorials can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 66044 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Lawrence builder closing clusters, University of Kansas move-in dates, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-70 and K-10 corridors. Book 6–10 weeks ahead for KU August turnover and Mass Street-area condo closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Missouri, Illinois, Texas, California, and New York are consistently among the largest origin states for Lawrence relocations, driven by University of Kansas academic hiring, Mass Street cultural appeal, Kansas City metro spillover across the state line, and households trading coastal college-town premiums for Douglas County walkable inventory.',
+      title: 'Top Inbound States',
+      body: 'Missouri, Illinois, Texas, California, and New York consistently rank among the largest origin states for Lawrence relocations, driven by University of Kansas academic hiring, Mass Street cultural appeal, Kansas City metro spillover across the state line, and households trading coastal college-town premiums for Douglas County walkable inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const lawrenceKsContent: CityHubContent = {
       paragraphs: [
         'Douglas County is the primary jurisdiction for Lawrence (ZIP 66044) and surrounding university-town communities. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old West Lawrence historic-lane protocols, Oread hillside shuttle staging, and Brook Creek new-build accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Douglas County. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your Old West Lawrence duplex, Oread hilltop home, or Brook Creek cul-de-sac requires it. Households still weighing Kansas destinations should cross-link to our Manhattan guide for KSU and Flint Hills comparison, our Overland Park guide for Johnson County corporate-corridor comparison, our Wichita guide for aerospace hub living, our Topeka guide for capital-region stability, our Andover guide for Butler County school alternatives, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66044.',
-        'University hiring cycles, Kansas City metro spillover, and Illinois buyer volume shape neighborhood preferences across Lawrence. Faculty and research households often target Old West Lawrence and Pinckney for Mass Street walkability. Families prioritizing newer inventory frequently choose Brook Creek for school districts and larger lots. Missouri spillover buyers gravitate toward Oread and Pinckney for K-10 corridor convenience. Wherever you land in Lawrence, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'University hiring cycles, Kansas City metro spillover, and Illinois buyer volume shape neighborhood preferences across Lawrence. Faculty and research households often target Old West Lawrence and Pinckney for Mass Street walkability. Families prioritizing newer inventory frequently choose Brook Creek for school districts and larger lots. Missouri spillover buyers gravitate toward Oread and Pinckney for K-10 corridor convenience. Wherever you land in Lawrence, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const lawrenceKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const lawrenceKsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Old West Lawrence long carries, Oread hillside shuttle staging, and Pinckney historic-lane accessorials.',
     },
     {
-      question: 'When should I plan a move to Lawrence?',
+      question: 'What is the best time of year to move to Lawrence?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Douglas County on I-70 and K-10 routes. Summer aligns with builder closing season and University of Kansas move-in windows (May–August) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Missouri and Illinois origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Douglas County on I-70 and K-10 routes. Summer aligns with builder closing season and University of Kansas move-in windows (May–August) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Missouri and Illinois origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

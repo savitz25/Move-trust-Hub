@@ -7,12 +7,12 @@ export const middletownDeContent: CityHubContent = {
     title:
       'Moving to Middletown, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Middletown in New Castle County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, Appoquinimink schools, Canterbury master-planned. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Middletown in New Castle County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, Appoquinimink schools, Canterbury master-planned. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to middletown de',
       'middletown de movers',
       'cost to move to middletown delaware',
-      'moving companies middletown de',
+      'best moving companies middletown de',
       'relocating to appoquinimink schools',
       'middletown de interstate moving cost 2026',
       'canterbury middletown de relocation',
@@ -28,7 +28,7 @@ export const middletownDeContent: CityHubContent = {
   heroSubheadline:
     'Middletown has become New Castle County\'s fastest-growing family relocation destination — a Route 301 corridor city where Appoquinimink school prestige, Canterbury master-planned communities, and Odessa-area historic charm draw households from New York, New Jersey, Pennsylvania, California, Texas, and Florida in 2026. Philadelphia and northern New Jersey families priced out of Main Line and Mercer County suburbs discover Middletown as a builder-friendly growth market: no Delaware sales tax, newer construction inventory at lower per-square-foot costs, and Wilmington employment within a manageable commute without Christina River urban premiums. Our independent directory lets you compare FMCSA-licensed interstate movers serving Middletown (ZIP 19709), Canterbury, the Odessa area, and the Route 301 corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Middletown anchors northern Delaware\'s most aggressive suburban growth corridor — a New Castle County market where Appoquinimink school district demand, Canterbury and Whitehall master-planned inventory, and Route 301 commercial convenience converge for households relocating from New York, New Jersey, Pennsylvania, California, Texas, and Florida in 2026. Whether you are relocating from Philadelphia into a Canterbury new-build, moving a New Jersey family into an Odessa-area farmhouse renovation, accepting a Wilmington-area role while prioritizing well-regarded schools, or downsizing from a California metro into a Route 301 corridor townhome, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Middletown anchors northern Delaware\'s most aggressive suburban growth corridor — a New Castle County market where Appoquinimink school district demand, Canterbury and Whitehall master-planned inventory, and Route 301 commercial convenience converge for households relocating from New York, New Jersey, Pennsylvania, California, Texas, and Florida in 2026. Whether you are relocating from Philadelphia into a Canterbury new-build, moving a New Jersey family into an Odessa-area farmhouse renovation, accepting a Wilmington-area role while prioritizing top-rated schools, or downsizing from a California metro into a Route 301 corridor townhome, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Middletown moves involve New Castle County logistics that generic suburban guides overlook: Canterbury HOA delivery windows and builder closing-date coordination, Route 301 construction-zone truck routing, Odessa historic-property narrow-access constraints, Appoquinimink school-calendar August move-in surges, and active construction staging on streets still receiving final paving — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Middletown (ZIP 19709), Canterbury, the Odessa area, the Route 301 corridor, and surrounding New Castle County neighborhoods — with cross-links to Wilmington, Newark, Hockessin, and Smyrna for households still comparing Delaware corridors. Interstate deliveries into new construction, townhome communities, and rural-renovation properties frequently require builder coordination, shuttle trucks, and closing-date alignment — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/delaware.',
   ],
@@ -81,15 +81,15 @@ export const middletownDeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into New Castle County as Appoquinimink school-calendar closings, Canterbury builder delivery clusters, and summer family relocations compress Route 301 and Route 896 schedules. Philadelphia and Baltimore origins benefit from moderate Mid-Atlantic distances — many Middletown inbound moves are regional rather than cross-country. Canterbury HOA coordination fees, Odessa historic-property long carries, and Route 301 construction detours can add $300–$2,200 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19709 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into New Castle County as Appoquinimink school-calendar closings, Canterbury builder delivery clusters, and summer family relocations compress Route 301 and Route 896 schedules. Philadelphia and Baltimore origins benefit from moderate Mid-Atlantic distances — many Middletown inbound moves are regional rather than cross-country. Canterbury HOA coordination fees, Odessa historic-property long carries, and Route 301 construction detours can add $300–$2,200 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19709 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with Appoquinimink school-district family relocations, Canterbury new-construction closings, and Route 301 corridor move-in surges. Spring and fall offer more flexible carrier windows before and after the academic calendar crunch. Book 6–10 weeks ahead for builder-coordinated Canterbury deliveries during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Pennsylvania, New Jersey, Maryland, California, and Texas are consistently among the largest origin states for Middletown relocations, driven by Appoquinimink school demand, Canterbury master-planned inventory, Philadelphia and Baltimore commuter spillover, no-sales-tax advantage, and families trading tri-state suburban premiums for New Castle County growth-corridor value.',
+      title: 'Top Inbound States',
+      body: 'Pennsylvania, New Jersey, Maryland, California, and Texas consistently rank among the largest origin states for Middletown relocations, driven by Appoquinimink school demand, Canterbury master-planned inventory, Philadelphia and Baltimore commuter spillover, no-sales-tax advantage, and families trading tri-state suburban premiums for New Castle County growth-corridor value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const middletownDeContent: CityHubContent = {
     {
       heading: 'Why growing families are choosing Middletown over pricier tri-state suburbs in 2026',
       paragraphs: [
-        'Middletown represents Delaware\'s most visible answer to the Northeast family-suburb affordability crisis — a Route 301 corridor community where Appoquinimink School District comparisons, master-planned Canterbury inventory, and active builder pipelines deliver new construction at price points Philadelphia\'s western suburbs and northern New Jersey rarely match. Families arriving from Center City spillover, Mercer County, and Baltimore\'s outer ring discover that Middletown offers something increasingly scarce in the Mid-Atlantic: room to grow, well-regarded public schools, and a community still writing its next chapter rather than priced to its past.',
+        'Middletown represents Delaware\'s most visible answer to the Northeast family-suburb affordability crisis — a Route 301 corridor community where Appoquinimink School District rankings, master-planned Canterbury inventory, and active builder pipelines deliver new construction at price points Philadelphia\'s western suburbs and northern New Jersey rarely match. Families arriving from Center City spillover, Mercer County, and Baltimore\'s outer ring discover that Middletown offers something increasingly scarce in the Mid-Atlantic: room to grow, top-rated public schools, and a community still writing its next chapter rather than priced to its past.',
         'The inbound mix reflects that school-and-space priority. Pennsylvania households from Philadelphia, Media, and Chester County target Middletown for Appoquinimink access and Delaware tax structures without crossing into Maryland commute complexity. New Jersey families from Princeton corridor alternatives and Burlington County discover Canterbury townhomes and single-family lots at meaningful discounts versus comparable Mercer inventory. Maryland buyers from Elkton and northeastern Baltimore County cross state lines for newer construction and lower carrying costs. California and Texas relocations often involve remote-working parents who want Northeast corridor optionality — Wilmington and Philadelphia employment within reach — while anchoring in a family-first community with youth sports, community pools, and walkable Main Street Middletown events.',
         'Middletown\'s geography spans master-planned growth and historic fringe in ways that shape moving logistics distinctly. Canterbury and Whitehall deliver HOA-governed subdivisions with builder delivery protocols, construction-zone street access, and August move-in clusters tied to school calendars. The Odessa area preserves 18th-century village character with renovated farmhouses and properties where narrow lanes challenge standard trailer access. The Route 301 commercial corridor adds townhome and apartment inventory for buyers who want retail convenience without Wilmington urban density. Each sub-market demands different carrier coordination — a Canterbury builder closing, an Odessa gravel-lane shuttle, and a Route 301 townhome elevator reservation should never share identical quote assumptions.',
         'If you are comparing Middletown against Newark, Smyrna, or Pennsylvania\'s Kennett Square corridor, factor in Appoquinimink school boundaries, Canterbury builder delivery windows, Route 301 construction routing, and whether your carrier has experience with new-construction final-mile staging. Middletown\'s growth velocity means street conditions change quarterly — confirm current access with your builder or HOA before locking delivery dates.',
@@ -120,7 +120,7 @@ export const middletownDeContent: CityHubContent = {
       paragraphs: [
         'New Castle County is the primary jurisdiction for Middletown (ZIP 19709), Wilmington, Newark, Hockessin, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Canterbury builder deliveries, Odessa historic-property access, and Route 301 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 and Route 301 corridor lanes from Pennsylvania, Maryland, New Jersey, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Canterbury cul-de-sac, Odessa lane, or active construction street requires it. Households still weighing Delaware growth corridors should cross-link to our Smyrna guide for Kent County Route 1 commuter comparison, our Newark guide for college-town walkability, our Wilmington guide for corporate urban living, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19709.',
-        'Appoquinimink school demand, builder pipeline volume, and Philadelphia commuter spillover shape neighborhood preferences across Middletown. Families prioritizing new construction and community amenities often target Canterbury and Whitehall. Buyers seeking historic character gravitate toward Odessa-area renovations. Commuters wanting retail convenience choose Route 301 corridor townhomes. Wherever you land in Middletown, equal cubic-footage quotes, builder-coordination disclosure, and written HOA requirements remain a practical safeguard against delivery-day disputes.',
+        'Appoquinimink school demand, builder pipeline volume, and Philadelphia commuter spillover shape neighborhood preferences across Middletown. Families prioritizing new construction and community amenities often target Canterbury and Whitehall. Buyers seeking historic character gravitate toward Odessa-area renovations. Commuters wanting retail convenience choose Route 301 corridor townhomes. Wherever you land in Middletown, equal cubic-footage quotes, builder-coordination disclosure, and written HOA requirements remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const middletownDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const middletownDeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, playroom inventory, and patio furniture. Adjust expectations upward for Canterbury HOA coordination, Odessa historic-property long carries, and Route 301 construction detours.',
     },
     {
-      question: 'When should I plan a move to Middletown?',
+      question: 'What is the best time of year to move to Middletown?',
       answer:
-        'Spring (March–May) and early fall (September–October) typically offer greater carrier availability into New Castle County on Route 301 and Route 896 routes. May through August aligns with Appoquinimink school-calendar closings and Canterbury builder delivery surges — book 6–10 weeks ahead during peak family-relocation windows.',
+        'Spring (March–May) and early fall (September–October) typically offer the best carrier availability into New Castle County on Route 301 and Route 896 routes. May through August aligns with Appoquinimink school-calendar closings and Canterbury builder delivery surges — book 6–10 weeks ahead during peak family-relocation windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

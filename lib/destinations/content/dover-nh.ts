@@ -7,12 +7,12 @@ export const doverNhContent: CityHubContent = {
     title:
       'Moving to Dover, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Dover in Strafford County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing riverside city, Amtrak Downeaster access, trendy downtown. No state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Dover in Strafford County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing riverside city, Amtrak Downeaster access, trendy downtown. No state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to dover nh',
       'dover nh movers',
       'cost to move to dover new hampshire',
-      'moving companies dover nh',
+      'best moving companies dover nh',
       'relocating to strafford county nh',
       'dover nh interstate moving cost 2026',
       'downtown dover nh relocation',
@@ -81,15 +81,15 @@ export const doverNhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Strafford County as Massachusetts and Connecticut tax-advantage closings, UNH semester transitions, and summer family relocations compress Spaulding Turnpike and I-95 schedules. Massachusetts and Connecticut origins benefit from shorter Northeast corridor distances; California relocations involve longer transit windows. Dover downtown walk-up carries, riverside long carries, winter ice-and-snow driveway accessorials, and hillside shuttle staging can add $400–$2,800 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 03820 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Strafford County as Massachusetts and Connecticut tax-advantage closings, UNH semester transitions, and summer family relocations compress Spaulding Turnpike and I-95 schedules. Massachusetts and Connecticut origins benefit from shorter Northeast corridor distances; California relocations involve longer transit windows. Dover downtown walk-up carries, riverside long carries, winter ice-and-snow driveway accessorials, and hillside shuttle staging can add $400–$2,800 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 03820 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and Connecticut tax-advantage closings, UNH corridor semester transitions, and family relocations before the school year. Spring and fall offer more flexible carrier windows on Spaulding Turnpike and I-95 routes. Book 6–10 weeks ahead for downtown closings and August move-in dates during peak windows — and confirm winter delivery protocols if relocating November through March.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, Connecticut, and California are consistently among the largest origin states for Dover relocations, driven by no state income or sales tax advantages, Amtrak Downeaster Boston access, trendy downtown revitalization, strong Strafford County schools, and households trading Greater Boston and Fairfield County premiums for riverside New Hampshire living.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, Connecticut, and California consistently rank among the largest origin states for Dover relocations, driven by no state income or sales tax advantages, Amtrak Downeaster Boston access, trendy downtown revitalization, strong Strafford County schools, and households trading Greater Boston and Fairfield County premiums for riverside New Hampshire living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const doverNhContent: CityHubContent = {
       paragraphs: [
         'Strafford County is the primary jurisdiction for Dover city (ZIP 03820) and surrounding Seacoast-adjacent communities. Our Strafford County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, riverside long carries, and winter driveway accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Dover and Seacoast corridor. Pair a reputable interstate linehaul carrier with a Strafford County local crew for final-mile shuttle service when your walk-up, riverside home, or narrow historic street requires it. Households still weighing New Hampshire corridors should cross-link to our Lebanon guide for Upper Valley healthcare comparison, our Hanover guide for Dartmouth academic-town living, our Amherst guide for Hillsborough County school-district prestige, our Merrimack guide for Nashua–Manchester corridor suburbs, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03820.',
-        'Amtrak Downeaster access, no state income or sales tax, and trendy downtown revitalization shape neighborhood preferences across Dover. Young professionals often target downtown loft and condo corridors for walkable restaurant access. Families frequently choose Garrison Hill and suburban fringe inventory for school districts and lot size. Remote workers from California and Connecticut gravitate toward riverside character with tax-advantaged carrying costs. Wherever you land in Dover, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain a practical safeguard against delivery-day disputes.',
+        'Amtrak Downeaster access, no state income or sales tax, and trendy downtown revitalization shape neighborhood preferences across Dover. Young professionals often target downtown loft and condo corridors for walkable restaurant access. Families frequently choose Garrison Hill and suburban fringe inventory for school districts and lot size. Remote workers from California and Connecticut gravitate toward riverside character with tax-advantaged carrying costs. Wherever you land in Dover, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const doverNhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const doverNhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, basement storage, patio furniture, and home-office setups. Adjust expectations upward for downtown walk-up stairwell carries, riverside long carries, and winter ice-and-snow driveway accessorials.',
     },
     {
-      question: 'When should I plan a move to Dover?',
+      question: 'What is the best time of year to move to Dover?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Strafford County on Spaulding Turnpike and I-95 routes. Summer aligns with Massachusetts and Connecticut tax-advantage closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but require confirming ice-and-snow driveway protocols and potential weather-delay contingencies with your carrier.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Strafford County on Spaulding Turnpike and I-95 routes. Summer aligns with Massachusetts and Connecticut tax-advantage closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but require confirming ice-and-snow driveway protocols and potential weather-delay contingencies with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

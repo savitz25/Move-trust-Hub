@@ -7,12 +7,12 @@ export const elginIlContent: CityHubContent = {
     title:
       'Moving to Elgin, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elgin in Kane County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic Fox River riverfront, affordable Chicagoland entry, trail access, Metra commuter corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elgin in Kane County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic Fox River riverfront, affordable Chicagoland entry, trail access, Metra commuter corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elgin il',
       'elgin il movers',
       'cost to move to elgin illinois',
-      'moving companies elgin il',
+      'best moving companies elgin il',
       'relocating to kane county il',
       'elgin il interstate moving cost 2026',
       'fox river elgin relocation movers',
@@ -81,15 +81,15 @@ export const elginIlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kane County as Wisconsin and Indiana cross-border closing clusters, Metra-corridor commuter relocations, and summer family moves compress I-90 and Route 31 schedules. Wisconsin origins benefit from short western-lakefront distances; Michigan, California, and Florida relocations involve longer transit windows. Elgin historic-downtown shuttle staging, riverfront condo elevator reservations, and Randall Road cul-de-sac long carries can add $400–$2,800 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 60120 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kane County as Wisconsin and Indiana cross-border closing clusters, Metra-corridor commuter relocations, and summer family moves compress I-90 and Route 31 schedules. Wisconsin origins benefit from short western-lakefront distances; Michigan, California, and Florida relocations involve longer transit windows. Elgin historic-downtown shuttle staging, riverfront condo elevator reservations, and Randall Road cul-de-sac long carries can add $400–$2,800 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 60120 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Kane County closing clusters, Metra-corridor commuter relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-90 western-corridor routes. Book 6–10 weeks ahead for downtown and Near West Side closings during peak windows when Fox Valley inventory turns quickly.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Wisconsin, Indiana, Michigan, California, and Florida are consistently among the largest origin states for Elgin relocations, driven by affordable Chicagoland entry pricing, historic Fox River riverfront character, Metra Union Pacific West Line commuter access, Fox River Trail outdoor amenities, and households trading northwest Cook County premiums for Kane County value.',
+      title: 'Top Inbound States',
+      body: 'Wisconsin, Indiana, Michigan, California, and Florida consistently rank among the largest origin states for Elgin relocations, driven by affordable Chicagoland entry pricing, historic Fox River riverfront character, Metra Union Pacific West Line commuter access, Fox River Trail outdoor amenities, and households trading northwest Cook County premiums for Kane County value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const elginIlContent: CityHubContent = {
       paragraphs: [
         'Kane County is the primary jurisdiction for Elgin city (ZIP 60120), St. Charles, and Batavia along the Fox River corridor. Our Kane County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Elgin historic-downtown shuttle deliveries, riverfront condo elevator protocols, and Randall Road suburban accessorial coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Elgin western-corridor market. Pair a reputable interstate linehaul carrier with a Kane County local crew for final-mile shuttle service when your walk-up, narrow historic street, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Schaumburg guide for corporate-retail suburb comparison, our Des Plaines guide for O\'Hare-proximate transit living, our Skokie guide for CTA-accessible north-shore character, our Bloomington guide for central-Illinois hub comparison, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60120.',
-        'Metra commuting, Fox River trail recreation, and affordable-entry housing shape neighborhood preferences across Elgin. Union Pacific West Line households often target Near West Side and downtown inventory for station proximity. Randall Road corridor buyers gravitate toward newer subdivisions with highway access. Families frequently choose established bungalow blocks near well-regarded school zones. Wherever you land in Elgin, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Metra commuting, Fox River trail recreation, and affordable-entry housing shape neighborhood preferences across Elgin. Union Pacific West Line households often target Near West Side and downtown inventory for station proximity. Randall Road corridor buyers gravitate toward newer subdivisions with highway access. Families frequently choose established bungalow blocks near top-rated school zones. Wherever you land in Elgin, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const elginIlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -222,9 +222,9 @@ export const elginIlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for historic-downtown shuttle staging, riverfront condo elevator reservations, and Randall Road cul-de-sac long carries.',
     },
     {
-      question: 'When should I plan a move to Elgin?',
+      question: 'What is the best time of year to move to Elgin?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Kane County on I-90 routes. Summer aligns with Wisconsin and Indiana cross-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Midwest origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Kane County on I-90 routes. Summer aligns with Wisconsin and Indiana cross-border closing clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Midwest origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

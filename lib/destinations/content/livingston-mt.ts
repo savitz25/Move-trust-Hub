@@ -7,12 +7,12 @@ export const livingstonMtContent: CityHubContent = {
     title:
       'Moving to Livingston, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Livingston in Park County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Wind-swept creative haven, Yellowstone River gateway, Paradise Valley, downtown Livingston, film-industry heritage. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Livingston in Park County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Wind-swept creative haven, Yellowstone River gateway, Paradise Valley, downtown Livingston, film-industry heritage. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to livingston mt',
       'livingston montana movers',
       'cost to move to livingston montana',
-      'moving companies livingston mt',
+      'best moving companies livingston mt',
       'relocating to park county mt',
       'livingston mt interstate moving cost 2026',
       'paradise valley livingston relocation',
@@ -81,15 +81,15 @@ export const livingstonMtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Park County as Yellowstone gateway tourism, summer creative-industry relocations, and Washington-California spillover closings compress I-90 and US-89 schedules. Washington and Idaho origins benefit from moderate Mountain West corridor distances. Yellowstone River bluff long carries, Paradise Valley wind-exposed driveway accessorials, and downtown Livingston shuttle truck staging can add $400–$2,600 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 59047 deliveries in the creative-rural market tier.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Park County as Yellowstone gateway tourism, summer creative-industry relocations, and Washington-California spillover closings compress I-90 and US-89 schedules. Washington and Idaho origins benefit from moderate Mountain West corridor distances. Yellowstone River bluff long carries, Paradise Valley wind-exposed driveway accessorials, and downtown Livingston shuttle truck staging can add $400–$2,600 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 59047 deliveries in the creative-rural market tier.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Yellowstone gateway tourism, Park County school-district closing clusters, and creative-industry relocations from coastal metros. Summer peaks compress carrier availability on I-90 Bozeman Pass and US-89 Paradise Valley routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for downtown Livingston closings and June–August gateway-season dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Washington, California, Colorado, New York, Texas, Idaho, and Florida are consistently among the largest origin states for Livingston relocations, driven by creative-rural lifestyle appeal, Paradise Valley gateway access, film-industry heritage culture, and households trading Bozeman Gallatin premiums and coastal metro costs for Park County\'s wind-swept creative haven inventory.',
+      title: 'Top Inbound States',
+      body: 'Washington, California, Colorado, New York, Texas, Idaho, and Florida consistently rank among the largest origin states for Livingston relocations, driven by creative-rural lifestyle appeal, Paradise Valley gateway access, film-industry heritage culture, and households trading Bozeman Gallatin premiums and coastal metro costs for Park County\'s wind-swept creative haven inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const livingstonMtContent: CityHubContent = {
       paragraphs: [
         'Park County is the primary jurisdiction for Livingston (ZIP 59047), Paradise Valley gateway communities, Emigrant spillover, and surrounding Yellowstone River corridor neighborhoods. Our Park County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Livingston shuttle staging, Yellowstone River bluff long carries, and Paradise Valley ranch-property accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, Idaho, California, Texas, Colorado, New York, and Florida into the Livingston Yellowstone gateway corridor. Pair a reputable interstate linehaul carrier with a Park County local crew for final-mile shuttle service when your downtown Livingston narrow street, Paradise Valley ranch driveway, or Yellowstone River bluff property requires it. Households still weighing Montana destinations should cross-link to our Bozeman guide for Gallatin Valley tech-and-outdoor comparison, our Billings guide for eastern Montana economic scale, our Hamilton guide for Bitterroot sanctuary pace, our Missoula guide for Clark Fork creative capital culture, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59047.',
-        'Film-industry heritage culture, Paradise Valley outdoor recreation, and Washington-California creative spillover shape neighborhood preferences across Livingston. Creative professionals often target downtown Livingston for gallery-district walkability and genuine small-town arts infrastructure. Paradise Valley gateway buyers prioritize Absaroka views, ranch acreage, and Yellowstone access without Big Sky resort premiums. New York and California transferees frequently choose river-bluff inventory for fly-fishing culture and remote-work authenticity. Wherever you land in Park County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Film-industry heritage culture, Paradise Valley outdoor recreation, and Washington-California creative spillover shape neighborhood preferences across Livingston. Creative professionals often target downtown Livingston for gallery-district walkability and genuine small-town arts infrastructure. Paradise Valley gateway buyers prioritize Absaroka views, ranch acreage, and Yellowstone access without Big Sky resort premiums. New York and California transferees frequently choose river-bluff inventory for fly-fishing culture and remote-work authenticity. Wherever you land in Park County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const livingstonMtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -218,9 +218,9 @@ export const livingstonMtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, creative studio equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Yellowstone River bluff long carries, Paradise Valley wind-exposed driveway accessorials, and downtown Livingston shuttle truck staging.',
     },
     {
-      question: 'When should I plan a move to Livingston?',
+      question: 'What is the best time of year to move to Livingston?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Park County on I-90 routes. Summer aligns with Yellowstone gateway tourism and school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter I-90 Bozeman Pass conditions occasionally extend transit windows — confirm contingency language for November through March.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Park County on I-90 routes. Summer aligns with Yellowstone gateway tourism and school-district closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter I-90 Bozeman Pass conditions occasionally extend transit windows — confirm contingency language for November through March.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

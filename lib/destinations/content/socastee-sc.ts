@@ -7,12 +7,12 @@ export const socasteeScContent: CityHubContent = {
     title:
       'Moving to Socastee, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Socastee? Compare FMCSA-licensed movers serving inland Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Socastee? Compare movers’ FMCSA records for inland Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to socastee sc',
       'socastee movers',
       'cost to move to socastee',
-      'moving companies socastee',
+      'best moving companies socastee',
       'relocating to inland grand strand',
       'socastee interstate moving cost 2026',
       'horry county movers',
@@ -79,15 +79,15 @@ export const socasteeScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'US-501 and Highway 17 summer traffic (May–September) can affect delivery scheduling and add shuttle or long-carry fees in congested corridors. Peak season typically adds 15–25% to interstate linehaul rates. Ranges reflect 2026–2027 interstate pricing from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'US-501 and Highway 17 summer traffic (May–September) can affect delivery scheduling and add shuttle or long-carry fees in congested corridors. Peak season typically adds 15–25% to interstate linehaul rates. Ranges reflect 2026–2027 interstate pricing from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September sees the highest inbound volume to inland Horry County as families close before the school year and summer tourism peaks on US-501. Book 8–12 weeks ahead for June–August closings. Morning delivery windows avoid afternoon beach traffic bottlenecks.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Ohio, and Pennsylvania are consistently among the largest origin states for Socastee relocations, driven by affordable single-family housing, Grand Strand beach proximity, and lower effective costs than Mid-Atlantic suburbs.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Ohio, and Pennsylvania consistently rank among the largest origin states for Socastee relocations, driven by affordable single-family housing, Grand Strand beach proximity, and lower effective costs than Mid-Atlantic suburbs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -150,7 +150,7 @@ export const socasteeScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -191,7 +191,7 @@ export const socasteeScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage storage, shed contents, and patio furniture. Adjust expectations modestly upward for Intracoastal-adjacent long carries, townhome HOA fees, and cul-de-sac shuttle service when 53-foot trailers cannot reach the driveway.',
     },
     {
-      question: 'When should I plan a move to Socastee?',
+      question: 'What is the best time of year to move to Socastee?',
       answer:
         'October through April offers lower seasonal demand and lighter US-501 traffic for delivery scheduling. May through September is peak Grand Strand season with 15–25% higher interstate pricing and afternoon traffic congestion on routes to the beach. Book 8–12 weeks ahead for summer closings and request morning delivery windows when possible.',
     },

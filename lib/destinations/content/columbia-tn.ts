@@ -7,12 +7,12 @@ export const columbiaTnContent: CityHubContent = {
     title:
       'Moving to Columbia, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbia? Compare FMCSA-licensed movers serving Maury County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbia? Compare movers’ FMCSA records for Maury County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbia tn',
       'columbia tennessee movers',
       'cost to move to columbia tn',
-      'moving companies columbia tennessee',
+      'best moving companies columbia tennessee',
       'relocating to maury county',
       'columbia tn interstate moving cost 2026',
       'mule town movers',
@@ -34,22 +34,22 @@ export const columbiaTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Chicago → Columbia',
-      href: '/from-chicago-to-columbia-tn',
+      href: '/moving-to/tennessee/columbia-tn',
       miles: '≈480 miles',
     },
     {
       label: 'Atlanta → Columbia',
-      href: '/from-atlanta-to-columbia-tn',
+      href: '/moving-to/tennessee/columbia-tn',
       miles: '≈280 miles',
     },
     {
       label: 'Ohio → Columbia',
-      href: '/from-ohio-to-columbia-tn',
+      href: '/moving-to/tennessee/columbia-tn',
       miles: '≈520 miles',
     },
     {
       label: 'Kentucky → Columbia',
-      href: '/from-kentucky-to-columbia-tn',
+      href: '/moving-to/tennessee/columbia-tn',
       miles: '≈200 miles',
     },
   ],
@@ -80,15 +80,15 @@ export const columbiaTnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Spring and fall typically offer greater carrier availability into Maury County, while summer Nashville-corridor corporate relocations can tighten I-65 schedules. Historic downtown and rural accessorials — shuttle trucks on narrow Mule Town streets, long carries on gravel driveways, and Williamson County spillover deliveries — can add $250–$900 at destination. Ranges reflect 2026–2027 quote patterns from Illinois, Georgia, Ohio, and Kentucky origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Spring and fall typically offer the best carrier availability into Maury County, while summer Nashville-corridor corporate relocations can tighten I-65 schedules. Historic downtown and rural accessorials — shuttle trucks on narrow Mule Town streets, long carries on gravel driveways, and Williamson County spillover deliveries — can add $250–$900 at destination. Ranges reflect 2026–2027 quote patterns from Illinois, Georgia, Ohio, and Kentucky origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'March through May and September through November offer the most flexible carrier windows into Columbia. Summer aligns with Nashville metro corporate relocation season and can tighten I-65 southbound deliveries. Book 6–8 weeks ahead for peak family-moving windows before the school year.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Georgia, Ohio, and Kentucky are consistently among the largest origin states for Columbia relocations, driven by affordable housing south of Nashville, no state income tax, historic downtown appeal, and Maury County acreage for families priced out of Williamson County.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Georgia, Ohio, and Kentucky consistently rank among the largest origin states for Columbia relocations, driven by affordable housing south of Nashville, no state income tax, historic downtown appeal, and Maury County acreage for families priced out of Williamson County.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const columbiaTnContent: CityHubContent = {
     {
       heading: 'Why families are moving to Columbia in 2026',
       paragraphs: [
-        'Maury County anchors one of Middle Tennessee\'s value propositions for inbound households in 2026: historic downtown Columbia with its Mule Town heritage and Duck River setting, suburban growth along the I-65 corridor toward Spring Hill, and rural acreage south of Nashville at price points that Williamson and Davidson counties no longer offer. Corporate transferees assigned to Nashville increasingly discover they can afford a three-bedroom home in Columbia with a reasonable commute on I-65, while retirees from the Midwest and Ohio Valley downsize into walkable square-footage without surrendering Tennessee\'s no-income-tax advantage.',
+        'Maury County anchors one of Middle Tennessee\'s best value propositions for inbound households in 2026: historic downtown Columbia with its Mule Town heritage and Duck River setting, suburban growth along the I-65 corridor toward Spring Hill, and rural acreage south of Nashville at price points that Williamson and Davidson counties no longer offer. Corporate transferees assigned to Nashville increasingly discover they can afford a three-bedroom home in Columbia with a reasonable commute on I-65, while retirees from the Midwest and Ohio Valley downsize into walkable square-footage without surrendering Tennessee\'s no-income-tax advantage.',
         'The inbound mix reflects that affordability gap. Illinois and Ohio families move south seeking lower property taxes and larger lots. Georgia households cross the state line on I-24 and I-75 corridors comparing Columbia against Chattanooga and Murfreesboro. Kentucky transplants leverage proximity along the Nashville–Bowling Green axis. Compared to Franklin and Brentwood 30 minutes north, Columbia skews toward practical value, historic charm, and Maury County land rather than gated-estate premiums — a profile that keeps interstate linehaul competitive because Columbia sits within a one-to-two-day window from most Midwest origins.',
         'If you are comparing Columbia against Murfreesboro, Lebanon, or downtown Nashville, factor in I-65 commute patterns, whether your carrier maintains direct Middle Tennessee linehaul or uses a Nashville warehouse transfer, and how historic-district or rural Maury County addresses affect final-mile logistics. Columbia\'s mix of 19th-century downtown homes and new suburban inventory means delivery requirements vary dramatically between a Mule Town craftsman and a Spring Hill-adjacent new build.',
       ],
@@ -125,7 +125,7 @@ export const columbiaTnContent: CityHubContent = {
       paragraphs: [
         'Downtown Columbia and the historic Mule Town district center on the Duck River with walkable dining, antique shops, and restored Victorian and craftsman homes. Moving here means planning around narrow oak-lined streets, limited trailer parking near the square, and homes with porches and staircases that reward carriers who bring proper equipment and padding. The annual Mule Day heritage celebration also affects spring scheduling on downtown-adjacent streets.',
         'The I-65 corridor and Spring Hill spillover concentrate newer subdivisions, retail growth, and families commuting north to Nashville or Williamson County employment. These suburban deliveries are generally straightforward for interstate carriers but still subject to I-65 rush-hour delays and HOA move-in windows on weekends. South and west into rural Maury County, households find acreage, horse properties, and workshop barns — logistics that frequently require long carries, shuttle trucks, or smaller equipment on gravel access roads.',
-        'Mount Pleasant and smaller Maury County towns offer additional value pockets for buyers seeking quiet small-town Tennessee living within an hour of Nashville. Wherever you land in the Columbia corridor, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Mount Pleasant and smaller Maury County towns offer additional value pockets for buyers seeking quiet small-town Tennessee living within an hour of Nashville. Wherever you land in the Columbia corridor, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const columbiaTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const columbiaTnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage workshop equipment, barn storage, porch furniture, and basement contents common in Midwest-to-Tennessee downsizing moves. Adjust expectations upward for historic-district shuttle trucks, rural long carries, and HOA move-day fees in Spring Hill spillover subdivisions.',
     },
     {
-      question: 'When should I plan a move to Columbia?',
+      question: 'What is the best time of year to move to Columbia?',
       answer:
-        'March through May and September through November typically offer greater carrier availability into Maury County. Summer aligns with Nashville metro corporate relocation season and can tighten I-65 schedules. Book 6–8 weeks ahead during peak family-moving windows before the school year and around spring events in the historic downtown district.',
+        'March through May and September through November typically offer the best carrier availability into Maury County. Summer aligns with Nashville metro corporate relocation season and can tighten I-65 schedules. Book 6–8 weeks ahead during peak family-moving windows before the school year and around spring events in the historic downtown district.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

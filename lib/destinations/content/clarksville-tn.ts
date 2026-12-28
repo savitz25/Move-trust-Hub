@@ -7,12 +7,12 @@ export const clarksvilleTnContent: CityHubContent = {
     title:
       'Moving to Clarksville, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Clarksville? Compare FMCSA-licensed movers serving Montgomery County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Clarksville? Compare movers’ FMCSA records for Montgomery County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to clarksville tn',
       'clarksville movers',
       'cost to move to clarksville',
-      'moving companies clarksville',
+      'best moving companies clarksville',
       'relocating to montgomery county',
       'clarksville interstate moving cost 2026',
       'fort campbell pcs move',
@@ -80,15 +80,15 @@ export const clarksvilleTnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'PCS season (May–August) tightens carrier availability for Fort Campbell corridor moves — coordinate with base housing or your off-base landlord early. New-construction subdivision shuttle trucks and rural Stewart County long carries can add $250–$1,000 at destination. Ranges reflect 2026–2027 quote patterns from Texas, California, Georgia, and Kentucky origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'PCS season (May–August) tightens carrier availability for Fort Campbell corridor moves — coordinate with base housing or your off-base landlord early. New-construction subdivision shuttle trucks and rural Stewart County long carries can add $250–$1,000 at destination. Ranges reflect 2026–2027 quote patterns from Texas, California, Georgia, and Kentucky origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with military PCS season and family relocations before the school year. Spring and fall offer the most flexible carrier windows on north Middle Tennessee routes. Coordinate delivery dates with Fort Campbell housing offices or off-base property managers during summer PCS windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, California, Georgia, and Kentucky are consistently among the largest origin states for Clarksville relocations, driven by Fort Campbell military transfers, veteran retirements, affordability versus Nashville, and diverse civilian employment in healthcare and logistics.',
+      title: 'Top Inbound States',
+      body: 'Texas, California, Georgia, and Kentucky consistently rank among the largest origin states for Clarksville relocations, driven by Fort Campbell military transfers, veteran retirements, affordability versus Nashville, and diverse civilian employment in healthcare and logistics.',
     },
     {
       title: 'Local vs. Interstate',
@@ -125,7 +125,7 @@ export const clarksvilleTnContent: CityHubContent = {
       paragraphs: [
         'Downtown Clarksville and the Historic District offer walkable riverfront amenities along the Cumberland, with older housing stock that may require smaller equipment or shuttle trucks on narrow streets. Austin Peay State University brings student and faculty turnover that peaks May through August. Moving downtown means planning around limited trailer parking and coordinating with property managers on multi-unit buildings.',
         'Sango and New Providence form Clarksville\'s fastest-growing suburban corridor — new-construction subdivisions, family-oriented schools, and inventory popular with military families seeking off-base housing near Fort Campbell. Many streets built in the last decade cannot accommodate full-size trailers; confirm truck access with your builder or HOA before booking. St. Bethlehem and the Wilma Rudolph Boulevard retail corridor offer established suburban homes with generally straightforward delivery logistics.',
-        'Rural Montgomery and Stewart County addresses may require long carries, gravel-driveway equipment, or shuttle staging on state highways. Wherever you land in the Clarksville metro, equal cubic-footage quotes, FMCSA verification, and written PCS or accessorial disclosure remain a practical safeguard against delivery-day disputes. Browse our Tennessee statewide hub to compare Clarksville with Nashville, Murfreesboro, and Knoxville before finalizing your destination.',
+        'Rural Montgomery and Stewart County addresses may require long carries, gravel-driveway equipment, or shuttle staging on state highways. Wherever you land in the Clarksville metro, equal cubic-footage quotes, FMCSA verification, and written PCS or accessorial disclosure remain the best defense against delivery-day disputes. Browse our Tennessee statewide hub to compare Clarksville with Nashville, Murfreesboro, and Knoxville before finalizing your destination.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const clarksvilleTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const clarksvilleTnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, outdoor equipment, and military household goods. Adjust expectations upward for PCS coordination fees, new-construction subdivision shuttle trucks, and rural Stewart County long carries.',
     },
     {
-      question: 'When should I plan a move to Clarksville?',
+      question: 'What is the best time of year to move to Clarksville?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Montgomery County outside PCS peak. Summer (May–August) aligns with Fort Campbell PCS season and can tighten military-route schedules — coordinate with base housing or your off-base landlord and book 6–10 weeks ahead during peak PCS windows.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Montgomery County outside PCS peak. Summer (May–August) aligns with Fort Campbell PCS season and can tighten military-route schedules — coordinate with base housing or your off-base landlord and book 6–10 weeks ahead during peak PCS windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

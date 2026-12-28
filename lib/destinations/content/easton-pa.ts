@@ -7,12 +7,12 @@ export const eastonPaContent: CityHubContent = {
     title:
       'Moving to Easton, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Easton in the Lehigh Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Culinary scene, historic charm, NJ proximity, Delaware River. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Easton in the Lehigh Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Culinary scene, historic charm, NJ proximity, Delaware River. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to easton pa',
       'easton pa movers',
       'cost to move to easton pennsylvania',
-      'moving companies easton pa',
+      'best moving companies easton pa',
       'relocating to lehigh valley pa',
       'easton pa interstate moving cost 2026',
       'northampton county pa movers',
@@ -81,15 +81,15 @@ export const eastonPaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Northampton County as NJ spillover closings and Delaware River corridor traffic compress I-78 and Route 22 schedules. New Jersey origins benefit from the shortest corridor distances in the Lehigh Valley; California and Texas relocations involve longer transit windows. Easton\'s historic Centre Square properties and Palmer Township new-build subdivisions can add shuttle staging and long-carry fees at destination. Ranges reflect New York, New Jersey, Pennsylvania, Maryland, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 18042 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Northampton County as NJ spillover closings and Delaware River corridor traffic compress I-78 and Route 22 schedules. New Jersey origins benefit from the shortest corridor distances in the Lehigh Valley; California and Texas relocations involve longer transit windows. Easton\'s historic Centre Square properties and Palmer Township new-build subdivisions can add shuttle staging and long-carry fees at destination. Ranges reflect New York, New Jersey, Pennsylvania, Maryland, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 18042 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations, New Jersey spillover home closings, and Delaware River summer tourism traffic. Spring and fall offer more flexible carrier windows on I-78 and Route 22 routes. Book 6–10 weeks ahead for historic downtown closings and Palmer Township builder schedules.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New Jersey, New York, Pennsylvania, and Maryland are consistently among the largest origin states for Easton relocations, driven by Delaware River proximity, culinary-scene appeal, historic downtown walkability, and Lehigh Valley affordability versus northern New Jersey and Hudson Valley suburbs.',
+      title: 'Top Inbound States',
+      body: 'New Jersey, New York, Pennsylvania, and Maryland consistently rank among the largest origin states for Easton relocations, driven by Delaware River proximity, culinary-scene appeal, historic downtown walkability, and Lehigh Valley affordability versus northern New Jersey and Hudson Valley suburbs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const eastonPaContent: CityHubContent = {
       paragraphs: [
         'Northampton County is the primary jurisdiction for Easton (ZIP 18042), Palmer Township, Forks Township, and the greater Delaware River Lehigh Valley corridor. Our Northampton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NJ-origin bridge-corridor deliveries, historic-district shuttle protocols, and suburban staging requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, New York, Maryland, and Pennsylvania into the Lehigh Valley corridor. Pair a reputable interstate linehaul carrier with a Northampton County local crew for final-mile shuttle service when your historic downtown property, riverfront home, or tight suburban street requires it. Households still weighing Lehigh Valley corridors should cross-link to our Bethlehem guide for arts-district comparison, our Allentown guide for employment-scale alternatives, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 18042.',
-        'Easton\'s St. Luke\'s University Health Network campus, expanding retail along Route 22, and Northampton County\'s position as the Valley\'s Delaware River gateway shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. New Jersey commuters frequently choose Palmer Township and bridge-adjacent subdivisions for tri-state access. Remote workers and culinary professionals cluster in Centre Square walkable districts and nearby riverfront inventory. Wherever you land in Northampton County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Easton\'s St. Luke\'s University Health Network campus, expanding retail along Route 22, and Northampton County\'s position as the Valley\'s Delaware River gateway shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. New Jersey commuters frequently choose Palmer Township and bridge-adjacent subdivisions for tri-state access. Remote workers and culinary professionals cluster in Centre Square walkable districts and nearby riverfront inventory. Wherever you land in Northampton County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -162,7 +162,7 @@ export const eastonPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const eastonPaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Centre Square historic shuttle trucks, riverfront long-carry accessorials, and Palmer Township staging on unfinished streets.',
     },
     {
-      question: 'When should I plan a move to Easton?',
+      question: 'What is the best time of year to move to Easton?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Northampton County on I-78 and Route 22 routes. Summer aligns with NJ spillover closing clusters and Delaware River tourism traffic (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York and New Jersey origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Northampton County on I-78 and Route 22 routes. Summer aligns with NJ spillover closing clusters and Delaware River tourism traffic (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York and New Jersey origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

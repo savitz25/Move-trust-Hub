@@ -29,9 +29,9 @@ export const REPUTATION_SCORE_FACTORS = [
     id: 'trend',
     label: 'Customer trend signals',
     detail:
-      'Recent rating trajectory and consistency across review sources, shown only as context.',
+      'Recent rating trajectory and consistency across review sources, shown as context — not a score input.',
   },
 ] as const;
 
 export const REPUTATION_SCORE_SUMMARY =
-  'We do not calculate a TrustHub score, grade, or "safer choice" ranking for movers. We show the underlying evidence itself — FMCSA authority and safety records, attributed reviews, BBB status when confirmed, and business tenure — each labeled with its source. You decide.';
+  'We do not calculate a TrustHub score, grade, or "safer choice" ranking for movers. What you see here is the underlying evidence itself — FMCSA authority and safety records, attributed reviews, BBB status when confirmed, and business tenure — each labeled with its source. We never fabricate reviews or inflate ratings.';

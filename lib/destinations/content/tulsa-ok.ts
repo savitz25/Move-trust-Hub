@@ -7,12 +7,12 @@ export const tulsaOkContent: CityHubContent = {
     title:
       'Moving to Tulsa, OK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Tulsa or the greater Tulsa metro? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Tulsa or the greater Tulsa metro? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tulsa ok',
       'tulsa movers',
       'cost to move to tulsa',
-      'moving companies tulsa oklahoma',
+      'best moving companies tulsa oklahoma',
       'relocating to tulsa county',
       'texas to tulsa moving',
       'tulsa interstate moving cost 2026',
@@ -27,8 +27,8 @@ export const tulsaOkContent: CityHubContent = {
   heroSubheadline:
     'Tulsa continues to attract Texas, California, Colorado, and Missouri households drawn to its Art Deco skyline, Gathering Place riverfront park, Cain\'s Ballroom music heritage, tree-lined green landscape, and growing reputation as a remote-work haven with affordable housing and a revitalized downtown. Our independent directory lets you compare FMCSA-licensed interstate movers serving Tulsa, Wagoner, and Creek counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Tulsa and the greater Tulsa metro are among the most compelling affordable inbound destinations in the South Central corridor for 2026. Whether you are relocating from Dallas, Los Angeles, Denver, or St. Louis, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Tulsa and the greater Tulsa metro rank among the most compelling affordable inbound destinations in the South Central corridor for 2026. Whether you are relocating from Dallas, Los Angeles, Denver, or St. Louis, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Tulsa, the Deco District, Brookside, Cherry Street, and surrounding Tulsa County communities, with corridor context for Broken Arrow and Jenks in Wagoner and Creek counties. Interstate shipments into Tulsa often involve historic-building access constraints, Arkansas River corridor logistics, tornado-season contingency planning, and I-44 scheduling between Oklahoma City and northwest Arkansas — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const tulsaOkContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into the Tulsa metro. Off-peak scheduling (October–April) can improve carrier availability outside tornado season. Ranges reflect Texas, California, Colorado, and Missouri origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into the Tulsa metro. Off-peak scheduling (October–April) can improve carrier availability outside tornado season. Ranges reflect Texas, California, Colorado, and Missouri origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Tulsa County. Book 6–10 weeks ahead for summer closings. Tulsa\'s remote-work appeal and energy-sector hiring keep shoulder-season demand elevated compared to many peer metros in the region.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, California, Colorado, and Missouri are consistently among the largest origin states for Tulsa relocations, driven by I-44 and I-35 corridor proximity, arts-and-culture lifestyle appeal, lower effective housing costs, and families seeking green, tree-lined neighborhoods without coastal price tags.',
+      title: 'Top Inbound States',
+      body: 'Texas, California, Colorado, and Missouri consistently rank among the largest origin states for Tulsa relocations, driven by I-44 and I-35 corridor proximity, arts-and-culture lifestyle appeal, lower effective housing costs, and families seeking green, tree-lined neighborhoods without coastal price tags.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const tulsaOkContent: CityHubContent = {
     {
       heading: 'Why families are moving to Tulsa in 2026',
       paragraphs: [
-        'Tulsa benefits from sustained net inbound migration as northeast Oklahoma\'s cultural and economic anchor. The city pairs one of the nation\'s finest collections of Art Deco architecture with a downtown renaissance centered on Gathering Place — a 100-acre riverfront park that is among the country\'s widely used public spaces. Cain\'s Ballroom, the Blue Dome District, Brookside boutiques, and Cherry Street dining give Tulsa a music-and-arts identity that surprises coastal transplants expecting a purely industrial energy town. Remote workers increasingly choose Tulsa for fiber connectivity, coworking infrastructure, and housing costs that undercut Denver, Austin, and Kansas City.',
+        'Tulsa benefits from sustained net inbound migration as northeast Oklahoma\'s cultural and economic anchor. The city pairs one of the nation\'s finest collections of Art Deco architecture with a downtown renaissance centered on Gathering Place — a 100-acre riverfront park that consistently ranks among the best public spaces in the country. Cain\'s Ballroom, the Blue Dome District, Brookside boutiques, and Cherry Street dining give Tulsa a music-and-arts identity that surprises coastal transplants expecting a purely industrial energy town. Remote workers increasingly choose Tulsa for fiber connectivity, coworking infrastructure, and housing costs that undercut Denver, Austin, and Kansas City.',
         'Neighborhoods across the metro reflect different lifestyle priorities. Downtown and the Deco District attract urban professionals who want walkable access to galleries, restaurants, and the Arkansas River trails. Brookside and Cherry Street serve established families and empty-nesters in tree-canopied residential blocks with independent retail corridors. Midtown and Maple Ridge offer historic homes with mature landscaping minutes from Utica Square. If you are weighing Tulsa against nearby alternatives, Broken Arrow delivers Rose District charm and manufacturing-employment stability at suburban price points, Jenks offers upscale Riverwalk living and Oklahoma Aquarium access along the Arkansas River, and Oklahoma City provides MAPS-funded capital-city energy two hours southwest on I-44 — each covered in our related Oklahoma city guides.',
         'Inbound volume from Texas remains especially strong: Dallas–Fort Worth households frequently target Tulsa for a shorter linehaul and meaningfully lower ongoing living costs. California origin moves involve longer transit distances but still price below West Coast metro delivery benchmarks. Colorado and Missouri relocations benefit from competitive I-44 and I-35 corridor rates. Factor peak-season premiums, Deco District elevator accessorials, Gathering Place-area event traffic on delivery weekends, tornado-season flexible delivery clauses, and whether your carrier runs direct Tulsa lanes or consolidates through a regional warehouse.',
       ],
@@ -116,7 +116,7 @@ export const tulsaOkContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Tulsa metro',
       paragraphs: [
-        'Tulsa County is the primary jurisdiction for Tulsa, Owasso, Bixby, and much of the urban core employers and remote workers rely on. Wagoner County covers Broken Arrow — the state\'s largest suburb and a major inbound destination for families seeking Rose District walkability and manufacturing-sector employment. Creek County includes Jenks and Sapulpa, popular with households who want Arkansas River waterfront access, well-regarded schools, and upscale suburban amenities without downtown price premiums.',
+        'Tulsa County is the primary jurisdiction for Tulsa, Owasso, Bixby, and much of the urban core employers and remote workers rely on. Wagoner County covers Broken Arrow — the state\'s largest suburb and a major inbound destination for families seeking Rose District walkability and manufacturing-sector employment. Creek County includes Jenks and Sapulpa, popular with households who want Arkansas River waterfront access, top-rated schools, and upscale suburban amenities without downtown price premiums.',
         'Our county directories list checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into northeast Oklahoma. Compare Tulsa against Broken Arrow for family-focused suburban value, Jenks for Riverwalk and aquarium-corridor lifestyle, and Oklahoma City for capital-city aerospace and MAPS revitalization alternatives linked from /moving-to/oklahoma.',
         'Pair a reputable interstate linehaul carrier with a Tulsa County local crew when your destination requires final-mile shuttle service — common in the Deco District, Brookside\'s oak-lined streets, and newer Broken Arrow cul-de-sacs built for residential traffic rather than tractor-trailers. Cross-link to our Broken Arrow and Jenks guides if you are still deciding between urban Tulsa and suburban alternatives before locking in a delivery address.',
       ],
@@ -154,7 +154,7 @@ export const tulsaOkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -186,7 +186,7 @@ export const tulsaOkContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,600 comparing four FMCSA-licensed carriers on the same inventory. The Deco District loft elevator reservation was quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,600 comparing four carriers’ FMCSA records on the same inventory. The Deco District loft elevator reservation was quoted upfront instead of surprising us on delivery day.',
       name: 'Hannah & Tyler S.',
       detail: 'Relocated from Dallas to Downtown Tulsa · June 2026',
     },
@@ -210,7 +210,7 @@ export const tulsaOkContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include boxes, patio furniture, garage contents, and home-office equipment common in Tulsa households. Adjust expectations upward for downtown elevator reservations, Deco District loading dock fees, Jenks Riverwalk accessorials, and tornado-season scheduling flexibility.',
     },
     {
-      question: 'When should I plan a move to Tulsa?',
+      question: 'What is the best time of year to move to Tulsa?',
       answer:
         'October through March offers lower seasonal demand and more flexible delivery windows outside peak tornado season. May through September is peak moving season with 10–20% higher pricing and tighter crew availability. If you must move in summer, book 6–10 weeks ahead and confirm delivery spread windows in your bill of lading. April through June warrants explicit weather contingency language given Oklahoma\'s tornado risk profile.',
     },

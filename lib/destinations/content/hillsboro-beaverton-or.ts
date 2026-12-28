@@ -7,13 +7,13 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     title:
       'Moving to Hillsboro & Beaverton, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hillsboro, Beaverton, or Washington County\'s Silicon Forest? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hillsboro, Beaverton, or Washington County\'s Silicon Forest? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hillsboro or',
       'moving to beaverton or',
       'hillsboro beaverton movers',
       'cost to move to silicon forest',
-      'moving companies hillsboro oregon',
+      'best moving companies hillsboro oregon',
       'relocating to washington county or',
       'intel nike corridor movers',
       'hillsboro beaverton interstate moving cost 2026',
@@ -25,10 +25,10 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
       '2026 interstate moving costs to Hillsboro & Beaverton OR by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Hillsboro and Beaverton anchor Oregon\'s Silicon Forest — attracting California, Washington, Colorado, and Texas households with Intel and Nike corridor employment, well-regarded Washington County schools, suburban family neighborhoods, and MAX light-rail access to Portland. Our independent directory lets you compare FMCSA-licensed interstate movers serving Washington and Clackamas counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Hillsboro and Beaverton anchor Oregon\'s Silicon Forest — attracting California, Washington, Colorado, and Texas households with Intel and Nike corridor employment, top-rated Washington County schools, suburban family neighborhoods, and MAX light-rail access to Portland. Our independent directory lets you compare FMCSA-licensed interstate movers serving Washington and Clackamas counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Hillsboro, Beaverton, and the greater Washington County corridor remain one of the highest-intent inbound moving markets in the Portland metro for 2026. Whether you are relocating for a Silicon Forest tech transfer, a Nike campus role, or family suburban living with MAX commute access, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Hillsboro, Beaverton, Tigard, Aloha, and surrounding Washington County communities, with corridor context for Clackamas County spillover. Interstate shipments into the Silicon Forest often involve new-build subdivision shuttle trucks, HOA move-day scheduling, rainy-season loading windows, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Washington County. New-build communities in Hillsboro and Beaverton may add shuttle fees when full-size trailers cannot reach the curb. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Washington County. New-build communities in Hillsboro and Beaverton may add shuttle fees when full-size trailers cannot reach the curb. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–August sees the highest inbound volume to Washington County as tech transfers align with school-year moves. Book 8–12 weeks ahead for summer closings. Silicon Forest hiring cycles keep shoulder-season demand elevated compared to many suburban metros.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Colorado, and Texas are consistently among the largest origin states for Hillsboro and Beaverton relocations, driven by Intel and Nike corridor transfers, semiconductor supply-chain growth, and families seeking well-regarded Washington County schools.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Colorado, and Texas consistently rank among the largest origin states for Hillsboro and Beaverton relocations, driven by Intel and Nike corridor transfers, semiconductor supply-chain growth, and families seeking top-rated Washington County schools.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     {
       heading: 'Why families are moving to Hillsboro and Beaverton in 2026',
       paragraphs: [
-        'Hillsboro and Beaverton benefit from sustained net inbound migration as the economic core of Oregon\'s Silicon Forest. Intel\'s Ronler Acres campus, Nike\'s World Headquarters in Beaverton, and a dense network of semiconductor, software, and hardware employers anchor Washington County job growth while offering suburban family neighborhoods, well-regarded school districts, and MAX light-rail connections to Portland International Airport and downtown.',
+        'Hillsboro and Beaverton benefit from sustained net inbound migration as the economic core of Oregon\'s Silicon Forest. Intel\'s Ronler Acres campus, Nike\'s World Headquarters in Beaverton, and a dense network of semiconductor, software, and hardware employers anchor Washington County job growth while offering suburban family neighborhoods, top-rated school districts, and MAX light-rail connections to Portland International Airport and downtown.',
         'Neighborhoods like Orenco Station, Murrayhill, and Cedar Hills attract tech professionals who want walkable suburban amenities near employers. Hillsboro\'s south and west expansions offer newer construction at lower price points than inner Portland, while Beaverton\'s established neighborhoods provide mature tree cover and quick access to Nike and Cedar Hills Crossing retail. Clackamas County communities along the I-205 corridor serve families who want suburban schools with freeway commute access to Washington County employers.',
         'Inbound volume from California remains especially strong: Bay Area semiconductor and software professionals frequently target the Silicon Forest for career continuity without Bay Area housing premiums. Washington origin moves benefit from short I-5 linehaul distances, while Colorado and Texas relocations involve longer transit windows. Factor peak-season premiums, HOA move-in scheduling, and whether your carrier runs direct Portland-metro lanes or consolidates through regional warehouses.',
       ],
@@ -147,7 +147,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -169,7 +169,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,600 comparing four FMCSA-licensed carriers on the same inventory. The Orenco Station shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,600 comparing four carriers’ FMCSA records on the same inventory. The Orenco Station shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Priya & Daniel K.',
       detail: 'Relocated from San Jose to Hillsboro · August 2026',
     },
@@ -193,7 +193,7 @@ export const hillsboroBeavertonOrContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment common in tech-corridor households. Adjust expectations upward for subdivision shuttle trucks, HOA scheduling delays, or rainy-season long carries.',
     },
     {
-      question: 'When should I plan a move to the Silicon Forest?',
+      question: 'What is the best time of year to move to the Silicon Forest?',
       answer:
         'July through September offers the driest weather for suburban loading, though it is peak season with 15–25% higher pricing. May and June align with school-year transitions and tight carrier availability. October through June brings rain that can complicate outdoor loading — build flexible delivery windows into your bill of lading. Book 8–12 weeks ahead for summer closings.',
     },

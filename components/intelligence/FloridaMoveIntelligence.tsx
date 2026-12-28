@@ -31,7 +31,7 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
           '@type': 'WebPage',
           name: 'Research Florida Movers',
           description:
-            'Independent research of Florida mover registrations, directory headquarters, and public authority identifiers. Not a marketplace or recommendation list. You decide.',
+            'Independent research of Florida mover registrations, directory headquarters, and public authority identifiers. Not a marketplace, ranking, or recommendation list.',
           url: `${SITE_URL}/florida`,
         }}
       />
@@ -49,7 +49,7 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
         <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted-foreground sm:text-base">
           MoveTrustHub organizes federal authority identifiers, Florida FDACS registrations, and
           directory headquarters so you can research a mover before you hire. This is a research
-          system — not a paid lead marketplace or recommendation list. You decide.
+          system — not a paid lead marketplace, ranking, or “vetted” list.
         </p>
         <nav aria-label="Florida mover tasks" className="mt-6">
           <ul className="flex flex-wrap gap-2">
@@ -148,7 +148,7 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
           </h2>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
             Inspection volume is not quality. Out-of-service events are not automatically a
-            quality judgment. This page does not publish Florida inspection, crash, or safety-rating
+            “bad mover” score. This page does not publish Florida inspection, crash, or safety-rating
             censuses because the live directory safety-rating field is Not Rated and no inspection
             event table is attributed to this population.
           </p>

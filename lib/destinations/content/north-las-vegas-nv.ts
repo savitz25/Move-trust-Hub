@@ -7,12 +7,12 @@ export const northLasVegasNvContent: CityHubContent = {
     title:
       'Moving to North Las Vegas, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to North Las Vegas in Clark County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. First-time buyer value, Aliante, Centennial Hills spillover, master-planned growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to North Las Vegas in Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. First-time buyer value, Aliante, Centennial Hills spillover, master-planned growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to north las vegas nv',
       'north las vegas movers',
       'cost to move to north las vegas nevada',
-      'moving companies north las vegas',
+      'best moving companies north las vegas',
       'relocating to clark county nv',
       'north las vegas nv interstate moving cost 2026',
       'aliante north las vegas relocation',
@@ -81,15 +81,15 @@ export const northLasVegasNvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, North Las Vegas builder move-in windows, and California-Arizona spillover family relocations compress I-15 and 215 Beltway schedules. North Las Vegas commands value-tier pricing below Henderson and Summerlin — though master-planned HOA accessorials and shuttle staging can narrow that gap at destination. Aliante gated-community shuttle truck staging, Centennial Hills cul-de-sac long carries, and summer heat early-morning loading windows can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 89030 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, North Las Vegas builder move-in windows, and California-Arizona spillover family relocations compress I-15 and 215 Beltway schedules. North Las Vegas commands value-tier pricing below Henderson and Summerlin — though master-planned HOA accessorials and shuttle staging can narrow that gap at destination. Aliante gated-community shuttle truck staging, Centennial Hills cul-de-sac long carries, and summer heat early-morning loading windows can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 89030 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Clark County school-district closing clusters, North Las Vegas builder move-in windows, and California-Arizona spillover family relocations. August school-year peaks compress carrier availability on Craig Road and Centennial Parkway corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Aliante closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Arizona, Texas, Utah, New York, and Florida are consistently among the largest origin states for North Las Vegas relocations, driven by first-time buyer value, no state income tax, master-planned inventory, and households trading coastal and Sun Belt premiums for Clark County affordability with Las Vegas metro employment access.',
+      title: 'Top Inbound States',
+      body: 'California, Arizona, Texas, Utah, New York, and Florida consistently rank among the largest origin states for North Las Vegas relocations, driven by first-time buyer value, no state income tax, master-planned inventory, and households trading coastal and Sun Belt premiums for Clark County affordability with Las Vegas metro employment access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const northLasVegasNvContent: CityHubContent = {
       paragraphs: [
         'Clark County is the primary jurisdiction for North Las Vegas (ZIP 89030), Henderson, Summerlin, Boulder City, Mesquite, and surrounding Las Vegas metro communities. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Aliante gated-community shuttle deliveries, Centennial Hills cul-de-sac protocols, and master-planned builder-subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Western Sun Belt lanes from California, Arizona, Texas, and Utah into the North Las Vegas Clark corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your Aliante gated home, Centennial Hills cul-de-sac, or Craig Road HOA-gated subdivision requires it. Households still weighing Nevada destinations should cross-link to our Henderson guide for Green Valley family gold standard comparison, our Summerlin guide for Red Rock Canyon luxury master-plan inventory, our Boulder City guide for casino-free Hoover Dam sanctuary living, our Mesquite guide for sun-drenched retirement golf corridors, our Reno guide for Biggest Little City tech-hub reinvention, our Carson City guide for Eagle Valley capital stability, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89030.',
-        'Las Vegas employment density, Clark County first-time buyer demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across North Las Vegas. Young families and first-time buyers often target Aliante and Centennial Hills spillover for master-planned amenity density and deliberate Las Vegas commute alignment. California, Texas, Utah, New York, and Florida remote workers frequently choose Craig Road and Skye Canyon adjacency corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at premiums versus rural Nevada alternatives. Wherever you land in North Las Vegas, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Las Vegas employment density, Clark County first-time buyer demand, and California-Arizona affordable-housing spillover shape neighborhood preferences across North Las Vegas. Young families and first-time buyers often target Aliante and Centennial Hills spillover for master-planned amenity density and deliberate Las Vegas commute alignment. California, Texas, Utah, New York, and Florida remote workers frequently choose Craig Road and Skye Canyon adjacency corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at premiums versus rural Nevada alternatives. Wherever you land in North Las Vegas, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const northLasVegasNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const northLasVegasNvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Aliante gated-community shuttle truck staging, Centennial Hills cul-de-sac long carries, and master-planned HOA move-day reservations.',
     },
     {
-      question: 'When should I plan a move to North Las Vegas?',
+      question: 'What is the best time of year to move to North Las Vegas?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Clark County on I-15 routes. Summer aligns with school-year closing clusters and North Las Vegas builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Clark County on I-15 routes. Summer aligns with school-year closing clusters and North Las Vegas builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from California and Arizona origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

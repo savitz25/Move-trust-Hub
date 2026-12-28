@@ -7,12 +7,12 @@ export const elkinsWvContent: CityHubContent = {
     title:
       'Moving to Elkins, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elkins in Randolph County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Mountain town charm, affordable historic homes, Monongahela National Forest outdoor lifestyle, strong community vibe. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elkins in Randolph County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Mountain town charm, affordable historic homes, Monongahela National Forest outdoor lifestyle, strong community vibe. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elkins wv',
       'elkins wv movers',
       'cost to move to elkins west virginia',
-      'moving companies elkins wv',
+      'best moving companies elkins wv',
       'relocating to randolph county wv',
       'elkins wv interstate moving cost 2026',
       'randolph county wv movers',
@@ -81,15 +81,15 @@ export const elkinsWvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Randolph County as family relocations, fall-color second-home turnover, and Monongahela National Forest tourism compress US-33 and US-219 schedules. Morgantown and Virginia origins benefit from shorter corridor distances; California and Texas Ascend WV relocations involve longer transit windows. Elkins\' historic downtown properties, hillside neighborhoods, and forest-adjacent gravel driveways can add shuttle staging and long-carry fees at destination. Ranges reflect Virginia, Maryland, Pennsylvania, Ohio, North Carolina, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 26241 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Randolph County as family relocations, fall-color second-home turnover, and Monongahela National Forest tourism compress US-33 and US-219 schedules. Morgantown and Virginia origins benefit from shorter corridor distances; California and Texas Ascend WV relocations involve longer transit windows. Elkins\' historic downtown properties, hillside neighborhoods, and forest-adjacent gravel driveways can add shuttle staging and long-carry fees at destination. Ranges reflect Virginia, Maryland, Pennsylvania, Ohio, North Carolina, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 26241 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations before the school year, outdoor-tourism season, and mountain-second-home closings. Late September through November adds fall foliage inbound demand on US-33. Spring offers more flexible carrier windows before summer peaks. Book 6–10 weeks ahead for historic-home closings and rural acreage deliveries.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Virginia, Pennsylvania, Ohio, Maryland, and North Carolina are consistently among the largest origin states for Elkins relocations, driven by mountain-lifestyle affordability, historic-home value seekers, healthcare hiring at Davis Medical Center, and Ascend WV remote-worker incentives from California and Texas.',
+      title: 'Top Inbound States',
+      body: 'Virginia, Pennsylvania, Ohio, Maryland, and North Carolina consistently rank among the largest origin states for Elkins relocations, driven by mountain-lifestyle affordability, historic-home value seekers, healthcare hiring at Davis Medical Center, and Ascend WV remote-worker incentives from California and Texas.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const elkinsWvContent: CityHubContent = {
       paragraphs: [
         'Randolph County is the primary jurisdiction for Elkins (ZIP 26241), Beverly, Mill Creek, Harman, and the greater US-33 Monongahela National Forest corridor. Our Randolph County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-home deliveries, mountain-road shuttle staging, and forest-adjacent long-carry protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Pennsylvania, Ohio, Maryland, and North Carolina into the central Appalachian highlands. Pair a reputable interstate linehaul carrier with a Randolph County local crew for final-mile shuttle service when your historic downtown property, hillside home, or rural acreage requires it. Households still weighing mountain corridors should cross-link to our Lewisburg guide for Greenbrier Valley arts-and-resort comparison, our Morgantown guide for WVU research-market alternatives, our Bridgeport guide for I-79 suburban schools, our Roanoke guide for Blue Ridge valley pricing context, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 26241.',
-        'Elkins\' Davis Medical Center, mountain-tourism economy, and Randolph County government employment shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Remote workers cluster in downtown historic inventory and renovated homes with fiber-ready access. Retirees frequently choose walkable Randolph Avenue proximity. Outdoor-oriented families target Mill Creek and Beverly for school-community balance with forest access. Wherever you land in Randolph County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Elkins\' Davis Medical Center, mountain-tourism economy, and Randolph County government employment shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Remote workers cluster in downtown historic inventory and renovated homes with fiber-ready access. Retirees frequently choose walkable Randolph Avenue proximity. Outdoor-oriented families target Mill Creek and Beverly for school-community balance with forest access. Wherever you land in Randolph County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -157,7 +157,7 @@ export const elkinsWvContent: CityHubContent = {
     },
     {
       title: 'Moving to Bridgeport guide',
-      description: 'Harrison County I-79 aerospace suburbs and prominent-school family communities.',
+      description: 'Harrison County I-79 aerospace suburbs and top-school family communities.',
       href: '/moving-to/west-virginia/bridgeport-wv',
     },
     {
@@ -222,7 +222,7 @@ export const elkinsWvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -263,9 +263,9 @@ export const elkinsWvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, outdoor gear, antique furniture, and home-office equipment. Adjust expectations upward for mountain gravel-driveway shuttle trucks, historic downtown street accessorials, and hillside long-carry fees.',
     },
     {
-      question: 'When should I plan a move to Elkins?',
+      question: 'What is the best time of year to move to Elkins?',
       answer:
-        'Spring (March–May) and early fall (September–October) typically offer greater carrier availability into Randolph County on US-33 routes. Summer aligns with family relocations and outdoor-tourism peaks (May–September) — book 6–10 weeks ahead during peak windows. Winter deliveries are possible but mountain weather on US-33 can cause delays November through March.',
+        'Spring (March–May) and early fall (September–October) typically offer the best carrier availability into Randolph County on US-33 routes. Summer aligns with family relocations and outdoor-tourism peaks (May–September) — book 6–10 weeks ahead during peak windows. Winter deliveries are possible but mountain weather on US-33 can cause delays November through March.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

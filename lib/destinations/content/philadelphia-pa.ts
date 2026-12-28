@@ -7,12 +7,12 @@ export const philadelphiaPaContent: CityHubContent = {
     title:
       'Moving to Philadelphia, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Philadelphia? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Major East Coast city, walkable neighborhoods, cheaper than NY/Boston, young professional growth. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Philadelphia? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Major East Coast city, walkable neighborhoods, cheaper than NY/Boston, young professional growth. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to philadelphia pa',
       'philadelphia pa movers',
       'cost to move to philadelphia pennsylvania',
-      'moving companies philadelphia pa',
+      'best moving companies philadelphia pa',
       'relocating to philadelphia county pa',
       'philadelphia pa interstate moving cost 2026',
       'center city philadelphia movers',
@@ -81,15 +81,15 @@ export const philadelphiaPaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Philadelphia\'s dense urban market commands a premium over most Pennsylvania destinations — peak season (May–September) typically adds 12–22% to interstate linehaul rates as young-professional lease turnover, month-end closing clusters, and family relocations before the school year compress I-95 and Schuylkill Expressway schedules. New York and New Jersey origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Center City high-rise elevator fees, rowhome parking permits, Fishtown narrow-street shuttle trucks, and Main Line gated-community accessorials can add $300–$1,600 at destination. Ranges reflect Philadelphia premium pricing from New York, New Jersey, Boston, California, Maryland, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19103 deliveries.',
+    'Philadelphia\'s dense urban market commands a premium over most Pennsylvania destinations — peak season (May–September) typically adds 12–22% to interstate linehaul rates as young-professional lease turnover, month-end closing clusters, and family relocations before the school year compress I-95 and Schuylkill Expressway schedules. New York and New Jersey origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Center City high-rise elevator fees, rowhome parking permits, Fishtown narrow-street shuttle trucks, and Main Line gated-community accessorials can add $300–$1,600 at destination. Ranges reflect Philadelphia premium pricing from New York, New Jersey, Boston, California, Maryland, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19103 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with young-professional lease turnover, month-end closing clusters, and family relocations before the school year. August university semester changeover compresses University City schedules. Spring and fall offer more flexible carrier windows on I-95 Northeast Corridor routes — book 6–10 weeks ahead for Center City and Rittenhouse closings during summer peak.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, California, Maryland, and Florida are consistently among the largest origin states for Philadelphia relocations, driven by Northeast affordability spillover from New York and Boston, finance and healthcare hiring, university enrollment, and remote workers trading coastal rents for walkable Philadelphia neighborhoods.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, California, Maryland, and Florida consistently rank among the largest origin states for Philadelphia relocations, driven by Northeast affordability spillover from New York and Boston, finance and healthcare hiring, university enrollment, and remote workers trading coastal rents for walkable Philadelphia neighborhoods.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const philadelphiaPaContent: CityHubContent = {
       paragraphs: [
         'Philadelphia County is coterminous with the City of Philadelphia and serves ZIP 19103, Center City, Rittenhouse Square, Fishtown, Northern Liberties, University City, Manayunk, South Philadelphia, and the full urban footprint. Montgomery, Bucks, Delaware, and Chester counties capture Main Line suburbs, King of Prussia corporate corridors, and family-friendly inventory for households who want metro access without city density. Our Philadelphia County directory lists local and regional movers with FMCSA licensing, Google ratings, and urban cost guides — including teams experienced with rowhome stairwell protocols, parking permit coordination, and Center City high-rise deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Boston, California, and Florida into the I-95 Northeast Corridor. Pair a reputable interstate linehaul carrier with a Philadelphia-area local crew for final-mile shuttle service when your rowhome street, Center City building, or Main Line gated community requires it. Households still weighing Pennsylvania corridors should cross-link to our Pittsburgh guide for tech-and-healthcare affordability, our Harrisburg guide for state-government employment, our Allentown guide for Lehigh Valley comparison, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 19103.',
-        'Philadelphia\'s Penn Medicine and Jefferson Health campuses, Center City finance employment, and Fishtown-Northern Liberties revitalization shape neighborhood demand across the metro. Young professionals cluster in Fishtown, Northern Liberties, and Graduate Hospital. Healthcare workers target University City and Center City hospital proximity. Families frequently choose Main Line suburbs in Montgomery and Delaware counties for school quality while maintaining SEPTA commute access. Wherever you land in the Philadelphia metro, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Philadelphia\'s Penn Medicine and Jefferson Health campuses, Center City finance employment, and Fishtown-Northern Liberties revitalization shape neighborhood demand across the metro. Young professionals cluster in Fishtown, Northern Liberties, and Graduate Hospital. Healthcare workers target University City and Center City hospital proximity. Families frequently choose Main Line suburbs in Montgomery and Delaware counties for school quality while maintaining SEPTA commute access. Wherever you land in the Philadelphia metro, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const philadelphiaPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const philadelphiaPaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include basement storage, rooftop deck furniture, and home-office equipment. Adjust expectations upward for Philadelphia premium pricing, Center City elevator fees, rowhome parking permits, and Fishtown narrow-street shuttle trucks.',
     },
     {
-      question: 'When should I plan a move to Philadelphia?',
+      question: 'What is the best time of year to move to Philadelphia?',
       answer:
-        'Fall (September–November) and late spring (April–May) typically offer greater carrier availability into Philadelphia on I-95 Northeast Corridor routes. Summer aligns with young-professional lease turnover and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. August university semester changeover compresses University City schedules.',
+        'Fall (September–November) and late spring (April–May) typically offer the best carrier availability into Philadelphia on I-95 Northeast Corridor routes. Summer aligns with young-professional lease turnover and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. August university semester changeover compresses University City schedules.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

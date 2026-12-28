@@ -7,12 +7,12 @@ export const greenwichCtContent: CityHubContent = {
     title:
       'Moving to Greenwich, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Greenwich in Fairfield County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-exclusive Gold Coast estates, private beaches, backcountry acreage, highest CT moving costs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Greenwich in Fairfield County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Ultra-exclusive Gold Coast estates, private beaches, backcountry acreage, highest CT moving costs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to greenwich ct',
       'greenwich ct movers',
       'cost to move to greenwich connecticut',
-      'moving companies greenwich ct',
+      'best moving companies greenwich ct',
       'relocating to fairfield county ct',
       'greenwich ct interstate moving cost 2026',
       'gold coast greenwich relocation',
@@ -81,15 +81,15 @@ export const greenwichCtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Greenwich consistently posts Connecticut\'s highest interstate moving cost ranges — estate driveway shuttles, backcountry long carries, antique and fine-art handling, and gated-property accessorials push destination fees above Stamford and Westport benchmarks. Peak season (May–September) adds 10–20% as Gold Coast closing clusters and hedge-fund hiring compress Merritt Parkway and I-95 schedules. New York and New Jersey origins benefit from short corridor distances; California and Florida estate relocations involve longer transit with premium packing expectations. Belle Haven waterfront accessorials, backcountry shuttle staging, and historic estate stairwell fees can add $800–$4,500 at destination. Ranges reflect New York, New Jersey, Massachusetts, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 06830 deliveries.',
+    'Greenwich consistently posts Connecticut\'s highest interstate moving cost ranges — estate driveway shuttles, backcountry long carries, antique and fine-art handling, and gated-property accessorials push destination fees above Stamford and Westport benchmarks. Peak season (May–September) adds 10–20% as Gold Coast closing clusters and hedge-fund hiring compress Merritt Parkway and I-95 schedules. New York and New Jersey origins benefit from short corridor distances; California and Florida estate relocations involve longer transit with premium packing expectations. Belle Haven waterfront accessorials, backcountry shuttle staging, and historic estate stairwell fees can add $800–$4,500 at destination. Ranges reflect New York, New Jersey, Massachusetts, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 06830 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Greenwich Gold Coast closing clusters, hedge-fund corridor hiring, and family relocations before private-school enrollment. Spring and fall offer marginally more flexible carrier windows on Merritt Parkway routes — though Greenwich estate deliveries require booking further ahead than typical suburban moves regardless of season. Plan 8–12 weeks ahead for backcountry and Belle Haven closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Massachusetts, California, and Florida are consistently among the largest origin states for Greenwich relocations, driven by ultra-exclusive estate inventory, private beach associations, hedge-fund corridor wealth, and households trading Manhattan, Palm Beach, and Silicon Valley premiums for Gold Coast prestige addresses.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Massachusetts, California, and Florida consistently rank among the largest origin states for Greenwich relocations, driven by ultra-exclusive estate inventory, private beach associations, hedge-fund corridor wealth, and households trading Manhattan, Palm Beach, and Silicon Valley premiums for Gold Coast prestige addresses.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const greenwichCtContent: CityHubContent = {
       paragraphs: [
         'Fairfield County is the primary jurisdiction for Greenwich (ZIP 06830), Stamford, Westport, Darien, and surrounding Gold Coast communities. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with estate driveway shuttles, Belle Haven waterfront access, and backcountry long-carry staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Gold Coast lanes from New York, New Jersey, Florida, and California into Fairfield County. Pair a reputable interstate linehaul carrier with a Fairfield County local crew experienced in estate final-mile logistics when your backcountry gate, Belle Haven compound, or Old Greenwich village street requires specialty shuttle service. Households still weighing Gold Coast destinations should cross-link to our Stamford guide for corporate tower comparison, our Westport guide for coastal chic inventory, our Fairfield guide for university-town value, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06830.',
-        'Hedge-fund corridor wealth, private-school enrollment cycles, and Manhattan spillover buying shape neighborhood preferences across Greenwich. Finance professionals often target backcountry for privacy and acreage. Manhattan spillover buyers frequently choose Old Greenwich and Riverside for village walkability with Metro-North access. Waterfront seekers gravitate toward Belle Haven association inventory at the town\'s price apex. Wherever you land in Greenwich, equal cubic-footage quotes, specialty packing disclosure, and written accessorial line items remain a practical safeguard against delivery-day disputes on Connecticut\'s most expensive moving market.',
+        'Hedge-fund corridor wealth, private-school enrollment cycles, and Manhattan spillover buying shape neighborhood preferences across Greenwich. Finance professionals often target backcountry for privacy and acreage. Manhattan spillover buyers frequently choose Old Greenwich and Riverside for village walkability with Metro-North access. Waterfront seekers gravitate toward Belle Haven association inventory at the town\'s price apex. Wherever you land in Greenwich, equal cubic-footage quotes, specialty packing disclosure, and written accessorial line items remain the best defense against delivery-day disputes on Connecticut\'s most expensive moving market.',
       ],
     },
     {
@@ -175,7 +175,7 @@ export const greenwichCtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -204,7 +204,7 @@ export const greenwichCtContent: CityHubContent = {
     },
     {
       quote:
-        'Old Greenwich village streets cannot fit a 53-foot trailer — we knew that going in because the written estimate included shuttle staging. The crew arrived with appropriate equipment and finished without scratching the historic facade.',
+        'Old Greenwich village streets cannot fit a 53-foot trailer — we knew that going in because the written estimate included shuttle staging. The crew arrived with the right equipment and finished without scratching the historic facade.',
       name: 'Thomas & Grace L.',
       detail: 'Westchester spillover move to Old Greenwich · May 2026',
     },
@@ -216,7 +216,7 @@ export const greenwichCtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. For Greenwich estate moves, accuracy improves significantly with an in-home survey that captures outbuildings, wine cellars, and garage workshops. Adjust expectations upward for backcountry shuttle fees, Belle Haven long carries, antique handling, and historic estate stairwell accessorials — Greenwich consistently posts Connecticut\'s highest destination fees.',
     },
     {
-      question: 'When should I plan a move to Greenwich?',
+      question: 'What is the best time of year to move to Greenwich?',
       answer:
         'Spring (March–May) and fall (September–November) offer marginally better carrier availability on Merritt Parkway routes, though Greenwich estate moves require longer booking lead times regardless of season. Summer aligns with Gold Coast closing clusters and private-school enrollment (May–September) — book 8–12 weeks ahead during peak windows. Winter deliveries may face ice accessorials on backcountry driveways; confirm contingency language for November through March.',
     },

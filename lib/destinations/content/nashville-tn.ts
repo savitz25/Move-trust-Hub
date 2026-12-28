@@ -7,12 +7,12 @@ export const nashvilleTnContent: CityHubContent = {
     title:
       'Moving to Nashville, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Nashville? Compare FMCSA-licensed movers serving Davidson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. East Nashville, The Gulch, and Green Hills neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Nashville? Compare movers’ FMCSA records for Davidson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. East Nashville, The Gulch, and Green Hills neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to nashville tn',
       'nashville movers',
       'cost to move to nashville',
-      'moving companies nashville',
+      'best moving companies nashville',
       'relocating to davidson county',
       'nashville interstate moving cost 2026',
       'music city movers',
@@ -25,7 +25,7 @@ export const nashvilleTnContent: CityHubContent = {
       '2026 interstate moving costs to Nashville TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Nashville — Music City and one of the Southeast\'s hottest inbound metros in 2026 — combines a booming job market in tech, healthcare, and finance with live-music culture, no state income tax, and neighborhoods from downtown The Gulch towers to East Nashville bungalows and Green Hills estates. California, Illinois, New York, and Florida are consistently among the largest origin states for corporate transferees, remote workers, and young families priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Davidson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Nashville — Music City and one of the Southeast\'s hottest inbound metros in 2026 — combines a booming job market in tech, healthcare, and finance with live-music culture, no state income tax, and neighborhoods from downtown The Gulch towers to East Nashville bungalows and Green Hills estates. California, Illinois, New York, and Florida consistently rank among the largest origin states for corporate transferees, remote workers, and young families priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Davidson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into Nashville\'s tech-and-finance corridor, relocating from Los Angeles or Chicago for lower taxes and stronger purchasing power, or moving a young family from New York into a Williamson County spillover suburb, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Nashville moves involve Middle Tennessee logistics that generic state guides overlook: I-40 and I-65 merge congestion, downtown high-rise COI requirements, historic-district shuttle trucks in Germantown and East Nashville, and corporate relocation season (May–August) that compresses delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const nashvilleTnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Corporate relocation season (May–August) tightens carrier availability into Davidson County — book 8–10 weeks ahead during peak windows. Downtown high-rise elevator fees, Germantown historic-district shuttle trucks, and Williamson County gated-community accessorials can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from California, Illinois, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Corporate relocation season (May–August) tightens carrier availability into Davidson County — book 8–10 weeks ahead during peak windows. Downtown high-rise elevator fees, Germantown historic-district shuttle trucks, and Williamson County gated-community accessorials can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from California, Illinois, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with corporate relocation season and family moves before the school year. Spring and fall offer the most flexible carrier windows on Middle Tennessee routes. Winter holiday corporate transfers can still compress schedules — book early when your employer sets a fixed start date.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Illinois, New York, and Florida are consistently among the largest origin states for Nashville relocations, driven by tech and finance job growth, no state income tax, music-and-culture lifestyle appeal, and young professionals and families seeking space relative to coastal metros.',
+      title: 'Top Inbound States',
+      body: 'California, Illinois, New York, and Florida consistently rank among the largest origin states for Nashville relocations, driven by tech and finance job growth, no state income tax, music-and-culture lifestyle appeal, and young professionals and families seeking space relative to coastal metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -103,7 +103,7 @@ export const nashvilleTnContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Nashville in 2026',
       paragraphs: [
-        'Davidson County anchors one of America\'s fastest-growing mid-size metros — a city that absorbed record corporate headquarters relocations, Amazon and Oracle campus expansions, and a healthcare sector anchored by HCA while preserving the live-music identity that defines its global brand. Downtown Nashville, The Gulch, and Germantown draw young professionals into walkable urban cores; East Nashville and Inglewood offer bungalow inventory at price points that still undercut coastal equivalents; Green Hills and Bellevue serve established families with strong schools and retail corridors. For California and Illinois transplants, the combination of no state income tax, lower housing costs than San Francisco or Chicago, and a diversified employer base makes Nashville a prominent-five inbound destination in 2026 migration data.',
+        'Davidson County anchors one of America\'s fastest-growing mid-size metros — a city that absorbed record corporate headquarters relocations, Amazon and Oracle campus expansions, and a healthcare sector anchored by HCA while preserving the live-music identity that defines its global brand. Downtown Nashville, The Gulch, and Germantown draw young professionals into walkable urban cores; East Nashville and Inglewood offer bungalow inventory at price points that still undercut coastal equivalents; Green Hills and Bellevue serve established families with strong schools and retail corridors. For California and Illinois transplants, the combination of no state income tax, lower housing costs than San Francisco or Chicago, and a diversified employer base makes Nashville a top-five inbound destination in 2026 migration data.',
         'The inbound mix reflects that value proposition. Corporate transferees from New York and California discover they can afford a three-bedroom home in Davidson County or a Williamson County suburb for what a coastal condo costs. Florida households move north on I-75 seeking four-season living without Florida humidity premiums. Compared to Murfreesboro\'s MTSU-driven suburban growth or Clarksville\'s Fort Campbell military corridor, Nashville skews toward tech, finance, entertainment industry employment, and the highest-volume interstate linehaul demand in Tennessee.',
         'If you are comparing Nashville against Knoxville or Chattanooga, factor in stronger corporate relocation volume (and tighter summer schedules), more downtown high-rise accessorials, and whether your carrier maintains direct Middle Tennessee linehaul from your origin state. Nashville\'s growth means delivery logistics vary dramatically between a Gulch loft, an East Nashville craftsman, and a Green Hills estate — document your exact address type when requesting quotes.',
       ],
@@ -120,7 +120,7 @@ export const nashvilleTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Nashville metro',
       paragraphs: [
-        'Davidson County is the primary jurisdiction for Nashville, East Nashville, Green Hills, Bellevue, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the south serves Franklin, Brentwood, and Nolensville spillover for families prioritizing well-regarded schools and gated estates. Rutherford County to the southeast covers Murfreesboro and the I-24 suburban growth corridor for households comparing Nashville proper against more affordable suburban inventory. Our Davidson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and historic-district deliveries.',
+        'Davidson County is the primary jurisdiction for Nashville, East Nashville, Green Hills, Bellevue, and the consolidated city\'s full urban and inner-suburban footprint. Williamson County to the south serves Franklin, Brentwood, and Nolensville spillover for families prioritizing top-rated schools and gated estates. Rutherford County to the southeast covers Murfreesboro and the I-24 suburban growth corridor for households comparing Nashville proper against more affordable suburban inventory. Our Davidson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and historic-district deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, New York, and Florida into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Davidson County local crew for final-mile shuttle service when your East Nashville street, gated community, or downtown loft requires it. Cross-link to our Murfreesboro and Franklin guides if you are still deciding between urban Nashville and suburban alternatives.',
       ],
     },
@@ -129,7 +129,7 @@ export const nashvilleTnContent: CityHubContent = {
       paragraphs: [
         'East Nashville and Inglewood form the city\'s creative inbound corridor — bungalow-lined streets, Five Points dining, and a younger demographic that skews toward remote workers and entertainment industry professionals. Moving here means planning around narrow historic streets, limited trailer turnaround on oak-canopied blocks, and parking restrictions during weekend festival traffic. Carriers experienced with Germantown and East Nashville shuttle logistics save delivery-day disputes.',
         'Downtown, The Gulch, and SoBro concentrate high-rise condos, corporate housing, and walkable urban amenities along the Cumberland River. These deliveries require elevator reservations, building COI filings, and often weekend move-in windows enforced by property management. Green Hills and Belle Meade serve established families with larger lots, premium retail, and straightforward suburban trailer access — though I-440 and I-65 rush-hour delays still affect scheduling.',
-        'Bellevue, Antioch, and the Donelson corridor offer newer apartment inventory and value-oriented suburban homes popular with first-time buyers relocating from Illinois and California. Whichever Nashville neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Tennessee statewide hub to compare Nashville with Murfreesboro, Clarksville, and Knoxville before finalizing your destination.',
+        'Bellevue, Antioch, and the Donelson corridor offer newer apartment inventory and value-oriented suburban homes popular with first-time buyers relocating from Illinois and California. Whichever Nashville neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Tennessee statewide hub to compare Nashville with Murfreesboro, Clarksville, and Knoxville before finalizing your destination.',
       ],
     },
     {
@@ -192,7 +192,7 @@ export const nashvilleTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -233,9 +233,9 @@ export const nashvilleTnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, porch furniture, musical instruments, and home-office equipment. Adjust expectations upward for downtown high-rise elevator fees, East Nashville historic-district shuttle trucks, and Williamson County gated-community accessorials.',
     },
     {
-      question: 'When should I plan a move to Nashville?',
+      question: 'What is the best time of year to move to Nashville?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Davidson County. Summer aligns with corporate relocation season (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak corporate transfer periods. Winter generally offers more flexible scheduling except around year-end corporate moves.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Davidson County. Summer aligns with corporate relocation season (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak corporate transfer periods. Winter generally offers more flexible scheduling except around year-end corporate moves.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

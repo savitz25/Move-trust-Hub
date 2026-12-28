@@ -7,12 +7,12 @@ export const athensAlContent: CityHubContent = {
     title:
       'Moving to Athens, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Athens, Alabama? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic charm, Huntsville spillover, affordable subdivisions. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Athens, Alabama? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic charm, Huntsville spillover, affordable subdivisions. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to athens al',
       'athens alabama movers',
       'cost to move to athens al',
-      'moving companies athens alabama',
+      'best moving companies athens alabama',
       'relocating to limestone county al',
       'huntsville spillover movers',
       'athens al interstate moving cost 2026',
@@ -35,22 +35,22 @@ export const athensAlContent: CityHubContent = {
   routeLinks: [
     {
       label: 'California → Athens',
-      href: '/from-california-to-athens',
+      href: '/moving-to/alabama/athens-al',
       miles: '≈2,100 miles',
     },
     {
       label: 'Texas → Athens',
-      href: '/from-texas-to-athens',
+      href: '/moving-to/alabama/athens-al',
       miles: '≈650 miles',
     },
     {
       label: 'Florida → Athens',
-      href: '/from-florida-to-athens',
+      href: '/moving-to/alabama/athens-al',
       miles: '≈550 miles',
     },
     {
       label: 'Georgia → Athens',
-      href: '/from-georgia-to-athens',
+      href: '/moving-to/alabama/athens-al',
       miles: '≈190 miles',
     },
   ],
@@ -81,15 +81,15 @@ export const athensAlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Limestone County. Georgia origins benefit from shorter corridor distances; California relocations involve longer transit windows. Athens\' new-build subdivisions and rural acreage properties can add shuttle staging and long-carry fees at destination, though overall inbound volume is lower than Madison County premium corridors. Ranges reflect California, Texas, Florida, and Georgia origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Limestone County. Georgia origins benefit from shorter corridor distances; California relocations involve longer transit windows. Athens\' new-build subdivisions and rural acreage properties can add shuttle staging and long-carry fees at destination, though overall inbound volume is lower than Madison County premium corridors. Ranges reflect California, Texas, Florida, and Georgia origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with family relocations, Huntsville spillover home closings, and defense contractor hiring cycles that tighten North Alabama schedules. Spring and fall offer more flexible carrier windows on US-72 and I-565 routes. Book 6–10 weeks ahead for new-subdivision builder closings and school-year timing.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Texas, Florida, and Georgia are consistently among the largest origin states for Athens relocations, driven by Huntsville spillover affordability, historic small-town appeal, defense contractor commuters, retirees seeking lower taxes, and remote workers who want larger lots without Madison price tags.',
+      title: 'Top Inbound States',
+      body: 'California, Texas, Florida, and Georgia consistently rank among the largest origin states for Athens relocations, driven by Huntsville spillover affordability, historic small-town appeal, defense contractor commuters, retirees seeking lower taxes, and remote workers who want larger lots without Madison price tags.',
     },
     {
       title: 'Local vs. Interstate',
@@ -139,7 +139,7 @@ export const athensAlContent: CityHubContent = {
     {
       title: 'Moving to Madison, AL',
       description:
-        'Affluent Huntsville suburb with well-regarded Madison City Schools and family safety.',
+        'Affluent Huntsville suburb with top-rated Madison City Schools and family safety.',
       href: '/moving-to/alabama/madison-al',
     },
     {
@@ -161,7 +161,7 @@ export const athensAlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -183,7 +183,7 @@ export const athensAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We were priced out of Madison but still commuted to Cummings Research Park. Comparing four FMCSA-licensed carriers on identical inventory saved us $1,600 on our California-to-Athens move — and the subdivision shuttle fee on US-72 was quoted upfront.',
+        'We were priced out of Madison but still commuted to Cummings Research Park. Comparing four carriers’ FMCSA records on identical inventory saved us $1,600 on our California-to-Athens move — and the subdivision shuttle fee on US-72 was quoted upfront.',
       name: 'Rachel & David M.',
       detail: 'Engineer relocation from California to Athens · June 2026',
     },
@@ -207,9 +207,9 @@ export const athensAlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, workshop tools, and porch furnishings common on larger Limestone County lots. Adjust expectations upward for new-subdivision shuttle trucks, historic downtown long carries, rural gravel-driveway accessorials, and builder closing-date alignment on active construction streets.',
     },
     {
-      question: 'When should I plan a move to Athens?',
+      question: 'What is the best time of year to move to Athens?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Limestone County. Summer aligns with family-moving season and Huntsville spillover closing peaks that can tighten schedules. Book 6–10 weeks ahead during peak May–August windows, especially for new-subdivision addresses with unfinished streets.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Limestone County. Summer aligns with family-moving season and Huntsville spillover closing peaks that can tighten schedules. Book 6–10 weeks ahead during peak May–August windows, especially for new-subdivision addresses with unfinished streets.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

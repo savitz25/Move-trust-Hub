@@ -7,13 +7,13 @@ export const passaicElizabethNjContent: CityHubContent = {
     title:
       'Moving to Passaic & Elizabeth, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Passaic or Elizabeth in Passaic and Union counties? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic riverside cities, transportation hubs, cultural diversity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Passaic or Elizabeth in Passaic and Union counties? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic riverside cities, transportation hubs, cultural diversity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to passaic nj',
       'moving to elizabeth nj',
       'passaic elizabeth nj movers',
       'cost to move to elizabeth new jersey',
-      'moving companies passaic county nj',
+      'best moving companies passaic county nj',
       'relocating to union county nj',
       'elizabeth nj transportation hub movers 2026',
       'passaic great falls relocation',
@@ -81,15 +81,15 @@ export const passaicElizabethNjContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Passaic and Union counties as NYC-metro spillover closings, Newark Airport corridor employment transfers, and summer family relocations compress NJ Turnpike schedules. New York and Hudson County origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Elizabeth port-adjacent properties, Passaic riverside walk-ups, and multi-family stair carries can add shuttle staging and building accessorials at destination. Ranges reflect New York, New Jersey, Pennsylvania, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 07201 and Passaic deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Passaic and Union counties as NYC-metro spillover closings, Newark Airport corridor employment transfers, and summer family relocations compress NJ Turnpike schedules. New York and Hudson County origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Elizabeth port-adjacent properties, Passaic riverside walk-ups, and multi-family stair carries can add shuttle staging and building accessorials at destination. Ranges reflect New York, New Jersey, Pennsylvania, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 07201 and Passaic deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations, NYC-metro spillover home closings, and Newark Airport corridor employment turnover. Spring and fall offer more flexible carrier windows on NJ Turnpike routes. Book 6–10 weeks ahead for Elizabeth NJ Transit-adjacent closings and Passaic riverside property schedules.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, Florida, and California are consistently among the largest origin states for Passaic and Elizabeth relocations, driven by transportation-hub employment, Newark Airport adjacency, Paterson Great Falls heritage appeal, cultural diversity, and households trading Hudson County premiums for riverside affordability with rail access.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, Florida, and California consistently rank among the largest origin states for Passaic and Elizabeth relocations, driven by transportation-hub employment, Newark Airport adjacency, Paterson Great Falls heritage appeal, cultural diversity, and households trading Hudson County premiums for riverside affordability with rail access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const passaicElizabethNjContent: CityHubContent = {
       paragraphs: [
         'Passaic County and Union County are the primary jurisdictions for Passaic, Paterson, Elizabeth (ZIP 07201), and the greater Newark Airport transportation corridor. Our Passaic County and Union County directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NYC-metro deliveries, riverside shuttle protocols, and multi-family stair-carry requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the northern New Jersey corridor. Pair a reputable interstate linehaul carrier with a Passaic or Union County local crew for final-mile shuttle service when your riverside property, multi-family walk-up, or port-adjacent access requires it. Households still weighing New Jersey corridors should cross-link to our Union City guide for Hudson County comparison, our Bayonne guide for peninsula alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07201 or Passaic.',
-        'Elizabeth\'s NJ Transit rail hub, Port Newark logistics footprint, and Union County\'s position as a transportation corridor anchor shape neighborhood demand alongside Passaic\'s Main Avenue commercial energy and Paterson Great Falls heritage appeal. Aviation and port professionals often target Elizabeth neighborhoods with highway and rail access. Culturally connected families cluster along Passaic and Elizabeth riverside commercial corridors. Hudson County spillover households choose Passaic multi-family inventory for affordability. Wherever you land in Passaic or Union County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Elizabeth\'s NJ Transit rail hub, Port Newark logistics footprint, and Union County\'s position as a transportation corridor anchor shape neighborhood demand alongside Passaic\'s Main Avenue commercial energy and Paterson Great Falls heritage appeal. Aviation and port professionals often target Elizabeth neighborhoods with highway and rail access. Culturally connected families cluster along Passaic and Elizabeth riverside commercial corridors. Hudson County spillover households choose Passaic multi-family inventory for affordability. Wherever you land in Passaic or Union County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const passaicElizabethNjContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const passaicElizabethNjContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include basement storage, multi-family common-area items, and compact urban layouts. Adjust expectations upward for riverside shuttle trucks, port-adjacent staging, and multi-family walk-up stair-carry accessorials.',
     },
     {
-      question: 'When should I plan a move to Passaic or Elizabeth?',
+      question: 'What is the best time of year to move to Passaic or Elizabeth?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Passaic and Union counties on NJ Turnpike routes. Summer aligns with NYC-metro spillover closing clusters and Newark Airport corridor employment turnover (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Passaic and Union counties on NJ Turnpike routes. Summer aligns with NYC-metro spillover closing clusters and Newark Airport corridor employment turnover (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const auburnMeContent: CityHubContent = {
     title:
       'Moving to Auburn, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Auburn in Androscoggin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Inland growth hub, manufacturing corridors, outdoor trails, affordable housing. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Auburn in Androscoggin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Inland growth hub, manufacturing corridors, outdoor trails, affordable housing. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to auburn me',
       'auburn maine movers',
       'cost to move to auburn maine',
-      'moving companies auburn me',
+      'best moving companies auburn me',
       'relocating to androscoggin county me',
       'auburn me interstate moving cost 2026',
       'lake auburn maine relocation',
@@ -81,15 +81,15 @@ export const auburnMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Androscoggin County as Massachusetts and New York spillover closings, summer family relocations, and outdoor-season moves compress I-95 schedules. Massachusetts origins involve moderate Northeast corridor transit windows; California and Florida relocations involve longer distances. Auburn downtown walk-up carries, suburban driveway long carries, and winter weather accessorials can add $350–$2,800 at destination. Ranges reflect Massachusetts, New York, New Hampshire, Vermont, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04210 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Androscoggin County as Massachusetts and New York spillover closings, summer family relocations, and outdoor-season moves compress I-95 schedules. Massachusetts origins involve moderate Northeast corridor transit windows; California and Florida relocations involve longer distances. Auburn downtown walk-up carries, suburban driveway long carries, and winter weather accessorials can add $350–$2,800 at destination. Ranges reflect Massachusetts, New York, New Hampshire, Vermont, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04210 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and New York spillover closings and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for New Auburn closings and summer peak windows when inland-growth relocations compress carrier availability.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, New Hampshire, Vermont, and Florida are consistently among the largest origin states for Auburn relocations, driven by manufacturing employment corridors, affordable housing value, Lake Auburn recreation access, and households trading Worcester and Albany premiums for Auburn inland living.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, New Hampshire, Vermont, and Florida consistently rank among the largest origin states for Auburn relocations, driven by manufacturing employment corridors, affordable housing value, Lake Auburn recreation access, and households trading Worcester and Albany premiums for Auburn inland living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const auburnMeContent: CityHubContent = {
       paragraphs: [
         'Androscoggin County is the primary jurisdiction for Auburn (ZIP 04210), Lewiston, and surrounding inland Maine communities. Our Androscoggin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown walk-up deliveries, suburban driveway accessorial protocols, and I-95 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and New Hampshire into the Auburn-Lewiston corridor. Pair a reputable interstate linehaul carrier with an Androscoggin County local crew for final-mile shuttle service when your walk-up, narrow driveway, or suburban cul-de-sac requires it. Households still weighing Maine corridors should cross-link to our Lewiston guide for Bates College affordable comparison, our Portland guide for coastal-cultural corridors, our Bangor guide for central Maine value, our Brunswick guide for college-town living, our Vermont statewide hub, our New Hampshire statewide hub, our Massachusetts statewide hub, our Rhode Island statewide hub, our New York statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04210.',
-        'Manufacturing employment growth, Lewiston twin-city hiring, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Auburn. Manufacturing professionals often target New Auburn and downtown corridors for employment proximity. Families frequently choose Lake Auburn and suburban colonials for recreation-and-school value. Outdoor recreation buyers gravitate toward trail-adjacent inventory. Wherever you land in Auburn, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Manufacturing employment growth, Lewiston twin-city hiring, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Auburn. Manufacturing professionals often target New Auburn and downtown corridors for employment proximity. Families frequently choose Lake Auburn and suburban colonials for recreation-and-school value. Outdoor recreation buyers gravitate toward trail-adjacent inventory. Wherever you land in Auburn, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const auburnMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const auburnMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, outdoor recreation gear, patio furniture, and home-office setups. Adjust expectations upward for downtown walk-up stairwell carries, suburban driveway long carries, and winter weather accessorials.',
     },
     {
-      question: 'When should I plan a move to Auburn?',
+      question: 'What is the best time of year to move to Auburn?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Androscoggin County on I-95 routes. Summer aligns with Massachusetts spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but plan for weather-related scheduling flexibility on inland Maine corridors.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Androscoggin County on I-95 routes. Summer aligns with Massachusetts spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but plan for weather-related scheduling flexibility on inland Maine corridors.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

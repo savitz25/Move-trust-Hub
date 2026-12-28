@@ -7,12 +7,12 @@ export const miamiFlContent: CityHubContent = {
     title:
       'Moving to Miami, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Miami? Compare FMCSA-licensed movers serving Miami-Dade County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Brickell, Miami Beach, and Coral Gables neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Miami? Compare movers’ FMCSA records for Miami-Dade County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Brickell, Miami Beach, and Coral Gables neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to miami fl',
       'miami movers',
       'cost to move to miami',
-      'moving companies miami',
+      'best moving companies miami',
       'relocating to miami dade county',
       'miami interstate moving cost 2026',
       'miami beach movers',
@@ -79,15 +79,15 @@ export const miamiFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Snowbird season (October–April) typically adds 10–25% to southbound interstate linehaul rates into Miami-Dade. Urban high-rise accessorials — COI processing, elevator fees, parking permits, and shuttle service — can add $500–$2,000 at destination. Ranges reflect Northeast, Midwest, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Snowbird season (October–April) typically adds 10–25% to southbound interstate linehaul rates into Miami-Dade. Urban high-rise accessorials — COI processing, elevator fees, parking permits, and shuttle service — can add $500–$2,000 at destination. Ranges reflect Northeast, Midwest, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April is snowbird peak for Miami and Miami Beach. Book 8–12 weeks ahead for winter closings. Summer offers more carrier flexibility but overlaps with hurricane season — confirm contingency clauses in your contract.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, California, and Illinois are consistently among the largest origin states for Miami relocations, driven by finance, tech, international business, and retirees seeking Florida\'s tax environment and urban coastal lifestyle.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, California, and Illinois consistently rank among the largest origin states for Miami relocations, driven by finance, tech, international business, and retirees seeking Florida\'s tax environment and urban coastal lifestyle.',
     },
     {
       title: 'Local vs. Interstate',
@@ -128,7 +128,7 @@ export const miamiFlContent: CityHubContent = {
       paragraphs: [
         'Miami-Dade delivery logistics are among the most complex in South Florida. Brickell and Downtown towers require certificates of insurance, freight elevator reservations booked weeks ahead, loading-zone parking permits from the City of Miami, and strict four-hour move windows enforced by building management. Miami Beach condos add causeway crossings on MacArthur or Julia Tuttle — interstate trailers often stage on the mainland in Miami or North Bay Village and shuttle goods across the causeway via smaller trucks because beach streets cannot accommodate 53-foot turnarounds. Coral Gables and Coconut Grove estates feature banyan-canopied streets with height restrictions that force shuttle delivery even for single-family homes.',
         'Wynwood and Edgewater loft conversions attract remote workers and creatives, but narrow industrial-era streets and concurrent construction staging limit trailer access. Kendall and Doral suburban subdivisions offer more straightforward driveway delivery, though newer gated communities along the Turnpike corridor still require HOA move-in certificates and weekday-only delivery windows. Pinecrest and South Miami single-family neighborhoods balance suburban trailer access with mature-tree canopy restrictions — confirm whether your carrier has delivered to your specific street before assuming standard suburban pricing.',
-        'Seasonal challenges amplify Miami\'s urban logistics. Snowbird season from October through April compresses southbound carrier schedules and adds 10–25% to linehaul rates. Hurricane season from June through November requires contingency clauses in bills of lading. Art Basel week and Ultra Music Festival traffic can paralyze Downtown and Miami Beach access — avoid scheduling Brickell or South Beach deliveries during major event weekends unless your carrier has checked parking permits and building dock reservations.',
+        'Seasonal challenges amplify Miami\'s urban logistics. Snowbird season from October through April compresses southbound carrier schedules and adds 10–25% to linehaul rates. Hurricane season from June through November requires contingency clauses in bills of lading. Art Basel week and Ultra Music Festival traffic can paralyze Downtown and Miami Beach access — avoid scheduling Brickell or South Beach deliveries during major event weekends unless your carrier has verified parking permits and building dock reservations.',
       ],
     },
     {
@@ -173,7 +173,7 @@ export const miamiFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const miamiFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include balcony furniture, garage storage, and specialty items. Adjust expectations upward for high-rise elevator fees, COI processing, parking permits, and shuttle trucks in dense urban neighborhoods.',
     },
     {
-      question: 'When should I plan a move to Miami?',
+      question: 'What is the best time of year to move to Miami?',
       answer:
         'May through September offers lower snowbird demand and more flexible delivery windows, though hurricane season runs June through November. October through April is peak season with tighter southbound schedules and 10–25% higher pricing. Book 8–12 weeks ahead for winter closings in Miami Beach and Brickell.',
     },

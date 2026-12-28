@@ -7,12 +7,12 @@ export const mooresvilleNcContent: CityHubContent = {
     title:
       'Moving to Mooresville, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Mooresville? Compare FMCSA-licensed movers serving Iredell County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Mooresville? Compare movers’ FMCSA records for Iredell County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to mooresville nc',
       'mooresville movers',
       'cost to move to mooresville',
-      'moving companies mooresville',
+      'best moving companies mooresville',
       'relocating to iredell county',
       'lake norman moving cost 2026',
       'mooresville lakefront movers',
@@ -25,7 +25,7 @@ export const mooresvilleNcContent: CityHubContent = {
       '2026 interstate moving costs to Mooresville NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Mooresville — the gateway to Lake Norman and one of Charlotte metro\'s fastest-growing lakefront corridors — combines waterfront lifestyle, family-friendly Iredell County schools, and a manageable Charlotte commute along I-77. New York, New Jersey, Florida, and Ohio are consistently among the largest origin states for families, remote workers, and retirees seeking lake access without Uptown Charlotte density. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Iredell County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Mooresville — the gateway to Lake Norman and one of Charlotte metro\'s fastest-growing lakefront corridors — combines waterfront lifestyle, family-friendly Iredell County schools, and a manageable Charlotte commute along I-77. New York, New Jersey, Florida, and Ohio consistently rank among the largest origin states for families, remote workers, and retirees seeking lake access without Uptown Charlotte density. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Iredell County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Ohio for Lake Norman waterfront living, moving a young family from New Jersey into a Brawley School Road corridor subdivision, or accepting a Charlotte-area corporate transfer while targeting lakefront Iredell County inventory, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Mooresville moves involve Lake Norman logistics that generic Charlotte guides overlook: I-77 rush-hour congestion between Mooresville and Uptown, peninsula and lakefront shuttle-truck requirements, narrow waterfront driveways, and summer lake-season inbound peaks (May–August) that compress delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const mooresvilleNcContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Lake-season inbound peaks (May–August) tighten carrier availability into Iredell County — book 8–10 weeks ahead during summer family-move windows. Lakefront peninsula shuttle trucks, narrow waterfront driveways, and gated lake-community accessorials can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from New York, New Jersey, Florida, and Ohio origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Lake-season inbound peaks (May–August) tighten carrier availability into Iredell County — book 8–10 weeks ahead during summer family-move windows. Lakefront peninsula shuttle trucks, narrow waterfront driveways, and gated lake-community accessorials can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from New York, New Jersey, Florida, and Ohio origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with lake-season family moves and Charlotte metro spillover before the school year. Spring and fall offer the most flexible carrier windows on I-77 corridor routes. Summer waterfront closings can still compress schedules — book early when your closing date is fixed.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Florida, and Ohio are consistently among the largest origin states for Mooresville relocations, driven by Lake Norman waterfront appeal, Charlotte commute access, family-oriented Iredell County schools, and households seeking lakefront lifestyle without Northeast cost premiums.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Florida, and Ohio consistently rank among the largest origin states for Mooresville relocations, driven by Lake Norman waterfront appeal, Charlotte commute access, family-oriented Iredell County schools, and households seeking lakefront lifestyle without Northeast cost premiums.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const mooresvilleNcContent: CityHubContent = {
     {
       heading: 'Why families are moving to Mooresville and Lake Norman in 2026',
       paragraphs: [
-        'Iredell County anchors Charlotte metro\'s premier lakefront lifestyle corridor — a market that absorbed sustained spillover from Uptown corporate growth while offering waterfront homes, peninsula communities, and family-oriented schools within a 30-minute I-77 commute. Downtown Mooresville serves as the commercial hub; Lake Norman\'s eastern and western shores draw families seeking dock access, boating culture, and suburban space at price points below premium Uptown inventory. For New York and Ohio transplants, the combination of lakefront living, Charlotte job-market access, and lower housing costs than Northeast metros makes Mooresville a prominent Lake Norman inbound destination in 2026 migration data.',
+        'Iredell County anchors Charlotte metro\'s premier lakefront lifestyle corridor — a market that absorbed sustained spillover from Uptown corporate growth while offering waterfront homes, peninsula communities, and family-oriented schools within a 30-minute I-77 commute. Downtown Mooresville serves as the commercial hub; Lake Norman\'s eastern and western shores draw families seeking dock access, boating culture, and suburban space at price points below premium Uptown inventory. For New York and Ohio transplants, the combination of lakefront living, Charlotte job-market access, and lower housing costs than Northeast metros makes Mooresville a top Lake Norman inbound destination in 2026 migration data.',
         'The inbound mix reflects that lifestyle proposition. Families from New Jersey and Ohio discover they can afford a lakefront or lake-view home in Mooresville for what a suburban Northeast property costs without water access. Florida households move north seeking four-season lake living with Charlotte employment proximity. Compared to Uptown Charlotte\'s banking corridor or Raleigh\'s Research Triangle tech hiring, Mooresville skews toward family lakefront lifestyle, Charlotte commute convenience, and waterfront accessorial logistics that differ from urban high-rise deliveries.',
         'If you are comparing Mooresville against Uptown Charlotte or Davidson spillover, factor in lakefront shuttle-truck requirements on peninsula properties, I-77 rush-hour commute context, and whether your carrier maintains direct Piedmont linehaul from your origin state. Mooresville delivery logistics vary dramatically between a downtown Main Street property, a lake-view subdivision home, and a peninsula waterfront estate — document your exact address type when requesting quotes.',
       ],
@@ -125,7 +125,7 @@ export const mooresvilleNcContent: CityHubContent = {
       paragraphs: [
         'Downtown Mooresville and the Main Street corridor form the town\'s commercial core — walkable dining, local retail, and straightforward trailer access for standard suburban deliveries. Families relocating here often prioritize proximity to Mooresville schools and I-77 commute convenience without paying premium peninsula pricing.',
         'Lake Norman peninsula communities and waterfront estates along the eastern and western shores concentrate dock access, boating culture, and the accessorial logistics that define Mooresville moves. Peninsula roads, steep driveways, and tree-canopied lake lanes frequently require shuttle trucks — carriers experienced with Lake Norman waterfront deliveries save delivery-day disputes.',
-        'Brawley School Road corridor subdivisions and new-build communities attract growing families from Ohio and New Jersey seeking lake-view inventory at accessible price points. Whichever Mooresville neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our North Carolina statewide hub to compare Mooresville with Charlotte, Raleigh–Durham, and Wilmington before finalizing your destination.',
+        'Brawley School Road corridor subdivisions and new-build communities attract growing families from Ohio and New Jersey seeking lake-view inventory at accessible price points. Whichever Mooresville neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our North Carolina statewide hub to compare Mooresville with Charlotte, Raleigh–Durham, and Wilmington before finalizing your destination.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const mooresvilleNcContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const mooresvilleNcContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, dock furniture, patio sets, and boating accessories. Adjust expectations upward for peninsula shuttle trucks, narrow waterfront driveways, and gated lake-community accessorials.',
     },
     {
-      question: 'When should I plan a move to Mooresville?',
+      question: 'What is the best time of year to move to Mooresville?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Iredell County. Summer aligns with lake-season family moves (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak waterfront closing periods. Winter generally offers more flexible scheduling except around year-end relocations.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Iredell County. Summer aligns with lake-season family moves (May–August) and can tighten delivery windows — book 8–10 weeks ahead during peak waterfront closing periods. Winter generally offers more flexible scheduling except around year-end relocations.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

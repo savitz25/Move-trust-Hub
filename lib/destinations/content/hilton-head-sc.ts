@@ -7,12 +7,12 @@ export const hiltonHeadScContent: CityHubContent = {
     title:
       'Moving to Hilton Head, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hilton Head Island? Compare FMCSA-licensed movers serving Beaufort County, estimate premium Lowcountry interstate costs with our free calculator, and research carriers in our independent directory. Sea Pines, Palmetto Dunes, and bridge-access neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hilton Head Island? Compare movers’ FMCSA records for Beaufort County, estimate premium Lowcountry interstate costs with our free calculator, and research carriers in our independent directory. Sea Pines, Palmetto Dunes, and bridge-access neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hilton head sc',
       'hilton head island movers',
       'cost to move to hilton head',
-      'moving companies hilton head sc',
+      'best moving companies hilton head sc',
       'relocating to lowcountry south carolina',
       'hilton head golf community movers',
       'hilton head interstate moving cost 2026',
@@ -80,15 +80,15 @@ export const hiltonHeadScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) and snowbird returns (October–November) typically add 15–25% to interstate linehaul rates into Beaufort County. Gated-community shuttle service, bridge-access staging on the mainland, and hurricane-season scheduling can add $500–$2,500 at destination. Ranges reflect premium Lowcountry quote patterns from Northeast, Mid-Atlantic, and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) and snowbird returns (October–November) typically add 15–25% to interstate linehaul rates into Beaufort County. Gated-community shuttle service, bridge-access staging on the mainland, and hurricane-season scheduling can add $500–$2,500 at destination. Ranges reflect premium Lowcountry quote patterns from Northeast, Mid-Atlantic, and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April draws the highest inbound volume to Hilton Head as Northeast retirees and second-home owners close on island properties. Book 8–12 weeks ahead for winter closings in Sea Pines, Palmetto Dunes, and Long Cove. Summer offers more carrier flexibility but overlaps with hurricane season — confirm contingency clauses in your bill of lading.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, and Ohio are consistently among the largest origin states for Hilton Head relocations, driven by affluent retirees, seasonal second-home buyers, corporate transferees, and Midwest families seeking Lowcountry golf-and-beach living with favorable South Carolina tax treatment.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, and Ohio consistently rank among the largest origin states for Hilton Head relocations, driven by affluent retirees, seasonal second-home buyers, corporate transferees, and Midwest families seeking Lowcountry golf-and-beach living with favorable South Carolina tax treatment.',
     },
     {
       title: 'Local vs. Interstate',
@@ -186,7 +186,7 @@ export const hiltonHeadScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -237,7 +237,7 @@ export const hiltonHeadScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include outdoor furniture, garage contents, golf equipment, and wine or art collections. Adjust expectations upward for gated-community shuttle trucks, bridge-access mainland staging, long carries from box trucks, and padded hallway protection in luxury villas.',
     },
     {
-      question: 'When should I plan a move to Hilton Head?',
+      question: 'What is the best time of year to move to Hilton Head?',
       answer:
         'January through April and September through early November offer moderate seasonal demand and more flexible delivery windows outside peak snowbird closings. May through August is summer peak with 15–25% higher pricing and tighter crew availability. Hurricane season runs June 1 through November 30 — confirm weather-delay and rescheduling clauses in your bill of lading if you book during Atlantic storm months.',
     },

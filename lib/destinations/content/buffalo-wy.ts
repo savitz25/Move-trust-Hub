@@ -7,12 +7,12 @@ export const buffaloWyContent: CityHubContent = {
     title:
       'Moving to Buffalo, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Buffalo in Johnson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Base of the Bighorns Old West heritage, Main Street Buffalo, Crazy Woman Canyon, TA Ranch corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Buffalo in Johnson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Base of the Bighorns Old West heritage, Main Street Buffalo, Crazy Woman Canyon, TA Ranch corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to buffalo wy',
       'buffalo wyoming movers',
       'cost to move to buffalo wyoming',
-      'moving companies buffalo wy',
+      'best moving companies buffalo wy',
       'relocating to johnson county wy',
       'buffalo wy interstate moving cost 2026',
       'bighorn mountains relocation',
@@ -81,15 +81,15 @@ export const buffaloWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as school-year closing clusters, Bighorn recreation-season relocations, and Montana-Colorado spillover family moves compress I-25 and I-90 connector schedules. Buffalo commands Bighorn value-tier pricing — linehaul and destination accessorials undercut Sheridan refined-foothills and Jackson Hole premium corridors from the same origin. Crazy Woman Canyon shuttle staging, Main Street Buffalo narrow-block long carries, and TA Ranch corridor ranch driveway restrictions can add $350–$2,800 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 82834 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as school-year closing clusters, Bighorn recreation-season relocations, and Montana-Colorado spillover family moves compress I-25 and I-90 connector schedules. Buffalo commands Bighorn value-tier pricing — linehaul and destination accessorials undercut Sheridan refined-foothills and Jackson Hole premium corridors from the same origin. Crazy Woman Canyon shuttle staging, Main Street Buffalo narrow-block long carries, and TA Ranch corridor ranch driveway restrictions can add $350–$2,800 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 82834 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Johnson County school-district closing clusters, Bighorn recreation-season relocations, and Montana-Colorado spillover family moves. August school-year peaks compress carrier availability on Main Street Buffalo and I-25 connector corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for TA Ranch corridor closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Montana, Colorado, Utah, Idaho, Texas, California, New York, and Florida are consistently among the largest origin states for Buffalo relocations, driven by Bighorn Mountain recreation access, Old West heritage culture, no state income tax advantages, and households trading resort-town and coastal premiums for Johnson County value-play inventory.',
+      title: 'Top Inbound States',
+      body: 'Montana, Colorado, Utah, Idaho, Texas, California, New York, and Florida consistently rank among the largest origin states for Buffalo relocations, driven by Bighorn Mountain recreation access, Old West heritage culture, no state income tax advantages, and households trading resort-town and coastal premiums for Johnson County value-play inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const buffaloWyContent: CityHubContent = {
       paragraphs: [
         'Johnson County is the primary jurisdiction for Buffalo (ZIP 82834) and surrounding base-of-the-Bighorns communities. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Crazy Woman Canyon shuttle deliveries, Main Street Buffalo narrow-street protocols, and TA Ranch corridor ranch accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West and Great Plains lanes from Montana, Colorado, Utah, and Texas into the Buffalo Johnson corridor. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Crazy Woman Canyon home, Main Street walk-up, or TA Ranch corridor ranch requires it. Households still weighing Wyoming destinations should cross-link to our Sheridan guide for refined Bighorn foothills comparison, our Cody guide for Yellowstone gateway culture, our Lander guide for Wind River climber sanctuary inventory, our Gillette guide for Powder River Basin industrial workhorse stability, our Jackson guide for Jackson Hole alpine premium, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82834.',
-        'Bighorn Mountain recreation culture, Johnson County school-boundary demand, and Montana-Colorado affordable-housing spillover shape neighborhood preferences across Buffalo. Ranch families often target TA Ranch corridor and Crazy Woman Canyon adjacency for acreage inventory and deliberate Bighorn access alignment. Families prioritizing Main Street Buffalo walkability gravitate toward downtown corridors while preserving Johnson County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Main Street corridor homes for small-town inventory at lower carrying costs than coastal metros — though still at Johnson premiums versus rural Wyoming alternatives. Wherever you land in Buffalo, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Bighorn Mountain recreation culture, Johnson County school-boundary demand, and Montana-Colorado affordable-housing spillover shape neighborhood preferences across Buffalo. Ranch families often target TA Ranch corridor and Crazy Woman Canyon adjacency for acreage inventory and deliberate Bighorn access alignment. Families prioritizing Main Street Buffalo walkability gravitate toward downtown corridors while preserving Johnson County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose Main Street corridor homes for small-town inventory at lower carrying costs than coastal metros — though still at Johnson premiums versus rural Wyoming alternatives. Wherever you land in Buffalo, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const buffaloWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const buffaloWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include ranch equipment, horse tack, garage contents, and patio furniture. Adjust expectations upward for Crazy Woman Canyon shuttle truck staging, Main Street Buffalo narrow-block long carries, and TA Ranch corridor ranch driveway restrictions.',
     },
     {
-      question: 'When should I plan a move to Buffalo?',
+      question: 'What is the best time of year to move to Buffalo?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into Johnson County on I-25 connector routes. Summer aligns with school-year closing clusters and Bighorn recreation-season relocations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Montana and Colorado origins.',
+        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into Johnson County on I-25 connector routes. Summer aligns with school-year closing clusters and Bighorn recreation-season relocations (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Montana and Colorado origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

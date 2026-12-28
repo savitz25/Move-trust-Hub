@@ -7,12 +7,12 @@ export const buckeyeAzContent: CityHubContent = {
     title:
       'Moving to Buckeye, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Buckeye or the West Valley hyper-growth corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Buckeye or the West Valley hyper-growth corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to buckeye az',
       'buckeye arizona movers',
       'cost to move to buckeye az',
-      'moving companies buckeye arizona',
+      'best moving companies buckeye arizona',
       'west valley arizona moving',
       'california to buckeye moving',
       'buckeye master planned community movers',
@@ -25,10 +25,10 @@ export const buckeyeAzContent: CityHubContent = {
       '2026 interstate moving costs to Buckeye AZ by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Buckeye is among Arizona\'s fastest-growing inbound destinations in 2026 — drawing California, Illinois, Washington, and Texas households to master-planned communities, massive new housing inventory, and West Valley affordability minutes from Phoenix employment. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County\'s western corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Buckeye ranks among Arizona\'s fastest-growing inbound destinations in 2026 — drawing California, Illinois, Washington, and Texas households to master-planned communities, massive new housing inventory, and West Valley affordability minutes from Phoenix employment. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County\'s western corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Buckeye and the greater West Valley remain one of the highest-intent Sunbelt relocation markets for 2026. Whether you are exiting Southern California for a Verrado or Tartesso new build, transferring from Chicago into a Sun City Festival retirement community, or relocating from Seattle for remote-work flexibility with lower housing costs, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Buckeye, Verrado, Sundance, Tartesso, and surrounding Maricopa County West Valley communities, with corridor context for Goodyear, Surprise, and Avondale commuters. Interstate shipments into Buckeye\'s hyper-growth subdivisions often involve unfinished street grids, 53-foot trailer restrictions, summer heat loading windows, and HOA move-day scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const buckeyeAzContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the West Valley. Summer heat often limits loading and unloading to early-morning windows June–August. Off-peak scheduling (October–April) can improve carrier availability. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the West Valley. Summer heat often limits loading and unloading to early-morning windows June–August. Off-peak scheduling (October–April) can improve carrier availability. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Buckeye and the West Valley. Book 8–12 weeks ahead for summer closings on new-build homes. Arizona\'s sustained net migration and master-planned community pipeline keep shoulder-season demand elevated compared to many mid-size metros.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Illinois, Washington, and Texas are consistently among the largest origin states for Buckeye relocations, driven by housing cost relief, remote-work flexibility, retiree inflow into age-restricted communities, and West Valley job growth in logistics and healthcare.',
+      title: 'Top Inbound States',
+      body: 'California, Illinois, Washington, and Texas consistently rank among the largest origin states for Buckeye relocations, driven by housing cost relief, remote-work flexibility, retiree inflow into age-restricted communities, and West Valley job growth in logistics and healthcare.',
     },
     {
       title: 'Local vs. Interstate',
@@ -147,7 +147,7 @@ export const buckeyeAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -174,7 +174,7 @@ export const buckeyeAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,400 comparing four FMCSA-licensed carriers on the same inventory. The Verrado shuttle fee was quoted upfront instead of surprising us on delivery day in July heat.',
+        'We saved $2,400 comparing four carriers’ FMCSA records on the same inventory. The Verrado shuttle fee was quoted upfront instead of surprising us on delivery day in July heat.',
       name: 'Jennifer & Mark S.',
       detail: 'Relocated from San Diego to Buckeye · June 2026',
     },
@@ -198,7 +198,7 @@ export const buckeyeAzContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include patio furniture, garage shop equipment, and pool-area contents common in Buckeye master-planned homes. Adjust expectations upward for shuttle trucks in new subdivisions, long carries on rural parcels, or HOA-mandated early-morning delivery windows during summer.',
     },
     {
-      question: 'When should I plan a move to Buckeye?',
+      question: 'What is the best time of year to move to Buckeye?',
       answer:
         'October through April offers lower seasonal demand, milder temperatures, and more flexible delivery windows — ideal for unloading without extreme heat. May through September is peak season with 15–25% higher pricing, tighter crew availability, and frequent early-morning-only loading restrictions. If you must move in summer, book 8–12 weeks ahead and confirm heat-contingency language in your bill of lading.',
     },

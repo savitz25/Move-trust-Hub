@@ -7,12 +7,12 @@ export const columbusNeContent: CityHubContent = {
     title:
       'Moving to Columbus, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbus in Platte County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Industrial workhorse, agribusiness corridor, Behlen Manufacturing, Pawnee Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbus in Platte County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Industrial workhorse, agribusiness corridor, Behlen Manufacturing, Pawnee Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbus ne',
       'columbus nebraska movers',
       'cost to move to columbus nebraska',
-      'moving companies columbus ne',
+      'best moving companies columbus ne',
       'relocating to platte county ne',
       'columbus ne interstate moving cost 2026',
       'behlen manufacturing columbus relocation',
@@ -81,15 +81,15 @@ export const columbusNeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Platte County as I-80 corridor closing clusters, agribusiness hiring windows, and summer family relocations compress Columbus delivery schedules. Iowa and Kansas origins benefit from moderate Great Plains distances — many Columbus inbound moves are regional rather than fully cross-country. Behlen corridor industrial accessorials, Pawnee Park cul-de-sac shuttle staging, and downtown Columbus narrow-street long carries can add $300–$2,400 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 68601 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Platte County as I-80 corridor closing clusters, agribusiness hiring windows, and summer family relocations compress Columbus delivery schedules. Iowa and Kansas origins benefit from moderate Great Plains distances — many Columbus inbound moves are regional rather than fully cross-country. Behlen corridor industrial accessorials, Pawnee Park cul-de-sac shuttle staging, and downtown Columbus narrow-street long carries can add $300–$2,400 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 68601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Platte County school-district closing clusters, agribusiness hiring windows, and I-80 corridor family relocations. Summer builder closings and harvest-season equipment moves compress carrier availability on US-30 and I-80 routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Pawnee Park closings and June–August peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Columbus relocations, driven by agribusiness employment, Behlen Manufacturing corridor hiring, industrial workhorse affordability, and households trading Omaha metro premiums or coastal carrying costs for Platte County stability.',
+      title: 'Top Inbound States',
+      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Columbus relocations, driven by agribusiness employment, Behlen Manufacturing corridor hiring, industrial workhorse affordability, and households trading Omaha metro premiums or coastal carrying costs for Platte County stability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const columbusNeContent: CityHubContent = {
       paragraphs: [
         'Platte County is the primary jurisdiction for Columbus (ZIP 68601), the Behlen Manufacturing corridor, Pawnee Park, downtown Columbus, and surrounding I-80 hub communities. Our Platte County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Behlen corridor industrial deliveries, Pawnee Park shuttle staging, and downtown Columbus narrow-street protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, South Dakota, Colorado, and Texas into the Columbus Platte corridor. Pair a reputable interstate linehaul carrier with a Platte County local crew for final-mile shuttle service when your Pawnee Park cul-de-sac, Behlen corridor home, or downtown Columbus bungalow requires it. Households still weighing Nebraska destinations should cross-link to our Kearney guide for UNK hub-king comparison, our Hastings guide for college-town Kool-Aid heritage inventory, our Fremont guide for Fremont Lakes recreation escape, our Omaha guide for economic powerhouse metro scale, our Lincoln guide for brainy capital living, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68601.',
-        'Behlen Manufacturing employment, agribusiness hiring, and Iowa commuter demand shape neighborhood preferences across Columbus. Manufacturing professionals often target the Behlen corridor and east-side subdivisions for employer proximity and newer-build inventory. Iowa and Kansas spillover buyers frequently choose Pawnee Park colonials for recreation access and established school catchments. Families prioritizing downtown walkability gravitate toward historic Columbus bungalows near main-street retail. California, Texas, Colorado, New York, and Florida remote workers increasingly choose Platte County ranch and acreage inventory when employer flexibility allows Great Plains lifestyle without sacrificing I-80 corridor connectivity. Wherever you land in Columbus, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Behlen Manufacturing employment, agribusiness hiring, and Iowa commuter demand shape neighborhood preferences across Columbus. Manufacturing professionals often target the Behlen corridor and east-side subdivisions for employer proximity and newer-build inventory. Iowa and Kansas spillover buyers frequently choose Pawnee Park colonials for recreation access and established school catchments. Families prioritizing downtown walkability gravitate toward historic Columbus bungalows near main-street retail. California, Texas, Colorado, New York, and Florida remote workers increasingly choose Platte County ranch and acreage inventory when employer flexibility allows Great Plains lifestyle without sacrificing I-80 corridor connectivity. Wherever you land in Columbus, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const columbusNeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const columbusNeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage workshop equipment, agribusiness tools, and patio furniture. Adjust expectations upward for Behlen corridor equipment-heavy inventory, Pawnee Park shuttle truck staging, and downtown Columbus narrow-block long carries.',
     },
     {
-      question: 'When should I plan a move to Columbus?',
+      question: 'What is the best time of year to move to Columbus?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Platte County on I-80 and US-30 routes. Summer aligns with school-district closing clusters and agribusiness hiring windows (May–September) — book 6–10 weeks ahead during peak windows. Winter Platte River valley weather can delay linehaul from Iowa and Kansas origins — confirm contingency language for November through March deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Platte County on I-80 and US-30 routes. Summer aligns with school-district closing clusters and agribusiness hiring windows (May–September) — book 6–10 weeks ahead during peak windows. Winter Platte River valley weather can delay linehaul from Iowa and Kansas origins — confirm contingency language for November through March deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const tempeAzContent: CityHubContent = {
     title:
       'Moving to Tempe, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Tempe or the ASU corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Tempe or the ASU corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tempe az',
       'tempe movers',
       'cost to move to tempe',
-      'moving companies tempe arizona',
+      'best moving companies tempe arizona',
       'relocating to asu tempe',
       'california to tempe moving',
       'tempe interstate moving cost 2026',
@@ -26,7 +26,7 @@ export const tempeAzContent: CityHubContent = {
   heroSubheadline:
     'Tempe — home to Arizona State University and one of the Valley\'s most walkable urban cores — draws California, Illinois, Washington, and Texas households seeking Mill Avenue culture, tech-startup energy, light-rail connectivity, and an active desert lifestyle minutes from Phoenix and Scottsdale. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Tempe is among the highest-intent inbound destinations in the Phoenix metro for 2026, fueled by ASU enrollment growth, tech-startup spillover from the university\'s innovation corridor, and young professionals priced out of coastal metros. Whether you are relocating from San Jose, Minneapolis, Portland, or Austin to a Mill Avenue loft, ASU-adjacent apartment, or South Tempe single-family home, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Tempe ranks among the highest-intent inbound destinations in the Phoenix metro for 2026, fueled by ASU enrollment growth, tech-startup spillover from the university\'s innovation corridor, and young professionals priced out of coastal metros. Whether you are relocating from San Jose, Minneapolis, Portland, or Austin to a Mill Avenue loft, ASU-adjacent apartment, or South Tempe single-family home, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Tempe moves involve urban-college-town logistics that generic Arizona guides overlook: August move-in congestion around ASU, downtown parking and loading-zone permits, summer heat limiting crew hours, and HOA scheduling in master-planned South Tempe subdivisions — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving downtown Tempe, Mill Avenue, the ASU campus corridor, South Tempe family neighborhoods, and the broader Maricopa County footprint. Interstate shipments into Tempe frequently involve apartment elevator reservations, narrow urban loading zones, and early-morning summer scheduling — factors that affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
@@ -79,15 +79,15 @@ export const tempeAzContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Tempe\'s mix of urban apartments and suburban single-family homes creates a wide cost band within Maricopa County. Peak season (May–September) adds 15–25% to linehaul rates, and August ASU move-in congestion tightens delivery windows. Summer heat limits loading to early-morning slots. Downtown parking permits, apartment elevator fees, and HOA move-day scheduling in South Tempe can add $200–$1,200 at destination. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Tempe\'s mix of urban apartments and suburban single-family homes creates a wide cost band within Maricopa County. Peak season (May–September) adds 15–25% to linehaul rates, and August ASU move-in congestion tightens delivery windows. Summer heat limits loading to early-morning slots. Downtown parking permits, apartment elevator fees, and HOA move-day scheduling in South Tempe can add $200–$1,200 at destination. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Tempe, with August ASU semester turnover creating especially tight late-summer delivery windows. Book 8–12 weeks ahead for summer and fall-semester moves. June–August heat restricts loading crews to early-morning slots. October–April offers more flexible scheduling and comfortable temperatures.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Illinois, Washington, and Texas are consistently among the largest origin states for Tempe relocations, driven by ASU enrollment and faculty hiring, tech-startup employment in the university innovation corridor, young professionals seeking walkable urban living, and remote workers drawn to light-rail access and lower costs than coastal metros.',
+      title: 'Top Inbound States',
+      body: 'California, Illinois, Washington, and Texas consistently rank among the largest origin states for Tempe relocations, driven by ASU enrollment and faculty hiring, tech-startup employment in the university innovation corridor, young professionals seeking walkable urban living, and remote workers drawn to light-rail access and lower costs than coastal metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -148,7 +148,7 @@ export const tempeAzContent: CityHubContent = {
     {
       title: 'Moving to Gilbert, AZ',
       description:
-        'Broadly recognized East Valley suburb with heritage district charm and excellent schools.',
+        'Top-ranked East Valley suburb with heritage district charm and excellent schools.',
       href: '/moving-to/arizona/gilbert-az',
     },
     {
@@ -158,7 +158,7 @@ export const tempeAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -186,7 +186,7 @@ export const tempeAzContent: CityHubContent = {
     },
     {
       quote:
-        'We compared three FMCSA-licensed carriers on identical inventory for our California-to-Tempe move. The one with the carrier whose FMCSA record we checked included apartment elevator reservation coordination — saved us a $350 rescheduling fee.',
+        'We compared three carriers’ FMCSA records on identical inventory for our California-to-Tempe move. The one with the carrier whose FMCSA record we checked included apartment elevator reservation coordination — saved us a $350 rescheduling fee.',
       name: 'Priya N.',
       detail: 'Moved from San Jose to South Tempe · June 2026',
     },
@@ -204,7 +204,7 @@ export const tempeAzContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include bikes, patio furniture, and garage contents common in Tempe homes and apartments. Adjust expectations upward for downtown parking permits, apartment elevator fees, HOA move-day scheduling, August ASU congestion premiums, and summer heat scheduling.',
     },
     {
-      question: 'When should I plan a move to Tempe?',
+      question: 'What is the best time of year to move to Tempe?',
       answer:
         'October through April offers lower seasonal demand, comfortable loading temperatures, and more flexible delivery windows outside ASU semester turnover. May through September is peak season with 15–25% higher pricing. August is the tightest window due to ASU move-in congestion — book 8–12 weeks ahead. June–August heat restricts loading to early-morning slots. Confirm heat-scheduling and semester-week contingency language in your estimate.',
     },

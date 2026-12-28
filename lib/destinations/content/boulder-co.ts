@@ -7,12 +7,12 @@ export const boulderCoContent: CityHubContent = {
     title:
       'Moving to Boulder, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boulder? Compare FMCSA-licensed movers serving Boulder County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Flatirons, Pearl Street, tech startups, premium Front Range market. Independent directory.',
+      'Planning a move to Boulder? Compare movers’ FMCSA records for Boulder County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Flatirons, Pearl Street, tech startups, premium Front Range market. Independent directory.',
     keywords: [
       'moving to boulder co',
       'boulder movers',
       'cost to move to boulder colorado',
-      'moving companies boulder',
+      'best moving companies boulder',
       'relocating to boulder county',
       'boulder interstate moving cost 2026',
       'pearl street boulder movers',
@@ -25,7 +25,7 @@ export const boulderCoContent: CityHubContent = {
       '2026 interstate moving costs to Boulder CO by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Boulder sits in the shadow of the Flatirons — a Boulder County city where NIST, Ball Aerospace, a dense tech-startup ecosystem, University of Colorado pipelines, Pearl Street\'s pedestrian mall, and a progressive outdoor culture create Colorado\'s most premium Front Range inbound market in 2026. California engineers, New York finance professionals, Texas tech workers, and Florida remote workers arrive willing to pay prominent dollar for trailhead access from their front door, organic grocery culture, and a city that banned new drive-through restaurants to protect its character. Moving here costs more than anywhere else in the Colorado cluster — and delivery logistics reflect that premium. Our independent directory lets you compare FMCSA-licensed interstate movers serving Boulder (ZIP 80302) and surrounding Boulder County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Boulder sits in the shadow of the Flatirons — a Boulder County city where NIST, Ball Aerospace, a dense tech-startup ecosystem, University of Colorado pipelines, Pearl Street\'s pedestrian mall, and a progressive outdoor culture create Colorado\'s most premium Front Range inbound market in 2026. California engineers, New York finance professionals, Texas tech workers, and Florida remote workers arrive willing to pay top dollar for trailhead access from their front door, organic grocery culture, and a city that banned new drive-through restaurants to protect its character. Moving here costs more than anywhere else in the Colorado cluster — and delivery logistics reflect that premium. Our independent directory lets you compare FMCSA-licensed interstate movers serving Boulder (ZIP 80302) and surrounding Boulder County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are joining a Boulder startup after leaving a San Francisco Series B, accepting a Ball Aerospace role while targeting University Hill walkability, relocating from Manhattan into a Mapleton Hill historic home with Flatirons views, or moving a Texas family into a Gunbarrel subdivision where NCAR trails start at the cul-de-sac, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Boulder moves involve Boulder County logistics that generic Colorado guides underestimate: foothill driveway grades on west Boulder deliveries, Pearl Street and downtown parking embargoes, historic-district shuttle trucks on narrow Mapleton Hill blocks, open-space access restrictions, and premium-market carrier demand that tightens summer schedules — all legitimate cost drivers that should appear in writing before you book.',
@@ -87,8 +87,8 @@ export const boulderCoContent: CityHubContent = {
       body: 'May through September aligns with tech-sector hiring, CU faculty appointments, and family moves before Boulder Valley School District enrollment. Premium-market demand compresses carrier availability — book 8–12 weeks ahead for summer closings. Fall and spring offer marginally better scheduling on US-36 and I-25 approach routes.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, New York, Texas, and Florida are consistently among the largest origin states for Boulder relocations, driven by tech and aerospace employment, startup ecosystem growth, outdoor lifestyle appeal, and households trading coastal metros for Flatirons access at still-lower — but premium — Front Range housing costs.',
+      title: 'Top Inbound States',
+      body: 'California, New York, Texas, and Florida consistently rank among the largest origin states for Boulder relocations, driven by tech and aerospace employment, startup ecosystem growth, outdoor lifestyle appeal, and households trading coastal metros for Flatirons access at still-lower — but premium — Front Range housing costs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -167,7 +167,7 @@ export const boulderCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const boulderCoContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage ski gear, patio furniture, and home-office setups. Adjust expectations significantly upward for Boulder — foothill long carries, Mapleton Hill shuttle trucks, and downtown elevator fees routinely add $500–$2,500 beyond base linehaul.',
     },
     {
-      question: 'When should I plan a move to Boulder?',
+      question: 'What is the best time of year to move to Boulder?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer greater carrier availability on US-36 and I-25 approach routes. Summer aligns with tech hiring and CU appointments (May–September) — Boulder\'s premium demand compresses schedules, so book 8–12 weeks ahead. Winter foothill driveway access can complicate deliveries; confirm contingency language for November through March.',
+        'Spring (April–May) and fall (September–October) typically offer the best carrier availability on US-36 and I-25 approach routes. Summer aligns with tech hiring and CU appointments (May–September) — Boulder\'s premium demand compresses schedules, so book 8–12 weeks ahead. Winter foothill driveway access can complicate deliveries; confirm contingency language for November through March.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const wahpetonNdContent: CityHubContent = {
     title:
       'Moving to Wahpeton, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wahpeton in Richland County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable tech-ed capital, NDSCS, Red River Valley, Breckenridge MN twin city. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wahpeton in Richland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable tech-ed capital, NDSCS, Red River Valley, Breckenridge MN twin city. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wahpeton nd',
       'wahpeton north dakota movers',
       'cost to move to wahpeton north dakota',
-      'moving companies wahpeton nd',
+      'best moving companies wahpeton nd',
       'relocating to richland county nd',
       'wahpeton nd interstate moving cost 2026',
       'ndscs wahpeton relocation',
@@ -81,15 +81,15 @@ export const wahpetonNdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Richland County as NDSCS semester peaks, Red River Valley school-year closing clusters, and Minnesota spillover family relocations compress I-29 and US-75 schedules. Wahpeton commands North Dakota value-tier pricing — linehaul and destination accessorials often run lower than Fargo and Grand Forks from the same origin because southeastern valley positioning keeps regional haul distances moderate. Red River bluff long carries, Chahinkapa Park narrow-street shuttle staging, and rural Richland County gravel-driveway accessorials can add $300–$2,200 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 58075 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Richland County as NDSCS semester peaks, Red River Valley school-year closing clusters, and Minnesota spillover family relocations compress I-29 and US-75 schedules. Wahpeton commands North Dakota value-tier pricing — linehaul and destination accessorials often run lower than Fargo and Grand Forks from the same origin because southeastern valley positioning keeps regional haul distances moderate. Red River bluff long carries, Chahinkapa Park narrow-street shuttle staging, and rural Richland County gravel-driveway accessorials can add $300–$2,200 at destination. Ranges reflect Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 58075 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Richland County school-district closing clusters, NDSCS fall-semester move-in windows, and Minnesota Breckenridge spillover family relocations. August NDSCS peaks compress carrier availability on 7th Street and Red River corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for campus-adjacent closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida are consistently among the largest origin states for Wahpeton relocations, driven by NDSCS tech-ed employment, Red River Valley affordability, Breckenridge twin-city commerce, and households trading Fargo, Grand Forks, and coastal premiums for Richland County\'s deliberate value-tier inventory.',
+      title: 'Top Inbound States',
+      body: 'Minnesota, South Dakota, Montana, California, Texas, New York, and Florida consistently rank among the largest origin states for Wahpeton relocations, driven by NDSCS tech-ed employment, Red River Valley affordability, Breckenridge twin-city commerce, and households trading Fargo, Grand Forks, and coastal premiums for Richland County\'s deliberate value-tier inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const wahpetonNdContent: CityHubContent = {
       paragraphs: [
         'Richland County is the primary jurisdiction for Wahpeton (ZIP 58075) and surrounding southeastern Red River Valley communities along the I-29 and US-75 corridors. Our Richland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Chahinkapa Park shuttle deliveries, NDSCS campus-adjacent protocols, downtown narrow-street accessorial requirements, and rural valley long carries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Northern Plains lanes from Minnesota, South Dakota, Montana, California, Texas, New York, and Florida into the Wahpeton Red River Valley corridor. Pair a reputable interstate linehaul carrier with a Richland County local crew for final-mile shuttle service when your Chahinkapa Park narrow street, Red River bluff home, or rural gravel-driveway property requires it. Households still weighing North Dakota destinations should cross-link to our Fargo guide for Silicon Prairie economic powerhouse comparison, our West Fargo guide for family-suburb builder inventory, our Grand Forks guide for UND academic-and-aerospace culture, our Horace guide for Cass County luxury-lot growth, our Bismarck guide for Missouri River capital stability, our Mandan guide for historic western alternative corridors, our Williston guide for Bakken energy employment, our Dickinson guide for Badlands gateway lifestyle, our Minot guide for Magic City and Minot AFB comparison, and our North Dakota statewide hub at /moving-to/north-dakota for side-by-side comparison before you commit to ZIP 58075.',
-        'NDSCS employment density, Red River Valley agricultural manufacturing, and Minnesota affordable-housing spillover shape neighborhood preferences across Wahpeton. Education professionals often target campus-adjacent corridors and Chahinkapa Park for walkable NDSCS access and established school catchments. Families prioritizing Breckenridge twin-city commerce gravitate toward downtown and riverfront corridors while preserving Richland County boundaries. California, Texas, Montana, New York, and Florida remote workers frequently choose valley ranches for newer-build inventory at lower carrying costs than coastal metros — though still at deliberate value-tier pricing versus Fargo alternatives. Wherever you land in Wahpeton, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'NDSCS employment density, Red River Valley agricultural manufacturing, and Minnesota affordable-housing spillover shape neighborhood preferences across Wahpeton. Education professionals often target campus-adjacent corridors and Chahinkapa Park for walkable NDSCS access and established school catchments. Families prioritizing Breckenridge twin-city commerce gravitate toward downtown and riverfront corridors while preserving Richland County boundaries. California, Texas, Montana, New York, and Florida remote workers frequently choose valley ranches for newer-build inventory at lower carrying costs than coastal metros — though still at deliberate value-tier pricing versus Fargo alternatives. Wherever you land in Wahpeton, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const wahpetonNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -218,9 +218,9 @@ export const wahpetonNdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Red River bluff long carries, Chahinkapa Park shuttle truck staging, rural gravel-driveway accessorials, and NDSCS semester-aligned closing windows.',
     },
     {
-      question: 'When should I plan a move to Wahpeton?',
+      question: 'What is the best time of year to move to Wahpeton?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Richland County on I-29 routes. Summer aligns with school-year closing clusters and NDSCS fall-semester move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Avoid scheduling critical delivery dates during Red River flood season (March–May) without contingency language in your contract.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Richland County on I-29 routes. Summer aligns with school-year closing clusters and NDSCS fall-semester move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Avoid scheduling critical delivery dates during Red River flood season (March–May) without contingency language in your contract.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

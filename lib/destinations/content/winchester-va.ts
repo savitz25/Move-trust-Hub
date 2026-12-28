@@ -7,12 +7,12 @@ export const winchesterVaContent: CityHubContent = {
     title:
       'Moving to Winchester, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Winchester in the Shenandoah Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing %, NoVA spillover, I-81 corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Winchester in the Shenandoah Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing %, NoVA spillover, I-81 corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to winchester va',
       'winchester va movers',
       'cost to move to winchester virginia',
-      'moving companies winchester va',
+      'best moving companies winchester va',
       'relocating to shenandoah valley',
       'winchester va interstate moving cost 2026',
       'frederick county va movers',
@@ -81,15 +81,15 @@ export const winchesterVaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–August) typically adds 10–20% to interstate linehaul rates into Frederick County as NoVA spillover closings and family relocations compress I-81 schedules. Maryland and DC-area origins benefit from shorter corridor distances; California relocations involve longer transit windows. Winchester\'s new-build subdivisions and rural valley properties can add shuttle staging and long-carry fees at destination. Ranges reflect Maryland, Pennsylvania, New York, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 22601 deliveries.',
+    'Peak season (May–August) typically adds 10–20% to interstate linehaul rates into Frederick County as NoVA spillover closings and family relocations compress I-81 schedules. Maryland and DC-area origins benefit from shorter corridor distances; California relocations involve longer transit windows. Winchester\'s new-build subdivisions and rural valley properties can add shuttle staging and long-carry fees at destination. Ranges reflect Maryland, Pennsylvania, New York, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 22601 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with family relocations, NoVA spillover home closings, and Loudoun County buyers discovering Frederick County affordability before the school year. Spring and fall offer more flexible carrier windows on I-81 and US-50 routes. Book 6–10 weeks ahead for new-subdivision builder closings.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Maryland, Pennsylvania, New York, and California are consistently among the largest origin states for Winchester relocations, driven by NoVA spillover affordability, Shenandoah Valley lifestyle appeal, remote workers seeking lower taxes, and retirees trading Northeast winters for mountain access without Loudoun price tags.',
+      title: 'Top Inbound States',
+      body: 'Maryland, Pennsylvania, New York, and California consistently rank among the largest origin states for Winchester relocations, driven by NoVA spillover affordability, Shenandoah Valley lifestyle appeal, remote workers seeking lower taxes, and retirees trading Northeast winters for mountain access without Loudoun price tags.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const winchesterVaContent: CityHubContent = {
       paragraphs: [
         'Frederick County is the primary jurisdiction for Winchester (ZIP 22601), Stephens City, Middletown, and the greater Northern Shenandoah Valley corridor. Our Frederick County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-81 corridor deliveries, historic Old Town protocols, and rural valley shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Maryland, Pennsylvania, New York, and California into the I-81 Shenandoah Valley corridor. Pair a reputable interstate linehaul carrier with a Frederick County local crew for final-mile shuttle service when your subdivision, historic downtown property, or rural acreage requires it. Households still weighing Virginia corridors should cross-link to our Leesburg & Fairfax guide for Dulles-corridor comparison, our Fredericksburg & Culpeper guide for I-95 commuter alternatives, and our Virginia statewide hub at /moving-to/virginia for side-by-side comparison before you commit to ZIP 22601.',
-        'Winchester\'s Valley Health campus, growing retail corridor along US-50, and Shenandoah University presence shape neighborhood demand across Frederick County. Healthcare professionals often target established Winchester neighborhoods near the hospital campus. Remote workers cluster in new-build subdivisions with fiber-ready infrastructure. NoVA commuters frequently choose Stephens City and southern Frederick County for I-81 access toward Dulles and the Capitol Beltway. Wherever you land in the valley, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Winchester\'s Valley Health campus, growing retail corridor along US-50, and Shenandoah University presence shape neighborhood demand across Frederick County. Healthcare professionals often target established Winchester neighborhoods near the hospital campus. Remote workers cluster in new-build subdivisions with fiber-ready infrastructure. NoVA commuters frequently choose Stephens City and southern Frederick County for I-81 access toward Dulles and the Capitol Beltway. Wherever you land in the valley, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const winchesterVaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -223,9 +223,9 @@ export const winchesterVaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for rural valley shuttle trucks, Old Town Winchester street accessorials, and new-build subdivision staging on unfinished streets.',
     },
     {
-      question: 'When should I plan a move to Winchester?',
+      question: 'What is the best time of year to move to Winchester?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Frederick County on I-81 routes. Summer aligns with NoVA spillover closing clusters and family relocations before the school year (May–August) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Frederick County on I-81 routes. Summer aligns with NoVA spillover closing clusters and family relocations before the school year (May–August) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

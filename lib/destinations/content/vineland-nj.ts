@@ -7,12 +7,12 @@ export const vinelandNjContent: CityHubContent = {
     title:
       'Moving to Vineland, NJ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Vineland in Cumberland County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable South Jersey living, spacious lots, farm-to-table dining. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Vineland in Cumberland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable South Jersey living, spacious lots, farm-to-table dining. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to vineland nj',
       'vineland nj movers',
       'cost to move to vineland new jersey',
-      'moving companies vineland nj',
+      'best moving companies vineland nj',
       'relocating to cumberland county nj',
       'south jersey affordable movers 2026',
       'vineland farm to table relocation',
@@ -81,15 +81,15 @@ export const vinelandNjContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Cumberland County as Philadelphia spillover closings and South Jersey family relocations compress Route 55 schedules. Philadelphia origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Vineland rural-acreage properties, gravel-driveway access, and agricultural outbuildings can add shuttle staging and long-carry fees at destination. Ranges reflect Pennsylvania, New Jersey, New York, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 08360 deliveries.',
+    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Cumberland County as Philadelphia spillover closings and South Jersey family relocations compress Route 55 schedules. Philadelphia origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Vineland rural-acreage properties, gravel-driveway access, and agricultural outbuildings can add shuttle staging and long-carry fees at destination. Ranges reflect Pennsylvania, New Jersey, New York, Florida, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 08360 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations, Philadelphia spillover home closings, and agricultural-season property transfers across Cumberland County. Spring and fall offer more flexible carrier windows on Route 55 routes. Book 4–8 weeks ahead for rural-acreage closings and new-build subdivision schedules.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Pennsylvania, New Jersey, New York, Florida, and California are consistently among the largest origin states for Vineland relocations, driven by South Jersey affordability, spacious lot inventory, farm-to-table lifestyle appeal, Philadelphia commuter spillover, and households trading northern New Jersey density for Cumberland County space.',
+      title: 'Top Inbound States',
+      body: 'Pennsylvania, New Jersey, New York, Florida, and California consistently rank among the largest origin states for Vineland relocations, driven by South Jersey affordability, spacious lot inventory, farm-to-table lifestyle appeal, Philadelphia commuter spillover, and households trading northern New Jersey density for Cumberland County space.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const vinelandNjContent: CityHubContent = {
       paragraphs: [
         'Cumberland County is the primary jurisdiction for Vineland (ZIP 08360), Millville, Bridgeton, and the greater South Jersey agricultural corridor. Our Cumberland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Philadelphia corridor deliveries, rural shuttle protocols, and agricultural-property staging requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Pennsylvania, New York, Florida, and California into the South Jersey corridor. Pair a reputable interstate linehaul carrier with a Cumberland County local crew for final-mile shuttle service when your rural property, gravel driveway, or agricultural outbuilding access requires it. Households still weighing New Jersey corridors should cross-link to our Princeton guide for Central Jersey comparison, our Bayonne guide for NYC-metro alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 08360.',
-        'Vineland\'s Inspira Medical Center campus, Landis Avenue commercial revitalization, and Cumberland County\'s position as South Jersey\'s affordable space anchor shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Philadelphia commuters frequently choose Vineland subdivisions with Route 55 access. Agricultural lifestyle buyers cluster in rural northern Cumberland acreage. Wherever you land in Cumberland County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Vineland\'s Inspira Medical Center campus, Landis Avenue commercial revitalization, and Cumberland County\'s position as South Jersey\'s affordable space anchor shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Philadelphia commuters frequently choose Vineland subdivisions with Route 55 access. Agricultural lifestyle buyers cluster in rural northern Cumberland acreage. Wherever you land in Cumberland County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const vinelandNjContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const vinelandNjContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, barn equipment, patio furniture, and agricultural outbuildings. Adjust expectations upward for rural gravel-driveway shuttle trucks, long-carry accessorials, and Landis Avenue downtown staging.',
     },
     {
-      question: 'When should I plan a move to Vineland?',
+      question: 'What is the best time of year to move to Vineland?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cumberland County on Route 55 routes. Summer aligns with Philadelphia spillover closing clusters and family moves before the school year (May–September) — book 4–8 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end transfers from northern New Jersey origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cumberland County on Route 55 routes. Summer aligns with Philadelphia spillover closing clusters and family moves before the school year (May–September) — book 4–8 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end transfers from northern New Jersey origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const kalispellMtContent: CityHubContent = {
     title:
       'Moving to Kalispell, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kalispell in Flathead County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Glacial gateway, Flathead Valley, Glacier NP access, downtown Kalispell, and Evergreen corridor inventory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kalispell in Flathead County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Glacial gateway, Flathead Valley, Glacier NP access, downtown Kalispell, and Evergreen corridor inventory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kalispell mt',
       'kalispell montana movers',
       'cost to move to kalispell montana',
-      'moving companies kalispell mt',
+      'best moving companies kalispell mt',
       'relocating to flathead county mt',
       'kalispell mt interstate moving cost 2026',
       'glacier national park kalispell relocation',
@@ -81,15 +81,15 @@ export const kalispellMtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Flathead County as Glacier tourism peaks, Evergreen builder closing clusters, and Washington-Idaho spillover relocations compress US-93 and I-90 schedules. Washington and Idaho origins benefit from moderate Pacific Northwest corridor distances — many Kalispell inbound moves are regional rather than fully cross-country. Downtown Kalispell shuttle truck staging, Evergreen corridor long carries, and lakefront dock coordination can add $400–$2,800 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 59901 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Flathead County as Glacier tourism peaks, Evergreen builder closing clusters, and Washington-Idaho spillover relocations compress US-93 and I-90 schedules. Washington and Idaho origins benefit from moderate Pacific Northwest corridor distances — many Kalispell inbound moves are regional rather than fully cross-country. Downtown Kalispell shuttle truck staging, Evergreen corridor long carries, and lakefront dock coordination can add $400–$2,800 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 59901 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Glacier National Park tourism peaks, Flathead Valley builder closing clusters, and Pacific Northwest spillover family relocations. July and August compress carrier availability on US-93 and I-90 corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Evergreen closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida are consistently among the largest origin states for Kalispell relocations, driven by Glacier gateway lifestyle demand, Flathead Valley affordability relative to many resort towns, regional healthcare employment, and households trading Seattle, Boise, Denver, and coastal premiums for northwest Montana inventory.',
+      title: 'Top Inbound States',
+      body: 'Washington, Idaho, California, Texas, Colorado, New York, and Florida consistently rank among the largest origin states for Kalispell relocations, driven by Glacier gateway lifestyle demand, Flathead Valley affordability relative to many resort towns, regional healthcare employment, and households trading Seattle, Boise, Denver, and coastal premiums for northwest Montana inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const kalispellMtContent: CityHubContent = {
       paragraphs: [
         'Flathead County is the primary jurisdiction for Kalispell (ZIP 59901), Evergreen, Whitefish adjacency, and surrounding Flathead Valley communities along the Glacier gateway corridor. Our Flathead County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Kalispell shuttle deliveries, Evergreen corridor suburban accessorial protocols, and valley ranch long-carry requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest and Mountain West lanes from Washington, Idaho, California, and Texas into the Kalispell Flathead Valley corridor. Pair a reputable interstate linehaul carrier with a Flathead County local crew for final-mile shuttle service when your downtown walk-up, Evergreen cul-de-sac, or valley ranch driveway requires it. Households still weighing Montana destinations should cross-link to our Whitefish guide for Big Mountain ski luxury comparison, our Bozeman guide for Gallatin tech-and-outdoor corridors, our Missoula guide for Clark Fork cultural capital, our Helena guide for state-capital stability, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59901.',
-        'Regional healthcare employment, Flathead Valley construction momentum, and Pacific Northwest affordable-housing spillover shape neighborhood preferences across Kalispell. Professionals often target downtown Kalispell and Evergreen for services proximity and deliberate US-93 corridor access. Families prioritizing suburban inventory gravitate toward Evergreen while preserving Flathead County school catchments. Washington and Idaho transferees frequently choose valley ranches for acreage inventory at lower carrying costs than Puget Sound or Treasure Valley metros. California, Texas, Colorado, New York, and Florida remote workers increasingly select Glacier-adjacent inventory when employer flexibility allows. Wherever you land in Kalispell, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Regional healthcare employment, Flathead Valley construction momentum, and Pacific Northwest affordable-housing spillover shape neighborhood preferences across Kalispell. Professionals often target downtown Kalispell and Evergreen for services proximity and deliberate US-93 corridor access. Families prioritizing suburban inventory gravitate toward Evergreen while preserving Flathead County school catchments. Washington and Idaho transferees frequently choose valley ranches for acreage inventory at lower carrying costs than Puget Sound or Treasure Valley metros. California, Texas, Colorado, New York, and Florida remote workers increasingly select Glacier-adjacent inventory when employer flexibility allows. Wherever you land in Kalispell, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const kalispellMtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const kalispellMtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, skis, boats, and outdoor recreation gear. Adjust expectations upward for downtown Kalispell shuttle truck staging, Evergreen corridor long carries, and valley ranch driveway restrictions.',
     },
     {
-      question: 'When should I plan a move to Kalispell?',
+      question: 'What is the best time of year to move to Kalispell?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Flathead County on I-90 and US-93 routes. Summer aligns with Glacier tourism peaks and Flathead Valley builder closing clusters (May–September) — book 6–10 weeks ahead during peak windows. I-90 Lookout Pass winter closures from Washington and Idaho origins require flexible delivery windows October through April.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Flathead County on I-90 and US-93 routes. Summer aligns with Glacier tourism peaks and Flathead Valley builder closing clusters (May–September) — book 6–10 weeks ahead during peak windows. I-90 Lookout Pass winter closures from Washington and Idaho origins require flexible delivery windows October through April.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

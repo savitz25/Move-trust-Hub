@@ -7,12 +7,12 @@ export const bellaVistaArContent: CityHubContent = {
     title:
       'Moving to Bella Vista, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bella Vista or Benton County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Master-planned golf, lakes, trails, retiree and family appeal. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bella Vista or Benton County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Master-planned golf, lakes, trails, retiree and family appeal. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bella vista ar',
       'bella vista arkansas movers',
       'cost to move to bella vista',
-      'moving companies bella vista ar',
+      'best moving companies bella vista ar',
       'relocating to northwest arkansas',
       'bella vista golf community moving',
       'bella vista ar interstate moving cost 2026',
@@ -28,7 +28,7 @@ export const bellaVistaArContent: CityHubContent = {
     'Bella Vista is Northwest Arkansas\'s master-planned recreation destination — seven championship golf courses, seven lakes, 50+ miles of hiking and biking trails, and a community designed for both active retirees and families who want Ozark beauty minutes from Bentonville corporate jobs. Texas, California, Tennessee, and Missouri households relocate here for lakefront living, low crime, and a lifestyle that blends outdoor recreation with I-49 access to the full NWA employment corridor. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bella Vista, Bentonville, and surrounding Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Bella Vista remains one of the most distinctive inbound moving markets in Northwest Arkansas for 2026 — a purpose-built recreational community that attracts retirees, remote workers, and families seeking lake-and-trail living without sacrificing Benton County school access and corporate commute options. Whether you are relocating from Dallas, Houston, Nashville, Kansas City, or Southern California for lifestyle quality, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Bella Vista, the POA-managed golf-and-lake neighborhoods, Lake Windsor and Loch Lomond areas, and the Highway 71 and US-71B corridors connecting to Bentonville and Rogers. Interstate shipments into Bella Vista often involve POA gate access, lake-area narrow roads, golf-course community HOA rules, and summer peak-season demand on shared NWA carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const bellaVistaArContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Benton County. Texas and Missouri origins benefit from shorter I-49 corridor distances. Bella Vista lake-area and golf-community deliveries may involve shuttle trucks, long carries from street parking, and POA move-in scheduling. Ranges reflect Texas, California, Tennessee, and Missouri origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Benton County. Texas and Missouri origins benefit from shorter I-49 corridor distances. Bella Vista lake-area and golf-community deliveries may involve shuttle trucks, long carries from street parking, and POA move-in scheduling. Ranges reflect Texas, California, Tennessee, and Missouri origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Bella Vista as retirees and families align moves with the school calendar and summer lake-season arrivals. Book 8–12 weeks ahead for summer closings. Bella Vista\'s retiree relocation wave and NWA spillover demand keep shoulder-season volume elevated across Benton County.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, California, Tennessee, and Missouri are consistently among the largest origin states for Bella Vista relocations, driven by recreational lifestyle demand, Benton County affordability versus Dallas and Nashville suburbs, retiree downsizing from Midwest and Southern metros, and remote-work households seeking lake-and-trail quality of life near Bentonville jobs.',
+      title: 'Top Inbound States',
+      body: 'Texas, California, Tennessee, and Missouri consistently rank among the largest origin states for Bella Vista relocations, driven by recreational lifestyle demand, Benton County affordability versus Dallas and Nashville suburbs, retiree downsizing from Midwest and Southern metros, and remote-work households seeking lake-and-trail quality of life near Bentonville jobs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -160,7 +160,7 @@ export const bellaVistaArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -182,7 +182,7 @@ export const bellaVistaArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,700 comparing four FMCSA-licensed carriers on the same inventory for our Lake Windsor closing. The POA gate access and shuttle truck from Highway 71 were handled smoothly — our carrier had done Bella Vista lake deliveries before.',
+        'We saved $1,700 comparing four carriers’ FMCSA records on the same inventory for our Lake Windsor closing. The POA gate access and shuttle truck from Highway 71 were handled smoothly — our carrier had done Bella Vista lake deliveries before.',
       name: 'Robert & Susan T.',
       detail: 'Relocated from Texas to Bella Vista · June 2026',
     },
@@ -206,7 +206,7 @@ export const bellaVistaArContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage workshop tools, patio furniture, golf equipment, and lake-deck furnishings common in Bella Vista homes. Adjust expectations upward for lake-area shuttle fees, POA move-in requirements, steep driveway long carries, and specialty items like pianos or gun safes.',
     },
     {
-      question: 'When should I plan a move to Bella Vista?',
+      question: 'What is the best time of year to move to Bella Vista?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows. May through September is peak season with 15–25% higher pricing as retirees and families align moves with the school calendar and summer lake season. If you must move in summer, book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading — POA communities may have restricted weekend move-in hours near golf-course traffic peaks.',
     },

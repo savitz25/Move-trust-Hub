@@ -7,12 +7,12 @@ export const bentonvilleArContent: CityHubContent = {
     title:
       'Moving to Bentonville, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bentonville or Northwest Arkansas? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Walmart HQ corridor, Crystal Bridges, Oz Trails. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bentonville or Northwest Arkansas? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Walmart HQ corridor, Crystal Bridges, Oz Trails. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bentonville ar',
       'bentonville movers',
       'cost to move to bentonville',
-      'moving companies bentonville arkansas',
+      'best moving companies bentonville arkansas',
       'relocating to northwest arkansas',
       'walmart headquarters relocation',
       'bentonville interstate moving cost 2026',
@@ -27,8 +27,8 @@ export const bentonvilleArContent: CityHubContent = {
   heroSubheadline:
     'Bentonville anchors Northwest Arkansas\'s explosive growth — home to Walmart headquarters, Crystal Bridges Museum of American Art, and the Oz Trails network that earned the region Mountain Biking Capital of the World status. An affluent corporate hub draws Texas, California, Tennessee, and Missouri households seeking culture, outdoor recreation, and high-paying jobs without coastal price tags. Spillover demand pushes buyers into Centerton where affordable new construction expands daily. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bentonville and Benton County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Bentonville and its NWA suburbs are among the fastest-growing inbound moving destinations in the South Central United States for 2026. Whether you are relocating on a Walmart or vendor corporate transfer from Dallas, Austin, Nashville, Kansas City, or Southern California, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Bentonville and its NWA suburbs rank among the fastest-growing inbound moving destinations in the South Central United States for 2026. Whether you are relocating on a Walmart or vendor corporate transfer from Dallas, Austin, Nashville, Kansas City, or Southern California, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Bentonville, Centerton, Pea Ridge, Bella Vista, and surrounding Benton County communities, with corridor context for Rogers and Springdale deliveries on shared I-49 lanes. Interstate shipments into NWA often involve new-build subdivision shuttle requirements, Ozark foothill driveway access, and summer peak-season demand on fewer dedicated Arkansas carrier routes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const bentonvilleArContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Northwest Arkansas. Texas and Missouri origins benefit from shorter I-49 and I-40 corridor distances. Bentonville\'s premium housing stock and corporate relocation volume can elevate white-glove packing demand. Ranges reflect Texas, California, Tennessee, and Missouri origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Northwest Arkansas. Texas and Missouri origins benefit from shorter I-49 and I-40 corridor distances. Bentonville\'s premium housing stock and corporate relocation volume can elevate white-glove packing demand. Ranges reflect Texas, California, Tennessee, and Missouri origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Benton County as corporate transferees, vendor relocations, and summer family moves converge. Book 8–12 weeks ahead for Walmart-corridor closings. NWA\'s sustained job growth keeps shoulder-season demand elevated compared to many mid-size southern metros.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, California, Tennessee, and Missouri are consistently among the largest origin states for Bentonville relocations, driven by Walmart ecosystem transfers, remote-work inflows, lower effective housing costs versus Dallas and Nashville, and NWA\'s cultural and outdoor lifestyle appeal.',
+      title: 'Top Inbound States',
+      body: 'Texas, California, Tennessee, and Missouri consistently rank among the largest origin states for Bentonville relocations, driven by Walmart ecosystem transfers, remote-work inflows, lower effective housing costs versus Dallas and Nashville, and NWA\'s cultural and outdoor lifestyle appeal.',
     },
     {
       title: 'Local vs. Interstate',
@@ -154,7 +154,7 @@ export const bentonvilleArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const bentonvilleArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our Walmart vendor relocation from Dallas required a tight closing window. Comparing four FMCSA-licensed carriers on identical inventory saved us $1,800 — and the Centerton shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'Our Walmart vendor relocation from Dallas required a tight closing window. Comparing four carriers’ FMCSA records on identical inventory saved us $1,800 — and the Centerton shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Rachel & David M.',
       detail: 'Corporate relocation from Texas to Bentonville · June 2026',
     },
@@ -200,7 +200,7 @@ export const bentonvilleArContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and bike racks common in Oz Trails households. Adjust expectations upward for Centerton and Pea Ridge shuttle trucks, foothill long carries, or downtown Bentonville elevator reservations.',
     },
     {
-      question: 'When should I plan a move to Bentonville?',
+      question: 'What is the best time of year to move to Bentonville?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows, though winter weather on Ozark passes can occasionally delay shipments from northern origins. May through September is peak season with 15–25% higher pricing and tighter crew availability as corporate transferees and families converge on NWA. If you must move in summer, book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },

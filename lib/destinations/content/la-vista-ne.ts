@@ -7,12 +7,12 @@ export const laVistaNeContent: CityHubContent = {
     title:
       'Moving to La Vista, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to La Vista in Sarpy County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Civic innovation hub, City Centre development, La Vista Sports Complex, Portal Village amenities. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to La Vista in Sarpy County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Civic innovation hub, City Centre development, La Vista Sports Complex, Portal Village amenities. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to la vista ne',
       'la vista nebraska movers',
       'cost to move to la vista nebraska',
-      'moving companies la vista ne',
+      'best moving companies la vista ne',
       'relocating to sarpy county ne',
       'la vista ne interstate moving cost 2026',
       'city centre la vista relocation',
@@ -81,15 +81,15 @@ export const laVistaNeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Sarpy County as school-year family relocations, summer sports-complex tournament traffic, and College World Series Omaha spillover compress I-80 corridor schedules. La Vista commands Sarpy County\'s metro-tier inbound pricing — typically below Gretna and Papillion premiums from the same origin while exceeding central Nebraska corridors. City Centre elevator reservations, sports-complex corridor shuttle staging, and Portal Village HOA move-day coordination can add $300–$2,400 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 68128 deliveries.',
+    'Peak season (May–September) typically adds 10–15% to interstate linehaul rates into Sarpy County as school-year family relocations, summer sports-complex tournament traffic, and College World Series Omaha spillover compress I-80 corridor schedules. La Vista commands Sarpy County\'s metro-tier inbound pricing — typically below Gretna and Papillion premiums from the same origin while exceeding central Nebraska corridors. City Centre elevator reservations, sports-complex corridor shuttle staging, and Portal Village HOA move-day coordination can add $300–$2,400 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 68128 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Sarpy County school-district closing clusters, La Vista Sports Complex tournament weekends, and family relocations before fall enrollment. June College World Series Omaha traffic can affect final-mile scheduling on I-80 corridor routes. Spring and fall offer more flexible carrier availability — book 6–10 weeks ahead for City Centre closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for La Vista relocations, driven by civic innovation appeal, City Centre walkability, La Vista Sports Complex family amenities, and households trading Des Moines, Kansas City, and coastal premiums for Omaha Metro suburban stability.',
+      title: 'Top Inbound States',
+      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for La Vista relocations, driven by civic innovation appeal, City Centre walkability, La Vista Sports Complex family amenities, and households trading Des Moines, Kansas City, and coastal premiums for Omaha Metro suburban stability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const laVistaNeContent: CityHubContent = {
       heading: 'County-level mover coverage across the La Vista corridor',
       paragraphs: [
         'Sarpy County is the primary jurisdiction for La Vista (ZIP 68128), City Centre, Portal Village, Papillion, Gretna, and surrounding Omaha Metro communities. Our Sarpy County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with City Centre elevator deliveries, La Vista Sports Complex corridor shuttle protocols, and Portal Village HOA move-day coordination.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the La Vista Sarpy corridor. Pair a reputable interstate linehaul carrier with a Sarpy County local crew for final-mile shuttle service when your City Centre property, sports-complex cul-de-sac, or Portal Village gated community requires it. Households still weighing Nebraska destinations should cross-link to our Papillion guide for broadly recognized Sarpy County suburb comparison, our Gretna guide for Omaha–Lincoln corridor growth, our Elkhorn guide for West Omaha elite schools, our Omaha guide for economic powerhouse employment, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68128.',
-        'Omaha corporate employment, City Centre civic reinvestment, and La Vista Sports Complex family culture shape neighborhood preferences across the community. Young professionals often target City Centre for walkable restaurant and retail density with Omaha commute flexibility. Sports-oriented families gravitate toward La Vista Sports Complex corridors for tournament recreation and youth athletics culture. Iowa, Kansas, South Dakota, and Texas remote workers frequently choose Portal Village and established La Vista blocks for metro-tier affordability without Gretna builder premiums. California and New York downsizers increasingly anchor in City Centre when walkability and civic amenities outweigh suburban cul-de-sac preferences. Wherever you land in La Vista, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the La Vista Sarpy corridor. Pair a reputable interstate linehaul carrier with a Sarpy County local crew for final-mile shuttle service when your City Centre property, sports-complex cul-de-sac, or Portal Village gated community requires it. Households still weighing Nebraska destinations should cross-link to our Papillion guide for top-ranked Sarpy County suburb comparison, our Gretna guide for Omaha–Lincoln corridor growth, our Elkhorn guide for West Omaha elite schools, our Omaha guide for economic powerhouse employment, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68128.',
+        'Omaha corporate employment, City Centre civic reinvestment, and La Vista Sports Complex family culture shape neighborhood preferences across the community. Young professionals often target City Centre for walkable restaurant and retail density with Omaha commute flexibility. Sports-oriented families gravitate toward La Vista Sports Complex corridors for tournament recreation and youth athletics culture. Iowa, Kansas, South Dakota, and Texas remote workers frequently choose Portal Village and established La Vista blocks for metro-tier affordability without Gretna builder premiums. California and New York downsizers increasingly anchor in City Centre when walkability and civic amenities outweigh suburban cul-de-sac preferences. Wherever you land in La Vista, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -132,7 +132,7 @@ export const laVistaNeContent: CityHubContent = {
     },
     {
       title: 'Moving to Papillion guide',
-      description: 'Broadly recognized Sarpy County suburb and historic downtown comparison.',
+      description: 'Top-ranked Sarpy County suburb and historic downtown comparison.',
       href: '/moving-to/nebraska/papillion-ne',
     },
     {
@@ -182,7 +182,7 @@ export const laVistaNeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const laVistaNeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and sports equipment. Adjust expectations upward for City Centre elevator reservations, La Vista Sports Complex corridor shuttle staging, and Portal Village HOA move-day coordination.',
     },
     {
-      question: 'When should I plan a move to La Vista?',
+      question: 'What is the best time of year to move to La Vista?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Sarpy County on I-80 routes. Summer aligns with school-year family relocations and sports-complex tournament traffic (May–September) — book 6–10 weeks ahead during peak windows. June College World Series Omaha traffic can affect final-mile scheduling — confirm contingency language for early-summer deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Sarpy County on I-80 routes. Summer aligns with school-year family relocations and sports-complex tournament traffic (May–September) — book 6–10 weeks ahead during peak windows. June College World Series Omaha traffic can affect final-mile scheduling — confirm contingency language for early-summer deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

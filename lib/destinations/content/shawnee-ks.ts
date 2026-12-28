@@ -7,12 +7,12 @@ export const shawneeKsContent: CityHubContent = {
     title:
       'Moving to Shawnee, KS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Shawnee in Johnson County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Accessible west-side suburb, historic downtown charm, Monticello, western Shawnee trails, Shawnee Town 1929. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Shawnee in Johnson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Accessible west-side suburb, historic downtown charm, Monticello, western Shawnee trails, Shawnee Town 1929. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to shawnee ks',
       'shawnee ks movers',
       'cost to move to shawnee kansas',
-      'moving companies shawnee ks',
+      'best moving companies shawnee ks',
       'relocating to johnson county ks',
       'shawnee ks interstate moving cost 2026',
       'shawnee town 1929 relocation',
@@ -81,15 +81,15 @@ export const shawneeKsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Shawnee builder closing clusters, Shawnee Mission school-district move-in windows, and Kansas City family relocation season compress K-7 and I-435 schedules. Missouri origins benefit from short cross-state-line distances — many Shawnee inbound moves are regional rather than cross-country. Downtown Shawnee long carries, Monticello shuttle staging, and western Shawnee trail-area HOA fees can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 66216 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Johnson County as Shawnee builder closing clusters, Shawnee Mission school-district move-in windows, and Kansas City family relocation season compress K-7 and I-435 schedules. Missouri origins benefit from short cross-state-line distances — many Shawnee inbound moves are regional rather than cross-country. Downtown Shawnee long carries, Monticello shuttle staging, and western Shawnee trail-area HOA fees can add $350–$2,500 at destination. Ranges reflect Missouri, Illinois, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 66216 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Shawnee builder closing clusters, Shawnee Mission school-district move-in dates, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on K-7 and I-435 corridors. Book 6–10 weeks ahead for Monticello closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Missouri, Illinois, Texas, California, and Florida are consistently among the largest origin states for Shawnee relocations, driven by accessible west-side value, Shawnee Mission school access, historic downtown charm, western Shawnee trail lifestyle, and households trading east Johnson County premiums and coastal carrying costs for family-suburb inventory with genuine community character.',
+      title: 'Top Inbound States',
+      body: 'Missouri, Illinois, Texas, California, and Florida consistently rank among the largest origin states for Shawnee relocations, driven by accessible west-side value, Shawnee Mission school access, historic downtown charm, western Shawnee trail lifestyle, and households trading east Johnson County premiums and coastal carrying costs for family-suburb inventory with genuine community character.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const shawneeKsContent: CityHubContent = {
       paragraphs: [
         'Johnson County is the primary jurisdiction for Shawnee (ZIP 66216), Overland Park, Olathe, Lenexa, Leawood, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown Shawnee narrow-street protocols, Monticello shuttle staging, and western Shawnee trail-area HOA coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Downtown Shawnee historic home, Monticello cul-de-sac, or western trail-area property requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Blue Valley and Corporate Woods comparison, our Olathe guide for Olathe USD 233 and Lake Olathe family inventory, our Lenexa guide for City Center walkability, our Leawood guide for premium estate living, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66216.',
-        'West-side value demand, Shawnee Mission school access, and historic downtown revival shape neighborhood preferences across Shawnee. Families prioritizing accessible single-family inventory often target Monticello and western Shawnee trails for space at lower per-square-foot costs than east Johnson County peers. Young professionals and empty-nesters frequently choose Downtown Shawnee for walkable restaurant density near Shawnee Town 1929. Missouri spillover buyers gravitate toward west-side ranch and colonial stock with strong school catchments. Wherever you land in Shawnee, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'West-side value demand, Shawnee Mission school access, and historic downtown revival shape neighborhood preferences across Shawnee. Families prioritizing accessible single-family inventory often target Monticello and western Shawnee trails for space at lower per-square-foot costs than east Johnson County peers. Young professionals and empty-nesters frequently choose Downtown Shawnee for walkable restaurant density near Shawnee Town 1929. Missouri spillover buyers gravitate toward west-side ranch and colonial stock with strong school catchments. Wherever you land in Shawnee, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const shawneeKsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const shawneeKsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Downtown Shawnee long carries, Monticello shuttle truck staging, and western Shawnee trail-area HOA move-day fees.',
     },
     {
-      question: 'When should I plan a move to Shawnee?',
+      question: 'What is the best time of year to move to Shawnee?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Johnson County on K-7 and I-435 routes. Summer aligns with builder closing season and Shawnee Mission school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end relocations from Missouri and Illinois origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Johnson County on K-7 and I-435 routes. Summer aligns with builder closing season and Shawnee Mission school-district move-in windows (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end relocations from Missouri and Illinois origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

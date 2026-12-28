@@ -7,12 +7,12 @@ export const chattanoogaTnContent: CityHubContent = {
     title:
       'Moving to Chattanooga, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Chattanooga? Compare FMCSA-licensed movers serving Hamilton County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Chattanooga? Compare movers’ FMCSA records for Hamilton County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to chattanooga tn',
       'chattanooga movers',
       'cost to move to chattanooga',
-      'moving companies chattanooga',
+      'best moving companies chattanooga',
       'relocating to hamilton county',
       'chattanooga interstate moving cost 2026',
       'gig city movers',
@@ -25,7 +25,7 @@ export const chattanoogaTnContent: CityHubContent = {
       '2026 interstate moving costs to Chattanooga TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Chattanooga — Tennessee\'s Gig City and a prominent inbound market for outdoor enthusiasts and remote tech workers in 2026 — pairs fiber-connected downtown innovation with Lookout Mountain trails, the Tennessee River, and neighborhoods like North Shore, Southside, and Signal Mountain at costs well below Nashville. EPB fiber, Volkswagen and Amazon logistics employment, and a progressive startup scene draw Atlanta transplants, Midwest remote workers, and Northeast professionals seeking mountain-and-river lifestyle without big-metro premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Hamilton County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Chattanooga — Tennessee\'s Gig City and a top inbound market for outdoor enthusiasts and remote tech workers in 2026 — pairs fiber-connected downtown innovation with Lookout Mountain trails, the Tennessee River, and neighborhoods like North Shore, Southside, and Signal Mountain at costs well below Nashville. EPB fiber, Volkswagen and Amazon logistics employment, and a progressive startup scene draw Atlanta transplants, Midwest remote workers, and Northeast professionals seeking mountain-and-river lifestyle without big-metro premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Hamilton County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from Atlanta into a North Shore loft, moving a young family from Chicago into a Signal Mountain subdivision with trail access, or transferring a remote-work household from Detroit into a Southside mixed-use building steps from the Walnut Street Bridge, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Chattanooga moves involve East Tennessee logistics that generic Tennessee guides overlook: Lookout Mountain grade restrictions, riverfront parking on Market Street, narrow historic streets in St. Elmo, and bridge traffic on I-24 and I-75 — all legitimate cost drivers that should appear in writing before you book.',
@@ -34,22 +34,22 @@ export const chattanoogaTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Atlanta → Chattanooga',
-      href: '/from-atlanta-to-chattanooga',
+      href: '/moving-to/tennessee/chattanooga-tn',
       miles: '≈120 miles',
     },
     {
       label: 'Chicago → Chattanooga',
-      href: '/from-chicago-to-chattanooga',
+      href: '/moving-to/tennessee/chattanooga-tn',
       miles: '≈590 miles',
     },
     {
       label: 'Detroit → Chattanooga',
-      href: '/from-detroit-to-chattanooga',
+      href: '/moving-to/tennessee/chattanooga-tn',
       miles: '≈630 miles',
     },
     {
       label: 'New York → Chattanooga',
-      href: '/from-new-york-to-chattanooga',
+      href: '/moving-to/tennessee/chattanooga-tn',
       miles: '≈780 miles',
     },
   ],
@@ -80,15 +80,15 @@ export const chattanoogaTnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Spring and fall typically offer greater carrier availability into Hamilton County, while summer family-moving season and year-end corporate transfers can tighten schedules on I-75 and I-24. Lookout Mountain and riverfront accessorials — steep-grade shuttle trucks, parking permits on North Shore, and narrow St. Elmo street staging — can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Atlanta, Chicago, Detroit, and New York origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Spring and fall typically offer the best carrier availability into Hamilton County, while summer family-moving season and year-end corporate transfers can tighten schedules on I-75 and I-24. Lookout Mountain and riverfront accessorials — steep-grade shuttle trucks, parking permits on North Shore, and narrow St. Elmo street staging — can add $300–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Atlanta, Chicago, Detroit, and New York origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations before the school year and outdoor-season inbound interest. Spring and fall offer the most flexible carrier windows on Southeast corridors. Atlanta weekend traffic on I-75 can add scheduling pressure — book 6–10 weeks ahead for peak periods.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Georgia, Illinois, Michigan, and New York are consistently among the largest origin states for Chattanooga relocations, driven by Gig City remote-work migration, Volkswagen and logistics employment, outdoor-lifestyle transplants from Atlanta, and Midwest households seeking lower costs than Nashville.',
+      title: 'Top Inbound States',
+      body: 'Georgia, Illinois, Michigan, and New York consistently rank among the largest origin states for Chattanooga relocations, driven by Gig City remote-work migration, Volkswagen and logistics employment, outdoor-lifestyle transplants from Atlanta, and Midwest households seeking lower costs than Nashville.',
     },
     {
       title: 'Local vs. Interstate',
@@ -125,7 +125,7 @@ export const chattanoogaTnContent: CityHubContent = {
       paragraphs: [
         'North Shore and downtown form Chattanooga\'s most walkable inbound corridor — connected by the Walnut Street Bridge with restaurants, breweries, and riverwalk access. Remote workers and young professionals choose loft conversions and mixed-use buildings here for fiber connectivity and urban amenities without Nashville price tags. Moving downtown means planning around festival weekends, limited trailer parking on Market Street, and condo associations that enforce move-in windows.',
         'Southside and St. Elmo sit south of downtown along the Tennessee River and Missionary Ridge, offering bungalow-lined streets, the Chattanooga Choo Choo district, and a growing creative-class scene. These historic neighborhoods reward carriers who understand narrow driveways, mature tree canopies, and homes without modern freight elevators. Signal Mountain and Lookout Mountain skew toward spacious homes with dramatic views — and driveways that may not accommodate a 53-foot trailer without staging on the main road.',
-        'East Brainerd, Hixson, and the Ooltewah corridor concentrate newer subdivisions, retail growth along I-75, and family-oriented schools — straightforward logistics for most interstate carriers but still subject to I-24 and I-75 rush-hour delays. Wherever you land in Hamilton County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'East Brainerd, Hixson, and the Ooltewah corridor concentrate newer subdivisions, retail growth along I-75, and family-oriented schools — straightforward logistics for most interstate carriers but still subject to I-24 and I-75 rush-hour delays. Wherever you land in Hamilton County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const chattanoogaTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const chattanoogaTnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, outdoor recreation gear, porch furniture, and home-office equipment. Adjust expectations upward for Lookout Mountain shuttle trucks, North Shore parking permits, and steep-driveway long-carry fees.',
     },
     {
-      question: 'When should I plan a move to Chattanooga?',
+      question: 'What is the best time of year to move to Chattanooga?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hamilton County. Summer aligns with family-moving season and can tighten schedules on I-75 and I-24. Book 6–10 weeks ahead during peak summer and year-end corporate relocation windows.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hamilton County. Summer aligns with family-moving season and can tighten schedules on I-75 and I-24. Book 6–10 weeks ahead during peak summer and year-end corporate relocation windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

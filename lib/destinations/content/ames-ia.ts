@@ -7,12 +7,12 @@ export const amesIaContent: CityHubContent = {
     title:
       'Moving to Ames, IA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ames in Story County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Iowa State University tech corridor, bike-friendly campus town, Campustown energy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ames in Story County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Iowa State University tech corridor, bike-friendly campus town, Campustown energy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ames ia',
       'ames ia movers',
       'cost to move to ames iowa',
-      'moving companies ames ia',
+      'best moving companies ames ia',
       'relocating to story county ia',
       'ames ia interstate moving cost 2026',
       'iowa state university relocation movers',
@@ -81,15 +81,15 @@ export const amesIaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Story County as I-35 corridor closing clusters, Iowa State faculty hiring windows, August university turnover, and summer family relocations compress Ames delivery schedules. Illinois and Minnesota origins benefit from moderate Upper Midwest distances — many Ames inbound moves are regional rather than fully cross-country. Campustown long carries, Somerset cul-de-sac shuttle staging, and North Ames driveway accessorials can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 50010 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Story County as I-35 corridor closing clusters, Iowa State faculty hiring windows, August university turnover, and summer family relocations compress Ames delivery schedules. Illinois and Minnesota origins benefit from moderate Upper Midwest distances — many Ames inbound moves are regional rather than fully cross-country. Campustown long carries, Somerset cul-de-sac shuttle staging, and North Ames driveway accessorials can add $350–$2,500 at destination. Ranges reflect Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 50010 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Story County closing clusters, Iowa State corporate and faculty relocations, August move-in turnover, and family moves before the academic year. Spring and fall offer more flexible carrier windows on I-35 and US-30 corridors. Book 6–10 weeks ahead for Somerset and North Ames closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida are consistently among the largest origin states for Ames relocations, driven by Iowa State University employment, agricultural technology hiring, bike-friendly campus-town culture, affordable housing vs Chicagoland and Twin Cities benchmarks, and households trading coastal premiums for Story County innovation-corridor inventory.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida consistently rank among the largest origin states for Ames relocations, driven by Iowa State University employment, agricultural technology hiring, bike-friendly campus-town culture, affordable housing vs Chicagoland and Twin Cities benchmarks, and households trading coastal premiums for Story County innovation-corridor inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -100,7 +100,7 @@ export const amesIaContent: CityHubContent = {
     {
       heading: 'Why tech professionals and university households are moving to Ames in 2026',
       paragraphs: [
-        'Ames has posted among Iowa\'s strongest university-and-innovation inbound profiles — a Story County growth story powered by Iowa State University research employment, agricultural technology sector hiring, and a bike-friendly campus town that consistently is among the Midwest\'s most livable small cities. Buyers priced out of Chicagoland, Minneapolis, and coastal metros discover they can target Campustown condos, Somerset colonials, or North Ames established inventory while preserving career access through a city that functions as Iowa\'s research-and-education engine.',
+        'Ames has posted among Iowa\'s strongest university-and-innovation inbound profiles — a Story County growth story powered by Iowa State University research employment, agricultural technology sector hiring, and a bike-friendly campus town that consistently ranks among the Midwest\'s most livable small cities. Buyers priced out of Chicagoland, Minneapolis, and coastal metros discover they can target Campustown condos, Somerset colonials, or North Ames established inventory while preserving career access through a city that functions as Iowa\'s research-and-education engine.',
         'The inbound mix reflects that university-and-tech value proposition. Illinois spillover households from Chicago suburbs and downstate corridors target Ames for I-35 convenience and housing at meaningful discounts versus comparable university towns. Minnesota buyers cross the border for Story County campus culture with shorter commutes than many Twin Cities alternatives. Iowa State faculty, research staff, and agricultural technology professionals appreciate Campustown walkability and Lincoln Way restaurant density. Remote workers from California, Texas, New York, and Florida trade Sun Belt and coastal metros for a city that still feels connected to Big Ten energy while offering Somerset school options and genuine Midwest stability.',
         'Story County\'s Ames footprint extends well beyond ZIP 50010. Campustown captures university-adjacent density, Cyclone athletics culture, and the city\'s most visible inbound rental and condo growth. Somerset serves established families with strong school catchments and newer subdivision inventory at graduated price points. North Ames delivers mature tree-lined streets, established single-family stock, and proximity to Iowa State research corridors without Campustown parking friction. Each address type creates different final-mile requirements — a Campustown stairwell carry, a Somerset cul-de-sac shuttle truck, and a North Ames driveway unload should never share the same accessorial assumptions.',
         'If you are comparing Ames against Iowa City, Des Moines, or Cedar Rapids, factor in university employment density, I-35 schedule alignment, August turnover windows, and whether your carrier maintains direct linehaul from your origin state on I-35 or US-30 corridors. Ames\'s mix of campus housing, research-corridor townhomes, and suburban colonials means delivery logistics vary dramatically between a Campustown long carry, a Somerset shuttle staging point, and a North Ames driveway delivery — document your exact address type when requesting quotes.',
@@ -120,7 +120,7 @@ export const amesIaContent: CityHubContent = {
       paragraphs: [
         'Story County is the primary jurisdiction for Ames (ZIP 50010), Nevada, and surrounding central Iowa communities along the Iowa State corridor. Our Story County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Campustown street-access constraints, Somerset shuttle staging, and North Ames driveway logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-35 corridor lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Story County. Pair a reputable interstate linehaul carrier with a Story County local crew for final-mile shuttle service when your Campustown apartment, Somerset cul-de-sac, or North Ames narrow driveway requires it. Households still weighing Iowa destinations should cross-link to our Iowa City guide for UNESCO literary culture comparison, our Des Moines guide for capital-city corporate corridor inventory, our Cedar Rapids guide for Five Seasons manufacturing-hub affordability, our Decorah guide for Driftless Region outdoor living, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50010.',
-        'University enrollment pipelines, Iowa State research hiring, and Illinois commuter demand shape neighborhood preferences across Ames. Faculty and young professionals often target Campustown and near-campus corridors for walkable density. Illinois and Minnesota spillover buyers frequently choose Somerset and North Ames colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Somerset inventory. Wherever you land in Ames, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'University enrollment pipelines, Iowa State research hiring, and Illinois commuter demand shape neighborhood preferences across Ames. Faculty and young professionals often target Campustown and near-campus corridors for walkable density. Illinois and Minnesota spillover buyers frequently choose Somerset and North Ames colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Somerset inventory. Wherever you land in Ames, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const amesIaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const amesIaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Campustown long carries, Somerset shuttle truck staging, and North Ames driveway accessorials.',
     },
     {
-      question: 'When should I plan a move to Ames?',
+      question: 'What is the best time of year to move to Ames?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Story County on I-35 and US-30 routes. Summer aligns with Iowa State move-in season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end faculty hiring from Illinois and Minnesota origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Story County on I-35 and US-30 routes. Summer aligns with Iowa State move-in season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end faculty hiring from Illinois and Minnesota origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

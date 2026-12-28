@@ -7,12 +7,12 @@ export const kailuaHiContent: CityHubContent = {
     title:
       'Moving to Kailua, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kailua in Honolulu County? Compare FMCSA-licensed movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Windward beach lifestyle · walkable town center. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kailua in Honolulu County? Compare movers’ FMCSA records, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Windward beach lifestyle · walkable town center. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kailua hi',
       'kailua hi movers',
       'cost to move to kailua hawaii',
-      'moving companies kailua hi',
+      'best moving companies kailua hi',
       'relocating to honolulu county hi',
       'kailua hi moving cost 2026',
       'moving from california to kailua hi',
@@ -28,7 +28,7 @@ export const kailuaHiContent: CityHubContent = {
   heroSubheadline:
     'Kailua anchors Oʻahu\'s windward coast as the island\'s premier beach-town lifestyle destination — a Kailua–Lanikai corridor where Kailua Beach and Lanikai Pillbox trail access, walkable town-center dining, and strong community character draw California and Pacific Northwest households prioritizing daily beach recreation over urban density in 2026. Our independent directory lets you compare FMCSA-licensed movers coordinating mainland container shipping to Kailua (ZIP 96734) — household goods route via Pacific ports (Oakland, Long Beach, Seattle) with 14–28-day typical transit windows, not over-the-road interstate trucking. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Kailua has emerged as Honolulu County\'s high-intent inbound market for 2026 — Kailua consistently is among Oʻahu\'s most desirable windward communities — a beach-town inbound market where Kailua Bay recreation, Kalapawai Market walkability, Enchanted Lake family inventory, and Kailua Town dining density converge for mainland relocations seeking genuine coastal lifestyle without resort-price tags. Compared to Honolulu\'s urban capital or Kapolei\'s master-planned west side, Kailua skews toward windward quality-of-life premium with Pali Highway commute trade-offs. Whether you are moving from Los Angeles, Seattle, Phoenix, or Dallas, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
+    'Kailua has emerged as Honolulu County\'s high-intent inbound market for 2026 — Kailua consistently ranks among Oʻahu\'s most desirable windward communities — a beach-town inbound market where Kailua Bay recreation, Kalapawai Market walkability, Enchanted Lake family inventory, and Kailua Town dining density converge for mainland relocations seeking genuine coastal lifestyle without resort-price tags. Compared to Honolulu\'s urban capital or Kapolei\'s master-planned west side, Kailua skews toward windward quality-of-life premium with Pali Highway commute trade-offs. Whether you are moving from Los Angeles, Seattle, Phoenix, or Dallas, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Hawaii moves involve island logistics that generic relocation guides overlook: ocean container shipping from West Coast ports, Honolulu Harbor or neighbor-island harbor drayage, condo COI and freight-elevator coordination, hillside narrow-road access, military PCS peaks (May–August), and 14–35 day transit windows — legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Kailua (ZIP 96734) and surrounding Oahu communities — with cross-links to other Hawaii city guides for households still comparing island corridors. Container deliveries into Oahu properties frequently require port-to-door drayage, shuttle trucks on narrow streets, and closing-date alignment around ocean transit schedules — factors that should be line items on your estimate, not surprises on delivery day. For statewide context, see our parent guide at /moving-to/hawaii.',
   ],
@@ -88,8 +88,8 @@ export const kailuaHiContent: CityHubContent = {
       body: 'May through September aligns with California and Washington corporate transfer clusters, military PCS relocations, and family moves before the school year — compressing Pacific port and Oahu harbor drayage availability. Book 8–12 weeks ahead for Kailua closings during peak windows. Neighbor-island schedules may require additional lead time for barge reservations.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Texas, and Arizona are consistently among the largest origin states for Kailua relocations, driven by island lifestyle appeal, mild climate, windward beach lifestyle · walkable town center, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Texas, and Arizona consistently rank among the largest origin states for Kailua relocations, driven by island lifestyle appeal, mild climate, windward beach lifestyle · walkable town center, and households trading West Coast metro premiums for Hawaiʻi quality of life.',
     },
     {
       title: 'Container vs. Local Movers',
@@ -100,11 +100,11 @@ export const kailuaHiContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Kailua in 2026',
       paragraphs: [
-        'Kailua consistently is among Oʻahu\'s most desirable windward communities — a beach-town inbound market where Kailua Bay recreation, Kalapawai Market walkability, Enchanted Lake family inventory, and Kailua Town dining density converge for mainland relocations seeking genuine coastal lifestyle without resort-price tags. Compared to Honolulu\'s urban capital or Kapolei\'s master-planned west side, Kailua skews toward windward quality-of-life premium with Pali Highway commute trade-offs.',
+        'Kailua consistently ranks among Oʻahu\'s most desirable windward communities — a beach-town inbound market where Kailua Bay recreation, Kalapawai Market walkability, Enchanted Lake family inventory, and Kailua Town dining density converge for mainland relocations seeking genuine coastal lifestyle without resort-price tags. Compared to Honolulu\'s urban capital or Kapolei\'s master-planned west side, Kailua skews toward windward quality-of-life premium with Pali Highway commute trade-offs.',
         'Kailua spans beach-adjacent inventory near Kailua Beach Park, Enchanted Lake waterfront and cul-de-sac subdivisions, and Kailua Town walkable corridors with boutique retail. Lanikai offers ultra-premium beach-access homes with exceptional Pillbox hike access. Each windward address type involves Pali Tunnel traffic realities for Honolulu employment commutes — factor commute tolerance when comparing Kailua against Pearl City or Kapolei.',
         'The inbound mix reflects Hawaiʻi\'s broader migration pattern: California households from Los Angeles, San Francisco, and San Diego metros trade West Coast density for island climate and outdoor access; Washington and Oregon relocations leverage Pacific port proximity for efficient container routing; Texas and Arizona remote workers join Oahu for mild winters and year-round recreation. Compared to Honolulu for urban employment density, Pearl City for central transit without windward premium, or Kihei on Maui for neighbor-island beach-town alternatives.',
         'If you are comparing Kailua against other Hawaiʻi destinations, factor in employment market alignment, island commute realities, ocean-transit timeline tolerance, and whether your carrier discloses port drayage and final-mile accessorials in writing. Kailua\'s mix of property types means delivery logistics vary dramatically — document your exact address type, HOA requirements, and driveway access when requesting quotes.',
-        'Infrastructure and lifestyle investment across Oahu continues to support Kailua\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Kailua delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability comparisons often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
+        'Infrastructure and lifestyle investment across Oahu continues to support Kailua\'s inbound appeal — from transit and harbor improvements to school and healthcare expansion that sustain long-term relocation confidence. Remote workers discover that Kailua delivers genuine island lifestyle while maintaining broadband reliability for distributed employment — a combination mainland affordability rankings often miss when they treat Hawaiʻi as a single market rather than distinct island corridors.',
       ],
     },
     {
@@ -174,7 +174,7 @@ export const kailuaHiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -209,9 +209,9 @@ export const kailuaHiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline carriers use for initial container estimates. Accuracy improves when you add items room-by-room and include lanai furniture, garage contents, and outdoor living setups. Adjust expectations upward for Oahu harbor drayage, condo COI coordination, and peak-season Pacific port scheduling.',
     },
     {
-      question: 'When should I plan a move to Kailua?',
+      question: 'What is the best time of year to move to Kailua?',
       answer:
-        'Spring (March–May) and fall (October–November) typically offer the Pacific port and Oahu drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
+        'Spring (March–May) and fall (October–November) typically offer the best Pacific port and Oahu drayage availability outside peak PCS and summer family-move windows. May–September compresses carrier schedules — book 8–12 weeks ahead. Plan ocean transit buffers of 2–4 weeks beyond mainland pack-out.',
     },
     {
       question: 'Do Hawaii moves use interstate trucks or ocean containers?',

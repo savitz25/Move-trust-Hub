@@ -28,7 +28,7 @@ import {
 export const metadata = buildResourceMetadata(
   '/about',
   'About Move Trust Hub & Trust Center (2026)',
-  'Our mission, the research evidence we show for movers, FMCSA data sources, free moving tools, and important disclaimers. Independent directory — no paid placements or commissions.'
+  'Our mission, the research evidence we show for movers, FMCSA data sources, free moving tools, and important disclaimers. Independent directory — no paid placements or commissions. No Trust Score.'
 );
 
 const FACTOR_ICONS: Record<(typeof REPUTATION_SCORE_FACTORS)[number]['id'], LucideIcon> = {
@@ -67,7 +67,7 @@ export default function AboutPage() {
               <Link href="/about/methodology" className="text-primary font-medium hover:underline">
                 methodology
               </Link>{' '}
-              explains what we show, how sources stay separate, and how corrections work.
+              explains what we show, what we do not score, and how corrections work.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/companies">
@@ -133,7 +133,7 @@ export default function AboutPage() {
         {/* Mover research evidence */}
         <section>
           <div className="text-center mb-12">
-            <div className="uppercase tracking-[2px] text-xs text-primary font-semibold mb-3">Research evidence, shown separately</div>
+            <div className="uppercase tracking-[2px] text-xs text-primary font-semibold mb-3">Research evidence, not a score</div>
             <h2 className="text-4xl font-semibold tracking-tight mb-3">What We Show — And What We Don&apos;t</h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               {REPUTATION_SCORE_SUMMARY}

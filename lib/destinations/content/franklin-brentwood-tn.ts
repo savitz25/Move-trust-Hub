@@ -7,13 +7,13 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     title:
       'Moving to Franklin / Brentwood, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Franklin or Brentwood? Compare FMCSA-licensed movers serving Williamson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Franklin or Brentwood? Compare movers’ FMCSA records for Williamson County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to franklin tn',
       'moving to brentwood tn',
       'franklin brentwood movers',
       'cost to move to williamson county',
-      'moving companies franklin tn',
+      'best moving companies franklin tn',
       'brentwood tn movers',
       'williamson county interstate moving cost 2026',
       'franklin tennessee school district relocation',
@@ -25,31 +25,31 @@ export const franklinBrentwoodTnContent: CityHubContent = {
       '2026 interstate moving costs to Franklin and Brentwood TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Franklin and Brentwood — Williamson County\'s premier Nashville suburbs and among Tennessee\'s highest-intent inbound markets in 2026 — combine well-regarded public schools, high-end gated communities, and a charming Franklin historic district 20 minutes south of downtown Nashville. Corporate transferees from Illinois, California, New York, and Texas, plus families prioritizing education and safety, drive consistent demand for white-glove and full-service interstate moves into estates, luxury new construction, and walkable Main Street Franklin. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Williamson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Franklin and Brentwood — Williamson County\'s premier Nashville suburbs and among Tennessee\'s highest-intent inbound markets in 2026 — combine top-rated public schools, high-end gated communities, and a charming Franklin historic district 20 minutes south of downtown Nashville. Corporate transferees from Illinois, California, New York, and Texas, plus families prioritizing education and safety, drive consistent demand for white-glove and full-service interstate moves into estates, luxury new construction, and walkable Main Street Franklin. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Williamson County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Whether you are relocating a corporate executive household from New York into a Brentwood gated estate, moving a young family from California into a Cool Springs-area new build with well-regarded school zoning, or transferring from Chicago into a historic Franklin Main Street property, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
+    'Whether you are relocating a corporate executive household from New York into a Brentwood gated estate, moving a young family from California into a Cool Springs-area new build with top-rated school zoning, or transferring from Chicago into a historic Franklin Main Street property, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Franklin and Brentwood moves involve premium Middle Tennessee logistics that generic Nashville guides overlook: gated-community access protocols, long driveways that cannot accommodate 53-foot trailers, white-glove handling expectations for high-value furnishings, and I-65 rush-hour traffic through Cool Springs — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Franklin, Brentwood, Cool Springs, Arrington, and greater Williamson County — with Davidson County spillover for households commuting into Nashville. Interstate deliveries into luxury estates, historic Main Street properties, and high-rise-adjacent Cool Springs condos frequently require shuttle trucks, gated-community COI filings, and coordination with HOA or property managers — factors that should be line items on your estimate, not surprises on delivery day.',
   ],
   routeLinks: [
     {
       label: 'Chicago → Franklin',
-      href: '/from-chicago-to-franklin',
+      href: '/moving-to/tennessee/franklin-brentwood-tn',
       miles: '≈470 miles',
     },
     {
       label: 'New York → Brentwood',
-      href: '/from-new-york-to-brentwood',
+      href: '/moving-to/tennessee/franklin-brentwood-tn',
       miles: '≈880 miles',
     },
     {
       label: 'California → Franklin',
-      href: '/from-california-to-franklin',
+      href: '/moving-to/tennessee/franklin-brentwood-tn',
       miles: '≈2,000 miles',
     },
     {
       label: 'Texas → Brentwood',
-      href: '/from-texas-to-brentwood',
+      href: '/moving-to/tennessee/franklin-brentwood-tn',
       miles: '≈670 miles',
     },
   ],
@@ -80,15 +80,15 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Spring and fall typically offer greater carrier availability into Williamson County, while summer corporate relocation season and pre-school-year family moves can tighten schedules on I-65. Gated-estate and luxury-home accessorials — shuttle trucks, white-glove handling, long-driveway staging, and HOA move-in coordination — can add $500–$2,000 at destination. Ranges reflect 2026–2027 quote patterns from Illinois, California, New York, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Spring and fall typically offer the best carrier availability into Williamson County, while summer corporate relocation season and pre-school-year family moves can tighten schedules on I-65. Gated-estate and luxury-home accessorials — shuttle trucks, white-glove handling, long-driveway staging, and HOA move-in coordination — can add $500–$2,000 at destination. Ranges reflect 2026–2027 quote patterns from Illinois, California, New York, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with corporate relocation season and family moves before the school year. Spring and fall offer the most flexible carrier windows on Middle Tennessee routes. Cool Springs and I-65 congestion can affect delivery scheduling — book 8–12 weeks ahead for peak periods and white-glove requests.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, California, New York, and Texas are consistently among the largest origin states for Franklin and Brentwood relocations, driven by corporate headquarters transfers, well-regarded Williamson County schools, healthcare and finance employment in Cool Springs, and high-net-worth households seeking gated-community lifestyle.',
+      title: 'Top Inbound States',
+      body: 'Illinois, California, New York, and Texas consistently rank among the largest origin states for Franklin and Brentwood relocations, driven by corporate headquarters transfers, top-rated Williamson County schools, healthcare and finance employment in Cool Springs, and high-net-worth households seeking gated-community lifestyle.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     {
       heading: 'Why families and executives are moving to Franklin and Brentwood in 2026',
       paragraphs: [
-        'Williamson County consistently is among Tennessee\'s wealthiest and fastest-growing counties — a Nashville-adjacent corridor where school quality, safety, and master-planned luxury communities command premium home prices and equally premium moving expectations. Franklin\'s historic Main Street district offers small-town charm with independent retail and dining, while Brentwood\'s estate lots and gated neighborhoods attract corporate executives, healthcare professionals, and families relocating from high-cost coastal metros seeking Tennessee\'s no state income tax advantage.',
+        'Williamson County consistently ranks among Tennessee\'s wealthiest and fastest-growing counties — a Nashville-adjacent corridor where school quality, safety, and master-planned luxury communities command premium home prices and equally premium moving expectations. Franklin\'s historic Main Street district offers small-town charm with independent retail and dining, while Brentwood\'s estate lots and gated neighborhoods attract corporate executives, healthcare professionals, and families relocating from high-cost coastal metros seeking Tennessee\'s no state income tax advantage.',
         'The inbound mix in 2026 reflects that premium positioning. Illinois and New York corporate transferees discover Williamson County schools and Brentwood estates as a compelling alternative to suburban Chicago or Westchester. California households leverage remote-work flexibility while maintaining Nashville airport and Cool Springs employment access. Compared to Lebanon\'s quieter Wilson County pace or Nashville\'s urban core, Franklin and Brentwood skew toward education-driven family moves, luxury inventory, and white-glove service expectations.',
         'If you are comparing Franklin/Brentwood against other Nashville suburbs, factor in higher destination accessorial rates for gated communities, larger average household inventories in four-bedroom-plus estates, and whether your carrier maintains direct Middle Tennessee linehaul or uses a warehouse transfer at the destination. Williamson County\'s premium market means delivery logistics vary dramatically between a Main Street historic home, a Cool Springs condo, and a multi-acre Brentwood estate — document your exact address type and inventory value when requesting quotes.',
       ],
@@ -123,9 +123,9 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     {
       heading: 'Franklin and Brentwood neighborhoods: from Main Street to gated estates',
       paragraphs: [
-        'Downtown Franklin and the Main Street historic district form Williamson County\'s most distinctive inbound corridor — antebellum homes, independent boutiques, and a walkable community calendar that draws families who want character with well-regarded schools. Moving on or near Main Street means planning around festival weekends like Main Street Festival, tight historic stairwells, and properties where extra padding and handling time are standard rather than optional.',
+        'Downtown Franklin and the Main Street historic district form Williamson County\'s most distinctive inbound corridor — antebellum homes, independent boutiques, and a walkable community calendar that draws families who want character with top-rated schools. Moving on or near Main Street means planning around festival weekends like Main Street Festival, tight historic stairwells, and properties where extra padding and handling time are standard rather than optional.',
         'Brentwood\'s estate neighborhoods and gated communities — including Annandale, Governors Club, and Crockett Hills — concentrate luxury inventory, multi-car garages, and driveways that routinely require shuttle staging. HOA move-in windows, security gate protocols, and white-glove expectations are the norm. Carriers unfamiliar with Williamson County\'s premium market often underbid these accessorials.',
-        'Cool Springs and the I-65 corridor blend corporate office parks, newer luxury townhomes, and apartment complexes popular with transferees who want Williamson schools with shorter Nashville commutes. Arrington and Thompson\'s Station add newer master-planned growth south of Franklin with a mix of estate lots and family subdivisions. Wherever you land in Williamson County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Cool Springs and the I-65 corridor blend corporate office parks, newer luxury townhomes, and apartment complexes popular with transferees who want Williamson schools with shorter Nashville commutes. Arrington and Thompson\'s Station add newer master-planned growth south of Franklin with a mix of estate lots and family subdivisions. Wherever you land in Williamson County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const franklinBrentwoodTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const franklinBrentwoodTnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage gym equipment, wine collections, outdoor kitchens, and designer furnishings. Adjust expectations upward for gated-community shuttle trucks, white-glove handling fees, and long-driveway staging common in Williamson County estates.',
     },
     {
-      question: 'When should I plan a move to Franklin or Brentwood?',
+      question: 'What is the best time of year to move to Franklin or Brentwood?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Williamson County. Summer aligns with corporate relocation season and can tighten schedules before the school year. Book 8–12 weeks ahead during peak May–August windows, especially for gated-community and white-glove deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Williamson County. Summer aligns with corporate relocation season and can tighten schedules before the school year. Book 8–12 weeks ahead during peak May–August windows, especially for gated-community and white-glove deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

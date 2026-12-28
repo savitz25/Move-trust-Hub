@@ -7,12 +7,12 @@ export const wasillaAkContent: CityHubContent = {
     title:
       'Moving to Wasilla, AK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wasilla in Matanuska-Susitna Borough? Compare FMCSA-licensed movers, estimate Alaska Highway interstate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Mat-Su Valley, affordable land, family-focused. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wasilla in Matanuska-Susitna Borough? Compare movers’ FMCSA records, estimate Alaska Highway interstate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Mat-Su Valley, affordable land, family-focused. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wasilla ak',
       'wasilla ak movers',
       'cost to move to wasilla alaska',
-      'moving companies wasilla ak',
+      'best moving companies wasilla ak',
       'relocating to matanuska susitna borough ak',
       'wasilla ak interstate moving cost 2026',
       'mat-su valley moving',
@@ -83,15 +83,15 @@ export const wasillaAkContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Matanuska-Susitna Borough as Washington and California family relocations, summer Alaska Highway access, and new-build closing clusters compress carrier availability. Washington origins benefit from shortest Lower 48 distances; California, Texas, and Colorado relocations involve longer transit windows. Wasilla acreage long carries, gravel-driveway shuttle staging, and new-build access road constraints can add $600–$3,500 at destination. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 99654 deliveries.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Matanuska-Susitna Borough as Washington and California family relocations, summer Alaska Highway access, and new-build closing clusters compress carrier availability. Washington origins benefit from shortest Lower 48 distances; California, Texas, and Colorado relocations involve longer transit windows. Wasilla acreage long carries, gravel-driveway shuttle staging, and new-build access road constraints can add $600–$3,500 at destination. Ranges reflect Washington, California, Texas, and Colorado origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 99654 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Washington and California family relocations, Mat-Su Valley new-build closings, and summer Alaska Highway access when gravel-driveway deliveries are most reliable. Spring and early fall offer more flexible carrier windows on Pacific Northwest corridor routes. Book 8–12 weeks ahead for acreage and new-build closings during peak windows, and confirm whether your driveway is trailer-accessible or requires shuttle service before booking.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Washington, California, Texas, and Colorado are consistently among the largest origin states for Wasilla relocations, driven by Mat-Su Valley affordability relative to Anchorage, acreage and land-access value, family-focused community growth, and households trading Lower 48 suburban premiums for Alaska frontier lifestyle with Anchorage employment within daily commute reach.',
+      title: 'Top Inbound States',
+      body: 'Washington, California, Texas, and Colorado consistently rank among the largest origin states for Wasilla relocations, driven by Mat-Su Valley affordability relative to Anchorage, acreage and land-access value, family-focused community growth, and households trading Lower 48 suburban premiums for Alaska frontier lifestyle with Anchorage employment within daily commute reach.',
     },
     {
       title: 'Local vs. Interstate',
@@ -106,7 +106,7 @@ export const wasillaAkContent: CityHubContent = {
         'The inbound mix reflects that family-focused frontier value proposition. Washington spillover households from Seattle, Tacoma, and Spokane target Wasilla at meaningful land-access upgrades with shortest Alaska Highway distances from the Lower 48. California buyers from Los Angeles, Sacramento, and Bay Area corridors trade West Coast premiums for Mat-Su acreage living and youth-sports community culture. Texas households from Houston, Dallas, and Austin join energy-sector transfers and remote-work relocations while choosing new-build inventory on expanding lots. Colorado families from Denver and Colorado Springs cross the Rockies for mountain-view subdivisions with genuine Alaska outdoor access. Compared to Anchorage\'s urban amenities or Palmer\'s historic agricultural charm, Wasilla skews toward fastest-growing family affordability with the Mat-Su Valley\'s strongest acreage inventory pipeline.',
         'Matanuska-Susitna Borough\'s Wasilla footprint extends well beyond ZIP 99654. Meadow Lakes and Lakes neighborhoods deliver acreage parcels with shop and garage space — though gravel-driveway access frequently requires shuttle trucks and summer-window delivery planning. Parks Highway corridor subdivisions attract new-build families with mountain views and practical Anchorage commute math. Big Lake and Houston-adjacent inventory captures households wanting lake recreation and rural character minutes from Wasilla retail corridors. Downtown Wasilla and commercial corridors anchor shopping and services without Anchorage parking premiums. Each address type creates different final-mile logistics — a Meadow Lakes acreage parcel with limited trailer turnaround, a new-build subdivision home, and a downtown corridor townhome should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Wasilla against Anchorage, Palmer, Fairbanks, or Juneau, factor in acreage driveway access, Alaska Highway summer-window scheduling, new-build closing-date pressure, and whether your carrier has experience with Mat-Su Valley gravel-road final-mile deliveries. Wasilla\'s mix of acreage homes, new-build subdivisions, and rural inventory means delivery logistics vary dramatically — document your exact address type, driveway surface, and trailer turnaround limitations when requesting quotes. Households still weighing Alaska alternatives should cross-link to our Anchorage guide for urban hub comparison, our Palmer guide for agricultural heritage and safety, our Fairbanks guide for Interior affordability, and our Alaska statewide hub at /moving-to/alaska before committing to ZIP 99654.',
-        'Mat-Su Valley growth continues to reinforce Wasilla\'s position as Alaska\'s family relocation sweet spot — expanding school capacity, Parks Highway retail corridors, and new-build subdivision pipelines sustain long-term inbound confidence for households who want acreage living without Fairbanks\' extreme winter curve or Juneau\'s island logistics. Families from Washington and California discover that Wasilla delivers genuine Alaska community culture — hockey rinks, youth sports, and trail access — while maintaining Anchorage employment reach through a practical daily commute that generic state comparisons miss when they lump Mat-Su with remote Interior markets.',
+        'Mat-Su Valley growth continues to reinforce Wasilla\'s position as Alaska\'s family relocation sweet spot — expanding school capacity, Parks Highway retail corridors, and new-build subdivision pipelines sustain long-term inbound confidence for households who want acreage living without Fairbanks\' extreme winter curve or Juneau\'s island logistics. Families from Washington and California discover that Wasilla delivers genuine Alaska community culture — hockey rinks, youth sports, and trail access — while maintaining Anchorage employment reach through a practical daily commute that generic state rankings miss when they lump Mat-Su with remote Interior markets.',
         'Neighborhood selection within Wasilla often hinges on driveway access and acreage logistics awareness — topics every inbound mover should research alongside carrier quotes. Properties in established Wasilla corridors offer stronger paved-driveway final-mile access; Meadow Lakes and rural parcels deliver land value with gravel-road shuttle requirements. Your moving estimate should note driveway surface, trailer turnaround constraints, and new-build access road status when applicable, because carriers price accessorial risk differently once final-mile staging moves from the Parks Highway onto undeveloped acreage roads with limited summer maintenance.',
       ],
     },
@@ -126,7 +126,7 @@ export const wasillaAkContent: CityHubContent = {
       paragraphs: [
         'Matanuska-Susitna Borough is the primary jurisdiction for Wasilla city (ZIP 99654) and Palmer. Our Mat-Su Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with acreage shuttle deliveries, gravel-driveway accessorial protocols, and cross-state corporate closing coordination from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Mat-Su Valley Road System corridor. Pair a reputable interstate linehaul carrier with a Mat-Su Borough local crew for final-mile shuttle service when your acreage property, gravel driveway, or new-build access road requires it. Households still weighing Alaska corridors should cross-link to our Anchorage guide for urban hub comparison, our Palmer guide for agricultural heritage, our Fairbanks guide for Interior university culture, our Juneau guide for state-capital employment, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99654.',
-        'Family-focused living, acreage affordability, and Anchorage employment reach shape neighborhood preferences across Wasilla. Families often target Meadow Lakes and Parks Highway subdivisions for land access and school community culture. Remote workers gravitate toward acreage parcels with shop space and mountain views. Anchorage commuters frequently choose Wasilla over Anchorage proper for housing value while keeping medical and defense employment within daily reach. Wherever you land in Wasilla, equal cubic-footage quotes and written gravel-driveway access disclosure remain a practical safeguard against delivery-day disputes.',
+        'Family-focused living, acreage affordability, and Anchorage employment reach shape neighborhood preferences across Wasilla. Families often target Meadow Lakes and Parks Highway subdivisions for land access and school community culture. Remote workers gravitate toward acreage parcels with shop space and mountain views. Anchorage commuters frequently choose Wasilla over Anchorage proper for housing value while keeping medical and defense employment within daily reach. Wherever you land in Wasilla, equal cubic-footage quotes and written gravel-driveway access disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -178,7 +178,7 @@ export const wasillaAkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,7 +213,7 @@ export const wasillaAkContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, shop equipment, and outdoor gear. Adjust expectations upward for acreage shuttle staging, gravel-driveway accessorials, and peak-season May–September scheduling into ZIP 99654.',
     },
     {
-      question: 'When should I plan a move to Wasilla?',
+      question: 'What is the best time of year to move to Wasilla?',
       answer:
         'Late spring through early fall (May–September) typically offers the most reliable Alaska Highway access and gravel-driveway delivery conditions into the Mat-Su Valley. Summer aligns with Washington and California family relocations and new-build closing clusters — book 8–12 weeks ahead during peak windows. Winter moves face mud-season constraints and icy rural road conditions that can delay final-mile crews.',
     },

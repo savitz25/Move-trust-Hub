@@ -7,12 +7,12 @@ export const veronaWiContent: CityHubContent = {
     title:
       'Moving to Verona, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Verona in Dane County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Epic tech sandbox, Epic Systems campus, Verona Technology Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Verona in Dane County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Epic tech sandbox, Epic Systems campus, Verona Technology Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to verona wi',
       'verona wisconsin movers',
       'cost to move to verona wisconsin',
-      'moving companies verona wi',
+      'best moving companies verona wi',
       'relocating to dane county wi',
       'verona wi interstate moving cost 2026',
       'epic systems relocation movers',
@@ -81,15 +81,15 @@ export const veronaWiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dane County as Epic Systems transfer clusters, school-year closing windows, Verona Technology Park move-in peaks, and Illinois-Minnesota spillover family relocations compress I-90 and southwest Madison corridor schedules. Verona commands Madison metro premium tier pricing — linehaul and destination accessorials reflect Epic-driven demand density within Dane County. Epic-corridor HOA move-day reservations, Technology Park shuttle truck staging, and southwest Madison cul-de-sac long carries can add $400–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 53593 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dane County as Epic Systems transfer clusters, school-year closing windows, Verona Technology Park move-in peaks, and Illinois-Minnesota spillover family relocations compress I-90 and southwest Madison corridor schedules. Verona commands Madison metro premium tier pricing — linehaul and destination accessorials reflect Epic-driven demand density within Dane County. Epic-corridor HOA move-day reservations, Technology Park shuttle truck staging, and southwest Madison cul-de-sac long carries can add $400–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 53593 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Epic Systems campus transfer clusters, Dane County school-district closing windows, and Illinois-Minnesota spillover family relocations. August school-year peaks compress carrier availability on Verona Technology Park corridors and Epic-adjacent subdivisions. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Epic transfer closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida are consistently among the largest origin states for Verona relocations, driven by Epic Systems employment, Verona Technology Park spillover, Madison metro school outcomes, and households trading Chicagoland, Twin Cities, and coastal premiums for Dane County\'s epic tech sandbox inventory.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida consistently rank among the largest origin states for Verona relocations, driven by Epic Systems employment, Verona Technology Park spillover, Madison metro school outcomes, and households trading Chicagoland, Twin Cities, and coastal premiums for Dane County\'s epic tech sandbox inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const veronaWiContent: CityHubContent = {
       paragraphs: [
         'Dane County is the primary jurisdiction for Verona (ZIP 53593), Madison, Sun Prairie, and surrounding Epic-Madison metro communities. Our Dane County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Epic-corridor HOA shuttle deliveries, Verona Technology Park subdivision protocols, and southwest Madison cul-de-sac accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Verona Dane corridor. Pair a reputable interstate linehaul carrier with a Dane County local crew for final-mile shuttle service when your Epic-adjacent cul-de-sac, Technology Park townhome, or HOA-gated subdivision requires it. Households still weighing Wisconsin destinations should cross-link to our Madison guide for isthmus lake and UW-Madison comparison, our Sun Prairie guide for northeast Madison commuter-magnet inventory, our Brookfield guide for Milwaukee premium West suburb alternatives, our Appleton guide for Fox Valley powerhouse employment, our Green Bay guide for Titletown affordability, our Eau Claire guide for creative western Wisconsin character, our La Crosse guide for Mississippi bluff lifestyle, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53593.',
-        'Epic Systems employment density, Verona Technology Park spillover, and Illinois-Minnesota affordable-housing arbitrage shape neighborhood preferences across Verona. Epic professionals often target campus-adjacent corridors for deliberate commute alignment and transfer-schedule predictability. Families prioritizing newer-build inventory gravitate toward Technology Park subdivisions while preserving Dane County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose southwest Madison corridor ranches for established suburban character at lower carrying costs than coastal tech metros — though still at Madison metro premiums versus Fox Valley alternatives. Wherever you land in Verona, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Epic Systems employment density, Verona Technology Park spillover, and Illinois-Minnesota affordable-housing arbitrage shape neighborhood preferences across Verona. Epic professionals often target campus-adjacent corridors for deliberate commute alignment and transfer-schedule predictability. Families prioritizing newer-build inventory gravitate toward Technology Park subdivisions while preserving Dane County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose southwest Madison corridor ranches for established suburban character at lower carrying costs than coastal tech metros — though still at Madison metro premiums versus Fox Valley alternatives. Wherever you land in Verona, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const veronaWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const veronaWiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, dual-monitor workstations, and outdoor recreation gear. Adjust expectations upward for Epic-corridor HOA shuttle truck staging, Technology Park gate coordination, and southwest Madison cul-de-sac long carries.',
     },
     {
-      question: 'When should I plan a move to Verona?',
+      question: 'What is the best time of year to move to Verona?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Dane County on I-90 routes. Summer aligns with Epic transfer clusters and school-year closing windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois and Minnesota origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Dane County on I-90 routes. Summer aligns with Epic transfer clusters and school-year closing windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Illinois and Minnesota origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

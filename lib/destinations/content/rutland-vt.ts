@@ -7,12 +7,12 @@ export const rutlandVtContent: CityHubContent = {
     title:
       'Moving to Rutland, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Rutland in Rutland County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable central VT hub, mountain access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Rutland in Rutland County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable central VT hub, mountain access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to rutland vt',
       'rutland vt movers',
       'cost to move to rutland vermont',
-      'moving companies rutland vt',
+      'best moving companies rutland vt',
       'relocating to rutland county vt',
       'rutland vt interstate moving cost 2026',
       'killington corridor rutland relocation',
@@ -81,15 +81,15 @@ export const rutlandVtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Rutland County as Massachusetts and New York spillover closings, ski-season shoulder relocations, and summer family moves compress Route 4 and Route 7 schedules. New York origins benefit from shorter central Vermont distances; Massachusetts and Rhode Island relocations involve moderate Northeast corridor transit windows. Rutland downtown shuttle staging, Killington corridor mountain-road accessorials, and winter conditions can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 05701 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Rutland County as Massachusetts and New York spillover closings, ski-season shoulder relocations, and summer family moves compress Route 4 and Route 7 schedules. New York origins benefit from shorter central Vermont distances; Massachusetts and Rhode Island relocations involve moderate Northeast corridor transit windows. Rutland downtown shuttle staging, Killington corridor mountain-road accessorials, and winter conditions can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 05701 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with ski-season shoulder relocations, Massachusetts and New York spillover closings, and family moves before the school year. Spring and fall offer more flexible carrier windows on Route 4 and Route 7 routes. Book 6–10 weeks ahead for downtown Rutland closings and summer mountain-corridor move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, Rhode Island, Florida, and California are consistently among the largest origin states for Rutland relocations, driven by affordable housing demand, Killington corridor recreation access, healthcare employment, and households trading Boston and Albany premiums for central Vermont mountain-hub living.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, Rhode Island, Florida, and California consistently rank among the largest origin states for Rutland relocations, driven by affordable housing demand, Killington corridor recreation access, healthcare employment, and households trading Boston and Albany premiums for central Vermont mountain-hub living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const rutlandVtContent: CityHubContent = {
       paragraphs: [
         'Rutland County is the primary jurisdiction for Rutland city (ZIP 05701), Killington, Mendon, and surrounding central Vermont communities. Our Rutland County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown shuttle deliveries, mountain-corridor accessorial protocols, and foothill staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Rutland central Vermont corridor. Pair a reputable interstate linehaul carrier with a Rutland County local crew for final-mile shuttle service when your mountain-corridor property, downtown walk-up, or narrow foothill road requires it. Households still weighing Vermont corridors should cross-link to our Montpelier guide for capital-city comparison, our Middlebury guide for college-town charm, our St. Johnsbury guide for Northeast Kingdom gateway living, our Brattleboro guide for southern gateway corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05701.',
-        'Affordable housing demand, healthcare hiring, and Massachusetts-New York mountain-lifestyle spillover shape neighborhood preferences across Rutland. Recreation-focused buyers often target Killington corridor and Mendon foothill inventory. Healthcare professionals frequently choose downtown Rutland and North Main Street corridors. Value-conscious families gravitate toward established residential streets with good school access. Wherever you land in Rutland, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Affordable housing demand, healthcare hiring, and Massachusetts-New York mountain-lifestyle spillover shape neighborhood preferences across Rutland. Recreation-focused buyers often target Killington corridor and Mendon foothill inventory. Healthcare professionals frequently choose downtown Rutland and North Main Street corridors. Value-conscious families gravitate toward established residential streets with good school access. Wherever you land in Rutland, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const rutlandVtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const rutlandVtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, ski equipment, patio furniture, and home-office setups. Adjust expectations upward for Killington corridor mountain-road accessorials, downtown shuttle staging, and winter conditions.',
     },
     {
-      question: 'When should I plan a move to Rutland?',
+      question: 'What is the best time of year to move to Rutland?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Rutland County on Route 4 and Route 7 routes. Summer aligns with ski-season shoulder relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ski-season peaks, though snow-related accessorials may apply.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Rutland County on Route 4 and Route 7 routes. Summer aligns with ski-season shoulder relocations and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ski-season peaks, though snow-related accessorials may apply.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

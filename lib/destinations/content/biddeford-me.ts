@@ -7,12 +7,12 @@ export const biddefordMeContent: CityHubContent = {
     title:
       'Moving to Biddeford, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Biddeford in York County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Resurgent mill-district comeback, Saco River revival, Pepperell Mill Campus, downtown Main Street energy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Biddeford in York County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Resurgent mill-district comeback, Saco River revival, Pepperell Mill Campus, downtown Main Street energy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to biddeford me',
       'biddeford maine movers',
       'cost to move to biddeford maine',
-      'moving companies biddeford me',
+      'best moving companies biddeford me',
       'relocating to york county me',
       'biddeford me interstate moving cost 2026',
       'pepperell mill campus biddeford relocation',
@@ -81,15 +81,15 @@ export const biddefordMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into York County as Massachusetts and New Hampshire spillover closings, Old Orchard Beach summer tourism, and University of New England semester relocations compress I-95 and Route 1 schedules. Massachusetts and New Hampshire origins benefit from shorter Seacoast corridor distances; California, Texas, and Florida relocations involve longer transit windows and seasonal capacity pressure. Pepperell Mill Campus freight-elevator constraints, downtown walk-up stairwell carries, and Saco River corridor shuttle staging can add $350–$2,800 at destination. Ranges reflect Massachusetts, New Hampshire, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04005 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into York County as Massachusetts and New Hampshire spillover closings, Old Orchard Beach summer tourism, and University of New England semester relocations compress I-95 and Route 1 schedules. Massachusetts and New Hampshire origins benefit from shorter Seacoast corridor distances; California, Texas, and Florida relocations involve longer transit windows and seasonal capacity pressure. Pepperell Mill Campus freight-elevator constraints, downtown walk-up stairwell carries, and Saco River corridor shuttle staging can add $350–$2,800 at destination. Ranges reflect Massachusetts, New Hampshire, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04005 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts spillover closings, Old Orchard Beach summer traffic, and UNE semester transitions before the fall term. Spring and fall offer more flexible carrier windows on I-95 and Route 1 corridors. Book 6–10 weeks ahead for Pepperell Mill Campus closings and August peak windows when mill-district relocations compress carrier availability.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New Hampshire, New York, California, Texas, and Florida are consistently among the largest origin states for Biddeford relocations, driven by mill-district creative comeback energy, University of New England employment, Saco River waterfront revival, and households trading Boston and Portland premiums for Biddeford\'s resurgent downtown living.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New Hampshire, New York, California, Texas, and Florida consistently rank among the largest origin states for Biddeford relocations, driven by mill-district creative comeback energy, University of New England employment, Saco River waterfront revival, and households trading Boston and Portland premiums for Biddeford\'s resurgent downtown living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const biddefordMeContent: CityHubContent = {
       paragraphs: [
         'York County is the primary jurisdiction for Biddeford (ZIP 04005) and surrounding Saco-Biddeford metro communities. Our York County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pepperell Mill Campus loft deliveries, downtown walk-up accessorial protocols, and Saco River corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Biddeford mill-district corridor. Pair a reputable interstate linehaul carrier with a York County local crew for final-mile shuttle service when your mill loft, downtown walk-up, or narrow Saco River block requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our South Portland guide for waterfront commercial corridors, our Brunswick guide for Bowdoin college-town living, our Falmouth guide for affluent-suburban comparison, our Kennebunk guide for historic coastal luxury, our Bangor guide for central Maine value, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our Texas statewide hub, our Florida statewide hub, our California statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04005.',
-        'University of New England hiring, Pepperell Mill Campus creative economy growth, and Massachusetts-New York mill-district spillover shape neighborhood preferences across Biddeford. Healthcare and education professionals often target Hillcrest and downtown for UNE proximity. Creative-economy buyers gravitate toward Pepperell Mill Campus loft inventory. Families frequently choose suburban colonials with Saco River trail access. Remote workers from California and Texas target mill conversions for character and beach proximity. Wherever you land in Biddeford, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'University of New England hiring, Pepperell Mill Campus creative economy growth, and Massachusetts-New York mill-district spillover shape neighborhood preferences across Biddeford. Healthcare and education professionals often target Hillcrest and downtown for UNE proximity. Creative-economy buyers gravitate toward Pepperell Mill Campus loft inventory. Families frequently choose suburban colonials with Saco River trail access. Remote workers from California and Texas target mill conversions for character and beach proximity. Wherever you land in Biddeford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const biddefordMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const biddefordMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, artist studio materials, patio furniture, and home-office setups. Adjust expectations upward for Pepperell Mill Campus freight-elevator constraints, downtown walk-up stairwell carries, and Saco River corridor shuttle staging.',
     },
     {
-      question: 'When should I plan a move to Biddeford?',
+      question: 'What is the best time of year to move to Biddeford?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into York County on I-95 and Route 1 routes. Summer aligns with Massachusetts spillover closings, Old Orchard Beach tourism traffic, and UNE semester transitions (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but plan for weather-related scheduling flexibility on coastal Maine corridors.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into York County on I-95 and Route 1 routes. Summer aligns with Massachusetts spillover closings, Old Orchard Beach tourism traffic, and UNE semester transitions (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but plan for weather-related scheduling flexibility on coastal Maine corridors.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

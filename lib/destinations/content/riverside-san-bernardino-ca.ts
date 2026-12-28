@@ -7,12 +7,12 @@ export const riversideSanBernardinoCaContent: CityHubContent = {
     title:
       'Moving to Inland Empire, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Riverside, San Bernardino, or Moreno Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable SoCal housing, logistics & warehousing jobs, LA proximity. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Riverside, San Bernardino, or Moreno Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable SoCal housing, logistics & warehousing jobs, LA proximity. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to inland empire ca',
       'riverside san bernardino movers',
       'cost to move to riverside ca',
-      'moving companies inland empire california',
+      'best moving companies inland empire california',
       'relocating to moreno valley',
       'los angeles to inland empire moving',
       'inland empire interstate moving cost 2026',
@@ -28,8 +28,8 @@ export const riversideSanBernardinoCaContent: CityHubContent = {
   heroSubheadline:
     'The Inland Empire — anchored by Riverside, San Bernardino, and Moreno Valley — absorbs Southern California households priced out of Los Angeles and Orange County while keeping freeway access to LA employers, Ontario International Airport, and a booming logistics and warehousing economy along the I-10, I-15, and I-215 corridors. Master-planned suburbs in Corona, Rancho Cucamonga, and Eastvale deliver suburban growth, strong schools, and housing costs that remain among the most attainable in coastal-adjacent California. Our independent directory lets you compare FMCSA-licensed interstate movers serving Riverside and San Bernardino counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Riverside, San Bernardino, and the broader Inland Empire are among the highest-volume intrastate inbound corridors in California for 2026 — drawing Los Angeles and Orange County families seeking square footage, Bay Area households choosing affordable SoCal over leaving the state, Texas and Arizona relocations chasing logistics employment, and remote workers who want California wages with a manageable commute to coastal job centers. Whether you are relocating to a warehouse-district management role near Ontario, a healthcare position at Loma Linda University Medical Center, or a UC Riverside campus-area move, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Riverside, San Bernardino, and the broader Inland Empire rank among the highest-volume intrastate inbound corridors in California for 2026 — drawing Los Angeles and Orange County families seeking square footage, Bay Area households choosing affordable SoCal over leaving the state, Texas and Arizona relocations chasing logistics employment, and remote workers who want California wages with a manageable commute to coastal job centers. Whether you are relocating to a warehouse-district management role near Ontario, a healthcare position at Loma Linda University Medical Center, or a UC Riverside campus-area move, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Riverside, San Bernardino, Moreno Valley, Corona, Rancho Cucamonga, Fontana, and Redlands — with corridor context for shared I-10 and I-15 delivery lanes into Ontario, Jurupa Valley, and Highland. Interstate and intrastate shipments into the Inland Empire often involve LA-to-IE lane volume, summer heat loading windows, master-planned HOA move-day scheduling, warehouse-corridor traffic near Ontario and San Bernardino, and shuttle requirements in new Eastvale and Menifee subdivisions — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const riversideSanBernardinoCaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Riverside and San Bernardino counties. Los Angeles and Orange County intrastate origins benefit from short I-10 and I-15 corridor distances — often 1–2 transit days for smaller households. Bay Area, Texas, Arizona, and Washington origins involve longer windows. HOA move-in certificates, Ontario and Fontana warehouse-corridor shuttle staging, and summer heat scheduling can add $250–$1,500 at destination. Ranges reflect Los Angeles, Bay Area, Texas, Arizona, and Washington origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Riverside and San Bernardino counties. Los Angeles and Orange County intrastate origins benefit from short I-10 and I-15 corridor distances — often 1–2 transit days for smaller households. Bay Area, Texas, Arizona, and Washington origins involve longer windows. HOA move-in certificates, Ontario and Fontana warehouse-corridor shuttle staging, and summer heat scheduling can add $250–$1,500 at destination. Ranges reflect Los Angeles, Bay Area, Texas, Arizona, and Washington origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to the Inland Empire as LA spillover closings, logistics-sector hiring surges, and summer family moves converge on I-10 and I-15. Book 6–10 weeks ahead for intrastate LA moves and 8–12 weeks for Texas or Midwest origins. June–August heat frequently restricts loading crews to early-morning slots across Riverside and San Bernardino valleys — confirm scheduling language in your estimate.',
     },
     {
-      title: 'Prominent Inbound Origins',
-      body: 'Los Angeles, Orange County, Bay Area metros, Texas, Arizona, and Washington are consistently among the largest origin markets for Inland Empire relocations — driven by affordable SoCal housing migration, Amazon and logistics warehouse employment, UC Riverside and healthcare hiring, and households staying in California rather than relocating to Texas or Nevada.',
+      title: 'Top Inbound Origins',
+      body: 'Los Angeles, Orange County, Bay Area metros, Texas, Arizona, and Washington consistently rank among the largest origin markets for Inland Empire relocations — driven by affordable SoCal housing migration, Amazon and logistics warehouse employment, UC Riverside and healthcare hiring, and households staying in California rather than relocating to Texas or Nevada.',
     },
     {
       title: 'Local vs. Interstate',
@@ -168,7 +168,7 @@ export const riversideSanBernardinoCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -190,7 +190,7 @@ export const riversideSanBernardinoCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our LA-to-Moreno Valley intrastate move doubled our square footage for the same payment. Comparing four FMCSA-licensed carriers on identical inventory saved us $1,600 — and the Eastvale HOA move-in certificate fee was quoted upfront instead of surprising us on delivery day.',
+        'Our LA-to-Moreno Valley intrastate move doubled our square footage for the same payment. Comparing four carriers’ FMCSA records on identical inventory saved us $1,600 — and the Eastvale HOA move-in certificate fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Maria & Carlos R.',
       detail: 'Intra-California relocation from Torrance to Moreno Valley · June 2026',
     },
@@ -214,7 +214,7 @@ export const riversideSanBernardinoCaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate and intrastate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and outdoor gear common in Inland Empire suburban households. Adjust expectations upward for HOA shuttle trucks in Eastvale and Menifee, warehouse-corridor staging near Ontario, and long carries at foothill properties in Redlands and Highland with limited driveway turnaround.',
     },
     {
-      question: 'When should I plan a move to the Inland Empire?',
+      question: 'What is the best time of year to move to the Inland Empire?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows, though winter rain can occasionally slow loading. May through September is peak season with 15–25% higher pricing and tighter crew availability as LA spillover closings and logistics-sector hiring converge on Riverside and San Bernardino counties. Summer valley heat affects loading windows — if you must move June through August, book 8–12 weeks ahead and confirm early-morning scheduling language in your estimate.',
     },

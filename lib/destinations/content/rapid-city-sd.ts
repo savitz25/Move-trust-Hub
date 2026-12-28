@@ -7,12 +7,12 @@ export const rapidCitySdContent: CityHubContent = {
     title:
       'Moving to Rapid City, SD (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Rapid City in Pennington County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Gateway to the Black Hills, Mount Rushmore corridor, downtown revival, West Rapid growth, Black Hills adjacency. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Rapid City in Pennington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Gateway to the Black Hills, Mount Rushmore corridor, downtown revival, West Rapid growth, Black Hills adjacency. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to rapid city sd',
       'rapid city south dakota movers',
       'cost to move to rapid city south dakota',
-      'moving companies rapid city sd',
+      'best moving companies rapid city sd',
       'relocating to pennington county sd',
       'rapid city sd interstate moving cost 2026',
       'black hills rapid city relocation',
@@ -81,15 +81,15 @@ export const rapidCitySdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Pennington County as school-year closing clusters, summer tourism-season compressions, and Wyoming-Colorado spillover family relocations affect I-90 corridor schedules. Rapid City commands metro-tier pricing — linehaul and destination accessorials often exceed Spearfish and Box Elder from the same origin. West Rapid cul-de-sac shuttle truck staging, downtown Main Street long carries, and Black Hills mountain-pass accessorials can add $400–$3,500 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 57701 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Pennington County as school-year closing clusters, summer tourism-season compressions, and Wyoming-Colorado spillover family relocations affect I-90 corridor schedules. Rapid City commands metro-tier pricing — linehaul and destination accessorials often exceed Spearfish and Box Elder from the same origin. West Rapid cul-de-sac shuttle truck staging, downtown Main Street long carries, and Black Hills mountain-pass accessorials can add $400–$3,500 at destination. Ranges reflect Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 57701 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Pennington County school-district closing clusters, summer tourism employment transfers, and Wyoming-Colorado spillover family relocations. August school-year peaks compress carrier availability on I-90 and West Rapid corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for West Rapid closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Rapid City relocations, driven by Black Hills recreation access, no state income tax, tourism-and-healthcare employment density, and households trading Denver, Cheyenne, and coastal premiums for Pennington County\'s western-gateway inventory.',
+      title: 'Top Inbound States',
+      body: 'Minnesota, Iowa, Nebraska, Wyoming, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Rapid City relocations, driven by Black Hills recreation access, no state income tax, tourism-and-healthcare employment density, and households trading Denver, Cheyenne, and coastal premiums for Pennington County\'s western-gateway inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const rapidCitySdContent: CityHubContent = {
       paragraphs: [
         'Pennington County is the primary jurisdiction for Rapid City (ZIP 57701), Spearfish, Box Elder, and surrounding Black Hills communities. Our Pennington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with West Rapid cul-de-sac shuttle deliveries, downtown narrow-street protocols, Black Hills mountain-pass accessorials, and Ellsworth AFB housing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled western Plains lanes from Wyoming, Colorado, Nebraska, and Minnesota into the Rapid City Pennington corridor. Pair a reputable interstate linehaul carrier with a Pennington County local crew for final-mile shuttle service when your West Rapid cul-de-sac, downtown walk-up, or Black Hills hillside home requires it. Households still weighing South Dakota destinations should cross-link to our Spearfish guide for alpine sanctuary northern Black Hills comparison, our Box Elder guide for Ellsworth AFB military-corridor inventory, our Sioux Falls guide for Upper Midwest economic-engine living, our Harrisburg guide for master-planned suburban growth, our Brookings guide for SDSU college-town culture, and our South Dakota statewide hub at /moving-to/south-dakota for side-by-side comparison before you commit to ZIP 57701.',
-        'Tourism employment density, Monument Health healthcare hiring, and Wyoming-Colorado outdoor-lifestyle spillover shape neighborhood preferences across Rapid City. Corporate professionals often target West Rapid for newer-build inventory and deliberate school-corridor alignment. Families prioritizing downtown walkability gravitate toward Main Street corridors while preserving Pennington County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose West Rapid and Black Hills-adjacent ranches for recreation access at lower carrying costs than coastal and Front Range metros — though still at metro-tier premiums versus eastern South Dakota alternatives. Wherever you land in Rapid City, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Tourism employment density, Monument Health healthcare hiring, and Wyoming-Colorado outdoor-lifestyle spillover shape neighborhood preferences across Rapid City. Corporate professionals often target West Rapid for newer-build inventory and deliberate school-corridor alignment. Families prioritizing downtown walkability gravitate toward Main Street corridors while preserving Pennington County catchments. California, Texas, Colorado, New York, and Florida remote workers frequently choose West Rapid and Black Hills-adjacent ranches for recreation access at lower carrying costs than coastal and Front Range metros — though still at metro-tier premiums versus eastern South Dakota alternatives. Wherever you land in Rapid City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const rapidCitySdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const rapidCitySdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, outdoor recreation gear, and seasonal sports equipment. Adjust expectations upward for West Rapid cul-de-sac shuttle truck staging, downtown Main Street long carries, and Black Hills hillside driveway accessorials.',
     },
     {
-      question: 'When should I plan a move to Rapid City?',
+      question: 'What is the best time of year to move to Rapid City?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Pennington County on I-90 routes. Summer aligns with school-year closing clusters and tourism-season compressions (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks and Sturgis Rally traffic can compress carrier schedules from Wyoming and Colorado origins. Winter moves require flexible delivery windows and cold-weather handling protocols on I-90 and mountain-pass routes.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Pennington County on I-90 routes. Summer aligns with school-year closing clusters and tourism-season compressions (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks and Sturgis Rally traffic can compress carrier schedules from Wyoming and Colorado origins. Winter moves require flexible delivery windows and cold-weather handling protocols on I-90 and mountain-pass routes.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

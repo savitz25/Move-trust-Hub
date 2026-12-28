@@ -7,12 +7,12 @@ export const pittsburghPaContent: CityHubContent = {
     title:
       'Moving to Pittsburgh, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Pittsburgh in Allegheny County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech, robotics, and healthcare boom, affordable housing, cultural revival. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Pittsburgh in Allegheny County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tech, robotics, and healthcare boom, affordable housing, cultural revival. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to pittsburgh pa',
       'pittsburgh pa movers',
       'cost to move to pittsburgh pennsylvania',
-      'moving companies pittsburgh pa',
+      'best moving companies pittsburgh pa',
       'relocating to allegheny county pa',
       'pittsburgh pa interstate moving cost 2026',
       'allegheny county pa movers',
@@ -81,15 +81,15 @@ export const pittsburghPaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Allegheny County as tech hiring cycles, healthcare recruitment, and family relocations before the school year compress I-76 and I-79 schedules. Ohio and West Virginia origins benefit from shorter corridor distances; California and Texas robotics relocations involve longer transit windows. Pittsburgh\'s hillside neighborhoods, bridge-crossing final-mile logistics, and Lawrenceville street-access constraints can add shuttle staging and long-carry fees at destination. Ranges reflect New York, New Jersey, California, Ohio, Maryland, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 15222 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into Allegheny County as tech hiring cycles, healthcare recruitment, and family relocations before the school year compress I-76 and I-79 schedules. Ohio and West Virginia origins benefit from shorter corridor distances; California and Texas robotics relocations involve longer transit windows. Pittsburgh\'s hillside neighborhoods, bridge-crossing final-mile logistics, and Lawrenceville street-access constraints can add shuttle staging and long-carry fees at destination. Ranges reflect New York, New Jersey, California, Ohio, Maryland, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 15222 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with university faculty hiring, healthcare recruitment windows, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-76 and I-79 Appalachian routes. Book 6–10 weeks ahead for Lawrenceville loft closings and Cranberry Township new-construction deliveries during summer peak.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, California, Ohio, and Maryland are consistently among the largest origin states for Pittsburgh relocations, driven by robotics and tech hiring, UPMC healthcare recruitment, Northeast affordability spillover, and remote workers trading coastal housing premiums for three-rivers cultural amenities.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, California, Ohio, and Maryland consistently rank among the largest origin states for Pittsburgh relocations, driven by robotics and tech hiring, UPMC healthcare recruitment, Northeast affordability spillover, and remote workers trading coastal housing premiums for three-rivers cultural amenities.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const pittsburghPaContent: CityHubContent = {
       paragraphs: [
         'Pittsburgh has reinvented itself as one of the Northeast\'s most durable tech-and-healthcare relocation markets — a three-rivers city where Carnegie Mellon robotics research, University of Pittsburgh medical innovation, and a dense cluster of autonomous-vehicle and AI startups attract engineers and researchers who discover housing costs a fraction of San Francisco, Boston, or Northern Virginia. UPMC\'s expanding hospital network, Allegheny Health Network clinical hiring, and PNC and BNY Mellon finance employment add professional depth beyond pure technology. Meanwhile, Lawrenceville\'s restaurant row, the Strip District\'s market culture, the Cultural District\'s theater scene, and professional sports traditions give Pittsburgh urban texture that many Sun Belt alternatives lack.',
         'The inbound mix reflects that value proposition. California and New York tech professionals relocate for robotics corridor roles and discover they can afford a Shadyside townhouse or Squirrel Hill single-family for what a studio costs in Manhattan. Healthcare workers from Maryland and New Jersey join UPMC campuses and target South Oakland, Bloomfield, or Mount Lebanon neighborhoods with hospital proximity. Remote workers from D.C. and Philadelphia trade longer commutes for three-bedroom Cranberry Township inventory at meaningfully lower price points. Compared to Philadelphia\'s denser rowhome grid or Harrisburg\'s government-corridor profile, Pittsburgh skews toward tech hiring, healthcare employment, hillside geography, and neighborhoods where cultural revival meets Midwestern affordability.',
-        'Allegheny County\'s development footprint extends well beyond downtown ZIP 15222. Lawrenceville and the Strip District capture warehouse-conversion and walkable urban growth. Shadyside, Squirrel Hill, and Highland Park offer established residential character with strong school corridors. Mount Lebanon, Bethel Park, and Upper St. Clair deliver well-regarded suburban schools minutes from the city. Cranberry Township and Wexford along I-79 attract families seeking newer-build inventory with robotics-corridor commute access. Each address type creates different final-mile logistics — a downtown riverfront condo, a Lawrenceville narrow-street rowhouse, and a Mount Washington hillside property should never share the same accessorial assumptions on a moving estimate.',
+        'Allegheny County\'s development footprint extends well beyond downtown ZIP 15222. Lawrenceville and the Strip District capture warehouse-conversion and walkable urban growth. Shadyside, Squirrel Hill, and Highland Park offer established residential character with strong school corridors. Mount Lebanon, Bethel Park, and Upper St. Clair deliver top-rated suburban schools minutes from the city. Cranberry Township and Wexford along I-79 attract families seeking newer-build inventory with robotics-corridor commute access. Each address type creates different final-mile logistics — a downtown riverfront condo, a Lawrenceville narrow-street rowhouse, and a Mount Washington hillside property should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Pittsburgh against Philadelphia, Cleveland, or Morgantown, factor in among Pennsylvania\'s strongest robotics-and-healthcare hiring momentum, bridge-and-hillside delivery complexity that flat suburban metros avoid, and whether your carrier maintains direct I-76 and I-79 linehaul from your origin state. Pittsburgh\'s growth means delivery logistics vary dramatically between a downtown ZIP 15222 high-rise, a Lawrenceville loft on a narrow street, and a Cranberry Township cul-de-sac — document your exact address type when requesting quotes.',
       ],
     },
@@ -120,7 +120,7 @@ export const pittsburghPaContent: CityHubContent = {
       paragraphs: [
         'Allegheny County is coterminous with the City of Pittsburgh and serves ZIP 15222, Lawrenceville, Shadyside, Squirrel Hill, Mount Lebanon, Cranberry Township, and the full three-rivers metro footprint. Our Allegheny County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with bridge-crossing deliveries, hillside shuttle protocols, and robotics-corridor corporate relocations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, California, Ohio, and Maryland into the I-76 and I-79 Western Pennsylvania corridor. Pair a reputable interstate linehaul carrier with an Allegheny County local crew for final-mile shuttle service when your hillside property, downtown condo, or narrow Lawrenceville street requires it. Households still weighing Pennsylvania corridors should cross-link to our Philadelphia guide for dense urban rowhome comparison, our Harrisburg guide for state-government employment, our Erie guide for Lake Erie northwest markets, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 15222.',
-        'Pittsburgh\'s UPMC campus network, Carnegie Mellon research corridor, and expanding Strip District and Lawrenceville development shape neighborhood demand across Allegheny County. Robotics and tech professionals often target Lawrenceville, Shadyside, and East Liberty warehouse conversions. Healthcare workers cluster near Oakland hospital campuses and South Side riverfront inventory. Families frequently choose Mount Lebanon, Upper St. Clair, and Cranberry Township for school quality and suburban space. Wherever you land in Allegheny County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Pittsburgh\'s UPMC campus network, Carnegie Mellon research corridor, and expanding Strip District and Lawrenceville development shape neighborhood demand across Allegheny County. Robotics and tech professionals often target Lawrenceville, Shadyside, and East Liberty warehouse conversions. Healthcare workers cluster near Oakland hospital campuses and South Side riverfront inventory. Families frequently choose Mount Lebanon, Upper St. Clair, and Cranberry Township for school quality and suburban space. Wherever you land in Allegheny County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const pittsburghPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const pittsburghPaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for hillside shuttle trucks, downtown Pittsburgh elevator fees, Lawrenceville narrow-street accessorials, and bridge-crossing final-mile staging.',
     },
     {
-      question: 'When should I plan a move to Pittsburgh?',
+      question: 'What is the best time of year to move to Pittsburgh?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into Allegheny County on I-76 and I-79 routes. Summer aligns with tech hiring cycles and family relocations before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter weather on Appalachian corridors can extend transit windows from November through March.',
+        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into Allegheny County on I-76 and I-79 routes. Summer aligns with tech hiring cycles and family relocations before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter weather on Appalachian corridors can extend transit windows from November through March.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

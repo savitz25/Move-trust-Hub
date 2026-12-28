@@ -7,12 +7,12 @@ export const hurricaneTeaysValleyWvContent: CityHubContent = {
     title:
       'Moving to Hurricane & Teays Valley, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hurricane and Teays Valley in Putnam County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. I-64 suburban growth, strong schools, and family-friendly communities west of Charleston. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hurricane and Teays Valley in Putnam County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. I-64 suburban growth, strong schools, and family-friendly communities west of Charleston. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hurricane wv',
       'teays valley wv movers',
       'cost to move to hurricane west virginia',
-      'moving companies putnam county wv',
+      'best moving companies putnam county wv',
       'relocating to teays valley wv',
       'hurricane teays valley interstate moving cost 2026',
       'putnam county wv family suburbs',
@@ -81,15 +81,15 @@ export const hurricaneTeaysValleyWvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–August) typically adds 10–20% to interstate linehaul rates into Putnam County as family relocations before the school year and Charleston-metro spillover closings compress I-64 schedules. Kentucky and Ohio origins benefit from shorter corridor distances; California relocations involve longer transit windows. Hurricane and Teays Valley new-build subdivisions and rural Putnam properties can add shuttle staging, HOA move-in fees, and long-carry charges at destination. Ranges reflect Virginia, Kentucky, Ohio, North Carolina, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 25526 deliveries.',
+    'Peak season (May–August) typically adds 10–20% to interstate linehaul rates into Putnam County as family relocations before the school year and Charleston-metro spillover closings compress I-64 schedules. Kentucky and Ohio origins benefit from shorter corridor distances; California relocations involve longer transit windows. Hurricane and Teays Valley new-build subdivisions and rural Putnam properties can add shuttle staging, HOA move-in fees, and long-carry charges at destination. Ranges reflect Virginia, Kentucky, Ohio, North Carolina, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 25526 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with family relocations targeting Putnam County\'s strong school districts before the academic year and Charleston-metro spillover home closings in Teays Valley subdivisions. Spring and fall offer more flexible carrier windows on I-64 routes. Book 6–10 weeks ahead for summer builder closings along the US-35 corridor.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'West Virginia, Virginia, Kentucky, Ohio, and North Carolina are consistently among the largest origin states for Hurricane and Teays Valley relocations, driven by Charleston-metro spillover, I-64 corridor suburban growth, school-quality priorities, and families trading larger-metro costs for Putnam County family-friendly communities.',
+      title: 'Top Inbound States',
+      body: 'West Virginia, Virginia, Kentucky, Ohio, and North Carolina consistently rank among the largest origin states for Hurricane and Teays Valley relocations, driven by Charleston-metro spillover, I-64 corridor suburban growth, school-quality priorities, and families trading larger-metro costs for Putnam County family-friendly communities.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const hurricaneTeaysValleyWvContent: CityHubContent = {
       paragraphs: [
         'Putnam County is the primary jurisdiction for Hurricane (ZIP 25526), Teays Valley, Scott Depot, Buffalo, and the greater I-64 western West Virginia corridor. Our Putnam County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Teays Valley subdivision deliveries, Charleston spillover family relocations, and rural acreage shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Kentucky, Ohio, and North Carolina into the I-64 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Putnam County local crew for final-mile shuttle service when your subdivision, new-build community, or rural property requires it. Households still weighing I-64 suburban corridors should cross-link to our Charleston guide for Kanawha County capital-city employment, our Bridgeport guide for Harrison County schools, our Morgantown guide for WVU research-market comparison, our Fredericksburg & Culpeper guide for Virginia I-64 commuter alternatives, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 25526.',
-        'Hurricane and Teays Valley\'s Charleston-metro commute corridor, Putnam County school reputation, and I-64 retail growth shape neighborhood demand across the county. Families with Charleston employment often target Teays Valley and Scott Depot subdivisions for school-district value. Healthcare professionals may choose Hurricane neighborhoods for I-64 hospital-campus access. Remote workers frequently select master-planned communities with fiber-ready infrastructure. Wherever you land in Putnam County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Hurricane and Teays Valley\'s Charleston-metro commute corridor, Putnam County school reputation, and I-64 retail growth shape neighborhood demand across the county. Families with Charleston employment often target Teays Valley and Scott Depot subdivisions for school-district value. Healthcare professionals may choose Hurricane neighborhoods for I-64 hospital-campus access. Remote workers frequently select master-planned communities with fiber-ready infrastructure. Wherever you land in Putnam County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const hurricaneTeaysValleyWvContent: CityHubContent = {
     },
     {
       title: 'Moving to Bridgeport guide',
-      description: 'Harrison County aerospace suburbs and prominent-school family communities.',
+      description: 'Harrison County aerospace suburbs and top-school family communities.',
       href: '/moving-to/west-virginia/bridgeport-wv',
     },
     {
@@ -187,7 +187,7 @@ export const hurricaneTeaysValleyWvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -228,9 +228,9 @@ export const hurricaneTeaysValleyWvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and playroom equipment. Adjust expectations upward for Teays Valley shuttle trucks, new-subdivision accessorials, and summer school-calendar delivery peaks.',
     },
     {
-      question: 'When should I plan a move to Hurricane or Teays Valley?',
+      question: 'What is the best time of year to move to Hurricane or Teays Valley?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Putnam County on I-64 routes. Summer aligns with family relocations targeting strong school districts before the academic year (May–August) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Putnam County on I-64 routes. Summer aligns with family relocations targeting strong school districts before the academic year (May–August) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

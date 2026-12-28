@@ -7,12 +7,12 @@ export const midlandOdessaTxContent: CityHubContent = {
     title:
       'Moving to Midland–Odessa, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Midland or Odessa? Compare FMCSA-licensed movers serving Midland and Ector counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Midland or Odessa? Compare movers’ FMCSA records for Midland and Ector counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to midland odessa tx',
       'midland odessa movers',
       'cost to move to midland texas',
-      'moving companies odessa tx',
+      'best moving companies odessa tx',
       'relocating to permian basin',
       'midland interstate moving cost 2026',
       'odessa energy sector relocation',
@@ -25,7 +25,7 @@ export const midlandOdessaTxContent: CityHubContent = {
       '2026 interstate moving costs to Midland Odessa TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Midland and Odessa — the twin anchors of the Permian Basin energy corridor — combine oil-and-gas job growth, no state income tax, and West Texas prairie living in a metro that cycles with energy markets yet consistently draws inbound professionals from California, Oklahoma, Louisiana, and across Texas. Energy-sector transferees, field-service crews, and families relocating for housing affordability relative to Houston and DFW are among the largest inbound groups in 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Midland and Ector County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Midland and Odessa — the twin anchors of the Permian Basin energy corridor — combine oil-and-gas job growth, no state income tax, and West Texas prairie living in a metro that cycles with energy markets yet consistently draws inbound professionals from California, Oklahoma, Louisiana, and across Texas. Energy-sector transferees, field-service crews, and families relocating for housing affordability relative to Houston and DFW rank among the largest inbound groups in 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Midland and Ector County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a Permian Basin energy-sector transfer, relocating from California or Louisiana for West Texas employment, or moving a family into a Greenwood or west Odessa suburban home during a housing upswing, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Midland–Odessa moves involve Permian Basin logistics that generic state guides overlook: I-20 corridor routing between the twin cities, energy-boom housing-cycle carrier crunches, limited inventory during boom periods, and dust-storm loading delays on prairie properties — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const midlandOdessaTxContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Energy-sector boom cycles tighten both housing inventory and carrier availability in the Permian Basin — book 8–10 weeks ahead during upswing periods. I-20 corridor traffic between Midland and Odessa, long-driveway shuttle trucks on prairie properties, and temporary-housing delivery coordination can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from California, Oklahoma, Louisiana, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Energy-sector boom cycles tighten both housing inventory and carrier availability in the Permian Basin — book 8–10 weeks ahead during upswing periods. I-20 corridor traffic between Midland and Odessa, long-driveway shuttle trucks on prairie properties, and temporary-housing delivery coordination can add $300–$1,500 at destination. Ranges reflect 2026–2027 quote patterns from California, Oklahoma, Louisiana, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'Energy-boom hiring cycles drive year-round relocation volume, with spring and fall offering the most predictable carrier windows. Summer family moves before the school year still compress schedules. Housing upswings can spike demand faster than carrier capacity — book early when your employer sets a fixed field-start date.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Oklahoma, Louisiana, and in-state Texas are consistently among the largest origin markets for Midland–Odessa relocations, driven by Permian Basin energy employment, oilfield services hiring, no state income tax, and professionals seeking housing relative to Houston and coastal Texas metros.',
+      title: 'Top Inbound States',
+      body: 'California, Oklahoma, Louisiana, and in-state Texas consistently rank among the largest origin markets for Midland–Odessa relocations, driven by Permian Basin energy employment, oilfield services hiring, no state income tax, and professionals seeking housing relative to Houston and coastal Texas metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const midlandOdessaTxContent: CityHubContent = {
     {
       heading: 'Why families and professionals are moving to Midland–Odessa in 2026',
       paragraphs: [
-        'The Permian Basin twin cities anchor America\'s most active onshore energy corridor — a metro pairing that cycles with oil and gas markets yet consistently absorbs inbound professionals from California, Louisiana, Oklahoma, and across Texas seeking no state income tax, strong energy-sector wages, and housing costs that remain below Houston and DFW during most market phases. Downtown Midland and the Wadley corridor draw corporate energy professionals into walkable urban cores; west Odessa and Greenwood offer suburban inventory popular with field-service families; Gardendale and Martin County spillover serve households comparing twin-city alternatives. For California and Louisiana transplants, the combination of energy employment, Texas tax advantages, and prairie lifestyle space makes Midland–Odessa a prominent West Texas inbound destination in 2026 migration data.',
+        'The Permian Basin twin cities anchor America\'s most active onshore energy corridor — a metro pairing that cycles with oil and gas markets yet consistently absorbs inbound professionals from California, Louisiana, Oklahoma, and across Texas seeking no state income tax, strong energy-sector wages, and housing costs that remain below Houston and DFW during most market phases. Downtown Midland and the Wadley corridor draw corporate energy professionals into walkable urban cores; west Odessa and Greenwood offer suburban inventory popular with field-service families; Gardendale and Martin County spillover serve households comparing twin-city alternatives. For California and Louisiana transplants, the combination of energy employment, Texas tax advantages, and prairie lifestyle space makes Midland–Odessa a top West Texas inbound destination in 2026 migration data.',
         'The inbound mix reflects that employment profile. Energy-sector transferees from Houston and Louisiana discover they can secure housing in Midland or Odessa during moderate-cycle periods at fractions of Gulf Coast metro costs. California professionals move east on I-10 and I-20 seeking Permian Basin field operations and corporate roles. Compared to Lubbock\'s university-driven stability or El Paso\'s border-metro character, Midland–Odessa skews toward oil-and-gas, oilfield services, and logistics employment with housing and carrier demand that tracks energy market cycles.',
         'If you are comparing Midland–Odessa against Lubbock or Houston, factor in boom-cycle carrier crunches, temporary-housing coordination during housing shortages, and whether your carrier maintains direct Permian Basin linehaul from your origin state. Delivery logistics vary dramatically between a downtown Midland condo, a west Odessa new-build, and a Martin County acreage property — document your exact address type and expected housing timeline when requesting quotes.',
       ],
@@ -125,7 +125,7 @@ export const midlandOdessaTxContent: CityHubContent = {
       paragraphs: [
         'Downtown Midland and the Wadley corridor form the corporate energy inbound core — walkable urban amenities, professional dining, and a demographic that skews toward energy executives, field supervisors, and corporate transferees. Moving here means planning around mixed-use building logistics, I-20 corridor traffic between the twin cities, and boom-cycle housing competition that can delay lease start dates. Carriers experienced with Midland urban deliveries save scheduling disputes.',
         'West Odessa and Greenwood concentrate newer suburban homes, family-oriented schools, and value-oriented inventory along the I-20 growth corridor between the twin cities. These deliveries typically offer straightforward suburban trailer access — though energy-boom periods can still compress carrier windows. Older Odessa neighborhoods near the historic downtown offer affordable housing stock with narrower streets that may require shuttle trucks.',
-        'Gardendale, Stanton, and Martin County spillover offer acreage properties and prairie homes popular with energy families seeking space beyond the twin-city core. Whichever Permian Basin neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises. Browse our Texas statewide hub to compare Midland–Odessa with Lubbock, Houston, El Paso, and DFW before finalizing your destination.',
+        'Gardendale, Stanton, and Martin County spillover offer acreage properties and prairie homes popular with energy families seeking space beyond the twin-city core. Whichever Permian Basin neighborhood you choose, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises. Browse our Texas statewide hub to compare Midland–Odessa with Lubbock, Houston, El Paso, and DFW before finalizing your destination.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const midlandOdessaTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,7 +213,7 @@ export const midlandOdessaTxContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, field-gear, patio furniture, and home-office setups. Adjust expectations upward for west Odessa shuttle trucks, Martin County long-driveway accessorials, and boom-cycle scheduling premiums when housing demand spikes.',
     },
     {
-      question: 'When should I plan a move to Midland–Odessa?',
+      question: 'What is the best time of year to move to Midland–Odessa?',
       answer:
         'Spring (March–May) and fall (September–November) typically offer the most predictable carrier availability into Midland and Ector counties. Energy-boom hiring can drive year-round volume that compresses schedules regardless of season — book 8–10 weeks ahead during upswing periods. West Texas dust storms can delay loading in any season.',
     },

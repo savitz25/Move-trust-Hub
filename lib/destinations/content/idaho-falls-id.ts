@@ -7,12 +7,12 @@ export const idahoFallsIdContent: CityHubContent = {
     title:
       'Moving to Idaho Falls, ID (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Idaho Falls or the greater Bonneville County corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Idaho Falls or the greater Bonneville County corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to idaho falls id',
       'idaho falls movers',
       'cost to move to idaho falls',
-      'moving companies idaho falls',
+      'best moving companies idaho falls',
       'relocating to eastern idaho',
       'bonneville county movers',
       'idaho falls interstate moving cost 2026',
@@ -27,8 +27,8 @@ export const idahoFallsIdContent: CityHubContent = {
   heroSubheadline:
     'Idaho Falls continues to attract professionals, families, and outdoor enthusiasts drawn by Idaho National Laboratory employment, strong wage growth, affordable housing, and gateway access to Yellowstone and Grand Teton national parks. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bonneville, Jefferson, and Madison counties across eastern Idaho. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Idaho Falls and the surrounding eastern Idaho corridor are among the fastest-growing inbound markets outside the Treasure Valley for 2026. Whether you are relocating from California, Washington, Utah, or Texas for an INL transfer, healthcare role, or outdoor lifestyle upgrade, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Idaho Falls and the surrounding eastern Idaho corridor rank among the fastest-growing inbound markets outside the Treasure Valley for 2026. Whether you are relocating from California, Washington, Utah, or Texas for an INL transfer, healthcare role, or outdoor lifestyle upgrade, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Idaho Falls, Ammon, Shelley, Rigby, Rexburg, and communities across Bonneville, Jefferson, and Madison counties. Interstate shipments into eastern Idaho often involve I-15 corridor scheduling, summer national-park tourism volume, and INL-area security coordination — all of which affect your final price if they are not disclosed upfront.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const idahoFallsIdContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Summer national-park tourism (June–August) typically adds 10–20% to eastern Idaho interstate schedules as carriers balance Yellowstone corridor volume. INL and healthcare relocations run year-round. Ranges reflect California, Washington, Utah, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Summer national-park tourism (June–August) typically adds 10–20% to eastern Idaho interstate schedules as carriers balance Yellowstone corridor volume. INL and healthcare relocations run year-round. Ranges reflect California, Washington, Utah, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'June–August sees the tightest carrier availability as Yellowstone and Grand Teton tourism overlaps with family relocations. INL and hospital hiring cycles also peak in spring and fall — book 6–10 weeks ahead for summer closings.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Utah, and Texas are consistently among the largest origin states for Idaho Falls relocations, driven by INL transfers, healthcare professionals, BYU-Idaho/Rexburg spillover, and buyers seeking affordable eastern Idaho living with national-park access.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Utah, and Texas consistently rank among the largest origin states for Idaho Falls relocations, driven by INL transfers, healthcare professionals, BYU-Idaho/Rexburg spillover, and buyers seeking affordable eastern Idaho living with national-park access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -127,8 +127,8 @@ export const idahoFallsIdContent: CityHubContent = {
     {
       title: '2026 Full Moving Guide to Idaho Falls',
       description:
-        'Neighborhoods, INL timing, Yellowstone corridor prep, and a printable mover-checking checklist.',
-      href: '/insurance/resources/guides/moving-to-idaho-falls-2026',
+        'Neighborhoods, INL timing, Yellowstone corridor prep, and a printable checklist for checking movers.',
+      href: 'https://www.insurancetrusthub.com/resources/guides/moving-to-idaho-falls-2026',
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
@@ -137,7 +137,7 @@ export const idahoFallsIdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -169,7 +169,7 @@ export const idahoFallsIdContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our INL relocation timeline was tight, but comparing three FMCSA-licensed carriers on identical inventory saved us $1,800 and got us a binding not-to-exceed quote.',
+        'Our INL relocation timeline was tight, but comparing three carriers’ FMCSA records on identical inventory saved us $1,800 and got us a binding not-to-exceed quote.',
       name: 'Andrew & Lisa P.',
       detail: 'Relocated from California to Idaho Falls · March 2026',
     },
@@ -193,9 +193,9 @@ export const idahoFallsIdContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include boxes, outdoor furniture, garage contents, and basement storage. Adjust expectations upward for rural long carries, INL security scheduling, and summer national-park corridor delays.',
     },
     {
-      question: 'When should I plan a move to Idaho Falls?',
+      question: 'What is the best time of year to move to Idaho Falls?',
       answer:
-        'March–May and September–November offer greater carrier availability and moderate weather on I-15. June–August aligns with Yellowstone tourism and can extend delivery windows 2–5 days. Winter moves are generally reliable on plowed corridors but build flexibility for occasional US-20 pass conditions.',
+        'March–May and September–November offer the best carrier availability and moderate weather on I-15. June–August aligns with Yellowstone tourism and can extend delivery windows 2–5 days. Winter moves are generally reliable on plowed corridors but build flexibility for occasional US-20 pass conditions.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

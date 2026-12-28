@@ -7,12 +7,12 @@ export const concordNhContent: CityHubContent = {
     title:
       'Moving to Concord, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Concord in Merrimack County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital, walkable downtown, government and healthcare jobs, no state income tax. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Concord in Merrimack County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. State capital, walkable downtown, government and healthcare jobs, no state income tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to concord nh',
       'concord nh movers',
       'cost to move to concord new hampshire',
-      'moving companies concord nh',
+      'best moving companies concord nh',
       'relocating to merrimack county nh',
       'concord nh interstate moving cost 2026',
       'concord nh state capital relocation',
@@ -81,15 +81,15 @@ export const concordNhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Merrimack County as capital-region closings, healthcare hiring transitions, and summer family moves compress I-93 schedules. Massachusetts origins benefit from manageable corridor distances; New York, Connecticut, and California relocations involve longer transit windows. Concord downtown walk-up long carries, West End Victorian shuttle staging, and legislative-session scheduling can add $350–$2,400 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 03301 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Merrimack County as capital-region closings, healthcare hiring transitions, and summer family moves compress I-93 schedules. Massachusetts origins benefit from manageable corridor distances; New York, Connecticut, and California relocations involve longer transit windows. Concord downtown walk-up long carries, West End Victorian shuttle staging, and legislative-session scheduling can add $350–$2,400 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 03301 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with capital-region closings, healthcare hiring transitions, and family relocations before the school year. Legislative-session months (January–June) can compress downtown scheduling. Book 6–10 weeks ahead for West End and downtown closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, Connecticut, and California are consistently among the largest origin states for Concord relocations, driven by state-government employment, Concord Hospital healthcare hiring, walkable capital-city lifestyle, tax-advantaged living, and households trading Boston and Hartford premiums for Merrimack County value.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, Connecticut, and California consistently rank among the largest origin states for Concord relocations, driven by state-government employment, Concord Hospital healthcare hiring, walkable capital-city lifestyle, tax-advantaged living, and households trading Boston and Hartford premiums for Merrimack County value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const concordNhContent: CityHubContent = {
       paragraphs: [
         'Merrimack County is the primary jurisdiction for Concord city (ZIP 03301) and surrounding capital-region communities. Our Merrimack County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Concord downtown walk-up deliveries, West End Victorian shuttle accessorial protocols, and capital-region closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Concord capital corridor. Pair a reputable interstate linehaul carrier with a Merrimack County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow downtown street requires it. Households still weighing New Hampshire corridors should cross-link to our Manchester guide for urban Millyard comparison, our Nashua guide for border-commuter value, our Portsmouth guide for Seacoast prestige, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03301.',
-        'State-government hiring, Concord Hospital healthcare demand, and Massachusetts capital-region spillover shape neighborhood preferences across Concord. Government employees often target downtown and West End inventory for State House proximity. Healthcare workers frequently choose Heights and East Concord neighborhoods near Concord Hospital. Families gravitate toward established suburban blocks with Merrimack County school access. Wherever you land in Concord, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'State-government hiring, Concord Hospital healthcare demand, and Massachusetts capital-region spillover shape neighborhood preferences across Concord. Government employees often target downtown and West End inventory for State House proximity. Healthcare workers frequently choose Heights and East Concord neighborhoods near Concord Hospital. Families gravitate toward established suburban blocks with Merrimack County school access. Wherever you land in Concord, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -137,12 +137,12 @@ export const concordNhContent: CityHubContent = {
     },
     {
       title: 'Moving to Nashua guide',
-      description: 'widely known border city and Boston-commuter comparison.',
+      description: '#1 ranked border city and Boston-commuter comparison.',
       href: '/moving-to/new-hampshire/nashua-nh',
     },
     {
       title: 'Moving to Bedford guide',
-      description: 'Affluent suburb and prominent-school southern-border comparison.',
+      description: 'Affluent suburb and top-school southern-border comparison.',
       href: '/moving-to/new-hampshire/bedford-nh',
     },
     {
@@ -167,7 +167,7 @@ export const concordNhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -202,9 +202,9 @@ export const concordNhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office setups, and patio furniture. Adjust expectations upward for downtown walk-up long carries, West End Victorian shuttle staging, and legislative-session scheduling constraints.',
     },
     {
-      question: 'When should I plan a move to Concord?',
+      question: 'What is the best time of year to move to Concord?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Merrimack County on I-93 routes. Summer aligns with capital-region closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Legislative-session months (January–June) can add downtown scheduling complexity.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Merrimack County on I-93 routes. Summer aligns with capital-region closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Legislative-session months (January–June) can add downtown scheduling complexity.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

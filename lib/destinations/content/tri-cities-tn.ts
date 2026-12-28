@@ -7,13 +7,13 @@ export const triCitiesTnContent: CityHubContent = {
     title:
       'Moving to Johnson City / Kingsport, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to the Tri-Cities? Compare FMCSA-licensed movers serving Washington and Sullivan counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to the Tri-Cities? Compare movers’ FMCSA records for Washington and Sullivan counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to tri cities tn',
       'johnson city movers',
       'kingsport tennessee movers',
       'cost to move to tri cities tn',
-      'moving companies johnson city tn',
+      'best moving companies johnson city tn',
       'relocating to washington county tn',
       'tri cities interstate moving cost 2026',
       'etsu relocation movers',
@@ -34,22 +34,22 @@ export const triCitiesTnContent: CityHubContent = {
   routeLinks: [
     {
       label: 'Florida → Tri-Cities',
-      href: '/from-florida-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈680 miles',
     },
     {
       label: 'North Carolina → Tri-Cities',
-      href: '/from-north-carolina-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈120 miles',
     },
     {
       label: 'Virginia → Tri-Cities',
-      href: '/from-virginia-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈90 miles',
     },
     {
       label: 'Ohio → Tri-Cities',
-      href: '/from-ohio-to-tri-cities-tn',
+      href: '/moving-to/tennessee/tri-cities-tn',
       miles: '≈420 miles',
     },
   ],
@@ -80,15 +80,15 @@ export const triCitiesTnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Spring and fall typically offer greater carrier availability into the Tri-Cities, while summer ETSU turnover and regional healthcare hiring cycles can tighten Johnson City and Kingsport schedules. Mountain accessorials — shuttle trucks on steep driveways, long carries on rural Sullivan County roads, and historic-district parking limits — can add $300–$1,000 at destination. Ranges reflect 2026–2027 quote patterns from Florida, North Carolina, Virginia, and Ohio origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Spring and fall typically offer the best carrier availability into the Tri-Cities, while summer ETSU turnover and regional healthcare hiring cycles can tighten Johnson City and Kingsport schedules. Mountain accessorials — shuttle trucks on steep driveways, long carries on rural Sullivan County roads, and historic-district parking limits — can add $300–$1,000 at destination. Ranges reflect 2026–2027 quote patterns from Florida, North Carolina, Virginia, and Ohio origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'March through May and September through November offer the most flexible carrier windows into the Tri-Cities. Summer aligns with ETSU and regional healthcare hiring cycles that can extend delivery windows in Johnson City and Kingsport. Book 6–8 weeks ahead for peak retirement and remote-work relocation windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Florida, North Carolina, Virginia, and Ohio are consistently among the largest origin states for Tri-Cities relocations, driven by mountain retirement appeal, healthcare employment, ETSU affiliations, remote workers seeking lower cost of living, and households priced out of Asheville and Nashville metros.',
+      title: 'Top Inbound States',
+      body: 'Florida, North Carolina, Virginia, and Ohio consistently rank among the largest origin states for Tri-Cities relocations, driven by mountain retirement appeal, healthcare employment, ETSU affiliations, remote workers seeking lower cost of living, and households priced out of Asheville and Nashville metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -123,9 +123,9 @@ export const triCitiesTnContent: CityHubContent = {
     {
       heading: 'Tri-Cities neighborhoods: Johnson City, Kingsport, and mountain surrounds',
       paragraphs: [
-        'Johnson City centers on ETSU, a revitalized downtown, and hillside neighborhoods with mountain views toward Buffalo and Roan Mountains. University-area turnover drives summer demand near campus housing and faculty relocations. Moving here means planning around steep residential streets, limited trailer turnaround on bluff-prominent homes, and carriers comfortable with Appalachian elevation changes.',
+        'Johnson City centers on ETSU, a revitalized downtown, and hillside neighborhoods with mountain views toward Buffalo and Roan Mountains. University-area turnover drives summer demand near campus housing and faculty relocations. Moving here means planning around steep residential streets, limited trailer turnaround on bluff-top homes, and carriers comfortable with Appalachian elevation changes.',
         'Kingsport anchors the eastern Tri-Cities with a riverfront industrial heritage, regional healthcare campuses, and suburban growth toward Colonial Heights and Sullivan County retail corridors. Kingsport deliveries are generally more suburban-friendly than Johnson City hillsides but still subject to I-81 and I-26 interchange traffic and historic downtown parking limits near the Model City district.',
-        'Bristol straddles the Tennessee–Virginia state line with a walkable downtown, NASCAR heritage, and cross-border suburban spillover. Rural Washington and Sullivan County addresses offer acreage, mountain cabins, and retirement properties — logistics that frequently require long carries, shuttle trucks, or smaller equipment on gravel mountain roads. Wherever you land in the Tri-Cities, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Bristol straddles the Tennessee–Virginia state line with a walkable downtown, NASCAR heritage, and cross-border suburban spillover. Rural Washington and Sullivan County addresses offer acreage, mountain cabins, and retirement properties — logistics that frequently require long carries, shuttle trucks, or smaller equipment on gravel mountain roads. Wherever you land in the Tri-Cities, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const triCitiesTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const triCitiesTnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include porch furniture, basement storage, garage workshop equipment, and downsizing inventory common in Florida and Ohio retirement moves. Adjust expectations upward for mountain shuttle trucks, steep-driveway long carries, and ETSU-area summer scheduling in Johnson City.',
     },
     {
-      question: 'When should I plan a move to the Tri-Cities?',
+      question: 'What is the best time of year to move to the Tri-Cities?',
       answer:
-        'March through May and September through November typically offer greater carrier availability into Washington and Sullivan counties. Summer aligns with ETSU turnover and regional healthcare hiring that can tighten Johnson City and Kingsport schedules. Winter mountain weather occasionally affects I-26 and I-81 access — book 6–8 weeks ahead and confirm weather contingency terms in your estimate.',
+        'March through May and September through November typically offer the best carrier availability into Washington and Sullivan counties. Summer aligns with ETSU turnover and regional healthcare hiring that can tighten Johnson City and Kingsport schedules. Winter mountain weather occasionally affects I-26 and I-81 access — book 6–8 weeks ahead and confirm weather contingency terms in your estimate.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

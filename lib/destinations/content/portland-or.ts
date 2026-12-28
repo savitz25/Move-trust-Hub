@@ -7,12 +7,12 @@ export const portlandOrContent: CityHubContent = {
     title:
       'Moving to Portland, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Portland or the greater metro? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Portland or the greater metro? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to portland or',
       'portland oregon movers',
       'cost to move to portland',
-      'moving companies portland oregon',
+      'best moving companies portland oregon',
       'relocating to portland metro',
       'california to portland moving',
       'portland interstate moving cost 2026',
@@ -28,7 +28,7 @@ export const portlandOrContent: CityHubContent = {
     'Portland continues to attract California, Washington, Colorado, and Texas households drawn to its quirky creative culture, food-centric neighborhoods, walkable urban districts, MAX light-rail transit, and legendary coffee scene. Our independent directory lets you compare FMCSA-licensed interstate movers serving Multnomah, Washington, and Clackamas counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Portland and the greater tri-county metro remain one of the highest-intent inbound moving markets in the Pacific Northwest for 2026. Whether you are relocating from the Bay Area, Seattle, Denver, or Dallas, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Portland, inner-eastside neighborhoods, the Pearl District, Sellwood-Moreland, and surrounding Multnomah County communities, with corridor context for Washington and Clackamas counties. Interstate shipments into Portland often involve narrow street access, rainy-season loading windows, condo elevator reservations, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const portlandOrContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the Portland metro. Rainy-season deliveries (October–April) may require covered loading and flexible delivery windows. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into the Portland metro. Rainy-season deliveries (October–April) may require covered loading and flexible delivery windows. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Multnomah County. Book 8–12 weeks ahead for summer closings. Portland\'s strong creative and tech hiring pipeline keeps shoulder-season demand elevated compared to many mid-size metros.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Colorado, and Texas are consistently among the largest origin states for Portland relocations, driven by Bay Area outmigration, Seattle cost comparisons, remote-work flexibility, and households seeking walkable urban lifestyle without coastal hurricane exposure.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Colorado, and Texas consistently rank among the largest origin states for Portland relocations, driven by Bay Area outmigration, Seattle cost comparisons, remote-work flexibility, and households seeking walkable urban lifestyle without coastal hurricane exposure.',
     },
     {
       title: 'Local vs. Interstate',
@@ -131,7 +131,7 @@ export const portlandOrContent: CityHubContent = {
     {
       title: 'Moving to Hillsboro & Beaverton, OR',
       description:
-        'Silicon Forest suburbs with Intel and Nike corridor employment and schools.',
+        'Silicon Forest suburbs with Intel and Nike corridor employment and top schools.',
       href: '/moving-to/oregon/hillsboro-beaverton-or',
     },
     {
@@ -147,7 +147,7 @@ export const portlandOrContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -169,7 +169,7 @@ export const portlandOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,800 comparing four FMCSA-licensed carriers on the same inventory. The Pearl District shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $2,800 comparing four carriers’ FMCSA records on the same inventory. The Pearl District shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Rachel & James T.',
       detail: 'Relocated from San Francisco to Portland · June 2026',
     },
@@ -193,7 +193,7 @@ export const portlandOrContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include boxes, outdoor furniture, garage contents, and patio sets common in Portland homes. Adjust expectations upward for rainy-season long carries, shuttle trucks on narrow streets, or downtown elevator reservations.',
     },
     {
-      question: 'When should I plan a move to Portland?',
+      question: 'What is the best time of year to move to Portland?',
       answer:
         'July through September offers the driest weather and most predictable loading conditions, though it is also peak season with 15–25% higher pricing and tighter crew availability. October through June brings rain that can complicate outdoor loading — build flexible delivery windows into your bill of lading. If you must move in summer, book 8–12 weeks ahead and confirm delivery spread dates.',
     },

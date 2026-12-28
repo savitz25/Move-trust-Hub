@@ -90,7 +90,7 @@ const decisionFactors = [
   },
   {
     title: 'Mover selection',
-    detail: 'Review FMCSA complaint history and authority status on Move Trust Hub. The records stay separate.',
+    detail: 'Review FMCSA complaint history and authority status on Move Trust Hub. There is no TrustHub score.',
   },
   {
     title: 'Declared value accuracy',

@@ -7,12 +7,12 @@ export const wilmingtonDeContent: CityHubContent = {
     title:
       'Moving to Wilmington, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Wilmington in New Castle County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Christina Riverfront revival, banking corridor, Trolley Square walkability. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Wilmington in New Castle County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Christina Riverfront revival, banking corridor, Trolley Square walkability. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to wilmington de',
       'wilmington de movers',
       'cost to move to wilmington delaware',
-      'moving companies wilmington de',
+      'best moving companies wilmington de',
       'relocating to new castle county de',
       'wilmington de interstate moving cost 2026',
       'christina riverfront wilmington relocation',
@@ -81,15 +81,15 @@ export const wilmingtonDeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into New Castle County as I-95 corridor closing clusters, banking transfer cycles, and summer family relocations compress Christina River bridge schedules. Philadelphia and southern New Jersey origins benefit from short Mid-Atlantic distances — many Wilmington inbound moves are regional rather than cross-country. Riverfront high-rise COI fees, Trolley Square long carries, and Highlands shuttle staging can add $400–$2,800 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 19801 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into New Castle County as I-95 corridor closing clusters, banking transfer cycles, and summer family relocations compress Christina River bridge schedules. Philadelphia and southern New Jersey origins benefit from short Mid-Atlantic distances — many Wilmington inbound moves are regional rather than cross-country. Riverfront high-rise COI fees, Trolley Square long carries, and Highlands shuttle staging can add $400–$2,800 at destination. Ranges reflect New York, New Jersey, Pennsylvania, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 19801 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Wilmington corporate transfer clusters, banking hiring cycles, and family relocations before the academic year. Spring and fall offer more flexible carrier windows on I-95 and Route 202 corridors. Book 6–10 weeks ahead for Riverfront closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Pennsylvania, New Jersey, New York, California, and Florida are consistently among the largest origin states for Wilmington relocations, driven by banking and finance hiring, Christina Riverfront tower living, Philadelphia spillover economics, no-sales-tax advantage, and households trading tri-state premiums for New Castle County corporate-hub inventory.',
+      title: 'Top Inbound States',
+      body: 'Pennsylvania, New Jersey, New York, California, and Florida consistently rank among the largest origin states for Wilmington relocations, driven by banking and finance hiring, Christina Riverfront tower living, Philadelphia spillover economics, no-sales-tax advantage, and households trading tri-state premiums for New Castle County corporate-hub inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const wilmingtonDeContent: CityHubContent = {
       paragraphs: [
         'New Castle County is the primary jurisdiction for Wilmington (ZIP 19801), Newark, Hockessin, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Riverfront tower protocols, Trolley Square street-access constraints, and Highlands shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 corridor lanes from Pennsylvania, New Jersey, New York, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Riverfront tower, Trolley Square rowhome, or Highlands cul-de-sac requires it. Households still weighing northern Delaware destinations should cross-link to our Newark guide for University of Delaware college-town comparison, our Hockessin guide for affluent wooded-estate inventory, our Middletown guide for Appoquinimink school-district growth, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19801.',
-        'Corporate transfer volume, Philadelphia commuter demand, and no-sales-tax buying shape neighborhood preferences across Wilmington. Finance professionals often target the Riverfront and Trolley Square for walkable tower and condo living. Philadelphia spillover buyers frequently choose Brandywine Village and Highlands colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Highlands and Brandywine Village inventory. Wherever you land in Wilmington, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Corporate transfer volume, Philadelphia commuter demand, and no-sales-tax buying shape neighborhood preferences across Wilmington. Finance professionals often target the Riverfront and Trolley Square for walkable tower and condo living. Philadelphia spillover buyers frequently choose Brandywine Village and Highlands colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Highlands and Brandywine Village inventory. Wherever you land in Wilmington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -167,7 +167,7 @@ export const wilmingtonDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const wilmingtonDeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for Riverfront COI and elevator fees, Trolley Square street-accessorials, and Highlands shuttle truck staging.',
     },
     {
-      question: 'When should I plan a move to Wilmington?',
+      question: 'What is the best time of year to move to Wilmington?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into New Castle County on I-95 and Route 202 routes. Summer aligns with corporate transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end banking hiring from Philadelphia and New York origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into New Castle County on I-95 and Route 202 routes. Summer aligns with corporate transfer season and school-year closing clusters (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end banking hiring from Philadelphia and New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

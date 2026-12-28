@@ -7,12 +7,12 @@ export const eauClaireWiContent: CityHubContent = {
     title:
       'Moving to Eau Claire, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Eau Claire in Eau Claire County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Creative indie renaissance, UW-Eau Claire, Phoenix Park, Water Street. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Eau Claire in Eau Claire County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Creative indie renaissance, UW-Eau Claire, Phoenix Park, Water Street. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to eau claire wi',
       'eau claire wisconsin movers',
       'cost to move to eau claire wisconsin',
-      'moving companies eau claire wi',
+      'best moving companies eau claire wi',
       'relocating to eau claire county wi',
       'eau claire wi interstate moving cost 2026',
       'uw eau claire relocation',
@@ -81,15 +81,15 @@ export const eauClaireWiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Eau Claire County as UW semester closing clusters, Phoenix Park summer festival weekends, and Minnesota spillover family relocations compress I-94 and US-53 schedules. Eau Claire commands Fox Valley and western Wisconsin value-tier pricing — linehaul and destination accessorials are typically lower than Milwaukee premium suburbs and Madison metro corridors from the same origin. Water Street narrow-block shuttle staging, Phoenix Park riverfront long carries, and Chippewa River bluff driveway accessorials can add $350–$2,800 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 54701 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Eau Claire County as UW semester closing clusters, Phoenix Park summer festival weekends, and Minnesota spillover family relocations compress I-94 and US-53 schedules. Eau Claire commands Fox Valley and western Wisconsin value-tier pricing — linehaul and destination accessorials are typically lower than Milwaukee premium suburbs and Madison metro corridors from the same origin. Water Street narrow-block shuttle staging, Phoenix Park riverfront long carries, and Chippewa River bluff driveway accessorials can add $350–$2,800 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 54701 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with UW-Eau Claire semester closing clusters, Phoenix Park summer event weekends, and Minnesota spillover family relocations. August school-year peaks compress carrier availability on I-94 western Wisconsin routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Putnam Heights closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida are consistently among the largest origin states for Eau Claire relocations, driven by creative indie renaissance culture, UW-Eau Claire academic corridors, Phoenix Park riverfront energy, and households trading Twin Cities, Chicagoland, and coastal premiums for western Wisconsin value-tier inventory.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida consistently rank among the largest origin states for Eau Claire relocations, driven by creative indie renaissance culture, UW-Eau Claire academic corridors, Phoenix Park riverfront energy, and households trading Twin Cities, Chicagoland, and coastal premiums for western Wisconsin value-tier inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const eauClaireWiContent: CityHubContent = {
       heading: 'County-level mover coverage across the Eau Claire corridor',
       paragraphs: [
         'Eau Claire County is the primary jurisdiction for Eau Claire (ZIP 54701) and surrounding Chippewa Valley communities. Our Eau Claire County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Phoenix Park riverfront shuttle deliveries, Water Street narrow-street protocols, and Chippewa River bluff long-carry requirements.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Eau Claire western Wisconsin corridor. Pair a reputable interstate linehaul carrier with an Eau Claire County local crew for final-mile shuttle service when your Water Street loft, Phoenix Park condo, or bluff-prominent driveway requires it. Households still weighing Wisconsin destinations should cross-link to our La Crosse guide for Mississippi River bluff comparison, our Appleton guide for Fox Valley manufacturing stability, our Green Bay guide for Titletown affordability, our Madison guide for Dane County university culture, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 54701.',
-        'UW-Eau Claire academic demand, Minnesota spillover affordability, and creative-community inbound volume shape neighborhood preferences across Eau Claire. Young professionals and faculty households often target Water Street and Phoenix Park for walkable riverfront energy and indie nightlife culture. Families prioritizing established school catchments gravitate toward Putnam Heights and adjacent tree-canopy corridors. California, Texas, New York, and Florida remote workers frequently choose downtown and riverfront inventory for lower carrying costs than coastal metros — though still at western Wisconsin value-tier pricing versus Milwaukee premium suburbs. Wherever you land in Eau Claire, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Eau Claire western Wisconsin corridor. Pair a reputable interstate linehaul carrier with an Eau Claire County local crew for final-mile shuttle service when your Water Street loft, Phoenix Park condo, or bluff-top driveway requires it. Households still weighing Wisconsin destinations should cross-link to our La Crosse guide for Mississippi River bluff comparison, our Appleton guide for Fox Valley manufacturing stability, our Green Bay guide for Titletown affordability, our Madison guide for Dane County university culture, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 54701.',
+        'UW-Eau Claire academic demand, Minnesota spillover affordability, and creative-community inbound volume shape neighborhood preferences across Eau Claire. Young professionals and faculty households often target Water Street and Phoenix Park for walkable riverfront energy and indie nightlife culture. Families prioritizing established school catchments gravitate toward Putnam Heights and adjacent tree-canopy corridors. California, Texas, New York, and Florida remote workers frequently choose downtown and riverfront inventory for lower carrying costs than coastal metros — though still at western Wisconsin value-tier pricing versus Milwaukee premium suburbs. Wherever you land in Eau Claire, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const eauClaireWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,9 +208,9 @@ export const eauClaireWiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and snow blowers. Adjust expectations upward for Water Street narrow-block shuttle staging, Phoenix Park riverfront long carries, and Chippewa River bluff driveway accessorials.',
     },
     {
-      question: 'When should I plan a move to Eau Claire?',
+      question: 'What is the best time of year to move to Eau Claire?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Eau Claire County on I-94 and US-53 routes. Summer aligns with UW semester closing clusters and Phoenix Park festival-season weekends (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Illinois origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Eau Claire County on I-94 and US-53 routes. Summer aligns with UW semester closing clusters and Phoenix Park festival-season weekends (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Minnesota and Illinois origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

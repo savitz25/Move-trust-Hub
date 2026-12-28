@@ -7,12 +7,12 @@ export const oxfordMsContent: CityHubContent = {
     title:
       'Moving to Oxford, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Oxford in Lafayette County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Sophisticated Ole Miss college town, culinary scene, outdoor recreation. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Oxford in Lafayette County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Sophisticated Ole Miss college town, culinary scene, outdoor recreation. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to oxford ms',
       'oxford ms movers',
       'cost to move to oxford mississippi',
-      'moving companies oxford ms',
+      'best moving companies oxford ms',
       'relocating to lafayette county ms',
       'ole miss relocation movers',
       'oxford ms interstate moving cost 2026',
@@ -82,15 +82,15 @@ export const oxfordMsContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lafayette County as Louisiana and Tennessee corporate transfer clusters, Ole Miss faculty relocations before fall semester, and summer family moves compress carrier availability on I-55 and US-78 corridors. Louisiana and Tennessee origins benefit from moderate Southeast distances; Texas and Florida relocations involve longer transit windows. Oxford historic-district shuttle staging, Square-area long carries, and premium Lafayette County accessorials can add $350–$2,400 at destination. Ranges reflect Louisiana, Tennessee, Alabama, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 38655 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lafayette County as Louisiana and Tennessee corporate transfer clusters, Ole Miss faculty relocations before fall semester, and summer family moves compress carrier availability on I-55 and US-78 corridors. Louisiana and Tennessee origins benefit from moderate Southeast distances; Texas and Florida relocations involve longer transit windows. Oxford historic-district shuttle staging, Square-area long carries, and premium Lafayette County accessorials can add $350–$2,400 at destination. Ranges reflect Louisiana, Tennessee, Alabama, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 38655 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Louisiana and Tennessee corporate transfer clusters, Ole Miss faculty moves before fall semester, and family relocations before school enrollment. August semester closings create additional carrier compression around the University of Mississippi calendar. Spring and fall offer more flexible carrier windows on I-55 routes. Book 6–10 weeks ahead for Square-adjacent and College Hill closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Louisiana, Tennessee, Alabama, Texas, and Florida are consistently among the largest origin states for Oxford relocations, driven by Ole Miss faculty and research employment, culinary-town livability reputation, outdoor recreation access, and households trading coastal or Nashville premiums for Lafayette County sophistication.',
+      title: 'Top Inbound States',
+      body: 'Louisiana, Tennessee, Alabama, Texas, and Florida consistently rank among the largest origin states for Oxford relocations, driven by Ole Miss faculty and research employment, culinary-town livability reputation, outdoor recreation access, and households trading coastal or Nashville premiums for Lafayette County sophistication.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,7 +102,7 @@ export const oxfordMsContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Oxford in 2026',
       paragraphs: [
         'Oxford has posted among Mississippi\'s strongest North Mississippi inbound profiles — an Ole Miss college-town growth story powered by culinary-scene density, university employment corridors, outdoor recreation access, and walkable Square character that make academic and remote careers practical without capital-city price premiums. Buyers priced out of Nashville suburbs, New Orleans inner-ring inventory, or Alabama coastal metros discover they can target College Hill historic homes, Old Taylor Road faculty subdivisions, or established Lafayette County neighborhoods while keeping University of Mississippi research roles, regional healthcare employment, and Memphis or Jackson corridor commutes within manageable daily reach along US-78 and I-55.',
-        'The inbound mix reflects that premium college-town value proposition. Louisiana spillover households from New Orleans, Baton Rouge, and Lafayette target Oxford at meaningful quality-of-life upgrades with genuine culinary and cultural access. Tennessee remote workers and Nashville professionals trade Music City premiums for four-season small-city living with Ole Miss intellectual depth. Alabama buyers from Birmingham and Huntsville corridors cross state lines for Lafayette County suburban homes with university employment nearby. Texas and Florida households join North Mississippi employment while choosing recognized college-town inventory. Compared to Hattiesburg\'s Hub City manufacturing-and-university blend or Jackson\'s state-capital density, Oxford skews toward polished culinary-and-outdoor sophistication with faculty-community stability.',
+        'The inbound mix reflects that premium college-town value proposition. Louisiana spillover households from New Orleans, Baton Rouge, and Lafayette target Oxford at meaningful quality-of-life upgrades with genuine culinary and cultural access. Tennessee remote workers and Nashville professionals trade Music City premiums for four-season small-city living with Ole Miss intellectual depth. Alabama buyers from Birmingham and Huntsville corridors cross state lines for Lafayette County suburban homes with university employment nearby. Texas and Florida households join North Mississippi employment while choosing ranked college-town inventory. Compared to Hattiesburg\'s Hub City manufacturing-and-university blend or Jackson\'s state-capital density, Oxford skews toward polished culinary-and-outdoor sophistication with faculty-community stability.',
         'Lafayette County\'s Oxford footprint extends well beyond ZIP 38655. The Square delivers walkable boutique retail, restaurant density, and premium accessorial requirements in a historic-district setting. College Hill attracts families wanting craftsman and estate-lot inventory near campus greenway trails. Old Taylor Road and Highway 6 corridors capture faculty households with university commute flexibility and Sardis Lake weekend access. Each address type creates different final-mile logistics — a Square-adjacent townhome with stairwell constraints, a College Hill estate with long driveway staging, and a suburban ranch near Holly Springs National Forest should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Oxford against Jackson, Madison, Hattiesburg, or Gulfport, factor in university employment proximity, semester closing-date pressure, Louisiana and Tennessee inbound lane availability, and whether your carrier maintains direct linehaul from your origin state on I-55 and I-59 corridors. Oxford\'s mix of historic homes, faculty subdivisions, and premium townhome inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
@@ -121,7 +121,7 @@ export const oxfordMsContent: CityHubContent = {
       paragraphs: [
         'Lafayette County is the primary jurisdiction for Oxford city (ZIP 38655) and surrounding North Mississippi communities. Our Lafayette County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle deliveries, faculty-estate accessorial protocols, and cross-state university closing coordination from Louisiana and Tennessee origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Louisiana, Tennessee, Alabama, Texas, and Florida into the Oxford North Mississippi corridor. Pair a reputable interstate linehaul carrier with a Lafayette County local crew for final-mile shuttle service when your historic property, narrow street, or campus-adjacent address requires it. Households still weighing Mississippi corridors should cross-link to our Jackson guide for state-capital employment comparison, our Madison guide for A+ school suburb living, our Hattiesburg guide for Hub City university economy context, our Gulfport guide for Gulf Coast coastal comparison, and our Mississippi statewide hub at /moving-to/mississippi for side-by-side comparison before you commit to ZIP 38655.',
-        'Sophisticated college-town living, Ole Miss employment, and culinary-scene reputation shape neighborhood preferences across Oxford. Faculty households often target College Hill and Old Taylor Road for campus proximity and Lafayette County school access. Remote workers gravitate toward Square-adjacent walkable inventory for restaurant and retail density. Outdoor enthusiasts frequently choose subdivisions near Sardis Lake and Holly Springs National Forest with weekend recreation flexibility. Wherever you land in Oxford, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Sophisticated college-town living, Ole Miss employment, and culinary-scene reputation shape neighborhood preferences across Oxford. Faculty households often target College Hill and Old Taylor Road for campus proximity and Lafayette County school access. Remote workers gravitate toward Square-adjacent walkable inventory for restaurant and retail density. Outdoor enthusiasts frequently choose subdivisions near Sardis Lake and Holly Springs National Forest with weekend recreation flexibility. Wherever you land in Oxford, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -178,7 +178,7 @@ export const oxfordMsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const oxfordMsContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, outdoor recreation gear, and home-office setups. Adjust expectations upward for historic-district shuttle staging, Square-area long carries, and peak-season Ole Miss semester closing clusters.',
     },
     {
-      question: 'When should I plan a move to Oxford?',
+      question: 'What is the best time of year to move to Oxford?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Lafayette County on I-55 routes. Summer aligns with Louisiana and Tennessee corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Avoid scheduling around Ole Miss fall semester move-in week in mid-August unless your carrier confirms dedicated capacity.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Lafayette County on I-55 routes. Summer aligns with Louisiana and Tennessee corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Avoid scheduling around Ole Miss fall semester move-in week in mid-August unless your carrier confirms dedicated capacity.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

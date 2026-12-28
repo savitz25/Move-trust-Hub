@@ -7,12 +7,12 @@ export const carolinaForestScContent: CityHubContent = {
     title:
       'Moving to Carolina Forest, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Carolina Forest? Compare FMCSA-licensed movers serving Horry County\'s fastest-growing suburb, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Carolina Forest? Compare movers’ FMCSA records for Horry County\'s fastest-growing suburb, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to carolina forest sc',
       'carolina forest movers',
       'cost to move to carolina forest',
-      'moving companies carolina forest',
+      'best moving companies carolina forest',
       'relocating to horry county suburb',
       'carolina forest interstate moving cost 2026',
       'horry county movers',
@@ -24,7 +24,7 @@ export const carolinaForestScContent: CityHubContent = {
       '2026 interstate moving costs to Carolina Forest SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Carolina Forest is Horry County\'s fastest-growing master-planned suburb — a family-oriented inland community built around golf courses, gated neighborhoods, and new-construction streets minutes from Myrtle Beach without oceanfront premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Carolina Forest for well-regarded schools, community amenities, and suburban new-build inventory that inland Grand Strand markets struggle to match. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Carolina Forest is Horry County\'s fastest-growing master-planned suburb — a family-oriented inland community built around golf courses, gated neighborhoods, and new-construction streets minutes from Myrtle Beach without oceanfront premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Carolina Forest for top-rated schools, community amenities, and suburban new-build inventory that inland Grand Strand markets struggle to match. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a four-bedroom suburban home from New York, moving a golf-community household from Pennsylvania, or downsizing from a Midwest colonial into a Carolina Forest townhome, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where gated golf communities, new-build HOA rules, and still-paving streets can make or break your delivery day if a broker prices your move like a generic suburban drop-off.',
@@ -79,15 +79,15 @@ export const carolinaForestScContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Gated golf communities and new-build streets may require shuttle trucks when 53-foot trailers cannot clear entrance gates or navigate freshly paved cul-de-sacs. Peak season (May–September) typically adds 15–25% to interstate linehaul rates. Ranges reflect 2026–2027 interstate pricing from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Gated golf communities and new-build streets may require shuttle trucks when 53-foot trailers cannot clear entrance gates or navigate freshly paved cul-de-sacs. Peak season (May–September) typically adds 15–25% to interstate linehaul rates. Ranges reflect 2026–2027 interstate pricing from Northeast and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August is peak season as families close before the school year in Horry County\'s fastest-growing suburb. New-construction deliveries cluster in summer — book 8–12 weeks ahead. Gated communities often restrict weekend move-ins; confirm HOA windows before scheduling.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, and Ohio are consistently among the largest origin states for Carolina Forest relocations, driven by master-planned golf lifestyle, family-friendly schools, and new-build housing inventory inland from the beach.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, and Ohio consistently rank among the largest origin states for Carolina Forest relocations, driven by master-planned golf lifestyle, family-friendly schools, and new-build housing inventory inland from the beach.',
     },
     {
       title: 'Local vs. Interstate',
@@ -150,7 +150,7 @@ export const carolinaForestScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -191,7 +191,7 @@ export const carolinaForestScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, and basement contents. Adjust expectations upward for gated-community shuttle trucks, HOA move fees, and new-build long carries when trailers cannot reach the driveway.',
     },
     {
-      question: 'When should I plan a move to Carolina Forest?',
+      question: 'What is the best time of year to move to Carolina Forest?',
       answer:
         'October through April offers lower seasonal demand and more flexible HOA delivery windows. May through August is peak season with 15–25% higher interstate pricing and tight schedules as families close before the school year. Many gated communities restrict weekend move-ins year-round — confirm your HOA calendar before booking and allow 8–12 weeks lead time for summer closings.',
     },

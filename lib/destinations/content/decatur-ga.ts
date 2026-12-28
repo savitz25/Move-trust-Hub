@@ -7,12 +7,12 @@ export const decaturGaContent: CityHubContent = {
     title:
       'Moving to Decatur, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Decatur in DeKalb County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Progressive college-town feel, MARTA access, tight-knit community, walkable downtown. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Decatur in DeKalb County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Progressive college-town feel, MARTA access, tight-knit community, walkable downtown. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to decatur ga',
       'decatur ga movers',
       'cost to move to decatur georgia',
-      'moving companies decatur ga',
+      'best moving companies decatur ga',
       'relocating to dekalb county ga',
       'decatur ga interstate moving cost 2026',
       'marta decatur relocation',
@@ -81,15 +81,15 @@ export const decaturGaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into DeKalb County as New York and Florida corporate transfer clusters, summer family relocations before the school year, and downtown Decatur scheduling peaks compress carrier availability. Florida and Carolinas origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Downtown Decatur shuttle staging, MARTA-adjacent walk-up long carries, and Oakhurst bungalow accessorials can add $350–$2,400 at destination. Ranges reflect New York, Florida, California, and Carolinas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 30030 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into DeKalb County as New York and Florida corporate transfer clusters, summer family relocations before the school year, and downtown Decatur scheduling peaks compress carrier availability. Florida and Carolinas origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Downtown Decatur shuttle staging, MARTA-adjacent walk-up long carries, and Oakhurst bungalow accessorials can add $350–$2,400 at destination. Ranges reflect New York, Florida, California, and Carolinas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 30030 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with New York and Florida corporate transfer clusters, DeKalb County school-year closings, and family moves before fall enrollment. Spring and fall offer more flexible carrier windows on I-20 and I-285 corridor routes. Book 6–10 weeks ahead for downtown Decatur and Oakhurst closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, Florida, California, and the Carolinas are consistently among the largest origin states for Decatur relocations, driven by progressive walkable character, MARTA connectivity, tight-knit community reputation, City Schools of Decatur appeal, and households trading intown Atlanta or Northeast premiums for DeKalb County village stability.',
+      title: 'Top Inbound States',
+      body: 'New York, Florida, California, and the Carolinas consistently rank among the largest origin states for Decatur relocations, driven by progressive walkable character, MARTA connectivity, tight-knit community reputation, City Schools of Decatur appeal, and households trading intown Atlanta or Northeast premiums for DeKalb County village stability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -119,8 +119,8 @@ export const decaturGaContent: CityHubContent = {
       heading: 'County-level mover coverage across the Decatur corridor',
       paragraphs: [
         'DeKalb County is the primary jurisdiction for Decatur city (ZIP 30030) and surrounding progressive Metro Atlanta neighborhoods. Our DeKalb County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Decatur shuttle deliveries, MARTA-adjacent walk-up protocols, and cross-state corporate closing coordination from New York and Florida origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Florida, California, and the Carolinas into the Decatur DeKalb County corridor. Pair a reputable interstate linehaul carrier with a DeKalb County local crew for final-mile shuttle service when your downtown property, Oakhurst bungalow, or narrow street requires it. Households still weighing Georgia corridors should cross-link to our Atlanta guide for BeltLine capital-city comparison, our Johns Creek guide for Georgia-wide elite suburbs, our Alpharetta guide for Technology City living, our Roswell guide for Canton Street river-community character, our South Carolina hub for Carolinas comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30030.',
-        'Progressive walkable character, MARTA connectivity, and tight-knit community reputation shape neighborhood preferences across Decatur. Families often target Winnona Park and College Heights for City Schools of Decatur access and established neighborhood character. Young professionals gravitate toward downtown Decatur and MARTA-adjacent corridors for restaurant walkability and car-optional commuting. Oakhurst buyers frequently choose bungalow inventory with community garden culture and downtown proximity. Wherever you land in Decatur, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Florida, California, and the Carolinas into the Decatur DeKalb County corridor. Pair a reputable interstate linehaul carrier with a DeKalb County local crew for final-mile shuttle service when your downtown property, Oakhurst bungalow, or narrow street requires it. Households still weighing Georgia corridors should cross-link to our Atlanta guide for BeltLine capital-city comparison, our Johns Creek guide for #1-in-Georgia elite suburbs, our Alpharetta guide for Technology City living, our Roswell guide for Canton Street river-community character, our South Carolina hub for Carolinas comparison, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30030.',
+        'Progressive walkable character, MARTA connectivity, and tight-knit community reputation shape neighborhood preferences across Decatur. Families often target Winnona Park and College Heights for City Schools of Decatur access and established neighborhood character. Young professionals gravitate toward downtown Decatur and MARTA-adjacent corridors for restaurant walkability and car-optional commuting. Oakhurst buyers frequently choose bungalow inventory with community garden culture and downtown proximity. Wherever you land in Decatur, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ export const decaturGaContent: CityHubContent = {
     },
     {
       title: 'Moving to Johns Creek guide',
-      description: 'statewide in Georgia, elite schools, medical facilities, and North Fulton suburban comparison.',
+      description: '#1 in Georgia, elite schools, medical facilities, and North Fulton suburban comparison.',
       href: '/moving-to/georgia/johns-creek-ga',
     },
     {
@@ -172,7 +172,7 @@ export const decaturGaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const decaturGaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for downtown Decatur shuttle staging, MARTA-adjacent walk-up long carries, and peak-season DeKalb County scheduling.',
     },
     {
-      question: 'When should I plan a move to Decatur?',
+      question: 'What is the best time of year to move to Decatur?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into DeKalb County on I-20 and I-285 routes. Summer aligns with New York and Florida corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay Perimeter corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into DeKalb County on I-20 and I-285 routes. Summer aligns with New York and Florida corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay Perimeter corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

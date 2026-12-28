@@ -7,12 +7,12 @@ export const murfreesboroTnContent: CityHubContent = {
     title:
       'Moving to Murfreesboro, TN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Murfreesboro? Compare FMCSA-licensed movers serving Rutherford County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Murfreesboro? Compare movers’ FMCSA records for Rutherford County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to murfreesboro tn',
       'murfreesboro movers',
       'cost to move to murfreesboro',
-      'moving companies murfreesboro',
+      'best moving companies murfreesboro',
       'relocating to rutherford county',
       'murfreesboro interstate moving cost 2026',
       'mtsu relocation movers',
@@ -25,7 +25,7 @@ export const murfreesboroTnContent: CityHubContent = {
       '2026 interstate moving costs to Murfreesboro TN by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Murfreesboro — Rutherford County\'s fast-growing hub and home to Middle Tennessee State University — captures Nashville metro spillover with a younger demographic, strong I-24 corridor access, and housing costs below Davidson and Williamson counties. Illinois, California, Georgia, and Ohio are consistently among the largest origin states for families, MTSU affiliates, and remote workers seeking suburban space without downtown Nashville premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Rutherford County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Murfreesboro — Rutherford County\'s fast-growing hub and home to Middle Tennessee State University — captures Nashville metro spillover with a younger demographic, strong I-24 corridor access, and housing costs below Davidson and Williamson counties. Illinois, California, Georgia, and Ohio consistently rank among the largest origin states for families, MTSU affiliates, and remote workers seeking suburban space without downtown Nashville premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Rutherford County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating for an MTSU faculty appointment, moving a young family from Illinois into a Blackman corridor subdivision, or accepting a Nashville-area corporate transfer while targeting more affordable Rutherford County inventory, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Murfreesboro moves involve Nashville suburban logistics that generic guides overlook: I-24 rush-hour congestion between Murfreesboro and Nashville, university turnover peaks May through August, new-construction subdivision shuttle requirements, and Historic Downtown Square access constraints — all legitimate cost drivers that should appear in writing before you book.',
@@ -80,15 +80,15 @@ export const murfreesboroTnContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'University turnover peaks May–August and can tighten delivery windows around MTSU semester calendars. New-construction subdivision shuttle trucks along the Veterans Parkway and Blackman corridors can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Illinois, California, Georgia, and Ohio origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'University turnover peaks May–August and can tighten delivery windows around MTSU semester calendars. New-construction subdivision shuttle trucks along the Veterans Parkway and Blackman corridors can add $250–$1,200 at destination. Ranges reflect 2026–2027 quote patterns from Illinois, California, Georgia, and Ohio origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through August aligns with MTSU semester turnover, family relocations before the school year, and Nashville metro corporate spillover. Spring and fall offer the most flexible carrier windows on I-24 corridor routes. Book 6–10 weeks ahead during peak university and summer family-moving windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, California, Georgia, and Ohio are consistently among the largest origin states for Murfreesboro relocations, driven by Nashville suburban growth spillover, MTSU employment and enrollment, younger demographics seeking affordability, and Midwest families moving south for lower taxes and housing costs.',
+      title: 'Top Inbound States',
+      body: 'Illinois, California, Georgia, and Ohio consistently rank among the largest origin states for Murfreesboro relocations, driven by Nashville suburban growth spillover, MTSU employment and enrollment, younger demographics seeking affordability, and Midwest families moving south for lower taxes and housing costs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const murfreesboroTnContent: CityHubContent = {
     {
       heading: 'Why families and young professionals are moving to Murfreesboro in 2026',
       paragraphs: [
-        'Rutherford County is among the fastest-growing counties in Tennessee — a suburban market that absorbs Nashville metro spillover while maintaining its own identity anchored by Middle Tennessee State University, a revitalized Historic Downtown Square, and explosive residential development along the I-24 corridor. Murfreesboro offers housing costs below Davidson and Williamson counties, no state income tax, and commute access to Nashville employment within 30–40 minutes when traffic cooperates. For Illinois and Ohio families, the combination of suburban square footage, strong Rutherford County schools, and lower cost of living versus Midwestern metros drives consistent inbound volume in 2026.',
+        'Rutherford County ranks among the fastest-growing counties in Tennessee — a suburban market that absorbs Nashville metro spillover while maintaining its own identity anchored by Middle Tennessee State University, a revitalized Historic Downtown Square, and explosive residential development along the I-24 corridor. Murfreesboro offers housing costs below Davidson and Williamson counties, no state income tax, and commute access to Nashville employment within 30–40 minutes when traffic cooperates. For Illinois and Ohio families, the combination of suburban square footage, strong Rutherford County schools, and lower cost of living versus Midwestern metros drives consistent inbound volume in 2026.',
         'The inbound mix reflects that suburban value proposition. MTSU faculty, staff, and students create predictable turnover cycles around semester calendars. California and Georgia transplants discover they can afford new-construction inventory in Blackman or Siegel for less than comparable Nashville or Atlanta suburbs. Corporate transferees increasingly target Murfreesboro when Nashville proper pricing exceeds relocation allowances. Compared to downtown Nashville\'s urban premium or Clarksville\'s military-driven market, Murfreesboro skews toward younger demographics, university affiliation, and I-24 suburban expansion.',
         'If you are comparing Murfreesboro against Nashville or Lebanon, factor in generally lower delivery accessorials than downtown high-rises, potential shuttle requirements in new subdivisions, and I-24 commute tradeoffs. Murfreesboro\'s growth means delivery logistics vary between a downtown square flat, a campus-adjacent apartment, and a Blackman new-build — document your exact address type when requesting quotes.',
       ],
@@ -125,7 +125,7 @@ export const murfreesboroTnContent: CityHubContent = {
       paragraphs: [
         'Historic Downtown Murfreesboro and the Public Square district offer walkable dining, local retail, and older housing stock with character — but moving here means planning around narrow streets, limited trailer parking, and coordination with property managers on multi-unit buildings. The MTSU campus area brings student housing turnover and apartment-complex move-in rules that peak each August and May.',
         'Blackman, Siegel, and the Veterans Parkway corridor represent Murfreesboro\'s fastest residential growth — new-construction subdivisions, family-oriented schools, and inventory popular with Illinois and Ohio transplants seeking Nashville metro access without urban premiums. Many streets completed in the last five years cannot accommodate full-size trailers; confirm truck access with your builder or HOA before booking. Long carries from staging points on Veterans Parkway or I-24 frontage roads are common accessorials.',
-        'Smyrna and La Vergne along the northern Rutherford County edge offer established suburban homes and industrial-corridor employment with generally straightforward delivery logistics. Wherever you land in the Murfreesboro metro, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day disputes. Browse our Tennessee statewide hub to compare Murfreesboro with Nashville, Clarksville, and Franklin before finalizing your destination.',
+        'Smyrna and La Vergne along the northern Rutherford County edge offer established suburban homes and industrial-corridor employment with generally straightforward delivery logistics. Wherever you land in the Murfreesboro metro, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day disputes. Browse our Tennessee statewide hub to compare Murfreesboro with Nashville, Clarksville, and Franklin before finalizing your destination.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const murfreesboroTnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const murfreesboroTnContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include garage storage, patio furniture, and basement items. Adjust expectations upward for new-construction subdivision shuttle trucks, MTSU-area apartment move-in fees, and Historic Square long carries.',
     },
     {
-      question: 'When should I plan a move to Murfreesboro?',
+      question: 'What is the best time of year to move to Murfreesboro?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Rutherford County. Summer (May–August) aligns with MTSU semester turnover and family moves before the school year — book 6–10 weeks ahead during peak university and suburban growth windows.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Rutherford County. Summer (May–August) aligns with MTSU semester turnover and family moves before the school year — book 6–10 weeks ahead during peak university and suburban growth windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

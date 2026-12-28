@@ -7,12 +7,12 @@ export const foleyAlContent: CityHubContent = {
     title:
       'Moving to Foley, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Foley or Baldwin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing coastal retail hub, Gulf beach proximity, Tanger Outlets corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Foley or Baldwin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing coastal retail hub, Gulf beach proximity, Tanger Outlets corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to foley al',
       'foley al movers',
       'cost to move to foley alabama',
-      'moving companies foley al',
+      'best moving companies foley al',
       'relocating to baldwin county alabama',
       'foley al interstate moving cost 2026',
       'baldwin county movers',
@@ -27,8 +27,8 @@ export const foleyAlContent: CityHubContent = {
   heroSubheadline:
     'Foley anchors Baldwin County\'s fastest-growing inland corridor — a retail and services hub minutes from Gulf Shores and Orange Beach with Tanger Outlets, OWA entertainment district, and explosive percentage growth drawing Texas, Florida, Georgia, and Midwest households seeking Gulf Coast lifestyle without direct beachfront insurance premiums. Master-planned subdivisions along Highway 59 and the Foley Beach Express expand daily as remote workers and retirees trade urban congestion for Southern hospitality and 20-minute beach access. Our independent directory lets you compare FMCSA-licensed interstate movers serving Foley, Elberta, and the greater Baldwin County corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Foley is among Alabama\'s highest-percentage inbound growth destinations for 2026 — whether you are relocating from Houston, Atlanta, Nashville, Chicago, or a Florida Panhandle metro chasing Baldwin County\'s retail corridor and Gulf beach proximity, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Foley ranks among Alabama\'s highest-percentage inbound growth destinations for 2026 — whether you are relocating from Houston, Atlanta, Nashville, Chicago, or a Florida Panhandle metro chasing Baldwin County\'s retail corridor and Gulf beach proximity, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Foley, Elberta, Magnolia Springs spillover, and surrounding Baldwin County communities, with corridor context for Gulf Shores and Orange Beach deliveries on shared Highway 59 and Foley Beach Express lanes. Interstate shipments into Foley often involve new-build subdivision shuttle requirements, summer peak-season demand overlapping hurricane contingency windows, and OWA-district traffic that affects delivery scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const foleyAlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Baldwin County. Texas and Georgia origins benefit from shorter I-10 and I-65 corridor distances. Foley\'s sustained retail-growth volume and Gulf-adjacent demand can elevate summer crew premiums. Hurricane season (June–November) may trigger rescheduling clauses — confirm contingency language in your bill of lading. Ranges reflect Texas, Florida, Georgia, and Midwest origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to interstate linehaul rates into Baldwin County. Texas and Georgia origins benefit from shorter I-10 and I-65 corridor distances. Foley\'s sustained retail-growth volume and Gulf-adjacent demand can elevate summer crew premiums. Hurricane season (June–November) may trigger rescheduling clauses — confirm contingency language in your bill of lading. Ranges reflect Texas, Florida, Georgia, and Midwest origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Foley as families, remote workers, and retirees converge on Baldwin County before school starts and beach season peaks. Book 8–12 weeks ahead for summer closings. Hurricane season overlaps this window — carriers may include weather-delay provisions in coastal Alabama contracts.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, Florida, Georgia, and Illinois are consistently among the largest origin states for Foley relocations, driven by Gulf Coast lifestyle demand, lower effective housing costs versus Florida beachfront zips, Tanger Outlets corridor employment, and remote-work households seeking inland Baldwin County value with quick Gulf Shores access.',
+      title: 'Top Inbound States',
+      body: 'Texas, Florida, Georgia, and Illinois consistently rank among the largest origin states for Foley relocations, driven by Gulf Coast lifestyle demand, lower effective housing costs versus Florida beachfront zips, Tanger Outlets corridor employment, and remote-work households seeking inland Baldwin County value with quick Gulf Shores access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -148,7 +148,7 @@ export const foleyAlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -170,7 +170,7 @@ export const foleyAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We relocated from Houston to a new Foley subdivision off Highway 59. Comparing four FMCSA-licensed carriers on identical inventory saved us $1,400 — and the shuttle fee for our unfinished street was quoted upfront instead of surprising us on delivery day.',
+        'We relocated from Houston to a new Foley subdivision off Highway 59. Comparing four carriers’ FMCSA records on identical inventory saved us $1,400 — and the shuttle fee for our unfinished street was quoted upfront instead of surprising us on delivery day.',
       name: 'Marcus & Elena R.',
       detail: 'Remote-work relocation from Texas to Foley · June 2026',
     },
@@ -194,7 +194,7 @@ export const foleyAlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and outdoor gear common in Gulf-adjacent households. Adjust expectations upward for Foley new-build shuttle trucks, HOA-gated community access, or summer peak-season premiums.',
     },
     {
-      question: 'When should I plan a move to Foley?',
+      question: 'What is the best time of year to move to Foley?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows, though winter cold fronts can occasionally delay shipments from northern origins. May through September is peak season with 15–25% higher pricing and tighter crew availability as families and retirees converge on Baldwin County. This window overlaps hurricane season (June–November) — book 8–12 weeks ahead, confirm delivery spread windows in your bill of lading, and include weather contingency clauses.',
     },

@@ -7,12 +7,12 @@ export const charlottesvilleVaContent: CityHubContent = {
     title:
       'Moving to Charlottesville, VA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Charlottesville? Compare FMCSA-licensed movers serving Albemarle County and the City of Charlottesville, estimate interstate costs with our free calculator, and research carriers in our independent directory. UVA, healthcare, Blue Ridge access, culture, and remote-worker appeal. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Charlottesville? Compare movers’ FMCSA records for Albemarle County and the City of Charlottesville, estimate interstate costs with our free calculator, and research carriers in our independent directory. UVA, healthcare, Blue Ridge access, culture, and remote-worker appeal. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to charlottesville va',
       'charlottesville va movers',
       'cost to move to charlottesville virginia',
-      'moving companies charlottesville va',
+      'best moving companies charlottesville va',
       'relocating to albemarle county va',
       'charlottesville interstate moving cost 2026',
       'uva relocation movers',
@@ -29,7 +29,7 @@ export const charlottesvilleVaContent: CityHubContent = {
     'Charlottesville anchors Central Virginia as a university-town cultural hub — home to the University of Virginia, UVA Health\'s regional medical campus, a nationally recognized Downtown Mall, Monticello heritage tourism, and Blue Ridge Mountain access along Skyline Drive and the Shenandoah corridor. Washington, D.C., Northern Virginia, New York, and Florida households increasingly choose Charlottesville and Albemarle County for healthcare careers, remote-work lifestyle, and retiree downsizing at lower housing costs than the D.C. metro while keeping world-class arts, wine country, and mountain recreation within a short drive. Our independent directory lets you compare FMCSA-licensed interstate movers serving the City of Charlottesville (ZIP 22902) and surrounding Albemarle County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Charlottesville and Albemarle County continue to attract UVA faculty and staff, healthcare professionals joining UVA Health, remote workers leaving Northern Virginia and Northeast metros, and retirees trading D.C.-area density for vineyard-country acreage and walkable downtown living. Whether you are accepting a university affiliation, relocating into a Belmont historic home, or downsizing from New York into a Crozet mountain-view property, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Central Virginia households use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why Central Virginia households use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving downtown Charlottesville (ZIP 22902), the UVA Grounds corridor, Belmont, Fry\'s Spring, Crozet, Keswick, Ivy, and Albemarle County\'s full suburban and rural footprint — with cross-links to Roanoke and Richmond for households still comparing Virginia mountain-and-metro corridors. Interstate deliveries into the Charlottesville market often involve UVA semester turnover windows, historic-district shuttle trucks, hillside vineyard properties, and summer corporate relocation season on the I-64 and US-29 corridors — all legitimate cost drivers that should appear in writing before booking. For statewide context, see our parent guide at /moving-to/virginia.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const charlottesvilleVaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Charlottesville\'s UVA semester turnover (August and May) and summer D.C.-spillover relocation season compress carrier availability — book 6–10 weeks ahead during peak windows. Downtown Mall loft elevator fees, historic Belmont street shuttle trucks, and Crozet hillside accessorials can add $300–$1,400 at destination. Ranges reflect Washington, D.C., Northern Virginia, New York, Florida, and Ohio origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 22902 deliveries.',
+    'Charlottesville\'s UVA semester turnover (August and May) and summer D.C.-spillover relocation season compress carrier availability — book 6–10 weeks ahead during peak windows. Downtown Mall loft elevator fees, historic Belmont street shuttle trucks, and Crozet hillside accessorials can add $300–$1,400 at destination. Ranges reflect Washington, D.C., Northern Virginia, New York, Florida, and Ohio origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 22902 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'August aligns with UVA fall semester move-in, faculty arrivals, and family relocations before the school year. May captures graduation turnover and spring corporate transfers along the US-29 corridor. Northern Virginia spillover moves also peak in summer. Spring and early fall typically offer the most flexible carrier windows into Albemarle County.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Washington, D.C., Northern Virginia, New York, and Florida are consistently among the largest origin markets for Charlottesville relocations, driven by UVA and UVA Health employment, remote workers seeking culture-plus-mountain lifestyle, and retirees downsizing from Northeast and Mid-Atlantic metros at lower Albemarle County housing costs.',
+      title: 'Top Inbound States',
+      body: 'Washington, D.C., Northern Virginia, New York, and Florida consistently rank among the largest origin markets for Charlottesville relocations, driven by UVA and UVA Health employment, remote workers seeking culture-plus-mountain lifestyle, and retirees downsizing from Northeast and Mid-Atlantic metros at lower Albemarle County housing costs.',
     },
     {
       title: 'Local vs. Interstate',
@@ -127,7 +127,7 @@ export const charlottesvilleVaContent: CityHubContent = {
       paragraphs: [
         'Downtown Charlottesville and the pedestrian Downtown Mall offer walkable restaurants, the Paramount Theater, boutique retail, and loft-style housing where elevator reservations, COI filings, and limited truck staging are standard logistics. The UVA Grounds corridor and Fry\'s Spring neighborhoods attract faculty and graduate-student households with a mix of historic homes and newer infill — moves here often coincide with August semester deadlines that compress carrier scheduling.',
         'Belmont and the historic residential districts south of downtown feature narrow streets, mature tree canopy, and bungalow-era homes popular with D.C. spillover buyers. Carriers experienced with Belmont shuttle staging save delivery-day disputes when full-size trailers cannot reach block-adjacent driveways. Pantops and eastern Albemarle serve UVA Health professionals with suburban subdivisions and generally straightforward trailer access along US-29.',
-        'Crozet, Keswick, and western Albemarle form Charlottesville\'s mountain-and-vineyard inbound corridor — newer single-family subdivisions, estate properties, and hillside driveways where shuttle trucks, long carries, and gravel-road equipment limits are common. Wherever you land in the Charlottesville metro, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain a practical safeguard against delivery-day surprises.',
+        'Crozet, Keswick, and western Albemarle form Charlottesville\'s mountain-and-vineyard inbound corridor — newer single-family subdivisions, estate properties, and hillside driveways where shuttle trucks, long carries, and gravel-road equipment limits are common. Wherever you land in the Charlottesville metro, equal cubic-footage quotes, FMCSA verification, and written accessorial disclosure remain the best defense against delivery-day surprises.',
       ],
     },
   ],
@@ -169,7 +169,7 @@ export const charlottesvilleVaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -210,9 +210,9 @@ export const charlottesvilleVaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, wine storage, and home-office equipment. Adjust expectations upward for downtown loft elevator fees, Belmont historic-district shuttle trucks, and Crozet hillside long carries.',
     },
     {
-      question: 'When should I plan a move to Charlottesville?',
+      question: 'What is the best time of year to move to Charlottesville?',
       answer:
-        'Spring (March–May) and early fall (September–October) typically offer greater carrier availability into Albemarle County. August aligns with UVA semester move-in and peak family relocation before the school year — book 6–10 weeks ahead. May captures graduation turnover and spring corporate transfers. Winter generally offers flexible scheduling except around year-end D.C.-area corporate transfers.',
+        'Spring (March–May) and early fall (September–October) typically offer the best carrier availability into Albemarle County. August aligns with UVA semester move-in and peak family relocation before the school year — book 6–10 weeks ahead. May captures graduation turnover and spring corporate transfers. Winter generally offers flexible scheduling except around year-end D.C.-area corporate transfers.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

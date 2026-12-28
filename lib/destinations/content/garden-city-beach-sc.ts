@@ -7,12 +7,12 @@ export const gardenCityBeachScContent: CityHubContent = {
     title:
       'Moving to Garden City Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Garden City Beach? Compare FMCSA-licensed movers serving Horry and Georgetown counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Garden City Beach? Compare movers’ FMCSA records for Horry and Georgetown counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to garden city beach sc',
       'garden city beach movers',
       'cost to move to garden city beach',
-      'moving companies garden city beach',
+      'best moving companies garden city beach',
       'relocating to garden city pier sc',
       'garden city beach interstate moving cost 2026',
       'horry county movers',
@@ -86,8 +86,8 @@ export const gardenCityBeachScContent: CityHubContent = {
       body: 'Late May through August sees the highest rental turnover and inbound volume in Garden City Beach. Property managers often require specific move-in windows — coordinate with your carrier early. October through April offers lower pricing and easier pier-village parking.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Ohio, and Michigan are consistently among the largest origin states for Garden City Beach relocations, driven by retirees, vacation-home buyers, and families seeking pier-village charm with access to Murrells Inlet and southern Grand Strand amenities.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Ohio, and Michigan consistently rank among the largest origin states for Garden City Beach relocations, driven by retirees, vacation-home buyers, and families seeking pier-village charm with access to Murrells Inlet and southern Grand Strand amenities.',
     },
     {
       title: 'Local vs. Interstate',
@@ -99,7 +99,7 @@ export const gardenCityBeachScContent: CityHubContent = {
       heading: 'Why families are moving to Garden City Beach in 2026',
       paragraphs: [
         'Garden City Beach occupies a distinctive position on the southern Grand Strand — a pier-village community where the vacation-rental economy, family beach homes, and year-round residential neighborhoods create a layered housing market unlike the high-rise corridors of central Myrtle Beach or the master-planned gates of Barefoot Resort. The Garden City Pier and surrounding village shops anchor daily life, drawing buyers who want walkable beach access and a community scale that feels personal rather than institutional.',
-        'Uniquely among our Grand Strand city hubs, Garden City Beach spans both Horry County to the north and Georgetown County to the south. That county line matters for property taxes, school district boundaries, local permitting, and which intrastate movers can legally handle short-haul deliveries without brokering. Buyers from Ohio and Michigan — two of the prominent inbound origin states for this market — frequently compare Garden City against Murrells Inlet and Surfside Beach, weighing pier access, rental income potential, and commute times to Conway and Myrtle Beach employment centers.',
+        'Uniquely among our Grand Strand city hubs, Garden City Beach spans both Horry County to the north and Georgetown County to the south. That county line matters for property taxes, school district boundaries, local permitting, and which intrastate movers can legally handle short-haul deliveries without brokering. Buyers from Ohio and Michigan — two of the top inbound origin states for this market — frequently compare Garden City against Murrells Inlet and Surfside Beach, weighing pier access, rental income potential, and commute times to Conway and Myrtle Beach employment centers.',
         'The rental corridor along Kings Highway and the numbered avenues sees intense turnover each spring as property managers refresh furnishings, replace worn beach gear, and prepare units for peak summer bookings. If you are moving into or out of a managed rental, confirm turnover windows with your property manager and share those dates with your carrier — weekend deliveries during peak season are among the most common sources of rescheduling fees on the southern Strand.',
         'Garden City Beach sits minutes from Murrells Inlet\'s MarshWalk seafood district and the inlet boating community, while remaining more affordable than many oceanfront addresses in North Myrtle Beach or Florida Atlantic alternatives. Factor in hurricane-season contingency planning, county-line jurisdiction for local movers, and whether your interstate carrier maintains direct linehaul into South Carolina.',
       ],
@@ -155,7 +155,7 @@ export const gardenCityBeachScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -211,7 +211,7 @@ export const gardenCityBeachScContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include rental furnishings, beach gear, and garage contents. Adjust expectations upward for shuttle trucks near the pier village, rental-turnover scheduling fees, and long carries from Kings Highway staging areas during peak summer.',
     },
     {
-      question: 'When should I plan a move to Garden City Beach?',
+      question: 'What is the best time of year to move to Garden City Beach?',
       answer:
         'October through April offers lower seasonal demand, easier pier-village parking, and more flexible delivery windows. Late May through August is peak rental turnover season with 15–25% higher interstate pricing and tight crew availability. Book 8–12 weeks ahead for summer closings and confirm hurricane contingency clauses in your bill of lading.',
     },

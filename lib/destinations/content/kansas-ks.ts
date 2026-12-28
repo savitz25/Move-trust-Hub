@@ -31,13 +31,13 @@ export const kansasClusterContent: KansasClusterContent = {
     title:
       'Moving to Kansas (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Kansas inbound moving guides for Overland Park, Olathe, Lawrence, Wichita, Manhattan, Leawood, and more. Johnson County suburbs, university towns, aviation hub, FMCSA-licensed movers, free calculator. Independent directory.',
+      'Explore Kansas inbound moving guides for Overland Park, Olathe, Lawrence, Wichita, Manhattan, Leawood, and more. Johnson County suburbs, university towns, aviation hub, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to kansas',
       'kansas movers',
       'overland park ks movers',
       'johnson county kansas relocation',
-      'cities to consider to move to in kansas',
+      'best cities to move to in kansas',
       'affordable midwest relocation kansas',
       'kansas interstate moving costs',
       'moving from missouri to kansas',
@@ -46,7 +46,7 @@ export const kansasClusterContent: KansasClusterContent = {
     canonicalPath: '/moving-to/kansas',
   },
   heroSubheadline:
-    'Kansas is among the Midwest\'s most family-forward inbound states in 2026 — drawing Missouri, Illinois, Texas, California, New York, and Florida households to Overland Park\'s Blue Valley school prestige, Lawrence\'s Mass Street cultural energy, Wichita\'s Air Capital aerospace employment, and Andover\'s fast-growing Butler County alternatives. Affordable housing relative to coastal metros, Johnson County corporate headquarters density, and deliberate university-town culture create a relocation calculus that generic Great Plains guides rarely capture at city-level precision. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and listed mover research tools.',
+    'Kansas ranks among the Midwest\'s most family-forward inbound states in 2026 — drawing Missouri, Illinois, Texas, California, New York, and Florida households to Overland Park\'s Blue Valley school prestige, Lawrence\'s Mass Street cultural energy, Wichita\'s Air Capital aerospace employment, and Andover\'s fast-growing Butler County alternatives. Affordable housing relative to coastal metros, Johnson County corporate headquarters density, and deliberate university-town culture create a relocation calculus that generic Great Plains guides rarely capture at city-level precision. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and ten city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are accepting a Sprint/T-Mobile corridor transfer into Overland Park corporate campuses, relocating a Kansas City family across the state line into Olathe\'s master-planned subdivisions, downsizing from Chicago into Lawrence\'s KU-adjacent neighborhoods, or choosing Andover\'s elite school districts over Wichita urban density, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Kansas moves involve Midwest logistics that statewide guides overlook: Johnson County HOA move-day protocols, KU and K-State August turnover clusters, Wichita Old Town loft elevator reservations, Topeka capital-session traffic, and Butler County new-build cul-de-sac shuttle staging — factors our city guides surface so you can plan with confidence.',
@@ -124,7 +124,7 @@ export const kansasClusterContent: KansasClusterContent = {
     {
       heading: 'Why Kansas leads affordable family-friendly Midwest inbound migration in 2026',
       paragraphs: [
-        'Kansas offers cross-state relocators Johnson County school context, housing costs that remain below Chicago, Dallas, and coastal benchmarks, and university-town culture in Lawrence and Manhattan without coastal tuition-town premiums. Missouri, Illinois, Texas, California, New York, and Florida are consistently among the largest origin states for Kansas relocations.',
+        'Kansas offers a combination increasingly attractive to cross-state relocators: Johnson County school districts that routinely rank among the nation\'s best, housing costs that remain below Chicago, Dallas, and coastal benchmarks, and university-town culture in Lawrence and Manhattan without coastal tuition-town premiums. Missouri, Illinois, Texas, California, New York, and Florida consistently rank among the largest origin states for Kansas relocations.',
         'Johnson County anchors the highest inbound volume — Overland Park corporate headquarters corridors, Leawood estate inventory, Olathe master-planned family growth, Lenexa City Center walkability, and Shawnee\'s accessible west-side value each carry distinct move logistics. Douglas and Riley counties draw academic households around KU and K-State. Sedgwick and Butler counties serve aerospace professionals and families choosing Andover schools over Wichita density. Shawnee County provides capital-government stability in Topeka.',
         'Our ten Kansas city hubs include 2026–2027 cost tables, calculator prefill by ZIP, county mover directories, and cross-links to Missouri, Illinois, Oklahoma, and Nebraska for households comparing Great Plains and Kansas City metro relocation corridors.',
       ],

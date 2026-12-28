@@ -7,12 +7,12 @@ export const cranstonRiContent: CityHubContent = {
     title:
       'Moving to Cranston, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Cranston in Providence County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Diverse bustling suburb bordering Providence, walkable Pawtuxet Village, strong neighborhood character. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Cranston in Providence County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Diverse bustling suburb bordering Providence, walkable Pawtuxet Village, strong neighborhood character. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to cranston ri',
       'cranston ri movers',
       'cost to move to cranston rhode island',
-      'moving companies cranston ri',
+      'best moving companies cranston ri',
       'relocating to providence county ri',
       'cranston ri interstate moving cost 2026',
       'pawtuxet village cranston relocation',
@@ -81,15 +81,15 @@ export const cranstonRiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Providence County as New York and New Jersey spillover closings, family relocations before the school year, and Providence-metro traffic compress I-95 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Cranston Pawtuxet Village shuttle staging, Edgewood multi-family stairwell carries, and Garden City corridor accessorials can add $400–$2,800 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02910 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Providence County as New York and New Jersey spillover closings, family relocations before the school year, and Providence-metro traffic compress I-95 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Cranston Pawtuxet Village shuttle staging, Edgewood multi-family stairwell carries, and Garden City corridor accessorials can add $400–$2,800 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02910 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with New York and New Jersey spillover home closings, family relocations before the school year, and Providence-metro summer traffic on I-95. Spring and fall offer more flexible carrier windows on Northeast corridor routes. Book 6–10 weeks ahead for Oaklawn builder closings and Pawtuxet Village move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Massachusetts, Florida, and California are consistently among the largest origin states for Cranston relocations, driven by Providence-border suburban value, Pawtuxet Village walkability, diverse neighborhood character, and households trading tri-state and Greater Boston premiums for Providence County access.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Massachusetts, Florida, and California consistently rank among the largest origin states for Cranston relocations, driven by Providence-border suburban value, Pawtuxet Village walkability, diverse neighborhood character, and households trading tri-state and Greater Boston premiums for Providence County access.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const cranstonRiContent: CityHubContent = {
       paragraphs: [
         'Providence County is the primary jurisdiction for Cranston city (ZIP 02910), Providence, Cumberland, and Lincoln. Our Providence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Pawtuxet Village shuttle deliveries, multi-family stairwell accessorial protocols, and Garden City corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Cranston Providence County corridor. Pair a reputable interstate linehaul carrier with a Providence County local crew for final-mile shuttle service when your village property, multi-family unit, or narrow suburban street requires it. Households still weighing Rhode Island corridors should cross-link to our Providence guide for cultural capital comparison, our Warwick guide for airport-corridor practicality, our Lincoln guide for peaceful historic value, our Barrington guide for East Bay prestige, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02910.',
-        'Providence employment spillover, Pawtuxet Village revitalization, and New York-New Jersey inbound demand shape neighborhood preferences across Cranston. Healthcare and education professionals often target Edgewood and Auburn for Providence proximity. Families frequently choose Oaklawn for suburban school access. Walkability-focused buyers gravitate toward Pawtuxet Village waterfront inventory. Wherever you land in Cranston, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Providence employment spillover, Pawtuxet Village revitalization, and New York-New Jersey inbound demand shape neighborhood preferences across Cranston. Healthcare and education professionals often target Edgewood and Auburn for Providence proximity. Families frequently choose Oaklawn for suburban school access. Walkability-focused buyers gravitate toward Pawtuxet Village waterfront inventory. Wherever you land in Cranston, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const cranstonRiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const cranstonRiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and basement storage. Adjust expectations upward for Pawtuxet Village shuttle staging, Edgewood multi-family stairwell carries, and summer I-95 corridor peak-season surcharges.',
     },
     {
-      question: 'When should I plan a move to Cranston?',
+      question: 'What is the best time of year to move to Cranston?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Providence County on I-95 routes. Summer aligns with New York and New Jersey spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Providence County on I-95 routes. Summer aligns with New York and New Jersey spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

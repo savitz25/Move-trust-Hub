@@ -23,8 +23,8 @@ const HUB_BADGES: Record<HubId, { label: string; detail: string; href?: string }
       href: '/about/methodology#how-we-vet',
     },
     {
-      label: 'Source records, shown separately',
-      detail: 'FMCSA records and attributed reviews stay separate. You decide.',
+      label: 'No proprietary score',
+      detail: 'FMCSA records and attributed reviews are shown. There is no TrustHub score and no paid ranking.',
       href: methodologyHref('vetting'),
     },
     { label: 'Verify Yourself', detail: 'Confirm licensing on FMCSA.gov before booking', href: '/verify-dot' },

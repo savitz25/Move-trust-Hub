@@ -7,12 +7,12 @@ export const paducahKyContent: CityHubContent = {
     title:
       'Moving to Paducah, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Paducah in McCracken County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. UNESCO Creative City, Ohio & Tennessee river confluence, Lower Town Arts District. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Paducah in McCracken County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. UNESCO Creative City, Ohio & Tennessee river confluence, Lower Town Arts District. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to paducah ky',
       'paducah ky movers',
       'cost to move to paducah kentucky',
-      'moving companies paducah ky',
+      'best moving companies paducah ky',
       'relocating to mccracken county ky',
       'paducah ky interstate moving cost 2026',
       'unesco creative city paducah relocation',
@@ -81,15 +81,15 @@ export const paducahKyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into McCracken County as Paducah riverfront summer relocations, Quilt Week festival season traffic, Illinois and Tennessee cross-border closing clusters, and family moves before the school year compress I-24 and US-60 schedules. Illinois and Tennessee origins benefit from short-to-moderate regional distances; California and Northeast relocations involve longer transit windows. Lower Town historic district shuttle staging, downtown riverfront COI fees, and Nobel Park corridor HOA move-day reservations can add $300–$2,500 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 42001 deliveries.',
+    'Peak season (May–September) typically adds 10–18% to interstate linehaul rates into McCracken County as Paducah riverfront summer relocations, Quilt Week festival season traffic, Illinois and Tennessee cross-border closing clusters, and family moves before the school year compress I-24 and US-60 schedules. Illinois and Tennessee origins benefit from short-to-moderate regional distances; California and Northeast relocations involve longer transit windows. Lower Town historic district shuttle staging, downtown riverfront COI fees, and Nobel Park corridor HOA move-day reservations can add $300–$2,500 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 42001 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Illinois and Tennessee cross-border closing clusters, riverfront summer relocations, Paducah Quilt Week festival traffic, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-24 and Ohio River corridor routes. Book 5–8 weeks ahead for Lower Town and Nobel Park closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida are consistently among the largest origin states for Paducah relocations, driven by UNESCO Creative City arts culture, river-confluence affordability, Lower Town gallery-district character, and households trading Nashville and Memphis premiums for McCracken County value.',
+      title: 'Top Inbound States',
+      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida consistently rank among the largest origin states for Paducah relocations, driven by UNESCO Creative City arts culture, river-confluence affordability, Lower Town gallery-district character, and households trading Nashville and Memphis premiums for McCracken County value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const paducahKyContent: CityHubContent = {
       paragraphs: [
         'McCracken County is the primary jurisdiction for Paducah (ZIP 42001) and surrounding western Kentucky river-confluence communities. Our McCracken County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lower Town historic district shuttle protocols, downtown riverfront condo COI filings, and Nobel Park corridor HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into McCracken County. Pair a reputable interstate linehaul carrier with a McCracken County local crew for final-mile shuttle service when your Lower Town historic street, downtown riverfront condo, or Nobel Park cul-de-sac requires it. Households still weighing Kentucky destinations should cross-link to our Richmond guide for EKU commuter bargain comparison, our Owensboro guide for BBQ Capital riverfront affordability, our Bowling Green guide for WKU and Corvette plant alternatives, our Nashville guide for Tennessee corridor benchmarking, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 42001.',
-        'UNESCO Creative City arts culture, river-confluence lifestyle demand, and Illinois-Tennessee tri-state spillover shape neighborhood preferences across Paducah. Creative professionals and gallery-district households often target Lower Town and downtown riverfront for walkable arts-community character. Tennessee and Illinois spillover buyers frequently choose Nobel Park corridor colonials for family inventory at lower per-square-foot costs than Nashville suburbs. Retirees and remote workers gravitate toward downtown riverfront and Lower Town renovated stock while preserving gallery-district connectivity. Wherever you land in Paducah, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'UNESCO Creative City arts culture, river-confluence lifestyle demand, and Illinois-Tennessee tri-state spillover shape neighborhood preferences across Paducah. Creative professionals and gallery-district households often target Lower Town and downtown riverfront for walkable arts-community character. Tennessee and Illinois spillover buyers frequently choose Nobel Park corridor colonials for family inventory at lower per-square-foot costs than Nashville suburbs. Retirees and remote workers gravitate toward downtown riverfront and Lower Town renovated stock while preserving gallery-district connectivity. Wherever you land in Paducah, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const paducahKyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const paducahKyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, and patio furniture. Adjust expectations upward for Lower Town shuttle staging, downtown riverfront COI fees, and Nobel Park corridor HOA move-day reservations.',
     },
     {
-      question: 'When should I plan a move to Paducah?',
+      question: 'What is the best time of year to move to Paducah?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into McCracken County on I-24 and Ohio River routes. Summer aligns with riverfront relocation season, Illinois cross-border closing clusters, and school-district move-in windows (May–September) — book 5–8 weeks ahead during peak windows. Avoid Quilt Week festival peaks in late April if possible, when downtown traffic compresses delivery windows.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into McCracken County on I-24 and Ohio River routes. Summer aligns with riverfront relocation season, Illinois cross-border closing clusters, and school-district move-in windows (May–September) — book 5–8 weeks ahead during peak windows. Avoid Quilt Week festival peaks in late April if possible, when downtown traffic compresses delivery windows.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

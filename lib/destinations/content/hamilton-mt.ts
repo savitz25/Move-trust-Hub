@@ -7,12 +7,12 @@ export const hamiltonMtContent: CityHubContent = {
     title:
       'Moving to Hamilton, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hamilton in Ravalli County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Peaceful Bitterroot sanctuary, farm-and-ranch pace, Bitterroot Valley, downtown Hamilton, Daly Mansion area. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hamilton in Ravalli County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Peaceful Bitterroot sanctuary, farm-and-ranch pace, Bitterroot Valley, downtown Hamilton, Daly Mansion area. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hamilton mt',
       'hamilton montana movers',
       'cost to move to hamilton montana',
-      'moving companies hamilton mt',
+      'best moving companies hamilton mt',
       'relocating to ravalli county mt',
       'hamilton mt interstate moving cost 2026',
       'bitterroot valley hamilton relocation',
@@ -81,15 +81,15 @@ export const hamiltonMtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Ravalli County as Bitterroot Valley summer relocations, orchard-and-ranch property closings, and Washington-Idaho spillover demand compress US-93 schedules. Washington and Idaho origins benefit from moderate Mountain West corridor distances — many Hamilton inbound moves are regional rather than fully cross-country. Bitterroot hillside driveway long carries, ranch-property gravel-road accessorials, and downtown Hamilton shuttle truck staging can add $400–$2,600 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 59840 deliveries in the creative-rural market tier.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Ravalli County as Bitterroot Valley summer relocations, orchard-and-ranch property closings, and Washington-Idaho spillover demand compress US-93 schedules. Washington and Idaho origins benefit from moderate Mountain West corridor distances — many Hamilton inbound moves are regional rather than fully cross-country. Bitterroot hillside driveway long carries, ranch-property gravel-road accessorials, and downtown Hamilton shuttle truck staging can add $400–$2,600 at destination. Ranges reflect Washington, Idaho, California, Texas, Colorado, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 59840 deliveries in the creative-rural market tier.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Ravalli County school-district closing clusters, Bitterroot Valley summer family relocations, and Washington-Idaho spillover orchard-and-ranch property transfers. Summer peaks compress carrier availability on US-93 and Bitterroot River corridor routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for downtown Hamilton closings and June–August peak-season dates.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Washington, Idaho, California, Colorado, Texas, New York, and Florida are consistently among the largest origin states for Hamilton relocations, driven by creative-rural lifestyle appeal, Bitterroot Valley sanctuary pace, farm-and-ranch inventory access, and households trading Missoula Clark Fork premiums and coastal metro costs for Ravalli County\'s peaceful Bitterroot sanctuary.',
+      title: 'Top Inbound States',
+      body: 'Washington, Idaho, California, Colorado, Texas, New York, and Florida consistently rank among the largest origin states for Hamilton relocations, driven by creative-rural lifestyle appeal, Bitterroot Valley sanctuary pace, farm-and-ranch inventory access, and households trading Missoula Clark Fork premiums and coastal metro costs for Ravalli County\'s peaceful Bitterroot sanctuary.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const hamiltonMtContent: CityHubContent = {
       paragraphs: [
         'Ravalli County is the primary jurisdiction for Hamilton (ZIP 59840), Stevensville, Corvallis, Darby spillover, and surrounding Bitterroot Valley communities along the US-93 corridor. Our Ravalli County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Hamilton shuttle staging, Bitterroot hillside long carries, and ranch-property gravel-road accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Washington, Idaho, California, Texas, Colorado, New York, and Florida into the Hamilton Bitterroot Valley corridor. Pair a reputable interstate linehaul carrier with a Ravalli County local crew for final-mile shuttle service when your downtown Hamilton narrow street, Daly Mansion hillside driveway, or Corvallis ranch property requires it. Households still weighing Montana destinations should cross-link to our Missoula guide for Clark Fork creative capital comparison, our Bozeman guide for Gallatin Valley tech-and-outdoor scale, our Livingston guide for Yellowstone gateway creative culture, our Great Falls guide for Missouri River budget play value, and our Montana statewide hub at /moving-to/montana for side-by-side comparison before you commit to ZIP 59840.',
-        'Bitterroot Valley orchard-and-ranch culture, Ravalli County school outcomes, and Washington-Idaho affordable-housing spillover shape neighborhood preferences across Hamilton. Remote workers often target downtown Hamilton for Main Street walkability and genuine small-town infrastructure. Ranch-and-acreage buyers prioritize Corvallis and Stevensville corridors for orchard properties and Bitterroot River access. Daly Mansion area households value estate-corridor prestige with hillside views and mature landscaping. Idaho and Washington transferees frequently choose valley ranches for space and farm-and-ranch pace at lower carrying costs than Spokane or Coeur d\'Alene alternatives. Wherever you land in Ravalli County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Bitterroot Valley orchard-and-ranch culture, Ravalli County school outcomes, and Washington-Idaho affordable-housing spillover shape neighborhood preferences across Hamilton. Remote workers often target downtown Hamilton for Main Street walkability and genuine small-town infrastructure. Ranch-and-acreage buyers prioritize Corvallis and Stevensville corridors for orchard properties and Bitterroot River access. Daly Mansion area households value estate-corridor prestige with hillside views and mature landscaping. Idaho and Washington transferees frequently choose valley ranches for space and farm-and-ranch pace at lower carrying costs than Spokane or Coeur d\'Alene alternatives. Wherever you land in Ravalli County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const hamiltonMtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -218,9 +218,9 @@ export const hamiltonMtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, equestrian equipment, orchard tools, patio furniture, and outdoor recreation gear. Adjust expectations upward for Bitterroot hillside driveway long carries, ranch-property gravel-road accessorials, and downtown Hamilton shuttle truck staging.',
     },
     {
-      question: 'When should I plan a move to Hamilton?',
+      question: 'What is the best time of year to move to Hamilton?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Ravalli County on US-93 routes. Summer aligns with Bitterroot Valley school-district closing clusters and orchard-and-ranch property transfers (May–September) — book 6–10 weeks ahead during peak windows. Winter Lost Trail Pass conditions on Idaho approach routes occasionally extend transit windows — confirm contingency language for November through March.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Ravalli County on US-93 routes. Summer aligns with Bitterroot Valley school-district closing clusters and orchard-and-ranch property transfers (May–September) — book 6–10 weeks ahead during peak windows. Winter Lost Trail Pass conditions on Idaho approach routes occasionally extend transit windows — confirm contingency language for November through March.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const bristolRiContent: CityHubContent = {
     title:
       'Moving to Bristol, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bristol in Bristol County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic patriotic waterfront town, Roger Williams University, charming harbor community. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bristol in Bristol County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic patriotic waterfront town, Roger Williams University, charming harbor community. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bristol ri',
       'bristol ri movers',
       'cost to move to bristol rhode island',
-      'moving companies bristol ri',
+      'best moving companies bristol ri',
       'relocating to bristol county ri',
       'bristol ri interstate moving cost 2026',
       'bristol waterfront relocation',
@@ -26,7 +26,7 @@ export const bristolRiContent: CityHubContent = {
       '2026 interstate moving costs to Bristol RI by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Bristol anchors Bristol County as Rhode Island\'s historic patriotic waterfront town — an East Bay community where America\'s oldest Fourth of July celebration, charming downtown harbor corridors, Roger Williams University campus energy, and Mount Hope Bay access draw households from New York, New Jersey, Massachusetts, and Florida in 2026. Buyers trading Westchester or Cape Cod premiums discover Bristol as a heritage-coastal play: Hope Street village walkability, waterfront dining along the harbor, Colt State Park trails, and housing that keeps Providence employment, East Bay sailing culture, and Newport spillover within a refined small-town routine. Our independent directory lets you compare FMCSA-licensed interstate movers serving Bristol (ZIP 02809), downtown waterfront, and surrounding Bristol County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Bristol anchors Bristol County as Rhode Island\'s historic patriotic waterfront town — an East Bay community where America\'s oldest Fourth of July celebration, charming downtown harbor corridors, Roger Williams University campus energy, and Mount Hope Bay access draw households from New York, New Jersey, Massachusetts, and Florida in 2026. Buyers trading Westchester or Cape Cod premiums discover Bristol as a heritage-coastal play: Hope Street village walkability, waterfront dining along the harbor, Colt State Park trails, and housing that keeps Providence employment, East Bay sailing culture, and Newport spillover within a refined small-town routine. Our independent directory lets you compare interstate movers’ FMCSA records for Bristol (ZIP 02809), downtown waterfront, and surrounding Bristol County communities. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Bristol has emerged as Bristol County\'s highest-intent historic-waterfront inbound market — a patriotic harbor destination where Roger Williams University hiring, downtown revitalization, and consistent spillover from New York, New Jersey, and Massachusetts metros converge for households seeking East Bay character without Newport resort extremes in 2026. Whether you are relocating from Westchester into a Hope Street village colonial, moving from North Jersey into a downtown waterfront condo, accepting a university faculty role near RWU campus, or downsizing from a Brooklyn apartment into a Mount Hope corridor cape with genuine harbor access, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Bristol moves involve Bristol County logistics that generic Providence-metro guides overlook: narrow downtown harbor streets, Hope Street village parking constraints, Roger Williams University campus-area access, and summer closing clusters along Route 114 and the East Bay — all legitimate cost drivers that should appear in writing before you book.',
@@ -81,15 +81,15 @@ export const bristolRiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Bristol County as New York and New Jersey coastal-suburban closings, summer harbor move-ins, and East Bay tourism traffic compress Route 114 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Bristol downtown harbor shuttle staging, Hope Street village long carries, and waterfront dock accessorials can add $450–$3,000 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02809 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Bristol County as New York and New Jersey coastal-suburban closings, summer harbor move-ins, and East Bay tourism traffic compress Route 114 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Bristol downtown harbor shuttle staging, Hope Street village long carries, and waterfront dock accessorials can add $450–$3,000 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02809 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with New York and New Jersey coastal-suburban home closings, Roger Williams University semester transitions, and summer harbor move-ins on Route 114. Spring and fall offer more flexible carrier windows on Northeast corridor routes. Book 6–10 weeks ahead for downtown waterfront closings and August university move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Massachusetts, Florida, and California are consistently among the largest origin states for Bristol relocations, driven by historic patriotic waterfront character, Roger Williams University employment, East Bay harbor walkability, and households trading tri-state and Cape Cod premiums for Bristol County heritage-coastal living.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Massachusetts, Florida, and California consistently rank among the largest origin states for Bristol relocations, driven by historic patriotic waterfront character, Roger Williams University employment, East Bay harbor walkability, and households trading tri-state and Cape Cod premiums for Bristol County heritage-coastal living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const bristolRiContent: CityHubContent = {
       paragraphs: [
         'Bristol County is the primary jurisdiction for Bristol town (ZIP 02809), Barrington, and Warren. Our Bristol County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown harbor deliveries, Hope Street village accessorial protocols, and Mount Hope corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Bristol Bristol County corridor. Pair a reputable interstate linehaul carrier with a Bristol County local crew for final-mile shuttle service when your harbor property, village street, or narrow waterfront block requires it. Households still weighing Rhode Island corridors should cross-link to our Barrington guide for East Bay prestige comparison, our Newport guide for Gilded Age resort living, our East Greenwich guide for upscale Main Street character, our Providence guide for cultural capital access, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02809.',
-        'Roger Williams University hiring, downtown harbor revitalization, and New York-New Jersey coastal-suburban inbound demand shape neighborhood preferences across Bristol. University faculty often target campus-area neighborhoods for employment proximity. Harbor-focused buyers gravitate toward downtown waterfront inventory. Families frequently choose Hope Street and Mount Hope corridors for village character and bay access. Wherever you land in Bristol, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Roger Williams University hiring, downtown harbor revitalization, and New York-New Jersey coastal-suburban inbound demand shape neighborhood preferences across Bristol. University faculty often target campus-area neighborhoods for employment proximity. Harbor-focused buyers gravitate toward downtown waterfront inventory. Families frequently choose Hope Street and Mount Hope corridors for village character and bay access. Wherever you land in Bristol, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const bristolRiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const bristolRiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, dock equipment, patio furniture, and basement storage. Adjust expectations upward for downtown harbor shuttle staging, Hope Street village long carries, and summer Route 114 peak-season surcharges.',
     },
     {
-      question: 'When should I plan a move to Bristol?',
+      question: 'What is the best time of year to move to Bristol?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Bristol County on Route 114 and Northeast corridor routes. Summer aligns with Roger Williams University transitions and harbor move-ins (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Bristol County on Route 114 and Northeast corridor routes. Summer aligns with Roger Williams University transitions and harbor move-ins (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

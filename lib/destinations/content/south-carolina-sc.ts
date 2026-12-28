@@ -30,14 +30,14 @@ export const southCarolinaClusterContent: SouthCarolinaClusterContent = {
     title:
       'Moving to South Carolina (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore South Carolina inbound moving guides for Myrtle Beach, Greenville, Spartanburg, Hilton Head, and the full Grand Strand. Coastal, Upstate, and Lowcountry corridors, FMCSA-licensed movers, free calculator. Independent directory.',
+      'Explore South Carolina inbound moving guides for Myrtle Beach, Greenville, Spartanburg, Hilton Head, and the full Grand Strand. Coastal, Upstate, and Lowcountry corridors, movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to south carolina',
       'south carolina movers',
       'myrtle beach grand strand movers',
       'greenville spartanburg movers',
       'hilton head moving',
-      'cities to consider to move to in south carolina 2026',
+      'best cities to move to in south carolina 2026',
       'south carolina retirement relocation',
       'upstate sc relocation',
       'lowcountry south carolina moving',
@@ -45,7 +45,7 @@ export const southCarolinaClusterContent: SouthCarolinaClusterContent = {
     canonicalPath: '/moving-to/south-carolina',
   },
   heroSubheadline:
-    'South Carolina is among the prominent coastal, Upstate, and retiree inbound states in 2026 — drawing Northeast and Midwest households to the Grand Strand\'s 3.88:1 inbound ratio, Greenville and Spartanburg\'s BMW-driven manufacturing boom, and Hilton Head\'s premier Lowcountry island lifestyle. With no state income tax on retirement benefits and geography from beaches to Blue Ridge foothills, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and twelve city-specific guides with cost tables and listed mover research tools.',
+    'South Carolina ranks among the top coastal, Upstate, and retiree inbound states in 2026 — drawing Northeast and Midwest households to the Grand Strand\'s 3.88:1 inbound ratio, Greenville and Spartanburg\'s BMW-driven manufacturing boom, and Hilton Head\'s premier Lowcountry island lifestyle. With no state income tax on retirement benefits and geography from beaches to Blue Ridge foothills, our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and twelve city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Myrtle Beach and the nine-city Grand Strand corridor, Greenville\'s vibrant downtown and Falls Park on the Reedy, Spartanburg\'s automotive and logistics employment, or Hilton Head\'s gated resort communities and world-class golf, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. South Carolina moves involve corridor-specific logistics that generic guides overlook: summer peak-season Grand Strand scheduling, Upstate BMW-supplier corporate transfers, Hilton Head bridge access and gated-community shuttle trucks, hurricane contingency planning on the coast, and condo elevator protocols — factors our city guides surface so you can plan with confidence.',

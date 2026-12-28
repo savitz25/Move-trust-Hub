@@ -7,12 +7,12 @@ export const naplesFlContent: CityHubContent = {
     title:
       'Moving to Naples, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Naples? Compare FMCSA-licensed movers serving Collier County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Naples? Compare movers’ FMCSA records for Collier County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to naples fl',
       'naples movers',
       'cost to move to naples',
-      'moving companies naples',
+      'best moving companies naples',
       'relocating to collier county',
       'naples interstate moving cost 2026',
       'fifth avenue south movers',
@@ -80,15 +80,15 @@ export const naplesFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Snowbird season (October–April) typically adds 10–25% to southbound interstate linehaul rates into Collier County. Luxury gated-community and high-rise accessorials — COI processing, elevator fees, white-glove handling, and shuttle service — can add $500–$2,500 at destination. Ranges reflect 2026–2027 quote patterns from Northeast, Midwest, and Massachusetts origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Snowbird season (October–April) typically adds 10–25% to southbound interstate linehaul rates into Collier County. Luxury gated-community and high-rise accessorials — COI processing, elevator fees, white-glove handling, and shuttle service — can add $500–$2,500 at destination. Ranges reflect 2026–2027 quote patterns from Northeast, Midwest, and Massachusetts origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April is snowbird peak for Naples and Collier County. Book 8–12 weeks ahead for winter closings in Pelican Bay, Grey Oaks, and downtown towers. Summer offers more carrier flexibility but overlaps with hurricane season — confirm contingency clauses in your contract.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Massachusetts, and Illinois are consistently among the largest origin states for Naples relocations, driven by affluent retirees, seasonal snowbirds, finance executives, and Midwest families seeking Gulf Coast luxury living and Florida\'s tax advantages.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Massachusetts, and Illinois consistently rank among the largest origin states for Naples relocations, driven by affluent retirees, seasonal snowbirds, finance executives, and Midwest families seeking Gulf Coast luxury living and Florida\'s tax advantages.',
     },
     {
       title: 'Local vs. Interstate',
@@ -172,7 +172,7 @@ export const naplesFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,7 +208,7 @@ export const naplesFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include wine cellars, outdoor kitchens, garage golf equipment, art collections, and lanai furnishings. Adjust expectations upward for gated-community shuttle trucks, Pelican Bay vendor check-in, downtown elevator fees, COI processing, and white-glove specialty handling.',
     },
     {
-      question: 'When should I plan a move to Naples?',
+      question: 'What is the best time of year to move to Naples?',
       answer:
         'May through September offers lower snowbird-season demand and more flexible delivery windows, though it overlaps with Gulf hurricane season — confirm contingency clauses in your bill of lading. October through April is peak snowbird season with tighter southbound carrier schedules and 10–25% higher pricing. Book 8–12 weeks ahead for winter closings in gated communities and downtown towers.',
     },

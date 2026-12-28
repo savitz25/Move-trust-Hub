@@ -7,12 +7,12 @@ export const merrimackNhContent: CityHubContent = {
     title:
       'Moving to Merrimack, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Merrimack in Hillsborough County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing suburb between Nashua and Manchester, strong schools, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Merrimack in Hillsborough County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fast-growing suburb between Nashua and Manchester, strong schools, no state income or sales tax. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to merrimack nh',
       'merrimack nh movers',
       'cost to move to merrimack new hampshire',
-      'moving companies merrimack nh',
+      'best moving companies merrimack nh',
       'relocating to hillsborough county nh',
       'merrimack nh interstate moving cost 2026',
       'nashua manchester merrimack relocation',
@@ -81,15 +81,15 @@ export const merrimackNhContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hillsborough County as Massachusetts and Connecticut tax-advantage closings, Nashua tech-corridor corporate transfers, and summer family relocations compress Everett Turnpike and Route 3 schedules. Massachusetts and Connecticut origins benefit from shorter Northeast corridor distances; California relocations involve longer transit windows. Merrimack cul-de-sac shuttle staging, long driveway accessorials, winter ice-and-snow fees, and Everett Turnpike corridor delivery-window constraints can add $350–$2,400 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 03054 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hillsborough County as Massachusetts and Connecticut tax-advantage closings, Nashua tech-corridor corporate transfers, and summer family relocations compress Everett Turnpike and Route 3 schedules. Massachusetts and Connecticut origins benefit from shorter Northeast corridor distances; California relocations involve longer transit windows. Merrimack cul-de-sac shuttle staging, long driveway accessorials, winter ice-and-snow fees, and Everett Turnpike corridor delivery-window constraints can add $350–$2,400 at destination. Ranges reflect Massachusetts, New York, Connecticut, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 03054 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and Connecticut tax-advantage closings, Nashua tech-corridor corporate transfers, and family relocations before the school year. Spring and fall offer more flexible carrier windows on Everett Turnpike and Route 3 corridor routes. Book 6–10 weeks ahead for suburban closings and August move-in dates during peak windows — and confirm winter delivery protocols for November through March relocations.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, Connecticut, and California are consistently among the largest origin states for Merrimack relocations, driven by strong Hillsborough County school districts, no state income or sales tax advantages, Nashua–Manchester corridor employment access, fast-growing suburban inventory, and households trading inner-ring Boston and Fairfield County premiums for balanced southern New Hampshire living.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, Connecticut, and California consistently rank among the largest origin states for Merrimack relocations, driven by strong Hillsborough County school districts, no state income or sales tax advantages, Nashua–Manchester corridor employment access, fast-growing suburban inventory, and households trading inner-ring Boston and Fairfield County premiums for balanced southern New Hampshire living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const merrimackNhContent: CityHubContent = {
       paragraphs: [
         'Hillsborough County is the primary jurisdiction for Merrimack town (ZIP 03054), Nashua, Manchester, and Amherst-area communities. Our Hillsborough County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with cul-de-sac shuttle deliveries, suburban long carries, and winter driveway accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Merrimack and southern New Hampshire corridor. Pair a reputable interstate linehaul carrier with a Hillsborough County local crew for final-mile shuttle service when your cul-de-sac, colonial, or narrow suburban street requires it. Households still weighing New Hampshire corridors should cross-link to our Amherst guide for historic school-district village comparison, our Dover guide for Seacoast riverside living, our Hanover guide for Dartmouth academic-town living, our Lebanon guide for Upper Valley healthcare comparison, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03054.',
-        'Strong school districts, no state income or sales tax, and Nashua–Manchester corridor employment shape neighborhood preferences across Merrimack. Families with school-age children often target Thorntons Ferry and Reeds Ferry for academics and suburban inventory. Tech and healthcare commuters frequently choose Everett Turnpike-adjacent neighborhoods for Nashua and Manchester access. Remote workers from California and Connecticut gravitate toward fringe inventory with tax-advantaged carrying costs and lot size. Wherever you land in Merrimack, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain a practical safeguard against delivery-day disputes.',
+        'Strong school districts, no state income or sales tax, and Nashua–Manchester corridor employment shape neighborhood preferences across Merrimack. Families with school-age children often target Thorntons Ferry and Reeds Ferry for academics and suburban inventory. Tech and healthcare commuters frequently choose Everett Turnpike-adjacent neighborhoods for Nashua and Manchester access. Remote workers from California and Connecticut gravitate toward fringe inventory with tax-advantaged carrying costs and lot size. Wherever you land in Merrimack, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const merrimackNhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const merrimackNhContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, basement storage, patio furniture, and home-office setups. Adjust expectations upward for cul-de-sac shuttle staging, long driveway accessorials, and winter ice-and-snow fees.',
     },
     {
-      question: 'When should I plan a move to Merrimack?',
+      question: 'What is the best time of year to move to Merrimack?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hillsborough County on Everett Turnpike and Route 3 routes. Summer aligns with school-district enrollment deadlines and family moves before the academic year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but require confirming ice-and-snow driveway protocols and potential weather-delay contingencies with your carrier.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hillsborough County on Everett Turnpike and Route 3 routes. Summer aligns with school-district enrollment deadlines and family moves before the academic year (May–September) — book 6–10 weeks ahead during peak windows. Winter moves are feasible but require confirming ice-and-snow driveway protocols and potential weather-delay contingencies with your carrier.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

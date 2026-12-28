@@ -7,12 +7,12 @@ export const auburnOpelikaAlContent: CityHubContent = {
     title:
       'Moving to Auburn & Opelika, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Auburn, Opelika, or Lee County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Auburn University, manufacturing growth, strong schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Auburn, Opelika, or Lee County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Auburn University, manufacturing growth, strong schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to auburn al',
       'auburn opelika movers',
       'cost to move to auburn alabama',
-      'moving companies auburn opelika',
+      'best moving companies auburn opelika',
       'relocating to lee county alabama',
       'auburn university relocation',
       'auburn interstate moving cost 2026',
@@ -27,8 +27,8 @@ export const auburnOpelikaAlContent: CityHubContent = {
   heroSubheadline:
     'Auburn and Opelika form one of Alabama\'s most dynamic dual-city corridors — Auburn University\'s SEC campus energy, Opelika\'s revitalized historic downtown, Kia and supplier manufacturing growth along the I-85 spine, and Lee County schools that consistently outperform peer university metros draw Georgia, Florida, Texas, Tennessee, and California households seeking college-town culture with manufacturing-job stability. Tiger Walk traditions, Toomer\'s Corner weekends, and Opelika\'s Rail District breweries give the corridor a lifestyle blend rare for a market this size. Our independent directory lets you compare FMCSA-licensed interstate movers serving Auburn, Opelika, and greater Lee County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Auburn, Opelika, and Lee County are among the fastest-growing university-manufacturing inbound markets in East Alabama for 2026. Whether you are relocating from Georgia, Florida, Texas, Tennessee, or California for Auburn University faculty roles, Kia supplier engineering, Opelika healthcare employment, or a deliberately affordable community with strong schools and SEC sports culture, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Auburn, Opelika, and Lee County rank among the fastest-growing university-manufacturing inbound markets in East Alabama for 2026. Whether you are relocating from Georgia, Florida, Texas, Tennessee, or California for Auburn University faculty roles, Kia supplier engineering, Opelika healthcare employment, or a deliberately affordable community with strong schools and SEC sports culture, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Auburn, Opelika, Auburn University campus-adjacent neighborhoods, and surrounding Lee County communities including Notasulga and Smiths Station spillover along the I-85 corridor. Interstate shipments into the Auburn–Opelika market often involve August academic-calendar turnover peaks, summer humidity loading windows, new-build subdivision shuttle requirements, and I-85 routing from Atlanta and Montgomery origins — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -80,15 +80,15 @@ export const auburnOpelikaAlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Auburn and Opelika offer competitive Lee County moving costs thanks to strong I-85 corridor access and a mix of established and new-build housing stock. Peak season (May–September) adds 15–25% to linehaul rates; late July through August Auburn University move-ins create a secondary spike. Georgia origins benefit from short Atlanta-to-Auburn distances. Ranges reflect Georgia, Florida, Texas, Tennessee, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Auburn and Opelika offer competitive Lee County moving costs thanks to strong I-85 corridor access and a mix of established and new-build housing stock. Peak season (May–September) adds 15–25% to linehaul rates; late July through August Auburn University move-ins create a secondary spike. Georgia origins benefit from short Atlanta-to-Auburn distances. Ranges reflect Georgia, Florida, Texas, Tennessee, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Lee County, with late July through August Auburn University faculty, staff, and student housing turnover creating concentrated demand near campus and in Opelika\'s expanding subdivisions. Book 8–12 weeks ahead for summer closings. Georgia-origin moves can sometimes book on shorter notice given I-85 proximity.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Georgia, Florida, Texas, Tennessee, and California are consistently among the largest origin states for Auburn–Opelika relocations, driven by Auburn University hiring, Kia and supplier manufacturing transfers, families seeking strong Lee County schools, and buyers drawn to SEC college-town culture with lower costs than many peer university metros.',
+      title: 'Top Inbound States',
+      body: 'Georgia, Florida, Texas, Tennessee, and California consistently rank among the largest origin states for Auburn–Opelika relocations, driven by Auburn University hiring, Kia and supplier manufacturing transfers, families seeking strong Lee County schools, and buyers drawn to SEC college-town culture with lower costs than many peer university metros.',
     },
     {
       title: 'Local vs. Interstate',
@@ -144,7 +144,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     {
       title: 'Moving to Madison, AL',
       description:
-        'Affluent Huntsville suburb with well-regarded schools and family safety.',
+        'Affluent Huntsville suburb with top-rated schools and family safety.',
       href: '/moving-to/alabama/madison-al',
     },
     {
@@ -154,7 +154,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -176,7 +176,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,400 comparing four FMCSA-licensed carriers on the same inventory for our Auburn faculty relocation. The campus-adjacent long carry and August delivery window were quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
+        'We saved $1,400 comparing four carriers’ FMCSA records on the same inventory for our Auburn faculty relocation. The campus-adjacent long carry and August delivery window were quoted upfront — no surprise fees when the crew navigated our narrow staircase.',
       name: 'Dr. Elena & Tom R.',
       detail: 'University relocation from Georgia to Auburn · August 2026',
     },
@@ -200,7 +200,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include bookshelves, office furniture, and patio sets common in university-area homes. Adjust expectations upward for campus-adjacent long carries, August lease-turnover scheduling premiums, and Smiths Station-area shuttle trucks on unfinished streets.',
     },
     {
-      question: 'When should I plan a move to Auburn or Opelika?',
+      question: 'What is the best time of year to move to Auburn or Opelika?',
       answer:
         'October through April offers lower seasonal demand and more flexible delivery windows outside the academic calendar. May through September is peak season with 15–25% higher pricing; late July through August adds Auburn University lease-turnover congestion near campus. If you must move in late summer, book 8–12 weeks ahead and confirm delivery spread windows in your bill of lading.',
     },

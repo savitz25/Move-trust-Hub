@@ -7,12 +7,12 @@ export const scottsdaleAzContent: CityHubContent = {
     title:
       'Moving to Scottsdale, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Scottsdale or North Scottsdale? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Scottsdale or North Scottsdale? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to scottsdale az',
       'scottsdale movers',
       'cost to move to scottsdale',
-      'moving companies scottsdale arizona',
+      'best moving companies scottsdale arizona',
       'relocating to old town scottsdale',
       'california to scottsdale moving',
       'scottsdale interstate moving cost 2026',
@@ -26,7 +26,7 @@ export const scottsdaleAzContent: CityHubContent = {
   heroSubheadline:
     'Scottsdale — the Valley of the Sun\'s luxury address — attracts California, Illinois, Washington, and Texas households seeking championship golf, high-end shopping and dining, vibrant Old Town nightlife, and upscale desert living favored by professionals and retirees alike. Our independent directory lets you compare FMCSA-licensed interstate movers serving Maricopa County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
-    'Scottsdale consistently is among the most sought-after inbound destinations in the Phoenix metro for 2026. Whether you are relocating from Newport Beach, Naperville, Bellevue, or Houston to a golf-community estate, Old Town condo, or North Scottsdale custom build, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
+    'Scottsdale consistently ranks among the most sought-after inbound destinations in the Phoenix metro for 2026. Whether you are relocating from Newport Beach, Naperville, Bellevue, or Houston to a golf-community estate, Old Town condo, or North Scottsdale custom build, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Scottsdale moves involve premium logistics that generic Arizona guides overlook: gated-community access protocols, white-glove expectations for high-value furnishings, summer heat limiting loading hours, and HOA move-day scheduling across master-planned golf corridors — all legitimate cost drivers that should appear in writing before you book.',
     'This guide covers movers serving Old Town Scottsdale, the Entertainment District, McCormick Ranch, DC Ranch, North Scottsdale custom estates, and surrounding Maricopa County communities. Interstate shipments into Scottsdale frequently require shuttle trucks in gated communities, long carries from street to front door on desert lots, and early-morning summer scheduling — factors that affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arizona.',
   ],
@@ -79,15 +79,15 @@ export const scottsdaleAzContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Scottsdale\'s premium housing stock and gated-community logistics typically push interstate costs slightly above Phoenix proper. Peak season (May–September) adds 15–25% to linehaul rates, and summer heat limits loading to early-morning windows. Gated-community shuttle trucks, long carries on desert lots, and white-glove packing for art and high-value furnishings can add $400–$2,000 at destination. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Scottsdale\'s premium housing stock and gated-community logistics typically push interstate costs slightly above Phoenix proper. Peak season (May–September) adds 15–25% to linehaul rates, and summer heat limits loading to early-morning windows. Gated-community shuttle trucks, long carries on desert lots, and white-glove packing for art and high-value furnishings can add $400–$2,000 at destination. Ranges reflect California, Illinois, Washington, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Scottsdale and North Scottsdale golf corridors. Book 8–12 weeks ahead for summer closings. June–August heat restricts loading crews to early-morning slots. Retiree inbound volume stays elevated in fall and winter — shoulder seasons still require advance booking in premium communities.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Illinois, Washington, and Texas are consistently among the largest origin states for Scottsdale relocations, driven by luxury downsizing from coastal metros, executive transfers, retiree migration seeking golf and healthcare access, and households upgrading from Phoenix proper to Scottsdale\'s premium inventory.',
+      title: 'Top Inbound States',
+      body: 'California, Illinois, Washington, and Texas consistently rank among the largest origin states for Scottsdale relocations, driven by luxury downsizing from coastal metros, executive transfers, retiree migration seeking golf and healthcare access, and households upgrading from Phoenix proper to Scottsdale\'s premium inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -98,7 +98,7 @@ export const scottsdaleAzContent: CityHubContent = {
     {
       heading: 'Why professionals and retirees are moving to Scottsdale in 2026',
       paragraphs: [
-        'Scottsdale occupies a distinct position in the Valley of the Sun — neither a budget suburb nor a purely seasonal resort, but a year-round luxury market that draws sustained inbound migration from coastal and Midwest metros. Old Town and the Entertainment District deliver walkable galleries, fine dining, and nightlife along Scottsdale Road and Camelback corridors. McCormick Ranch, Gainey Ranch, and DC Ranch offer established golf-community living with mature landscaping and strong HOA governance. North Scottsdale and the Troon area attract custom-home buyers seeking Sonoran Desert views, championship courses, and proximity to Mayo Clinic and established healthcare.',
+        'Scottsdale occupies a distinct position in the Valley of the Sun — neither a budget suburb nor a purely seasonal resort, but a year-round luxury market that draws sustained inbound migration from coastal and Midwest metros. Old Town and the Entertainment District deliver walkable galleries, fine dining, and nightlife along Scottsdale Road and Camelback corridors. McCormick Ranch, Gainey Ranch, and DC Ranch offer established golf-community living with mature landscaping and strong HOA governance. North Scottsdale and the Troon area attract custom-home buyers seeking Sonoran Desert views, championship courses, and proximity to Mayo Clinic and top-tier healthcare.',
         'The inbound demographic skews toward two profiles: affluent professionals relocating for Arizona\'s favorable tax treatment and executive lifestyle, and retirees downsizing from California, Illinois, and Pacific Northwest metros who want golf, sunshine, and cultural amenities without sacrificing quality. Fashion Square, Scottsdale Quarter, and the restaurant density along Camelback Road create a retail and dining environment that rivals smaller coastal cities. Compared to Phoenix proper, Scottsdale commands premium housing costs — but many transplants from Los Angeles, San Francisco, or Seattle still find meaningful savings on a per-square-foot basis while upgrading outdoor living space.',
         'Inbound volume from California remains dominant: Orange County and Bay Area households frequently target Scottsdale for golf-community living and healthcare access. Illinois and Midwest origin moves reflect retiree and executive relocation chasing warmth and lower effective tax burdens. Washington and Texas households bring tech wealth and energy-sector executives drawn to North Scottsdale custom builds. Factor peak-season premiums, gated-community shuttle requirements, summer heat scheduling, and whether your carrier has experience with Scottsdale HOA protocols before booking.',
       ],
@@ -142,7 +142,7 @@ export const scottsdaleAzContent: CityHubContent = {
     {
       title: 'Moving to Gilbert, AZ',
       description:
-        'Broadly recognized East Valley suburb with heritage district charm and excellent schools.',
+        'Top-ranked East Valley suburb with heritage district charm and excellent schools.',
       href: '/moving-to/arizona/gilbert-az',
     },
     {
@@ -158,7 +158,7 @@ export const scottsdaleAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -180,7 +180,7 @@ export const scottsdaleAzContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our DC Ranch HOA required a shuttle truck and weekday-only move window — three carriers quoted it as a surprise fee, but the FMCSA-licensed company we chose listed every accessorial upfront. Saved us a stressful delivery day.',
+        'Our DC Ranch HOA required a shuttle truck and weekday-only move window — three carriers quoted it as a surprise fee, but the company we chose listed every accessorial upfront. Saved us a stressful delivery day.',
       name: 'Robert & Elaine M.',
       detail: 'Relocated from Newport Beach to DC Ranch Scottsdale · March 2026',
     },
@@ -204,7 +204,7 @@ export const scottsdaleAzContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include outdoor furniture, golf equipment, patio living sets, and garage contents common in Scottsdale homes. Adjust expectations upward for gated-community shuttle trucks, long carries on desert lots, white-glove packing premiums, and summer heat scheduling fees.',
     },
     {
-      question: 'When should I plan a move to Scottsdale?',
+      question: 'What is the best time of year to move to Scottsdale?',
       answer:
         'October through April offers lower seasonal demand, comfortable loading temperatures, and more flexible delivery windows — though retiree inbound volume keeps fall and winter busier than many markets. May through September is peak season with 15–25% higher pricing. June–August heat restricts loading to early-morning slots. Book 8–12 weeks ahead for summer closings and confirm HOA move-day availability with your community manager.',
     },

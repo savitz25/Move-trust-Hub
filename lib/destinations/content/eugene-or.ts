@@ -7,12 +7,12 @@ export const eugeneOrContent: CityHubContent = {
     title:
       'Moving to Eugene, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Eugene or the greater Lane County corridor? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Eugene or the greater Lane County corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to eugene or',
       'eugene movers',
       'cost to move to eugene',
-      'moving companies eugene oregon',
+      'best moving companies eugene oregon',
       'relocating to lane county',
       'california to eugene moving',
       'eugene interstate moving cost 2026',
@@ -29,7 +29,7 @@ export const eugeneOrContent: CityHubContent = {
     'Eugene continues to attract California, Washington, Colorado, and Texas households drawn to the University of Oregon corridor, progressive eco-conscious culture, extensive bike infrastructure, Willamette Valley outdoor access, and housing costs well below Portland and Bend. Our independent directory lets you compare FMCSA-licensed interstate movers serving Eugene, Springfield, and Lane County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Eugene and the greater Lane County corridor remain one of the highest-intent Willamette Valley inbound markets in 2026. Whether you are relocating from the Bay Area, Seattle, Denver, or Austin for university employment, healthcare, tech spillover, or a lower-cost Pacific Northwest lifestyle, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, attributed review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Eugene, Springfield, Cottage Grove, and surrounding Lane County communities, with corridor context for the southern Willamette Valley. Interstate shipments into Eugene often involve rainy-season loading windows, bike-lane street parking constraints, university-area lease turnover peaks, and I-5 corridor scheduling — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -81,15 +81,15 @@ export const eugeneOrContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 15–25% to I-5 and Willamette Valley linehaul rates. Rainy-season deliveries (October–April) may require covered loading and flexible delivery windows. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Peak season (May–September) typically adds 15–25% to I-5 and Willamette Valley linehaul rates. Rainy-season deliveries (October–April) may require covered loading and flexible delivery windows. Ranges reflect California, Washington, Colorado, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May–September sees the highest inbound volume to Lane County, overlapping with University of Oregon lease turnover and summer outdoor-recreation relocations. Book 8–12 weeks ahead for summer closings. September move-ins around the academic calendar can tighten carrier availability even in shoulder season.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Washington, Colorado, and Texas are consistently among the largest origin states for Eugene relocations, driven by Bay Area and Southern California outmigration, Seattle downsizing, Denver remote-work transfers, and Texas households seeking progressive Willamette Valley culture at lower cost than Portland or Bend.',
+      title: 'Top Inbound States',
+      body: 'California, Washington, Colorado, and Texas consistently rank among the largest origin states for Eugene relocations, driven by Bay Area and Southern California outmigration, Seattle downsizing, Denver remote-work transfers, and Texas households seeking progressive Willamette Valley culture at lower cost than Portland or Bend.',
     },
     {
       title: 'Local vs. Interstate',
@@ -150,7 +150,7 @@ export const eugeneOrContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -172,7 +172,7 @@ export const eugeneOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $2,800 comparing four FMCSA-licensed carriers on the same inventory. The rainy-season covered-loading note was in writing before we booked our California-to-Eugene move.',
+        'We saved $2,800 comparing four carriers’ FMCSA records on the same inventory. The rainy-season covered-loading note was in writing before we booked our California-to-Eugene move.',
       name: 'Rachel & Tom H.',
       detail: 'Relocated from Sacramento to South Eugene · June 2026',
     },
@@ -196,7 +196,7 @@ export const eugeneOrContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and bike racks common in Eugene households. Adjust expectations upward for South Hills long carries, rainy-season covered loading, or university-area elevator reservations.',
     },
     {
-      question: 'When should I plan a move to Eugene?',
+      question: 'What is the best time of year to move to Eugene?',
       answer:
         'June through early September is peak season with 15–25% higher pricing and tighter crew availability, especially around the University of Oregon academic calendar. October through May offers lower seasonal demand but requires rainy-season contingency planning — confirm covered loading and flexible delivery windows in your bill of lading. Book summer moves 8–12 weeks ahead.',
     },
@@ -223,7 +223,7 @@ export const eugeneOrContent: CityHubContent = {
     {
       question: 'Is Eugene a good city for bike commuters relocating from out of state?',
       answer:
-        'Eugene consistently is among the most bike-friendly mid-size cities in the United States, with protected lanes, riverfront paths, and a culture that supports daily cycling. If you are moving bikes, disclose them in your inventory — specialty bike boxes and garage workshop equipment add cubic footage. Morning delivery windows can reduce conflicts with bike-commute traffic on narrow residential streets.',
+        'Eugene consistently ranks among the most bike-friendly mid-size cities in the United States, with protected lanes, riverfront paths, and a culture that supports daily cycling. If you are moving bikes, disclose them in your inventory — specialty bike boxes and garage workshop equipment add cubic footage. Morning delivery windows can reduce conflicts with bike-commute traffic on narrow residential streets.',
     },
     {
       question: 'Is Move Trust Hub affiliated with the movers listed?',

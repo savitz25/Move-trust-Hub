@@ -7,12 +7,12 @@ export const smyrnaGaContent: CityHubContent = {
     title:
       'Moving to Smyrna, GA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Smyrna in Cobb County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Jonquil City charm, Truist Park convenience, retail growth, Braves corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Smyrna in Cobb County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Jonquil City charm, Truist Park convenience, retail growth, Braves corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to smyrna ga',
       'smyrna ga movers',
       'cost to move to smyrna georgia',
-      'moving companies smyrna ga',
+      'best moving companies smyrna ga',
       'relocating to cobb county ga',
       'smyrna ga interstate moving cost 2026',
       'truist park smyrna relocation',
@@ -27,7 +27,7 @@ export const smyrnaGaContent: CityHubContent = {
       '2026 interstate moving costs to Smyrna GA by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Smyrna anchors Cobb County\'s Jonquil City corridor as one of Metro Atlanta\'s most strategically convenient inbound suburbs — a walkable retail-and-dining destination where The Battery Atlanta and Truist Park Braves entertainment, Village Green community events, and I-285/I-75 interchange access draw households from Florida, New York, California, and Texas in 2026. Buyers trading intown Atlanta premiums or Northeast housing costs discover Smyrna as a polished suburban play: established neighborhoods near the Market Village, new mixed-use inventory along Atlanta Road, well-regarded Cobb County school zones, and a daily commute to Hartsfield-Jackson, Midtown corporate towers, and Cumberland employment without downtown congestion. Our independent directory lets you compare FMCSA-licensed interstate movers serving Smyrna (ZIP 30080), Vinings spillover, and surrounding Cobb County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Smyrna anchors Cobb County\'s Jonquil City corridor as one of Metro Atlanta\'s most strategically convenient inbound suburbs — a walkable retail-and-dining destination where The Battery Atlanta and Truist Park Braves entertainment, Village Green community events, and I-285/I-75 interchange access draw households from Florida, New York, California, and Texas in 2026. Buyers trading intown Atlanta premiums or Northeast housing costs discover Smyrna as a polished suburban play: established neighborhoods near the Market Village, new mixed-use inventory along Atlanta Road, top-rated Cobb County school zones, and a daily commute to Hartsfield-Jackson, Midtown corporate towers, and Cumberland employment without downtown congestion. Our independent directory lets you compare FMCSA-licensed interstate movers serving Smyrna (ZIP 30080), Vinings spillover, and surrounding Cobb County neighborhoods. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Smyrna has emerged as Cobb County\'s highest-intent Braves-corridor inbound market — a Jonquil City growth story powered by Truist Park entertainment density, nationally recognized retail reinvestment along Atlanta Road and the Market Village, and suburban convenience that makes Metro Atlanta careers practical without intown price premiums. Whether you are moving from Florida into a Smyrna townhome near The Battery, accepting a Cumberland corporate role while targeting walkable Market Village dining, relocating from New York into a Vinings-adjacent subdivision with Cobb school access, or downsizing from a California metro into a four-bedroom near the Silver Comet Trail with genuine Atlanta-metro park connectivity, the fundamentals are identical: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Smyrna moves involve Cobb County logistics that generic Atlanta guides overlook: I-285 Perimeter scheduling peaks, Truist Park event-traffic windows on game days, Market Village narrow-street shuttle constraints, summer school-year closing clusters, and cross-state corporate transfer windows from Florida and Northeast origins — all legitimate cost drivers that should appear in writing before you book.',
@@ -82,15 +82,15 @@ export const smyrnaGaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cobb County as Florida and Northeast corporate transfer clusters, summer family relocations before the school year, and I-285 Perimeter scheduling peaks compress carrier availability. Florida origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Smyrna Market Village shuttle staging, Truist Park corridor traffic peaks, and premium suburban accessorials can add $400–$2,800 at destination. Ranges reflect Florida, New York, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 30080 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cobb County as Florida and Northeast corporate transfer clusters, summer family relocations before the school year, and I-285 Perimeter scheduling peaks compress carrier availability. Florida origins benefit from moderate Southeast distances; California and New York relocations involve longer transit windows. Smyrna Market Village shuttle staging, Truist Park corridor traffic peaks, and premium suburban accessorials can add $400–$2,800 at destination. Ranges reflect Florida, New York, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 30080 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Florida and Northeast corporate transfer clusters, Cobb County school-year closings, and family moves before fall enrollment. Spring and fall offer more flexible carrier windows on I-75 and I-285 corridor routes. Book 6–10 weeks ahead for Market Village and Vinings closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Florida, New York, California, and Texas are consistently among the largest origin states for Smyrna relocations, driven by Truist Park corridor convenience, Jonquil City retail growth, Cobb County school reputation, and households trading coastal or Northeast premiums for Metro Atlanta suburban stability.',
+      title: 'Top Inbound States',
+      body: 'Florida, New York, California, and Texas consistently rank among the largest origin states for Smyrna relocations, driven by Truist Park corridor convenience, Jonquil City retail growth, Cobb County school reputation, and households trading coastal or Northeast premiums for Metro Atlanta suburban stability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -102,8 +102,8 @@ export const smyrnaGaContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Smyrna in 2026',
       paragraphs: [
         'Smyrna has posted among Cobb County\'s strongest Metro Atlanta inbound profiles — a Jonquil City growth story powered by Truist Park and The Battery entertainment density, nationally recognized retail reinvestment along the Market Village and Atlanta Road, and suburban convenience that makes Cumberland, Midtown, and Hartsfield-Jackson employment practical without intown Atlanta price premiums. Buyers priced out of Buckhead, Brooklyn, or South Florida inner-ring inventory discover they can target established Smyrna neighborhoods, Vinings-adjacent townhomes, or new mixed-use blocks near the Silver Comet Trail while keeping Delta, Coca-Cola, and healthcare employment within a manageable daily commute along I-75 and I-285.',
-        'The inbound mix reflects that premium suburban value proposition. Florida spillover households from Jacksonville, Tampa, and South Florida target Smyrna at meaningful quality-of-life upgrades with genuine Cobb County school access and Braves-corridor walkability. New York and New Jersey remote workers and finance professionals trade Northeast metros for four-season suburban living with Metro Atlanta affordability. California tech professionals join Atlanta-metro employment while choosing recognized suburban inventory near entertainment districts. Texas households cross state lines for Cobb County homes with Jonquil City culture nearby. Compared to Atlanta\'s BeltLine urban density or Cumming\'s Lake Lanier exurban acreage, Smyrna skews toward polished suburban convenience with retail-and-dining depth.',
-        'Cobb County\'s Smyrna footprint extends well beyond ZIP 30080. The Market Village and Atlanta Road corridor deliver restaurant walkability, boutique retail density, and mixed-use townhome inventory steps from community events at the Village Green. Vinings spillover and established neighborhoods near South Cobb Drive attract families wanting well-regarded Cobb school zones near Cumberland employment. West Smyrna and Silver Comet Trail-adjacent blocks capture trail-connected inventory with premium accessorial requirements. Each address type creates different final-mile logistics — a Market Village townhome with narrow-street constraints, a Vinings colonial, and a new-construction cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
+        'The inbound mix reflects that premium suburban value proposition. Florida spillover households from Jacksonville, Tampa, and South Florida target Smyrna at meaningful quality-of-life upgrades with genuine Cobb County school access and Braves-corridor walkability. New York and New Jersey remote workers and finance professionals trade Northeast metros for four-season suburban living with Metro Atlanta affordability. California tech professionals join Atlanta-metro employment while choosing ranked suburban inventory near entertainment districts. Texas households cross state lines for Cobb County homes with Jonquil City culture nearby. Compared to Atlanta\'s BeltLine urban density or Cumming\'s Lake Lanier exurban acreage, Smyrna skews toward polished suburban convenience with retail-and-dining depth.',
+        'Cobb County\'s Smyrna footprint extends well beyond ZIP 30080. The Market Village and Atlanta Road corridor deliver restaurant walkability, boutique retail density, and mixed-use townhome inventory steps from community events at the Village Green. Vinings spillover and established neighborhoods near South Cobb Drive attract families wanting top-rated Cobb school zones near Cumberland employment. West Smyrna and Silver Comet Trail-adjacent blocks capture trail-connected inventory with premium accessorial requirements. Each address type creates different final-mile logistics — a Market Village townhome with narrow-street constraints, a Vinings colonial, and a new-construction cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Smyrna against Atlanta, Decatur, or Cumming, factor in Braves-corridor walkability preferences, Florida and Northeast closing-date pressure, and whether your carrier maintains direct linehaul from your origin state on I-75 and I-85 corridors. Smyrna\'s mix of Market Village townhomes, suburban colonials, and new mixed-use inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -121,7 +121,7 @@ export const smyrnaGaContent: CityHubContent = {
       paragraphs: [
         'Cobb County is the primary jurisdiction for Smyrna city (ZIP 30080), Vinings, Marietta, and Kennesaw. Our Cobb County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Market Village shuttle deliveries, Truist Park corridor accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and Texas into the Smyrna Metro Atlanta corridor. Pair a reputable interstate linehaul carrier with a Cobb County local crew for final-mile shuttle service when your Market Village property, narrow street, or cul-de-sac requires it. Households still weighing Georgia corridors should cross-link to our Atlanta guide for capital-city BeltLine comparison, our Decatur guide for MARTA-connected walkability, our Cumming guide for Lake Lanier exurban growth, our Johns Creek guide for North Fulton elite schools, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30080.',
-        'Jonquil City retail growth, Braves-corridor entertainment, and Cobb County school reputation shape neighborhood preferences across Smyrna. Families often target established blocks near South Cobb Drive and Vinings spillover for school access and Cumberland employment reach. Walkability buyers gravitate toward the Market Village and Atlanta Road for restaurant and boutique density. Entertainment-focused professionals frequently choose inventory near Truist Park and The Battery for game-day lifestyle without a downtown commute. Wherever you land in Smyrna, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Jonquil City retail growth, Braves-corridor entertainment, and Cobb County school reputation shape neighborhood preferences across Smyrna. Families often target established blocks near South Cobb Drive and Vinings spillover for school access and Cumberland employment reach. Walkability buyers gravitate toward the Market Village and Atlanta Road for restaurant and boutique density. Entertainment-focused professionals frequently choose inventory near Truist Park and The Battery for game-day lifestyle without a downtown commute. Wherever you land in Smyrna, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -148,7 +148,7 @@ export const smyrnaGaContent: CityHubContent = {
     },
     {
       title: 'Moving to Johns Creek guide',
-      description: 'statewide in Georgia profile, elite schools, and North Fulton comparison.',
+      description: '#1 in Georgia ranking, elite schools, and North Fulton comparison.',
       href: '/moving-to/georgia/johns-creek-ga',
     },
     {
@@ -173,7 +173,7 @@ export const smyrnaGaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,9 +208,9 @@ export const smyrnaGaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office setups. Adjust expectations upward for Market Village shuttle staging, Truist Park corridor traffic peaks, and peak-season I-285 Perimeter scheduling.',
     },
     {
-      question: 'When should I plan a move to Smyrna?',
+      question: 'What is the best time of year to move to Smyrna?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cobb County on I-75 and I-285 routes. Summer aligns with Florida and Northeast corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay Perimeter corridor deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cobb County on I-75 and I-285 routes. Summer aligns with Florida and Northeast corporate transfer clusters and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around ice events that can delay Perimeter corridor deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

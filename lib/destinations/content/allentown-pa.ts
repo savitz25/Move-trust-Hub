@@ -7,12 +7,12 @@ export const allentownPaContent: CityHubContent = {
     title:
       'Moving to Allentown, PA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Allentown in the Lehigh Valley? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Third-largest PA city, revitalization, logistics & healthcare. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Allentown in the Lehigh Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Third-largest PA city, revitalization, logistics & healthcare. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to allentown pa',
       'allentown pa movers',
       'cost to move to allentown pennsylvania',
-      'moving companies allentown pa',
+      'best moving companies allentown pa',
       'relocating to lehigh valley pa',
       'allentown pa interstate moving cost 2026',
       'lehigh county pa movers',
@@ -81,15 +81,15 @@ export const allentownPaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lehigh County as NY/NJ spillover closings and logistics-sector employee transfers compress Route 22 and I-78 schedules. New Jersey and New York origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Allentown\'s Center City mixed-use properties and Upper Macungie new-build subdivisions can add elevator reservations and shuttle staging fees at destination. Ranges reflect New York, New Jersey, Pennsylvania, Maryland, California, and Texas origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 18101 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lehigh County as NY/NJ spillover closings and logistics-sector employee transfers compress Route 22 and I-78 schedules. New Jersey and New York origins benefit from shorter corridor distances; California and Texas relocations involve longer transit windows. Allentown\'s Center City mixed-use properties and Upper Macungie new-build subdivisions can add elevator reservations and shuttle staging fees at destination. Ranges reflect New York, New Jersey, Pennsylvania, Maryland, California, and Texas origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 18101 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with family relocations, NY/NJ spillover home closings, and logistics-and-healthcare sector hiring cycles. Spring and fall offer more flexible carrier windows on Route 22 and I-78 routes. Book 6–10 weeks ahead for Upper Macungie builder closings and Center City condo move-in reservations.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Pennsylvania, and Maryland are consistently among the largest origin states for Allentown relocations, driven by Lehigh Valley affordability versus tri-state metros, logistics and healthcare employment growth, downtown revitalization appeal, and families seeking Pennsylvania\'s third-largest city scale at lower cost.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Pennsylvania, and Maryland consistently rank among the largest origin states for Allentown relocations, driven by Lehigh Valley affordability versus tri-state metros, logistics and healthcare employment growth, downtown revitalization appeal, and families seeking Pennsylvania\'s third-largest city scale at lower cost.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const allentownPaContent: CityHubContent = {
       paragraphs: [
         'Lehigh County is the primary jurisdiction for Allentown (ZIP 18101), South Whitehall, Upper Macungie, Whitehall, and the greater Lehigh Valley Route 22 corridor. Our Lehigh County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with I-78 and Route 22 corridor deliveries, Center City COI protocols, and suburban shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, and Pennsylvania into the Lehigh Valley corridor. Pair a reputable interstate linehaul carrier with a Lehigh County local crew for final-mile shuttle service when your mixed-use building, new-build subdivision, or tight suburban street requires it. Households still weighing Lehigh Valley corridors should cross-link to our Bethlehem guide for Northampton County comparison, our Easton guide for Delaware River alternatives, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 18101.',
-        'Allentown\'s Lehigh Valley Health Network campuses, expanding warehouse economy in Upper Macungie, and Center City revitalization shape neighborhood demand across the county. Healthcare professionals often target Cedar Crest corridor neighborhoods. Logistics-sector employees frequently choose Upper Macungie and airport-adjacent subdivisions. Downtown revitalization draws young professionals to Hamilton Street mixed-use inventory. Wherever you land in Lehigh County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Allentown\'s Lehigh Valley Health Network campuses, expanding warehouse economy in Upper Macungie, and Center City revitalization shape neighborhood demand across the county. Healthcare professionals often target Cedar Crest corridor neighborhoods. Logistics-sector employees frequently choose Upper Macungie and airport-adjacent subdivisions. Downtown revitalization draws young professionals to Hamilton Street mixed-use inventory. Wherever you land in Lehigh County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -162,7 +162,7 @@ export const allentownPaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,9 +203,9 @@ export const allentownPaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and home-office equipment. Adjust expectations upward for Center City elevator reservations, Upper Macungie shuttle trucks, and suburban cul-de-sac staging on unfinished streets.',
     },
     {
-      question: 'When should I plan a move to Allentown?',
+      question: 'What is the best time of year to move to Allentown?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Lehigh County on Route 22 and I-78 routes. Summer aligns with NY/NJ spillover closing clusters and logistics-sector hiring peaks (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Lehigh County on Route 22 and I-78 routes. Summer aligns with NY/NJ spillover closing clusters and logistics-sector hiring peaks (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from New York origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

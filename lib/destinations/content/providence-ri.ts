@@ -7,12 +7,12 @@ export const providenceRiContent: CityHubContent = {
     title:
       'Moving to Providence, RI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Providence in Providence County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Cultural capital of Rhode Island, Brown/RISD, world-class arts and food scene. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Providence in Providence County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Cultural capital of Rhode Island, Brown/RISD, world-class arts and food scene. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to providence ri',
       'providence ri movers',
       'cost to move to providence rhode island',
-      'moving companies providence ri',
+      'best moving companies providence ri',
       'relocating to providence county ri',
       'providence ri interstate moving cost 2026',
       'brown risd providence relocation',
@@ -81,15 +81,15 @@ export const providenceRiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Providence County as New York and New Jersey spillover closings, university semester transitions, and summer family relocations compress I-95 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Providence College Hill walk-up carries, Federal Hill shuttle staging, downtown COI fees, and East Side Victorian long carries can add $450–$3,200 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 02903 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Providence County as New York and New Jersey spillover closings, university semester transitions, and summer family relocations compress I-95 schedules. New York and New Jersey origins benefit from shorter Northeast corridor distances; California and Florida relocations involve longer transit windows. Providence College Hill walk-up carries, Federal Hill shuttle staging, downtown COI fees, and East Side Victorian long carries can add $450–$3,200 at destination. Ranges reflect New York, New Jersey, Massachusetts, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 02903 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Brown and RISD faculty transitions, New York and New Jersey spillover closings, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for College Hill closings and August university move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Massachusetts, Florida, and California are consistently among the largest origin states for Providence relocations, driven by Brown and RISD employment, world-class arts and food scene density, healthcare leadership hiring, and households trading Brooklyn and Cambridge premiums for Providence cultural-capital living.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Massachusetts, Florida, and California consistently rank among the largest origin states for Providence relocations, driven by Brown and RISD employment, world-class arts and food scene density, healthcare leadership hiring, and households trading Brooklyn and Cambridge premiums for Providence cultural-capital living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const providenceRiContent: CityHubContent = {
       paragraphs: [
         'Providence County is the primary jurisdiction for Providence city (ZIP 02903), Cranston, Cumberland, and Lincoln. Our Providence County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with College Hill walk-up deliveries, Federal Hill shuttle accessorial protocols, and downtown COI staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the Providence capital corridor. Pair a reputable interstate linehaul carrier with a Providence County local crew for final-mile shuttle service when your walk-up, loft conversion, or narrow historic street requires it. Households still weighing Rhode Island corridors should cross-link to our Cranston guide for Providence-border comparison, our Warwick guide for airport-corridor practicality, our East Greenwich guide for upscale Main Street living, our Newport guide for Gilded Age resort prestige, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02903.',
-        'Brown and RISD hiring, healthcare leadership demand, and New York-New Jersey creative-economy spillover shape neighborhood preferences across Providence. University faculty often target College Hill and the East Side for campus proximity. Creative professionals frequently choose the Jewelry District and downtown loft corridors. Food-and-culture buyers gravitate toward Federal Hill walkable inventory. Wherever you land in Providence, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Brown and RISD hiring, healthcare leadership demand, and New York-New Jersey creative-economy spillover shape neighborhood preferences across Providence. University faculty often target College Hill and the East Side for campus proximity. Creative professionals frequently choose the Jewelry District and downtown loft corridors. Food-and-culture buyers gravitate toward Federal Hill walkable inventory. Wherever you land in Providence, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const providenceRiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const providenceRiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, patio furniture, and home-office setups. Adjust expectations upward for College Hill walk-up stairwell carries, Federal Hill shuttle staging, and downtown COI fees.',
     },
     {
-      question: 'When should I plan a move to Providence?',
+      question: 'What is the best time of year to move to Providence?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Providence County on I-95 routes. Summer aligns with Brown and RISD faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Providence County on I-95 routes. Summer aligns with Brown and RISD faculty transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

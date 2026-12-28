@@ -7,12 +7,12 @@ export const alpineStarValleyWyContent: CityHubContent = {
     title:
       'Moving to Alpine & Star Valley, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Alpine or Star Valley in Lincoln County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. High-growth Palisades Reservoir escape, Alpine, Afton, Star Valley, Idaho-border spillover. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Alpine or Star Valley in Lincoln County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-growth Palisades Reservoir escape, Alpine, Afton, Star Valley, Idaho-border spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to alpine wy',
       'star valley wyoming movers',
       'cost to move to alpine wyoming',
-      'moving companies star valley wy',
+      'best moving companies star valley wy',
       'relocating to lincoln county wy',
       'alpine wy interstate moving cost 2026',
       'afton wyoming relocation',
@@ -81,15 +81,15 @@ export const alpineStarValleyWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lincoln County as school-year closing clusters, Palisades Reservoir summer recreation demand, Idaho-border spillover relocations, and Jackson Hole value-arbitrage buyer volume compress Snake River Canyon schedules. Alpine and Star Valley command mid-tier alpine pricing — linehaul and destination accessorials undercut Jackson Hole premium inventory from the same origin while exceeding rural Wyoming value plays. Alpine village shuttle staging, Afton builder-subdivision HOA move-day reservations, and Star Valley mountain-pass long carries can add $400–$3,200 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 83128 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Lincoln County as school-year closing clusters, Palisades Reservoir summer recreation demand, Idaho-border spillover relocations, and Jackson Hole value-arbitrage buyer volume compress Snake River Canyon schedules. Alpine and Star Valley command mid-tier alpine pricing — linehaul and destination accessorials undercut Jackson Hole premium inventory from the same origin while exceeding rural Wyoming value plays. Alpine village shuttle staging, Afton builder-subdivision HOA move-day reservations, and Star Valley mountain-pass long carries can add $400–$3,200 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 83128 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Lincoln County school-district closing clusters, Palisades Reservoir recreation-season relocations, and Idaho-Utah spillover family moves. August school-year peaks compress carrier availability on US-89 and Star Valley corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Afton builder closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Idaho, Utah, Colorado, Montana, Texas, California, New York, and Florida are consistently among the largest origin states for Alpine and Star Valley relocations, driven by Palisades Reservoir recreation culture, Jackson Hole value arbitrage, no state income tax advantages, and households trading resort-town and coastal premiums for Lincoln County high-growth escape inventory.',
+      title: 'Top Inbound States',
+      body: 'Idaho, Utah, Colorado, Montana, Texas, California, New York, and Florida consistently rank among the largest origin states for Alpine and Star Valley relocations, driven by Palisades Reservoir recreation culture, Jackson Hole value arbitrage, no state income tax advantages, and households trading resort-town and coastal premiums for Lincoln County high-growth escape inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const alpineStarValleyWyContent: CityHubContent = {
       paragraphs: [
         'Lincoln County is the primary jurisdiction for Alpine (ZIP 83128), Afton, Star Valley subdivisions, and surrounding Palisades Reservoir communities. Our Lincoln County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Alpine village shuttle deliveries, Afton builder-subdivision protocols, and Star Valley mountain-pass accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Mountain West lanes from Idaho, Utah, Colorado, and Montana into the Alpine-Star Valley Lincoln corridor. Pair a reputable interstate linehaul carrier with a Lincoln County local crew for final-mile shuttle service when your Alpine village ranch, Afton new-build, or Star Valley subdivision requires it. Households still weighing Wyoming destinations should cross-link to our Jackson guide for Jackson Hole alpine premium comparison, our Cody guide for Yellowstone gateway culture, our Lander guide for Wind River climber sanctuary inventory, our Casper guide for practical central-basin affordability, our Sheridan guide for refined Bighorn foothills value, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 83128.',
-        'Palisades Reservoir recreation culture, Lincoln County school-boundary demand, and Idaho-Utah border spillover shape neighborhood preferences across Alpine and Star Valley. Remote workers often target Alpine village and Star Valley subdivisions for reservoir proximity and deliberate Jackson value arbitrage. Families prioritizing Afton gateway culture gravitate toward established corridor inventory while preserving Lincoln County catchments. California, Texas, Colorado, New York, and Florida households frequently choose Star Valley corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Lincoln premiums versus rural Wyoming alternatives. Wherever you land in Alpine and Star Valley, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Palisades Reservoir recreation culture, Lincoln County school-boundary demand, and Idaho-Utah border spillover shape neighborhood preferences across Alpine and Star Valley. Remote workers often target Alpine village and Star Valley subdivisions for reservoir proximity and deliberate Jackson value arbitrage. Families prioritizing Afton gateway culture gravitate toward established corridor inventory while preserving Lincoln County catchments. California, Texas, Colorado, New York, and Florida households frequently choose Star Valley corridor ranches for newer-build inventory at lower carrying costs than coastal metros — though still at Lincoln premiums versus rural Wyoming alternatives. Wherever you land in Alpine and Star Valley, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const alpineStarValleyWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const alpineStarValleyWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include boats, ATVs, garage contents, and patio furniture. Adjust expectations upward for Alpine village shuttle truck staging, Afton builder-subdivision HOA move-day reservations, and Star Valley mountain-pass long carries.',
     },
     {
-      question: 'When should I plan a move to Alpine & Star Valley?',
+      question: 'What is the best time of year to move to Alpine & Star Valley?',
       answer:
-        'Spring (April–May) and fall (September–October) typically offer greater carrier availability into Lincoln County on US-89 routes. Summer aligns with school-year closing clusters and Palisades Reservoir recreation-season demand (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Idaho and Utah origins.',
+        'Spring (April–May) and fall (September–October) typically offer the best carrier availability into Lincoln County on US-89 routes. Summer aligns with school-year closing clusters and Palisades Reservoir recreation-season demand (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Idaho and Utah origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

@@ -7,12 +7,12 @@ export const elizabethtownKyContent: CityHubContent = {
     title:
       'Moving to Elizabethtown, KY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elizabethtown in Hardin County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Reshaped I-65 Hub City, EV battery corridor, Freeman Lake lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elizabethtown in Hardin County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Reshaped I-65 Hub City, EV battery corridor, Freeman Lake lifestyle. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elizabethtown ky',
       'elizabethtown ky movers',
       'cost to move to elizabethtown kentucky',
-      'moving companies elizabethtown ky',
+      'best moving companies elizabethtown ky',
       'relocating to hardin county ky',
       'elizabethtown ky interstate moving cost 2026',
       'i-65 elizabethtown relocation',
@@ -81,15 +81,15 @@ export const elizabethtownKyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hardin County as Elizabethtown EV battery plant closing clusters, Radcliff military PCS windows, Freeman Lake school-district move-in dates, and I-65 summer travel congestion compress carrier schedules. Ohio, Indiana, and Tennessee origins benefit from moderate regional distances on I-65 and I-71 corridors. Downtown E-town historic street shuttle staging, Freeman Lake cul-de-sac long carries, and Radcliff spillover HOA move-day reservations can add $350–$2,600 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 42701 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Hardin County as Elizabethtown EV battery plant closing clusters, Radcliff military PCS windows, Freeman Lake school-district move-in dates, and I-65 summer travel congestion compress carrier schedules. Ohio, Indiana, and Tennessee origins benefit from moderate regional distances on I-65 and I-71 corridors. Downtown E-town historic street shuttle staging, Freeman Lake cul-de-sac long carries, and Radcliff spillover HOA move-day reservations can add $350–$2,600 at destination. Ranges reflect Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 42701 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with EV battery corridor hiring surges, Radcliff military PCS cycles, Freeman Lake school-district move-in dates, and I-65 vacation traffic. Spring and fall offer more flexible carrier windows on the Louisville–Nashville corridor. Book 6–10 weeks ahead for battery-plant-adjacent closings and August move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida are consistently among the largest origin states for Elizabethtown relocations, driven by I-65 corridor employment, EV battery plant hiring, Fort Knox–Radcliff military spillover, Freeman Lake lifestyle demand, and households trading Louisville and Nashville premiums for Hardin County affordability.',
+      title: 'Top Inbound States',
+      body: 'Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida consistently rank among the largest origin states for Elizabethtown relocations, driven by I-65 corridor employment, EV battery plant hiring, Fort Knox–Radcliff military spillover, Freeman Lake lifestyle demand, and households trading Louisville and Nashville premiums for Hardin County affordability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const elizabethtownKyContent: CityHubContent = {
       paragraphs: [
         'Hardin County is the primary jurisdiction for Elizabethtown (ZIP 42701), Radcliff, Vine Grove, and surrounding I-65 western Kentucky communities. Our Hardin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Freeman Lake cul-de-sac protocols, downtown E-town historic street shuttle staging, and Radcliff spillover HOA move-day reservations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest and Southern lanes from Ohio, Indiana, Illinois, Tennessee, California, Texas, New York, and Florida into Hardin County. Pair a reputable interstate linehaul carrier with a Hardin County local crew for final-mile shuttle service when your downtown E-town historic street, Freeman Lake cul-de-sac, or Radcliff subdivision requires it. Households still weighing Kentucky destinations should cross-link to our Bowling Green guide for WKU and Corvette plant comparison, our Owensboro guide for riverfront BBQ Capital affordability, our Louisville guide for metro cultural density, our Lexington guide for Bluegrass horse-country alternatives, and our Kentucky statewide hub at /moving-to/kentucky for side-by-side comparison before you commit to ZIP 42701.',
-        'EV battery corridor hiring, Fort Knox–Radcliff military spillover, and I-65 logistics employment shape neighborhood preferences across Elizabethtown. Manufacturing and battery-plant professionals often target Radcliff spillover and new Hardin County subdivisions for employment proximity and family inventory. Ohio and Indiana spillover buyers frequently choose Freeman Lake colonials for recreation access at lower per-square-foot costs than Cincinnati suburbs. Military families gravitate toward Radcliff while preserving Freeman Lake trail connectivity. Wherever you land in Elizabethtown, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'EV battery corridor hiring, Fort Knox–Radcliff military spillover, and I-65 logistics employment shape neighborhood preferences across Elizabethtown. Manufacturing and battery-plant professionals often target Radcliff spillover and new Hardin County subdivisions for employment proximity and family inventory. Ohio and Indiana spillover buyers frequently choose Freeman Lake colonials for recreation access at lower per-square-foot costs than Cincinnati suburbs. Military families gravitate toward Radcliff while preserving Freeman Lake trail connectivity. Wherever you land in Elizabethtown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -172,7 +172,7 @@ export const elizabethtownKyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const elizabethtownKyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, and patio furniture. Adjust expectations upward for downtown E-town shuttle staging, Freeman Lake HOA move-day reservations, and Radcliff spillover long carries.',
     },
     {
-      question: 'When should I plan a move to Elizabethtown?',
+      question: 'What is the best time of year to move to Elizabethtown?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Hardin County on I-65 routes. Summer aligns with EV battery plant closing season, military PCS windows, and Freeman Lake school-district move-in dates (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Ohio and Indiana origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Hardin County on I-65 routes. Summer aligns with EV battery plant closing season, military PCS windows, and Freeman Lake school-district move-in dates (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Ohio and Indiana origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

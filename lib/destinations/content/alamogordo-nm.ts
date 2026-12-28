@@ -7,12 +7,12 @@ export const alamogordoNmContent: CityHubContent = {
     title:
       'Moving to Alamogordo, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Alamogordo in Otero County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Military families, White Sands National Park, desert scenery, Holloman AFB corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Alamogordo in Otero County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Military families, White Sands National Park, desert scenery, Holloman AFB corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to alamogordo nm',
       'alamogordo nm movers',
       'cost to move to alamogordo new mexico',
-      'moving companies alamogordo nm',
+      'best moving companies alamogordo nm',
       'relocating to otero county nm',
       'alamogordo nm interstate moving cost 2026',
       'holloman afb relocation movers',
@@ -81,15 +81,15 @@ export const alamogordoNmContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Otero County as Texas and Arizona military PCS clusters, summer family relocations before the school year, and Holloman transfer windows compress carrier availability. Texas origins benefit from moderate US-54 corridor distances; California relocations involve longer transit windows. Alamogordo summer heat loading restrictions, desert acreage long carries, Holloman corridor accessorials, and monsoon-season scheduling on unpaved parcels can add $300–$2,000 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 88310 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Otero County as Texas and Arizona military PCS clusters, summer family relocations before the school year, and Holloman transfer windows compress carrier availability. Texas origins benefit from moderate US-54 corridor distances; California relocations involve longer transit windows. Alamogordo summer heat loading restrictions, desert acreage long carries, Holloman corridor accessorials, and monsoon-season scheduling on unpaved parcels can add $300–$2,000 at destination. Ranges reflect Texas, Arizona, Colorado, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 88310 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Texas and Arizona military PCS cycles, Otero County school-year closings, and summer family relocations before fall enrollment. Spring and fall offer more flexible carrier windows on US-54 and US-70 corridor routes. Book 6–10 weeks ahead for Holloman corridor closings during peak windows, and schedule loading crews for early-morning slots when basin temperatures exceed safe working limits.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Texas, Arizona, Colorado, and California are consistently among the largest origin states for Alamogordo relocations, driven by Holloman Air Force Base PCS orders, military-family spillover from other Southwest bases, desert-lifestyle affordability seekers, and households trading Phoenix or Denver housing premiums for White Sands corridor value.',
+      title: 'Top Inbound States',
+      body: 'Texas, Arizona, Colorado, and California consistently rank among the largest origin states for Alamogordo relocations, driven by Holloman Air Force Base PCS orders, military-family spillover from other Southwest bases, desert-lifestyle affordability seekers, and households trading Phoenix or Denver housing premiums for White Sands corridor value.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const alamogordoNmContent: CityHubContent = {
       paragraphs: [
         'Otero County is the primary jurisdiction for Alamogordo city (ZIP 88310) and Holloman corridor addresses. Our Otero County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military PCS deliveries, summer heat scheduling, and cross-state closing coordination from Texas and Arizona origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, Colorado, and California into the Alamogordo Southern New Mexico corridor. Pair a reputable interstate linehaul carrier with an Otero County local crew for final-mile shuttle service when your property, desert driveway, or heat-window constraint requires it. Households still weighing New Mexico corridors should cross-link to our Las Cruces guide for southern college-town affordability, our Rio Rancho guide for Intel corridor growth, our Albuquerque guide for major-metro employment diversity, our Ruidoso guide for mountain-resort retirement living, and our New Mexico statewide hub at /moving-to/new-mexico for side-by-side comparison before you commit to ZIP 88310.',
-        'Military-family living, White Sands desert recreation, and Sacramento Mountain access shape neighborhood preferences across Alamogordo. Active-duty households often target Holloman corridor subdivisions for base proximity and school access. Desert-lifestyle seekers gravitate toward La Luz and basin-edge parcels for acreage and mountain views. Retirees frequently choose downtown Alamogordo inventory with museum-district culture and Cloudcroft weekend escapes. Wherever you land in Otero County, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Military-family living, White Sands desert recreation, and Sacramento Mountain access shape neighborhood preferences across Alamogordo. Active-duty households often target Holloman corridor subdivisions for base proximity and school access. Desert-lifestyle seekers gravitate toward La Luz and basin-edge parcels for acreage and mountain views. Retirees frequently choose downtown Alamogordo inventory with museum-district culture and Cloudcroft weekend escapes. Wherever you land in Otero County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -142,7 +142,7 @@ export const alamogordoNmContent: CityHubContent = {
     },
     {
       title: 'Moving to Rio Rancho guide',
-      description: 'statewide New Mexico inbound market, Intel corridor, and Sandoval County comparison.',
+      description: '#1 New Mexico inbound market, Intel corridor, and Sandoval County comparison.',
       href: '/moving-to/new-mexico/rio-rancho-nm',
     },
     {
@@ -172,7 +172,7 @@ export const alamogordoNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -207,9 +207,9 @@ export const alamogordoNmContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, and military household goods. Adjust expectations upward for desert acreage long carries, summer heat scheduling, and peak-season US-54 corridor demand.',
     },
     {
-      question: 'When should I plan a move to Alamogordo?',
+      question: 'What is the best time of year to move to Alamogordo?',
       answer:
-        'Fall (October–November) and spring (March–May) typically offer greater carrier availability into Otero County with moderate basin temperatures for loading crews. Summer aligns with military PCS cycles and family moves before the school year (May–September) — book 6–10 weeks ahead and schedule early-morning loading when temperatures exceed safe limits. Monsoon season (July–September) can affect unpaved driveway access.',
+        'Fall (October–November) and spring (March–May) typically offer the best carrier availability into Otero County with moderate basin temperatures for loading crews. Summer aligns with military PCS cycles and family moves before the school year (May–September) — book 6–10 weeks ahead and schedule early-morning loading when temperatures exceed safe limits. Monsoon season (July–September) can affect unpaved driveway access.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

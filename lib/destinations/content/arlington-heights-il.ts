@@ -7,12 +7,12 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     title:
       'Moving to Arlington Heights, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Arlington Heights in Cook County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Walkable downtown, Metra transit, vibrant community hub. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Arlington Heights in Cook County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Walkable downtown, Metra transit, vibrant community hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to arlington heights il',
       'arlington heights il movers',
       'cost to move to arlington heights illinois',
-      'moving companies arlington heights il',
+      'best moving companies arlington heights il',
       'relocating to cook county il',
       'arlington heights il interstate moving cost 2026',
       'metra arlington heights relocation',
@@ -81,15 +81,15 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cook County as Wisconsin and Indiana cross-border closing clusters, Metra commuter relocations, and summer family moves compress I-90 and Route 53 schedules. Wisconsin origins benefit from moderate northern-border distances; Michigan, California, and Florida relocations involve longer transit windows. Arlington Heights downtown shuttle staging, Metra corridor walk-up carries, and suburban cul-de-sac accessorials can add $400–$2,900 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 60004 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Cook County as Wisconsin and Indiana cross-border closing clusters, Metra commuter relocations, and summer family moves compress I-90 and Route 53 schedules. Wisconsin origins benefit from moderate northern-border distances; Michigan, California, and Florida relocations involve longer transit windows. Arlington Heights downtown shuttle staging, Metra corridor walk-up carries, and suburban cul-de-sac accessorials can add $400–$2,900 at destination. Ranges reflect Wisconsin, Indiana, Michigan, California, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 60004 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Wisconsin and Indiana cross-border closing clusters, Metra commuter relocations, and family moves before the school year. Spring and fall offer more flexible carrier windows on I-90 corridor routes. Book 6–10 weeks ahead for downtown Metra corridor and north neighborhood closings during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Wisconsin, Indiana, Michigan, California, and Florida are consistently among the largest origin states for Arlington Heights relocations, driven by walkable downtown character, Metra Northwest Line access, vibrant community events, strong school reputation, and households trading Chicago urban premiums for northwest Cook County suburban walkability.',
+      title: 'Top Inbound States',
+      body: 'Wisconsin, Indiana, Michigan, California, and Florida consistently rank among the largest origin states for Arlington Heights relocations, driven by walkable downtown character, Metra Northwest Line access, vibrant community events, strong school reputation, and households trading Chicago urban premiums for northwest Cook County suburban walkability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -101,8 +101,8 @@ export const arlingtonHeightsIlContent: CityHubContent = {
       heading: 'Why families and professionals are moving to Arlington Heights in 2026',
       paragraphs: [
         'Arlington Heights has posted among Illinois\'s strongest walkable-suburb inbound profiles — a vibrant community growth story powered by downtown dining and retail density, direct Metra Northwest Line commuter access, established suburban neighborhoods, and northwest Cook County employment connectivity that makes Chicago and Schaumburg roles practical without downtown housing premiums. Buyers priced out of North Shore lakefront communities, Wisconsin border suburbs, or downtown Chicago walk-ups discover they can target Metra-adjacent condos, north neighborhood colonials, or south subdivision inventory while keeping professional employment within a manageable daily commute.',
-        'The inbound mix reflects that Premier Northwest walkability proposition. Wisconsin spillover households from Milwaukee and Kenosha target Arlington Heights at meaningful downtown-walkable upgrades with genuine Metra access. Indiana buyers from Indianapolis and northwest Indiana cross state lines for I-90-connected suburban homes with vibrant community character. Michigan professionals join Chicagoland employment while choosing northwest Cook County inventory. California remote workers trade sun-belt metros for four-season walkable suburban living with Chicago proximity. Florida households increasingly evaluate Arlington Heights\' downtown events calendar and Metra connectivity against humid-climate trade-offs. Compared to Buffalo Grove\'s statewide Illinois profile or Naperville\'s nationally recognized riverwalk prestige, Arlington Heights skews toward walkable downtown suburban identity with direct Metra commuter convenience.',
-        'Cook County\'s Arlington Heights footprint extends well beyond ZIP 60004. The downtown Metra corridor delivers walkable dining along Miner and Campbell Streets, seasonal farmers markets, and direct train access to Chicago Union Station. North neighborhood blocks attract families wanting established suburban character near well-regarded school zones. South subdivisions capture professionals seeking newer inventory with expressway access. Each address type creates different final-mile logistics — a downtown walk-up near the Metra station, a north neighborhood colonial, and a south cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
+        'The inbound mix reflects that Premier Northwest walkability proposition. Wisconsin spillover households from Milwaukee and Kenosha target Arlington Heights at meaningful downtown-walkable upgrades with genuine Metra access. Indiana buyers from Indianapolis and northwest Indiana cross state lines for I-90-connected suburban homes with vibrant community character. Michigan professionals join Chicagoland employment while choosing northwest Cook County inventory. California remote workers trade sun-belt metros for four-season walkable suburban living with Chicago proximity. Florida households increasingly evaluate Arlington Heights\' downtown events calendar and Metra connectivity against humid-climate trade-offs. Compared to Buffalo Grove\'s #1 Illinois ranking or Naperville\'s nationally ranked riverwalk prestige, Arlington Heights skews toward walkable downtown suburban identity with direct Metra commuter convenience.',
+        'Cook County\'s Arlington Heights footprint extends well beyond ZIP 60004. The downtown Metra corridor delivers walkable dining along Miner and Campbell Streets, seasonal farmers markets, and direct train access to Chicago Union Station. North neighborhood blocks attract families wanting established suburban character near top-rated school zones. South subdivisions capture professionals seeking newer inventory with expressway access. Each address type creates different final-mile logistics — a downtown walk-up near the Metra station, a north neighborhood colonial, and a south cul-de-sac estate should never share the same accessorial assumptions on a moving estimate.',
         'If you are comparing Arlington Heights against Buffalo Grove, Naperville, or Palatine, factor in Metra commute math, downtown walkability priorities, I-90 expressway access, and whether your carrier maintains direct linehaul from your origin state on I-90 and Route 53 corridors. Arlington Heights\' mix of downtown condos, colonials, and suburban inventory means delivery logistics vary dramatically — document your exact address type when requesting quotes.',
       ],
     },
@@ -119,8 +119,8 @@ export const arlingtonHeightsIlContent: CityHubContent = {
       heading: 'County-level mover coverage across the Arlington Heights corridor',
       paragraphs: [
         'Cook County is the primary jurisdiction for Arlington Heights city (ZIP 60004), Palatine, and Mount Prospect. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Metra corridor shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-border closing coordination from Wisconsin and Indiana origins.',
-        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Arlington Heights Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your downtown walk-up, narrow street, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Buffalo Grove guide for statewide Illinois profile comparison, our Naperville guide for nationally recognized riverwalk living, our Palatine guide for balanced green-space suburbs, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60004.',
-        'Walkable downtown vitality, Metra commuter access, and northwest Cook County employment shape neighborhood preferences across Arlington Heights. Professionals often target downtown Metra corridor inventory for train-to-Chicago commute efficiency. Families frequently choose north neighborhood blocks for school reputation and established suburban character. South subdivision buyers gravitate toward newer inventory with expressway proximity. Wherever you land in Arlington Heights, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Wisconsin, Indiana, Michigan, California, and Florida into the Arlington Heights Premier Northwest corridor. Pair a reputable interstate linehaul carrier with a Cook County local crew for final-mile shuttle service when your downtown walk-up, narrow street, or cul-de-sac requires it. Households still weighing Illinois corridors should cross-link to our Buffalo Grove guide for #1 Illinois ranking comparison, our Naperville guide for nationally ranked riverwalk living, our Palatine guide for balanced green-space suburbs, our Wisconsin statewide hub, our Indiana statewide hub, and our Illinois statewide hub at /moving-to/illinois for side-by-side comparison before you commit to ZIP 60004.',
+        'Walkable downtown vitality, Metra commuter access, and northwest Cook County employment shape neighborhood preferences across Arlington Heights. Professionals often target downtown Metra corridor inventory for train-to-Chicago commute efficiency. Families frequently choose north neighborhood blocks for school reputation and established suburban character. South subdivision buyers gravitate toward newer inventory with expressway proximity. Wherever you land in Arlington Heights, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -132,12 +132,12 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     },
     {
       title: 'Moving to Buffalo Grove guide',
-      description: 'widely known Illinois city and Lake County affluent suburb comparison.',
+      description: '#1 ranked Illinois city and Lake County affluent suburb comparison.',
       href: '/moving-to/illinois/buffalo-grove-il',
     },
     {
       title: 'Moving to Naperville guide',
-      description: 'Nationally recognized riverwalk downtown and DuPage County comparison.',
+      description: 'Nationally ranked riverwalk downtown and DuPage County comparison.',
       href: '/moving-to/illinois/naperville-il',
     },
     {
@@ -177,7 +177,7 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -212,9 +212,9 @@ export const arlingtonHeightsIlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, basement storage, patio furniture, and home-office setups. Adjust expectations upward for downtown Metra corridor shuttle staging, walk-up stairwell carries, and suburban cul-de-sac long carries.',
     },
     {
-      question: 'When should I plan a move to Arlington Heights?',
+      question: 'What is the best time of year to move to Arlington Heights?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Cook County on I-90 routes. Summer aligns with Wisconsin and Indiana cross-border closing clusters and Metra commuter relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around holiday corporate transfer surges.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Cook County on I-90 routes. Summer aligns with Wisconsin and Indiana cross-border closing clusters and Metra commuter relocations (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around holiday corporate transfer surges.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

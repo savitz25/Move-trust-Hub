@@ -7,12 +7,12 @@ export const fremontNeContent: CityHubContent = {
     title:
       'Moving to Fremont, NE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fremont in Dodge County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Antique & recreation escape, Fremont Lakes, downtown antique district, John C. Fremont legacy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fremont in Dodge County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Antique & recreation escape, Fremont Lakes, downtown antique district, John C. Fremont legacy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fremont ne',
       'fremont nebraska movers',
       'cost to move to fremont nebraska',
-      'moving companies fremont ne',
+      'best moving companies fremont ne',
       'relocating to dodge county ne',
       'fremont ne interstate moving cost 2026',
       'fremont lakes nebraska relocation',
@@ -81,15 +81,15 @@ export const fremontNeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dodge County as Fremont Lakes summer closing clusters, downtown antique district festival weekends, and Omaha-metro spillover family relocations compress Fremont delivery schedules. Iowa origins benefit from short regional distances — many Fremont inbound moves are same-day or next-day regional jobs rather than fully cross-country. Fremont Lakes bluff long carries, downtown antique district shuttle staging, and lake-property dock-adjacent accessorials can add $350–$2,800 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 68025 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dodge County as Fremont Lakes summer closing clusters, downtown antique district festival weekends, and Omaha-metro spillover family relocations compress Fremont delivery schedules. Iowa origins benefit from short regional distances — many Fremont inbound moves are same-day or next-day regional jobs rather than fully cross-country. Fremont Lakes bluff long carries, downtown antique district shuttle staging, and lake-property dock-adjacent accessorials can add $350–$2,800 at destination. Ranges reflect Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 68025 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Dodge County school-district closing clusters, Fremont Lakes summer recreation demand, downtown antique festival weekends, and Omaha-metro spillover family relocations. Lake-property closings and bluff-view builder deliveries compress carrier availability on US-30 and I-80 routes. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Fremont Lakes closings and June–August peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida are consistently among the largest origin states for Fremont relocations, driven by Fremont Lakes recreation escape, downtown antique district charm, John C. Fremont legacy appeal, Omaha-metro proximity at lower carrying costs, and households trading coastal premiums for Dodge County lake-country lifestyle.',
+      title: 'Top Inbound States',
+      body: 'Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida consistently rank among the largest origin states for Fremont relocations, driven by Fremont Lakes recreation escape, downtown antique district charm, John C. Fremont legacy appeal, Omaha-metro proximity at lower carrying costs, and households trading coastal premiums for Dodge County lake-country lifestyle.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const fremontNeContent: CityHubContent = {
       paragraphs: [
         'Dodge County is the primary jurisdiction for Fremont (ZIP 68025), Fremont Lakes neighborhoods, the downtown antique district, bluff-view corridors, and surrounding eastern Nebraska communities within Omaha commute reach. Our Dodge County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Fremont Lakes bluff deliveries, downtown antique district narrow-street protocols, and bluff-view graded-driveway accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, South Dakota, Colorado, and Texas into the Fremont Dodge corridor. Pair a reputable interstate linehaul carrier with a Dodge County local crew for final-mile shuttle service when your Fremont Lakes lake home, downtown antique bungalow, or bluff-view cul-de-sac requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse metro comparison, our Lincoln guide for brainy capital living, our Kearney guide for UNK hub-king central placement, our Columbus guide for industrial agribusiness corridor inventory, our Hastings guide for college-town Kool-Aid heritage value, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68025.',
-        'Fremont Lakes recreation demand, downtown antique district appeal, and Iowa commuter spillover shape neighborhood preferences across Fremont. Lake-country enthusiasts often target Fremont Lakes waterfront inventory and bluff-view corridors for recreation access and patio-lifestyle density. Iowa and Kansas spillover buyers frequently choose downtown antique-row bungalows for walkable main-street proximity at lower carrying costs than Omaha metro alternatives. Families prioritizing schools gravitate toward north-side colonials with established Dodge County catchments. California, Texas, Colorado, New York, and Florida remote workers increasingly choose Fremont Lakes patio homes and bluff-view subdivisions when employer flexibility allows lake-country lifestyle within Omaha employment reach. Wherever you land in Fremont, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Fremont Lakes recreation demand, downtown antique district appeal, and Iowa commuter spillover shape neighborhood preferences across Fremont. Lake-country enthusiasts often target Fremont Lakes waterfront inventory and bluff-view corridors for recreation access and patio-lifestyle density. Iowa and Kansas spillover buyers frequently choose downtown antique-row bungalows for walkable main-street proximity at lower carrying costs than Omaha metro alternatives. Families prioritizing schools gravitate toward north-side colonials with established Dodge County catchments. California, Texas, Colorado, New York, and Florida remote workers increasingly choose Fremont Lakes patio homes and bluff-view subdivisions when employer flexibility allows lake-country lifestyle within Omaha employment reach. Wherever you land in Fremont, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const fremontNeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const fremontNeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include patio furniture, outdoor recreation gear, dock equipment, and garage contents. Adjust expectations upward for Fremont Lakes bluff long carries, downtown antique district shuttle truck staging, and bluff-view graded-driveway accessorials.',
     },
     {
-      question: 'When should I plan a move to Fremont?',
+      question: 'What is the best time of year to move to Fremont?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Dodge County on US-30 and I-80 routes. Summer aligns with Fremont Lakes closing clusters and school-district move windows (May–September) — book 6–10 weeks ahead during peak windows. Winter Platte River valley weather can delay linehaul from Iowa and Kansas origins — confirm contingency language for November through March deliveries.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Dodge County on US-30 and I-80 routes. Summer aligns with Fremont Lakes closing clusters and school-district move windows (May–September) — book 6–10 weeks ahead during peak windows. Winter Platte River valley weather can delay linehaul from Iowa and Kansas origins — confirm contingency language for November through March deliveries.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

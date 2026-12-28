@@ -7,12 +7,12 @@ export const montpelierVtContent: CityHubContent = {
     title:
       'Moving to Montpelier, VT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Montpelier in Washington County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Historic state capital, government jobs, arts scene. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Montpelier in Washington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Historic state capital, government jobs, arts scene. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to montpelier vt',
       'montpelier vt movers',
       'cost to move to montpelier vermont',
-      'moving companies montpelier vt',
+      'best moving companies montpelier vt',
       'relocating to washington county vt',
       'montpelier vt interstate moving cost 2026',
       'vermont state capital relocation',
@@ -81,15 +81,15 @@ export const montpelierVtContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Washington County as Massachusetts and New York spillover closings, legislative session transitions, and summer family relocations compress I-89 and Route 2 schedules. New York origins benefit from moderate central Vermont distances; Massachusetts and Rhode Island relocations involve Northeast corridor transit windows. Montpelier walk-up stairwell carries, State Street shuttle staging, and winter accessorials can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 05602 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Washington County as Massachusetts and New York spillover closings, legislative session transitions, and summer family relocations compress I-89 and Route 2 schedules. New York origins benefit from moderate central Vermont distances; Massachusetts and Rhode Island relocations involve Northeast corridor transit windows. Montpelier walk-up stairwell carries, State Street shuttle staging, and winter accessorials can add $450–$3,000 at destination. Ranges reflect Massachusetts, New York, Rhode Island, Florida, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 05602 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with legislative session transitions, Massachusetts and New York spillover closings, and family relocations before the school year. Spring and fall offer more flexible carrier windows on I-89 and Route 2 routes. Book 6–10 weeks ahead for State Street closings and summer capital-region move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New York, Rhode Island, Florida, and California are consistently among the largest origin states for Montpelier relocations, driven by state government employment, arts-scene appeal, historic capital-city character, and households trading Boston and Albany premiums for Vermont capital living.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New York, Rhode Island, Florida, and California consistently rank among the largest origin states for Montpelier relocations, driven by state government employment, arts-scene appeal, historic capital-city character, and households trading Boston and Albany premiums for Vermont capital living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const montpelierVtContent: CityHubContent = {
       paragraphs: [
         'Washington County is the primary jurisdiction for Montpelier city (ZIP 05602), Barre, Waterbury, and surrounding capital-region communities. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian walk-up deliveries, State Street shuttle accessorial protocols, and capital-corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Montpelier capital corridor. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow historic street requires it. Households still weighing Vermont corridors should cross-link to our Burlington guide for Champlain Valley comparison, our Middlebury guide for college-town charm, our Brattleboro guide for southern gateway living, our Rutland guide for affordable mountain access, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05602.',
-        'State government hiring, nonprofit sector demand, and Massachusetts-New York arts spillover shape neighborhood preferences across Montpelier. Government professionals often target State Street and Berlin Street corridors for civic proximity. Arts-community buyers frequently choose College Hill and downtown walkable inventory. Families gravitate toward Northfield Street residential streets. Wherever you land in Montpelier, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'State government hiring, nonprofit sector demand, and Massachusetts-New York arts spillover shape neighborhood preferences across Montpelier. Government professionals often target State Street and Berlin Street corridors for civic proximity. Arts-community buyers frequently choose College Hill and downtown walkable inventory. Families gravitate toward Northfield Street residential streets. Wherever you land in Montpelier, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const montpelierVtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,9 +218,9 @@ export const montpelierVtContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, studio equipment, patio furniture, and home-office setups. Adjust expectations upward for College Hill walk-up stairwell carries, State Street shuttle staging, and winter accessorials.',
     },
     {
-      question: 'When should I plan a move to Montpelier?',
+      question: 'What is the best time of year to move to Montpelier?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Washington County on I-89 and Route 2 routes. Summer aligns with legislative transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Washington County on I-89 and Route 2 routes. Summer aligns with legislative transitions and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. Winter generally offers flexible scheduling except around year-end corporate transfers from Northeast origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

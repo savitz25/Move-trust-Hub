@@ -7,12 +7,12 @@ export const mesquiteNvContent: CityHubContent = {
     title:
       'Moving to Mesquite, NV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Mesquite in Clark County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Sun-drenched retirement hub, championship golf, CasaBlanca, Wolf Creek, Conestoga. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Mesquite in Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Sun-drenched retirement hub, championship golf, CasaBlanca, Wolf Creek, Conestoga. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to mesquite nv',
       'mesquite nevada movers',
       'cost to move to mesquite nevada',
-      'moving companies mesquite nv',
+      'best moving companies mesquite nv',
       'relocating to clark county nv',
       'mesquite nv interstate moving cost 2026',
       'mesquite golf community relocation',
@@ -81,15 +81,15 @@ export const mesquiteNvContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (October–April retirement corridor windows and May–September school-year closings) typically adds 10–20% to interstate linehaul rates into Clark County as California and Utah spillover volume, Conestoga builder move-in dates, and I-15 corridor scheduling compress carrier availability. Mesquite commands Clark County I-15 retirement-tier pricing — linehaul from California and Utah origins is often moderate, while New York and Florida cross-country shipments elevate totals. CasaBlanca resort-area shuttle staging, Wolf Creek golf-community long carries, summer heat accessorials, and HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 89027 deliveries.',
+    'Peak season (October–April retirement corridor windows and May–September school-year closings) typically adds 10–20% to interstate linehaul rates into Clark County as California and Utah spillover volume, Conestoga builder move-in dates, and I-15 corridor scheduling compress carrier availability. Mesquite commands Clark County I-15 retirement-tier pricing — linehaul from California and Utah origins is often moderate, while New York and Florida cross-country shipments elevate totals. CasaBlanca resort-area shuttle staging, Wolf Creek golf-community long carries, summer heat accessorials, and HOA move-day reservations can add $400–$3,000 at destination. Ranges reflect California, Arizona, Texas, Utah, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 89027 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April aligns with Mesquite\'s primary retirement-corridor inbound season as snowbirds from California, Utah, and Arizona target golf-community inventory. May through September brings school-year closing clusters and Conestoga builder move-in windows. Book 6–10 weeks ahead for CasaBlanca closings and peak I-15 corridor dates when California spillover compresses carrier schedules.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Arizona, Texas, Utah, New York, and Florida are consistently among the largest origin states for Mesquite relocations, driven by sun-drenched retirement lifestyle, championship golf-course access, no state income tax, CasaBlanca and Wolf Creek community character, and households trading coastal and Sun Belt premiums for Clark County\'s I-15 corridor affordability.',
+      title: 'Top Inbound States',
+      body: 'California, Arizona, Texas, Utah, New York, and Florida consistently rank among the largest origin states for Mesquite relocations, driven by sun-drenched retirement lifestyle, championship golf-course access, no state income tax, CasaBlanca and Wolf Creek community character, and households trading coastal and Sun Belt premiums for Clark County\'s I-15 corridor affordability.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const mesquiteNvContent: CityHubContent = {
       paragraphs: [
         'Clark County is the primary jurisdiction for Mesquite (ZIP 89027), Henderson, Summerlin, Boulder City, and surrounding Las Vegas metro communities. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with CasaBlanca resort-area shuttle deliveries, Wolf Creek golf-community protocols, and Conestoga master-planned subdivision accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-15 lanes from California, Arizona, Utah, and Texas into the Mesquite retirement corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your CasaBlanca resort home, Wolf Creek golf-community address, or Conestoga HOA-gated property requires it. Households still weighing Nevada destinations should cross-link to our Henderson guide for Green Valley family gold standard comparison, our Boulder City guide for Hoover Dam sanctuary character, our Summerlin guide for Red Rock Canyon luxury inventory, our Reno guide for Biggest Little City tech-hub alternatives, and our Nevada statewide hub at /moving-to/nevada for side-by-side comparison before you commit to ZIP 89027.',
-        'I-15 retirement-corridor demand, California and Utah border-state spillover, and championship golf-course lifestyle shape neighborhood preferences across Mesquite. Retirees often target CasaBlanca and Wolf Creek for golf-community prestige and deliberate desert-recreation access. Utah and Arizona border-state households gravitate toward Conestoga for master-planned inventory while preserving Clark County catchments. California, Texas, New York, and Florida remote workers frequently choose Mesquite corridor patio homes for sunshine inventory at lower carrying costs than coastal metros — though still at Clark County premiums versus rural Nevada alternatives. Wherever you land in Mesquite, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'I-15 retirement-corridor demand, California and Utah border-state spillover, and championship golf-course lifestyle shape neighborhood preferences across Mesquite. Retirees often target CasaBlanca and Wolf Creek for golf-community prestige and deliberate desert-recreation access. Utah and Arizona border-state households gravitate toward Conestoga for master-planned inventory while preserving Clark County catchments. California, Texas, New York, and Florida remote workers frequently choose Mesquite corridor patio homes for sunshine inventory at lower carrying costs than coastal metros — though still at Clark County premiums versus rural Nevada alternatives. Wherever you land in Mesquite, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const mesquiteNvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -208,7 +208,7 @@ export const mesquiteNvContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, patio furniture, golf equipment, and outdoor recreation gear. Adjust expectations upward for CasaBlanca resort-area shuttle staging, Wolf Creek golf-community long carries, summer heat accessorials, and HOA move-day reservations.',
     },
     {
-      question: 'When should I plan a move to Mesquite?',
+      question: 'What is the best time of year to move to Mesquite?',
       answer:
         'Fall through spring (October–April) aligns with Mesquite\'s primary retirement-corridor inbound season and typically offers good carrier availability on I-15 routes. Summer (May–September) brings school-year closing clusters and Conestoga builder move-in windows — book 6–10 weeks ahead during peak windows and schedule loading during cooler morning hours when summer heat limits afternoon operations.',
     },

@@ -31,7 +31,7 @@ export const hawaiiClusterContent: HawaiiClusterContent = {
     title:
       'Moving to Hawaii (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Hawaii inbound moving guides for Honolulu, Kapolei, Kailua, Pearl City, Waipahu, Kihei, Wailuku, Hilo, Kailua-Kona, and Lihue. Island lifestyle, mild climate, Oʻahu job markets, neighbor-island options. FMCSA-licensed movers, free calculator. Independent directory.',
+      'Explore Hawaii inbound moving guides for Honolulu, Kapolei, Kailua, Pearl City, Waipahu, Kihei, Wailuku, Hilo, Kailua-Kona, and Lihue. Island lifestyle, mild climate, Oʻahu job markets, neighbor-island options. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to hawaii',
       'hawaii movers',
@@ -40,7 +40,7 @@ export const hawaiiClusterContent: HawaiiClusterContent = {
       'maui kihei relocation',
       'big island hilo kona movers',
       'kauai lihue moving',
-      'cities to consider to move to in hawaii 2026',
+      'best cities to move to in hawaii 2026',
       'mainland to hawaii moving costs',
       'moving from california to hawaii',
       'hawaii container shipping movers',
@@ -48,7 +48,7 @@ export const hawaiiClusterContent: HawaiiClusterContent = {
     canonicalPath: '/moving-to/hawaii',
   },
   heroSubheadline:
-    'Hawaiʻi is among America\'s premier island lifestyle relocation destinations for 2026 — an archipelago where mild year-round climate, outdoor recreation, strong Oʻahu employment markets, and distinct neighbor-island character coexist with real logistics realities: ocean container shipping from Pacific ports, harbor drayage, inter-island barge schedules, and 14–35 day transit windows rather than interstate highway delivery. Honolulu anchors the state\'s dynamic urban capital with Kakaʻako luxury growth and cultural density; Kapolei delivers Oʻahu\'s Second City master-planned expansion; Kailua captures windward beach-town walkability; Pearl City and Waipahu offer central and affordable Oʻahu suburban entry; Kihei and Wailuku span Maui\'s sun-drenched and historic corridors; Hilo and Kailua-Kona split the Big Island between lush rainforest affordability and sunny leeward coast living; and Lihue anchors Kauaʻi\'s quiet commercial capital amid dramatic natural beauty. Our independent directory covers FMCSA-licensed movers, county-level local directories, and ten city-specific guides with cost tables and listed mover research tools.',
+    'Hawaiʻi ranks among America\'s premier island lifestyle relocation destinations for 2026 — an archipelago where mild year-round climate, outdoor recreation, strong Oʻahu employment markets, and distinct neighbor-island character coexist with real logistics realities: ocean container shipping from Pacific ports, harbor drayage, inter-island barge schedules, and 14–35 day transit windows rather than interstate highway delivery. Honolulu anchors the state\'s dynamic urban capital with Kakaʻako luxury growth and cultural density; Kapolei delivers Oʻahu\'s Second City master-planned expansion; Kailua captures windward beach-town walkability; Pearl City and Waipahu offer central and affordable Oʻahu suburban entry; Kihei and Wailuku span Maui\'s sun-drenched and historic corridors; Hilo and Kailua-Kona split the Big Island between lush rainforest affordability and sunny leeward coast living; and Lihue anchors Kauaʻi\'s quiet commercial capital amid dramatic natural beauty. Our independent directory covers FMCSA-licensed movers, county-level local directories, and ten city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are relocating into Honolulu\'s Kakaʻako luxury corridor, settling Kapolei\'s master-planned Second City subdivisions, joining Kailua\'s windward beach lifestyle, targeting Pearl City\'s central transit convenience, choosing Waipahu\'s affordable Oʻahu entry, moving to Kihei\'s Maui south-shore sunshine, settling Wailuku\'s historic creative charm, accepting Big Island life in affordable Hilo or sunny Kailua-Kona, or joining Lihue\'s Kauaʻi Garden Isle tranquility, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Hawaii moves involve island logistics that generic relocation guides overlook: ocean container transit from Oakland, Long Beach, or Seattle ports; Honolulu Harbor and neighbor-island harbor drayage; inter-island barge coordination for Maui, Big Island, and Kauaʻi deliveries; condo COI and freight-elevator requirements; military PCS peaks (May–August); and hurricane-season scheduling windows — factors our city guides surface so you can plan with confidence.',
@@ -102,7 +102,7 @@ export const hawaiiClusterContent: HawaiiClusterContent = {
   ],
   resourceLinks: [
     { title: 'Verify any mover\'s USDOT & MC number', description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.', href: '/resources/fmcsa' },
-    { title: 'Common moving scams & how to avoid them', description: 'Eight red flags and practical deposit steps before booking.', href: '/resources/scams' },
+    { title: 'Common moving scams & how to avoid them', description: 'Eight red flags and deposit steps before booking.', href: '/resources/scams' },
     { title: 'Browse Honolulu County local movers', description: 'Oʻahu urban and suburban corridor mover directory.', href: '/local-movers/hawaii/honolulu' },
     { title: 'Browse Maui County local movers', description: 'Kihei and Wailuku Maui corridor mover directory.', href: '/local-movers/hawaii/maui' },
     { title: 'Browse Hawaiʻi County local movers', description: 'Hilo and Kailua-Kona Big Island mover directory.', href: '/local-movers/hawaii/hawaii' },

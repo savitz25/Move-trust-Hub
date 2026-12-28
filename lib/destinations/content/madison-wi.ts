@@ -7,12 +7,12 @@ export const madisonWiContent: CityHubContent = {
     title:
       'Moving to Madison, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Madison in Dane County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Vibrant consensus king, UW-Madison, isthmus lakes, Capitol, Near East, Monroe Street. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Madison in Dane County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Vibrant consensus king, UW-Madison, isthmus lakes, Capitol, Near East, Monroe Street. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to madison wi',
       'madison wisconsin movers',
       'cost to move to madison wisconsin',
-      'moving companies madison wi',
+      'best moving companies madison wi',
       'relocating to dane county wi',
       'madison wi interstate moving cost 2026',
       'uw madison relocation movers',
@@ -81,15 +81,15 @@ export const madisonWiContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dane County as school-year closing clusters, UW semester move-in windows, Near East family relocations, and Illinois-Minnesota spillover compress I-90 and Madison isthmus corridor schedules. Madison commands Madison metro premium tier pricing — linehaul and destination accessorials often exceed Fox Valley and western Wisconsin alternatives from the same origin. Isthmus narrow-street shuttle truck staging, Capitol district elevator reservations, Monroe Street long carries, and lakefront HOA move-day rules can add $400–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 53703 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Dane County as school-year closing clusters, UW semester move-in windows, Near East family relocations, and Illinois-Minnesota spillover compress I-90 and Madison isthmus corridor schedules. Madison commands Madison metro premium tier pricing — linehaul and destination accessorials often exceed Fox Valley and western Wisconsin alternatives from the same origin. Isthmus narrow-street shuttle truck staging, Capitol district elevator reservations, Monroe Street long carries, and lakefront HOA move-day rules can add $400–$3,200 at destination. Ranges reflect Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 53703 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Dane County school-district closing clusters, UW-Madison semester transitions, and Illinois-Minnesota spillover family relocations. August school-year peaks compress carrier availability on isthmus corridors and Monroe Street approaches. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Near East closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida are consistently among the largest origin states for Madison relocations, driven by UW-Madison employment, state government careers, isthmus lake lifestyle, and households trading Chicagoland, Twin Cities, and coastal premiums for Dane County\'s consensus-driven quality of life.',
+      title: 'Top Inbound States',
+      body: 'Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida consistently rank among the largest origin states for Madison relocations, driven by UW-Madison employment, state government careers, isthmus lake lifestyle, and households trading Chicagoland, Twin Cities, and coastal premiums for Dane County\'s consensus-driven quality of life.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const madisonWiContent: CityHubContent = {
       paragraphs: [
         'Dane County is the primary jurisdiction for Madison (ZIP 53703), Verona, Sun Prairie, and surrounding UW-Madison metro communities. Our Dane County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with isthmus narrow-street shuttle deliveries, Capitol district elevator protocols, and Near East tree-canopy accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Upper Midwest lanes from Illinois, Minnesota, Michigan, and Iowa into the Madison Dane corridor. Pair a reputable interstate linehaul carrier with a Dane County local crew for final-mile shuttle service when your Near East cul-de-sac, isthmus walk-up, or lakefront HOA-gated home requires it. Households still weighing Wisconsin destinations should cross-link to our Verona guide for Epic Systems tech-sandbox comparison, our Sun Prairie guide for northeast Madison commuter-magnet inventory, our Brookfield guide for Milwaukee premium West suburb alternatives, our Appleton guide for Fox Valley powerhouse employment, our Green Bay guide for Titletown affordability, our Eau Claire guide for creative western Wisconsin character, our La Crosse guide for Mississippi bluff lifestyle, and our Wisconsin statewide hub at /moving-to/wisconsin for side-by-side comparison before you commit to ZIP 53703.',
-        'UW-Madison employment density, state government career paths, and Illinois-Minnesota affordable-housing spillover shape neighborhood preferences across Madison. University professionals often target Near East and Monroe Street for walkability prestige and deliberate campus commute alignment. Families prioritizing isthmus lake recreation gravitate toward lakefront corridors while preserving Dane County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose Capitol district and Near East inventory for established neighborhood character at lower carrying costs than coastal metros — though still at Madison metro premiums versus Fox Valley alternatives. Wherever you land in Madison, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'UW-Madison employment density, state government career paths, and Illinois-Minnesota affordable-housing spillover shape neighborhood preferences across Madison. University professionals often target Near East and Monroe Street for walkability prestige and deliberate campus commute alignment. Families prioritizing isthmus lake recreation gravitate toward lakefront corridors while preserving Dane County catchments. California, Texas, Michigan, New York, and Florida remote workers frequently choose Capitol district and Near East inventory for established neighborhood character at lower carrying costs than coastal metros — though still at Madison metro premiums versus Fox Valley alternatives. Wherever you land in Madison, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -182,7 +182,7 @@ export const madisonWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -213,9 +213,9 @@ export const madisonWiContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, boat trailers, and outdoor recreation gear. Adjust expectations upward for Near East cul-de-sac shuttle truck staging, isthmus narrow-block long carries, and lakefront HOA move-day reservations.',
     },
     {
-      question: 'When should I plan a move to Madison?',
+      question: 'What is the best time of year to move to Madison?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Dane County on I-90 routes. Summer aligns with school-year closing clusters and UW semester transitions (May–September) — book 6–10 weeks ahead during peak windows. August school-year and university peaks compress carrier schedules from Illinois and Minnesota origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Dane County on I-90 routes. Summer aligns with school-year closing clusters and UW semester transitions (May–September) — book 6–10 weeks ahead during peak windows. August school-year and university peaks compress carrier schedules from Illinois and Minnesota origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

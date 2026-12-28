@@ -7,12 +7,12 @@ export const sheridanWyContent: CityHubContent = {
     title:
       'Moving to Sheridan, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Sheridan in Sheridan County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Refined Western oasis, Bighorn Mountains, Downtown Sheridan, Coffeen Avenue, Big Horn Avenue, Kendrick Park. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Sheridan in Sheridan County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Refined Western oasis, Bighorn Mountains, Downtown Sheridan, Coffeen Avenue, Big Horn Avenue, Kendrick Park. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to sheridan wy',
       'sheridan wyoming movers',
       'cost to move to sheridan wyoming',
-      'moving companies sheridan wy',
+      'best moving companies sheridan wy',
       'relocating to sheridan county wy',
       'sheridan wy interstate moving cost 2026',
       'bighorn mountains sheridan relocation',
@@ -81,15 +81,15 @@ export const sheridanWyContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Sheridan County as school-year closing clusters, WYO Rodeo festival traffic, and Montana-Colorado spillover family relocations compress I-90 schedules. Sheridan commands Wyoming\'s refined Bighorn foothills tier — linehaul and destination accessorials exceed Casper and Cheyenne practical corridors while undercutting Jackson Hole premium inventory from the same origin. Coffeen Avenue cul-de-sac shuttle staging, Downtown Sheridan narrow-block long carries, Big Horn Avenue tree-canopy driveway restrictions, and Kendrick Park corridor accessorials can add $400–$3,200 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 82801 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Sheridan County as school-year closing clusters, WYO Rodeo festival traffic, and Montana-Colorado spillover family relocations compress I-90 schedules. Sheridan commands Wyoming\'s refined Bighorn foothills tier — linehaul and destination accessorials exceed Casper and Cheyenne practical corridors while undercutting Jackson Hole premium inventory from the same origin. Coffeen Avenue cul-de-sac shuttle staging, Downtown Sheridan narrow-block long carries, Big Horn Avenue tree-canopy driveway restrictions, and Kendrick Park corridor accessorials can add $400–$3,200 at destination. Ranges reflect Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 82801 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Sheridan County school-district closing clusters, WYO Rodeo festival traffic, and Montana-Colorado spillover family relocations. August school-year peaks compress carrier availability on Coffeen Avenue and Downtown Sheridan corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Big Horn Avenue closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida are consistently among the largest origin states for Sheridan relocations, driven by Bighorn Mountains lifestyle appeal, refined downtown walkability, no state income tax advantages, and households trading Bozeman, Billings, and coastal premiums for Sheridan County mountain-town inventory.',
+      title: 'Top Inbound States',
+      body: 'Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida consistently rank among the largest origin states for Sheridan relocations, driven by Bighorn Mountains lifestyle appeal, refined downtown walkability, no state income tax advantages, and households trading Bozeman, Billings, and coastal premiums for Sheridan County mountain-town inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const sheridanWyContent: CityHubContent = {
       paragraphs: [
         'Sheridan County is the primary jurisdiction for Sheridan (ZIP 82801) and surrounding Bighorn foothills Wyoming communities. Our Sheridan County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Coffeen Avenue cul-de-sac shuttle deliveries, Downtown Sheridan narrow-street protocols, and Big Horn Avenue tree-canopy accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-90 lanes from Montana, Colorado, Utah, and Idaho into the Sheridan Bighorn corridor. Pair a reputable interstate linehaul carrier with a Sheridan County local crew for final-mile shuttle service when your Coffeen Avenue cul-de-sac, Downtown Sheridan walk-up, or Big Horn Avenue ranch requires it. Households still weighing Wyoming destinations should cross-link to our Cody guide for Yellowstone gateway comparison, our Buffalo guide for base-of-the-Bighorns value play, our Casper guide for North Platte practical hub inventory, our Cheyenne guide for capital-region Front Range adjacency, our Jackson guide for Jackson Hole alpine premium comparison, and our Wyoming statewide hub at /moving-to/wyoming for side-by-side comparison before you commit to ZIP 82801.',
-        'Bighorn Mountains recreation demand, Sheridan County school-boundary stability, and Montana-Colorado affordable-housing spillover shape neighborhood preferences across Sheridan. Healthcare professionals often target Coffeen Avenue and Big Horn Avenue for established inventory and deliberate downtown commute alignment. Families prioritizing Kendrick Park recreation gravitate toward park-adjacent corridors while preserving Sheridan County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Downtown Sheridan and Coffeen Avenue inventory for refined mountain-town character at lower carrying costs than coastal metros — though still at Sheridan County premiums versus central-basin alternatives. Wherever you land in Sheridan, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Bighorn Mountains recreation demand, Sheridan County school-boundary stability, and Montana-Colorado affordable-housing spillover shape neighborhood preferences across Sheridan. Healthcare professionals often target Coffeen Avenue and Big Horn Avenue for established inventory and deliberate downtown commute alignment. Families prioritizing Kendrick Park recreation gravitate toward park-adjacent corridors while preserving Sheridan County catchments. California, Texas, Montana, New York, and Florida remote workers frequently choose Downtown Sheridan and Coffeen Avenue inventory for refined mountain-town character at lower carrying costs than coastal metros — though still at Sheridan County premiums versus central-basin alternatives. Wherever you land in Sheridan, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -187,7 +187,7 @@ export const sheridanWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -218,9 +218,9 @@ export const sheridanWyContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, horse tack, patio furniture, and outdoor recreation gear. Adjust expectations upward for Coffeen Avenue cul-de-sac shuttle truck staging, Downtown Sheridan narrow-block long carries, and Big Horn Avenue tree-canopy driveway restrictions.',
     },
     {
-      question: 'When should I plan a move to Sheridan?',
+      question: 'What is the best time of year to move to Sheridan?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Sheridan County on I-90 routes. Summer aligns with school-year closing clusters and WYO Rodeo festival traffic (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Montana and Colorado origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Sheridan County on I-90 routes. Summer aligns with school-year closing clusters and WYO Rodeo festival traffic (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Montana and Colorado origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

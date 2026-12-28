@@ -7,12 +7,12 @@ export const delrayBeachFlContent: CityHubContent = {
     title:
       'Moving to Delray Beach, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Delray Beach? Compare FMCSA-licensed movers serving Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Delray Beach? Compare movers’ FMCSA records for Palm Beach County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to delray beach fl',
       'delray beach movers',
       'cost to move to delray beach',
-      'moving companies delray beach',
+      'best moving companies delray beach',
       'atlantic avenue delray beach move',
       'delray beach interstate moving cost 2026',
       'palm beach county movers',
@@ -79,15 +79,15 @@ export const delrayBeachFlContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Snowbird season (October–April) typically adds 10–20% to southbound interstate rates. Downtown and beach-access deliveries may require shuttle trucks and tight delivery windows during festival season. Ranges reflect Northeast, Midwest, and California origins; data aggregated from FMCSA-licensed carriers and documented quote patterns.',
+    'Snowbird season (October–April) typically adds 10–20% to southbound interstate rates. Downtown and beach-access deliveries may require shuttle trucks and tight delivery windows during festival season. Ranges reflect Northeast, Midwest, and California origins; data aggregated from FMCSA-licensed carriers and verified quote patterns.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'October through April is snowbird peak for Delray Beach and Atlantic Avenue-area condos. Festival season (winter) can restrict downtown truck access — schedule deliveries outside peak event weekends when possible.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'New York, New Jersey, Massachusetts, and California are consistently among the largest origin states for Delray Beach relocations, driven by walkable downtown appeal, arts-district culture, and Palm Beach County coastal living.',
+      title: 'Top Inbound States',
+      body: 'New York, New Jersey, Massachusetts, and California consistently rank among the largest origin states for Delray Beach relocations, driven by walkable downtown appeal, arts-district culture, and Palm Beach County coastal living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -143,7 +143,7 @@ export const delrayBeachFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -189,7 +189,7 @@ export const delrayBeachFlContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight. Accuracy improves when you add items room-by-room and include downtown apartment contents, lanai furniture, and garage storage. Adjust expectations upward for Atlantic Avenue shuttle service, condo elevator fees, and cross-country transit from California origins.',
     },
     {
-      question: 'When should I plan a move to Delray Beach?',
+      question: 'What is the best time of year to move to Delray Beach?',
       answer:
         'May through September offers lower snowbird demand and more flexible delivery windows, though hurricane season runs June through November. October through April is peak season. Avoid scheduling downtown deliveries during major Atlantic Avenue festival weekends when truck access is restricted.',
     },

@@ -7,12 +7,12 @@ export const augustaMeContent: CityHubContent = {
     title:
       'Moving to Augusta, ME (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Augusta in Kennebec County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Affordable state capital, Kennebec River, government employment, Western Avenue corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Augusta in Kennebec County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affordable state capital, Kennebec River, government employment, Western Avenue corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to augusta me',
       'augusta maine movers',
       'cost to move to augusta maine',
-      'moving companies augusta me',
+      'best moving companies augusta me',
       'relocating to kennebec county me',
       'augusta me interstate moving cost 2026',
       'maine state capital relocation',
@@ -81,15 +81,15 @@ export const augustaMeContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kennebec County as Massachusetts and New York spillover closings, summer family relocations, and state government fiscal-year transfers compress I-95 schedules. Massachusetts and New Hampshire origins involve moderate Northeast corridor transit windows; California, Texas, and Florida relocations involve longer distances and wider delivery spreads. Augusta Capitol area walk-up carries, Western Avenue corridor driveway long carries, Kennebec River neighborhood shuttle staging, and winter weather accessorials can add $350–$2,800 at destination. Ranges reflect Massachusetts, New Hampshire, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 04330 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Kennebec County as Massachusetts and New York spillover closings, summer family relocations, and state government fiscal-year transfers compress I-95 schedules. Massachusetts and New Hampshire origins involve moderate Northeast corridor transit windows; California, Texas, and Florida relocations involve longer distances and wider delivery spreads. Augusta Capitol area walk-up carries, Western Avenue corridor driveway long carries, Kennebec River neighborhood shuttle staging, and winter weather accessorials can add $350–$2,800 at destination. Ranges reflect Massachusetts, New Hampshire, New York, California, Texas, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 04330 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Massachusetts and New York spillover closings, family relocations before the school year, and state government fiscal-year transfer windows (July–September). Spring and fall offer more flexible carrier windows on I-95 corridor routes. Book 6–10 weeks ahead for Capitol area closings and summer peak windows when capital-value relocations compress carrier availability.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'Massachusetts, New Hampshire, New York, California, Texas, and Florida are consistently among the largest origin states for Augusta relocations, driven by state government employment, affordable capital housing value, Kennebec River recreation access, and households trading Boston and Albany premiums for Augusta\'s stable public-sector living.',
+      title: 'Top Inbound States',
+      body: 'Massachusetts, New Hampshire, New York, California, Texas, and Florida consistently rank among the largest origin states for Augusta relocations, driven by state government employment, affordable capital housing value, Kennebec River recreation access, and households trading Boston and Albany premiums for Augusta\'s stable public-sector living.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const augustaMeContent: CityHubContent = {
       paragraphs: [
         'Kennebec County is the primary jurisdiction for Augusta (ZIP 04330), Hallowell, Gardiner, and surrounding central Maine communities. Our Kennebec County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Capitol area walk-up deliveries, Western Avenue corridor driveway accessorial protocols, and I-95 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New Hampshire, and New York into the Augusta capital corridor. Pair a reputable interstate linehaul carrier with a Kennebec County local crew for final-mile shuttle service when your walk-up, narrow driveway, or riverfront cul-de-sac requires it. Households still weighing Maine corridors should cross-link to our Portland guide for coastal-cultural comparison, our Lewiston / Auburn guide for twin-city industrial value, our Bangor guide for central Maine affordable hub corridors, our Brunswick guide for Bowdoin college-town living, our Massachusetts statewide hub, our New Hampshire statewide hub, our New York statewide hub, our California statewide hub, our Texas statewide hub, our Florida statewide hub, and our Maine statewide hub at /moving-to/maine for side-by-side comparison before you commit to ZIP 04330.',
-        'State government hiring, healthcare leadership demand, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Augusta. Government professionals often target Capitol area and Western Avenue corridors for employment proximity. Families frequently choose suburban colonials with school-district value along the Western Avenue spine. Outdoor recreation buyers gravitate toward Kennebec River trail-adjacent inventory. Remote workers from California, Texas, and Florida increasingly select Augusta for capital-value housing with genuine four-season recreation access. Wherever you land in Augusta, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'State government hiring, healthcare leadership demand, and Massachusetts-New York affordable-housing spillover shape neighborhood preferences across Augusta. Government professionals often target Capitol area and Western Avenue corridors for employment proximity. Families frequently choose suburban colonials with school-district value along the Western Avenue spine. Outdoor recreation buyers gravitate toward Kennebec River trail-adjacent inventory. Remote workers from California, Texas, and Florida increasingly select Augusta for capital-value housing with genuine four-season recreation access. Wherever you land in Augusta, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -192,7 +192,7 @@ export const augustaMeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -233,9 +233,9 @@ export const augustaMeContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, outdoor recreation gear, patio furniture, and home-office setups. Adjust expectations upward for Capitol area walk-up stairwell carries, Western Avenue driveway long carries, and winter weather accessorials.',
     },
     {
-      question: 'When should I plan a move to Augusta?',
+      question: 'What is the best time of year to move to Augusta?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Kennebec County on I-95 routes. Summer aligns with Massachusetts spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. State government fiscal-year transfers (July–September) add secondary demand near the Capitol area. Winter moves are feasible but plan for weather-related scheduling flexibility on Kennebec River corridors.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Kennebec County on I-95 routes. Summer aligns with Massachusetts spillover closings and family moves before the school year (May–September) — book 6–10 weeks ahead during peak windows. State government fiscal-year transfers (July–September) add secondary demand near the Capitol area. Winter moves are feasible but plan for weather-related scheduling flexibility on Kennebec River corridors.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',

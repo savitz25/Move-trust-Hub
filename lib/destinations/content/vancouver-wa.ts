@@ -7,12 +7,12 @@ export const vancouverWaContent: CityHubContent = {
     title:
       'Moving to Vancouver, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Vancouver in Clark County? Compare FMCSA-licensed movers, estimate costs with our free calculator, and research carriers in our independent directory. Tax-straddling sanctuary, Columbia River, Fisher\'s Landing, downtown Vancouver WA. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Vancouver in Clark County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tax-straddling sanctuary, Columbia River, Fisher\'s Landing, downtown Vancouver WA. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to vancouver wa',
       'vancouver washington movers',
       'cost to move to vancouver washington',
-      'moving companies vancouver wa',
+      'best moving companies vancouver wa',
       'relocating to clark county vancouver',
       'vancouver wa interstate moving cost 2026',
       'columbia river vancouver movers',
@@ -81,15 +81,15 @@ export const vancouverWaContent: CityHubContent = {
     },
   ],
   costTableNote:
-    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, Fisher\'s Landing builder move-in windows, and Oregon-Portland spillover family relocations compress I-5 and I-205 bridge corridor schedules. Vancouver commands Puget Sound growth-suburb tier pricing — linehaul and destination accessorials typically run below Bellevue and Redmond from the same origin while exceeding Tacoma value-tier corridors on some cross-country lanes. Fisher\'s Landing cul-de-sac shuttle staging, downtown Vancouver WA narrow-block long carries, and Columbia River hillside driveway accessorials can add $400–$2,900 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and documented quote patterns for ZIP 98660 deliveries.',
+    'Peak season (May–September) typically adds 10–20% to interstate linehaul rates into Clark County as school-year closing clusters, Fisher\'s Landing builder move-in windows, and Oregon-Portland spillover family relocations compress I-5 and I-205 bridge corridor schedules. Vancouver commands Puget Sound growth-suburb tier pricing — linehaul and destination accessorials typically run below Bellevue and Redmond from the same origin while exceeding Tacoma value-tier corridors on some cross-country lanes. Fisher\'s Landing cul-de-sac shuttle staging, downtown Vancouver WA narrow-block long carries, and Columbia River hillside driveway accessorials can add $400–$2,900 at destination. Ranges reflect California, Oregon, Idaho, Texas, New York, and Florida origins; data aggregated from FMCSA-licensed carriers and verified quote patterns for ZIP 98660 deliveries.',
   insightCards: [
     {
       title: 'Peak Moving Season',
       body: 'May through September aligns with Clark County school-district closing clusters, Fisher\'s Landing builder move-in windows, and Oregon spillover family relocations across the Columbia River. August school-year peaks compress carrier availability on I-5 and I-205 bridge corridors. Spring and fall offer more flexible scheduling — book 6–10 weeks ahead for Fisher\'s Landing closings and summer move-in dates during peak windows.',
     },
     {
-      title: 'Prominent Inbound States',
-      body: 'California, Oregon, Idaho, Texas, New York, and Florida are consistently among the largest origin states for Vancouver relocations, driven by tax-straddling sanctuary appeal, Columbia River lifestyle, Portland employment spillover, and households trading Oregon income tax, California premiums, and coastal metro price tags for Clark County growth-suburb inventory.',
+      title: 'Top Inbound States',
+      body: 'California, Oregon, Idaho, Texas, New York, and Florida consistently rank among the largest origin states for Vancouver relocations, driven by tax-straddling sanctuary appeal, Columbia River lifestyle, Portland employment spillover, and households trading Oregon income tax, California premiums, and coastal metro price tags for Clark County growth-suburb inventory.',
     },
     {
       title: 'Local vs. Interstate',
@@ -120,7 +120,7 @@ export const vancouverWaContent: CityHubContent = {
       paragraphs: [
         'Clark County is the primary jurisdiction for Vancouver (ZIP 98660), Camas, Washougal, and surrounding Southwest Washington communities. Our Clark County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Fisher\'s Landing cul-de-sac shuttle deliveries, downtown Vancouver WA narrow-street protocols, and Columbia River hillside accessorial requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Pacific Northwest lanes from California, Oregon, Idaho, and Texas into the Vancouver Clark County corridor. Pair a reputable interstate linehaul carrier with a Clark County local crew for final-mile shuttle service when your Fisher\'s Landing cul-de-sac, downtown Vancouver WA townhome, or Columbia River hillside property requires it. Households still weighing Washington destinations should cross-link to our Seattle guide for urban Puget Sound comparison, our Bellevue guide for tech-and-luxury Eastside inventory, our Redmond guide for Microsoft campus corridors, our Tacoma guide for gritty-chic maritime affordability, and our Washington statewide hub at /moving-to/washington for side-by-side comparison before you commit to ZIP 98660.',
-        'Portland employment spillover, Clark County school-boundary demand, and Oregon-California affordable-housing migration shape neighborhood preferences across Vancouver. Corporate professionals often target Fisher\'s Landing and downtown Vancouver WA for school-outcome prestige and deliberate I-5 bridge commute alignment toward Portland employers. Families prioritizing Columbia River recreation gravitate toward waterfront corridors while preserving Clark County catchments. California, Texas, New York, and Florida remote workers frequently choose Clark County ranches for newer-build inventory at lower carrying costs than Seattle-Bellevue metros — Vancouver\'s tax-straddling sanctuary positioning is a deliberate financial trade households model alongside moving costs. Wherever you land in Vancouver, equal cubic-footage quotes and written accessorial disclosure remain a practical safeguard against delivery-day disputes.',
+        'Portland employment spillover, Clark County school-boundary demand, and Oregon-California affordable-housing migration shape neighborhood preferences across Vancouver. Corporate professionals often target Fisher\'s Landing and downtown Vancouver WA for school-outcome prestige and deliberate I-5 bridge commute alignment toward Portland employers. Families prioritizing Columbia River recreation gravitate toward waterfront corridors while preserving Clark County catchments. California, Texas, New York, and Florida remote workers frequently choose Clark County ranches for newer-build inventory at lower carrying costs than Seattle-Bellevue metros — Vancouver\'s tax-straddling sanctuary positioning is a deliberate financial trade households model alongside moving costs. Wherever you land in Vancouver, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
     },
   ],
@@ -177,7 +177,7 @@ export const vancouverWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and practical deposit steps before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -213,9 +213,9 @@ export const vancouverWaContent: CityHubContent = {
         'The calculator uses industry-standard item volumes and 7 lbs per cubic foot for weight — the same baseline interstate carriers use for initial estimates. Accuracy improves when you add items room-by-room and include garage contents, home-office equipment, patio furniture, and outdoor recreation gear. Adjust expectations upward for Fisher\'s Landing cul-de-sac shuttle truck staging, downtown Vancouver WA narrow-block long carries, and Columbia River hillside driveway accessorials.',
     },
     {
-      question: 'When should I plan a move to Vancouver?',
+      question: 'What is the best time of year to move to Vancouver?',
       answer:
-        'Spring (March–May) and fall (September–November) typically offer greater carrier availability into Clark County on I-5 and I-205 routes. Summer aligns with school-year closing clusters and Fisher\'s Landing builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Oregon and California origins.',
+        'Spring (March–May) and fall (September–November) typically offer the best carrier availability into Clark County on I-5 and I-205 routes. Summer aligns with school-year closing clusters and Fisher\'s Landing builder move-in windows (May–September) — book 6–10 weeks ahead during peak windows. August school-year peaks compress carrier schedules from Oregon and California origins.',
     },
     {
       question: 'Do I need a local mover or an interstate carrier?',
