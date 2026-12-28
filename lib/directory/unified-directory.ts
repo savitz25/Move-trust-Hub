@@ -7,7 +7,7 @@ import {
   companyCountyLookupKeys,
   enrichDirectoryWithStaticCountyCoverage,
 } from '@/lib/directory/enrich-static-county-coverage';
-import { localMoverToCompany } from '@/lib/directory/local-mover-to-company';
+import { snapshotMoverToDirectoryCompany } from '@/lib/directory/active-directory-snapshot';
 import {
   getAssignmentCountiesByCompanyKey,
   mergeCoverageWithAssignments,
@@ -41,18 +41,11 @@ async function buildUnifiedDirectory(
     getAssignmentCountiesByCompanyKey(),
   ]);
 
-  // Snapshot is already filtered to FMCSA-active movers (see data/active-directory-movers.ts).
-  const activeCatalogCompanies = Object.values(activeDirectoryMovers).map((mover) => {
-    const company = localMoverToCompany(mover);
-    return {
-      ...company,
-      authorityActive: true as const,
-      outOfService: false,
-      usdotStatus: 'ACTIVE' as const,
-      isVerified: true,
-      serviceScope: 'interstate' as const,
-    };
-  });
+  // The snapshot is undated: it adds listings, not ratings, grades or authority claims.
+  // A live row on the same USDOT or slug supplies those. See active-directory-snapshot.ts.
+  const activeCatalogCompanies = Object.values(activeDirectoryMovers).map(
+    snapshotMoverToDirectoryCompany
+  );
 
   const merged = mergeDirectoryCompanies(directoryCompanies, activeCatalogCompanies);
 
@@ -86,8 +79,9 @@ async function buildUnifiedDirectory(
 // The live list throws when it cannot be read, so a seed-based directory is never stored here.
 const getUnifiedDirectoryCompaniesCached = unstable_cache(
   () => buildUnifiedDirectory(getCompaniesStrict),
-  // v26: a failed company read throws inside the cache instead of storing the seed list
-  ['unified-movers-directory-v27-no-third-party'],
+  // v26: a failed company read throws inside the cache instead of storing the seed list.
+  // v28: snapshot records carry no authority, verified or interstate claim of their own.
+  ['unified-movers-directory-v28-snapshot-claims'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 
