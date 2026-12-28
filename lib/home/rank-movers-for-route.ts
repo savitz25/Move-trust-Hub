@@ -4,7 +4,7 @@ import { companyResolvesAsLocalMover } from '@/lib/companies/is-local-mover';
 import { haversineMiles } from '@/lib/destinations/hub-proximity';
 import { extractStateCodeFromHeadquarters, stateCodeToSlug } from '@/lib/directory/coverage-filter';
 import { markets } from '@/lib/destinations/markets';
-import { reviewedSaferSnapshots } from '@/lib/fmcsa/reviewed-safer-snapshots';
+import { findReviewedSaferSnapshotForListing } from '@/lib/fmcsa/reviewed-safer-snapshots';
 import { countyCentroid } from '@/lib/geo/county-centroids';
 import type { UsZipPlace } from '@/lib/geo/lookup-us-zip';
 import { getUsPlaceIndex, normalizePlaceQuery } from '@/lib/geo/us-place-index';
@@ -127,7 +127,12 @@ function isInterstateListingOnFile(company: Company): boolean {
   return Boolean(company.usdotNumber?.trim() || company.mcNumber?.trim());
 }
 
+/**
+ * National coverage stated on the record. The directory fills an empty coverage column with
+ * "Continental US" and marks it unlisted (coverageListed false); that default is not a claim.
+ */
 export function isNationalCarrier(company: Company): boolean {
+  if (company.coverageListed === false) return false;
   return NATIONAL_COVERAGE.has(String(company.coverage || ''));
 }
 
@@ -182,18 +187,9 @@ function normalizeUsdot(value: string | null | undefined): string {
   return String(value ?? '').replace(/\D+/g, '').replace(/^0+/, '');
 }
 
-let saferHhgUsdots: Set<string> | null = null;
-
+/** A reviewed SAFER household-goods carrier snapshot for this business (USDOT and name, 001F). */
 function hasReviewedSaferHouseholdGoodsAuthority(company: Company): boolean {
-  if (!saferHhgUsdots) {
-    saferHhgUsdots = new Set(
-      reviewedSaferSnapshots
-        .filter((snapshot) => snapshot.householdGoodsMotorCarrier)
-        .map((snapshot) => normalizeUsdot(snapshot.usdot))
-    );
-  }
-  const usdot = normalizeUsdot(company.usdotNumber);
-  return Boolean(usdot) && saferHhgUsdots.has(usdot);
+  return Boolean(findReviewedSaferSnapshotForListing(company)?.householdGoodsMotorCarrier);
 }
 
 /**

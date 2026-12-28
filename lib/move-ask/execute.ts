@@ -1,4 +1,4 @@
-import { storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
+import { matchedFmcsaCarrierRecord, storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import { associationIntegrity, associationAllowsMc, type AssociationIntegrity } from '../fmcsa/association-integrity';
 import { distinctiveTokens, matchSourceName, NAME_CANDIDATE_LIMIT, NAME_RETRIEVAL_LIMIT, type NameEvidence } from './name';
 import 'server-only';
@@ -167,17 +167,18 @@ function roleTypes(role?: string, includeDual = true): string[] {
 
 function hqPattern(state: string): string { return `%, ${state}%`; }
 
+/**
+ * Operating-authority text from the matched FMCSA record only (001F). A stored
+ * `authority_active = true` is never shown as current authority: the directory and profile
+ * contract (lib/fmcsa/interstate-authority.ts) does not accept it, so Ask does not either.
+ */
 function operatingAuthorityFromRow(row: CompanyRow): string | null {
-  if (row.fmcsa_raw && typeof row.fmcsa_raw === 'object') {
-    const nested =
-      (row.fmcsa_raw.carrier as Record<string, unknown> | undefined) ??
-      ((row.fmcsa_raw.content as Record<string, unknown> | undefined)?.carrier as Record<string, unknown> | undefined) ??
-      row.fmcsa_raw;
-    const formatted = formatAuthorityStatus(nested) ?? formatAuthorityStatus(row.fmcsa_raw);
+  const record = matchedFmcsaCarrierRecord(row.fmcsa_raw, row.usdot_number);
+  if (record) {
+    const formatted = formatAuthorityStatus(record);
     if (formatted) return formatted;
   }
-  if (row.authority_active === true) return 'Current authority recorded (boolean flag only; Common/Contract/Broker text not stored on this row)';
-  if (row.authority_active === false) return 'Authority not current in stored evidence';
+  if (storedAuthorityActive(row) === false) return 'Authority not current in stored evidence';
   return null;
 }
 
@@ -343,8 +344,8 @@ async function lookupName(parsed: ParsedMoveAsk, started: number): Promise<MoveA
     const row = ordered[0]!.row;
     for (const c of q.constraints ?? []) {
       if (!['state','role','authority'].includes(c.field)) continue;
-      const known = c.field === 'state' ? Boolean(extractStateCodeFromHeadquarters(row.headquarters ?? '')) : c.field === 'authority' ? typeof row.authority_active === 'boolean' && Boolean(normalizeStoredIdentifier(row.usdot_number,'usdot') || normalizeStoredIdentifier(row.mc_number,'mc')) : researchRole({entityType:row.entity_type,services:[]}) !== 'Unknown';
-      const matches = c.field === 'state' ? extractStateCodeFromHeadquarters(row.headquarters ?? '') === c.value : c.field === 'authority' ? row.authority_active === (c.value === 'current') : roleTypes(c.value,true).some(type => type.toLowerCase() === (row.entity_type ?? '').toLowerCase());
+      const known = c.field === 'state' ? Boolean(extractStateCodeFromHeadquarters(row.headquarters ?? '')) : c.field === 'authority' ? typeof resolvedAuthorityActive(row) === 'boolean' && Boolean(normalizeStoredIdentifier(row.usdot_number,'usdot') || normalizeStoredIdentifier(row.mc_number,'mc')) : researchRole({entityType:row.entity_type,services:[]}) !== 'Unknown';
+      const matches = c.field === 'state' ? extractStateCodeFromHeadquarters(row.headquarters ?? '') === c.value : c.field === 'authority' ? resolvedAuthorityActive(row) === (c.value === 'current') : roleTypes(c.value,true).some(type => type.toLowerCase() === (row.entity_type ?? '').toLowerCase());
       c.outcome = !known ? 'NEEDS_CLARIFICATION' : matches ? 'APPLIED' : 'CONFLICT';
       c.detail = !known ? 'The stored identity has no evidence for this condition.' : matches ? 'The stored public identity supports this condition; no service territory or license approval is inferred.' : 'The name identity remains visible, but its stored evidence does not agree with this filter.';
     }
