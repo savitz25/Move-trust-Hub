@@ -33,7 +33,8 @@ export function buildCompaniesDirectorySchemaGraph(
       {
         '@type': 'ItemList',
         '@id': `${pageUrl}#itemlist`,
-        name: 'FMCSA-licensed interstate movers',
+        // Unmatched catalog listings appear here too; the list name claims no license.
+        name: 'Moving companies on file',
         itemListOrder: 'https://schema.org/ItemListOrderAscending',
         numberOfItems: top.length,
         itemListElement: top.map((company, index) => ({

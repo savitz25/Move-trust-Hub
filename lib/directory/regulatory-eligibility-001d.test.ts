@@ -456,5 +456,7 @@ describe('unknown values stay unknown', () => {
       assert.doesNotMatch(source, /interstate movers with active operating authority/, file);
       assert.doesNotMatch(source, /Optional sorts include[^']*complaints/, file);
     }
+    const schema = readFileSync('lib/seo/build-directory-list-schema.ts', 'utf8');
+    assert.doesNotMatch(schema, /name: 'FMCSA-licensed interstate movers'/);
   });
 });
