@@ -4,6 +4,7 @@ import type { Company } from '@/types';
 import type { GooglePlacesData } from '@/lib/verification/types';
 import { isDisplayableGooglePlacesRating } from '@/lib/verification/google-places';
 import { selectRatingProvenance } from '@/lib/verification/rating-provenance';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 
 type EnrichmentFileRow = {
   slug: string;
@@ -42,6 +43,24 @@ function loadEnrichment(): Record<string, EnrichmentFileRow> {
  *  - Prefer live DB googleData when already displayable
  */
 export function applyAutoTransportGoogleEnrichment(company: Company): Company {
+  if (!SHOW_STORED_GOOGLE_PLACES_CONTENT) {
+    if (company.googleData?.place_id) return company;
+    const row = loadEnrichment()[company.slug];
+    const google = row?.google;
+    if (!google?.place_id) return company;
+    return {
+      ...company,
+      googleData: {
+        ...google,
+        rating: null,
+        review_count: null,
+        formatted_address: null,
+        phone: null,
+        review_snippets: [],
+      },
+    };
+  }
+
   if (isDisplayableGooglePlacesRating(company.googleData)) {
     return company;
   }

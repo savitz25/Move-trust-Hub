@@ -114,7 +114,7 @@ export async function LegacyCompanyUserReviews({
               </span>
             </div>
             <p className="mt-1 text-xs text-muted-foreground">
-              Verified by Move Trust Hub · no paid placements
+              Moderated by Move Trust Hub · no paid placements
             </p>
           </div>
           <div className="flex flex-wrap gap-2">

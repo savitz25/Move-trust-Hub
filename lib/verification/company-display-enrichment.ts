@@ -17,6 +17,11 @@ import type { Company } from '@/types';
 import type { GooglePlacesData } from '@/lib/verification/types';
 import { isDisplayableGooglePlacesRating } from '@/lib/verification/google-places';
 import { hasBbbPublicScrapeData } from '@/lib/verification/bbb-public-display';
+import {
+  SHOW_SCRAPED_BBB_CONTENT,
+  SHOW_STORED_GOOGLE_PLACES_CONTENT,
+  googleMapsReviewsUrl,
+} from '@/lib/verification/third-party-content';
 
 export type GoogleDisplayMeta = {
   available: boolean;
@@ -28,28 +33,12 @@ export type GoogleDisplayMeta = {
   mapsUrl: string | null;
 };
 
-/** Build a Maps search URL (place_id preferred). */
+/** Official Maps URL. No place ID → no link. */
 export function googleMapsSearchUrl(
-  company: Pick<Company, 'name' | 'headquarters' | 'physicalAddress' | 'googleData'>
+  company: Pick<Company, 'name' | 'googleData'>
 ): string | null {
   const g = company.googleData;
-  if (g?.place_id) {
-    const q = encodeURIComponent(g.name?.trim() || company.name || 'moving company');
-    return `https://www.google.com/maps/search/?api=1&query=${q}&query_place_id=${encodeURIComponent(g.place_id)}`;
-  }
-  const name = g?.name?.trim() || company.name?.trim();
-  const addr =
-    g?.formatted_address?.trim() ||
-    company.physicalAddress?.trim() ||
-    company.headquarters?.trim() ||
-    '';
-  if (name && addr) {
-    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name} ${addr}`)}`;
-  }
-  if (name) {
-    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name + ' moving company')}`;
-  }
-  return null;
+  return googleMapsReviewsUrl(g?.name?.trim() || company.name || 'moving company', g?.place_id);
 }
 
 /** Retired. Column numbers are not a Google Places observation. */
@@ -63,6 +52,53 @@ export function synthesizeGoogleFromRatingColumns(
  * Ensure company.googleData is displayable whenever we have stored ratings.
  * Always returns plain serializable fields (never throws).
  */
+function stripStoredGooglePlacesFields(
+  googleData: Company['googleData']
+): Company['googleData'] {
+  if (!googleData) return null;
+  return {
+    ...googleData,
+    formatted_address: null,
+    phone: null,
+    website_url: null,
+    review_snippets: [],
+    raw_response: undefined,
+  };
+}
+
+function stripScrapedBbbFields(
+  publicScrapeData: Company['publicScrapeData']
+): Company['publicScrapeData'] {
+  if (!publicScrapeData) return null;
+  return {
+    ...publicScrapeData,
+    bbb_rating: null,
+    bbb_accredited: null,
+    bbb_review_count: null,
+    bbb_details: null,
+    bbb_accreditation_status: null,
+    bbb_file_opened: null,
+    bbb_accredited_since: null,
+    bbb_profile_url: null,
+    bbb_recent_reviews: [],
+  };
+}
+
+function applyThirdPartyDisplayGates(
+  company: Company,
+  googleData: Company['googleData']
+): Company {
+  return {
+    ...company,
+    googleData: SHOW_STORED_GOOGLE_PLACES_CONTENT
+      ? googleData
+      : stripStoredGooglePlacesFields(googleData),
+    publicScrapeData: SHOW_SCRAPED_BBB_CONTENT
+      ? company.publicScrapeData ?? null
+      : stripScrapedBbbFields(company.publicScrapeData ?? null),
+  };
+}
+
 export function finalizeCompanyEnrichmentForDisplay(company: Company): Company {
   company = applyRegulatoryEvidenceToCompany(projectCompanyAssociation(company));
   try {
@@ -82,17 +118,9 @@ export function finalizeCompanyEnrichmentForDisplay(company: Company): Company {
       };
     }
 
-    return {
-      ...company,
-      googleData,
-      publicScrapeData: company.publicScrapeData ?? null,
-    };
+    return applyThirdPartyDisplayGates(company, googleData);
   } catch {
-    return {
-      ...company,
-      googleData: company.googleData ?? null,
-      publicScrapeData: company.publicScrapeData ?? null,
-    };
+    return applyThirdPartyDisplayGates(company, company.googleData ?? null);
   }
 }
 
@@ -101,7 +129,8 @@ export function getGoogleDisplayMeta(company: Company): GoogleDisplayMeta & {
 } {
   const finalized = finalizeCompanyEnrichmentForDisplay(company);
   const g = finalized.googleData;
-  const available = isDisplayableGooglePlacesRating(g);
+  const available =
+    SHOW_STORED_GOOGLE_PLACES_CONTENT && isDisplayableGooglePlacesRating(g);
   const derivedFromColumns = Boolean(
     available && g && !g.place_id && (company.overallRating > 0 || (company.reviewCount ?? 0) > 0)
   );
@@ -122,7 +151,8 @@ export function getBbbDisplaySafe(company: Company): {
   accredited: boolean;
 } {
   // Strict: only confirmed bbb.org profile matches (never bare column letter grades).
-  const confirmed = hasBbbPublicScrapeData(company.publicScrapeData);
+  const confirmed =
+    SHOW_SCRAPED_BBB_CONTENT && hasBbbPublicScrapeData(company.publicScrapeData);
   return {
     confirmed,
     rating: confirmed ? company.publicScrapeData?.bbb_rating ?? null : null,

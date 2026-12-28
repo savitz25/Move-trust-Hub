@@ -125,7 +125,7 @@ export default async function ReviewPage({ searchParams }: Props) {
           </p>
           <p>
             <strong>Transparency:</strong> Approved Move Trust Hub reviews are labeled
-            &ldquo;Verified by Move Trust Hub.&rdquo; Google-sourced reviews on company
+            &ldquo;Moderated by Move Trust Hub.&rdquo; Google-sourced reviews on company
             profiles remain clearly attributed to Google and are separate from our moderated
             community reviews.
           </p>

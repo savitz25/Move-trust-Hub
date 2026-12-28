@@ -16,6 +16,10 @@ import { hasBbbPublicScrapeData } from '@/lib/verification/bbb-public-display';
 import { isUsableGoogleSnapshot, mergeGoogleSnapshots } from '@/lib/verification/google-places';
 import type { GooglePlacesData, PublicScrapeData } from '@/lib/verification/types';
 import type { Company } from '@/types';
+import {
+  SHOW_SCRAPED_BBB_CONTENT,
+  SHOW_STORED_GOOGLE_PLACES_CONTENT,
+} from '@/lib/verification/third-party-content';
 
 /** Drop bulky raw API payloads before sending Google data to the client. */
 export function sanitizeGooglePlacesForDisplay(
@@ -64,6 +68,7 @@ export function resolvePublicScrapeFromRow(
 export function isDisplayableGoogleForUi(
   data: GooglePlacesData | null | undefined
 ): boolean {
+  if (!SHOW_STORED_GOOGLE_PLACES_CONTENT) return false;
   if (!data) return false;
   const status = data.status ?? 'ok';
   if (status !== 'ok') return false;
@@ -104,6 +109,7 @@ export function resolveGooglePlacesForCompany(
 export function resolveConfirmedPublicScrapeForCompany(
   company: Pick<Company, 'publicScrapeData'>
 ): PublicScrapeData | null {
+  if (!SHOW_SCRAPED_BBB_CONTENT) return null;
   const scrape = company.publicScrapeData ?? null;
   return hasBbbPublicScrapeData(scrape) ? scrape : null;
 }
@@ -116,7 +122,11 @@ export function resolveDisplayBbbRating(
   publicScrapeData: PublicScrapeData | null | undefined,
   _columnBbbRating?: string | null
 ): Company['bbbRating'] {
-  if (hasBbbPublicScrapeData(publicScrapeData) && publicScrapeData?.bbb_rating) {
+  if (
+    SHOW_SCRAPED_BBB_CONTENT &&
+    hasBbbPublicScrapeData(publicScrapeData) &&
+    publicScrapeData?.bbb_rating
+  ) {
     return publicScrapeData.bbb_rating as Company['bbbRating'];
   }
   return 'NR';
@@ -126,6 +136,7 @@ export function resolveDisplayBbbAccredited(
   publicScrapeData: PublicScrapeData | null | undefined,
   _columnAccredited?: boolean | null
 ): boolean {
+  if (!SHOW_SCRAPED_BBB_CONTENT) return false;
   if (!hasBbbPublicScrapeData(publicScrapeData)) return false;
   return Boolean(publicScrapeData?.bbb_accredited);
 }

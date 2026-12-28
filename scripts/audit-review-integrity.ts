@@ -41,7 +41,7 @@ const report = {
   trustBadgeCount: getSiteAttributableReviewCount(),
   policy: {
     aggregateRatingSchema: 'moderated_native_or_attributable_google_only',
-    nativeReviewLabel: 'Verified by Move Trust Hub',
+    nativeReviewLabel: 'Moderated by Move Trust Hub',
     inflatedClaimRemoved: '52k+ Real Reviews (legacy trust-data)',
   },
   inflatedClaimsInSource,
