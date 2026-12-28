@@ -1,17 +1,16 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CompareLoader } from '@/components/compare/compare-loader';
-import { isFirstScreenMover, parameterUrlRobots } from '@/components/seo/mover-link-rules';
+import { parameterUrlRobots } from '@/components/seo/mover-link-rules';
 import {
   ResearchNextSteps,
   type ResearchNextLink,
 } from '@/components/research/research-next-steps';
-import { getAllCompanies } from '@/lib/data-server';
+import { getCompareFirstScreen } from '@/lib/compare/first-screen';
 import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { SITE_URL } from '@/lib/seo/site-metadata';
-import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
 
 const COMPARE_NEXT: ResearchNextLink[] = [
   {
@@ -60,12 +59,7 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
 }
 
 export default async function ComparePage() {
-  const companies = (await getAllCompanies()).filter(isPubliclyDisplayableCompany);
-  const featured = companies
-    .filter(isFirstScreenMover)
-    .sort((a, b) => a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug))
-    .slice(0, 12)
-    .map(stripPublicReputationScore);
+  const featured = (await getCompareFirstScreen()).map(stripPublicReputationScore);
 
   return (
     <div className="container mx-auto px-4 py-8">

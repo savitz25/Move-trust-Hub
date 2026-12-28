@@ -121,7 +121,7 @@ export function CarrierReviewSearch({ initialQuery = '', onCarrierSelected }: Pr
           <div className="mt-4 flex flex-wrap gap-2">
             {preview.inDatabase ? (
               <Button variant="outline" size="sm" asChild>
-                <Link href={`/company/${preview.slug}`}>View profile</Link>
+                <Link href={`/companies/${preview.slug}`}>View profile</Link>
               </Button>
             ) : null}
             {preview.legacyProfileSlug ? (

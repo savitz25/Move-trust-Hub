@@ -36,9 +36,13 @@ export function isMergedCompanyName(name: string | null | undefined): boolean {
  * The movers the Move Plan shortlist lists. Same rule as `collectShortlist`:
  * householdGoodsEvidence, and when that is only active operating authority, the record
  * must also be a Carrier or Carrier/Broker. Broker-only records stay off.
+ * Stricter in one way: with a SAFER HHG audit on file, only authorized_hhg_mover is listed,
+ * so an in-state record does not keep a company the audit did not confirm.
  */
 export function isListedMover(company: Company): boolean {
   if (isMergedCompanyName(company.name)) return false;
+  const audit = company.saferHhgAuditCategory;
+  if (audit && audit !== 'authorized_hhg_mover') return false;
   const evidence = householdGoodsEvidence(company);
   if (evidence === null) return false;
   return evidence !== 'active_operating_authority' || isDefaultActiveAuthorityCarrier(company);

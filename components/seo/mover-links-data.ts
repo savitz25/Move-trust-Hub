@@ -23,7 +23,7 @@ async function loadMoverLinks(): Promise<MoverLink[]> {
  * No `companies-directory` tag on purpose. A tag here would attach to every state and
  * county page, and publishing one company would then purge all of them.
  */
-const loadMoverLinksCached = unstable_cache(loadMoverLinks, ['seo-mover-links-v1'], {
+const loadMoverLinksCached = unstable_cache(loadMoverLinks, ['seo-mover-links-v2-audited'], {
   revalidate: 3600,
 });
 

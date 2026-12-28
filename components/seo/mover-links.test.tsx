@@ -24,6 +24,9 @@ import {
 } from '@/components/seo/mover-links';
 import { directoryFiltersFromSearchParams } from '@/lib/directory/build-directory-api-query';
 import { STATEWIDE_ROUTES } from '@/lib/seo/statewide-routes';
+import { applyProfilePublicationMap } from '@/lib/local-movers/approved-county-movers';
+import { saferAuditAllowsListing } from '@/lib/local-movers/county-audit-gate';
+import type { LocalMover } from '@/lib/local-movers/types';
 import type { Company } from '@/types';
 
 Object.assign(globalThis, { React });
@@ -239,4 +242,44 @@ test('/companies browses confirmed movers, says "How we check" and keeps the anc
   assert.match(page, /<BrowseMoversByState/);
   assert.match(page, /#how-we-vet"[\s\S]{0,120}How we check/);
   assert.doesNotMatch(page, /how we vet/i);
+});
+
+test('an audit on file lists authorized household-goods movers only, in-state records included', () => {
+  const inState = { serviceScope: 'intrastate', authorityActive: false } as const;
+  assert.equal(isListedMover(company(inState)), true);
+  for (const category of [
+    'not_authorized_or_oos',
+    'unknown_inactive_record',
+    'unclassified',
+    'general_freight_only',
+    'broker_hhg_only',
+    'hhg_freight_forwarder',
+    'unverified',
+  ] as const) {
+    assert.equal(isListedMover(company({ ...inState, saferHhgAuditCategory: category })), false, category);
+  }
+});
+
+test('county sections drop audited companies that are not authorized movers', () => {
+  const raw = (category: string, usdot = '1534531') => ({ _safer_hhg_audit: { category, usdot } });
+  assert.equal(saferAuditAllowsListing(null, '1534531'), true);
+  assert.equal(saferAuditAllowsListing({ legalName: 'ACME' }, '1534531'), true);
+  assert.equal(saferAuditAllowsListing(raw('authorized_hhg_mover'), '1534531'), true);
+  assert.equal(saferAuditAllowsListing(raw('general_freight_only'), '1534531'), false);
+  assert.equal(saferAuditAllowsListing(raw('authorized_hhg_mover', '999'), '1534531'), false);
+
+  const seed = (slug: string) => ({ id: slug, name: slug, profileSlug: slug }) as LocalMover;
+  const facts = (auditAllowsListing: boolean) => ({
+    publicationState: null,
+    headquarters: null,
+    auditAllowsListing,
+  });
+  const listed = applyProfilePublicationMap(
+    [seed('kept'), seed('dropped')],
+    new Map([
+      ['kept', facts(true)],
+      ['dropped', facts(false)],
+    ])
+  );
+  assert.deepEqual(listed.map((mover) => mover.profileSlug), ['kept']);
 });

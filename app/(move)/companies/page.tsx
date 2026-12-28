@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { isDefaultBrowse } from '@/components/directory/directory-browse';
+import { loadDirectoryFirstScreen } from '@/components/directory/directory-first-screen';
 import { DirectoryLoader } from '@/components/directory/directory-loader';
 import { loadDirectoryBrowsePage } from '@/components/directory/load-directory-browse-page';
 import { InternalLinkHub } from '@/components/seo/internal-link-hub';
@@ -71,7 +72,9 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
   // Default browse lists shortlist-eligible movers with a USDOT. Search reaches every record.
   const browsePage =
     !researchMode && isDefaultBrowse(filters)
-      ? await loadDirectoryBrowsePage({ cursor: 0, sort: filters.sort, engine })
+      ? await (directoryHasFacetParams(params)
+          ? loadDirectoryBrowsePage({ cursor: 0, sort: filters.sort, engine })
+          : loadDirectoryFirstScreen())
       : null;
   const firstPage = browsePage
     ? { companies: browsePage.companies, total: browsePage.companies.length }

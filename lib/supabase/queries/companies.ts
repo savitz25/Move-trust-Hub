@@ -551,21 +551,14 @@ export function applyLegacyListSnapshots(
   });
 }
 
+/**
+ * Runs inside unstable_cache, so it throws when the read fails or comes back empty. It never
+ * returns the seed list: a cached seed list is small enough to store, the live list is not,
+ * and the stored copy would then be served until someone purges the tag.
+ */
 async function fetchCompaniesFromDatabase(): Promise<Company[]> {
-  if (!isSupabaseConfigured()) {
-    return [...seedCompanies];
-  }
-
-  const url = getSupabaseUrl();
-  const anonKey = getSupabaseAnonKey();
-  if (!url || !anonKey) {
-    return [...seedCompanies];
-  }
-
   const supabase = createAnonSupabaseClient();
-  if (!supabase) {
-    return [...seedCompanies];
-  }
+  if (!supabase) throw new Error('companies read: no database client');
 
   const projections = companyListProjectionCandidates(false);
 
@@ -581,7 +574,7 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
     );
     if (!result) {
       // Timeout — try next projection only if first timed out under load
-      if (i === 0) return [...seedCompanies];
+      if (i === 0) throw new Error('companies read timed out');
       continue;
     }
     captureStatementTimeout(result.error, 'companies');
@@ -617,14 +610,14 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
     if (isSchemaColumnError(error)) {
       markEnrichmentColumnsMissing();
     }
-    return [...seedCompanies];
+    throw new Error(`companies read failed: ${error.code ?? 'unknown'}`);
   }
 
   if (!data?.length) {
     logger.warn('companies.fetch_empty', {
       hint: 'public.companies has no rows; serving seed fallback until movers are published',
     });
-    return [...seedCompanies];
+    throw new Error('companies read returned no rows');
   }
 
   const records = (data as Record<string, unknown>[]).map((row) => ({ ...row }));
@@ -648,15 +641,152 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
 const getCompaniesDataCached = unstable_cache(
   fetchCompaniesFromDatabase,
   // v11: display-enrichment resolver + strict BBB grades + progressive legacy columns
-  ['companies-directory-v20-wave3'],
+  ['companies-directory-v21-no-seed'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 
 /** Cached server-side company fetch — use in Server Components and generateMetadata. */
 export const getCompaniesCached = cache(async (): Promise<Company[]> => {
-  // Re-project cache hits too: a pre-release cached Company must not restore a reviewed MC.
-  return (await getCompaniesDataCached()).map(projectCompanyAssociation);
+  try {
+    // Re-project cache hits too: a pre-release cached Company must not restore a reviewed MC.
+    return (await getCompaniesDataCached()).map(projectCompanyAssociation);
+  } catch (err) {
+    if (isSupabaseConfigured()) {
+      logger.error('companies.seed_fallback_served', {
+        message: err instanceof Error ? err.message : String(err),
+      });
+    }
+    return [...seedCompanies];
+  }
 });
+
+/**
+ * What an A to Z list needs: the id, and the fields that decide the public name.
+ * No whole JSON column, so the scan stays small.
+ */
+const COMPANY_NAME_INDEX_COLUMNS = [
+  'id',
+  'slug',
+  'name',
+  'fmcsa_legal_name',
+  'usdot_number',
+  'raw_dba:fmcsa_raw->>dbaName',
+  'raw_dba_snake:fmcsa_raw->>dba_name',
+  'raw_dba_long:fmcsa_raw->>doingBusinessAsName',
+  'raw_legal:fmcsa_raw->>legalName',
+  'raw_legal_snake:fmcsa_raw->>legal_name',
+  'raw_name:fmcsa_raw->>name',
+  'raw_dot:fmcsa_raw->>dotNumber',
+  'raw_dot_snake:fmcsa_raw->>dot_number',
+  'raw_usdot:fmcsa_raw->>usdot',
+  'raw_carrier_dot:fmcsa_raw->carrier->>dotNumber',
+  'raw_carrier_dot_snake:fmcsa_raw->carrier->>dot_number',
+  'raw_content_carrier_dot:fmcsa_raw->content->carrier->>dotNumber',
+  'raw_content_carrier_dot_snake:fmcsa_raw->content->carrier->>dot_number',
+  'raw_content_dot:fmcsa_raw->content->>dotNumber',
+  'raw_content_dot_snake:fmcsa_raw->content->>dot_number',
+].join(', ');
+
+export type CompanyNameIndexEntry = { id: string; slug: string; name: string };
+
+/** Same public name as mapCompanyRow, from the name index columns only. */
+export function companyNameIndexEntry(row: Record<string, unknown>): CompanyNameIndexEntry {
+  const fmcsaRaw = {
+    dbaName: row.raw_dba,
+    dba_name: row.raw_dba_snake,
+    doingBusinessAsName: row.raw_dba_long,
+    legalName: row.raw_legal,
+    legal_name: row.raw_legal_snake,
+    name: row.raw_name,
+    dotNumber: row.raw_dot,
+    dot_number: row.raw_dot_snake,
+    usdot: row.raw_usdot,
+    carrier: { dotNumber: row.raw_carrier_dot, dot_number: row.raw_carrier_dot_snake },
+    content: {
+      dotNumber: row.raw_content_dot,
+      dot_number: row.raw_content_dot_snake,
+      carrier: {
+        dotNumber: row.raw_content_carrier_dot,
+        dot_number: row.raw_content_carrier_dot_snake,
+      },
+    },
+  };
+  return {
+    id: String(row.id ?? ''),
+    slug: String(row.slug ?? ''),
+    name: resolvePublicCompanyNameFromSources({
+      storedName: row.name as string,
+      fmcsaLegalName: row.fmcsa_legal_name as string | null | undefined,
+      fmcsaRaw,
+      canonicalUsdot: row.usdot_number as string | null | undefined,
+    }).publicName,
+  };
+}
+
+export function compareCompanyNames(
+  a: { name: string; slug: string },
+  b: { name: string; slug: string }
+): number {
+  return a.name.localeCompare(b.name) || a.slug.localeCompare(b.slug);
+}
+
+const COMPANIES_BY_ID_CHUNK = 24;
+const FIRST_COMPANIES_MAX_READS = 10;
+
+/** Full rows for a few ids. Throws, so a caller's cache never stores a partial answer. */
+async function fetchCompanyRowsByIds(
+  supabase: NonNullable<ReturnType<typeof createAnonSupabaseClient>>,
+  ids: string[]
+): Promise<Company[]> {
+  let lastError = 'unknown';
+  for (const columns of companyListProjectionCandidates(false)) {
+    const { data, error } = await supabase.from('companies').select(columns).in('id', ids);
+    if (!error) {
+      return ((data ?? []) as unknown as Record<string, unknown>[])
+        .map((row) => projectCompanyAssociation(mapCompanyRow(row)))
+        .sort(compareCompanyNames);
+    }
+    captureStatementTimeout(error, 'companies');
+    lastError = error.code ?? error.message;
+    if (!isSchemaColumnError(error)) break;
+  }
+  throw new Error(`companies by id read failed: ${lastError}`);
+}
+
+/**
+ * The first `limit` companies A to Z that `keep` accepts. One narrow scan orders the names,
+ * then full rows are read only for the companies near the top. Throws when a read fails or
+ * nothing is found: call it inside unstable_cache and fall back outside.
+ */
+export async function readFirstCompaniesByName(options: {
+  limit: number;
+  keep: (company: Company) => boolean;
+}): Promise<Company[]> {
+  const supabase = createAnonSupabaseClient();
+  if (!supabase) throw new Error('company name index: no database client');
+  const index = await withTimeout(
+    selectCompanyList(supabase, COMPANY_NAME_INDEX_COLUMNS),
+    COMPANIES_FETCH_TIMEOUT_MS,
+    'name-index'
+  );
+  if (!index) throw new Error('company name index timed out');
+  if (index.error) throw new Error(`company name index failed: ${index.error.code ?? 'unknown'}`);
+  const names = ((index.data ?? []) as unknown as Record<string, unknown>[])
+    .map(companyNameIndexEntry)
+    .filter((entry) => entry.id && entry.slug)
+    .sort(compareCompanyNames);
+
+  const found: Company[] = [];
+  for (let read = 0; read < FIRST_COMPANIES_MAX_READS; read += 1) {
+    const from = read * COMPANIES_BY_ID_CHUNK;
+    const ids = names.slice(from, from + COMPANIES_BY_ID_CHUNK).map((entry) => entry.id);
+    if (!ids.length) break;
+    found.push(...(await fetchCompanyRowsByIds(supabase, ids)).filter(options.keep));
+    if (found.length >= options.limit) break;
+  }
+  if (!found.length) throw new Error('company name index returned no companies');
+  return found.slice(0, options.limit);
+}
 
 /** One slug for a directory id. Does not load the catalog or Google JSON. */
 export async function getCompanySlugById(companyId: string): Promise<string | null> {

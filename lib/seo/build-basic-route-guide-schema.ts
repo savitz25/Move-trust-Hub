@@ -1,6 +1,5 @@
-import { organizationSchema } from '@/lib/seo/schemas';
+import { moveOrganizationRef } from '@/lib/seo/schemas';
 import { RESOURCES_CONTENT_UPDATED } from '@/lib/seo/content-dates';
-import { trustHubLogoUrl } from '@/lib/hub/config';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 import type { RouteGuide } from '@/lib/resources/routes';
 
@@ -11,7 +10,6 @@ export function buildBasicRouteGuideSchemaGraph(route: RouteGuide, path: string)
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumb`,
@@ -40,19 +38,8 @@ export function buildBasicRouteGuideSchemaGraph(route: RouteGuide, path: string)
         url: canonical,
         datePublished: '2026-06-01',
         dateModified: RESOURCES_CONTENT_UPDATED.toISOString().split('T')[0],
-        author: {
-          '@type': 'Organization',
-          name: 'Move Trust Hub',
-          url: SITE_URL,
-        },
-        publisher: {
-          '@type': 'Organization',
-          name: 'Move Trust Hub',
-          logo: {
-            '@type': 'ImageObject',
-            url: trustHubLogoUrl(SITE_URL),
-          },
-        },
+        author: moveOrganizationRef,
+        publisher: moveOrganizationRef,
         mainEntityOfPage: canonical,
       },
     ],

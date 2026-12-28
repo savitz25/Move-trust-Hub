@@ -11,11 +11,13 @@ import {
   isSupabaseAdminConfigured,
   isSupabaseConfigured,
 } from '@/lib/supabase/config';
+import { SAFER_HHG_AUDIT_KEY } from '@/lib/fmcsa/household-goods-cargo';
 import { isCountyAdjacent } from '@/lib/local-movers/county-adjacency';
 import {
   countyAssignmentCountsAsCoverage,
   isOwnerSelectedAssignmentSource,
 } from '@/lib/local-movers/county-coverage-evidence';
+import { saferAuditAllowsListing } from '@/lib/local-movers/county-audit-gate';
 import { isPublishableCountyCompany } from '@/lib/local-movers/county-publication';
 import { companyToLocalMover } from '@/lib/local-movers/company-to-local-mover';
 import { canonicalEvidenceCompanyIds } from '@/lib/local-movers/evidence-company-ids';
@@ -162,6 +164,7 @@ function countyCompanyCounts(
   evidence: CoverageEvidence
 ): boolean {
   if (!isPublishableCountyCompany(company.publication_state)) return false;
+  if (!saferAuditAllowsListing(company.fmcsa_raw, company.usdot_number)) return false;
   const hq = headquartersPlacement(company.headquarters);
   const inState = hq.inState(stateSlug);
   const sameState = inState !== false && Boolean(hq.known && hq.countySlug);
@@ -827,6 +830,7 @@ async function scanIntrastateCoverageCounties(
       const named = withPublicDisplayName(company);
       // Publication gate: loadIntrastateCoverageCounties.
       if (!isPublishableCountyCompany(named.publication_state)) continue;
+      if (!saferAuditAllowsListing(named.fmcsa_raw, named.usdot_number)) continue;
       const counties = normalizeSelectedCounties(named.coverage_counties);
       for (const c of counties) {
         out.push({
@@ -1139,6 +1143,17 @@ export function getApprovedMoversForState(
   });
 }
 
+/** The audit object only, not the whole fmcsa_raw column. */
+const AUDIT_SELECT = `usdot_number, safer_audit:fmcsa_raw->${SAFER_HHG_AUDIT_KEY}`;
+
+function rowAuditAllowsListing(row: unknown): boolean {
+  const { safer_audit: audit, usdot_number: usdot } = row as {
+    safer_audit?: unknown;
+    usdot_number?: string | null;
+  };
+  return saferAuditAllowsListing({ [SAFER_HHG_AUDIT_KEY]: audit }, usdot);
+}
+
 /**
  * Re-read publication before any snapshot mover is shown again.
  * A query error fails the check. A slug that is missing or not publishable is omitted.
@@ -1155,7 +1170,7 @@ export async function recheckPublishedCompanySlugs(
     const chunk = unique.slice(i, i + IN_CHUNK);
     const { data, error } = await client
       .from('companies')
-      .select('slug, publication_state')
+      .select(`slug, publication_state, ${AUDIT_SELECT}`)
       .in('slug', chunk);
     if (error) {
       captureStatementTimeout(error, 'companies');
@@ -1168,7 +1183,9 @@ export async function recheckPublishedCompanySlugs(
     for (const row of data ?? []) {
       const slug = String((row as { slug?: string }).slug ?? '');
       const state = (row as { publication_state?: string | null }).publication_state ?? null;
-      if (slug && isPublishableCountyCompany(state)) publishedSlugs.add(slug);
+      if (slug && isPublishableCountyCompany(state) && rowAuditAllowsListing(row)) {
+        publishedSlugs.add(slug);
+      }
     }
   }
   return { status: 'ok', publishedSlugs };
@@ -1178,6 +1195,8 @@ export async function recheckPublishedCompanySlugs(
 export type ProfileFacts = {
   publicationState: string | null;
   headquarters: string | null;
+  /** False when a SAFER HHG audit is on file and it is not authorized_hhg_mover. */
+  auditAllowsListing: boolean;
 };
 
 export async function loadProfileFacts(slugs: string[]): Promise<Map<string, ProfileFacts>> {
@@ -1190,7 +1209,7 @@ export async function loadProfileFacts(slugs: string[]): Promise<Map<string, Pro
     const chunk = unique.slice(i, i + IN_CHUNK);
     const { data, error } = await client
       .from('companies')
-      .select('slug, publication_state, headquarters')
+      .select(`slug, publication_state, headquarters, ${AUDIT_SELECT}`)
       .in('slug', chunk);
     if (error) {
       captureStatementTimeout(error, 'companies');
@@ -1206,6 +1225,7 @@ export async function loadProfileFacts(slugs: string[]): Promise<Map<string, Pro
       facts.set(slug, {
         publicationState: (row as { publication_state?: string | null }).publication_state ?? null,
         headquarters: (row as { headquarters?: string | null }).headquarters ?? null,
+        auditAllowsListing: rowAuditAllowsListing(row),
       });
     }
   }
@@ -1236,6 +1256,8 @@ export function applyProfilePublicationMap(
     const state = slug ? stateFor(slug) : undefined;
     if (!slug || state === undefined) return [{ ...mover, profilePublished: false }];
     if (!isPublishableCountyCompany(state)) return [];
+    const facts = publication.get(slug);
+    if (facts && typeof facts === 'object' && !facts.auditAllowsListing) return [];
     return [{ ...mover, profilePublished: true }];
   });
 }

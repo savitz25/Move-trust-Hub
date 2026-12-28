@@ -41,7 +41,7 @@ export async function LegacyCompanyUserReviews({
   const reviewHref = buildReviewPageUrl({
     slug: reviewSlug || undefined,
     carrier: carrierDisplay || undefined,
-    sourcePage: primary ? `/company/${primary.slug}` : undefined,
+    sourcePage: primary ? `/companies/${primary.slug}` : undefined,
   });
 
   // Always query approved rows — do not trust denormalized count alone
@@ -122,7 +122,7 @@ export async function LegacyCompanyUserReviews({
             <UserReviewsCta href={reviewHref} />
             {primary ? (
               <Button variant="ghost" size="sm" asChild>
-                <Link href={`/company/${primary.slug}`} className="gap-1">
+                <Link href={`/companies/${primary.slug}`} className="gap-1">
                   All reviews
                 </Link>
               </Button>

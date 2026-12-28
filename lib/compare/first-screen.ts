@@ -1,0 +1,55 @@
+import 'server-only';
+
+import { unstable_cache } from 'next/cache';
+import { isFirstScreenMover } from '@/components/seo/mover-link-rules';
+import { seedCompanies } from '@/data/seed-companies';
+import { COMPANIES_DIRECTORY_TAG } from '@/lib/directory/revalidate-company';
+import { logger } from '@/lib/logging/logger';
+import { isSupabaseConfigured } from '@/lib/supabase/config';
+import { compareCompanyNames, readFirstCompaniesByName } from '@/lib/supabase/queries/companies';
+import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
+import type { Company } from '@/types';
+
+export const COMPARE_FIRST_SCREEN_SIZE = 12;
+const RETRY_AFTER_MS = 60_000;
+
+/** Companies the first screen may list. */
+export function isCompareFirstScreenCompany(company: Company): boolean {
+  return isPubliclyDisplayableCompany(company) && isFirstScreenMover(company);
+}
+
+/** Only the companies on the screen are stored, so the entry stays far below the 2 MB limit. */
+const readFirstScreenCached = unstable_cache(
+  () =>
+    readFirstCompaniesByName({
+      limit: COMPARE_FIRST_SCREEN_SIZE,
+      keep: isCompareFirstScreenCompany,
+    }),
+  ['compare-first-screen-v2-listed'],
+  { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
+);
+
+function seedFirstScreen(): Company[] {
+  return seedCompanies
+    .filter(isCompareFirstScreenCompany)
+    .sort(compareCompanyNames)
+    .slice(0, COMPARE_FIRST_SCREEN_SIZE);
+}
+
+let failedAt = 0;
+
+/** A to Z. The seed list is served only while the database cannot be read, and never cached. */
+export async function getCompareFirstScreen(): Promise<Company[]> {
+  if (!isSupabaseConfigured()) return seedFirstScreen();
+  // After a failure this instance waits a minute, so an outage does not add a read per request.
+  if (Date.now() - failedAt < RETRY_AFTER_MS) return seedFirstScreen();
+  try {
+    return await readFirstScreenCached();
+  } catch (err) {
+    failedAt = Date.now();
+    logger.error('compare.first_screen.seed_fallback_served', {
+      message: err instanceof Error ? err.message : String(err),
+    });
+    return seedFirstScreen();
+  }
+}

@@ -1,4 +1,3 @@
-import { organizationSchema } from '@/lib/seo/schemas';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 import {
   DESTINATIONS_INDEX_DESCRIPTION,
@@ -37,7 +36,6 @@ export function buildDestinationsIndexSchemaGraph() {
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -97,7 +95,6 @@ export function buildIdahoClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -157,7 +154,6 @@ export function buildOregonClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -217,7 +213,6 @@ export function buildOklahomaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -277,7 +272,6 @@ export function buildArizonaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -337,7 +331,6 @@ export function buildAlabamaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -397,7 +390,6 @@ export function buildNewYorkClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -457,7 +449,6 @@ export function buildIllinoisClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -517,7 +508,6 @@ export function buildWashingtonClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -577,7 +567,6 @@ export function buildWisconsinClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -637,7 +626,6 @@ export function buildWyomingClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -697,7 +685,6 @@ export function buildOhioClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -757,7 +744,6 @@ export function buildNewHampshireClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -817,7 +803,6 @@ export function buildNewMexicoClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -877,7 +862,6 @@ export function buildAlaskaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -937,7 +921,6 @@ export function buildHawaiiClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -997,7 +980,6 @@ export function buildColoradoClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1057,7 +1039,6 @@ export function buildConnecticutClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1117,7 +1098,6 @@ export function buildDelawareClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1177,7 +1157,6 @@ export function buildIowaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1237,7 +1216,6 @@ export function buildKansasClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1297,7 +1275,6 @@ export function buildKentuckyClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1357,7 +1334,6 @@ export function buildMarylandClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1417,7 +1393,6 @@ export function buildMinnesotaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1477,7 +1452,6 @@ export function buildMissouriClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1537,7 +1511,6 @@ export function buildMontanaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1597,7 +1570,6 @@ export function buildNebraskaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1657,7 +1629,6 @@ export function buildNevadaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1717,7 +1688,6 @@ export function buildNorthDakotaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1777,7 +1747,6 @@ export function buildSouthDakotaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1837,7 +1806,6 @@ export function buildUtahClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1897,7 +1865,6 @@ export function buildLouisianaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -1957,7 +1924,6 @@ export function buildGeorgiaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2017,7 +1983,6 @@ export function buildMississippiClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2077,7 +2042,6 @@ export function buildIndianaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2137,7 +2101,6 @@ export function buildMaineClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2197,7 +2160,6 @@ export function buildVermontClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2257,7 +2219,6 @@ export function buildRhodeIslandClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2317,7 +2278,6 @@ export function buildMassachusettsClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2377,7 +2337,6 @@ export function buildNewJerseyClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2437,7 +2396,6 @@ export function buildPennsylvaniaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2497,7 +2455,6 @@ export function buildWestVirginiaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2557,7 +2514,6 @@ export function buildVirginiaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2617,7 +2573,6 @@ export function buildCaliforniaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2677,7 +2632,6 @@ export function buildArkansasClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2737,7 +2691,6 @@ export function buildFloridaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2797,7 +2750,6 @@ export function buildTennesseeClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2857,7 +2809,6 @@ export function buildSouthCarolinaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2917,7 +2868,6 @@ export function buildNorthCarolinaClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
@@ -2977,7 +2927,6 @@ export function buildTexasClusterSchemaGraph(
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,

@@ -1,4 +1,4 @@
-import { organizationSchema } from '@/lib/seo/schemas';
+import { moveOrganizationRef } from '@/lib/seo/schemas';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
 import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges';
@@ -58,12 +58,7 @@ export function buildCompanyDirectorySchemaGraph(company: Company) {
     name: publicName,
     url: canonical,
     description: `${baseDescription}${roleNote}`.trim(),
-    parentOrganization: {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: 'Move Trust Hub',
-      url: SITE_URL,
-    },
+    parentOrganization: moveOrganizationRef,
   };
 
   if (company.fmcsaLegalName?.trim() && company.fmcsaLegalName.trim() !== publicName) {
@@ -115,7 +110,6 @@ export function buildCompanyDirectorySchemaGraph(company: Company) {
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'BreadcrumbList',
         '@id': `${canonical}#breadcrumbs`,
