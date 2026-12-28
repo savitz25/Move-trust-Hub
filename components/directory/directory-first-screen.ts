@@ -14,7 +14,7 @@ const readFirstScreenCached = unstable_cache(
     if (!page.companies.length) throw new Error('directory first screen returned no companies');
     return page;
   },
-  ['directory-first-screen-v4-listed-gated'],
+  ['directory-first-screen-v5-listed-no-third-party'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

@@ -87,7 +87,7 @@ async function buildUnifiedDirectory(
 const getUnifiedDirectoryCompaniesCached = unstable_cache(
   () => buildUnifiedDirectory(getCompaniesStrict),
   // v26: a failed company read throws inside the cache instead of storing the seed list
-  ['unified-movers-directory-v26-no-seed'],
+  ['unified-movers-directory-v27-no-third-party'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

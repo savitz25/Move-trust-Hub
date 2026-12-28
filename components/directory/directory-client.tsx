@@ -23,11 +23,9 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Select } from '@/components/ui/select';
 import { Badge } from '@/components/ui/badge';
-import { StarRating } from '@/components/ui/star-rating';
 import Link from 'next/link';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { ChevronDown, Filter, Loader2, X } from 'lucide-react';
-import { EditorialReviewVolume } from '@/components/trust/editorial-review-volume';
 import { CompanyCard } from '@/components/directory/company-card';
 import { IdentityResultCard } from '@/components/search/identity-result-card';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
@@ -44,11 +42,6 @@ import {
 import { parseCarrierNumber } from '@/lib/verify-dot/schema';
 import { shouldShowComplaintRatio } from '@/lib/data-quality/metrics';
 import { getAutoTransportEvidence } from '@/lib/directory/auto-transport-evidence';
-import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
-import {
-  SHOW_SCRAPED_BBB_CONTENT,
-  SHOW_STORED_GOOGLE_PLACES_CONTENT,
-} from '@/lib/verification/third-party-content';
 import { parseDirectoryResearchQuery, queryPlanServices } from '@/lib/directory/parse-directory-research-query';
 import { stateCodeToName } from '@/lib/directory/coverage-filter';
 
@@ -154,24 +147,17 @@ function coverageFilterFromUrl(searchParams: URLSearchParams): DirectoryCoverage
     },
   });
 }
-const ALL_SORT_OPTIONS: { value: SortOption; label: string }[] = [
+const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'name', label: 'Name (A → Z)' },
   { value: 'relevance', label: 'Identity match' },
-  { value: 'rating', label: 'Attributed rating' },
-  { value: 'reviews', label: 'Number of Reviews' },
   { value: 'price-low', label: 'Price: Low to High' },
   { value: 'price-high', label: 'Price: High to Low' },
   { value: 'years', label: 'Years in Business' },
   { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
 
-/** Hidden ratings must not order or filter the list either. */
+/** Stored ratings are not shown, so an old link that sorts by them uses name order. */
 const isRatingSort = (value: string) => value === 'rating' || value === 'reviews';
-const SORT_OPTIONS = ALL_SORT_OPTIONS.filter(
-  (option) => SHOW_STORED_GOOGLE_PLACES_CONTENT || !isRatingSort(option.value)
-);
-
-const BBB_OPTIONS = ['A+', 'A', 'A-', 'B+', 'B', 'B-'];
 
 interface Props {
   /** First page of results (server-side offset 0). */
@@ -216,16 +202,14 @@ export function DirectoryClient({
       if (!requested || requested === 'reputation') {
         return initialSearch.trim() ? 'relevance' : 'name';
       }
-      if (!SHOW_STORED_GOOGLE_PLACES_CONTENT && isRatingSort(requested)) return 'name';
-      return requested;
+      return isRatingSort(requested) ? 'name' : requested;
     })(),
-    minRating: SHOW_STORED_GOOGLE_PLACES_CONTENT ? Number(searchParams.get('minRating')) || 0 : 0,
+    minRating: 0,
     maxPrice: Number(searchParams.get('maxPrice')) || 12000,
     coverage: (searchParams.get('coverage') as DirectoryFilters['coverage']) || 'Any',
     coverageFilter: coverageFilterFromUrl(searchParams),
     onlyFullService: searchParams.get('full') === 'true',
     onlyVerified: searchParams.get('verified') === 'true',
-    bbbMin: SHOW_SCRAPED_BBB_CONTENT ? searchParams.get('bbbMin') || undefined : undefined,
   });
 
   const [showFilters, setShowFilters] = useState(true);
@@ -381,11 +365,9 @@ export function DirectoryClient({
       if (filters.sort && filters.sort !== 'name' && filters.sort !== 'reputation') {
         params.set('sort', filters.sort);
       }
-      if (filters.minRating) params.set('minRating', String(filters.minRating));
       if (filters.maxPrice && filters.maxPrice < 12000) params.set('maxPrice', String(filters.maxPrice));
       if (filters.onlyFullService) params.set('full', 'true');
       if (filters.onlyVerified) params.set('verified', 'true');
-      if (filters.bbbMin) params.set('bbbMin', filters.bbbMin);
       if (selectedServices.length) params.set('services', selectedServices.join(','));
 
       const cf = normalizeCoverageFilter(filters);
@@ -462,7 +444,6 @@ export function DirectoryClient({
       coverageFilter: { mode: 'any' },
       onlyFullService: false,
       onlyVerified: false,
-      bbbMin: undefined,
     });
     setSelectedServices([]);
   };
@@ -484,13 +465,11 @@ export function DirectoryClient({
   const coverageFilter = normalizeCoverageFilter(filters);
   const activeFilterCount = [
     debouncedSearch.trim().length > 0,
-    filters.minRating && filters.minRating > 0,
     filters.maxPrice && filters.maxPrice < 12000,
     selectedServices.length,
     coverageFilter.mode !== 'any',
     filters.onlyFullService,
     filters.onlyVerified,
-    Boolean(filters.bbbMin),
   ].filter(Boolean).length;
 
   const hasActiveFilters = activeFilterCount > 0;
@@ -595,24 +574,6 @@ export function DirectoryClient({
           />
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 pt-1 border-t border-border/60">
-            {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
-            <div>
-              <div className="text-xs font-medium mb-1.5 text-muted-foreground">MINIMUM RATING</div>
-              <div className="flex gap-2 items-center">
-                {[3.5, 4, 4.5].map((r) => (
-                  <Button
-                    key={r}
-                    size="sm"
-                    variant={filters.minRating === r ? 'default' : 'outline'}
-                    onClick={() => updateFilter('minRating', filters.minRating === r ? 0 : r)}
-                  >
-                    {r}+
-                  </Button>
-                ))}
-              </div>
-            </div>
-            ) : null}
-
             <div className="min-w-0">
               <div className="text-xs font-medium mb-1.5 text-muted-foreground">MAX AVG. PRICE</div>
               <div className="flex items-center gap-2">
@@ -630,24 +591,6 @@ export function DirectoryClient({
                 </div>
               </div>
             </div>
-
-            {SHOW_SCRAPED_BBB_CONTENT ? (
-            <div>
-              <div className="text-xs font-medium mb-1.5 text-muted-foreground">MIN BBB RATING</div>
-              <div className="flex flex-wrap gap-1.5">
-                {BBB_OPTIONS.map((b) => (
-                  <button
-                    key={b}
-                    type="button"
-                    onClick={() => updateFilter('bbbMin', filters.bbbMin === b ? undefined : b)}
-                    className={`filter-chip text-xs ${filters.bbbMin === b ? 'filter-chip-active' : ''}`}
-                  >
-                    {b}
-                  </button>
-                ))}
-              </div>
-            </div>
-            ) : null}
 
             <div className="space-y-2 pt-1">
               <label className="flex items-center gap-2 text-sm cursor-pointer">
@@ -805,12 +748,6 @@ export function DirectoryClient({
               <thead>
                 <tr>
                   <th className="text-left pl-5">Company</th>
-                  {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
-                    <>
-                      <th>Rating</th>
-                      <th>Industry volume</th>
-                    </>
-                  ) : null}
                   <th>Avg Price</th>
                   <th>Years</th>
                   <th>Complaints /1k</th>
@@ -832,7 +769,6 @@ export function DirectoryClient({
                         1000
                       ).toFixed(1)
                     : null;
-                  const showRating = displayedRatingValue(c) != null && (Number(c.reviewCount) || 0) > 0;
                   const selected = compareStore.isSelected(c.slug);
                   return (
                     <tr key={c.id || c.slug} className="hover:bg-muted/40 border-b last:border-0">
@@ -865,35 +801,6 @@ export function DirectoryClient({
                           ) : null}
                         </div>
                       </td>
-                      {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
-                      <>
-                      <td>
-                        {c.ratingProvenance?.withheldReason ? (
-                          <span className="text-xs text-muted-foreground">
-                            {withheldRatingLabel(c.ratingProvenance)}
-                          </span>
-                        ) : showRating ? (
-                          <div>
-                            <StarRating rating={displayedRatingValue(c) ?? 0} size="sm" showNumber />
-                            {c.ratingProvenance ? (
-                              <div className="text-[11px] text-muted-foreground mt-1">
-                                {c.ratingProvenance.sourceLabel} · {c.ratingProvenance.scopeLabel}
-                              </div>
-                            ) : null}
-                          </div>
-                        ) : (
-                          <span className="text-muted-foreground">—</span>
-                        )}
-                      </td>
-                      <td className="text-center tabular-nums text-xs">
-                        {showRating ? (
-                          <EditorialReviewVolume count={Number(c.reviewCount) || 0} />
-                        ) : (
-                          '—'
-                        )}
-                      </td>
-                      </>
-                      ) : null}
                       <td className="text-center tabular-nums">
                         —
                       </td>

@@ -74,7 +74,7 @@ describe('legacy company list query shape', () => {
       companiesSource.indexOf('const getCompaniesDataCached'),
       companiesSource.indexOf('export const getCompaniesCached')
     );
-    assert.match(cache, /companies-directory-v21-no-seed/);
+    assert.match(cache, /companies-directory-v22-no-third-party/);
     assert.match(cache, /revalidate: 300/);
   });
 
@@ -237,8 +237,8 @@ describe('legacy list payload and rating parity', () => {
     });
     assert.equal(fromSources.overallRating, fromColumn.overallRating);
     assert.equal(fromSources.reviewCount, fromColumn.reviewCount);
-    assert.equal(fromSources.googleData?.rating, 4.6);
-    assert.equal(fromColumn.googleData?.rating, 4.6);
+    assert.equal(fromSources.googleData ?? null, null);
+    assert.equal(fromColumn.googleData ?? null, null);
     assert.equal(isVerifiedGoogleEvidence(fromSources.ratingProvenance), false);
     assert.equal(isVerifiedGoogleEvidence(fromColumn.ratingProvenance), false);
 
@@ -256,15 +256,15 @@ describe('legacy list payload and rating parity', () => {
     const direct = mapCompanyRow({ ...narrow, google_data: columnGoogle, public_scrape_data: null });
     assert.equal(merged.overallRating, direct.overallRating);
     assert.equal(merged.reviewCount, direct.reviewCount);
-    assert.equal(merged.googleData?.rating, 3.1);
-    assert.equal(merged.reviewCount, 4);
+    assert.equal(merged.googleData ?? null, null);
+    assert.equal(merged.reviewCount, null);
     assert.equal(isVerifiedGoogleEvidence(merged.ratingProvenance), false);
     assert.equal(merged.ratingProvenance?.scope, 'unverified');
 
     const untouched = applyLegacyListSnapshots([narrow], new Map());
     assert.equal(untouched[0], narrow);
     const sourcesOnly = mapCompanyRow(untouched[0] ?? narrow);
-    assert.equal(sourcesOnly.googleData?.rating, 4.6);
+    assert.equal(sourcesOnly.googleData ?? null, null);
     assert.equal(isVerifiedGoogleEvidence(sourcesOnly.ratingProvenance), false);
 
     const named = mapCompanyRow({
@@ -279,7 +279,7 @@ describe('legacy list payload and rating parity', () => {
       },
     });
     assert.equal(named.overallRating, 0);
-    assert.equal(named.reviewCount, 0);
+    assert.equal(named.reviewCount, null);
     assert.equal(isVerifiedGoogleEvidence(named.ratingProvenance), false);
     assert.ok(named.ratingProvenance?.withheldReason);
 
@@ -290,7 +290,8 @@ describe('legacy list payload and rating parity', () => {
       review_count: 40,
     });
     assert.equal(stored.googleData ?? null, null);
-    assert.equal(stored.ratingProvenance?.source, 'stored_column');
+    assert.equal(stored.overallRating, 0);
+    assert.equal(stored.reviewCount, null);
     assert.equal(stored.ratingProvenance?.applicable, false);
     assert.equal(isVerifiedGoogleEvidence(stored.ratingProvenance), false);
   });

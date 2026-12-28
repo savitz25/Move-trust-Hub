@@ -10,7 +10,7 @@ it('without live figures the counted badges are left out, never filled with samp
 });
 
 it('with live figures every badge is shown', () => {
-  const badges = buildTrustBadges({ verifiedMovers: 4867, attributableReviews: 0, averageRating: 0, fmcsaLicensed: 4867 });
-  assert.equal(badges.length, 5);
+  const badges = buildTrustBadges({ verifiedMovers: 4867, attributableReviews: 0, fmcsaLicensed: 4867 });
+  assert.equal(badges.length, 4);
   assert.equal(badges[1]!.label, '4,867 Directory Movers');
 });

@@ -18,12 +18,7 @@ import { buildCompanySlugBase, normalizeCompanyUsdot } from '@/lib/utils/company
 import { slugifyCompanyName } from '@/lib/utils/slugify';
 import { normalizeMc, normalizeUsdot } from '@/lib/trust/license-verification';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
-import {
-  resolveDisplayBbbAccredited,
-  resolveDisplayBbbRating,
-  resolveGoogleDataFromRow,
-  resolvePublicScrapeFromRow,
-} from '@/lib/verification/display-enrichment';
+import { resolveGoogleDataFromRow } from '@/lib/verification/display-enrichment';
 import { extractFmcsaFieldsFromRow } from '@/lib/fmcsa/company-from-row';
 import {
   applyRegulatoryEvidenceToCompany,
@@ -44,14 +39,13 @@ import { normalizeCompanyWebsiteUrl } from '@/lib/verification/normalize-website
 import type { Company } from '@/types';
 import { isMissingEnrichmentColumnError } from '@/lib/suggestions/jsonb-payload';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
-import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
+import { withoutStoredThirdPartyValues } from '@/lib/verification/stored-third-party-fields';
 import {
   applyRatingProvenance,
   attributeListedCompanies,
   directoryHolderLookupBound,
   googleObservationTimestamp,
   hasSharedLocationEvidence,
-  isRejectedGoogleListing,
   PLACE_HOLDER_READ_LIMIT,
   type HolderEnumeration,
   type PlaceHolder,
@@ -129,16 +123,7 @@ const COMPANY_LIST_BASE_COLUMNS = [
   'data_hash',
   'entity_type',
   'fmcsa_raw',
-  'bbb_rating',
-  'bbb_accredited',
-  'bbb_last_checked',
   'complaints_last_36m',
-  'bbb_customer_reviews',
-  'bbb_data_hash',
-  'bbb_business_id',
-  'bbb_alert_count',
-  'overall_rating',
-  'review_count',
   'reputation_score',
   'years_in_business',
   'avg_price_per_move',
@@ -146,10 +131,9 @@ const COMPANY_LIST_BASE_COLUMNS = [
   'coverage',
   'services',
   'specialties',
-  'rating_breakdown',
   'is_verified',
   'last_updated',
-  // Google Places + BBB scrape snapshots live here in production.
+  // Holds the Google place ID for the profile's Maps link. No other value is mapped.
   'verification_sources',
 ].join(', ');
 
@@ -289,52 +273,15 @@ export function mapCompanyRow(
     canonicalUsdot: row.usdot_number as string | null | undefined,
   });
 
-  const vs =
-    row.verification_sources && typeof row.verification_sources === 'object'
-      ? (row.verification_sources as Record<string, unknown>)
-      : null;
-  const googleFromSources =
-    vs?.google && typeof vs.google === 'object'
-      ? (vs.google as { website_url?: string | null; phone?: string | null })
-      : null;
-
   const phoneResolved =
     fmcsaFields.phone ||
     (typeof row.phone === 'string' ? row.phone.trim() : '') ||
-    (SHOW_STORED_GOOGLE_PLACES_CONTENT ? googleFromSources?.phone : null) ||
     null;
-  const websiteRaw =
-    (typeof row.website === 'string' ? row.website.trim() : '') ||
-    googleFromSources?.website_url?.trim() ||
-    '';
+  const websiteRaw = typeof row.website === 'string' ? row.website.trim() : '';
   const websiteResolved = normalizeCompanyWebsiteUrl(websiteRaw) || websiteRaw;
 
-  // Keep the stored Google snapshot intact. Do not copy overall_rating
-  // into a synthetic Places record; card and profile select one observation later.
+  // Read only to confirm that the place ID is this company's. Its values are dropped below.
   const googleData = resolveGoogleDataFromRow(row);
-  const publicScrapeData = resolvePublicScrapeFromRow(row);
-  const dbRating = Number(row.overall_rating) || 0;
-  const dbReviews =
-    row.review_count == null || row.review_count === ''
-      ? null
-      : Number.isFinite(Number(row.review_count)) && Number(row.review_count) >= 0
-        ? Number(row.review_count)
-        : null;
-  const googleOk =
-    (googleData?.status === 'ok' || googleData?.status == null) &&
-    googleData != null &&
-    ((googleData.rating != null && googleData.rating > 0) ||
-      (googleData.review_count != null && googleData.review_count > 0));
-  // Strict BBB: never surface letter grades from companies.bbb_rating alone
-  // when public scrape did not confirm a real bbb.org profile match.
-  const bbbRating = resolveDisplayBbbRating(
-    publicScrapeData,
-    row.bbb_rating as string | null | undefined
-  );
-  const bbbAccredited = resolveDisplayBbbAccredited(
-    publicScrapeData,
-    row.bbb_accredited as boolean | null | undefined
-  );
 
   const matchedRaw =
     rawMatchesCanonical && row.fmcsa_raw && typeof row.fmcsa_raw === 'object'
@@ -343,28 +290,7 @@ export function mapCompanyRow(
   const fmcsaSafetyRating =
     decodeSafetyRating(row.fmcsa_safety_rating as string | null | undefined) ?? 'Not Rated';
 
-  // Prefer street-level Places address when FMCSA/physical is empty or city-only.
-  const fmcsaAddr = (fmcsaFields.physicalAddress || '').trim();
-  const googleAddr =
-    SHOW_STORED_GOOGLE_PLACES_CONTENT &&
-    googleOk &&
-    googleData?.formatted_address?.trim() &&
-    !isRejectedGoogleListing(googleData, {
-      id: String(row.id ?? ''),
-      name: publicNames.publicName,
-      legalName: publicNames.legalName,
-      usdotNumber: typeof row.usdot_number === 'string' ? row.usdot_number : '',
-      website: websiteResolved,
-      phone: phoneResolved,
-      headquarters: typeof row.headquarters === 'string' ? row.headquarters : '',
-    })
-      ? googleData.formatted_address.trim()
-      : '';
-  const physicalAddressResolved =
-    (fmcsaAddr.length > 12 && /\d/.test(fmcsaAddr) ? fmcsaAddr : '') ||
-    googleAddr ||
-    fmcsaAddr ||
-    null;
+  const physicalAddressResolved = (fmcsaFields.physicalAddress || '').trim() || null;
 
   const complaintEvidence = directoryComplaintEvidence(matchedRaw);
   const verifiedComplaints = complaintEvidence?.count ?? null;
@@ -408,14 +334,9 @@ export function mapCompanyRow(
     complaintsLast12m: (row.complaints_last_12m as number) ?? (row.fmcsa_complaints as number) ?? 0,
     revocationDate: (row.revocation_date as string) || null,
     fmcsaDataHash: (row.data_hash as string) || null,
-    bbbRating,
-    bbbAccredited,
-    bbbLastChecked: (row.bbb_last_checked as string) || null,
+    bbbRating: 'NR',
+    bbbAccredited: false,
     complaintsLast36m: (row.complaints_last_36m as number) ?? 0,
-    bbbCustomerReviews: (row.bbb_customer_reviews as number) ?? 0,
-    bbbDataHash: (row.bbb_data_hash as string) || null,
-    bbbBusinessId: (row.bbb_business_id as string) || null,
-    bbbAlertCount: (row.bbb_alert_count as number) ?? 0,
     overallRating: 0,
     reviewCount: 0,
     reputationScore: (row.reputation_score as number) || 0,
@@ -437,8 +358,7 @@ export function mapCompanyRow(
     usdotStatus: fmcsaFields.usdotStatus,
     powerUnits: fmcsaFields.powerUnits,
     specialties: (row.specialties as string[]) || [],
-    ratingBreakdown:
-      (row.rating_breakdown as Company['ratingBreakdown']) ?? EMPTY_RATING_BREAKDOWN,
+    ratingBreakdown: EMPTY_RATING_BREAKDOWN,
     isVerified: Boolean(row.is_verified),
     lastUpdated: (row.last_updated as string)?.slice?.(0, 10) || '',
     publicationState:
@@ -447,7 +367,6 @@ export function mapCompanyRow(
         : null,
     indexable: typeof row.indexable === 'boolean' ? row.indexable : null,
     googleData,
-    publicScrapeData,
   });
   const withHolders =
     options?.samePlaceHolders && options.holderEnumeration
@@ -462,13 +381,16 @@ export function mapCompanyRow(
           },
         }
       : mapped;
-  return applyRatingProvenance(finalizeCompanyEnrichmentForDisplay(applyRegulatoryEvidenceToCompany(withHolders)), {
-    storedRating: dbRating,
-    storedReviewCount: dbReviews,
-    realBusiness: true,
-    samePlaceHolders: options?.samePlaceHolders,
-    holderEnumeration: options?.holderEnumeration,
-  });
+  return withoutStoredThirdPartyValues(
+    applyRatingProvenance(
+      finalizeCompanyEnrichmentForDisplay(applyRegulatoryEvidenceToCompany(withHolders)),
+      {
+        realBusiness: true,
+        samePlaceHolders: options?.samePlaceHolders,
+        holderEnumeration: options?.holderEnumeration,
+      }
+    )
+  );
 }
 
 const COMPANIES_FETCH_TIMEOUT_MS = 20_000;
@@ -644,7 +566,7 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
 const getCompaniesDataCached = unstable_cache(
   fetchCompaniesFromDatabase,
   // v11: display-enrichment resolver + strict BBB grades + progressive legacy columns
-  ['companies-directory-v21-no-seed'],
+  ['companies-directory-v22-no-third-party'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

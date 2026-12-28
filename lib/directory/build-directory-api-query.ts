@@ -12,8 +12,6 @@ import { parseDirectoryResearchQuery, queryPlanServices } from '@/lib/directory/
 const SORT_OPTIONS = new Set<SortOption>([
   'relevance',
   'reputation',
-  'rating',
-  'reviews',
   'price-low',
   'price-high',
   'years',
@@ -129,7 +127,6 @@ export function directoryFiltersFromSearchParams(
   const services = [...new Set([...explicitServices, ...queryPlanServices(queryPlan)])] as ServiceType[];
 
   const maxPriceRaw = Number(firstParam(searchParams.maxPrice));
-  const minRatingRaw = Number(firstParam(searchParams.minRating));
   const coverageFilter = parseCoverageFilterFromParams(searchParams);
   const state =
     firstParam(searchParams.state) ||
@@ -141,7 +138,8 @@ export function directoryFiltersFromSearchParams(
   return {
     search: queryPlan.identityQuery,
     sort,
-    minRating: Number.isFinite(minRatingRaw) ? minRatingRaw : 0,
+    // Stored Google ratings and BBB grades are not shown, so they do not filter or sort.
+    minRating: 0,
     maxPrice: Number.isFinite(maxPriceRaw) && maxPriceRaw > 0 ? maxPriceRaw : 12000,
     coverage:
       (firstParam(searchParams.coverage) as DirectoryFilters['coverage']) || 'Any',
@@ -154,7 +152,6 @@ export function directoryFiltersFromSearchParams(
     onlyVerified:
       firstParam(searchParams.verified) === 'true' ||
       firstParam(searchParams.verified) === '1',
-    bbbMin: firstParam(searchParams.bbbMin) || undefined,
     services,
     recordedHqState:
       firstParam(searchParams.hqState)?.trim().toUpperCase() ||

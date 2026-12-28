@@ -8,7 +8,9 @@ import {
   applyRatingProvenance,
   nameIdentityScore,
   hasSharedLocationEvidence,
+  isVerifiedGoogleEvidence,
 } from '@/lib/verification/rating-provenance';
+import { hasPlaceIdOnly } from '@/lib/verification/stored-third-party-fields';
 import { GOOGLE_PLACES_MIN_ACCEPT_SCORE } from '@/lib/verification/google-places-name-queries';
 import { displayUsdotNumber } from '@/lib/trust/license-verification';
 import type { GooglePlacesData } from '@/lib/verification/types';
@@ -27,13 +29,6 @@ function profileRichnessScore(company: Company): number {
     (company.services?.length ?? 0) * 10 +
     (company.description?.length ?? 0) +
     (company.shortDescription?.length ?? 0)
-  );
-}
-
-function hasVerificationEnrichment(company: Company): boolean {
-  const g = sanitizeGooglePlacesForDisplay(company.googleData);
-  return Boolean(
-    isDisplayableGoogleForUi(g) || company.publicScrapeData || g?.last_fetched
   );
 }
 
@@ -161,7 +156,7 @@ export function mergeEnrichmentOntoProfile(base: Company, enrichment: Company): 
   });
   // Second argument is the live company. Catalog/seed ratings stay on `base`
   // and are not eligible when this business has its own row.
-  return applyRatingProvenance(mergedWithoutRating, {
+  const rated = applyRatingProvenance(mergedWithoutRating, {
     storedRating: enrichment.overallRating,
     storedReviewCount: enrichment.reviewCount,
     seedRating: base.overallRating,
@@ -170,25 +165,21 @@ export function mergeEnrichmentOntoProfile(base: Company, enrichment: Company): 
     samePlaceHolders: enrichment.placeAssociationContext?.holders,
     holderEnumeration: enrichment.placeAssociationContext?.enumeration,
   });
+  // mapCompanyRow already confirmed the live row's place ID. Keep it for the Maps link.
+  return hasPlaceIdOnly(enrichment.googleData) && isVerifiedGoogleEvidence(enrichment.ratingProvenance)
+    ? {
+        ...rated,
+        googleData: enrichment.googleData,
+        ratingProvenance: enrichment.ratingProvenance,
+      }
+    : rated;
 }
 
 function pickMergedProfile(directory: Company, catalog: Company): Company {
   const directoryRicher = profileRichnessScore(directory) >= profileRichnessScore(catalog);
   const base = directoryRicher ? directory : catalog;
-  const enrichmentSource = directoryRicher ? catalog : directory;
-
-  let merged: Company;
-  if (hasVerificationEnrichment(directory) || hasVerificationEnrichment(catalog)) {
-    const enrichment =
-      hasVerificationEnrichment(directory) && !hasVerificationEnrichment(catalog)
-        ? directory
-        : hasVerificationEnrichment(catalog) && !hasVerificationEnrichment(directory)
-          ? catalog
-          : enrichmentSource;
-    merged = mergeEnrichmentOntoProfile(base, enrichment);
-  } else {
-    merged = base;
-  }
+  // The live row's identity, contact and FMCSA fields win over the catalog snapshot.
+  const merged = mergeEnrichmentOntoProfile(base, directory);
 
   const identity = normalizeCompanyForDisplay({
     ...merged,

@@ -183,7 +183,8 @@ test('database rows reach both ZIP and state No complaints filters without the c
   assert.equal(formatComplaintEvidenceLabel(getComplaintEvidence(unavailable)), 'Not available');
   assert.equal(getComplaintEvidence(unsourced).status, 'not_available');
 
-  assert.equal(shortlistRatingLabel(zero), 'No reviews yet');
+  // The stored count is not read, so a card does not claim there are no reviews.
+  assert.equal(shortlistRatingLabel(zero), 'Rating not available');
   assert.equal(shortlistRatingLabel(some), 'Rating not available');
   assert.equal(withheldRatingLabel({ withheldReason: 'unsourced_seed' }), 'Rating not available');
   assert.match(withheldRatingLabel({ withheldReason: 'ownership unproven' }), /^Rating withheld · /);

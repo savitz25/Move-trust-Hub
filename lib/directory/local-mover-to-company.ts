@@ -23,7 +23,6 @@ export function localMoverToCompany(mover: LocalMover): Company {
   const slug =
     mover.profileSlug ||
     predictCompanyProfileSlug({ name: mover.name, usdot: mover.usdotNumber });
-  const bbb = mover.bbbRating as Company['bbbRating'] | undefined;
 
   return normalizeCompanyForDisplay({
     id: mover.id,
@@ -39,10 +38,10 @@ export function localMoverToCompany(mover: LocalMover): Company {
     fmcsaSafetyRating: mover.fmcsaSafetyRating || 'Not Rated',
     fmcsaComplaints: 0,
     fmcsaShipments: 1000,
-    bbbRating: bbb && bbb !== 'NR' ? bbb : 'NR',
+    bbbRating: 'NR',
     bbbAccredited: false,
-    overallRating: mover.rating,
-    reviewCount: mover.reviewCount,
+    overallRating: 0,
+    reviewCount: null,
     reputationScore: 0,
     yearsInBusiness: 0,
     avgPricePerMove: 0,

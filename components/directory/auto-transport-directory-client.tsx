@@ -6,7 +6,6 @@ import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
-import { StarRating } from '@/components/ui/star-rating';
 import Link from 'next/link';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { ArrowUpDown, Filter, Plus, X, Truck } from 'lucide-react';
@@ -14,36 +13,23 @@ import { ArrowUpDown, Filter, Plus, X, Truck } from 'lucide-react';
 import { canShowVerifiedBadge } from '@/lib/trust/company-display-policy';
 import { CompanyTypeBadges } from '@/components/company/company-type-badges';
 import { CompanyVerificationBadges } from '@/components/trust/company-verification-badges';
-import { EditorialReviewVolume } from '@/components/trust/editorial-review-volume';
 import { resolveYearsInBusiness } from '@/lib/directory/normalize-company';
-import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
-import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 import {
   EmptyCoveragePanel,
   FMCSA_SAFER_SEARCH_URL,
 } from '@/components/research/empty-coverage-panel';
 
-const ALL_SORT_OPTIONS: { value: SortOption; label: string }[] = [
+const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'name', label: 'Name (A → Z)' },
-  { value: 'rating', label: 'Attributed rating' },
-  { value: 'reviews', label: 'Number of Reviews' },
   { value: 'price-low', label: 'Price: Low to High (per vehicle)' },
   { value: 'price-high', label: 'Price: High to Low (per vehicle)' },
   { value: 'years', label: 'Years in Business' },
   { value: 'complaints', label: 'Lowest Complaint Ratio' },
 ];
 
-/** Hidden ratings must not order or filter the list either. */
-const isRatingSort = (value: string) => value === 'rating' || value === 'reviews';
-const SORT_OPTIONS = ALL_SORT_OPTIONS.filter(
-  (option) => SHOW_STORED_GOOGLE_PLACES_CONTENT || !isRatingSort(option.value)
-);
-
 function autoSortFromQuery(value: string | null): SortOption {
   if (
     value === 'name' ||
-    value === 'rating' ||
-    value === 'reviews' ||
     value === 'price-low' ||
     value === 'price-high' ||
     value === 'years' ||
@@ -69,10 +55,8 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
     sort: ((): SortOption => {
       const requested = searchParams.get('sort') as SortOption | null;
       if (!requested || requested === 'reputation') return 'name';
-      if (!SHOW_STORED_GOOGLE_PLACES_CONTENT && isRatingSort(requested)) return 'name';
-      return requested;
+      return autoSortFromQuery(requested);
     })(),
-    minRating: SHOW_STORED_GOOGLE_PLACES_CONTENT ? Number(searchParams.get('minRating')) || 0 : 0,
     maxPrice: Number(searchParams.get('maxPrice')) || 3000,
     coverage: (searchParams.get('coverage') as any) || 'Any',
     onlyVerified: searchParams.get('verified') === 'true',
@@ -97,10 +81,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
       );
     }
 
-    if (SHOW_STORED_GOOGLE_PLACES_CONTENT && filters.minRating > 0) {
-      result = result.filter(c => c.overallRating >= filters.minRating);
-    }
-
     if (filters.maxPrice < 3000) {
       result = result.filter(c => c.avgPricePerMove <= filters.maxPrice);
     }
@@ -119,10 +99,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
         case 'name':
         case 'relevance':
           return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
-        case 'rating':
-          return b.overallRating - a.overallRating;
-        case 'reviews':
-          return (b.reviewCount ?? 0) - (a.reviewCount ?? 0);
         case 'price-low':
           return a.avgPricePerMove - b.avgPricePerMove;
         case 'price-high':
@@ -147,7 +123,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
     const params = new URLSearchParams();
     if (filters.search) params.set('search', filters.search);
     if (filters.sort !== 'name' && filters.sort !== 'reputation') params.set('sort', filters.sort);
-    if (filters.minRating) params.set('minRating', String(filters.minRating));
     if (filters.maxPrice < 3000) params.set('maxPrice', String(filters.maxPrice));
     if (filters.coverage !== 'Any') params.set('coverage', filters.coverage);
     if (filters.onlyVerified) params.set('verified', 'true');
@@ -160,7 +135,7 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
   };
 
   const clearAllFilters = () => {
-    setFilters({ sort: 'name', minRating: 0, maxPrice: 3000, coverage: 'Any', onlyVerified: false, search: '' });
+    setFilters({ sort: 'name', maxPrice: 3000, coverage: 'Any', onlyVerified: false, search: '' });
   };
 
   const getComplaintRatio = (company: Company) => {
@@ -233,21 +208,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
             />
           </div>
 
-          {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
-          <div>
-            <div className="text-xs font-medium mb-1.5 text-muted-foreground">MIN RATING</div>
-            <Input
-              type="number"
-              min={0}
-              max={5}
-              step={0.1}
-              value={filters.minRating}
-              onChange={(e) => updateFilter('minRating', Number(e.target.value))}
-              className="w-full"
-            />
-          </div>
-          ) : null}
-
           <div>
             <div className="text-xs font-medium mb-1.5 text-muted-foreground">MAX PRICE (per vehicle cross-country)</div>
             <Input
@@ -305,24 +265,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                       <CompanyVerificationBadges company={company} size="compact" className="justify-start" />
                     </div>
                   </div>
-                  {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
-                  <div className="text-right">
-                    {company.ratingProvenance?.withheldReason ? (
-                      <span className="text-xs text-muted-foreground">
-                        {withheldRatingLabel(company.ratingProvenance)}
-                      </span>
-                    ) : displayedRatingValue(company) != null ? (
-                      <>
-                        <StarRating rating={displayedRatingValue(company)!} />
-                        <div className="text-xs text-muted-foreground mt-0.5">
-                          (<EditorialReviewVolume count={company.reviewCount} />)
-                        </div>
-                      </>
-                    ) : (
-                      <span className="text-xs text-muted-foreground">Rating not available yet</span>
-                    )}
-                  </div>
-                  ) : null}
                 </div>
 
                 <p className="text-sm text-muted-foreground mt-3 line-clamp-2">{company.shortDescription}</p>
@@ -393,8 +335,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
             <thead>
               <tr className="border-b bg-muted/30">
                 <th className="text-left p-3">Company</th>
-                {SHOW_STORED_GOOGLE_PLACES_CONTENT ? <th className="text-left p-3">Rating</th> : null}
-
                 <th className="text-left p-3">Avg Price</th>
                 <th className="text-left p-3">Complaints/1k</th>
                 <th className="text-left p-3">Years</th>
@@ -416,22 +356,6 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                       />
                     </div>
                   </td>
-                  {SHOW_STORED_GOOGLE_PLACES_CONTENT ? (
-                  <td className="p-3">
-                    {c.ratingProvenance?.withheldReason ? (
-                      <span className="text-xs text-muted-foreground">
-                        {withheldRatingLabel(c.ratingProvenance)}
-                      </span>
-                    ) : displayedRatingValue(c) != null ? (
-                      <>
-                        <StarRating rating={displayedRatingValue(c)!} size="sm" />{' '}
-                        <span className="text-xs">(<EditorialReviewVolume count={c.reviewCount} />)</span>
-                      </>
-                    ) : (
-                      <span className="text-muted-foreground">—</span>
-                    )}
-                  </td>
-                  ) : null}
                   <td className="p-3">${c.avgPricePerMove.toLocaleString()}</td>
                   <td className="p-3">{(c.fmcsaComplaints / Math.max(c.fmcsaShipments, 1) * 1000).toFixed(1)}</td>
                   <td className="p-3">

@@ -41,26 +41,18 @@ export function getVerifiedDirectoryCompanies() {
 export type DirectoryTrustStats = {
   verifiedMovers: number;
   attributableReviews: number;
-  averageRating: number;
   fmcsaLicensed: number;
 };
 
 function buildStatsFromCompanies(
-  companies: { overallRating: number; isVerified?: boolean }[],
+  companies: readonly unknown[],
   attributableReviews: number
 ): DirectoryTrustStats {
   const verifiedMovers = companies.length;
-  const averageRating =
-    verifiedMovers > 0
-      ? Math.round(
-          (companies.reduce((sum, c) => sum + (c.overallRating || 0), 0) / verifiedMovers) * 10
-        ) / 10
-      : 0;
 
   return {
     verifiedMovers,
     attributableReviews,
-    averageRating,
     fmcsaLicensed: verifiedMovers,
   };
 }
@@ -104,9 +96,4 @@ export function formatAttributedReviewsLabel(count?: number): string {
   if (n === 0) return 'Attributed Google reviews on-site';
   if (n === 1) return '1 attributed Google review we published';
   return `${n.toLocaleString()} attributed Google reviews we published`;
-}
-
-export function formatDirectoryAvgRating(rating?: number): string {
-  const n = rating ?? getDirectoryTrustStats().averageRating;
-  return `${n}★ Directory Avg`;
 }
