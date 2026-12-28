@@ -4,8 +4,8 @@
  * Reliability tiers (highest → lowest):
  * 1. FMCSA / DOT — official federal licensing (already implemented)
  * 2. Google Places API — licensed Google business data
- * 3. BBB API — official BBB partner API when BBB_API_KEY is set
- * 4. Public scrape — HTML parsing of public pages; always labeled low-confidence
+ * 3. BBB API — disabled; historical stored observations remain
+ * 4. Public scrape — Trustpilot/Yelp HTML parsing; always labeled low-confidence
  */
 
 export type SourceFetchStatus = 'ok' | 'not_found' | 'error' | 'skipped';

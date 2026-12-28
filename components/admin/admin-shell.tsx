@@ -8,7 +8,6 @@ import {
   LayoutDashboard,
   MessageSquare,
   RefreshCw,
-  Shield,
   Users,
   BadgeCheck,
   AlertTriangle,
@@ -24,7 +23,6 @@ const NAV = [
   { href: '/admin/quotes', label: 'Quotes', icon: FileText },
   { href: '/admin/my-move-users', label: 'My Move Users', icon: Users },
   { href: '/admin/fmcsa', label: 'FMCSA Batch', icon: RefreshCw },
-  { href: '/admin/bbb', label: 'BBB Batch', icon: Shield },
 ] as const;
 
 function navActive(pathname: string, href: string, exact?: boolean) {

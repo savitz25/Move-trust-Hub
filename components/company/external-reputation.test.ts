@@ -6,8 +6,8 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { GoogleReviewsSection } from '../verification/google-reviews-section';
 import { AttributedReviewsPanel } from '../reviews/attributed-reviews-panel';
-import { BbbPublicDetail } from '../verification/bbb-public-detail';
 import { ExternalReputationHeader } from './external-reputation-header';
+import { SHOW_SCRAPED_BBB_CONTENT } from '@/lib/verification/third-party-content';
 import { hasGoogleReputationSnapshot } from '@/lib/verification/google-reputation-snapshot';
 import { buildCompanyDirectorySchemaGraph } from '@/lib/seo/build-company-directory-schema';
 import { seedCompanies } from '@/data/seed-companies';
@@ -157,11 +157,9 @@ const bbb: PublicScrapeData = {
   trustpilot_rating: null, trustpilot_review_count: null, yelp_rating: null, yelp_review_count: null,
 };
 test('scraped BBB figures stay hidden while the display switch is off', () => {
-  const html = renderToStaticMarkup(React.createElement(BbbPublicDetail, { data: bbb }));
-  assert.equal(html, '');
-  assert.doesNotMatch(html, /B-/);
-  assert.doesNotMatch(html, /application\/ld\+json/);
-  assert.equal(google(null), '');
+  assert.equal(SHOW_SCRAPED_BBB_CONTENT, false);
+  assert.doesNotMatch(google(null), /B-/);
+  assert.doesNotMatch(google(null), /application\/ld\+json/);
 });
 
 test('external evidence never becomes directory AggregateRating or Review schema', () => {

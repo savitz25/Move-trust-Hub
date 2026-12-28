@@ -11,6 +11,11 @@ export type RecommendationEligibility = {
   reasons: string[];
 };
 
+/** Stored BBB grades do not exclude a mover from recommendations. */
+export function isSevereBbbGrade(_bbbRating?: string | null): boolean {
+  return false;
+}
+
 export function isOutOfServiceMover(mover: LocalMover): boolean {
   if (mover.outOfService === true) return true;
   const status = (mover.usdotStatus ?? '').toUpperCase();

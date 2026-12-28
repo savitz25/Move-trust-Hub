@@ -52,7 +52,7 @@ import {
   isUsableGoogleSnapshot,
   mergeGoogleSnapshots,
 } from '../lib/verification/google-places';
-import { fetchPublicScrapeData } from '../lib/verification/public-scrape';
+
 import { loadEnvLocal } from '../lib/verification/load-env-local';
 import { guardedCompanyFmcsaUpdate } from '../lib/fmcsa/fmcsa-raw-write.mjs';
 
@@ -433,56 +433,7 @@ async function main() {
         }
       }
 
-      // ── 3. BBB / public scrape ──
-      sources.push('bbb');
-      await sleep(callGapMs);
-      try {
-        const scrape = await fetchPublicScrapeData({
-          legalName: row.name,
-          headquarters: row.headquarters || fmcsaContact.physicalAddress,
-          phone: row.phone || fmcsaContact.phone || googleExisting?.phone,
-        });
-        const bbbOk =
-          scrape.sources.bbb?.status === 'ok' && Boolean(scrape.bbb_rating || scrape.bbb_profile_url);
-        if (bbbOk) {
-          progress.totals.bbbOk++;
-          console.log(
-            `  bbb: ok grade=${scrape.bbb_rating ?? '—'} accredited=${scrape.bbb_accredited ?? '—'} reviews=${scrape.bbb_review_count ?? '—'}`
-          );
-        } else {
-          console.log(
-            `  bbb: ${scrape.sources.bbb?.status ?? 'empty'}${
-              scrape.sources.bbb?.error ? ` (${scrape.sources.bbb.error.slice(0, 60)})` : ''
-            }`
-          );
-        }
-
-        // Only apply if we got real BBB data or no existing scrape
-        const shouldApplyScrape =
-          bbbOk ||
-          (!publicScrapeExisting?.bbb_rating && scrape.sources.bbb?.status === 'not_found');
-
-        if (shouldApplyScrape && (bbbOk || !publicScrapeExisting)) {
-          const nextSources: VerificationSources = {
-            ...(patch.verification_sources as VerificationSources | undefined) ??
-              sourcesNow,
-            google: googleExisting ?? undefined,
-            public_scrape: bbbOk ? scrape : publicScrapeExisting ?? scrape,
-          };
-          if (bbbOk) {
-            nextSources.public_scrape = scrape;
-            patch.public_scrape_data = scrape;
-            // Soft BBB columns when better grade present
-            if (scrape.bbb_rating) patch.bbb_rating = scrape.bbb_rating;
-            if (scrape.bbb_accredited != null) patch.bbb_accredited = scrape.bbb_accredited;
-            fieldsUpdated.push('bbb');
-          }
-          patch.verification_sources = nextSources;
-          publicScrapeExisting = nextSources.public_scrape as typeof publicScrapeExisting;
-        }
-      } catch (err) {
-        console.log(`  bbb: error ${err instanceof Error ? err.message : String(err)}`);
-      }
+      console.log('  bbb: skipped (ingestion disabled; historical records unchanged)');
 
       // ── 4. Contact cascade + website scrape ──
       sources.push('contact');

@@ -6,6 +6,7 @@ import { classifyMoverLocality, LOCAL_HQ_MAX_MILES } from '../lib/local-movers/l
 import {
   isOutOfServiceMover,
   isRecommendationEligible,
+  isSevereBbbGrade,
   selectRecommendedMovers,
 } from '../lib/local-movers/recommendation-safety';
 import { isLocalOrInStateMover } from '../lib/local-movers/segment-county-movers';
@@ -72,6 +73,18 @@ const oosCarrier: LocalMover = {
   outOfService: true,
 };
 
+const bbbF: LocalMover = {
+  id: 'test-f',
+  name: 'F Grade Co',
+  city: 'Los Angeles',
+  headquartersState: 'CA',
+  rating: 4.8,
+  reviewCount: 80,
+  shortDescription: 'Local',
+  services: ['Local'],
+  bbbRating: 'F',
+};
+
 // Distant same-state must NOT be Local on Humboldt (Eureka)
 assert(
   classifyMoverLocality(distantSameState, eurekaCounty).class !== 'local',
@@ -88,22 +101,24 @@ assert(
   'LA city HQ is local in Los Angeles County'
 );
 
-// OOS never recommended
+// OOS never recommended. Stored BBB grades are not an exclusion.
 assert(isOutOfServiceMover(oosCarrier), 'OOS detected');
+assert(!isSevereBbbGrade('F'), 'stored BBB grades do not gate recommendations');
 assert(!isRecommendationEligible(oosCarrier), 'OOS not recommendation-eligible');
+assert(isRecommendationEligible(bbbF), 'BBB F remains eligible when FMCSA and review basis pass');
 
 const recs = selectRecommendedMovers(
-  [oosCarrier, trueLocal, distantSameState],
+  [oosCarrier, bbbF, trueLocal, distantSameState],
   laCounty,
   { limit: 5, requireLocal: true }
 );
 assert(
-  recs.every((m) => m.id === 'test-la-local'),
-  'recommendations only true-local safe movers'
+  recs.every((m) => m.id === 'test-la-local' || m.id === 'test-f'),
+  'recommendations only true-local movers with a review basis'
 );
 assert(
   !recs.some((m) => m.outOfService),
-  'no OOS mover in recommendation set'
+  'no OOS in recommendation set'
 );
 
 assert(LOCAL_HQ_MAX_MILES === 50, 'published 50-mile threshold');

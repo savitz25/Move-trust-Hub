@@ -70,8 +70,8 @@ Other writers still in the repo (not gated here; listed so they can be turned of
 
 BBB:
 
-- `lib/bbb/refresh/runner.ts` — official `https://api.bbb.org/api/orgs` with Bearer `BBB_API_KEY`. Not a bbb.org scrape. Cron lines in `vercel.json` stay.
-- `lib/verification/bbb-public-scrape.ts` / `lib/verification/public-scrape.ts` — historical public scrape path that filled `verification_sources.public_scrape`.
+- Official `https://api.bbb.org/api/orgs` ingestion is disabled. `/api/refresh/bbb` returns 410. Vercel crons and `.github/workflows/bbb-refresh.yml` are removed. Stored `companies.bbb_*` columns and `verification_sources.public_scrape` BBB fields stay.
+- `lib/verification/public-scrape.ts` still scrapes Trustpilot/Yelp and preserves stored BBB fields on write.
 
 ## Draft SQL (not applied)
 

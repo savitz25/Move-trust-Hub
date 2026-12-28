@@ -3,6 +3,7 @@ import type {
   GooglePlacesData,
   PublicScrapeData,
 } from '@/lib/verification/types';
+import { preserveStoredBbbInScrape } from '@/lib/verification/bbb-ingestion';
 import { isUsableGoogleSnapshot } from '@/lib/verification/google-places';
 import {
   decidePlaceAttachment,
@@ -191,7 +192,11 @@ export function buildVerificationBackfillUpdate(
   }
 
   if (refreshScrape && enrichment.publicScrape) {
-    nextSources.public_scrape = enrichment.publicScrape;
+    const existingScrape = publicScrapeFromVerificationSources(row.verification_sources);
+    nextSources.public_scrape = preserveStoredBbbInScrape(
+      existingScrape,
+      enrichment.publicScrape
+    );
     changed = true;
   }
 

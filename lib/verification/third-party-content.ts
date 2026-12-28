@@ -10,11 +10,12 @@ import type { Company } from '@/types';
  * Public pages hide them while this switch is false. The place ID may still be
  * stored and used to build an outbound Maps link.
  *
- * Scraped BBB figures are hidden the same way. Official BBB API refresh is
- * unchanged.
+ * Stored BBB grades are not shown. Profiles keep one outbound BBB name-search
+ * link. Official BBB API refresh is disabled (MOVE-REMOVE-BBB-API-001).
  */
 export const SHOW_STORED_GOOGLE_PLACES_CONTENT = false;
 
+/** Kept so #307 / #300 compare-client still compiles. Public display stays off. */
 export const SHOW_SCRAPED_BBB_CONTENT = false;
 
 /** Code switch. An environment variable cannot turn Places fetches or writes back on. */
