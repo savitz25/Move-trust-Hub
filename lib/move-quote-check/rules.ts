@@ -17,6 +17,7 @@ import {
   type InventoryConfirmation,
   type UserInventoryTotals,
 } from '@/lib/move-quote-check/inventory-compare';
+import type { AnswersWithClauses } from '@/lib/move-quote-check/paste-parse';
 import { formatUsd } from '@/lib/move-quote-check/format-money';
 import type { QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
 import { LBS_PER_CU_FT } from '@/lib/moving-calculator/estimates';
@@ -71,7 +72,7 @@ export type QuoteCheckDirectoryRecord = {
  * Evaluate questionnaire answers → structured findings + educational math.
  */
 export function evaluateQuoteCheck(
-  answers: QuoteCheckAnswers,
+  answers: AnswersWithClauses,
   options?: EvaluateQuoteCheckOptions
 ): QuoteCheckReport {
   const findings: QuoteCheckFinding[] = [];
@@ -295,6 +296,23 @@ export function evaluateQuoteCheck(
     })
   );
 
+  if (answers.shuttleExcluded === 'yes') {
+    findings.push(
+      finding({
+        id: 'scope-shuttle-extra',
+        family: 'estimate_type',
+        severity: 'review',
+        status: 'needs_review',
+        title: 'Shuttle service can be billed as an extra',
+        explanation:
+          'A shuttle is a smaller truck used when the moving truck cannot reach your home. The estimate leaves it out of the total or bills it separately, so the charge can show up at delivery.',
+        action:
+          'Ask: "Can your truck reach both homes, and what will a shuttle cost if it cannot?" Get the shuttle price in writing.',
+        citation: 'Services named on the written estimate — educational only.',
+      })
+    );
+  }
+
   // —— B. Company identity ——
   if (!usdot || usdot.length < 5) {
     findings.push(
@@ -458,9 +476,10 @@ export function evaluateQuoteCheck(
         status: 'needs_review',
         title: 'Physical in-home survey was waived',
         explanation:
-          'The estimate says the shipper waives the physical in-home survey. The price is based on a description instead of a walkthrough, so the total can change when the crew sees the goods.',
-        action: 'Ask for a survey before you pay, or for a written item list the price is locked to.',
-        citation: 'Estimate survey practices — educational only.',
+          'The estimate says the physical survey is waived, so nobody from the mover checks your goods before pricing them. The price then rests on your own inventory, and items left off that list can be billed later. On interstate moves you may choose to waive the survey, but the waiver must be in writing and signed by you before loading.',
+        action:
+          'Ask: "What happens to the price if my inventory turns out to be incomplete?" Get the answer in writing, or ask for a survey before you pay.',
+        citation: '49 CFR 375.401(a) (physical survey and written waiver, interstate moves) — educational summary, not legal advice.',
       })
     );
   } else if (answers.surveyBasis === 'phone_only') {
@@ -521,6 +540,21 @@ export function evaluateQuoteCheck(
         explanation:
           'The estimate says an itemized inventory is not attached. Without that list, added items or a different volume on load day can raise the price.',
         action: 'Ask for the itemized inventory before you book, and keep a copy of your own list.',
+        citation: 'Household goods inventory practices — educational only.',
+      })
+    );
+  } else if (answers.partialInventory === 'yes') {
+    findings.push(
+      finding({
+        id: 'inv-partial',
+        family: 'inventory',
+        severity: 'review',
+        status: 'needs_review',
+        title: 'The inventory covers only some rooms',
+        explanation:
+          'The estimate has an inventory, but it lists only part of your home. Items in the rooms left out are not in the price basis, so they can be added and billed on load day.',
+        action:
+          'Ask: "Will you add the remaining rooms to the inventory and update the estimate before I sign?"',
         citation: 'Household goods inventory practices — educational only.',
       })
     );
@@ -678,8 +712,9 @@ export function evaluateQuoteCheck(
         status: 'needs_review',
         title: 'Deposit is non-refundable',
         explanation:
-          'The estimate says the deposit is non-refundable. It does not state how many days before the move that starts.',
-        action: 'Get the refund and cancellation window in the agreement before you pay.',
+          'The estimate says the deposit is non-refundable, so you may lose it if you cancel or change movers. It does not state how many days before the move that starts.',
+        action:
+          'Ask: "What are your refund and cancellation terms for the deposit?" Get them in writing before you pay.',
         citation: 'Written deposit terms on the estimate — educational only.',
       })
     );
@@ -963,8 +998,17 @@ function buildQuestions(
     qs.push(
       'No itemized inventory is attached. Please send that list before I book, and tell me how the price changes if items are added on load day.'
     );
+  } else if (ids.has('inv-partial')) {
+    qs.push(
+      'The inventory covers only some rooms. Will you add the remaining rooms and update the estimate before I sign?'
+    );
   } else if (ids.has('inv-thin') || ids.has('inv-volume') || ids.has('inv-unsure')) {
     qs.push('Please provide an itemized inventory attachment that supports this estimate total.');
+  }
+  if (ids.has('scope-shuttle-extra')) {
+    qs.push(
+      'Can your truck reach both homes? If not, what will a shuttle cost, in writing?'
+    );
   }
   if (ids.has('dep-nonrefundable-window')) {
     qs.push(
@@ -1000,7 +1044,7 @@ function buildQuestions(
   return qs.slice(0, 10);
 }
 
-function scopeExplanation(answers: QuoteCheckAnswers): string {
+function scopeExplanation(answers: AnswersWithClauses): string {
   const packing =
     answers.packingIncluded === 'yes'
       ? 'Packing is included.'
@@ -1008,7 +1052,9 @@ function scopeExplanation(answers: QuoteCheckAnswers): string {
         ? 'Packing is not included.'
         : 'Packing is not stated as included or excluded.';
   const shuttle =
-    answers.shuttleMentioned === 'yes'
+    answers.shuttleExcluded === 'yes'
+      ? 'Shuttle can be billed as an extra.'
+      : answers.shuttleMentioned === 'yes'
       ? 'Shuttle is mentioned.'
       : 'Shuttle is not mentioned.';
   const storage =
@@ -1056,7 +1102,7 @@ function legitimateLead(
 }
 
 function buildSections(
-  answers: QuoteCheckAnswers,
+  answers: AnswersWithClauses,
   findings: QuoteCheckFinding[],
   questions: string[],
   exposureNote: QuoteCheckReport['exposureNote'],
@@ -1141,6 +1187,8 @@ function buildSections(
   }
   if (answers.itemizedInventoryMissing === 'yes' || answers.inventoryDetail === 'little_or_none') {
     increaseBits.push('An itemized inventory is missing, so weight or volume can change on load day.');
+  } else if (answers.partialInventory === 'yes') {
+    increaseBits.push('The inventory covers only some rooms, so items from the others can be added on load day.');
   }
   if (answers.extraFeesNoted === 'yes' || answers.shuttleMentioned === 'yes' || answers.packingIncluded === 'no') {
     increaseBits.push('Excluded services can be billed in addition to the total.');

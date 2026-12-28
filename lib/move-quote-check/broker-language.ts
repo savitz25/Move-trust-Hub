@@ -49,7 +49,10 @@ function pickupWindowPhrase(text: string): string | null {
 
 const WORDING_PATTERNS: RegExp[] = [
   // Adjectives may sit before "network" and between "network of" and the noun.
-  /\b(?:[a-z]+\s+){0,3}network of (?:[a-z]+\s+){0,4}(?:carriers|movers|partners|moving partners)\b/i,
+  /\b(?:[a-z]+\s+){0,3}network of (?:[a-z0-9,+&'’-]+\s+){0,6}(?:carriers|movers|partners|haulers|moving companies)\b/i,
+  /\b(?:our|a|the) (?:[a-z]+\s+){0,3}(?:carrier|mover|partner) network\b/i,
+  // Plural only. "Your trusted moving partner" is marketing about the company itself.
+  /\b(?:our|with|through|by|to|of) (?:(?!your\b)[a-z]+[\s,]+){0,3}(?:moving|carrier|hauling|transportation) partners\b/i,
   /\b(?:partner|affiliated|third-party|third party|contracted) (?:carrier|carriers|mover|movers)\b/i,
   /\bcarrier (?:will be|to be|is to be) (?:assigned|confirmed|determined|selected|dispatched)\b/i,
   /\b(?:booking agent|relocation consultant|move coordinator|moving coordinator)\b/i,

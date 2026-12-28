@@ -14,9 +14,19 @@ import type {
 } from '@/lib/move-quote-check/types';
 import { detectBrokerLanguage } from '@/lib/move-quote-check/broker-language';
 
+/** Clauses read from pasted or uploaded text only. The form has no question for them. */
+export type PastedClauses = {
+  /** Shuttle service is excluded from the total or billed on its own. */
+  shuttleExcluded?: YesNoUnsure;
+  /** The inventory covers only some rooms. */
+  partialInventory?: YesNoUnsure;
+};
+
+export type AnswersWithClauses = QuoteCheckAnswers & PastedClauses;
+
 export type PasteSuggestion = {
-  field: keyof QuoteCheckAnswers;
-  value: QuoteCheckAnswers[keyof QuoteCheckAnswers];
+  field: keyof AnswersWithClauses;
+  value: AnswersWithClauses[keyof AnswersWithClauses];
   note: string;
   confidence: 'high' | 'medium';
 };
@@ -405,6 +415,131 @@ function depositMarkedNonRefundable(text: string): boolean {
   return depositClauses(text).some(clauseSaysDepositNonRefundable);
 }
 
+/** Spells every "not refundable" variant the way the deposit rules read it. */
+function normalizeRefundWording(text: string): string {
+  return text
+    .replace(/\b(?:non[\s\-‐‑–]*|not\s+|isn['’]t\s+|aren['’]t\s+)refundable\b/gi, 'non-refundable')
+    .replace(
+      /\b(?:(?:will|can|shall)\s+not|cannot|can['’]t|won['’]t)\s+be\s+refunded\b/gi,
+      'is non-refundable'
+    )
+    .replace(
+      /\b(?:no\s+refunds?\s+(?:of|on|for)|(?:do|does|will)\s+not\s+refund)\s+(?:(?:the|any|your|booking)\s+)*deposits?\b/gi,
+      'non-refundable deposit'
+    )
+    .replace(/\bdeposits\b/gi, 'deposit');
+}
+
+/** Sentences, with wrapped lines joined. A new line that starts lowercase is a wrap. */
+function sentences(text: string): string[] {
+  return text
+    .replace(/[ \t]*\n[ \t]*(?=[a-z(])/g, ' ')
+    .split(/\n+|[.;!?](?=\s|$)/)
+    .map((part) => part.replace(/\s+/g, ' ').trim())
+    .filter(Boolean);
+}
+
+const SURVEY = String.raw`(?:survey|walk-?\s?through)`;
+const WAIVER_GAP = String.raw`(?:(?:the|a|an|any|all|my|our|your|their|his|her|its|this|right|rights|option|requirement|to|of|for|in|writing|hereby|on|and|or|physical|in-home|in|home|on-site|onsite|site|pre-move|visual|virtual|video|written|free|household|goods|shipment)[\s,/]+){0,14}`;
+const WAIVE_THEN_SURVEY = new RegExp(
+  String.raw`\b(?:waiv(?:e|es|ed|ing|er)|declin(?:e|es|ed)|opt(?:s|ed)?\s+out\s+of)[\s,]+${WAIVER_GAP}${SURVEY}\b(?!\s+(?:fees?|charges?|costs?)\b)`,
+  'i'
+);
+const SURVEY_THEN_WAIVED = new RegExp(
+  String.raw`\b${SURVEY}\b[\s:()\-–—]*(?:(?:of|the|household|goods|requirement|has|have|been|was|were|is|are|hereby|status)[\s:]+){0,8}waive(?:d|r)\b(?!\s*(?:form\s+)?[:\-–]?\s*(?:no|none|n\/a|not|declined|is|are|may|must|can|available|optional)\b)`,
+  'i'
+);
+/** "Not waived", or a sentence that only describes the option to waive. */
+const NOT_A_WAIVER =
+  /(?:\b(?:not|never|cannot|if|unless|until|may|can|could|might|elect|option|wish(?:es)?|want(?:s)?|able|allowed|choose)\b|n['’]t\b)[^,]{0,40}$/i;
+
+function surveyIsWaived(text: string): boolean {
+  return sentences(text).some((sentence) => {
+    const match = sentence.match(WAIVE_THEN_SURVEY) ?? sentence.match(SURVEY_THEN_WAIVED);
+    return match != null && !NOT_A_WAIVER.test(sentence.slice(0, match.index));
+  });
+}
+
+const ROOM = String.raw`(?:kitchen|(?:bed|bath|living|dining|family|laundry)\s?rooms?|garage|basement|attic|den|patio|shed|closets?|nursery|(?:first|second|main|upper|lower)\s+floor)s?`;
+const ATTACHED = String.raw`(?:attached|included|provided|enclosed|supplied|prepared|completed|available|on\s+file)`;
+const INVENTORY = String.raw`inventory(?:\s+(?:list|sheet|form|schedule))?`;
+
+const PARTIAL_INVENTORY: RegExp[] = [
+  // "Inventory attached for kitchen and bedrooms only", "Inventory covers only the garage"
+  new RegExp(String.raw`\b${INVENTORY}\b[^:]{0,60}?:?[^:]{0,40}\b${ROOM}\b[^:]{0,40}\bonly\b`, 'i'),
+  new RegExp(String.raw`\b${INVENTORY}\b[^:]{0,50}\b(?:only|limited\s+to)\b[^:]{0,40}\b${ROOM}\b`, 'i'),
+  new RegExp(String.raw`\bonly\b[^:]{0,60}\b${ROOM}\b[^:]{0,40}\b(?:inventoried|(?:on|in)\s+the\s+(?:itemized\s+)?inventory)\b`, 'i'),
+  // "Inventory does not include the garage", "Garage not inventoried"
+  new RegExp(String.raw`\b${INVENTORY}\b\s+(?:(?:does|do|did)\s+not\s+(?:include|cover|list)|excludes|omits)\b[^:]{0,40}\b${ROOM}\b`, 'i'),
+  new RegExp(String.raw`\b${ROOM}\b[^:,]{0,30}\bnot\s+(?:yet\s+)?(?:been\s+)?(?:inventoried|(?:on|in)\s+the\s+(?:itemized\s+)?inventory)\b`, 'i'),
+  new RegExp(String.raw`\bno\s+(?:itemized\s+)?${INVENTORY}\b[^:]{0,30}\bfor\b[^:]{0,30}\b${ROOM}\b`, 'i'),
+  // "Partial inventory attached", "Inventory is incomplete"
+  new RegExp(String.raw`\b(?:partial|incomplete)\s+(?:itemized\s+)?${INVENTORY}\s+(?:is\s+|was\s+)?${ATTACHED}\b`, 'i'),
+  new RegExp(String.raw`\b${INVENTORY}\s*(?::|is|was)\s*(?:only\s+)?(?:partial|incomplete|not\s+complete)\b`, 'i'),
+];
+
+function inventoryIsPartial(text: string): boolean {
+  return sentences(text).some((sentence) =>
+    PARTIAL_INVENTORY.some((pattern) => {
+      const match = sentence.match(pattern);
+      return match != null && !/\b(?:if|unless)\b[^,]*$/i.test(sentence.slice(0, match.index));
+    })
+  );
+}
+
+const MISSING_INVENTORY: RegExp[] = [
+  /\bno itemized inventory\b/i,
+  /\bwithout an? itemized inventory\b/i,
+  new RegExp(String.raw`\bno\s+(?:(?:written|detailed|complete)\s+)?${INVENTORY}\s+(?:(?:is|was|has\s+been)\s+)?${ATTACHED}\b`, 'i'),
+  new RegExp(String.raw`\b${INVENTORY}\s*(?::|is|was|has|isn['’]t|wasn['’]t)?\s*(?:not\s+)?(?:yet\s+)?(?:been\s+)?(?:yet\s+)?${ATTACHED}\b`, 'i'),
+  /\bitemized inventory(?:\s+(?:list|sheet))?\s*:\s*(?:none|no|n\/a|missing)\b/i,
+  /\b(?:does|do)\s+not\s+(?:include|have|contain)\s+an?\s+(?:itemized\s+)?inventory\b/i,
+];
+
+function inventoryIsMissing(text: string): boolean {
+  return sentences(text).some((sentence) =>
+    MISSING_INVENTORY.some((pattern) => {
+      const match = sentence.match(pattern);
+      if (!match) return false;
+      // The fourth pattern also matches "inventory attached". It needs its own "not".
+      if (/^inventory/i.test(match[0]) && !/\bnot\b|n['’]t\b/i.test(match[0])) return false;
+      // "Items missing from the inventory is not included" is about the items.
+      return !/\b(?:from|on|in|outside)\s+(?:the|your|this|our)\s+(?:itemized\s+)?$/i.test(
+        sentence.slice(0, match.index)
+      );
+    })
+  );
+}
+
+const SHUTTLE_EXTRA = String.raw`(?:not\s+(?:included|covered|part\s+of)|excluded|extra|additional|separate(?:ly)?|billed|charged|may\s+apply)`;
+const SHUTTLE_THEN_EXTRA = new RegExp(String.raw`\bshuttle\b([^:]{0,70}?:?[^:]{0,20}?)\b${SHUTTLE_EXTRA}\b`, 'i');
+const EXTRA_THEN_SHUTTLE =
+  /\b(?:(?:does|do)\s+not\s+(?:include|cover)|not\s+includ(?:ed|ing)|exclud(?:es|ed|ing)|exclusions?|exclusive\s+of|(?:additional|extra|separate)\s+(?:charges?|fees?|costs?)(?:\s+(?:may\s+)?(?:apply|for))*)\b([^.;]{0,80}?)\bshuttle\b/i;
+/** Wording that settles the shuttle before the extra charge is named. */
+const SHUTTLE_SETTLED = /\b(?:no|not|never|without|free|includ(?:e|es|ed|ing)|waived)\b/i;
+
+function shuttleIsExtra(text: string): boolean {
+  return sentences(text).some((sentence) => {
+    const after = sentence.match(SHUTTLE_THEN_EXTRA);
+    if (
+      after &&
+      !SHUTTLE_SETTLED.test(after[1]) &&
+      !/\b(?:no|free|includ(?:es|ed|ing))\s+(?:a\s+)?$/i.test(sentence.slice(0, after.index))
+    ) {
+      return true;
+    }
+    const before = sentence.match(EXTRA_THEN_SHUTTLE);
+    return (
+      before != null &&
+      !SHUTTLE_SETTLED.test(before[1]) &&
+      !/\b(?:no|without|not)\s+(?:any\s+)?$/i.test(sentence.slice(0, before.index)) &&
+      !/^\s*(?:service\s+)?(?:is\s+)?included\b/i.test(
+        sentence.slice((before.index ?? 0) + before[0].length)
+      )
+    );
+  });
+}
+
 /** Interstate when labeled origin and destination states differ. */
 export function parseMoveScope(raw: string): MoveScope {
   const text = raw.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
@@ -632,6 +767,15 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
       note: 'Shuttle wording found',
       confidence: 'medium',
     });
+    if (shuttleIsExtra(text)) {
+      suggestions.push({
+        field: 'shuttleExcluded',
+        value: 'yes' satisfies YesNoUnsure,
+        note: 'Shuttle service is not in the total',
+        confidence: 'high',
+      });
+      notices.push('Shuttle service is not in the total');
+    }
   }
   if (/\bstorage\b|\bSIT\b|\bstorage[-\s]?in[-\s]?transit\b/i.test(text)) {
     suggestions.push({
@@ -768,7 +912,7 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     });
   }
 
-  if (/\bwaiv(?:e|es|ed|ing)\b[^.]{0,80}\bsurvey\b/i.test(text)) {
+  if (surveyIsWaived(text)) {
     suggestions.push({
       field: 'surveyWaived',
       value: 'yes' satisfies YesNoUnsure,
@@ -778,11 +922,16 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     notices.push('Physical survey waiver');
   }
 
-  if (
-    /\bno itemized inventory\b/i.test(text) ||
-    /\bitemized inventory is not attached\b/i.test(text) ||
-    /\bwithout an itemized inventory\b/i.test(text)
-  ) {
+  const partialInventory = inventoryIsPartial(text);
+  if (partialInventory) {
+    suggestions.push({
+      field: 'partialInventory',
+      value: 'yes' satisfies YesNoUnsure,
+      note: 'The inventory covers only some rooms',
+      confidence: 'high',
+    });
+    notices.push('Inventory covers only some rooms');
+  } else if (inventoryIsMissing(text)) {
     suggestions.push({
       field: 'itemizedInventoryMissing',
       value: 'yes' satisfies YesNoUnsure,
@@ -798,7 +947,8 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     notices.push('Itemized inventory is not attached');
   }
 
-  const nonRefundableDays = nonRefundableWindowDays(text);
+  const depositText = normalizeRefundWording(text);
+  const nonRefundableDays = nonRefundableWindowDays(depositText);
   if (nonRefundableDays) {
     suggestions.push({
       field: 'depositNonRefundableWithinDays',
@@ -813,7 +963,7 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
       confidence: 'high',
     });
     notices.push(`Non-refundable within ${nonRefundableDays} days`);
-  } else if (depositMarkedNonRefundable(text)) {
+  } else if (depositMarkedNonRefundable(depositText)) {
     suggestions.push({
       field: 'depositNonRefundable',
       value: 'yes' satisfies YesNoUnsure,
@@ -896,13 +1046,13 @@ export function applyPasteSuggestions(
   suggestions: PasteSuggestion[],
   opts?: { force?: boolean }
 ): {
-  next: QuoteCheckAnswers;
+  next: AnswersWithClauses;
   applied: PasteSuggestion[];
-  sources: Partial<Record<keyof QuoteCheckAnswers, string>>;
+  sources: Partial<Record<keyof AnswersWithClauses, string>>;
 } {
-  const next = { ...answers };
+  const next: AnswersWithClauses = { ...answers };
   const applied: PasteSuggestion[] = [];
-  const sources: Partial<Record<keyof QuoteCheckAnswers, string>> = {};
+  const sources: Partial<Record<keyof AnswersWithClauses, string>> = {};
   const force = opts?.force === true;
 
   for (const s of suggestions) {
@@ -912,6 +1062,7 @@ export function applyPasteSuggestions(
     const current = next[s.field];
     const isEmptyString = typeof current === 'string' && current.trim() === '';
     const isDefaultEnum =
+      current === undefined ||
       current === 'not_sure' ||
       current === 'unclear' ||
       current === 'none' ||
@@ -934,9 +1085,9 @@ export function resolveAnswersForAnalysis(
   answers: QuoteCheckAnswers,
   pasteText: string
 ): {
-  answers: QuoteCheckAnswers;
+  answers: AnswersWithClauses;
   notices: string[];
-  sources: Partial<Record<keyof QuoteCheckAnswers, string>>;
+  sources: Partial<Record<keyof AnswersWithClauses, string>>;
   consumedPaste: boolean;
 } {
   const trimmed = pasteText.trim();
