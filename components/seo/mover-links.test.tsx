@@ -26,7 +26,14 @@ import { MOVER_LINK_COLUMNS, MOVER_LINK_RAW_PATHS, moverLinkRow } from '@/compon
 import { directoryFiltersFromSearchParams } from '@/lib/directory/build-directory-api-query';
 import { buildCountyFaqItems } from '@/lib/local-movers/county-seo';
 import { buildCountyHeroIntro } from '@/lib/local-movers/county-display-copy';
-import { applyBasedMovers, type CountyIndexDecision } from '@/lib/local-movers/county-indexability';
+import {
+  evaluateCountyIndexabilityFromResult,
+  evaluateWithBasedMovers,
+  hasNoMoverCards,
+  type CountyIndexDecision,
+} from '@/lib/local-movers/county-indexability';
+import { isBatchTemplateCountyResearch } from '@/lib/local-movers/county-content-quality';
+import { getAllCountyParams } from '@/lib/local-movers/geography/index';
 import { getCounty } from '@/lib/local-movers/geography';
 import { buildCountyPageMetadata } from '@/lib/local-movers/seo-metadata';
 import { mapCompanyRow } from '@/lib/supabase/queries/companies';
@@ -357,18 +364,23 @@ test('the narrow read lists the same movers as the full rows', () => {
   assert.doesNotMatch(MOVER_LINK_COLUMNS, /description|google|bbb|review|rating_|verification_sources/);
 });
 
-test('a county without cards is indexed when movers are based there, and noindex when none are', () => {
-  const noCards = (reason: string): CountyIndexDecision => ({ tier: 'noindex', reason, seoTier: 3, qualityScore: 20 });
-  for (const reason of ['no_qualifying_publishable_movers', 'no_listed_movers']) {
-    assert.equal(applyBasedMovers(noCards(reason), 3).tier, 'index');
-    assert.equal(applyBasedMovers(noCards(reason), 0).tier, 'noindex');
-    assert.equal(applyBasedMovers(noCards(reason), null).tier, 'index', 'a failed read is not an empty county');
-  }
-  for (const reason of ['county_load_failed', 'missing_county', 'uncited_research']) {
-    assert.equal(applyBasedMovers(noCards(reason), 3).tier, 'noindex', reason);
-  }
-  const indexed: CountyIndexDecision = { tier: 'index', reason: 'standard_quality_bar', seoTier: 2 };
-  assert.deepEqual(applyBasedMovers(indexed, 0), indexed);
+test('movers based in a county without cards count, and the page checks still apply', () => {
+  const based = (count: number, state: string, city: string) =>
+    Array.from({ length: count }, (_, index) => ({ slug: `m${index}`, name: `Mover ${index}`, city, state }));
+  const king = getCounty('washington', 'king')!;
+  const cardless = evaluateCountyIndexabilityFromResult('washington', 'king', {
+    county: king, movers: [], isRegionalFallback: false,
+  });
+  assert.equal(hasNoMoverCards(cardless), true);
+  assert.equal(evaluateWithBasedMovers('washington', 'king', king, based(1, 'WA', 'Seattle')).tier, 'index');
+  assert.equal(evaluateWithBasedMovers('washington', 'king', king, []).tier, 'noindex');
+  const template = getAllCountyParams().find(({ stateSlug, countySlug }) => isBatchTemplateCountyResearch(stateSlug, countySlug))!;
+  const county = getCounty(template.stateSlug, template.countySlug)!;
+  const decision = evaluateWithBasedMovers(
+    template.stateSlug, template.countySlug, county, based(12, county.stateCode, county.seat ?? county.name)
+  );
+  assert.equal(decision.tier, 'noindex');
+  assert.equal(decision.reason, 'batch_template_research');
 });
 
 test('a county listing only movers based there does not say it lists none', () => {
