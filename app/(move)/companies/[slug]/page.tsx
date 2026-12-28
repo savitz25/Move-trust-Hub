@@ -44,8 +44,15 @@ import { FmcsaDotCompliance } from '@/components/trust/fmcsa-dot-compliance';
 import { companyProfileReviewMeta } from '@/lib/trust/review-display-policy';
 
 import { BbbPublicDetail } from '@/components/verification/bbb-public-detail';
+import { BbbSearchLink } from '@/components/verification/outbound-review-links';
 import { GoogleReviewsSection } from '@/components/verification/google-reviews-section';
 import { PublicScrapeBadges } from '@/components/verification/public-scrape-badges';
+import {
+  CONTACT_SOURCE_NOTE,
+  SHOW_SCRAPED_BBB_CONTENT,
+  SHOW_STORED_GOOGLE_PLACES_CONTENT,
+  contactCompanyFromHeldRecords,
+} from '@/lib/verification/third-party-content';
 import { AdminRefreshVerificationShell } from '@/components/verification/admin-refresh-verification-shell';
 
 import { CompanyResearchHero } from '@/components/company/company-research-hero';
@@ -220,8 +227,11 @@ export default async function CompanyProfilePage({ params }: Props) {
   // Single source of truth: Places from googleData / verification_sources; BBB only when confirmed.
   const googlePlaces =
     resolveGooglePlacesForCompany(displayCompany) ?? displayCompany.googleData ?? null;
-  const scrapeBbb = resolveConfirmedPublicScrapeForCompany(displayCompany);
-  const showScrapeBbb = Boolean(scrapeBbb) && verification.bbb === 'verified';
+  const scrapeBbb = SHOW_SCRAPED_BBB_CONTENT
+    ? resolveConfirmedPublicScrapeForCompany(displayCompany)
+    : null;
+  const showScrapeBbb =
+    SHOW_SCRAPED_BBB_CONTENT && Boolean(scrapeBbb) && verification.bbb === 'verified';
   const bbbProfileUrl = scrapeBbb ? normalizeBbbPublicDisplay(scrapeBbb).profileUrl : null;
   const bbbSameEntity = bbbProfileUrl
     ? bbbProfileMatchesCompany(bbbProfileUrl, [
@@ -366,12 +376,16 @@ export default async function CompanyProfilePage({ params }: Props) {
       <div className="mb-8 grid gap-6 lg:grid-cols-3">
         <div className="lg:col-span-1">
           <CompanyContactCard
-            company={company}
+            company={
+              SHOW_STORED_GOOGLE_PLACES_CONTENT
+                ? company
+                : contactCompanyFromHeldRecords(company)
+            }
             className="scroll-mt-24"
             sourceNote={
               waveChrome
                 ? 'Contact details below are shown as reported in Florida FDACS registration and are not independently confirmed by the company on this page.'
-                : undefined
+                : CONTACT_SOURCE_NOTE
             }
             phoneSourceLabel={waveChrome ? FL_FDACS_PHONE_SOURCE_LABEL : undefined}
             emailSourceLabel={waveChrome ? FL_FDACS_EMAIL_SOURCE_LABEL : undefined}
@@ -514,13 +528,13 @@ export default async function CompanyProfilePage({ params }: Props) {
                   <p className="text-xs text-muted-foreground">FMCSA record has no check date on file.</p>
                 )}
               </div>
-              {showScrapeBbb && scrapeBbb && !bbbSameEntity ? (
+              {SHOW_SCRAPED_BBB_CONTENT && showScrapeBbb && scrapeBbb && !bbbSameEntity ? (
                 <div className="sm:col-span-2 rounded-md border border-dashed p-3 text-sm text-muted-foreground">
                   A scraped BBB listing on file names a different business, so it is not shown as
                   this company&apos;s BBB profile.
                 </div>
               ) : null}
-              {showMatchedBbb && scrapeBbb ? (
+              {SHOW_SCRAPED_BBB_CONTENT && showMatchedBbb && scrapeBbb ? (
                 <div className="sm:col-span-2 rounded-md border border-dashed p-3">
                   <div className="text-muted-foreground text-xs mb-2">BBB — Public / scraped</div>
                   <BbbPublicDetail data={scrapeBbb} />
@@ -529,7 +543,11 @@ export default async function CompanyProfilePage({ params }: Props) {
                     before booking.
                   </p>
                 </div>
-              ) : null}
+              ) : (
+                <div className="sm:col-span-2">
+                  <BbbSearchLink companyName={company.name} />
+                </div>
+              )}
               {company.publicScrapeData &&
               !showScrapeBbb &&
               (company.publicScrapeData.trustpilot_rating != null ||
@@ -593,7 +611,8 @@ export default async function CompanyProfilePage({ params }: Props) {
           {/* C. External Reputation Snapshots — one coherent, clearly-labeled section */}
           <ExternalReputationHeader googleData={googlePlaces} reviews={reviews} provenance={displayCompany.ratingProvenance} />
 
-          {displayCompany.ratingProvenance?.withheldReason ? (
+          {SHOW_STORED_GOOGLE_PLACES_CONTENT &&
+          displayCompany.ratingProvenance?.withheldReason ? (
             <p className="text-sm text-muted-foreground mb-4">
               {withheldRatingLabel(displayCompany.ratingProvenance)}
             </p>

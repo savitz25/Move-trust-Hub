@@ -3,6 +3,7 @@ import { isAttributableReview } from '@/lib/trust/verified-reviews';
 import { isVerifiedGoogleEvidence, type RatingProvenance } from '@/lib/verification/rating-provenance';
 import type { GooglePlacesData } from '@/lib/verification/types';
 import type { Review } from '@/types';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 
 /**
  * MOVE-PROFILE-V3-001A: section header for the "External Reputation
@@ -27,9 +28,14 @@ export function ExternalReputationHeader({
   provenance?: RatingProvenance | null;
 }) {
   const googleVerified = provenance == null || isVerifiedGoogleEvidence(provenance);
-  const showGoogle = googleVerified && hasGoogleReputationSnapshot(googleData);
+  const showGoogle =
+    SHOW_STORED_GOOGLE_PLACES_CONTENT &&
+    googleVerified &&
+    hasGoogleReputationSnapshot(googleData);
   const showReviews =
-    googleVerified && reviews.some((review) => isAttributableReview(review) && review.source === 'Google');
+    SHOW_STORED_GOOGLE_PLACES_CONTENT &&
+    googleVerified &&
+    reviews.some((review) => isAttributableReview(review) && review.source === 'Google');
   // BBB remains in Regulatory & Trust Evidence; only count items rendered here.
   if (!showGoogle && !showReviews) {
     return null;

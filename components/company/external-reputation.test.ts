@@ -52,29 +52,36 @@ const incomplete: Array<[string, GooglePlacesData | null | undefined]> = [
 ];
 
 for (const [name, data] of incomplete) {
-  test(`no Google card, search CTA, heading, or spacing markup for ${name}`, () => {
+  test(`no stored Google rating card for ${name}`, () => {
     assert.equal(hasGoogleReputationSnapshot(data), false);
-    assert.equal(google(data), '');
     assert.equal(header(data), '');
+    const html = google(data);
+    if (data?.place_id?.trim()) {
+      assert.match(html, /See reviews on Google Maps/);
+      assert.doesNotMatch(html, /Google rating \(external\)|Google listing fetched/);
+    } else {
+      assert.equal(html, '');
+    }
   });
 }
 
-test('real Google snapshot retains stored values, provenance, checked date and listing link', () => {
+test('stored Google snapshot is replaced with a Maps link from the place ID', () => {
   const html = google(snapshot);
-  assert.match(html, /Google rating \(external\)/);
-  assert.match(html, /4\.8/);
-  assert.match(html, /135 Google reviews/);
-  assert.match(html, /Google listing fetched Jul 26, 2026/);
-  assert.match(html, /Source: Google Places/);
+  assert.match(html, /See reviews on Google Maps/);
   assert.ok(html.includes(`query_place_id=${snapshot.place_id}`));
+  assert.doesNotMatch(html, /Google rating \(external\)/);
+  assert.doesNotMatch(html, /135 Google reviews/);
+  assert.doesNotMatch(html, /Google listing fetched/);
+  assert.doesNotMatch(html, /4\.8/);
   assert.doesNotMatch(html, /Search Google for|live Google|application\/ld\+json/);
-  assert.match(header(snapshot), /External Reputation Snapshots/);
+  assert.equal(header(snapshot), '');
+  assert.equal(google({ ...snapshot, place_id: null }), '');
 });
 
-test('legacy snapshot can omit status but cannot omit evidence', () => {
+test('legacy snapshot still needs a place ID for the Maps link', () => {
   const { status: _status, ...legacy } = snapshot;
-  assert.match(google(legacy as GooglePlacesData), /Google rating \(external\)/);
-  assert.equal(google({ ...legacy, last_fetched: '' } as GooglePlacesData), '');
+  assert.match(google(legacy as GooglePlacesData), /See reviews on Google Maps/);
+  assert.equal(google({ ...legacy, place_id: null } as GooglePlacesData), '');
 });
 
 test('empty or unattributable references render no section', () => {
@@ -134,15 +141,11 @@ test('withheld provenance does not render unverified Google cards or the Google 
   );
 });
 
-test('actual attributed references can render without a Google snapshot', () => {
+test('stored Google reviewer cards stay hidden while the display switch is off', () => {
   const html = references([reference]);
-  assert.match(html, /id="attributed-reviews"/);
-  assert.ok(html.includes(reference.author));
-  assert.match(html, /View on Google/);
-  assert.doesNotMatch(html, /No external review|No attributed|application\/ld\+json/);
-  assert.match(header(null, [reference]), /External Reputation Snapshots/);
+  assert.equal(html, '');
+  assert.equal(header(null, [reference]), '');
   assert.equal(google(null), '');
-  assert.equal((html.match(/<h3\b/g) ?? []).length, 1);
 });
 
 // Public fields from the stored movesafe-relocation record, read 2026-09-22.
@@ -153,11 +156,10 @@ const bbb: PublicScrapeData = {
   last_scraped_at: '2026-08-06T18:15:31.156Z',
   trustpilot_rating: null, trustpilot_review_count: null, yelp_rating: null, yelp_review_count: null,
 };
-test('confirmed BBB evidence remains visible independently of Google', () => {
+test('scraped BBB figures stay hidden while the display switch is off', () => {
   const html = renderToStaticMarkup(React.createElement(BbbPublicDetail, { data: bbb }));
-  assert.match(html, /B-/);
-  assert.match(html, /View BBB profile/);
-  assert.match(html, /Aug 6, 2026/);
+  assert.equal(html, '');
+  assert.doesNotMatch(html, /B-/);
   assert.doesNotMatch(html, /application\/ld\+json/);
   assert.equal(google(null), '');
 });

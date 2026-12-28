@@ -22,6 +22,8 @@ export type ProfileFactsModel = {
   mc: string | null;
   safetyRating: string;
   insuranceOnFile: boolean;
+  /** Example: "liability $750,000 · cargo $5,000". Null when no filing amounts are stored. */
+  insuranceAmounts: string | null;
   /** Null when no real FMCSA count is stored. Zero is a real count. */
   complaintCount: number | null;
   recordChecked: string | null;
@@ -131,6 +133,15 @@ export function buildProfileFactsModel(input: {
     evidence.authorityActive
   );
   const complaints = getComplaintEvidence(input.company as Company);
+  const insuranceAmounts =
+    evidence.insuranceFilings.length > 0
+      ? evidence.insuranceFilings
+          .map((filing) => {
+            const kind = filing.kind === 'bipd' ? 'liability' : filing.kind;
+            return `${kind} ${filing.onFile}`;
+          })
+          .join(' · ')
+      : null;
   return {
     paragraph: sentences.paragraph,
     schemaDescription: sentences.schemaDescription,
@@ -138,6 +149,7 @@ export function buildProfileFactsModel(input: {
     mc: evidence.mcFormatted,
     safetyRating: evidence.safetyRating,
     insuranceOnFile: evidence.insuranceStatus === 'on_file',
+    insuranceAmounts,
     complaintCount: complaints.status === 'recorded' ? complaints.complaints : null,
     recordChecked: evidence.evidenceAsOfLabel,
     saferUrl: evidence.saferUrl,

@@ -16,6 +16,7 @@ import {
   isVerifiedGoogleEvidence,
   type RatingProvenance,
 } from '@/lib/verification/rating-provenance';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 
 type Props = {
   companyId: string;
@@ -32,6 +33,7 @@ type Props = {
 export function AttributedReviewsPanel({ companyName, initialReviews, provenance }: Props) {
   const attributable = initialReviews.filter((review) => {
     if (!isAttributableReview(review)) return false;
+    if (review.source === 'Google' && !SHOW_STORED_GOOGLE_PLACES_CONTENT) return false;
     if (provenance == null) return true;
     return review.source === 'Google' && isVerifiedGoogleEvidence(provenance);
   });

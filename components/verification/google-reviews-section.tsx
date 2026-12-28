@@ -12,6 +12,8 @@ import {
   type RatingProvenance,
 } from '@/lib/verification/rating-provenance';
 import type { GooglePlacesData } from '@/lib/verification/types';
+import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
+import { GoogleMapsReviewsLink } from '@/components/verification/outbound-review-links';
 
 function GoogleWordmark({ className }: { className?: string }) {
   return (
@@ -39,9 +41,20 @@ type Props = {
  */
 export function GoogleReviewsSection({
   data,
+  companyName,
   provenance,
   attributableOnSiteCount = 0,
 }: Props) {
+  if (!SHOW_STORED_GOOGLE_PLACES_CONTENT) {
+    if (provenance && !isVerifiedGoogleEvidence(provenance)) return null;
+    if (!data?.place_id?.trim()) return null;
+    return (
+      <p className="mb-8 text-sm">
+        <GoogleMapsReviewsLink companyName={companyName} placeId={data.place_id} />
+      </p>
+    );
+  }
+
   if (!hasGoogleReputationSnapshot(data)) return null;
   if (provenance && !isVerifiedGoogleEvidence(provenance)) return null;
   const profileUrl = googleMapsProfileUrl(data)!;
