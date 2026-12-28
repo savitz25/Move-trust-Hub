@@ -8,14 +8,18 @@ export function isInactiveSaferDotMessage(message: string | null | undefined): b
   );
 }
 
-export function inactiveSaferMessageForDot(dot: string): string {
-  return `The record matching USDOT Number = ${dot} is INACTIVE in the SAFER database`;
-}
+/**
+ * found: a carrier record came back.
+ * inactive: FMCSA said this USDOT is inactive.
+ * not_found: FMCSA answered normally with no carrier record.
+ * source_error: no answer, or an error message. Says nothing about the carrier.
+ */
+export type DotLookupKind = 'found' | 'inactive' | 'not_found' | 'source_error';
 
 export type DotLookupResult = {
   dot: string;
+  kind: DotLookupKind;
   carrier: Record<string, unknown> | null;
-  inactiveInSafer: boolean;
   saferMessage: string | null;
 };
 
@@ -24,6 +28,8 @@ function extractApiMessage(json: Record<string, unknown>): string | null {
     json.message,
     json.error,
     json.errorMessage,
+    // Errors can also arrive as text in place of the record.
+    json.content,
     (json.content as Record<string, unknown> | null)?.message,
     (json.content as Record<string, unknown> | null)?.error,
   ];
@@ -34,66 +40,28 @@ function extractApiMessage(json: Record<string, unknown>): string | null {
   return null;
 }
 
-/** Classify a raw FMCSA carriers/{dot} JSON payload. */
+/** Classify a raw FMCSA carriers/{dot} JSON payload. Null means the request failed. */
 export function classifyDotLookupResponse(
   dot: string,
   json: Record<string, unknown> | null
 ): DotLookupResult {
-  if (!json) {
-    return {
-      dot,
-      carrier: null,
-      inactiveInSafer: true,
-      saferMessage: inactiveSaferMessageForDot(dot),
-    };
-  }
+  if (!json) return { dot, kind: 'source_error', carrier: null, saferMessage: null };
 
-  const apiMessage = extractApiMessage(json);
-  if (isInactiveSaferDotMessage(apiMessage)) {
-    return {
-      dot,
-      carrier: null,
-      inactiveInSafer: true,
-      saferMessage: apiMessage,
-    };
+  const message = extractApiMessage(json);
+  if (isInactiveSaferDotMessage(message)) {
+    return { dot, kind: 'inactive', carrier: null, saferMessage: message };
   }
 
   const content = json.content as Record<string, unknown> | null | undefined;
-  if (!content) {
-    return {
-      dot,
-      carrier: null,
-      inactiveInSafer: true,
-      saferMessage: inactiveSaferMessageForDot(dot),
-    };
+  const carrier = content?.carrier as Record<string, unknown> | null | undefined;
+  if (carrier && String(carrier.legalName ?? '').trim()) {
+    return { dot, kind: 'found', carrier, saferMessage: null };
   }
 
-  const carrier = content.carrier as Record<string, unknown> | undefined;
-  const legalName = String(carrier?.legalName ?? '').trim();
-  if (!carrier || !legalName) {
-    const contentMessage = extractApiMessage(content);
-    if (isInactiveSaferDotMessage(contentMessage)) {
-      return {
-        dot,
-        carrier: null,
-        inactiveInSafer: true,
-        saferMessage: contentMessage,
-      };
-    }
-    return {
-      dot,
-      carrier: carrier ?? null,
-      inactiveInSafer: true,
-      saferMessage: inactiveSaferMessageForDot(dot),
-    };
+  // Any other message is an error report, for example a rejected web key, and says nothing
+  // about the carrier. Neither does a payload with no `content` key.
+  if (message || !('content' in json)) {
+    return { dot, kind: 'source_error', carrier: null, saferMessage: message };
   }
-
-  return {
-    dot,
-    carrier,
-    inactiveInSafer: false,
-    saferMessage: null,
-  };
+  return { dot, kind: 'not_found', carrier: carrier ?? null, saferMessage: null };
 }
-
-export const INACTIVE_DOT_NO_MATCH_REASON = 'Inactive DOT with no name match' as const;

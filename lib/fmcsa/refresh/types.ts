@@ -12,18 +12,34 @@ export type FmcsaCarrierSnapshot = {
   legalName?: string;
   dbaName?: string;
   allowedToOperate: boolean | null;
-  authorityActive: boolean;
-  outOfService: boolean;
+  /** Active operating authority. Null when the record does not establish it either way. */
+  authorityActive: boolean | null;
+  /** Null when the out-of-service evidence is missing, incomplete, or contradicts itself. */
+  outOfService: boolean | null;
+  /** Why authorityActive or outOfService is null. */
+  evidenceGaps?: string[];
   safetyRating: 'Satisfactory' | 'Conditional' | 'Unsatisfactory' | 'Not Rated';
   /** Verified complaints-API count. Null when the lookup failed or was not run. */
   complaintsLast12m: number | null;
   complaintEvidence?: import('@/lib/fmcsa/complaint-evidence').FmcsaComplaintEvidence;
-  shipments: number;
+  /**
+   * Never set by an FMCSA lookup: FMCSA publishes no shipment count.
+   * Only the suggestion-approval snapshot still sets it.
+   */
+  shipments?: number;
   revocationDate?: string | null;
   commonAuthorityStatus?: string;
   brokerAuthorityStatus?: string;
   raw: Record<string, unknown>;
 };
+
+/** Why a lookup gave no usable record. Everything but source_error needs a person to look. */
+export type RefreshFailureKind =
+  | 'source_error'
+  | 'inactive_usdot'
+  | 'usdot_not_found'
+  | 'identity_mismatch'
+  | 'missing_usdot';
 
 export type CompanyRefreshRow = {
   id: string;
@@ -95,20 +111,18 @@ export type BatchRefreshOptions = {
   batch: number;
   offset: number;
   dryRun?: boolean;
-  /** When false, inactive DOT carriers are not auto-removed (entity-type backfill safe mode). */
-  batchMode?: boolean;
 };
 
-export type InactiveDotRemovalRecord = {
+/** A company left in place for a person to review. Nothing is deleted. */
+export type ReviewHoldRecord = {
   id: string;
   slug: string;
   name: string;
   usdot_number: string | null;
   mc_number: string | null;
   headquarters: string | null;
-  reason: string;
-  inactiveDot?: string;
-  inactiveSaferMessage?: string | null;
+  reason: RefreshFailureKind;
+  detail: string;
 };
 
 export type BatchCompanyOutcome = {
@@ -120,8 +134,8 @@ export type BatchCompanyOutcome = {
     | 'failed'
     | 'dry_run'
     | 'skipped_existing'
-    | 'removed'
-    | 'would_remove';
+    | 'review_hold'
+    | 'would_hold';
   lookupMethod?: 'dot' | 'name_search' | 'skipped_existing';
   nameMatch?: {
     query: string;
@@ -129,9 +143,7 @@ export type BatchCompanyOutcome = {
     matchedDot: string;
     confidence: number;
   };
-  removal?: InactiveDotRemovalRecord;
-  dotCorrected?: boolean;
-  previousDot?: string;
+  hold?: ReviewHoldRecord;
   changes: FieldChange[];
   error?: string;
   displayFields?: {
@@ -155,11 +167,11 @@ export type BatchRefreshResult = {
   companiesUpdated: number;
   companiesUnchanged: number;
   companiesFailed: number;
-  companiesRemoved: number;
-  companiesDotCorrected: number;
+  /** Held for review, included in companiesFailed. */
+  companiesHeld: number;
   changesDetected: number;
   errors: string[];
-  removals: InactiveDotRemovalRecord[];
+  holds: ReviewHoldRecord[];
   durationMs: number;
   outcomes: BatchCompanyOutcome[];
   nextOffset: number;

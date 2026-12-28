@@ -15,6 +15,13 @@ import {
   type FmcsaSupplemental,
   type FmcsaSupplementalListKey,
 } from '../supplemental-retain.ts';
+import {
+  allowedToOperateFlag,
+  observeOperatingAuthority,
+  observeOutOfService,
+  readOosListResponse,
+  type OosListResponse,
+} from '@/lib/fmcsa/refresh/observation';
 import type { FmcsaCarrierSnapshot } from '@/lib/fmcsa/refresh/types';
 import { FMCSA_REFRESH_CONFIG, sleep } from '@/lib/fmcsa/refresh/rate-limit';
 
@@ -37,6 +44,9 @@ type FmcsaApiCarrier = {
   phyZipcode?: string;
   telephone?: string;
   allowedToOperate?: string;
+  allowToOperate?: string;
+  outOfService?: string;
+  outOfServiceDate?: string;
   safetyRating?: string;
   oosDate?: string;
   commonAuthorityStatus?: string;
@@ -68,17 +78,12 @@ export function formatFmcsaPhysicalAddress(carrier: FmcsaApiCarrier): string | n
 function normalizeSafetyRating(
   raw?: string | null
 ): FmcsaCarrierSnapshot['safetyRating'] {
-  const value = (raw ?? '').trim();
-  if (value === 'Satisfactory' || value === 'Conditional' || value === 'Unsatisfactory') {
-    return value;
-  }
+  // QCMobile sends the one-letter code. The full word is also accepted.
+  const value = (raw ?? '').trim().toUpperCase();
+  if (value === 'S' || value === 'SATISFACTORY') return 'Satisfactory';
+  if (value === 'C' || value === 'CONDITIONAL') return 'Conditional';
+  if (value === 'U' || value === 'UNSATISFACTORY') return 'Unsatisfactory';
   return 'Not Rated';
-}
-
-function isAuthorityActive(status?: string | null): boolean {
-  if (!status) return false;
-  const code = status.trim().toUpperCase();
-  return code === 'A' || code === 'ACTIVE';
 }
 
 function parseRevocationDate(carrier: FmcsaApiCarrier): string | null {
@@ -174,6 +179,8 @@ const SUPPLEMENTAL_CONTENT_KEYS: Record<FmcsaSupplementalListKey, readonly strin
 /**
  * `null` is a failed request. A JSON object is a successful response, and
  * missing or empty content is an empty list. Those two results stay distinct.
+ * Out of service is stricter: a response that is not a recognised list counts as failed, so
+ * it neither replaces stored rows nor reads as "no orders".
  */
 export function supplementalFromEndpointPayloads(
   payloads: Record<FmcsaSupplementalListKey, Record<string, unknown> | null>
@@ -182,6 +189,12 @@ export function supplementalFromEndpointPayloads(
   const failedRequests: Partial<Record<FmcsaSupplementalListKey, true>> = {};
   for (const key of FMCSA_SUPPLEMENTAL_LIST_KEYS) {
     const json = payloads[key];
+    if (key === 'oos') {
+      const list = readOosListResponse(json ?? null);
+      if (list.status === 'complete') supplemental.oos = list.rows;
+      else failedRequests.oos = true;
+      continue;
+    }
     if (json == null) {
       failedRequests[key] = true;
       continue;
@@ -196,7 +209,7 @@ async function fetchSupplementalCarrierData(
   dot: string,
   webKey: string,
   signal?: AbortSignal
-): Promise<FmcsaSupplemental> {
+): Promise<{ supplemental: FmcsaSupplemental; oosList: OosListResponse }> {
   const base = 'https://mobile.fmcsa.dot.gov/qc/services/carriers';
   const key = `webKey=${encodeURIComponent(webKey)}`;
 
@@ -210,12 +223,15 @@ async function fetchSupplementalCarrierData(
     fetchJson<Record<string, unknown>>(`${base}/${encodeURIComponent(dot)}/oos?${key}`, signal),
   ]);
 
-  return supplementalFromEndpointPayloads({
-    cargoCarried: cargoJson,
-    operationClassification: opJson,
-    authority: authorityJson,
-    oos: oosJson,
-  });
+  return {
+    supplemental: supplementalFromEndpointPayloads({
+      cargoCarried: cargoJson,
+      operationClassification: opJson,
+      authority: authorityJson,
+      oos: oosJson,
+    }),
+    oosList: readOosListResponse(oosJson),
+  };
 }
 
 type ComplaintsApiPayload = {
@@ -271,34 +287,25 @@ function snapshotFromCarrier(
   dot: string,
   mcNumber: string | undefined,
   complaints: number | null,
-  complaintEvidence: FmcsaComplaintEvidence
+  complaintEvidence: FmcsaComplaintEvidence,
+  oosList: OosListResponse
 ): FmcsaCarrierSnapshot {
-  const allowedRaw = (carrier.allowedToOperate ?? '').trim().toUpperCase();
-  const allowed = allowedRaw === 'Y' ? true : allowedRaw === 'N' ? false : null;
-  const authorityActive =
-    allowed === true &&
-    (isAuthorityActive(carrier.commonAuthorityStatus) ||
-      isAuthorityActive(carrier.contractAuthorityStatus) ||
-      isAuthorityActive(carrier.brokerAuthorityStatus));
-
-  const shipments = Math.max(
-    Number(carrier.totalPowerUnits ?? 0) * 50,
-    Number(carrier.totalInspections ?? 0) * 10,
-    1000
-  );
+  const authority = observeOperatingAuthority(carrier);
+  const outOfService = observeOutOfService(carrier, oosList);
+  const evidenceGaps = [authority.gap, outOfService.gap].filter((gap): gap is string => Boolean(gap));
 
   return {
     dotNumber: String(carrier.dotNumber ?? dot),
     mcNumber,
     legalName: carrier.legalName,
     dbaName: carrier.dbaName,
-    allowedToOperate: allowed,
-    authorityActive,
-    outOfService: Boolean(carrier.oosDate),
+    allowedToOperate: allowedToOperateFlag(carrier),
+    authorityActive: authority.value,
+    outOfService: outOfService.value,
+    ...(evidenceGaps.length ? { evidenceGaps } : {}),
     safetyRating: normalizeSafetyRating(carrier.safetyRating),
     complaintsLast12m: complaints,
     complaintEvidence,
-    shipments,
     revocationDate: parseRevocationDate(carrier),
     commonAuthorityStatus: carrier.commonAuthorityStatus,
     brokerAuthorityStatus: carrier.brokerAuthorityStatus,
@@ -323,7 +330,17 @@ export async function snapshotFromResolvedCarrier(params: {
       : unavailableComplaintEvidence(retrievedAt);
   const complaints = complaintEvidence.status === 'verified' ? complaintEvidence.count : null;
 
-  const supplemental = await fetchSupplementalCarrierData(params.dot, params.webKey, params.signal);
+  const { supplemental, oosList } = await fetchSupplementalCarrierData(
+    params.dot,
+    params.webKey,
+    params.signal
+  );
+  // Rows that contradict the carrier record are not stored: readers treat any dated row as a
+  // current order.
+  if (observeOutOfService(params.carrier, oosList).gap === 'out_of_service_evidence_conflicts') {
+    delete supplemental.oos;
+    supplemental.failedRequests = { ...supplemental.failedRequests, oos: true };
+  }
   await sleep(FMCSA_REFRESH_CONFIG.requestDelayMs);
 
   const enrichedCarrier: FmcsaApiCarrier = {
@@ -336,7 +353,8 @@ export async function snapshotFromResolvedCarrier(params: {
     params.dot,
     params.mcNumber,
     complaints,
-    complaintEvidence
+    complaintEvidence,
+    oosList
   );
 }
 
