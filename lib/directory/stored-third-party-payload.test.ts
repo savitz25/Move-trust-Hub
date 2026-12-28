@@ -142,3 +142,10 @@ test('county movers and their structured data send none of the keys', () => {
   );
   assert.doesNotMatch(JSON.stringify(node), /award|BBB|aggregateRating/i);
 });
+
+test('the shared evidence text and badge legend do not describe BBB grades or Google ratings', async () => {
+  const { REPUTATION_SCORE_FACTORS, REPUTATION_SCORE_SUMMARY } = await import('@/lib/trust/reputation-score-factors');
+  const { VERIFICATION_BADGE_LEGEND } = await import('@/lib/trust/site-messaging');
+  const text = JSON.stringify([REPUTATION_SCORE_FACTORS, REPUTATION_SCORE_SUMMARY, VERIFICATION_BADGE_LEGEND]);
+  assert.doesNotMatch(text, /BBB|Google/);
+});
