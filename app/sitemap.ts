@@ -49,21 +49,13 @@ const PRIORITY_ROUTE_SLUGS = new Set([
 
 // Next prerenders this metadata route during `next build`. The company
 // read can hang on Supabase and fail the deploy. Same URLs are built
-// on request. /sitemap.xml is the index; profiles are a separate child
-// so Search Console can report them on their own.
+// on request. Profiles stay in this sitemap: generateSitemaps on this
+// route exhausted the preview build's memory.
 export const dynamic = 'force-dynamic';
 
-export async function generateSitemaps() {
-  return [{ id: 'pages' }, { id: 'profiles' }];
-}
-
-export default async function sitemap({
-  id,
-}: {
-  id: string;
-}): Promise<MetadataRoute.Sitemap> {
-  if (id === 'profiles') return profileSitemap();
-  return pageSitemap();
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const [pages, profiles] = await Promise.all([pageSitemap(), profileSitemap()]);
+  return [...pages, ...profiles];
 }
 
 async function profileSitemap(): Promise<MetadataRoute.Sitemap> {
