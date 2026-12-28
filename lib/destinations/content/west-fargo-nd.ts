@@ -7,7 +7,7 @@ export const westFargoNdContent: CityHubContent = {
     title:
       'Moving to West Fargo, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to West Fargo in Cass County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, safe neighborhoods, Deer Creek, Aurora, West Fargo Public Schools. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to West Fargo in Cass County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Rapidly growing family hub, safe neighborhoods, Deer Creek, Aurora, West Fargo Public Schools. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to west fargo nd',
       'west fargo north dakota movers',
@@ -182,7 +182,7 @@ export const westFargoNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const westFargoNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to West Fargo?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Deer Creek or Aurora HOA accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Deer Creek or Aurora HOA accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does West Fargo compare to Fargo for moving costs?',

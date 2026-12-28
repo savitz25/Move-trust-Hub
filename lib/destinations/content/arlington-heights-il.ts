@@ -7,7 +7,7 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     title:
       'Moving to Arlington Heights, IL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Arlington Heights in Cook County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Walkable downtown, Metra transit, vibrant community hub. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Arlington Heights in Cook County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Walkable downtown, Metra transit, vibrant community hub. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to arlington heights il',
       'arlington heights il movers',
@@ -177,7 +177,7 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -224,7 +224,7 @@ export const arlingtonHeightsIlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Arlington Heights?',
       answer:
-        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,600 to $14,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Indiana, Michigan, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,600 to $14,100 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Arlington Heights compare to Palatine for moving costs?',

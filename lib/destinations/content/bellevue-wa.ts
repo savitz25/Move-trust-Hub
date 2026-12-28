@@ -7,7 +7,7 @@ export const bellevueWaContent: CityHubContent = {
     title:
       'Moving to Bellevue, WA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bellevue in King County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tech & luxury elite, Bellevue Square, Eastside, downtown Bellevue, West Bellevue. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bellevue in King County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tech & luxury elite, Bellevue Square, Eastside, downtown Bellevue, West Bellevue. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bellevue wa',
       'bellevue washington movers',
@@ -177,7 +177,7 @@ export const bellevueWaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const bellevueWaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bellevue?',
       answer:
-        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, West Bellevue or downtown Bellevue accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Oregon, Idaho, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $14,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, West Bellevue or downtown Bellevue accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Bellevue compare to Seattle for moving costs?',

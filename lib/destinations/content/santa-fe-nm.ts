@@ -7,7 +7,7 @@ export const santaFeNmContent: CityHubContent = {
     title:
       'Moving to Santa Fe, NM (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Santa Fe in Santa Fe County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. World-renowned arts and culture capital, historic charm. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Santa Fe in Santa Fe County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. World-renowned arts and culture capital, historic charm. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to santa fe nm',
       'santa fe nm movers',
@@ -172,7 +172,7 @@ export const santaFeNmContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const santaFeNmContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Santa Fe?',
       answer:
-        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $13,200 for full-service interstate transport in 2026 — modestly above other New Mexico corridors due to historic-district shuttle and foothill accessorials. Final price depends on exact volume, packing services, adobe or foothill accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, Colorado, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $13,200 for full-service interstate transport in 2026 — modestly above other New Mexico corridors due to historic-district shuttle and foothill accessorials. Final price depends on exact volume, packing services, adobe or foothill accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Santa Fe compare to Albuquerque for moving costs?',

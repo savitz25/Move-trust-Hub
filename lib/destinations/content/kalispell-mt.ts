@@ -7,7 +7,7 @@ export const kalispellMtContent: CityHubContent = {
     title:
       'Moving to Kalispell, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kalispell in Flathead County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Glacial gateway, Flathead Valley, Glacier NP access, downtown Kalispell, and Evergreen corridor inventory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kalispell in Flathead County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Glacial gateway, Flathead Valley, Glacier NP access, downtown Kalispell, and Evergreen corridor inventory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kalispell mt',
       'kalispell montana movers',
@@ -182,7 +182,7 @@ export const kalispellMtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const kalispellMtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kalispell?',
       answer:
-        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Evergreen accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $11,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, downtown or Evergreen accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kalispell compare to Whitefish for moving costs?',

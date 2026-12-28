@@ -33,7 +33,7 @@ export function FmcsaLastVerified({
   return (
     <p className={`text-xs text-muted-foreground flex items-center gap-1 ${className ?? ''}`}>
       <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-      Last verified {formatted} (UTC)
+      FMCSA record checked {formatted} (UTC)
     </p>
   );
 }

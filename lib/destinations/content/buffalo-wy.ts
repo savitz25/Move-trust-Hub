@@ -7,7 +7,7 @@ export const buffaloWyContent: CityHubContent = {
     title:
       'Moving to Buffalo, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Buffalo in Johnson County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Base of the Bighorns Old West heritage, Main Street Buffalo, Crazy Woman Canyon, TA Ranch corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Buffalo in Johnson County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Base of the Bighorns Old West heritage, Main Street Buffalo, Crazy Woman Canyon, TA Ranch corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to buffalo wy',
       'buffalo wyoming movers',
@@ -182,7 +182,7 @@ export const buffaloWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const buffaloWyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Buffalo?',
       answer:
-        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Crazy Woman Canyon or TA Ranch corridor accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Crazy Woman Canyon or TA Ranch corridor accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Buffalo compare to Sheridan for moving costs?',

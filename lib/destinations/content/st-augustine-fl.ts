@@ -7,7 +7,7 @@ export const stAugustineFlContent: CityHubContent = {
     title:
       'Moving to St. Augustine, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to St. Augustine? Compare FMCSA-verified movers serving St. Johns County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to St. Augustine? Compare movers’ FMCSA records for St. Johns County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to st augustine fl',
       'st augustine movers',
@@ -24,7 +24,7 @@ export const stAugustineFlContent: CityHubContent = {
       '2026 interstate moving costs to St. Augustine FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'St. Augustine — the oldest continuously occupied European-established city in the continental United States — draws Northeast retirees, remote workers, and history-minded families to its Spanish colonial streets, Castillo de San Marcos waterfront, and Atlantic beaches. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted St. Johns County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'St. Augustine — the oldest continuously occupied European-established city in the continental United States — draws Northeast retirees, remote workers, and history-minded families to its Spanish colonial streets, Castillo de San Marcos waterfront, and Atlantic beaches. Our independent directory lets you compare FMCSA-licensed interstate movers and checked St. Johns County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a Pennsylvania colonial into a Vilano Beach condo, relocating a corporate household from New Jersey to a Nocatee master-planned community, or moving antiques and artwork into a historic St. George Street carriage house, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. St. Augustine moves involve unique logistics: narrow colonial-era streets in the historic district, tourism-season traffic on US-1 and A1A, flood-zone awareness near the Matanzas River, and HOA rules in fast-growing suburbs like Nocatee and World Golf Village — all of which affect your final price if they are not disclosed upfront.',
@@ -128,7 +128,7 @@ export const stAugustineFlContent: CityHubContent = {
     },
     {
       title: 'Browse St. Johns County local movers',
-      description: '10+ vetted companies with historic-district, beach, and suburban move experience.',
+      description: '10+ checked companies with historic-district, beach, and suburban move experience.',
       href: '/local-movers/florida/st-johns',
     },
     {
@@ -153,7 +153,7 @@ export const stAugustineFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -201,7 +201,7 @@ export const stAugustineFlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to St. Augustine?',
       answer:
-        'From Northeast and Georgia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,200 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Georgia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,200 to $11,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic-district accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What building rules affect St. Augustine historic-district moves?',

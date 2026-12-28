@@ -7,7 +7,7 @@ export const woodburyMnContent: CityHubContent = {
     title:
       'Moving to Woodbury, MN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Woodbury in Washington County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. East-metro master-planned powerhouse, Viking Lakes, Tamarack Village retail. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Woodbury in Washington County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. East-metro master-planned powerhouse, Viking Lakes, Tamarack Village retail. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to woodbury mn',
       'woodbury mn movers',
@@ -177,7 +177,7 @@ export const woodburyMnContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -230,7 +230,7 @@ export const woodburyMnContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Woodbury?',
       answer:
-        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Viking Lakes or Woodbury Lakes accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Wisconsin, Illinois, Iowa, North Dakota, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,400 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Viking Lakes or Woodbury Lakes accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Woodbury compare to Eagan for moving costs?',

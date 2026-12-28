@@ -7,7 +7,7 @@ export const gardenCityBeachScContent: CityHubContent = {
     title:
       'Moving to Garden City Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Garden City Beach? Compare FMCSA-verified movers serving Horry and Georgetown counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Garden City Beach? Compare movers’ FMCSA records for Horry and Georgetown counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to garden city beach sc',
       'garden city beach movers',
@@ -24,7 +24,7 @@ export const gardenCityBeachScContent: CityHubContent = {
       '2026 interstate moving costs to Garden City Beach SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Garden City Beach bridges the southern Grand Strand — a pier-village community where vacation rentals, family beach homes, and year-round residents span both Horry and Georgetown counties. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted local carriers serving the Garden City Pier district, Kings Highway corridor, and spillover neighborhoods toward Murrells Inlet. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Garden City Beach bridges the southern Grand Strand — a pier-village community where vacation rentals, family beach homes, and year-round residents span both Horry and Georgetown counties. Our independent directory lets you compare FMCSA-licensed interstate movers and checked local carriers serving the Garden City Pier district, Kings Highway corridor, and spillover neighborhoods toward Murrells Inlet. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a full household from Michigan into a Garden City Beach single-family home, turning over a vacation rental near the pier, or moving from a Northeast condo into a Georgetown County canal-front property at the southern end of town, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where summer rental turnover peaks late May through August, county-line jurisdiction can affect local carrier licensing, and pier-adjacent streets have limited truck access during holiday weekends.',
@@ -116,7 +116,7 @@ export const gardenCityBeachScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Garden City Beach corridor',
       paragraphs: [
-        'Horry County covers the northern portion of Garden City Beach, while Georgetown County governs the southern end of the community and the approach toward Murrells Inlet. Our Horry County directory lists 10+ vetted local and regional movers with FMCSA licensing, Google ratings, and Grand Strand cost guides. Our Georgetown County directory covers Murrells Inlet, Pawleys Island spillover, and southern Strand communities — essential when your closing address falls south of the county line.',
+        'Horry County covers the northern portion of Garden City Beach, while Georgetown County governs the southern end of the community and the approach toward Murrells Inlet. Our Horry County directory lists 10+ checked local and regional movers with FMCSA licensing, Google ratings, and Grand Strand cost guides. Our Georgetown County directory covers Murrells Inlet, Pawleys Island spillover, and southern Strand communities — essential when your closing address falls south of the county line.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry or Georgetown County local crew for final-mile shuttle service when your pier-village street cannot accommodate a 53-foot trailer.',
         'Compare Garden City Beach with sibling Grand Strand hubs — Surfside Beach for Family Beach living to the north, North Myrtle Beach for Main Street and Cherry Grove, and Murrells Inlet for MarshWalk waterfront dining — using our Myrtle Beach cluster guides before you finalize a destination neighborhood.',
       ],
@@ -130,12 +130,12 @@ export const gardenCityBeachScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies serving the northern Garden City Beach corridor.',
+      description: '10+ checked companies serving the northern Garden City Beach corridor.',
       href: '/local-movers/south-carolina/horry',
     },
     {
       title: 'Browse Georgetown County local movers',
-      description: 'Vetted movers serving southern Garden City Beach and Murrells Inlet.',
+      description: 'Checked movers serving southern Garden City Beach and Murrells Inlet.',
       href: '/local-movers/south-carolina/georgetown',
     },
     {
@@ -155,7 +155,7 @@ export const gardenCityBeachScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -223,7 +223,7 @@ export const gardenCityBeachScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Garden City Beach?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle accessorials, rental-property logistics, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle accessorials, rental-property logistics, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Why does Garden City Beach span two counties, and does it affect my move?',

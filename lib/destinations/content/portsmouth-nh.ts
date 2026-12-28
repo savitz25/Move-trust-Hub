@@ -7,7 +7,7 @@ export const portsmouthNhContent: CityHubContent = {
     title:
       'Moving to Portsmouth, NH (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Portsmouth in Rockingham County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Upscale coastal seaport, historic Market Square, premium Seacoast living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Portsmouth in Rockingham County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Upscale coastal seaport, historic Market Square, premium Seacoast living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to portsmouth nh',
       'portsmouth nh movers',
@@ -167,7 +167,7 @@ export const portsmouthNhContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const portsmouthNhContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Portsmouth?',
       answer:
-        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Massachusetts, New York, Connecticut, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,000 to $14,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or waterfront accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Portsmouth compare to Newport for moving costs?',

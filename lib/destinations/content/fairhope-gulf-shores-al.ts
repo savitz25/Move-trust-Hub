@@ -7,7 +7,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     title:
       'Moving to Fairhope & Gulf Shores, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fairhope, Gulf Shores, or Orange Beach? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Artistic Fairhope luxury, Gulf Shores resort living, retirees and remote workers. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fairhope, Gulf Shores, or Orange Beach? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Artistic Fairhope luxury, Gulf Shores resort living, retirees and remote workers. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fairhope al',
       'moving to gulf shores al',
@@ -28,7 +28,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     'Fairhope and Gulf Shores represent Baldwin County\'s dual coastal identity — Fairhope\'s bluff-top artistic downtown, boutique galleries, and luxury bay living paired with Gulf Shores and Orange Beach resort economy, sugar-white sand, and vacation-home demand that draws retirees, remote workers, and families from Texas, Florida, California, and the Midwest seeking Gulf Coast lifestyle without Florida\'s coastal insurance extremes on every zip code. Our independent directory lets you compare FMCSA-licensed interstate movers serving Fairhope\'s Municipal Pier district, Gulf Shores beach condos, Orange Beach canal neighborhoods, and the resort corridor along Highway 59. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Fairhope, Gulf Shores, and Orange Beach rank among the Southeast\'s most sought-after coastal inbound destinations for 2026. Whether you are relocating a retiree household from Chicago, a remote-work family from Austin, a vacation-home buyer from Atlanta, or a full-time resident leaving a Florida Panhandle metro, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Fairhope, Gulf Shores, Orange Beach, and connecting Baldwin County corridors, with delivery context for bluff-top Fairhope streets, beachfront condo elevator reservations, and resort-zone summer traffic on Highway 59 and the Beach Express. Interstate shipments into this triangle often involve shuttle trucks, long carries from limited beach parking, peak-season demand overlapping hurricane contingency windows, and HOA or condo association move-in rules — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
@@ -148,7 +148,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -170,7 +170,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We retired from Chicago to a Fairhope bluff-top home. Comparing four FMCSA-verified carriers on identical inventory saved us $2,100 — and the long carry from the street was quoted upfront instead of surprising us on delivery day.',
+        'We retired from Chicago to a Fairhope bluff-top home. Comparing four carriers’ FMCSA records on identical inventory saved us $2,100 — and the long carry from the street was quoted upfront instead of surprising us on delivery day.',
       name: 'Richard & Margaret S.',
       detail: 'Retirement relocation to Fairhope · March 2026',
     },
@@ -206,7 +206,7 @@ export const fairhopeGulfShoresAlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Gulf Shores?',
       answer:
-        'From Texas, Florida, Midwest, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, beach shuttle fees, elevator reservations, season, and hurricane-season scheduling. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, Midwest, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, beach shuttle fees, elevator reservations, season, and hurricane-season scheduling. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does hurricane season affect moves to Fairhope and Gulf Shores?',

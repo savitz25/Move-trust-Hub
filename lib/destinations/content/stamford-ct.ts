@@ -7,7 +7,7 @@ export const stamfordCtContent: CityHubContent = {
     title:
       'Moving to Stamford, CT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Stamford in Fairfield County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Harbor Point towers, corporate hub density, Metro-North Grand Central access. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Stamford in Fairfield County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Harbor Point towers, corporate hub density, Metro-North Grand Central access. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to stamford ct',
       'stamford ct movers',
@@ -167,7 +167,7 @@ export const stamfordCtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const stamfordCtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Stamford?',
       answer:
-        'From New York, New Jersey, Massachusetts, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,900 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Harbor Point or Glenbrook accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Massachusetts, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,900 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Harbor Point or Glenbrook accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Stamford compare to Greenwich for moving costs?',

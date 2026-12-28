@@ -7,7 +7,7 @@ export const irvingTxContent: CityHubContent = {
     title:
       'Moving to Irving, TX (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Irving? Compare FMCSA-verified movers serving Dallas County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Irving? Compare movers’ FMCSA records for Dallas County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to irving tx',
       'irving movers',
@@ -25,7 +25,7 @@ export const irvingTxContent: CityHubContent = {
       '2026 interstate moving costs to Irving TX by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Irving — Las Colinas corporate corridor and DFW International Airport adjacency in one of north Texas\'s most strategically located suburbs — combines Fortune 500 headquarters density, diverse international communities, and walkable urban villages minutes from the airport. California, Illinois, New York, and Florida consistently rank among the largest origin states for corporate transferees, aviation-adjacent professionals, and households seeking DFW employment without Collin County commute premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Dallas County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Irving — Las Colinas corporate corridor and DFW International Airport adjacency in one of north Texas\'s most strategically located suburbs — combines Fortune 500 headquarters density, diverse international communities, and walkable urban villages minutes from the airport. California, Illinois, New York, and Florida consistently rank among the largest origin states for corporate transferees, aviation-adjacent professionals, and households seeking DFW employment without Collin County commute premiums. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Dallas County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a corporate transfer into the Las Colinas headquarters corridor, relocating from New York or California for lower taxes and DFW Airport connectivity, or moving a young family from Florida into a Valley Ranch subdivision, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Irving moves involve north DFW logistics that generic state guides overlook: Las Colinas high-rise COI requirements, DFW Airport cargo-area traffic on SH-114 and SH-183, corporate relocation season (May–August) that compresses delivery windows, and international transferee volume requiring precise inventory documentation — all legitimate cost drivers that should appear in writing before you book.',
@@ -137,7 +137,7 @@ export const irvingTxContent: CityHubContent = {
     },
     {
       title: 'Browse Dallas County local movers',
-      description: '10+ vetted companies with Las Colinas high-rise, suburban, and DFW move experience.',
+      description: '10+ checked companies with Las Colinas high-rise, suburban, and DFW move experience.',
       href: '/local-movers/texas/dallas',
     },
     {
@@ -172,7 +172,7 @@ export const irvingTxContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

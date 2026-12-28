@@ -7,7 +7,7 @@ export const kailuaKonaHiContent: CityHubContent = {
     title:
       'Moving to Kailua-Kona, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kailua-Kona in Hawaii County? Compare FMCSA-verified movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Sunny leeward coast · fishing · volcanic landscapes. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kailua-Kona in Hawaii County? Compare movers’ FMCSA records, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Sunny leeward coast · fishing · volcanic landscapes. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kailua-kona hi',
       'kailua kona hi movers',
@@ -174,7 +174,7 @@ export const kailuaKonaHiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -221,7 +221,7 @@ export const kailuaKonaHiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kailua-Kona?',
       answer:
-        'From California, Washington, Texas, and Arizona origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $11,500 – $20,500 for full-service container transport in 2026. Final price depends on volume, packing, harbor drayage, inter-island legs, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Texas, and Arizona origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $11,500 – $20,500 for full-service container transport in 2026. Final price depends on volume, packing, harbor drayage, inter-island legs, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kailua-Kona compare to Honolulu for moving costs?',

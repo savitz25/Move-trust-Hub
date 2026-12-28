@@ -7,7 +7,7 @@ export const bendOrContent: CityHubContent = {
     title:
       'Moving to Bend, OR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Bend or Deschutes County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Bend or Deschutes County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to bend or',
       'bend oregon movers',
@@ -28,7 +28,7 @@ export const bendOrContent: CityHubContent = {
     'Bend — Oregon\'s outdoor capital — continues to attract California, Washington, Colorado, and Texas households drawn to Mt. Bachelor skiing, Deschutes River recreation, 300+ days of sunshine, craft beer culture, and a thriving remote-worker community willing to accept a higher cost of living for high-desert lifestyle. Our independent directory lets you compare FMCSA-licensed interstate movers serving Deschutes County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Bend and the greater Deschutes County corridor remain one of the highest-intent inbound moving markets in Central Oregon for 2026. Whether you are relocating from the Bay Area, Seattle, Denver, or Austin, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Bend, Sisters, Redmond, and surrounding Deschutes County communities. Interstate shipments into Central Oregon often involve Cascade Pass winter weather windows, foothill driveway access limits, new-build subdivision shuttle requirements, and summer peak-season demand — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oregon.',
   ],
   routeLinks: [
@@ -147,12 +147,12 @@ export const bendOrContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Deschutes County local movers',
-      description: '10 vetted Bend-area companies with ratings, services, and county cost data.',
+      description: '10 checked Bend-area companies with ratings, services, and county cost data.',
       href: '/local-movers/oregon/deschutes',
     },
     {
@@ -169,7 +169,7 @@ export const bendOrContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $3,400 comparing four FMCSA-verified carriers on the same inventory. The Awbrey Butte shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'We saved $3,400 comparing four carriers’ FMCSA records on the same inventory. The Awbrey Butte shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Megan & Tyler R.',
       detail: 'Relocated from Los Angeles to Bend · July 2026',
     },
@@ -205,7 +205,7 @@ export const bendOrContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Bend?',
       answer:
-        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,200 to $14,000 for full-service interstate transport in 2026. Bend\'s premium destination status and Central Oregon accessorials sit above Willamette Valley averages. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Colorado, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $9,200 to $14,000 for full-service interstate transport in 2026. Bend\'s premium destination status and Central Oregon accessorials sit above Willamette Valley averages. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Oregon?',

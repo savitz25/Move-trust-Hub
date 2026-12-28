@@ -31,7 +31,7 @@ export const alaskaClusterContent: AlaskaClusterContent = {
     title:
       'Moving to Alaska (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore Alaska inbound moving guides for Anchorage, Wasilla, Palmer, Fairbanks, Juneau, Sitka, Soldotna, Kenai, Homer, and Ketchikan. Frontier outdoor lifestyle, energy/defense jobs, Road System vs island logistics. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore Alaska inbound moving guides for Anchorage, Wasilla, Palmer, Fairbanks, Juneau, Sitka, Soldotna, Kenai, Homer, and Ketchikan. Frontier outdoor lifestyle, energy/defense jobs, Road System vs island logistics. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to alaska',
       'alaska movers',
@@ -47,7 +47,7 @@ export const alaskaClusterContent: AlaskaClusterContent = {
     canonicalPath: '/moving-to/alaska',
   },
   heroSubheadline:
-    'Alaska ranks among America\'s most distinctive frontier relocation destinations for 2026 — a state where dramatic natural beauty, strong energy and defense job markets, tourism and maritime employment, and a lifestyle built around outdoor access coexist with real logistics trade-offs between the Road System and island communities reachable only by ferry, barge, or air. Anchorage anchors the state\'s largest economic, medical, and defense hub with short commutes and urban amenities; Wasilla and Palmer capture fastest-growing Mat-Su Valley family demand with affordable land; Fairbanks delivers Interior affordability with university culture and Northern Lights appeal; Juneau concentrates state-government employment in the Tongass; Sitka ranks among Alaska\'s safest maritime communities; and the Kenai Peninsula corridor (Soldotna, Kenai, Homer) channels river recreation, fishing economies, and coastal living at the End of the Road. Our independent directory covers FMCSA-licensed interstate movers, borough-level local directories, and ten city-specific guides with cost tables and trusted mover research tools.',
+    'Alaska ranks among America\'s most distinctive frontier relocation destinations for 2026 — a state where dramatic natural beauty, strong energy and defense job markets, tourism and maritime employment, and a lifestyle built around outdoor access coexist with real logistics trade-offs between the Road System and island communities reachable only by ferry, barge, or air. Anchorage anchors the state\'s largest economic, medical, and defense hub with short commutes and urban amenities; Wasilla and Palmer capture fastest-growing Mat-Su Valley family demand with affordable land; Fairbanks delivers Interior affordability with university culture and Northern Lights appeal; Juneau concentrates state-government employment in the Tongass; Sitka ranks among Alaska\'s safest maritime communities; and the Kenai Peninsula corridor (Soldotna, Kenai, Homer) channels river recreation, fishing economies, and coastal living at the End of the Road. Our independent directory covers FMCSA-licensed interstate movers, borough-level local directories, and ten city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are targeting Anchorage\'s largest-city economic and medical hub, Wasilla\'s fastest-growing Mat-Su Valley affordability, Palmer\'s historic agricultural charm and mountain views, Fairbanks\' Interior university and Northern Lights lifestyle, Juneau\'s state-capital government corridor, Sitka\'s #1 safest maritime heritage, Soldotna\'s Kenai River recreation anchor, Kenai\'s coastal petrochemical and fishing economy, Homer\'s artsy Spit community at the End of the Road, or Ketchikan\'s rainforest Inside Passage tourism and maritime jobs, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Alaska moves involve frontier logistics that generic relocation guides overlook: limited interstate carrier lanes from the Lower 48, summer-only road access windows on some routes, barge and ferry final-mile requirements for Southeast island communities, extreme winter scheduling constraints, higher linehaul baselines due to distance, and Mat-Su Valley new-build driveway access on expanding acreage parcels — factors our city guides surface so you can plan with confidence.',
@@ -158,7 +158,7 @@ export const alaskaClusterContent: AlaskaClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

@@ -7,7 +7,7 @@ export const maricopaCasaGrandeAzContent: CityHubContent = {
     title:
       'Moving to Maricopa & Casa Grande, AZ (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Maricopa, Casa Grande, or the Pinal County affordability corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Maricopa, Casa Grande, or the Pinal County affordability corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to maricopa az',
       'moving to casa grande arizona',
@@ -115,7 +115,7 @@ export const maricopaCasaGrandeAzContent: CityHubContent = {
     {
       heading: 'Pinal County mover coverage across Maricopa and Casa Grande',
       paragraphs: [
-        'Pinal County is the primary jurisdiction for Maricopa and Casa Grande local mover searches — browse /local-movers/arizona/pinal for vetted companies with FMCSA data, Google ratings, and county cost context. Neighboring Coolidge, Eloy, and Florence share similar agricultural-corridor logistics and I-10 staging patterns that interstate carriers encounter on Phoenix–Tucson lanes.',
+        'Pinal County is the primary jurisdiction for Maricopa and Casa Grande local mover searches — browse /local-movers/arizona/pinal for checked companies with FMCSA data, Google ratings, and county cost context. Neighboring Coolidge, Eloy, and Florence share similar agricultural-corridor logistics and I-10 staging patterns that interstate carriers encounter on Phoenix–Tucson lanes.',
         'Interstate carriers serving Maricopa and Casa Grande frequently run California and Texas Sunbelt routes with last-mile delivery from Phoenix metro warehouses or direct I-10 corridor runs. Do not confuse the city of Maricopa in Pinal County with Maricopa County (which contains Phoenix, Scottsdale, and Buckeye) — your quote and carrier routing depend on the correct county and ZIP. Link back to /moving-to/arizona for West Valley hyper-growth context and East Valley alternatives if you are still comparing corridors statewide.',
       ],
     },
@@ -146,12 +146,12 @@ export const maricopaCasaGrandeAzContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Pinal County local movers',
-      description: 'Maricopa, Casa Grande, and Pinal corridor vetted movers with FMCSA data.',
+      description: 'Maricopa, Casa Grande, and Pinal corridor checked movers with FMCSA data.',
       href: '/local-movers/arizona/pinal',
     },
     {

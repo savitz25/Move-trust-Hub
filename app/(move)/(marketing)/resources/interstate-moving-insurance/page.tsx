@@ -314,7 +314,7 @@ export default function InterstateMovingInsurancePage() {
                       </ul>
 
                       <p className="mt-4 text-sm">
-                        <span className="font-medium text-foreground">Best for: </span>
+                        <span className="font-medium text-foreground">May suit: </span>
                         <span className="text-muted-foreground">{bestFor}</span>
                       </p>
                       <p className="mt-2 text-sm text-muted-foreground">{note}</p>
@@ -423,11 +423,11 @@ export default function InterstateMovingInsurancePage() {
 
           <section>
             <h2 className="mb-2 text-2xl font-semibold tracking-tight">
-              Claims process and best practices
+              Claims process and practical steps
             </h2>
             <p className="mb-4 leading-relaxed text-muted-foreground">
               If damage or loss occurs, reputable movers maintain transparent claims processes.
-              Track records in FMCSA data and verified reviews help identify reliable partners.
+              FMCSA records and attributed reviews provide separate facts to compare before choosing.
             </p>
             <ol className="space-y-3">
               {claimsSteps.map((step, index) => (
@@ -482,7 +482,7 @@ export default function InterstateMovingInsurancePage() {
               <Link href="/companies" className="text-primary underline underline-offset-2">
                 mover directory
               </Link>{' '}
-              to research verified companies before booking.
+              to research listed companies before booking.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <Button asChild size="lg">

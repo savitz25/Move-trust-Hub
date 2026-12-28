@@ -7,7 +7,7 @@ export const lindenhurstNyContent: CityHubContent = {
     title:
       'Moving to Lindenhurst, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lindenhurst in Suffolk County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Classic maritime village, South Shore beaches, brewery revival, downtown reinvestment. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lindenhurst in Suffolk County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Classic maritime village, South Shore beaches, brewery revival, downtown reinvestment. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lindenhurst ny',
       'lindenhurst ny movers',
@@ -167,7 +167,7 @@ export const lindenhurstNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const lindenhurstNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lindenhurst?',
       answer:
-        'From New York, New Jersey, Florida, and Pennsylvania origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canal-side or parkway-routing accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and Pennsylvania origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,600 to $12,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, canal-side or parkway-routing accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lindenhurst compare to Hicksville for moving costs?',

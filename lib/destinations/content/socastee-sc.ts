@@ -7,7 +7,7 @@ export const socasteeScContent: CityHubContent = {
     title:
       'Moving to Socastee, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Socastee? Compare FMCSA-verified movers serving inland Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Socastee? Compare movers’ FMCSA records for inland Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to socastee sc',
       'socastee movers',
@@ -24,7 +24,7 @@ export const socasteeScContent: CityHubContent = {
       '2026 interstate moving costs to Socastee SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Socastee is the Grand Strand\'s practical inland suburb — an established Horry County community between Myrtle Beach and Conway where US-501 and Highway 17 connect affordable single-family neighborhoods to Intracoastal access without oceanfront condo premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Socastee for value-oriented housing, straightforward truck access, and a residential pace minutes from the beach. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Socastee is the Grand Strand\'s practical inland suburb — an established Horry County community between Myrtle Beach and Conway where US-501 and Highway 17 connect affordable single-family neighborhoods to Intracoastal access without oceanfront condo premiums. Retirees, young families, and remote workers relocating from the Northeast and Midwest choose Socastee for value-oriented housing, straightforward truck access, and a residential pace minutes from the beach. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a three-bedroom suburban home from Pennsylvania, moving from a New Jersey townhouse, or downsizing from an Ohio ranch into a Socastee single-family neighborhood, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where US-501 summer traffic, Intracoastal-adjacent properties, and mixed-age housing stock each present different move logistics that brokers often underestimate.',
@@ -130,7 +130,7 @@ export const socasteeScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and inland Grand Strand move experience.',
+      description: '10+ checked companies with ratings, services, and inland Grand Strand move experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {
@@ -150,7 +150,7 @@ export const socasteeScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -203,7 +203,7 @@ export const socasteeScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Socastee?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $12,200 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, and season. Socastee\'s inland location generally means lower destination accessorials than oceanfront condos. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,000 to $12,200 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, and season. Socastee\'s inland location generally means lower destination accessorials than oceanfront condos. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does US-501 traffic affect Socastee moves?',

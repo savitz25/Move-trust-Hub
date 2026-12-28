@@ -7,7 +7,7 @@ export const ocalaFlContent: CityHubContent = {
     title:
       'Moving to Ocala, FL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Ocala? Compare FMCSA-verified movers serving Marion County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Ocala? Compare movers’ FMCSA records for Marion County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to ocala fl',
       'ocala movers',
@@ -26,7 +26,7 @@ export const ocalaFlContent: CityHubContent = {
       '2026 interstate moving costs to Ocala FL by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Ocala anchors Marion County\'s horse country — where equestrian estates, Silver Springs heritage, and affordable central Florida living draw a growing wave of retirees, remote workers, and families priced out of coastal metros in 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Marion County local carriers experienced with farm roads, barn tack, and suburban subdivisions along the I-75 and SR-200 corridors. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Ocala anchors Marion County\'s horse country — where equestrian estates, Silver Springs heritage, and affordable central Florida living draw a growing wave of retirees, remote workers, and families priced out of coastal metros in 2026. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Marion County local carriers experienced with farm roads, barn tack, and suburban subdivisions along the I-75 and SR-200 corridors. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a Northeast suburban home into a retirement community near The Villages corridor, relocating a Georgia household closer to Ocala\'s equestrian industry, or moving an Ohio family into a newer subdivision off SW 49th Avenue, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Ocala moves involve logistics that coastal Florida guides rarely cover: unpaved farm lanes, horse-barn equipment, long driveways off SR-40, and summer heat that affects crew scheduling on loading day — all legitimate cost drivers that should appear in writing before you book.',
@@ -131,7 +131,7 @@ export const ocalaFlContent: CityHubContent = {
     },
     {
       title: 'Browse Marion County local movers',
-      description: '10+ vetted companies with equestrian, rural, and suburban move experience.',
+      description: '10+ checked companies with equestrian, rural, and suburban move experience.',
       href: '/local-movers/florida/marion',
     },
     {
@@ -156,7 +156,7 @@ export const ocalaFlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

@@ -7,7 +7,7 @@ export const elmiraNyContent: CityHubContent = {
     title:
       'Moving to Elmira, NY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elmira in Chemung County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Highly affordable Southern Tier living, among New York\'s lowest home prices, four-season value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elmira in Chemung County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Highly affordable Southern Tier living, among New York\'s lowest home prices, four-season value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elmira ny',
       'elmira ny movers',
@@ -167,7 +167,7 @@ export const elmiraNyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const elmiraNyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Elmira?',
       answer:
-        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural driveway accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, Pennsylvania, Florida, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, rural driveway accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Elmira compare to Glens Falls for moving costs?',

@@ -7,7 +7,7 @@ export const fargoNdContent: CityHubContent = {
     title:
       'Moving to Fargo, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fargo in Cass County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. NDSU research energy, Silicon Prairie tech momentum, downtown Broadway, Island Park, Osgood, South Fargo, Woodhaven. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Fargo in Cass County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. NDSU research energy, Silicon Prairie tech momentum, downtown Broadway, Island Park, Osgood, South Fargo, Woodhaven. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to fargo nd',
       'fargo north dakota movers',
@@ -182,7 +182,7 @@ export const fargoNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const fargoNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Fargo?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Osgood or South Fargo accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Osgood or South Fargo accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Fargo compare to West Fargo for moving costs?',

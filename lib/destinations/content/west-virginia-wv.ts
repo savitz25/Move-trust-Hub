@@ -31,7 +31,7 @@ export const westVirginiaClusterContent: WestVirginiaClusterContent = {
     title:
       'Moving to West Virginia (2026) — Destination Guides, Costs & Listed Movers | Move Trust Hub',
     description:
-      'Explore West Virginia inbound moving guides for Martinsburg, Charles Town & Ranson, Shepherdstown, Morgantown, Bridgeport, Charleston, Hurricane & Teays Valley, Lewisburg, and Elkins. Affordable living, low taxes, DC commuters, WVU/tech, outdoor recreation, Ascend WV. FMCSA-verified movers, free calculator. Independent directory.',
+      'Explore West Virginia inbound moving guides for Martinsburg, Charles Town & Ranson, Shepherdstown, Morgantown, Bridgeport, Charleston, Hurricane & Teays Valley, Lewisburg, and Elkins. Affordable living, low taxes, DC commuters, WVU/tech, outdoor recreation, Ascend WV. movers’ FMCSA records, free calculator. Independent directory.',
     keywords: [
       'moving to west virginia',
       'west virginia movers',
@@ -47,7 +47,7 @@ export const westVirginiaClusterContent: WestVirginiaClusterContent = {
     canonicalPath: '/moving-to/west-virginia',
   },
   heroSubheadline:
-    'West Virginia ranks among the Mid-Atlantic\'s most compelling affordability-and-lifestyle inbound markets for 2026 — driven by Eastern Panhandle DC and Baltimore commuter spillover into Martinsburg, Charles Town, and Shepherdstown; Morgantown and Bridgeport\'s WVU and tech corridor growth; Charleston and Teays Valley\'s Kanawha Valley employment; and Lewisburg and Elkins\' mountain recreation appeal. Low property taxes, affordable housing relative to NoVA and Maryland, outdoor access across the Alleghenies, and the Ascend WV remote-worker incentive program draw households from the Northeast, California, Texas, and neighboring Virginia metros. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and trusted mover research tools.',
+    'West Virginia ranks among the Mid-Atlantic\'s most compelling affordability-and-lifestyle inbound markets for 2026 — driven by Eastern Panhandle DC and Baltimore commuter spillover into Martinsburg, Charles Town, and Shepherdstown; Morgantown and Bridgeport\'s WVU and tech corridor growth; Charleston and Teays Valley\'s Kanawha Valley employment; and Lewisburg and Elkins\' mountain recreation appeal. Low property taxes, affordable housing relative to NoVA and Maryland, outdoor access across the Alleghenies, and the Ascend WV remote-worker incentive program draw households from the Northeast, California, Texas, and neighboring Virginia metros. Our independent directory covers FMCSA-licensed interstate movers, county-level local directories, and city-specific guides with cost tables and mover research tools.',
   introParagraphs: [
     'Whether you are commuting from Martinsburg or Charles Town into the DC employment belt, enrolling near WVU in Morgantown, joining Charleston\'s Kanawha Valley healthcare and government workforce, or relocating to Lewisburg\'s walkable downtown and Greenbrier Valley scenery, the relocation fundamentals are identical: document your inventory with our free calculator, verify every carrier on FMCSA.gov, and compare movers directly on equal cubic footage before signing.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. West Virginia moves involve Appalachian logistics that generic Mid-Atlantic guides overlook: I-81 Eastern Panhandle commuter traffic windows, unfinished subdivision streets that prohibit full-size trailers, Kanawha River valley hillside access, WVU semester turnover in Morgantown, and mountain gravel-driveway shuttle requirements in Lewisburg and Elkins — factors our city guides surface so you can plan with confidence.',
@@ -153,7 +153,7 @@ export const westVirginiaClusterContent: WestVirginiaClusterContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

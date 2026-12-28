@@ -7,7 +7,7 @@ export const americanForkUtContent: CityHubContent = {
     title:
       'Moving to American Fork, UT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to American Fork in Utah County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Balanced walkable hybrid, American Fork Canyon, Alpine Highway corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to American Fork in Utah County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Balanced walkable hybrid, American Fork Canyon, Alpine Highway corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to american fork ut',
       'american fork utah movers',
@@ -182,7 +182,7 @@ export const americanForkUtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const americanForkUtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to American Fork?',
       answer:
-        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, American Fork Canyon or Alpine Highway accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Arizona, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $13,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, American Fork Canyon or Alpine Highway accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does American Fork compare to Lehi for moving costs?',

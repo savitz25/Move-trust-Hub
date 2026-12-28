@@ -7,7 +7,7 @@ export const boulderCoContent: CityHubContent = {
     title:
       'Moving to Boulder, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Boulder? Compare FMCSA-verified movers serving Boulder County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Flatirons, Pearl Street, tech startups, premium Front Range market. Independent directory.',
+      'Planning a move to Boulder? Compare movers’ FMCSA records for Boulder County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Flatirons, Pearl Street, tech startups, premium Front Range market. Independent directory.',
     keywords: [
       'moving to boulder co',
       'boulder movers',
@@ -167,7 +167,7 @@ export const boulderCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

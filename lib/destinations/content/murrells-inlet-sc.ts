@@ -7,7 +7,7 @@ export const murrellsInletScContent: CityHubContent = {
     title:
       'Moving to Murrells Inlet, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Murrells Inlet? Compare FMCSA-verified movers serving Georgetown and Horry counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Murrells Inlet? Compare movers’ FMCSA records for Georgetown and Horry counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to murrells inlet sc',
       'murrells inlet movers',
@@ -24,7 +24,7 @@ export const murrellsInletScContent: CityHubContent = {
       '2026 interstate moving costs to Murrells Inlet SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Murrells Inlet is widely known as the Seafood Capital of South Carolina — a marsh-front community where the MarshWalk dining district, inlet boating culture, and Georgetown County waterfront living draw retirees and families from across the Northeast and Midwest. Spanning both Georgetown and Horry counties, this southern Grand Strand hub combines dockside restaurants, golf communities, and marsh-view homes with direct access to Brookgreen Gardens and the Waccamaw Neck. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted local carriers in both counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Murrells Inlet is widely known as the Seafood Capital of South Carolina — a marsh-front community where the MarshWalk dining district, inlet boating culture, and Georgetown County waterfront living draw retirees and families from across the Northeast and Midwest. Spanning both Georgetown and Horry counties, this southern Grand Strand hub combines dockside restaurants, golf communities, and marsh-view homes with direct access to Brookgreen Gardens and the Waccamaw Neck. Our independent directory lets you compare FMCSA-licensed interstate movers and checked local carriers in both counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating a full household from New York, moving a marsh-front patio inventory from Pennsylvania, or downsizing from a Midwest suburban home into a Murrells Inlet golf community, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where MarshWalk-adjacent deliveries, inlet dock access, and county-line jurisdictional questions can make or break your delivery day if they are not priced upfront.',
@@ -116,7 +116,7 @@ export const murrellsInletScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Murrells Inlet corridor',
       paragraphs: [
-        'Murrells Inlet spans Georgetown County and Horry County, making dual-county mover research worthwhile. Georgetown County covers the marsh-front Waccamaw Neck and much of the MarshWalk corridor; Horry County serves Garden City Beach spillover and northern inlet neighborhoods. Our Georgetown County and Horry County directories list vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Murrells Inlet spans Georgetown County and Horry County, making dual-county mover research worthwhile. Georgetown County covers the marsh-front Waccamaw Neck and much of the MarshWalk corridor; Horry County serves Garden City Beach spillover and northern inlet neighborhoods. Our Georgetown County and Horry County directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Georgetown or Horry County local crew for final-mile shuttle service when your marsh-front or gated community requires it.',
         'Confirm your closing address ZIP code (29576) and which county your property falls under before booking — it affects which local movers are best positioned for final delivery and which HOA rules apply to your move-in window.',
       ],
@@ -130,12 +130,12 @@ export const murrellsInletScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and southern Strand move experience.',
+      description: '10+ checked companies with ratings, services, and southern Strand move experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {
       title: 'Browse Georgetown County local movers',
-      description: 'Vetted movers serving the MarshWalk corridor and Waccamaw Neck waterfront communities.',
+      description: 'Checked movers serving the MarshWalk corridor and Waccamaw Neck waterfront communities.',
       href: '/local-movers/south-carolina/georgetown',
     },
     {
@@ -155,7 +155,7 @@ export const murrellsInletScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -208,7 +208,7 @@ export const murrellsInletScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Murrells Inlet?',
       answer:
-        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, marsh-front accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,100 to $12,400 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, marsh-front accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'What logistics affect Murrells Inlet marsh-front moves?',

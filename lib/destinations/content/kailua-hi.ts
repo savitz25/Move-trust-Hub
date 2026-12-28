@@ -7,7 +7,7 @@ export const kailuaHiContent: CityHubContent = {
     title:
       'Moving to Kailua, HI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Kailua in Honolulu County? Compare FMCSA-verified movers, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Windward beach lifestyle · walkable town center. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Kailua in Honolulu County? Compare movers’ FMCSA records, estimate mainland-to-Hawaii container shipping costs with our free calculator, and research carriers in our independent directory. Windward beach lifestyle · walkable town center. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to kailua hi',
       'kailua hi movers',
@@ -174,7 +174,7 @@ export const kailuaHiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -221,7 +221,7 @@ export const kailuaHiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Kailua?',
       answer:
-        'From California, Washington, Texas, and Arizona origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $10,500 – $18,500 for full-service container transport in 2026. Final price depends on volume, packing, harbor drayage, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Washington, Texas, and Arizona origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $10,500 – $18,500 for full-service container transport in 2026. Final price depends on volume, packing, harbor drayage, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Kailua compare to Honolulu for moving costs?',

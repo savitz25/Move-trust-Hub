@@ -7,7 +7,7 @@ export const elkinsWvContent: CityHubContent = {
     title:
       'Moving to Elkins, WV (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Elkins in Randolph County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Mountain town charm, affordable historic homes, Monongahela National Forest outdoor lifestyle, strong community vibe. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Elkins in Randolph County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Mountain town charm, affordable historic homes, Monongahela National Forest outdoor lifestyle, strong community vibe. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to elkins wv',
       'elkins wv movers',
@@ -222,7 +222,7 @@ export const elkinsWvContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -275,7 +275,7 @@ export const elkinsWvContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Elkins?',
       answer:
-        'From Virginia, Pennsylvania, Ohio, Maryland, North Carolina, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,900 to $10,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or mountain accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Virginia, Pennsylvania, Ohio, Maryland, North Carolina, California, and Texas origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,900 to $10,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, historic or mountain accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Elkins compare to Lewisburg for moving costs?',

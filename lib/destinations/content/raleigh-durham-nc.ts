@@ -7,7 +7,7 @@ export const raleighDurhamNcContent: CityHubContent = {
     title:
       'Moving to Raleigh & Durham, NC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Raleigh or Durham? Compare FMCSA-verified movers serving Wake and Durham counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Raleigh or Durham? Compare movers’ FMCSA records for Wake and Durham counties, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to raleigh durham nc',
       'raleigh movers',
@@ -25,7 +25,7 @@ export const raleighDurhamNcContent: CityHubContent = {
       '2026 interstate moving costs to Raleigh & Durham NC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Raleigh and Durham — anchors of North Carolina\'s Research Triangle — combine tech and biotech employment, university-driven talent pipelines, top-rated Wake County schools, and neighborhoods from downtown Raleigh towers to Durham\'s revitalized warehouse district and Cary\'s family suburbs. New York, New Jersey, California, and Florida consistently rank among the largest origin states for corporate transferees, young professionals, and families priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Wake and Durham County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Raleigh and Durham — anchors of North Carolina\'s Research Triangle — combine tech and biotech employment, university-driven talent pipelines, top-rated Wake County schools, and neighborhoods from downtown Raleigh towers to Durham\'s revitalized warehouse district and Cary\'s family suburbs. New York, New Jersey, California, and Florida consistently rank among the largest origin states for corporate transferees, young professionals, and families priced out of coastal metros. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Wake and Durham County local carriers. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are accepting a tech or biotech transfer into the Research Triangle, relocating from California or New York for lower housing costs and highly rated schools, or moving a young family from New Jersey into a Cary or North Hills suburban community, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Research Triangle moves involve Piedmont logistics that generic state guides overlook: I-40 and I-540 beltway congestion, downtown Raleigh high-rise COI requirements, Durham historic-district shuttle trucks, and university-and-tech hiring cycles (May–August) that compress delivery windows — all legitimate cost drivers that should appear in writing before you book.',
@@ -116,7 +116,7 @@ export const raleighDurhamNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Research Triangle',
       paragraphs: [
-        'Wake County is the primary jurisdiction for Raleigh, Cary, Apex, Morrisville, North Hills, and the region\'s highest-volume suburban growth corridor. Durham County covers Durham proper, Research Triangle Park-adjacent employment centers, and the revitalized downtown warehouse district. Orange County serves Chapel Hill and university-adjacent communities for households prioritizing walkable college-town inventory and UNC proximity. Our Wake and Durham County directories list vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and new-build subdivision deliveries.',
+        'Wake County is the primary jurisdiction for Raleigh, Cary, Apex, Morrisville, North Hills, and the region\'s highest-volume suburban growth corridor. Durham County covers Durham proper, Research Triangle Park-adjacent employment centers, and the revitalized downtown warehouse district. Orange County serves Chapel Hill and university-adjacent communities for households prioritizing walkable college-town inventory and UNC proximity. Our Wake and Durham County directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols and new-build subdivision deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, California, and Florida into the Piedmont. Pair a reputable interstate linehaul carrier with a Wake or Durham County local crew for final-mile shuttle service when your historic street, gated community, or downtown loft requires it. Cross-link to our Charlotte and Mooresville guides if you are still deciding between banking-corridor Charlotte, Lake Norman lakefront, and Research Triangle tech employment.',
       ],
     },
@@ -172,7 +172,7 @@ export const raleighDurhamNcContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

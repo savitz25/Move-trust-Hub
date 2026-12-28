@@ -7,7 +7,7 @@ export const oliveBranchMsContent: CityHubContent = {
     title:
       'Moving to Olive Branch, MS (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Olive Branch in DeSoto County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Mississippi boomtown, Memphis border, low taxes, suburban value. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Olive Branch in DeSoto County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Fastest-growing Mississippi boomtown, Memphis border, low taxes, suburban value. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to olive branch ms',
       'olive branch ms movers',
@@ -190,7 +190,7 @@ export const oliveBranchMsContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -237,7 +237,7 @@ export const oliveBranchMsContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Olive Branch?',
       answer:
-        'From Tennessee, Arkansas, Louisiana, and Alabama origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, new-build or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Tennessee, Arkansas, Louisiana, and Alabama origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $10,000 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, new-build or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Olive Branch compare to Madison for moving costs?',

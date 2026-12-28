@@ -18,7 +18,7 @@ const HUB_BADGES: Record<HubId, { label: string; detail: string; href?: string }
       href: '/resources/fmcsa',
     },
     {
-      label: 'How we vet movers',
+      label: 'How we check movers',
       detail: 'USDOT, active authority, insurance, and out-of-service checks — curated, not scraped',
       href: '/about/methodology#how-we-vet',
     },
@@ -30,12 +30,12 @@ const HUB_BADGES: Record<HubId, { label: string; detail: string; href?: string }
     { label: 'Verify Yourself', detail: 'Confirm licensing on FMCSA.gov before booking', href: '/verify-dot' },
   ],
   lender: [
-    { label: 'NMLS Verified', detail: 'License checks via NMLS Consumer Access' },
-    { label: 'FDIC BankFind Sourced', detail: 'Bank data verified against FDIC records' },
+    { label: 'NMLS record checked', detail: 'License checks via NMLS Consumer Access' },
+    { label: 'FDIC BankFind sourced', detail: 'Bank data checked against FDIC records' },
     { label: 'CFPB Data', detail: 'Complaint transparency from public CFPB records' },
   ],
   insurance: [
-    { label: 'DOI Verified', detail: 'State Department of Insurance license checks' },
+    { label: 'DOI license checked', detail: 'State Department of Insurance license checks' },
     { label: 'NAIC Standards', detail: 'Aligned with national insurance oversight' },
   ],
 };

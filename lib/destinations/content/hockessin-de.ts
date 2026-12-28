@@ -7,7 +7,7 @@ export const hockessinDeContent: CityHubContent = {
     title:
       'Moving to Hockessin, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hockessin in New Castle County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Affluent wooded sanctuary, PA border estates, Limestone Hills. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hockessin in New Castle County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Affluent wooded sanctuary, PA border estates, Limestone Hills. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hockessin de',
       'hockessin de movers',
@@ -167,7 +167,7 @@ export const hockessinDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -220,7 +220,7 @@ export const hockessinDeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hockessin?',
       answer:
-        'From New York, New Jersey, Pennsylvania, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,500 for full-service interstate transport in 2026. Hockessin estate inventory often exceeds standard suburban volume — final price depends on exact cubic footage, specialty items, long-drive accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Pennsylvania, California, Texas, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,500 for full-service interstate transport in 2026. Hockessin estate inventory often exceeds standard suburban volume — final price depends on exact cubic footage, specialty items, long-drive accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Hockessin compare to Newark for moving costs?',

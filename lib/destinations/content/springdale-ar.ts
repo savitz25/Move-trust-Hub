@@ -7,7 +7,7 @@ export const springdaleArContent: CityHubContent = {
     title:
       'Moving to Springdale, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Springdale, Tyson Foods HQ and affordable NWA entry point? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Industrial strength, Arvest Ballpark. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Springdale, Tyson Foods HQ and affordable NWA entry point? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Industrial strength, Arvest Ballpark. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to springdale ar',
       'springdale arkansas movers',
@@ -28,7 +28,7 @@ export const springdaleArContent: CityHubContent = {
     'Springdale — home to Tyson Foods headquarters, Northwest Arkansas\'s industrial and logistics backbone, and Arvest Ballpark community energy — draws Texas, Oklahoma, Missouri, and California working families with strong manufacturing employment, diverse neighborhoods, and easy I-49 access to Bentonville, Rogers, and Fayetteville. Our independent directory lets you compare FMCSA-licensed interstate movers serving Springdale, Johnson, Elm Springs, and Washington County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Springdale ranks among the highest-intent affordable relocation destinations in Northwest Arkansas for 2026 — a working-family city with one of the strongest regional economies outside Bentonville\'s corporate premium corridor. Whether you are relocating from Dallas, Oklahoma City, Tulsa, Kansas City, or coastal metros for Tyson Foods supply-chain jobs, logistics careers, healthcare hiring, or NWA affordability, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Springdale, Johnson, Elm Springs, and surrounding Washington County communities along the I-49 corridor. Interstate shipments into Springdale frequently involve industrial-area delivery scheduling, new-build subdivision shuttle requirements on the city\'s expanding east and south sides, diverse multilingual neighborhood access needs, and summer peak-season demand across the broader NWA market — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -153,12 +153,12 @@ export const springdaleArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Washington County local movers',
-      description: 'Springdale and Fayetteville vetted movers with FMCSA data and ratings.',
+      description: 'Springdale and Fayetteville checked movers with FMCSA data and ratings.',
       href: '/local-movers/arkansas/washington',
     },
     {
@@ -175,7 +175,7 @@ export const springdaleArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,200 comparing four FMCSA-verified carriers on the same inventory. The east Springdale shuttle truck requirement for our new subdivision was quoted upfront instead of surprising us on delivery day.',
+        'We saved $1,200 comparing four carriers’ FMCSA records on the same inventory. The east Springdale shuttle truck requirement for our new subdivision was quoted upfront instead of surprising us on delivery day.',
       name: 'Carlos & Maria G.',
       detail: 'Relocated from Dallas to Springdale · June 2026',
     },
@@ -211,7 +211,7 @@ export const springdaleArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Springdale?',
       answer:
-        'From Texas, Oklahoma, Missouri, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Oklahoma, Missouri, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, shuttle or long-carry fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

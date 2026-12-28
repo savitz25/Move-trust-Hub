@@ -7,7 +7,7 @@ export const atlanticBeachScContent: CityHubContent = {
     title:
       'Moving to Atlantic Beach, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Atlantic Beach? Compare FMCSA-verified movers serving Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Atlantic Beach? Compare movers’ FMCSA records for Horry County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to atlantic beach sc',
       'atlantic beach sc movers',
@@ -24,7 +24,7 @@ export const atlanticBeachScContent: CityHubContent = {
       '2026 interstate moving costs to Atlantic Beach SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Atlantic Beach stands as one of the Grand Strand\'s most historically significant coastal communities — a compact oceanfront town with deep cultural heritage between North Myrtle Beach and Crescent Beach. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Horry County local carriers serving Atlantic Beach\'s oceanfront grid, residential side streets, and spillover neighborhoods along US-17. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Atlantic Beach stands as one of the Grand Strand\'s most historically significant coastal communities — a compact oceanfront town with deep cultural heritage between North Myrtle Beach and Crescent Beach. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Horry County local carriers serving Atlantic Beach\'s oceanfront grid, residential side streets, and spillover neighborhoods along US-17. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are relocating from a Northeast city into an Atlantic Beach oceanfront cottage, moving a family household into a renovated home near the town center, or delivering furniture to a property tied to generations of Grand Strand heritage, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence matters in a market where compact historic grids, limited summer truck parking, and proximity to Cherry Grove and North Myrtle Beach tourism traffic can affect delivery logistics if your carrier has not planned the route carefully.',
@@ -130,7 +130,7 @@ export const atlanticBeachScContent: CityHubContent = {
     },
     {
       title: 'Browse Horry County local movers',
-      description: '10+ vetted companies with ratings, services, and historic beach-town delivery experience.',
+      description: '10+ checked companies with ratings, services, and historic beach-town delivery experience.',
       href: '/local-movers/south-carolina/horry',
     },
     {
@@ -150,7 +150,7 @@ export const atlanticBeachScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -218,7 +218,7 @@ export const atlanticBeachScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Atlantic Beach?',
       answer:
-        'From Northeast, Mid-Atlantic, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle and stair accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast, Mid-Atlantic, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,500 for full-service interstate transport in 2026–2027. Final price depends on exact volume, packing services, shuttle and stair accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Why is parking challenging for Atlantic Beach moves in summer?',

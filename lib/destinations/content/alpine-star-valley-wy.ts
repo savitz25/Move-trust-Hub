@@ -7,7 +7,7 @@ export const alpineStarValleyWyContent: CityHubContent = {
     title:
       'Moving to Alpine & Star Valley, WY (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Alpine or Star Valley in Lincoln County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-growth Palisades Reservoir escape, Alpine, Afton, Star Valley, Idaho-border spillover. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Alpine or Star Valley in Lincoln County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-growth Palisades Reservoir escape, Alpine, Afton, Star Valley, Idaho-border spillover. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to alpine wy',
       'star valley wyoming movers',
@@ -182,7 +182,7 @@ export const alpineStarValleyWyContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const alpineStarValleyWyContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Alpine & Star Valley?',
       answer:
-        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Alpine village or Star Valley accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Alpine village or Star Valley accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Star Valley compare to Jackson for moving costs?',

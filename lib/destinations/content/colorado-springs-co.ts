@@ -7,7 +7,7 @@ export const coloradoSpringsCoContent: CityHubContent = {
     title:
       'Moving to Colorado Springs, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Colorado Springs? Compare FMCSA-verified movers serving El Paso County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Pikes Peak, military corridors, Garden of the Gods. Independent directory. No affiliation with listed companies.',
+      'Planning a move to Colorado Springs? Compare movers’ FMCSA records for El Paso County, estimate interstate costs with our free calculator, and research carriers in our independent directory. Pikes Peak, military corridors, Garden of the Gods. Independent directory. No affiliation with listed companies.',
     keywords: [
       'moving to colorado springs co',
       'colorado springs movers',
@@ -167,7 +167,7 @@ export const coloradoSpringsCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

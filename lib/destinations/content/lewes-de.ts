@@ -7,7 +7,7 @@ export const lewesDeContent: CityHubContent = {
     title:
       'Moving to Lewes, DE (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Lewes at Cape Henlopen? Compare FMCSA-verified movers, estimate Sussex County coastal costs with our free calculator, and research carriers in our independent directory. Historic Lewes, Cape Region, quiet luxury. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Lewes at Cape Henlopen? Compare movers’ FMCSA records, estimate Sussex County coastal costs with our free calculator, and research carriers in our independent directory. Historic Lewes, Cape Region, quiet luxury. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to lewes de',
       'lewes delaware movers',
@@ -172,7 +172,7 @@ export const lewesDeContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -225,7 +225,7 @@ export const lewesDeContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Lewes?',
       answer:
-        'From Pennsylvania, New York, New Jersey, Maryland, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Pine Creek or Cape Region accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Pennsylvania, New York, New Jersey, Maryland, Virginia, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,500 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Pine Creek or Cape Region accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Lewes compare to Rehoboth Beach for moving costs?',

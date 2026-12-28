@@ -7,7 +7,7 @@ export const fortCollinsCoContent: CityHubContent = {
     title:
       'Moving to Fort Collins, CO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Fort Collins? Compare FMCSA-verified movers serving Larimer County, estimate interstate costs with our free calculator, and research carriers in our independent directory. CSU, Old Town, craft beer, bike trails. Independent directory. No affiliation with listed companies.',
+      'Planning a move to Fort Collins? Compare movers’ FMCSA records for Larimer County, estimate interstate costs with our free calculator, and research carriers in our independent directory. CSU, Old Town, craft beer, bike trails. Independent directory. No affiliation with listed companies.',
     keywords: [
       'moving to fort collins co',
       'fort collins movers',
@@ -167,7 +167,7 @@ export const fortCollinsCoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {

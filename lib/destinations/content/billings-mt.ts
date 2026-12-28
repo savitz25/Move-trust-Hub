@@ -7,7 +7,7 @@ export const billingsMtContent: CityHubContent = {
     title:
       'Moving to Billings, MT (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Billings in Yellowstone County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Montana\'s largest city, energy-sector economic powerhouse, West End and Rimrock neighborhoods, Yellowstone River corridor. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Billings in Yellowstone County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Montana\'s largest city, energy-sector economic powerhouse, West End and Rimrock neighborhoods, Yellowstone River corridor. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to billings mt',
       'billings montana movers',
@@ -182,7 +182,7 @@ export const billingsMtContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const billingsMtContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Billings?',
       answer:
-        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Rimrock or West End accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Washington, Idaho, California, Texas, Colorado, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $7,000 to $11,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Rimrock or West End accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Billings compare to Bozeman for moving costs?',

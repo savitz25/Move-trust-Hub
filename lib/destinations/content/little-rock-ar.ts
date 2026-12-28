@@ -7,7 +7,7 @@ export const littleRockArContent: CityHubContent = {
     title:
       'Moving to Little Rock, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Little Rock or Pulaski County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. State capital, riverfront, government, banking, healthcare jobs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Little Rock or Pulaski County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. State capital, riverfront, government, banking, healthcare jobs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to little rock ar',
       'little rock arkansas movers',
@@ -28,7 +28,7 @@ export const littleRockArContent: CityHubContent = {
     'Little Rock anchors central Arkansas as the state capital — a riverfront city where government agencies, banking headquarters, Baptist Health and UAMS healthcare campuses, and a revitalized downtown draw Texas, Tennessee, Missouri, and California households seeking professional employment, Arkansas River Trail recreation, and urban amenities without coastal price tags. Hillcrest bungalows, West Little Rock subdivisions, and North Little Rock river views each offer distinct relocation profiles on the I-30 and I-40 corridors. Our independent directory lets you compare FMCSA-licensed interstate movers serving Little Rock, Pulaski County, and the greater central Arkansas metro. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Little Rock remains one of the highest-intent inbound moving markets in central Arkansas for 2026 — a state-capital employment hub that competes with Northwest Arkansas for professional relocations while offering riverfront lifestyle, historic neighborhood character, and I-40 connectivity to Memphis, Dallas, and beyond. Whether you are relocating from Houston, Dallas, Nashville, Memphis, or Southern California for government transfers, healthcare hiring, banking careers, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Little Rock, North Little Rock, Sherwood, Maumelle, and surrounding Pulaski County communities along the Arkansas River corridor. Interstate shipments into Little Rock often involve downtown high-rise elevator reservations, riverfront parking constraints, Hillcrest narrow-street access, West Little Rock HOA move-in scheduling, and summer peak-season demand on I-30 and I-40 carrier lanes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -160,7 +160,7 @@ export const littleRockArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -182,7 +182,7 @@ export const littleRockArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,800 comparing four FMCSA-verified carriers on the same inventory for our West Little Rock closing. The HOA move-in certificate and gate code coordination were handled smoothly — our carrier had done Pulaski County gated-community deliveries before.',
+        'We saved $1,800 comparing four carriers’ FMCSA records on the same inventory for our West Little Rock closing. The HOA move-in certificate and gate code coordination were handled smoothly — our carrier had done Pulaski County gated-community deliveries before.',
       name: 'Angela & Michael B.',
       detail: 'Relocated from Texas to Little Rock · June 2026',
     },
@@ -218,7 +218,7 @@ export const littleRockArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Little Rock?',
       answer:
-        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, elevator or long-carry fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Tennessee, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,700 to $8,900 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, elevator or long-carry fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

@@ -7,7 +7,7 @@ export const horaceNdContent: CityHubContent = {
     title:
       'Moving to Horace, ND (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Horace in Cass County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Explosive growth south of Fargo, luxury lots, custom homes, acreage subdivisions. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Horace in Cass County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Explosive growth south of Fargo, luxury lots, custom homes, acreage subdivisions. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to horace nd',
       'horace north dakota movers',
@@ -182,7 +182,7 @@ export const horaceNdContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const horaceNdContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Horace?',
       answer:
-        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, luxury-lot or acreage accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Minnesota, South Dakota, Montana, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,200 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, luxury-lot or acreage accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Horace compare to West Fargo for moving costs?',

@@ -7,7 +7,7 @@ export const spartanburgScContent: CityHubContent = {
     title:
       'Moving to Spartanburg, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Spartanburg or the I-85 Upstate corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. BMW, Michelin, logistics jobs, Wofford & USC Upstate. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Spartanburg or the I-85 Upstate corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. BMW, Michelin, logistics jobs, Wofford & USC Upstate. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to spartanburg sc',
       'spartanburg movers',
@@ -29,7 +29,7 @@ export const spartanburgScContent: CityHubContent = {
     'Spartanburg anchors South Carolina\'s I-85 automotive and logistics corridor — home to BMW\'s largest U.S. manufacturing footprint in Greer, dense Michelin and GE supplier employment, and a growing warehousing sector that draws manufacturing professionals and families from Charlotte, Atlanta, and the Northeast at housing costs well below big-metro premiums. Wofford College, Converse University, and USC Upstate add a strong higher-education base, while Greer, Boiling Springs, and Duncan deliver affordable suburban living minutes from industrial employers. Our independent directory lets you compare FMCSA-licensed interstate movers serving Spartanburg County and the greater Greenville–Spartanburg Upstate. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Spartanburg and its I-85 suburbs rank among the fastest-growing inbound moving destinations in South Carolina\'s Upstate for 2026. Whether you are relocating on a BMW or Michelin supplier transfer from New York or Ohio, accepting a logistics or manufacturing role along the Greer industrial corridor, or moving a young family from Florida into an affordable Boiling Springs subdivision, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why manufacturing families and corporate transferees use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why manufacturing families and corporate transferees use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Spartanburg, Greer, Boiling Springs, Duncan, Lyman, and surrounding Spartanburg County communities — with corridor context for Greenville County spillover and Cherokee County (Gaffney) links along the same I-85 manufacturing belt. Interstate shipments into the Upstate often involve corporate relocation season scheduling, new-build subdivision shuttle requirements, and fiscal-year hiring peaks that tighten carrier availability — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/south-carolina.',
   ],
   routeLinks: [
@@ -118,7 +118,7 @@ export const spartanburgScContent: CityHubContent = {
       heading: 'County-level mover coverage across the Spartanburg corridor',
       paragraphs: [
         'Spartanburg County is the primary jurisdiction for Spartanburg, Greer, Boiling Springs, Duncan, Lyman, Wellford, and the full I-85 automotive and logistics belt. Cherokee County to the east covers Gaffney and additional industrial spillover where Spartanburg and Greenville regional crews frequently cross county lines. Greenville County neighbors Spartanburg to the west — many households commute between counties, and interstate carriers often stage deliveries from shared Upstate hubs serving both markets.',
-        'Our Spartanburg County directory lists 5–10 vetted local and regional movers with FMCSA licensing, Google ratings, and county cost guides experienced with BMW-corridor corporate relocations and Greer subdivision deliveries. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and Ohio into the Carolinas Piedmont. Pair a reputable interstate linehaul carrier with a Spartanburg County local crew for final-mile shuttle service when your Greer subdivision or gated community requires it. Cross-link to our Greenville, Myrtle Beach, and Hilton Head guides if you are still deciding between Upstate manufacturing affordability, Grand Strand coastal living, and Lowcountry island retirement.',
+        'Our Spartanburg County directory lists 5–10 checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides experienced with BMW-corridor corporate relocations and Greer subdivision deliveries. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Florida, and Ohio into the Carolinas Piedmont. Pair a reputable interstate linehaul carrier with a Spartanburg County local crew for final-mile shuttle service when your Greer subdivision or gated community requires it. Cross-link to our Greenville, Myrtle Beach, and Hilton Head guides if you are still deciding between Upstate manufacturing affordability, Grand Strand coastal living, and Lowcountry island retirement.',
       ],
     },
   ],
@@ -154,12 +154,12 @@ export const spartanburgScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Spartanburg County local movers',
-      description: '10 vetted companies with Greer, Spartanburg, and I-85 corridor experience.',
+      description: '10 checked companies with Greer, Spartanburg, and I-85 corridor experience.',
       href: '/local-movers/south-carolina/spartanburg',
     },
     {
@@ -186,7 +186,7 @@ export const spartanburgScContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our BMW supplier relocation from Ohio required inventory accuracy and a tight summer closing window. Comparing four FMCSA-verified carriers on identical cubic footage saved us $1,900 — and the Greer subdivision shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'Our BMW supplier relocation from Ohio required inventory accuracy and a tight summer closing window. Comparing four carriers’ FMCSA records on identical cubic footage saved us $1,900 — and the Greer subdivision shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Rachel & David M.',
       detail: 'Manufacturing relocation from Ohio to Greer · June 2026',
     },
@@ -222,7 +222,7 @@ export const spartanburgScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Spartanburg?',
       answer:
-        'From New York, New Jersey, Florida, and Ohio origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, corporate relocation timing, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From New York, New Jersey, Florida, and Ohio origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, corporate relocation timing, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to South Carolina?',

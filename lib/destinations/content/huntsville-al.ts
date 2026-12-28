@@ -7,7 +7,7 @@ export const huntsvilleAlContent: CityHubContent = {
     title:
       'Moving to Huntsville, AL (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Huntsville or the Rocket City corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. NASA, Redstone Arsenal, defense/aerospace/biotech. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Huntsville or the Rocket City corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. NASA, Redstone Arsenal, defense/aerospace/biotech. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to huntsville al',
       'huntsville movers',
@@ -29,28 +29,28 @@ export const huntsvilleAlContent: CityHubContent = {
     'Huntsville — the Rocket City — anchors North Alabama\'s defense, aerospace, and biotech boom with NASA Marshall Space Flight Center, Redstone Arsenal, Cummings Research Park, and a dense contractor ecosystem drawing high-earning engineers from California, Texas, Florida, and Georgia. Downtown revitalization, Bridge Street Town Centre, and the U.S. Space & Rocket Center give the metro cultural depth rare for a mid-size Southern market, while spillover demand pushes families into Madison\'s top-rated school suburbs and Athens\' affordable Limestone County subdivisions. Our independent directory lets you compare FMCSA-licensed interstate movers serving Madison County and the greater Huntsville corridor. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Huntsville and its North Alabama suburbs rank among the fastest-growing inbound moving destinations in the Southeast for 2026. Whether you are relocating on a Redstone Arsenal or NASA contractor transfer from San Diego, Austin, Tampa, or Atlanta, accepting a defense or aerospace role at Cummings Research Park, or joining Huntsville\'s expanding biotech cluster, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why engineers and defense families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why engineers and defense families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Huntsville, Madison, Athens, and surrounding Madison, Limestone, and Morgan County communities, with corridor context for I-565 and I-65 lane deliveries shared across the Rocket City metro. Interstate shipments into Huntsville often involve Redstone Arsenal security coordination, new-build subdivision shuttle requirements in Research Park-adjacent neighborhoods, and summer peak-season demand on dedicated Tennessee Valley carrier routes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/alabama.',
   ],
   routeLinks: [
     {
       label: 'California → Huntsville',
-      href: '/from-california-to-huntsville',
+      href: '/moving-to/alabama/huntsville-al',
       miles: '≈2,100 miles',
     },
     {
       label: 'Texas → Huntsville',
-      href: '/from-texas-to-huntsville',
+      href: '/moving-to/alabama/huntsville-al',
       miles: '≈650 miles',
     },
     {
       label: 'Florida → Huntsville',
-      href: '/from-florida-to-huntsville',
+      href: '/moving-to/alabama/huntsville-al',
       miles: '≈550 miles',
     },
     {
       label: 'Georgia → Huntsville',
-      href: '/from-georgia-to-huntsville',
+      href: '/moving-to/alabama/huntsville-al',
       miles: '≈190 miles',
     },
   ],
@@ -161,7 +161,7 @@ export const huntsvilleAlContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -183,7 +183,7 @@ export const huntsvilleAlContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'Our Redstone Arsenal contractor relocation from San Diego required a tight closing window. Comparing four FMCSA-verified carriers on identical inventory saved us $2,100 — and the Research Park shuttle fee was quoted upfront instead of surprising us on delivery day.',
+        'Our Redstone Arsenal contractor relocation from San Diego required a tight closing window. Comparing four carriers’ FMCSA records on identical inventory saved us $2,100 — and the Research Park shuttle fee was quoted upfront instead of surprising us on delivery day.',
       name: 'Rachel & David M.',
       detail: 'Defense contractor relocation from California to Huntsville · June 2026',
     },
@@ -219,7 +219,7 @@ export const huntsvilleAlContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Huntsville?',
       answer:
-        'From California, Texas, Florida, and Georgia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, Arsenal coordination, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From California, Texas, Florida, and Georgia origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,800 to $10,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, stair or shuttle fees, Arsenal coordination, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Alabama?',

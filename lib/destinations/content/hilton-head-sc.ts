@@ -7,7 +7,7 @@ export const hiltonHeadScContent: CityHubContent = {
     title:
       'Moving to Hilton Head, SC (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Hilton Head Island? Compare FMCSA-verified movers serving Beaufort County, estimate premium Lowcountry interstate costs with our free calculator, and research carriers in our independent directory. Sea Pines, Palmetto Dunes, and bridge-access neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Hilton Head Island? Compare movers’ FMCSA records for Beaufort County, estimate premium Lowcountry interstate costs with our free calculator, and research carriers in our independent directory. Sea Pines, Palmetto Dunes, and bridge-access neighborhood logistics covered. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to hilton head sc',
       'hilton head island movers',
@@ -25,7 +25,7 @@ export const hiltonHeadScContent: CityHubContent = {
       '2026 interstate moving costs to Hilton Head SC by home size – Move Trust Hub',
   },
   heroSubheadline:
-    'Hilton Head Island — South Carolina\'s premier coastal resort destination — draws Northeast retirees, second-home buyers, and golf enthusiasts to world-class fairways, Atlantic beaches, high-end dining, and a relaxed Lowcountry lifestyle behind gated communities and bridge-only island access. Beaufort County\'s premium inbound market commands higher moving budgets than most Carolina metros, but delivers marsh-front tranquility, championship golf, and walkable village districts unmatched on the Southeast coast. Our independent directory lets you compare FMCSA-licensed interstate movers and vetted Beaufort County local carriers serving ZIP 29928. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
+    'Hilton Head Island — South Carolina\'s premier coastal resort destination — draws Northeast retirees, second-home buyers, and golf enthusiasts to world-class fairways, Atlantic beaches, high-end dining, and a relaxed Lowcountry lifestyle behind gated communities and bridge-only island access. Beaufort County\'s premium inbound market commands higher moving budgets than most Carolina metros, but delivers marsh-front tranquility, championship golf, and walkable village districts unmatched on the Southeast coast. Our independent directory lets you compare FMCSA-licensed interstate movers and checked Beaufort County local carriers serving ZIP 29928. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Whether you are downsizing from a New Jersey estate into a Sea Pines villa, relocating a Chicago household into a Palmetto Dunes golf community home, or delivering art, antiques, and designer furnishings into a Harbour Town waterfront property, the fundamentals are the same: document your inventory accurately, verify every carrier on FMCSA.gov, and compare quotes built on equal cubic footage before you sign a bill of lading.',
     'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. Hilton Head moves involve Lowcountry logistics that generic coastal guides overlook: bridge-access timing across the Cross Island Parkway and William Hilton Parkway corridors, gated-community shuttle requirements when 53-foot trailers cannot clear guard gates, hurricane-season contingency planning from June through November, and HOA move-in certificates at premier golf enclaves — all legitimate cost drivers that should appear in writing before you book.',
@@ -186,7 +186,7 @@ export const hiltonHeadScContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -249,7 +249,7 @@ export const hiltonHeadScContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Hilton Head?',
       answer:
-        'From Northeast, Mid-Atlantic, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, gated-community shuttle fees, bridge-access staging, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Northeast, Mid-Atlantic, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $8,200 to $12,600 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, gated-community shuttle fees, bridge-access staging, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Why do gated communities on Hilton Head require shuttle trucks?',

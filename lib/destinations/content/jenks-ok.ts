@@ -7,7 +7,7 @@ export const jenksOkContent: CityHubContent = {
     title:
       'Moving to Jenks, OK (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Jenks or the Arkansas River corridor? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Jenks or the Arkansas River corridor? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to jenks ok',
       'jenks oklahoma movers',
@@ -28,7 +28,7 @@ export const jenksOkContent: CityHubContent = {
     'Jenks continues to attract Texas, California, Colorado, and Missouri households drawn to an upscale waterfront suburb along the Arkansas River, consistently top-ranked Jenks Public Schools, the Oklahoma Aquarium, and Jenks Riverwalk dining and summer concert programming minutes from Tulsa employers. Our independent directory lets you compare FMCSA-licensed interstate movers serving Tulsa, Creek, and Wagoner counties. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Jenks and the Arkansas River corridor rank among the most desirable inbound suburbs in northeast Oklahoma for 2026. Whether you are relocating from Dallas, Houston, Denver, Kansas City, or coastal California for Tulsa-metro employment, school quality, or riverfront lifestyle, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Jenks, the Riverwalk district, south Tulsa commute corridors, and surrounding Creek County communities. Interstate shipments into Jenks often involve HOA-governed waterfront neighborhoods, summer peak-season demand, Oklahoma heat loading windows, and premium white-glove expectations at higher price points — all of which affect your final invoice if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/oklahoma.',
   ],
   routeLinks: [
@@ -149,12 +149,12 @@ export const jenksOkContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Tulsa County local movers',
-      description: 'Jenks and Tulsa metro vetted movers with FMCSA data.',
+      description: 'Jenks and Tulsa metro checked movers with FMCSA data.',
       href: '/local-movers/oklahoma/tulsa',
     },
     {
@@ -176,7 +176,7 @@ export const jenksOkContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We compared three FMCSA-verified carriers and saved $2,200 on our Dallas-to-Jenks move. The riverfront HOA move-in packet we shared upfront prevented a gate-access delay on delivery day.',
+        'We compared three carriers’ FMCSA records and saved $2,200 on our Dallas-to-Jenks move. The riverfront HOA move-in packet we shared upfront prevented a gate-access delay on delivery day.',
       name: 'Lauren & James K.',
       detail: 'Relocated from Dallas to Jenks · July 2026',
     },
@@ -212,7 +212,7 @@ export const jenksOkContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Jenks?',
       answer:
-        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,300 to $9,800 for full-service interstate transport in 2026. Jenks deliveries often trend toward the upper half of Tulsa metro ranges due to larger homes and HOA accessorials. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, California, Colorado, and Missouri origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,300 to $9,800 for full-service interstate transport in 2026. Jenks deliveries often trend toward the upper half of Tulsa metro ranges due to larger homes and HOA accessorials. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Jenks compare to Broken Arrow for movers?',

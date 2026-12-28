@@ -7,7 +7,7 @@ export const houmaLaContent: CityHubContent = {
     title:
       'Moving to Houma, LA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Houma in Terrebonne Parish? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Authentic bayou city, affordable deep Louisiana lifestyle, offshore energy and seafood industry jobs. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Houma in Terrebonne Parish? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Authentic bayou city, affordable deep Louisiana lifestyle, offshore energy and seafood industry jobs. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to houma la',
       'houma la movers',
@@ -172,7 +172,7 @@ export const houmaLaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -219,7 +219,7 @@ export const houmaLaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Houma?',
       answer:
-        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Mississippi and Texas origins often fall toward the lower end due to shorter Gulf Coast distances. Final price depends on exact volume, packing services, elevated-home or bayou accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Florida, California, and Mississippi origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $9,800 for full-service interstate transport in 2026. Mississippi and Texas origins often fall toward the lower end due to shorter Gulf Coast distances. Final price depends on exact volume, packing services, elevated-home or bayou accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Houma compare to Metairie for moving costs?',

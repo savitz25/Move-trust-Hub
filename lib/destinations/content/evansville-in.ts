@@ -7,7 +7,7 @@ export const evansvilleInContent: CityHubContent = {
     title:
       'Moving to Evansville, IN (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Evansville in Vanderburgh County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Tri-state Ohio River city, manufacturing and healthcare jobs, low cost of living. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Evansville in Vanderburgh County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Tri-state Ohio River city, manufacturing and healthcare jobs, low cost of living. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to evansville in',
       'evansville indiana movers',
@@ -167,7 +167,7 @@ export const evansvilleInContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -214,7 +214,7 @@ export const evansvilleInContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Evansville?',
       answer:
-        'From Kentucky, Illinois, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026 — among Indiana\'s more affordable tiers. Final price depends on exact volume, packing services, riverfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Kentucky, Illinois, Tennessee, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,000 to $10,400 for full-service interstate transport in 2026 — among Indiana\'s more affordable tiers. Final price depends on exact volume, packing services, riverfront or suburban accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Evansville compare to Cincinnati for moving costs?',

@@ -7,7 +7,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     title:
       'Moving to Palmdale & Lancaster, CA (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Palmdale or Lancaster in the Antelope Valley? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-desert affordability, aerospace, master-planned AV communities. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Palmdale or Lancaster in the Antelope Valley? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-desert affordability, aerospace, master-planned AV communities. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to palmdale ca',
       'moving to lancaster ca',
@@ -29,7 +29,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     'Palmdale and Lancaster anchor the Antelope Valley — Los Angeles County\'s high-desert frontier where aerospace heritage, master-planned suburban growth, and some of Southern California\'s most attainable housing coexist under wide Mojave skies. Lockheed Martin\'s Skunk Works, Edwards Air Force Base spillover employment, and daily Metrolink access to LA Union Station draw engineers, military families, and first-time California buyers who want LA County wages and identity without coastal rent. Communities like Rosedale, Quartz Hill, and West Lancaster expand weekly with HOA-managed amenities built for desert living. Our independent directory lets you compare FMCSA-licensed interstate movers serving the Antelope Valley and greater LA County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Palmdale and Lancaster rank among the fastest-growing affordable-LA-County inbound destinations for 2026. Whether you are relocating from Los Angeles for housing relief, from the Bay Area for aerospace employment, from Texas on a defense contractor transfer, or from the Inland Empire for high-desert square footage, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Palmdale, Lancaster, Quartz Hill, Lake Los Angeles, and surrounding Antelope Valley communities along Highway 14 and the 138 corridor toward the Mojave. Interstate shipments into the AV often involve summer heat loading windows, dust-season driveway conditions, master-planned subdivision shuttle requirements, and LA County accessorial pricing on carriers more accustomed to coastal deliveries — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/california.',
   ],
   routeLinks: [
@@ -155,7 +155,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
@@ -177,7 +177,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We left Burbank for Palmdale and compared four FMCSA-verified carriers on identical inventory. The Rosedale HOA shuttle fee was quoted upfront — and the crew scheduled our summer load for 7 a.m. exactly as promised.',
+        'We left Burbank for Palmdale and compared four carriers’ FMCSA records on identical inventory. The Rosedale HOA shuttle fee was quoted upfront — and the crew scheduled our summer load for 7 a.m. exactly as promised.',
       name: 'Jason & Priya N.',
       detail: 'Intrastate move from Burbank to Palmdale · June 2026',
     },
@@ -213,7 +213,7 @@ export const palmdaleLancasterCaContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Palmdale or Lancaster?',
       answer:
-        'From Texas, Arizona, intrastate California, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, heat scheduling, shuttle fees, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Arizona, intrastate California, and Midwest origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $6,500 to $10,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, heat scheduling, shuttle fees, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to California?',

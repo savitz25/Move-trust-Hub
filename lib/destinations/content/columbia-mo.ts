@@ -7,7 +7,7 @@ export const columbiaMoContent: CityHubContent = {
     title:
       'Moving to Columbia, MO (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Columbia in Boone County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. High-value consensus king, Mizzou intellectual culture, Farmers Market downtown energy. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Columbia in Boone County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. High-value consensus king, Mizzou intellectual culture, Farmers Market downtown energy. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to columbia mo',
       'columbia missouri movers',
@@ -182,7 +182,7 @@ export const columbiaMoContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -225,7 +225,7 @@ export const columbiaMoContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Columbia?',
       answer:
-        'From Illinois, Kansas, Arkansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Campus or Scott Boulevard accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Kansas, Arkansas, Texas, California, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,800 to $9,400 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, East Campus or Scott Boulevard accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Columbia compare to Lee\'s Summit for moving costs?',

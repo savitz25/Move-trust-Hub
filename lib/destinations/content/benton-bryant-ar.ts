@@ -7,7 +7,7 @@ export const bentonBryantArContent: CityHubContent = {
     title:
       'Moving to Benton & Bryant, AR (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Benton or Bryant, Saline County\'s premier Little Rock bedroom communities? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Benton or Bryant, Saline County\'s premier Little Rock bedroom communities? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to benton ar',
       'moving to bryant ar',
@@ -29,7 +29,7 @@ export const bentonBryantArContent: CityHubContent = {
     'Benton and Bryant — Saline County\'s premier Little Rock bedroom communities — draw Texas, Tennessee, Missouri, and California households with top-rated schools, larger suburban lots, low crime, and a straightforward I-30 commute to Arkansas\'s state capital employers in government, healthcare, and professional services. Our independent directory lets you compare FMCSA-licensed interstate movers serving Benton, Bryant, Alexander, and Saline County. Use our free calculator below, then request 2–3 personalized quotes in under 24 hours.',
   introParagraphs: [
     'Benton and Bryant rank among the highest-intent suburban relocation destinations in central Arkansas for 2026 — the default landing zone for Little Rock metro households who prioritize school quality, acreage, and family safety without capital-city housing premiums. Whether you are relocating from Dallas, Houston, Memphis, Nashville, or coastal metros for state-government transfers, healthcare hiring, aerospace supply-chain jobs, or remote-work flexibility, the process is the same: build an accurate inventory, verify carrier licensing on FMCSA.gov, and compare movers directly on equal cubic footage before you sign.',
-    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, verified review counts, and side-by-side comparison tools without sales pressure from a single carrier.',
+    'Move Trust Hub is an independent informational directory — we are not affiliated with, endorsed by, or a partner of the moving companies listed. Company names and data are used for identification and research purposes only. That independence is exactly why families use us: you get public FMCSA records, review counts with their source, and side-by-side comparison tools without sales pressure from a single carrier.',
     'This guide covers movers serving Benton, Bryant, Alexander, Haskell, and surrounding Saline County communities along the I-30 corridor south of Little Rock. Interstate shipments into Benton and Bryant frequently involve HOA-governed subdivision access on both cities\' expanding edges, larger-lot rural deliveries with long driveways, I-30 commute-corridor peak-season demand, and fewer dedicated Arkansas carrier lanes than Texas routes — all of which affect your final price if they are not disclosed upfront. For statewide context, see our parent guide at /moving-to/arkansas.',
   ],
   routeLinks: [
@@ -154,12 +154,12 @@ export const bentonBryantArContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
     {
       title: 'Browse Saline County local movers',
-      description: 'Benton and Bryant vetted movers with FMCSA data and ratings.',
+      description: 'Benton and Bryant checked movers with FMCSA data and ratings.',
       href: '/local-movers/arkansas/saline',
     },
     {
@@ -176,7 +176,7 @@ export const bentonBryantArContent: CityHubContent = {
   testimonials: [
     {
       quote:
-        'We saved $1,100 comparing four FMCSA-verified carriers on the same inventory. The Bryant HOA move-in fee and shuttle truck requirement were quoted upfront instead of surprising us on delivery day.',
+        'We saved $1,100 comparing four carriers’ FMCSA records on the same inventory. The Bryant HOA move-in fee and shuttle truck requirement were quoted upfront instead of surprising us on delivery day.',
       name: 'Jennifer & Ryan S.',
       detail: 'Relocated from Dallas to Bryant · July 2026',
     },
@@ -212,7 +212,7 @@ export const bentonBryantArContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Benton or Bryant?',
       answer:
-        'From Texas, Tennessee, Missouri, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, larger-lot long carries, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Texas, Tennessee, Missouri, and California origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,400 to $8,200 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, HOA accessorials, larger-lot long carries, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'Are binding estimates required for moves to Arkansas?',

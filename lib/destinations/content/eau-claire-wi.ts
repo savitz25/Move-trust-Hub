@@ -7,7 +7,7 @@ export const eauClaireWiContent: CityHubContent = {
     title:
       'Moving to Eau Claire, WI (2026) — Costs, Licensed Movers & Planning | Move Trust Hub',
     description:
-      'Planning a move to Eau Claire in Eau Claire County? Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory. Creative indie renaissance, UW-Eau Claire, Phoenix Park, Water Street. Independent directory. Transparent. No affiliation with listed companies.',
+      'Planning a move to Eau Claire in Eau Claire County? Compare movers’ FMCSA records, estimate costs with our free calculator, and research carriers in our independent directory. Creative indie renaissance, UW-Eau Claire, Phoenix Park, Water Street. Independent directory. Transparent. No affiliation with listed companies.',
     keywords: [
       'moving to eau claire wi',
       'eau claire wisconsin movers',
@@ -177,7 +177,7 @@ export const eauClaireWiContent: CityHubContent = {
     },
     {
       title: 'Common moving scams & how to avoid them',
-      description: 'Eight red flags and deposit best practices before booking.',
+      description: 'Eight red flags and deposit steps before booking.',
       href: '/resources/scams',
     },
   ],
@@ -220,7 +220,7 @@ export const eauClaireWiContent: CityHubContent = {
     {
       question: 'How much does it cost to move a 3-bedroom home to Eau Claire?',
       answer:
-        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Phoenix Park or Water Street accessorials, and season. Use our calculator for your specific inventory, then compare trusted movers in our directory.',
+        'From Illinois, Minnesota, Michigan, Iowa, California, Texas, New York, and Florida origins, a 3-bedroom household (roughly 5,000–7,000 cubic feet) typically ranges from $5,600 to $9,800 for full-service interstate transport in 2026. Final price depends on exact volume, packing services, Phoenix Park or Water Street accessorials, and season. Use our calculator for your specific inventory, then compare listed movers in our directory.',
     },
     {
       question: 'How does Eau Claire compare to Madison for moving costs?',

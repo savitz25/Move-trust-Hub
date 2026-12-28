@@ -193,7 +193,7 @@ export function parseJourney(
   // though executeMoveSpecialist's recordedHqCity filter (PR #142) genuinely answers the
   // city-scoped query directly. Deliberately narrower than "any EXACT-resolved city" --
   // resolveMovePlace resolves EXACT for literally any "<city>, <state>" text via generic
-  // state-suffix stripping (e.g. "Austin, Texas"), and an arbitrary unvetted city must keep going
+  // state-suffix stripping (e.g. "Austin, Texas"), and an arbitrary unchecked city must keep going
   // through the cautious journey/broadening flow exactly as before; only a city checked into
   // KNOWN_CITY_STATE is confirmed to have this real capability. "serving/serve/near/within"
   // phrasing still implies a real service-territory ambiguity and correctly stays in the journey
