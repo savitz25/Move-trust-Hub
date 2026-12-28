@@ -26,7 +26,7 @@ const readFirstScreenCached = unstable_cache(
       limit: COMPARE_FIRST_SCREEN_SIZE,
       keep: isCompareFirstScreenCompany,
     }),
-  ['compare-first-screen-v2-listed'],
+  ['compare-first-screen-v4-listed-gated'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 
