@@ -70,7 +70,7 @@ const routePromise = import('@/app/api/refresh/fmcsa/route');
 const runnerPromise = import('@/lib/fmcsa/refresh/runner');
 const adminPromise = import('@/lib/supabase/admin');
 
-const EXPECTED_REASON = 'FMCSA refresh paused: TH-DPR-001 R2 stuck-run fix pending';
+const EXPECTED_REASON = 'FMCSA refresh paused: MOVE-DATA-WRITE-INTEGRITY-002 writer fix pending';
 
 function assertUntouched() {
   assert.equal(invocations.runner, 0, 'runFmcsaRefresh was invoked');
