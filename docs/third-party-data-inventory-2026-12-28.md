@@ -72,6 +72,22 @@ BBB:
 
 - Official `https://api.bbb.org/api/orgs` ingestion is disabled. `/api/refresh/bbb` returns 410. Vercel crons and `.github/workflows/bbb-refresh.yml` are removed. Stored `companies.bbb_*` columns and `verification_sources.public_scrape` BBB fields stay.
 - `lib/verification/public-scrape.ts` still scrapes Trustpilot/Yelp and preserves stored BBB fields on write.
+- `actions/refresh-company-verification.ts` applies `preserveStoredBbbInScrape` before writing `verification_sources.public_scrape` / `public_scrape_data`, because production BBB scrape lives in `verification_sources.public_scrape` (359 rows) while the legacy column is empty.
+
+## MOVE-REMOVE-BBB-API-001A coordination
+
+- `vercel.json` delta is BBB crons only: remove `/api/refresh/bbb?mode=incremental` (`30 7 * * *`) and `mode=full` (`0 4 * * 0`). FMCSA crons, headers, redirects, and unrelated config stay.
+- Stale draft PR #253 (`c5/move-fl-county-cache-tags-001`) also edits `vercel.json`, adding only `git.deploymentEnabled` for that C5 branch. This candidate does not touch `git.deploymentEnabled`. Overlap is the same file; reconcilers should keep both hunks.
+- Shared with B1 (Google persist / seed-review stay for B1; this candidate must not reactivate Google ingestion and B1 must not reactivate BBB):
+  - `actions/admin-refresh-company.ts` — BBB action is a no-op; Google still calls `persistGoogleSnapshot`.
+  - `actions/refresh-company-verification.ts` — Google persist left for B1; scrape persist preserves stored BBB.
+  - `lib/portal/reputation-sync.ts` — BBB scrape/write skipped; FMCSA + Google remain.
+  - `lib/verification/backfill-helpers.ts` / `run-production-backfill.ts` / `persist-backfill.ts` — scrape merge preserves stored BBB; Google persist gated by B1 flag.
+  - Suggestion publish (`apply-published-enrichment.ts`) keeps an existing scrape when it has `bbb_rating` and incoming does not.
+- Scheduled BBB jobs and the admin BBB refresh cannot recreate stored BBB observations. Manual “refresh verification” updates Trustpilot/Yelp only and keeps stored BBB blob fields.
+- Historical `companies.bbb_*` columns, `bbb_refresh_runs`, credentials (`BBB_API_KEY` and related keys in `.env.example`), and SQL migrations stay. No production env change, purge SQL, or historical deletion in this candidate.
+- FMCSA/SAFER ingestion and `lib/fmcsa/bbb-entity-match.ts` stay.
+- Final release acceptance still requires reconciliation with accepted #307, #310, and B1 Google-disablement.
 
 ## Draft SQL (not applied)
 

@@ -10,8 +10,10 @@ import { logger } from '@/lib/logging/logger';
 import {
   parsePublicScrapeData,
   parseVerificationSources,
+  publicScrapeFromVerificationSources,
   type VerificationSources,
 } from '@/lib/verification/backfill-helpers';
+import { preserveStoredBbbInScrape } from '@/lib/verification/bbb-ingestion';
 import { toJsonbColumn } from '@/lib/suggestions/jsonb-payload';
 
 export type RefreshVerificationResult = {
@@ -80,12 +82,19 @@ export async function refreshCompanyVerificationData(
     }
   }
 
-  // Merge public scrape into verification_sources without clobbering google.
+  // Merge Trustpilot/Yelp scrape without wiping stored BBB blob fields.
   if (enrichment.publicScrape) {
     const sources = parseVerificationSources(companyRow.verification_sources);
+    const existingScrape =
+      publicScrapeFromVerificationSources(sources) ??
+      parsePublicScrapeData(companyRow.public_scrape_data);
+    const preservedScrape = preserveStoredBbbInScrape(
+      existingScrape,
+      enrichment.publicScrape
+    );
     const nextSources: VerificationSources = {
       ...sources,
-      public_scrape: enrichment.publicScrape,
+      public_scrape: preservedScrape,
     };
     // Re-read google after persist
     const { data: afterGoogle } = await admin
@@ -100,7 +109,7 @@ export async function refreshCompanyVerificationData(
 
     const patch: Record<string, unknown> = {
       verification_sources: toJsonbColumn(nextSources, { label: 'verification_sources' }),
-      public_scrape_data: toJsonbColumn(enrichment.publicScrape, {
+      public_scrape_data: toJsonbColumn(preservedScrape, {
         label: 'public_scrape_data',
       }),
       last_updated: new Date().toISOString().slice(0, 10),
