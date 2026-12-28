@@ -1,6 +1,6 @@
 import { STATEWIDE_ROUTES } from '@/lib/seo/statewide-routes';
 import { MetadataRoute } from 'next';
-import { getAllAutoTransportCompanies, getAllCompanies } from '@/lib/data-server';
+import { getAllAutoTransportCompanies } from '@/lib/data-server';
 import { getPublishedCityHubSlugs } from '@/lib/destinations/content';
 import {
   getClusterParentMarkets,
@@ -22,7 +22,6 @@ import {
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
-import { profileSitemapCompanies } from '@/lib/seo/profile-index-policy';
 
 const SITE = 'https://www.movetrusthub.com';
 
@@ -68,6 +67,8 @@ export default async function sitemap({
 }
 
 async function profileSitemap(): Promise<MetadataRoute.Sitemap> {
+  const { getAllCompanies } = await import('@/lib/data-server');
+  const { profileSitemapCompanies } = await import('@/lib/seo/profile-index-policy');
   let companies: Awaited<ReturnType<typeof getAllCompanies>> = [];
   try {
     companies = await getAllCompanies();

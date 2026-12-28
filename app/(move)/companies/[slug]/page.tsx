@@ -18,7 +18,6 @@ import {
   profileResearchLinks,
 } from '@/components/research/research-next-steps';
 import { shopperBrandFor } from '@/lib/companies/shopper-brand';
-import { profileHouseholdGoodsEvidence, profileIndexDecision } from '@/lib/seo/profile-index-policy';
 import { getCompanyAttributableReviewCount } from '@/lib/trust/review-display-policy';
 import { countAttributedReviewsForCompany } from '@/lib/trust/attributed-review-count';
 import { LegacyCompanyUserReviews } from '@/components/reviews/legacy-company-user-reviews';
@@ -155,6 +154,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     editorialReviewCount: company.reviewCount,
     editorialRating: company.overallRating,
   });
+  // Loaded on request so the company page bundle does not include the shortlist ranker.
+  const { profileHouseholdGoodsEvidence, profileIndexDecision } = await import(
+    '@/lib/seo/profile-index-policy'
+  );
   const indexDecision = profileIndexDecision(company);
   const roleCompany = companyForRoleDisplay(company);
   // Absolute self-canonical to clean /companies/{slug} (no query params).
