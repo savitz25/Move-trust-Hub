@@ -6,12 +6,14 @@ import { getCountyPath } from '@/lib/local-movers/paths';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
 import { resolveHeadquartersCounty } from '@/lib/local-movers/resolve-headquarters-county';
 import { getLocalState } from '@/lib/local-movers/states';
-import { profileIndexDecision } from '@/lib/seo/profile-index-policy';
 import { getSupabaseAnonKey, getSupabaseUrl } from '@/lib/supabase/config';
-import { mapCompanyRow } from '@/lib/supabase/queries/companies';
 import type { Database } from '@/types/supabase';
 import type { Company } from '@/types';
-import { selectProfilePeers, type ProfilePeer } from '@/components/company/profile-facts-copy';
+import {
+  profilePeerFromSelectRow,
+  selectProfilePeers,
+  type ProfilePeer,
+} from '@/components/company/profile-facts-copy';
 
 const PEER_LIMIT = 40;
 const VISIBLE_PUBLICATION = 'publication_state.is.null,publication_state.not.in.(REVIEW_REQUIRED,INACTIVE,INGESTED,CLASSIFIED)';
@@ -53,28 +55,7 @@ function anonClient() {
 }
 
 function rowToPeer(row: Record<string, unknown>): ProfilePeer | null {
-  const raw: Record<string, unknown> = {};
-  if (row.audit && typeof row.audit === 'object') raw._safer_hhg_audit = row.audit;
-  if (row.cargo != null) raw._supplemental = { cargoCarried: row.cargo };
-  if (typeof row.broker_status === 'string' && row.broker_status) {
-    raw.brokerAuthorityStatus = row.broker_status;
-  }
-  if (typeof row.broker_authority === 'string' && row.broker_authority) {
-    raw.brokerAuthority = row.broker_authority;
-  }
-  try {
-    const company = mapCompanyRow({
-      ...row,
-      fmcsa_raw: Object.keys(raw).length ? raw : null,
-    });
-    return {
-      name: company.name,
-      slug: company.slug,
-      group: profileIndexDecision(company).group,
-    };
-  } catch {
-    return null;
-  }
+  return profilePeerFromSelectRow(row);
 }
 
 async function loadCityPeers(company: Pick<Company, 'slug' | 'headquarters'>): Promise<ProfilePeer[]> {
