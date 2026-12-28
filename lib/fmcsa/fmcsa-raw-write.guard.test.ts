@@ -123,6 +123,17 @@ test('no source file overwrites companies.fmcsa_raw outside the shared guarded w
   assert.deepEqual(stale, [], 'allowlist entries that no longer match anything');
 });
 
+test('profile city peers do not construct a companies.fmcsa_raw write', () => {
+  assert.deepEqual(
+    scanFileForFmcsaRawWrites(ROOT, 'components/company/profile-place-links.tsx'),
+    []
+  );
+  assert.deepEqual(
+    scanFileForFmcsaRawWrites(ROOT, 'components/company/profile-facts-copy.ts'),
+    []
+  );
+});
+
 test('every known fmcsa_raw writer imports the shared guarded writer', () => {
   for (const file of GUARDED_WRITERS) {
     const source = readFileSync(join(ROOT, file), 'utf8');
