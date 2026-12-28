@@ -34,4 +34,4 @@ export const REPUTATION_SCORE_FACTORS = [
 ] as const;
 
 export const REPUTATION_SCORE_SUMMARY =
-  'We show the underlying evidence itself — FMCSA authority and safety records, attributed reviews, BBB status when confirmed, and business tenure — each labeled with its source. We do not combine these facts into a grade or choose a mover for you. You decide.';
+  'We do not calculate a TrustHub score, grade, or "safer choice" ranking for movers. We show the underlying evidence itself — FMCSA authority and safety records, attributed reviews, BBB status when confirmed, and business tenure — each labeled with its source. You decide.';
