@@ -1,6 +1,5 @@
 import type { Company } from '@/types';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
-import { profileHouseholdGoodsEvidence } from '@/lib/seo/profile-index-policy';
 
 export type ResearchRole = 'Carrier' | 'Broker' | 'Carrier / Broker' | 'Unknown';
 export type AuthorityLabel =
@@ -150,10 +149,13 @@ function householdGoodsBrokerText(company: ProfileSeoCompany): boolean {
   return /\bhhg\b|household\s*goods/i.test(text) && /broker/i.test(text);
 }
 
-export function profileSeoDescription(company: ProfileSeoCompany): string {
+/** `evidence` is profileHouseholdGoodsEvidence. This file does not import the shortlist ranker. */
+export function profileSeoDescription(
+  company: ProfileSeoCompany,
+  evidence: string | null = null,
+): string {
   const name = (company.name || 'This company').replace(/\s+/g, ' ').trim();
   const role = researchRole(company);
-  const evidence = profileHouseholdGoodsEvidence(company as Company);
   const hhgCarrier =
     evidence === 'safer_hhg_audit' || evidence === 'fmcsa_cargo' || evidence === 'reviewed_safer';
   const authority =

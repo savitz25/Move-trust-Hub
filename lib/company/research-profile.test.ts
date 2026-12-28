@@ -76,7 +76,7 @@ test('SEO description states role, authority, safety rating, the check date, and
     fmcsaSafetyRating: 'Satisfactory',
     fmcsaLastChecked: '2026-12-20T00:00:00.000Z',
     slug: 'shifl-inc',
-  });
+  }, 'fmcsa_cargo');
   assert.match(d, /FMCSA lists SHIFL INC as a household-goods carrier with active authority/);
   assert.match(d, /Safety rating: Satisfactory/);
   assert.match(d, /Record checked Dec 20, 2026/);

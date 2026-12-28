@@ -11,7 +11,7 @@ import {
   isOutOfServiceOrInactive,
   type HouseholdGoodsEvidence,
 } from '@/lib/home/rank-movers-for-route';
-import { researchRole } from '@/lib/company/research-profile';
+import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 import { shopperBrandFor } from '@/lib/companies/shopper-brand';
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
@@ -35,6 +35,30 @@ export type ProfileIndexFlags = {
   indexHhgBrokers?: boolean;
   indexOutOfService?: boolean;
 };
+
+type IndexRole = 'Carrier' | 'Broker' | 'Carrier / Broker' | 'Unknown';
+
+/**
+ * Same role rules as researchRole. Inlined so this module does not import
+ * research-profile (that file's SEO text calls back into this policy).
+ */
+function profileResearchRole(company: Company): IndexRole {
+  if (company.usdotNumber || company.fmcsaRaw) {
+    return resolveRegulatoryEvidenceFromCompany(company).role;
+  }
+  const entity = (company.entityType ?? '').trim();
+  if (/carrier\s*\/\s*broker/i.test(entity) || entity.toLowerCase() === 'carrier/broker') {
+    return 'Carrier / Broker';
+  }
+  if (/^broker$/i.test(entity)) return 'Broker';
+  if (/^carrier$/i.test(entity)) return 'Carrier';
+  const services = Array.isArray(company.services) ? company.services : [];
+  if (services.includes('Carrier / Broker')) return 'Carrier / Broker';
+  if (services.includes('Broker') && services.includes('Carrier')) return 'Carrier / Broker';
+  if (services.includes('Broker') && !services.includes('Carrier')) return 'Broker';
+  if (services.includes('Carrier')) return 'Carrier';
+  return 'Unknown';
+}
 
 const PROVEN_SHORTLIST_EVIDENCE = new Set<HouseholdGoodsEvidence>([
   'safer_hhg_audit',
@@ -116,7 +140,7 @@ function shortlistWouldConfirm(company: Company, flags?: ProfileIndexFlags): Hou
 function isActiveHouseholdGoodsBroker(company: Company): boolean {
   if (company.authorityActive === false) return false;
   if (!householdGoodsBrokerSignal(company)) return false;
-  const role = researchRole(company);
+  const role = profileResearchRole(company);
   if (role === 'Broker') return true;
   if (role === 'Carrier / Broker') return activeBrokerAuthority(company);
   return false;
@@ -159,7 +183,7 @@ export function profileIndexDecision(
     return decide('C', 'out_of_service_or_inactive');
   }
 
-  if (researchRole(company) === 'Unknown') {
+  if (profileResearchRole(company) === 'Unknown') {
     return decide('C', 'unknown_role');
   }
   if (!hasDatedFmcsaCheck(company)) {

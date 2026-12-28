@@ -324,6 +324,7 @@ test('index flags can include out-of-service carriers and exclude brokers', () =
 test('profile page says How we check and labels the FMCSA date', () => {
   const page = readFileSync('app/(move)/companies/[slug]/page.tsx', 'utf8');
   assert.match(page, /label="How we check"/);
+  assert.match(page, /profileSeoDescription\(roleCompany, profileHouseholdGoodsEvidence\(roleCompany\)\)/);
   assert.match(page, /FMCSA record checked/);
   assert.equal(page.includes('FmcsaLastVerified'), false);
   assert.equal(page.includes('Regulatory data refreshed'), false);

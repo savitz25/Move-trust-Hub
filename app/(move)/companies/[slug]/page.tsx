@@ -18,7 +18,7 @@ import {
   profileResearchLinks,
 } from '@/components/research/research-next-steps';
 import { shopperBrandFor } from '@/lib/companies/shopper-brand';
-import { profileIndexDecision } from '@/lib/seo/profile-index-policy';
+import { profileHouseholdGoodsEvidence, profileIndexDecision } from '@/lib/seo/profile-index-policy';
 import { getCompanyAttributableReviewCount } from '@/lib/trust/review-display-policy';
 import { countAttributedReviewsForCompany } from '@/lib/trust/attributed-review-count';
 import { LegacyCompanyUserReviews } from '@/components/reviews/legacy-company-user-reviews';
@@ -161,7 +161,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Group C: noindex,follow — the page still loads for a direct URL.
   return buildMovePageMetadata({
     title: profileSeoTitle(roleCompany),
-    description: profileSeoDescription(roleCompany),
+    description: profileSeoDescription(roleCompany, profileHouseholdGoodsEvidence(roleCompany)),
     path: `/companies/${company.slug}`,
     noIndex: !indexDecision.index,
     contextualImage: true,
