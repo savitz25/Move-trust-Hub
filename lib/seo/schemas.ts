@@ -3,6 +3,13 @@ import { trustHubLogoUrl } from '@/lib/hub/config';
 
 const SITE_URL = 'https://www.movetrusthub.com';
 
+/** Single Move Trust Hub Organization @id. Other nodes reference this; they do not repeat @type. */
+export const MOVE_ORGANIZATION_ID = `${SITE_URL}/#organization`;
+
+export const moveOrganizationRef = {
+  '@id': MOVE_ORGANIZATION_ID,
+} as const;
+
 /** Parent knowledge layer — reciprocal with Ask Trust Hub Organization graph. */
 export const ASK_PARENT_ORGANIZATION = {
   '@type': 'Organization' as const,
@@ -13,7 +20,7 @@ export const ASK_PARENT_ORGANIZATION = {
 
 export const organizationSchema = {
   '@type': 'Organization',
-  '@id': `${SITE_URL}/#organization`,
+  '@id': MOVE_ORGANIZATION_ID,
   name: 'Move Trust Hub',
   url: SITE_URL,
   logo: trustHubLogoUrl(SITE_URL),
@@ -27,7 +34,7 @@ export const organizationSchema = {
   },
   description:
     'Specialist research directory for FMCSA-licensed interstate and long-distance moving companies in the United States. Part of the Ask Trust Hub network under common ownership with separated research and listing order. No lead fees, no paid placements.',
-  parentOrganization: ASK_PARENT_ORGANIZATION,
+  parentOrganization: { '@id': ASK_PARENT_ORGANIZATION['@id'] },
   sameAs: [
     'https://www.asktrusthub.com',
     'https://www.lendertrusthub.com',
@@ -143,7 +150,6 @@ export function buildHomepageSchemaGraph() {
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       websiteSchema,
       homepageServiceSchema,
       buildFaqSchema(homepageFaqItems, `${SITE_URL}/#homepage-faq`),
@@ -156,7 +162,6 @@ export function buildAboutPageSchemaGraph() {
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'AboutPage',
         '@id': `${aboutUrl}#webpage`,
@@ -194,17 +199,16 @@ export function buildCalculatorSchemaGraph() {
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      organizationSchema,
       {
         '@type': 'WebApplication',
         '@id': `${SITE_URL}/moving-calculator#app`,
-        name: 'Move Trust Hub Free Moving Calculator',
+        name: 'Moving Truck Size & Cost Calculator',
         applicationCategory: 'UtilitiesApplication',
         operatingSystem: 'Any',
         browserRequirements: 'Requires JavaScript',
         url: `${SITE_URL}/moving-calculator`,
         description:
-          'Free room-by-room moving inventory calculator that estimates total cubic feet, weight, and recommended truck size for interstate moves.',
+          'Free room-by-room inventory calculator for cubic feet, weight, a truck size, and an interstate cost range. An estimate, not a quote.',
         offers: {
           '@type': 'Offer',
           price: '0',

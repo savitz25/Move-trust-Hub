@@ -1,9 +1,27 @@
+import type { Metadata } from 'next';
 import { AcquiredRegulatoryRows } from '@/components/intelligence/AcquiredRegulatoryRows';
 import citations from '@/data/reports/ca-bhgs-19237-citations.json';
+import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
+import { hasAnySearchParam } from '@/lib/seo/search-params';
 
 type CaliforniaCitationsPageProps = {
   searchParams: Promise<{ status?: string }>;
 };
+
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}): Promise<Metadata> {
+  const params = await searchParams;
+  return buildMovePageMetadata({
+    title: 'California BHGS citations',
+    description:
+      'These are the 132 acquired California BHGS enforcement rows associated with Business and Professions Code section 19237. The table shows the source-level row evidence without treating it as a mover roster.',
+    path: '/california/citations',
+    noIndex: hasAnySearchParam(params),
+  });
+}
 
 export default async function CaliforniaCitationsPage({ searchParams }: CaliforniaCitationsPageProps) {
   const params = await searchParams;

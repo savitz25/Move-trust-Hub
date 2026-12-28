@@ -55,7 +55,7 @@ export const verifyDotHowToSteps = [
   },
   {
     name: 'Compare licensed movers on Move Trust Hub',
-    text: 'After verifying, compare vetted interstate movers in our directory or explore city-level moving guides.',
+    text: 'After verifying, compare interstate movers in our directory using the same checks, or explore city-level moving guides.',
   },
 ];
 

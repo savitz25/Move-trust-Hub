@@ -83,7 +83,9 @@ export function buildTwitter(
 
 export const rootLayoutMetadata: Metadata = {
   metadataBase: new URL(resolveShareOrigin()),
-  alternates: { canonical: `${resolveShareOrigin()}/` },
+  // Origin only. Next collapses a pathname of "/" to the origin, so a trailing
+  // slash here never appears in the served tag and can look like a missing canonical.
+  alternates: { canonical: resolveShareOrigin() },
   applicationName: SITE_NAME,
   creator: SITE_NAME,
   publisher: SITE_NAME,

@@ -282,7 +282,7 @@ export function ReviewsAdminDashboard({
                       <>
                         {' · '}
                         <Link
-                          href={`/company/${review.company_slug}`}
+                          href={`/companies/${review.company_slug}`}
                           className="text-primary hover:underline"
                           target="_blank"
                         >
@@ -343,7 +343,7 @@ export function ReviewsAdminDashboard({
                 ) : null}
                 {review.status === 'approved' && review.company_slug ? (
                   <Button size="sm" variant="outline" asChild>
-                    <Link href={`/company/${review.company_slug}`} target="_blank">
+                    <Link href={`/companies/${review.company_slug}`} target="_blank">
                       View live
                     </Link>
                   </Button>

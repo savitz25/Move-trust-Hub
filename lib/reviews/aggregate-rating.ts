@@ -171,12 +171,7 @@ export function buildAggregateRatingSchema(params: AggregateRatingSchemaParams) 
     '@id': `${canonical}#company`,
     name: safeName,
     url: canonical,
-    parentOrganization: {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: 'Move Trust Hub',
-      url: SITE_URL,
-    },
+    parentOrganization: { '@id': `${SITE_URL}/#organization` },
   };
 
   if (itemReviewedBase.address) business.address = itemReviewedBase.address;
@@ -205,12 +200,6 @@ export function buildAggregateRatingSchema(params: AggregateRatingSchemaParams) 
   // Standalone Review nodes (full itemReviewed) help Rich Results Test / GSC
   // without relying on nested expansion alone.
   const graph: Record<string, unknown>[] = [
-    {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: 'Move Trust Hub',
-      url: SITE_URL,
-    },
     {
       '@type': 'WebPage',
       '@id': canonical,

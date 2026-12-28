@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 import { AskPlacePrompt } from '@/components/ask/ask-place-prompt';
 import { AskMoveResultView, type AskLocalityContext } from '@/components/ask-move-result';
@@ -10,12 +11,26 @@ import { executeMoveRequest } from '@/lib/move-ask/execute';
 import { pickCompanyProfileHref, routeConsumerIntent } from '@/lib/search/consumer-intent';
 import { searchResultCountBucket } from '@/lib/specialist-search/analytics';
 import Link from 'next/link';
+import { hasAnySearchParam } from '@/lib/seo/search-params';
+import { SITE_URL } from '@/lib/seo/site-metadata';
 
 export const dynamic = 'force-dynamic';
 
-export async function generateMetadata({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
-  const { q } = await searchParams;
-  return { title: q?.trim() ? `Research: ${q.trim().slice(0, 80)}` : 'Research movers', description: 'Source-backed moving-company research across FMCSA and supported state records.', robots: { index: false, follow: true } };
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}): Promise<Metadata> {
+  const params = await searchParams;
+  const q = typeof params.q === 'string' ? params.q.trim() : '';
+  return {
+    title: q ? `Research: ${q.slice(0, 80)}` : 'Research movers',
+    description: 'Source-backed moving-company research across FMCSA and supported state records.',
+    alternates: { canonical: `${SITE_URL}/ask` },
+    robots: hasAnySearchParam(params)
+      ? { index: false, follow: true }
+      : { index: true, follow: true },
+  };
 }
 
 function localityContext(found: AskLocality, zipNote: string | null): AskLocalityContext | null {

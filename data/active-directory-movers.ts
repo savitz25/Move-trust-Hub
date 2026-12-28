@@ -4346,7 +4346,7 @@ export const activeDirectoryMovers: Record<string, LocalMover> = {
   'directory-north-american-moving-storage': {
     id: 'directory-north-american-moving-storage',
     name: "North American Moving & Storage",
-    profileSlug: "north-american-moving-storage",
+    profileSlug: "north-american-van-lines",
     rating: 3.2,
     reviewCount: 30,
     shortDescription: "Full-service mover offering packing, storage, and specialized transport.",
@@ -6983,7 +6983,7 @@ export const activeCompanySlugToMoverId: Record<string, string> = {
   'nilson-van-and-storage': 'directory-nilson-van-and-storage',
   'nj-great-moving-storage': 'directory-nj-great-moving-storage',
   'nor-cal-moving-services': 'directory-nor-cal-moving-services',
-  'north-american-moving-storage': 'directory-north-american-moving-storage',
+  'north-american-van-lines': 'directory-north-american-moving-storage',
   'northern-michigan-moving-2': 'directory-northern-michigan-moving-2',
   'northern-michigan-moving': 'directory-northern-michigan-moving',
   'northstar-moving-company': 'directory-northstar-moving-company',
