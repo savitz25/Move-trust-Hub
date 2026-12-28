@@ -364,7 +364,7 @@ test('SQL drafts: NOT APPLIED, transactional, additive, guarded, and keyed on no
   assert.match(sql, /^    \('261521', 'unclassified', /m);
 
   // The committed draft refuses to run until the expected count is pinned (D-3).
-  assert.match(sql, /expected_matches constant integer := NULL;/);
+  assert.match(sql, /expected_matches constant integer := 4601;/);
   assert.match(sql, /IF expected_matches IS NULL THEN\n    RAISE EXCEPTION/);
   assert.match(sql, /IF matched <> expected_matches THEN\n    RAISE EXCEPTION/);
   // A different existing audit stops it; a written count that is off rolls it back.
