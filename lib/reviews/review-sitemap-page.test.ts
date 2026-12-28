@@ -144,10 +144,9 @@ test('review sitemap query orders by id and uses the paged read', () => {
   assert.equal(/\.order\(\s*'updated_at'/.test(slice), false);
 });
 
-test('review sitemap lastmod uses the row timestamp', () => {
+test('sitemap no longer lists legacy /company review URLs', () => {
   const source = readFileSync('app/sitemap.ts', 'utf8');
-  const slice = sliceFrom(source, 'const reviewCompanyPages', 'return [');
-  assert.match(slice, /getMovingCompanySlugsForSitemap/);
-  assert.match(slice, /lastModified:\s*row\.updated_at/);
-  assert.equal(slice.includes('new Date('), false);
+  assert.equal(source.includes('reviewCompanyPages'), false);
+  assert.equal(source.includes('getMovingCompanySlugsForSitemap'), false);
+  assert.equal(/\/company\/\$\{/.test(source), false);
 });
