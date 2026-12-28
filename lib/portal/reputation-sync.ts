@@ -10,8 +10,7 @@ import type { ReputationSyncSummary } from '@/lib/portal/types';
 import { revalidatePublishedCompany } from '@/lib/directory/revalidate-company';
 import { refreshSingleCompanyFmcsa } from '@/lib/fmcsa/refresh/single-company';
 import { fetchGooglePlacesData } from '@/lib/verification/google-places';
-import { fetchBbbPublicScrape } from '@/lib/verification/bbb-public-scrape';
-import type { PublicScrapeData } from '@/lib/verification/types';
+import { BBB_INGESTION_DISABLED_MESSAGE } from '@/lib/verification/bbb-ingestion';
 
 function daysSince(iso: string | null | undefined): number | null {
   if (!iso) return null;
@@ -56,21 +55,12 @@ export function needsQuarterlyAutoRefresh(lastSyncAt: string | null | undefined)
   return days >= REPUTATION_AUTO_QUARTERLY_DAYS;
 }
 
-function parseHeadquarters(hq: string | null | undefined): { city?: string; state?: string } {
-  if (!hq) return {};
-  const parts = hq.split(',').map((p) => p.trim());
-  if (parts.length >= 2) {
-    return { city: parts[0], state: parts[1]?.slice(0, 2).toUpperCase() };
-  }
-  return { city: parts[0] };
-}
-
 export type ReputationSyncResult =
   | { success: true; summary: ReputationSyncSummary; message: string }
   | { success: false; error: string; daysRemaining?: number };
 
 /**
- * Owner-initiated reputation sync (Google + BBB + FMCSA).
+ * Owner-initiated reputation sync (Google + FMCSA). BBB ingestion is disabled.
  * Does not change ranking algorithm or allow score edits — only refreshes public source data.
  */
 export async function syncCompanyReputation(params: {
@@ -161,65 +151,11 @@ export async function syncCompanyReputation(params: {
     };
   }
 
-  // BBB public scrape
-  try {
-    const geo = parseHeadquarters(String(row.headquarters ?? ''));
-    const bbbScrape = await fetchBbbPublicScrape({
-      companyName: String(row.name),
-      city: geo.city,
-      state: geo.state,
-      headquarters: String(row.headquarters ?? ''),
-      usdotNumber: String(row.usdot_number ?? ''),
-    });
-
-    const existingScrape = (row.public_scrape_data ?? null) as PublicScrapeData | null;
-    const mergedScrape: PublicScrapeData = {
-      confidence: 'public',
-      bbb_rating: bbbScrape.bbb_rating,
-      bbb_review_count: bbbScrape.bbb_review_count,
-      bbb_accredited: bbbScrape.bbb_accredited,
-      bbb_accreditation_status: bbbScrape.bbb_accreditation_status,
-      bbb_file_opened: bbbScrape.bbb_file_opened,
-      bbb_accredited_since: bbbScrape.bbb_accredited_since,
-      bbb_profile_url: bbbScrape.bbb_profile_url,
-      bbb_recent_reviews: bbbScrape.bbb_recent_reviews,
-      trustpilot_rating: existingScrape?.trustpilot_rating ?? null,
-      trustpilot_review_count: existingScrape?.trustpilot_review_count ?? null,
-      yelp_rating: existingScrape?.yelp_rating ?? null,
-      yelp_review_count: existingScrape?.yelp_review_count ?? null,
-      sources: {
-        bbb: bbbScrape.meta,
-        trustpilot: existingScrape?.sources?.trustpilot,
-        yelp: existingScrape?.sources?.yelp,
-      },
-      last_scraped_at: new Date().toISOString(),
-    };
-
-    const bbbUpdates: Record<string, unknown> = {
-      public_scrape_data: mergedScrape,
-      bbb_last_checked: new Date().toISOString(),
-      updated_at: new Date().toISOString(),
-    };
-    if (bbbScrape.listed && bbbScrape.bbb_rating) {
-      bbbUpdates.bbb_rating = bbbScrape.bbb_rating;
-      bbbUpdates.bbb_accredited = Boolean(bbbScrape.bbb_accredited);
-    }
-
-    await admin.from('companies').update(bbbUpdates).eq('id', params.companyId);
-
-    summary.bbb = {
-      ok: true,
-      message: bbbScrape.bbb_rating
-        ? `BBB ${bbbScrape.bbb_rating}`
-        : 'BBB public data refreshed',
-      fieldsUpdated: bbbScrape.listed ? 4 : 1,
-    };
-  } catch (err) {
-    summary.bbb = {
-      ok: false,
-      message: err instanceof Error ? err.message : 'BBB refresh failed',
-    };
-  }
+  summary.bbb = {
+    ok: true,
+    message: BBB_INGESTION_DISABLED_MESSAGE,
+    fieldsUpdated: 0,
+  };
 
   await admin
     .from('company_portal_profiles')
@@ -234,7 +170,6 @@ export async function syncCompanyReputation(params: {
   const parts = [
     summary.fmcsa?.ok ? 'FMCSA' : null,
     summary.google?.ok ? 'Google' : null,
-    summary.bbb?.ok ? 'BBB' : null,
   ].filter(Boolean);
 
   return {

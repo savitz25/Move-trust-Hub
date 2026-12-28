@@ -3,7 +3,6 @@
  * Used by cards, directory listings, and profile pages.
  */
 import type { Company } from '@/types';
-import { hasBbbPublicScrapeData, normalizeBbbPublicDisplay } from '@/lib/verification/bbb-public-display';
 import type { PublicScrapeData } from '@/lib/verification/types';
 import {
   assessLicense,
@@ -102,37 +101,23 @@ export function deriveFmcsaVerificationStatus(
   return null;
 }
 
-/**
- * BBB badge for public UI: only "verified" when scrape/API confirmed a listing.
- * Missing BBB data is not shown as "Unverified" (that reads like the mover is shady).
- */
+/** BBB integration removed — stored grades never become a verified badge. */
 export function deriveBbbVerificationStatus(
-  publicScrapeData?: PublicScrapeData | null
+  _publicScrapeData?: PublicScrapeData | null
 ): BbbVerificationStatus {
-  return hasBbbPublicScrapeData(publicScrapeData) ? 'verified' : 'unverified';
+  return 'unverified';
 }
 
-/** True when a BBB Verified badge should render (never show BBB Unverified publicly). */
 export function shouldShowBbbVerifiedBadge(
-  publicScrapeData?: PublicScrapeData | null
+  _publicScrapeData?: PublicScrapeData | null
 ): boolean {
-  return deriveBbbVerificationStatus(publicScrapeData) === 'verified';
+  return false;
 }
 
 export function getBbbDisplayFromScrape(
-  publicScrapeData?: PublicScrapeData | null
+  _publicScrapeData?: PublicScrapeData | null
 ): { rating: string | null; accredited: boolean } {
-  if (!hasBbbPublicScrapeData(publicScrapeData) || !publicScrapeData) {
-    return { rating: null, accredited: false };
-  }
-  const normalized = normalizeBbbPublicDisplay(publicScrapeData);
-  return {
-    rating: normalized.rating,
-    accredited: Boolean(
-      publicScrapeData.bbb_accredited ||
-        normalized.accreditationStatus?.toLowerCase().includes('accredited business')
-    ),
-  };
+  return { rating: null, accredited: false };
 }
 
 /** Full verification snapshot for a company — use in all badge UIs. */

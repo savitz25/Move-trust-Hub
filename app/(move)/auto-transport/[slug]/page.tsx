@@ -14,12 +14,9 @@ import { CompanyContactCard } from '@/components/company/company-contact-card';
 import { GoogleRatingBadge } from '@/components/verification/google-rating-badge';
 import { GoogleReviewsSection } from '@/components/verification/google-reviews-section';
 import { hasGoogleReputationSnapshot } from '@/lib/verification/google-reputation-snapshot';
-import { BbbPublicDetail } from '@/components/verification/bbb-public-detail';
 import { BbbSearchLink } from '@/components/verification/outbound-review-links';
-import { hasBbbPublicScrapeData } from '@/lib/verification/bbb-public-display';
 import {
   CONTACT_SOURCE_NOTE,
-  SHOW_SCRAPED_BBB_CONTENT,
   SHOW_STORED_GOOGLE_PLACES_CONTENT,
   contactCompanyFromHeldRecords,
 } from '@/lib/verification/third-party-content';
@@ -63,18 +60,11 @@ export default async function AutoTransportProfilePage({ params }: Props) {
   if (!company) notFound();
 
   const verifiedLabel = directoryVerifiedLabel(company);
-  const scrapeBbb = company.publicScrapeData;
-  const showScrapeBbb = SHOW_SCRAPED_BBB_CONTENT && hasBbbPublicScrapeData(scrapeBbb);
   const hasGoogleSnapshot =
     SHOW_STORED_GOOGLE_PLACES_CONTENT && hasGoogleReputationSnapshot(company.googleData);
-  const bbbTrustSignal =
-    SHOW_SCRAPED_BBB_CONTENT && showScrapeBbb && scrapeBbb?.bbb_rating
-      ? `BBB ${scrapeBbb.bbb_rating}${scrapeBbb.bbb_accredited ? ' Accredited' : ''} (public)`
-      : null;
 
   const trustSignals = [
     company.fmcsaSafetyRating === 'Satisfactory' && verifiedLabel && 'FMCSA Satisfactory',
-    bbbTrustSignal,
     verifiedLabel,
   ].filter(Boolean);
 
@@ -161,28 +151,7 @@ export default async function AutoTransportProfilePage({ params }: Props) {
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
               <FmcsaDotCompliance company={company} />
-              {SHOW_SCRAPED_BBB_CONTENT && showScrapeBbb && scrapeBbb?.bbb_rating ? (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <div>
-                    <div className="text-muted-foreground text-xs">BBB Rating</div>
-                    <div className="font-medium mt-0.5">
-                      {scrapeBbb.bbb_rating}{' '}
-                      {scrapeBbb.bbb_accredited ? '(Accredited)' : ''}
-                    </div>
-                  </div>
-                </div>
-              ) : null}
-              {SHOW_SCRAPED_BBB_CONTENT && showScrapeBbb && scrapeBbb ? (
-                <div className="rounded-md border border-dashed p-3">
-                  <div className="text-muted-foreground text-xs mb-2">BBB — Public / scraped</div>
-                  <BbbPublicDetail data={scrapeBbb} />
-                  <p className="text-xs text-muted-foreground mt-2">
-                    Third-party reference — confirm on the official BBB profile before booking.
-                  </p>
-                </div>
-              ) : (
-                <BbbSearchLink companyName={company.name} />
-              )}
+              <BbbSearchLink companyName={company.name} />
             </CardContent>
           </Card>
         </div>

@@ -11,14 +11,8 @@ export type RecommendationEligibility = {
   reasons: string[];
 };
 
-/** Normalize BBB letter grades (e.g. "F", "F-", "NR"). */
-export function isSevereBbbGrade(bbbRating?: string | null): boolean {
-  if (!bbbRating) return false;
-  const g = bbbRating.trim().toUpperCase();
-  if (!g) return false;
-  // Exact F grades (not A-F composite strings)
-  if (g === 'F' || g === 'F+' || g === 'F-') return true;
-  if (g.startsWith('F/') || g.startsWith('F ')) return true;
+/** BBB grades are no longer used. Kept so existing callers compile. */
+export function isSevereBbbGrade(_bbbRating?: string | null): boolean {
   return false;
 }
 
@@ -43,9 +37,6 @@ export function evaluateRecommendationEligibility(
 
   if (isOutOfServiceMover(mover)) {
     reasons.push('out_of_service_or_inactive_authority');
-  }
-  if (isSevereBbbGrade(mover.bbbRating)) {
-    reasons.push('severe_bbb_grade');
   }
   if (mover.fmcsaSafetyRating === 'Unsatisfactory') {
     reasons.push('fmcsa_unsatisfactory');

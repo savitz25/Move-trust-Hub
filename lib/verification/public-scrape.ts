@@ -1,10 +1,9 @@
 import 'server-only';
 
-import { fetchBbbBusinessSnapshot } from '@/lib/bbb/refresh/fetch-business';
 import {
-  bbbResultFromApiSnapshot,
-  fetchBbbPublicScrape,
-} from '@/lib/verification/bbb-public-scrape';
+  bbbIngestionSkippedMeta,
+  emptyBbbScrapeFields,
+} from '@/lib/verification/bbb-ingestion';
 import type {
   CompanyEnrichmentInput,
   PublicScrapeData,
@@ -145,54 +144,10 @@ function parseHeadquarters(hq?: string | null): { city: string; state: string } 
   return { city: parts[0] ?? '', state: '' };
 }
 
-/** Clear BBB fields when company is not listed — prevents stale bogus ratings in storage. */
-function bbbFieldsFromScrape(
-  listed: boolean,
-  scrape: Awaited<ReturnType<typeof fetchBbbPublicScrape>>
-): Pick<
-  PublicScrapeData,
-  | 'bbb_rating'
-  | 'bbb_review_count'
-  | 'bbb_accredited'
-  | 'bbb_details'
-  | 'bbb_accreditation_status'
-  | 'bbb_file_opened'
-  | 'bbb_accredited_since'
-  | 'bbb_profile_url'
-  | 'bbb_recent_reviews'
-> & { bbbMeta: PublicSourceMeta | undefined } {
-  if (!listed) {
-    return {
-      bbb_rating: null,
-      bbb_review_count: null,
-      bbb_accredited: null,
-      bbb_details: null,
-      bbb_accreditation_status: null,
-      bbb_file_opened: null,
-      bbb_accredited_since: null,
-      bbb_profile_url: null,
-      bbb_recent_reviews: [],
-      bbbMeta: scrape.meta,
-    };
-  }
-
-  return {
-    bbb_rating: scrape.bbb_rating,
-    bbb_review_count: scrape.bbb_review_count,
-    bbb_accredited: scrape.bbb_accredited,
-    bbb_details: scrape.bbb_details,
-    bbb_accreditation_status: scrape.bbb_accreditation_status,
-    bbb_file_opened: scrape.bbb_file_opened,
-    bbb_accredited_since: scrape.bbb_accredited_since,
-    bbb_profile_url: scrape.bbb_profile_url,
-    bbb_recent_reviews: scrape.bbb_recent_reviews,
-    bbbMeta: scrape.meta,
-  };
-}
-
 /**
- * Enrich with BBB (API preferred, robust public scrape fallback) + Trustpilot/Yelp.
- * BBB fields are null when the company has no confirmed BBB listing.
+ * Trustpilot + Yelp public scrape only.
+ * BBB API and public BBB scrape ingestion are closed; callers must preserve
+ * stored BBB fields with preserveStoredBbbInScrape before writing.
  */
 export async function fetchPublicScrapeData(
   input: CompanyEnrichmentInput
@@ -202,36 +157,6 @@ export async function fetchPublicScrapeData(
   const city = input.city ?? geo.city;
   const state = input.state ?? geo.state;
 
-  const bbbInput = {
-    companyName: input.legalName,
-    city,
-    state,
-    headquarters: input.headquarters,
-    usdotNumber: input.usdotNumber,
-  };
-
-  let bbbScrape = await fetchBbbPublicScrape(bbbInput);
-
-  const bbbApi = await fetchBbbBusinessSnapshot({
-    slug: input.legalName.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 80),
-    name: input.legalName,
-    headquarters: input.headquarters ?? '',
-  });
-
-  if (bbbApi) {
-    bbbScrape = await bbbResultFromApiSnapshot(
-      {
-        accredited: bbbApi.accredited,
-        rating: bbbApi.rating,
-        customerReviews: bbbApi.customerReviews,
-        profileUrl: bbbApi.profileUrl,
-      },
-      bbbInput
-    );
-  }
-
-  const { bbbMeta, ...bbbFields } = bbbFieldsFromScrape(bbbScrape.listed, bbbScrape);
-
   const [trustpilot, yelp] = await Promise.all([
     scrapeTrustpilot(input.legalName),
     scrapeYelp(input.legalName, city, state),
@@ -239,13 +164,13 @@ export async function fetchPublicScrapeData(
 
   return {
     confidence: 'public',
-    ...bbbFields,
+    ...emptyBbbScrapeFields(),
     trustpilot_rating: trustpilot.trustpilot_rating,
     trustpilot_review_count: trustpilot.trustpilot_review_count,
     yelp_rating: yelp.yelp_rating,
     yelp_review_count: yelp.yelp_review_count,
     sources: {
-      bbb: bbbMeta,
+      bbb: bbbIngestionSkippedMeta(),
       trustpilot: trustpilot.meta,
       yelp: yelp.meta,
     },

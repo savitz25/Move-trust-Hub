@@ -34,22 +34,17 @@ import {
   authorityFieldsForDisplay,
   companyForRoleDisplay,
 } from '@/lib/fmcsa/authority-display';
-import { bbbProfileMatchesCompany } from '@/lib/fmcsa/bbb-entity-match';
-import { normalizeBbbPublicDisplay } from '@/lib/verification/bbb-public-display';
-
 import { getCompanyVerificationStatus } from '@/lib/trust/verification-status';
 import { CompanyContactCard } from '@/components/company/company-contact-card';
 import { FmcsaDotCompliance } from '@/components/trust/fmcsa-dot-compliance';
 
 import { companyProfileReviewMeta } from '@/lib/trust/review-display-policy';
 
-import { BbbPublicDetail } from '@/components/verification/bbb-public-detail';
 import { BbbSearchLink } from '@/components/verification/outbound-review-links';
 import { GoogleReviewsSection } from '@/components/verification/google-reviews-section';
 import { PublicScrapeBadges } from '@/components/verification/public-scrape-badges';
 import {
   CONTACT_SOURCE_NOTE,
-  SHOW_SCRAPED_BBB_CONTENT,
   SHOW_STORED_GOOGLE_PLACES_CONTENT,
   contactCompanyFromHeldRecords,
 } from '@/lib/verification/third-party-content';
@@ -87,10 +82,7 @@ import { ProfileViewed } from '@/components/analytics/posthog-beacons';
 import { claimCtaEnabledFor, moveClaimProfile } from '@/lib/customer-integration/eligibility';
 import { fetchBusinessProfile, fetchBusinessReplies } from '@/lib/customer-integration/public';
 import { SITE_URL } from '@/lib/seo/site-metadata';
-import {
-  resolveConfirmedPublicScrapeForCompany,
-  resolveGooglePlacesForCompany,
-} from '@/lib/verification/display-enrichment';
+import { resolveGooglePlacesForCompany } from '@/lib/verification/display-enrichment';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
 
 
@@ -224,33 +216,11 @@ export default async function CompanyProfilePage({ params }: Props) {
   const authority = authorityFieldsForDisplay(displayCompany);
   const roleCompany = companyForRoleDisplay(displayCompany);
   const verification = getCompanyVerificationStatus(displayCompany);
-  // Single source of truth: Places from googleData / verification_sources; BBB only when confirmed.
   const googlePlaces =
     resolveGooglePlacesForCompany(displayCompany) ?? displayCompany.googleData ?? null;
-  const scrapeBbb = SHOW_SCRAPED_BBB_CONTENT
-    ? resolveConfirmedPublicScrapeForCompany(displayCompany)
-    : null;
-  const showScrapeBbb =
-    SHOW_SCRAPED_BBB_CONTENT && Boolean(scrapeBbb) && verification.bbb === 'verified';
-  const bbbProfileUrl = scrapeBbb ? normalizeBbbPublicDisplay(scrapeBbb).profileUrl : null;
-  const bbbSameEntity = bbbProfileUrl
-    ? bbbProfileMatchesCompany(bbbProfileUrl, [
-        company.name,
-        company.fmcsaLegalName,
-        authority.legalName,
-        authority.dbaName,
-      ])
-    : true;
-  const showMatchedBbb = showScrapeBbb && bbbSameEntity;
-  // BBB trust signal only when the scraped profile names this company.
-  const bbbTrustSignal =
-    showMatchedBbb && scrapeBbb?.bbb_rating
-      ? `BBB ${scrapeBbb.bbb_rating}${scrapeBbb.bbb_accredited ? ' Accredited' : ''} (public)`
-      : null;
 
   const trustSignals = [
     company.fmcsaSafetyRating === 'Satisfactory' && 'FMCSA Satisfactory',
-    bbbTrustSignal,
   ].filter(Boolean);
 
   const tenureLine = formatCompanyTenureLine({
@@ -528,28 +498,10 @@ export default async function CompanyProfilePage({ params }: Props) {
                   <p className="text-xs text-muted-foreground">FMCSA record has no check date on file.</p>
                 )}
               </div>
-              {SHOW_SCRAPED_BBB_CONTENT && showScrapeBbb && scrapeBbb && !bbbSameEntity ? (
-                <div className="sm:col-span-2 rounded-md border border-dashed p-3 text-sm text-muted-foreground">
-                  A scraped BBB listing on file names a different business, so it is not shown as
-                  this company&apos;s BBB profile.
-                </div>
-              ) : null}
-              {SHOW_SCRAPED_BBB_CONTENT && showMatchedBbb && scrapeBbb ? (
-                <div className="sm:col-span-2 rounded-md border border-dashed p-3">
-                  <div className="text-muted-foreground text-xs mb-2">BBB — Public / scraped</div>
-                  <BbbPublicDetail data={scrapeBbb} />
-                  <p className="text-xs text-muted-foreground mt-2">
-                    Lower confidence than FMCSA or Google API. Confirm on the official BBB profile
-                    before booking.
-                  </p>
-                </div>
-              ) : (
-                <div className="sm:col-span-2">
-                  <BbbSearchLink companyName={company.name} />
-                </div>
-              )}
+              <div className="sm:col-span-2">
+                <BbbSearchLink companyName={company.name} />
+              </div>
               {company.publicScrapeData &&
-              !showScrapeBbb &&
               (company.publicScrapeData.trustpilot_rating != null ||
                 company.publicScrapeData.yelp_rating != null) ? (
                 <div className="sm:col-span-2 rounded-md border border-dashed p-3">
