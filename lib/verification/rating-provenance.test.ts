@@ -3305,7 +3305,7 @@ describe('rating provenance surfaces', () => {
     assert.doesNotMatch(companies, /evidenceObservedAt/);
     assert.match(provenance, /does not mean a later/);
     assert.equal(provenance.includes('sameNormalizedName'), false);
-    assert.match(companies, /companies-directory-v20-wave3/);
+    assert.match(companies, /companies-directory-v21-no-seed/);
     assert.match(companies, /revalidate: 300/);
     assert.match(directoryPage, /attributeDirectoryPageCompanies\(hydrateListingPage/);
     assert.equal(rank.includes('attributeListedCompanies'), false);

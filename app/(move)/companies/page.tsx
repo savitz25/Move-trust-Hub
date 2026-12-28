@@ -8,7 +8,7 @@ import { VerificationTransparency } from '@/components/trust/verification-transp
 import { TrustToolsBar } from '@/components/seo/trust-tools-bar';
 import { directoryFiltersFromSearchParams } from '@/lib/directory/build-directory-api-query';
 import { DIRECTORY_PAGE_SIZE } from '@/lib/directory/page-size';
-import { queryDirectoryPage } from '@/lib/directory/query-directory-page';
+import { queryDirectoryFirstScreen, queryDirectoryPage } from '@/lib/directory/query-directory-page';
 import { buildCompaniesDirectorySchemaGraph } from '@/lib/seo/build-directory-list-schema';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
@@ -65,12 +65,9 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
   const engineRaw = params.engine;
   const engine = Array.isArray(engineRaw) ? engineRaw[0] : engineRaw;
 
-  const firstPage = await queryDirectoryPage({
-    offset: 0,
-    limit: DIRECTORY_PAGE_SIZE,
-    filters,
-    engine,
-  });
+  const firstPage = directoryHasFacetParams(params)
+    ? await queryDirectoryPage({ offset: 0, limit: DIRECTORY_PAGE_SIZE, filters, engine })
+    : await queryDirectoryFirstScreen();
 
   const directorySchema = buildCompaniesDirectorySchemaGraph(firstPage.companies, {
     limit: 24,

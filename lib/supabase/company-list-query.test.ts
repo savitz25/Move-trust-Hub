@@ -74,14 +74,15 @@ describe('legacy company list query shape', () => {
       companiesSource.indexOf('const getCompaniesDataCached'),
       companiesSource.indexOf('export const getCompaniesCached')
     );
-    assert.match(cache, /companies-directory-v20-wave3/);
+    assert.match(cache, /companies-directory-v21-no-seed/);
     assert.match(cache, /revalidate: 300/);
   });
 
   it('leaves bounded profile and search projections in place', () => {
     assert.equal(
+      // Two uses: the full catalog, and the rows by id behind the /compare first screen.
       (companiesSource.match(/companyListProjectionCandidates\(false\)/g) ?? []).length,
-      1
+      2
     );
     assert.equal((companiesSource.match(/companyListProjectionCandidates\(\)/g) ?? []).length, 1);
     const search = readFileSync('lib/search/query.ts', 'utf8');
@@ -114,7 +115,6 @@ describe('legacy company list query shape', () => {
     assert.match(readFileSync('lib/supabase/queries/companies.ts', 'utf8'), /select\('slug'\)/);
 
     const stillFullCatalog = [
-      'app/(move)/compare/page.tsx',
       'app/api/companies/route.ts',
       'lib/directory/unified-directory.ts',
       'lib/data-server.ts',
