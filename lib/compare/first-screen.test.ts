@@ -9,7 +9,7 @@ type Reply = { data: Row[] | null; error: { code: string; message: string } | nu
 const loader = Module as unknown as Loader;
 const original = loader._load;
 const env = { ...process.env };
-const TARGETS = ['../supabase/queries/companies', './first-screen'];
+const TARGETS = ['../supabase/queries/companies', './first-screen', '../directory/unified-directory'];
 
 let selects: string[] = [];
 let stored: { key: string; value: unknown }[] = [];
@@ -138,15 +138,40 @@ describe('/compare first screen', () => {
     assert.deepEqual(companies.map((company) => company.slug), ['m30', 'm31', 'm32']);
   });
 
-  it('serves seeds uncached after a failure, then waits before reading again', async () => {
+  it('lists no sample companies after a failure, stores nothing, then waits before reading again', async () => {
     reply = () => failed;
     const { getCompareFirstScreen } = load<FirstScreen>('./first-screen');
     const first = await getCompareFirstScreen();
     const reads = selects.length;
-    assert.equal(first.length, 12);
+    assert.deepEqual(first, []);
     assert.deepEqual(stored, []);
-    await getCompareFirstScreen();
+    assert.deepEqual(await getCompareFirstScreen(), []);
     assert.equal(selects.length, reads);
+  });
+
+  it('recovers on the first good read after the wait', async () => {
+    reply = () => failed;
+    const { getCompareFirstScreen } = load<FirstScreen>('./first-screen');
+    const realNow = Date.now;
+    try {
+      assert.deepEqual(await getCompareFirstScreen(), []);
+      Date.now = () => realNow() + 61_000;
+      reply = answer;
+      const companies = await getCompareFirstScreen();
+      assert.equal(companies.length, 12);
+      assert.equal(stored.length, 1);
+    } finally {
+      Date.now = realNow;
+    }
+  });
+
+  it('lists the seed companies only when no database is configured', async () => {
+    delete process.env.NEXT_PUBLIC_SUPABASE_URL;
+    delete process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+    const { getCompareFirstScreen } = load<FirstScreen>('./first-screen');
+    const companies = await getCompareFirstScreen();
+    assert.equal(companies.length, 12);
+    assert.deepEqual(stored, []);
   });
 
   it('index name matches the mapped public name', () => {
@@ -168,5 +193,43 @@ describe('/compare first screen', () => {
       };
       assert.equal(companyNameIndexEntry(narrow).name, mapCompanyRow(full).name);
     }
+  });
+});
+
+type Unified = typeof import('../directory/unified-directory');
+
+describe('unified directory cache', () => {
+  for (const [label, answer] of [
+    ['failed', failed],
+    ['empty', { data: [], error: null }],
+  ] satisfies [string, Reply][]) {
+    it(`never stores a seed-based directory after a ${label} company read`, async () => {
+      reply = () => answer;
+      const { getUnifiedDirectoryCompanies } = load<Unified>('../directory/unified-directory');
+      const companies = await getUnifiedDirectoryCompanies();
+      // This request still gets an answer, built from the seed list...
+      assert.ok(companies.some((company) => company.slug === 'allied-van-lines'));
+      // ...but neither company cache layer stored it.
+      assert.deepEqual(
+        stored.map((entry) => entry.key).filter((key) => key !== 'directory-assignment-counties-v1'),
+        []
+      );
+    });
+  }
+
+  it('stores the directory built from a good read, and recovers after a failure', async () => {
+    reply = () => failed;
+    let mod = load<Unified>('../directory/unified-directory');
+    await mod.getUnifiedDirectoryCompanies();
+    reply = () => ({ data: [row('live-mover', 'Live Movers', { publication_state: 'PUBLISHABLE' })], error: null });
+    mod = load<Unified>('../directory/unified-directory');
+    await mod.getUnifiedDirectoryCompanies();
+    const keys = stored.map((entry) => entry.key);
+    assert.ok(keys.includes('companies-directory-v21-no-seed'));
+    assert.ok(keys.includes('unified-movers-directory-v26-no-seed'));
+    const unified = stored.find((entry) => entry.key === 'unified-movers-directory-v26-no-seed')!.value as { slug: string }[];
+    assert.ok(unified.some((company) => company.slug === 'live-mover'));
+    const live = stored.find((entry) => entry.key === 'companies-directory-v21-no-seed')!.value as { slug: string }[];
+    assert.deepEqual(live.map((company) => company.slug), ['live-mover']);
   });
 });

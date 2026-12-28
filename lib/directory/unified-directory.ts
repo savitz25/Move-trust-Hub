@@ -14,7 +14,8 @@ import {
 } from '@/lib/directory/load-assignment-counties';
 import { mergeDirectoryCompanies } from '@/lib/directory/merge-directory';
 import { isConsumerVisibleCompany } from '@/lib/provider/publication';
-import { getCompaniesCached } from '@/lib/supabase/queries/companies';
+import { logger } from '@/lib/logging/logger';
+import { getCompaniesCached, getCompaniesStrict } from '@/lib/supabase/queries/companies';
 import type { Company } from '@/types';
 
 /**
@@ -31,9 +32,11 @@ import type { Company } from '@/types';
  * 2) Curated static county catalog assignments (same source as county pages)
  * 3) Inject catalog movers that appear on county pages but are not in Supabase
  */
-async function buildUnifiedDirectory(): Promise<Company[]> {
+async function buildUnifiedDirectory(
+  loadCompanies: () => Promise<Company[]>
+): Promise<Company[]> {
   const [directoryCompanies, assignmentMap] = await Promise.all([
-    getCompaniesCached(),
+    loadCompanies(),
     getAssignmentCountiesByCompanyKey(),
   ]);
 
@@ -79,10 +82,25 @@ async function buildUnifiedDirectory(): Promise<Company[]> {
   );
 }
 
-/** Cached directory listing for /companies and slug resolution. */
-export const getUnifiedDirectoryCompanies = unstable_cache(
-  buildUnifiedDirectory,
-  // v13: enrichment display resolver + strict BBB + Places visibility
-  ['unified-movers-directory-v25-wave3'],
+// The live list throws when it cannot be read, so a seed-based directory is never stored here.
+const getUnifiedDirectoryCompaniesCached = unstable_cache(
+  () => buildUnifiedDirectory(getCompaniesStrict),
+  // v26: a failed company read throws inside the cache instead of storing the seed list
+  ['unified-movers-directory-v26-no-seed'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
+
+/**
+ * Cached directory listing for /companies and slug resolution. When the company read
+ * fails, the seed-based directory is built for this request only and never cached.
+ */
+export async function getUnifiedDirectoryCompanies(): Promise<Company[]> {
+  try {
+    return await getUnifiedDirectoryCompaniesCached();
+  } catch (err) {
+    logger.error('unified_directory.seed_fallback_served', {
+      message: err instanceof Error ? err.message : String(err),
+    });
+    return buildUnifiedDirectory(getCompaniesCached);
+  }
+}

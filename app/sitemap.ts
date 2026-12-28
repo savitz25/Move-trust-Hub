@@ -28,6 +28,7 @@ import {
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
+import { readProfileSitemapRows, type ProfileSitemapPage } from '@/lib/seo/profile-sitemap-rows';
 
 const SITE = 'https://www.movetrusthub.com';
 
@@ -93,38 +94,28 @@ const PROFILE_SITEMAP_COLUMNS = [
 async function loadProfileSitemapCompanies(): Promise<Company[]> {
   const url = getSupabaseUrl();
   const anonKey = getSupabaseAnonKey();
+  // Local builds with no database list no profiles.
   if (!url || !anonKey) return [];
   const supabase = createClient(url, anonKey, {
     auth: { persistSession: false, autoRefreshToken: false },
   });
-  const companies: Company[] = [];
-  let from = 0;
-  while (from < 20_000) {
-    const page = await supabase
-      .from('companies')
-      .select(PROFILE_SITEMAP_COLUMNS)
-      .order('id', { ascending: true })
-      .range(from, from + COMPANIES_LIST_PAGE_SIZE - 1);
-    if (page.error) throw new Error(page.error.message);
-    const rows = page.data ?? [];
-    for (const row of rows) {
-      companies.push(projectCompanyAssociation(mapCompanyRow(row as Record<string, unknown>)));
-    }
-    if (rows.length < COMPANIES_LIST_PAGE_SIZE) break;
-    from += COMPANIES_LIST_PAGE_SIZE;
-  }
-  return companies;
+  const rows = await readProfileSitemapRows(
+    (from, to) =>
+      supabase
+        .from('companies')
+        .select(PROFILE_SITEMAP_COLUMNS)
+        .order('id', { ascending: true })
+        .range(from, to) as unknown as PromiseLike<ProfileSitemapPage>,
+    COMPANIES_LIST_PAGE_SIZE
+  );
+  return rows.map((row) => projectCompanyAssociation(mapCompanyRow(row)));
 }
 
 async function profileSitemap(): Promise<MetadataRoute.Sitemap> {
   const { profileSitemapCompanies } = await import('@/lib/seo/profile-index-policy');
-  let companies: Company[] = [];
-  try {
-    companies = await loadProfileSitemapCompanies();
-  } catch (error) {
-    console.error('profile sitemap read failed', error instanceof Error ? error.message : error);
-    companies = [];
-  }
+  // A failed read fails the request (HTTP 500). A 200 sitemap with no profiles would tell
+  // search engines the profile URLs are gone; after a 500 they keep the last good copy.
+  const companies = await loadProfileSitemapCompanies();
   return profileSitemapCompanies(
     companies.filter((company) => !isSitemapExcludedHoldProfile(company.slug)),
   ).map((company) => {

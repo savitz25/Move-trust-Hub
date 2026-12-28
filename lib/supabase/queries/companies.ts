@@ -645,11 +645,19 @@ const getCompaniesDataCached = unstable_cache(
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 
+/**
+ * The live company list, or a throw when it cannot be read. Never the seed list.
+ * Use it inside another unstable_cache, so a failed read cannot be stored one layer up.
+ */
+export const getCompaniesStrict = cache(async (): Promise<Company[]> => {
+  // Re-project cache hits too: a pre-release cached Company must not restore a reviewed MC.
+  return (await getCompaniesDataCached()).map(projectCompanyAssociation);
+});
+
 /** Cached server-side company fetch — use in Server Components and generateMetadata. */
 export const getCompaniesCached = cache(async (): Promise<Company[]> => {
   try {
-    // Re-project cache hits too: a pre-release cached Company must not restore a reviewed MC.
-    return (await getCompaniesDataCached()).map(projectCompanyAssociation);
+    return await getCompaniesStrict();
   } catch (err) {
     if (isSupabaseConfigured()) {
       logger.error('companies.seed_fallback_served', {

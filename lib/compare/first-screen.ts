@@ -37,18 +37,22 @@ function seedFirstScreen(): Company[] {
 
 let failedAt = 0;
 
-/** A to Z. The seed list is served only while the database cannot be read, and never cached. */
+/**
+ * A to Z. Seed companies appear only when no database is configured (local development).
+ * When the database cannot be read the list is empty, and the page leaves the section out:
+ * sample companies are never shown as the live directory, and nothing is cached.
+ */
 export async function getCompareFirstScreen(): Promise<Company[]> {
   if (!isSupabaseConfigured()) return seedFirstScreen();
   // After a failure this instance waits a minute, so an outage does not add a read per request.
-  if (Date.now() - failedAt < RETRY_AFTER_MS) return seedFirstScreen();
+  if (Date.now() - failedAt < RETRY_AFTER_MS) return [];
   try {
     return await readFirstScreenCached();
   } catch (err) {
     failedAt = Date.now();
-    logger.error('compare.first_screen.seed_fallback_served', {
+    logger.error('compare.first_screen.read_failed', {
       message: err instanceof Error ? err.message : String(err),
     });
-    return seedFirstScreen();
+    return [];
   }
 }
