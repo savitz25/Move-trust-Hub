@@ -1,8 +1,6 @@
 import { JsonLd } from '@/lib/seo/json-ld';
 import { hubCanonicalUrl } from '@/lib/hub/paths';
 import type { HubId } from '@/lib/hub/types';
-import { trustHubLogoUrl } from '@/lib/hub/config';
-import { getSiteNameForHub } from '@/lib/seo/site-metadata';
 
 const SITE_URL = 'https://www.movetrusthub.com';
 
@@ -20,9 +18,9 @@ export function ArticleSchema({
   datePublished?: string;
 }) {
   const url = path.startsWith('http') ? path : `${SITE_URL}${path}`;
-  const siteName = getSiteNameForHub(hub);
   const homeUrl = hub === 'move' ? SITE_URL : hubCanonicalUrl(hub, '/');
   const resourcesUrl = hubCanonicalUrl(hub, '/resources');
+  const organizationId = `${homeUrl.replace(/\/$/, '')}/#organization`;
 
   return (
     <JsonLd
@@ -44,19 +42,8 @@ export function ArticleSchema({
             url,
             datePublished,
             dateModified: new Date().toISOString().split('T')[0],
-            author: {
-              '@type': 'Organization',
-              name: siteName,
-              url: homeUrl,
-            },
-            publisher: {
-              '@type': 'Organization',
-              name: siteName,
-              logo: {
-                '@type': 'ImageObject',
-                url: trustHubLogoUrl(SITE_URL),
-              },
-            },
+            author: { '@id': organizationId },
+            publisher: { '@id': organizationId },
             mainEntityOfPage: url,
           },
         ],

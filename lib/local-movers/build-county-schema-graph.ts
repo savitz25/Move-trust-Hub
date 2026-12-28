@@ -1,4 +1,3 @@
-import { trustHubLogoUrl } from '@/lib/hub/config';
 import {
   CALIFORNIA_COUNTY_CONTENT_UPDATED,
   FLORIDA_COUNTY_CONTENT_UPDATED,
@@ -450,14 +449,6 @@ export function buildCountySchemaGraph({
 
   const graph: Record<string, unknown>[] = [
     {
-      '@type': 'Organization',
-      '@id': ORG_ID,
-      name: 'Move Trust Hub',
-      url: SITE_URL,
-      logo: trustHubLogoUrl(SITE_URL),
-      sameAs: ['https://www.fmcsa.dot.gov/'],
-    },
-    {
       '@type': 'BreadcrumbList',
       '@id': `${url}#breadcrumbs`,
       name: 'Breadcrumb',
@@ -477,13 +468,7 @@ export function buildCountySchemaGraph({
       inLanguage: 'en-US',
       datePublished: CONTENT_PUBLISHED,
       dateModified: contentModified,
-      author: {
-        '@type': 'Organization',
-        '@id': `${SITE_URL}/about/editorial-team#move-research`,
-        name: 'Move Trust Hub Research',
-        url: `${SITE_URL}/about/editorial-team`,
-        parentOrganization: { '@id': ORG_ID },
-      },
+      author: { '@id': ORG_ID },
       publisher: { '@id': ORG_ID },
       isPartOf: {
         '@type': 'WebSite',

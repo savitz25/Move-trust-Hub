@@ -591,13 +591,6 @@ export function buildReviewSchemaNode(
     itemReviewed,
   };
 
-  if (testimonial.source) {
-    node.publisher = {
-      '@type': 'Organization',
-      name: testimonial.source,
-    };
-  }
-
   return node;
 }
 

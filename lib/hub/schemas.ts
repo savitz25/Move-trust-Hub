@@ -5,9 +5,10 @@ import {
   lenderHubLogoUrl,
   trustHubLogoUrl,
 } from '@/lib/hub/config';
-import { INSURANCE_SITE_URL, LENDER_SITE_URL, MOVE_SITE_URL } from '@/lib/hub/domains';
+import { INSURANCE_SITE_URL, LENDER_SITE_URL } from '@/lib/hub/domains';
 import { hubCanonicalUrl } from '@/lib/hub/paths';
 import type { HubId } from '@/lib/hub/types';
+import { organizationSchema } from '@/lib/seo/schemas';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 
 /**
@@ -25,24 +26,6 @@ export const CONSUMER_TRUST_HUB_ORG = {
 
 /** @deprecated Use CONSUMER_TRUST_HUB_ORG (now Ask Trust Hub) */
 export const ASK_TRUST_HUB_ORG = CONSUMER_TRUST_HUB_ORG;
-
-/** MoveTrustHub organization — primary entity on Move pages. */
-const MOVE_ORG = {
-  '@type': 'Organization' as const,
-  '@id': `${SITE_URL}/#organization`,
-  name: 'Move Trust Hub',
-  url: SITE_URL,
-  logo: trustHubLogoUrl(SITE_URL),
-  email: SITE_EMAIL,
-  description:
-    'Independent directory for researching FMCSA-licensed interstate and local moving companies in the United States. No lead fees, no paid placements.',
-  parentOrganization: {
-    '@type': 'Organization' as const,
-    name: 'Ask Trust Hub',
-    url: 'https://www.asktrusthub.com',
-  },
-  sameAs: ['https://www.asktrusthub.com'],
-};
 
 const HUB_CONTACT_EMAIL: Record<HubId, string> = {
   move: SITE_EMAIL,
@@ -73,11 +56,7 @@ export function buildHubOrganizationSchema(hub: HubId) {
     name: proseName,
     url: hubUrl,
     logo,
-    parentOrganization: {
-      '@type': 'Organization',
-      name: 'Ask Trust Hub',
-      url: 'https://www.asktrusthub.com',
-    },
+    parentOrganization: { '@id': CONSUMER_TRUST_HUB_ORG['@id'] },
     sameAs: ['https://www.asktrusthub.com'],
     description: config.tagline,
     contactPoint: {
@@ -90,13 +69,13 @@ export function buildHubOrganizationSchema(hub: HubId) {
   };
 }
 
-/** Root schema for insurancetrusthub.com — hub org + parent Ask Trust Hub. */
+/** Root schema for insurancetrusthub.com — one hub Organization. Ask is an @id reference. */
 export function buildInsuranceStandaloneRootSchema() {
   const org = buildHubOrganizationSchema('insurance');
   const website = buildHubWebsiteSchema('insurance');
   return {
     '@context': 'https://schema.org',
-    '@graph': [CONSUMER_TRUST_HUB_ORG, org, website],
+    '@graph': [org, website],
   };
 }
 
@@ -138,14 +117,13 @@ export function buildTrustHubNetworkSchema() {
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      CONSUMER_TRUST_HUB_ORG,
-      MOVE_ORG,
+      organizationSchema,
       {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         name: 'Move Trust Hub',
         url: SITE_URL,
-        publisher: { '@id': MOVE_ORG['@id'] },
+        publisher: { '@id': organizationSchema['@id'] },
         isPartOf: { '@id': CONSUMER_TRUST_HUB_ORG['@id'] },
         inLanguage: 'en-US',
       },
@@ -160,11 +138,11 @@ export function buildHubHomeSchemaGraph(
 ) {
   const config = getHubConfig(hub);
   const hubUrl = hubCanonicalUrl(hub, '/');
-  const org = buildHubOrganizationSchema(hub);
   const website = buildHubWebsiteSchema(hub, options);
+  const orgId = `${hubUrl}#organization`;
 
-  // All specialist hubs cite Ask Trust Hub as parent.
-  const graph: Record<string, unknown>[] = [CONSUMER_TRUST_HUB_ORG, org, website];
+  // Root layout already emits the one Organization node. This graph only references it.
+  const graph: Record<string, unknown>[] = [website];
 
   if (hub === 'move') {
     graph.push({
@@ -172,7 +150,7 @@ export function buildHubHomeSchemaGraph(
       '@id': `${hubUrl}#service`,
       name: 'Interstate Moving Company Directory',
       serviceType: 'Moving company comparison and mover research',
-      provider: { '@id': org['@id'] },
+      provider: { '@id': orgId },
       areaServed: { '@type': 'Country', name: 'United States' },
       url: hubUrl,
     });
@@ -184,7 +162,7 @@ export function buildHubHomeSchemaGraph(
       '@id': `${hubUrl}#service`,
       name: 'Mortgage Lender Directory',
       serviceType: 'NMLS-verified mortgage lender comparison',
-      provider: { '@id': org['@id'] },
+      provider: { '@id': orgId },
       areaServed: { '@type': 'Country', name: 'United States' },
       url: hubUrl,
     });
@@ -196,7 +174,7 @@ export function buildHubHomeSchemaGraph(
       '@id': `${hubUrl}#service`,
       name: 'Insurance Agent Directory',
       serviceType: 'DOI-verified insurance agent comparison',
-      provider: { '@id': org['@id'] },
+      provider: { '@id': orgId },
       areaServed: { '@type': 'Country', name: 'United States' },
       url: hubUrl,
     });

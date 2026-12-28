@@ -129,7 +129,7 @@ test('no external rating source can leak into the schema — only local PublicRe
   }
 });
 
-test('valid Organization/LocalBusiness/WebPage entity structured data remains present', () => {
+test('page graph references the shared organization and does not repeat it', () => {
   const reviews = [makeReview({ id: 'r1', rating: 5 })];
   const schema = buildAggregateRatingSchema(baseParams(reviews, 5));
 
@@ -137,11 +137,14 @@ test('valid Organization/LocalBusiness/WebPage entity structured data remains pr
   const types = schema['@graph'].map((n) =>
     Array.isArray(n['@type']) ? n['@type'].join(',') : n['@type']
   );
-  assert.ok(types.includes('Organization'));
+  assert.equal(types.includes('Organization'), false);
   assert.ok(types.includes('WebPage'));
   assert.ok(types.some((t) => String(t).includes('LocalBusiness')));
 
   const business = findBusinessNode(schema['@graph']);
+  assert.deepEqual(business!.parentOrganization, {
+    '@id': 'https://www.movetrusthub.com/#organization',
+  });
   assert.equal(business!.name, 'Acme Moving LLC');
   assert.ok((business!.address as Record<string, unknown>)?.addressLocality === 'Boise');
 });
