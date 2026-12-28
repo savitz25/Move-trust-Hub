@@ -19,7 +19,6 @@ export type TrustBadgeItem = {
 export type DirectoryTrustStats = {
   verifiedMovers: number;
   attributableReviews: number;
-  averageRating: number;
   fmcsaLicensed: number;
 };
 
@@ -40,12 +39,6 @@ export function buildTrustBadges(stats: DirectoryTrustStats | null): TrustBadgeI
       href: '/companies',
     },
     {
-      id: 'rating',
-      label: `${stats?.averageRating}★ Directory Avg`,
-      description: 'Across FMCSA-licensed interstate listings we publish',
-      href: methodologyHref('reputationScore'),
-    },
-    {
       id: 'vetting',
       label: 'How we check movers',
       description: 'USDOT, active authority, insurance, and out-of-service checks explained',
@@ -59,7 +52,7 @@ export function buildTrustBadges(stats: DirectoryTrustStats | null): TrustBadgeI
     },
   ];
   // Without live figures the counted badges are left out rather than filled with sample numbers.
-  return stats ? badges : badges.filter((badge) => badge.id !== 'licensed' && badge.id !== 'rating');
+  return stats ? badges : badges.filter((badge) => badge.id !== 'licensed');
 }
 
 const verifiedDirectoryCompanies = getVerifiedDirectoryCompaniesSeed();

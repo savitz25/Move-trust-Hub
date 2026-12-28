@@ -7,7 +7,6 @@ import {
 import { formatEntityTypeLabel } from '@/lib/fmcsa/entity-type-display';
 import { mergeServicesWithEntityType } from '@/lib/fmcsa/derive-directory-services';
 import type { UsdotStatusLabel } from '@/lib/fmcsa/preview-types';
-import { SHOW_STORED_GOOGLE_PLACES_CONTENT } from '@/lib/verification/third-party-content';
 import type { Company, ServiceType } from '@/types';
 
 type CarrierLike = Record<string, unknown>;
@@ -83,21 +82,6 @@ export function extractFmcsaFieldsFromRow(
   const powerUnits = carrier ? extractPowerUnits(carrier) : null;
   const services = mergeServicesWithEntityType(existingServices, entityType);
   const fromRawContact = extractContactFromFmcsaRaw(row.fmcsa_raw);
-  // Prefer legacy google_data column, then verification_sources.google (production path).
-  const googlePhone =
-    phoneFromGoogleData(row.google_data) ||
-    phoneFromGoogleData(
-      row.verification_sources && typeof row.verification_sources === 'object'
-        ? (row.verification_sources as Record<string, unknown>).google
-        : null
-    );
-  const googleAddress = addressFromGoogleData(
-    row.google_data ||
-      (row.verification_sources && typeof row.verification_sources === 'object'
-        ? (row.verification_sources as Record<string, unknown>).google
-        : null)
-  );
-
   return {
     entityType,
     usdotStatus,
@@ -106,13 +90,11 @@ export function extractFmcsaFieldsFromRow(
     physicalAddress:
       stringOrNull(row.physical_address) ||
       fromRawContact.physicalAddress ||
-      (SHOW_STORED_GOOGLE_PLACES_CONTENT ? googleAddress : null) ||
       stringOrNull(row.headquarters),
-    // Prefer column → FMCSA raw. Google Places only while stored Places content is shown.
+    // Column, then FMCSA raw. Never a stored Google value.
     phone:
       stringOrNull(row.phone) ||
-      fromRawContact.phone ||
-      (SHOW_STORED_GOOGLE_PLACES_CONTENT ? googlePhone : null),
+      fromRawContact.phone,
   };
 }
 
@@ -133,9 +115,4 @@ export function phoneFromGoogleData(google: unknown): string | null {
     );
   }
   return null;
-}
-
-function addressFromGoogleData(google: unknown): string | null {
-  if (!google || typeof google !== 'object') return null;
-  return stringOrNull((google as Record<string, unknown>).formatted_address);
 }

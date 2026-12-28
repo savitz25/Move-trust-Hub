@@ -46,7 +46,7 @@ export const revalidate = 60;
 export const metadata: Metadata = buildMovePageMetadata({
   title: 'Compare Movers Side-by-Side',
   description:
-    'Select up to 4 interstate moving companies and compare FMCSA authority, attributed reviews, pricing, licensing, services, and complaint records in one table. No proprietary score.',
+    'Select up to 4 interstate moving companies and compare FMCSA authority, pricing, licensing, services, and complaint records in one table. No proprietary score.',
   path: '/compare',
 });
 

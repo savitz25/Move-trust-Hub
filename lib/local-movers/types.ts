@@ -13,15 +13,16 @@ export type LocalMover = {
   id: string;
   name: string;
   profileSlug?: string;
-  rating: number;
-  reviewCount: number;
+  /** In older catalog files only. `catalog.ts` drops these three; nothing reads or sends them. */
+  rating?: number;
+  reviewCount?: number;
+  bbbRating?: string;
   shortDescription: string;
   services: string[];
   specialties?: string[];
   usdotNumber?: string;
   mcNumber?: string;
   fmcsaSafetyRating?: 'Satisfactory' | 'Conditional' | 'Unsatisfactory' | 'Not Rated';
-  bbbRating?: string;
   /** HQ city only — never the page county's city. */
   city: string;
   /**
