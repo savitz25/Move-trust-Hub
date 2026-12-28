@@ -187,11 +187,10 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
     // copied USDOTs or names; never let those overwrite a canonical company.
     id: directory.id || merged.id,
     slug: (directory.slug || merged.slug || '').trim() || merged.slug,
-    usdotNumber:
-      displayUsdotNumber(directory.usdotNumber || merged.usdotNumber) ||
-      directory.usdotNumber ||
-      merged.usdotNumber,
-    mcNumber: directory.mcNumber || merged.mcNumber,
+    // Identifiers come from the live row only. A live row without a USDOT does not take
+    // the snapshot's: the snapshot is undated and not matched to an FMCSA record.
+    usdotNumber: displayUsdotNumber(directory.usdotNumber) || directory.usdotNumber || '',
+    mcNumber: directory.mcNumber || '',
     name: directory.name?.trim() || pickPublicDisplayName(directory, catalog),
     description: (directory.description || '').trim(),
     shortDescription: (directory.shortDescription || '').trim(),
@@ -210,39 +209,32 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
     headquarters: directory.headquarters || merged.headquarters,
     coverage: directory.coverage || merged.coverage,
     coverageListed: directory.coverageListed,
-    // Keep live scope/type from DB when catalog snapshot is the richer base.
-    serviceScope: directory.serviceScope ?? catalog.serviceScope ?? merged.serviceScope,
-    entityType: directory.entityType ?? catalog.entityType ?? merged.entityType,
-    fmcsaLastChecked: directory.fmcsaLastChecked ?? merged.fmcsaLastChecked ?? catalog.fmcsaLastChecked ?? null,
+    // Scope, role, authority and FMCSA evidence come from the live row only. Unknown there
+    // stays unknown: a catalog snapshot never fills it in.
+    serviceScope: directory.serviceScope ?? null,
+    entityType: directory.entityType ?? null,
+    fmcsaLastChecked: directory.fmcsaLastChecked ?? null,
     authorityActive:
       directory.authorityActive === true || directory.authorityActive === false
         ? directory.authorityActive
-        : merged.authorityActive ?? catalog.authorityActive,
-    powerUnits: directory.powerUnits ?? merged.powerUnits ?? catalog.powerUnits ?? null,
-    fmcsaRaw: directory.fmcsaRaw ?? merged.fmcsaRaw ?? catalog.fmcsaRaw ?? null,
+        : null,
+    powerUnits: directory.powerUnits ?? null,
+    fmcsaRaw: directory.fmcsaRaw ?? null,
     fmcsaComplaints: directory.fmcsaComplaintsRecorded === true ? directory.fmcsaComplaints : 0,
     fmcsaComplaintsRecorded: directory.fmcsaComplaintsRecorded === true,
     dbaName: directory.dbaName ?? merged.dbaName ?? catalog.dbaName ?? null,
-    usdotStatus: directory.usdotStatus ?? merged.usdotStatus ?? catalog.usdotStatus,
-    outOfService: directory.outOfService ?? merged.outOfService ?? catalog.outOfService,
-    // FMCSA cargo-carried comes only from the live row's fmcsa_raw.
-    householdGoodsCargoListed:
-      directory.householdGoodsCargoListed ??
-      catalog.householdGoodsCargoListed ??
-      merged.householdGoodsCargoListed,
-    saferHhgAuditCategory:
-      directory.saferHhgAuditCategory ??
-      catalog.saferHhgAuditCategory ??
-      merged.saferHhgAuditCategory,
-    // The audit lives only on the live row's fmcsa_raw; the catalog never carries one.
+    usdotStatus: directory.usdotStatus ?? null,
+    outOfService: directory.outOfService ?? null,
+    // FMCSA cargo-carried and the SAFER HHG audit come only from the live row's fmcsa_raw.
+    householdGoodsCargoListed: directory.householdGoodsCargoListed ?? null,
+    saferHhgAuditCategory: directory.saferHhgAuditCategory ?? null,
     saferHhgAuditOutOfService:
       directory.saferHhgAuditCategory != null
         ? directory.saferHhgAuditOutOfService === true
-        : catalog.saferHhgAuditOutOfService ?? merged.saferHhgAuditOutOfService,
-    saferHhgAuditLookedUpAt:
-      directory.saferHhgAuditLookedUpAt ??
-      catalog.saferHhgAuditLookedUpAt ??
-      merged.saferHhgAuditLookedUpAt,
+        : undefined,
+    saferHhgAuditLookedUpAt: directory.saferHhgAuditLookedUpAt ?? null,
+    // The live row is a matched record, whatever the catalog side says.
+    catalogListingOnly: undefined,
     publicationState:
       directory.publicationState ?? catalog.publicationState ?? merged.publicationState,
     indexable: directory.indexable ?? catalog.indexable ?? merged.indexable,

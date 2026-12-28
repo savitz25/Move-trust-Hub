@@ -231,7 +231,7 @@ describe('bundled active directory snapshot', () => {
     assert.equal(zoom.reviewCount, null);
     assert.equal(zoom.headquarters, '');
 
-    const entry = stored.find((item) => item.key === 'unified-movers-directory-v29-authority-evidence');
+    const entry = stored.find((item) => item.key === 'unified-movers-directory-v30-listing-evidence');
     assert.ok(entry, 'stored under the new key');
     assertNoWithheldValues(entry.value, 'stored unified directory');
     assert.doesNotMatch(JSON.stringify(entry.value), /"reviewCount":2880/);
@@ -256,9 +256,10 @@ describe('cache keys', () => {
       "'unified-movers-directory-v26-no-seed'",
       "'unified-movers-directory-v27-no-third-party'",
       "'unified-movers-directory-v28-snapshot-claims'",
+      "'unified-movers-directory-v29-authority-evidence'",
     ]) {
       assert.equal(source.includes(old), false, old);
     }
-    assert.ok(source.includes("'unified-movers-directory-v29-authority-evidence'"));
+    assert.ok(source.includes("'unified-movers-directory-v30-listing-evidence'"));
   });
 });

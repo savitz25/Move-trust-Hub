@@ -31,7 +31,9 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           fmcsaComplaints: c.fmcsaComplaints,
           fmcsaComplaintsRecorded: c.fmcsaComplaintsRecorded === true,
           complaintEvidence: c.complaintEvidence ?? null,
-          fmcsaShipments: c.fmcsaShipments,
+          // Stored shipment counts are estimates (power units x 50, at least 1,000), not
+          // FMCSA data. Nothing in the browser uses them, so they are not sent.
+          fmcsaShipments: null,
           fmcsaLastChecked: c.fmcsaLastChecked ?? null,
           authorityActive: c.authorityActive,
           outOfService: c.outOfService,
@@ -61,6 +63,7 @@ export function prepareCompaniesForDirectoryClient(companies: Company[]): Compan
           services: c.services,
           specialties: (c.specialties ?? []).slice(0, 3),
           isVerified: c.isVerified,
+          ...(c.catalogListingOnly === true ? { catalogListingOnly: true } : {}),
           lastUpdated: c.lastUpdated,
         } satisfies Omit<Company, StoredThirdPartyKey> as Company;
       } catch {

@@ -336,8 +336,16 @@ test('same-state routes keep state-listed local movers and county assignments, n
   assert.equal(householdGoodsEvidence(local, { interstate: true }), null);
   // Interstate: a USDOT number is not enough. With active authority on file, the temporary fallback applies.
   assert.equal(householdGoodsEvidence(assigned, { interstate: true, localSlugs }), null);
+  // The fallback also needs the operating role: a Carrier or Carrier/Broker (001D).
   assert.equal(
     householdGoodsEvidence({ ...assigned, authorityActive: true }, { interstate: true, localSlugs }),
+    null
+  );
+  assert.equal(
+    householdGoodsEvidence(
+      { ...assigned, authorityActive: true, entityType: 'Carrier' },
+      { interstate: true, localSlugs }
+    ),
     'active_operating_authority'
   );
 

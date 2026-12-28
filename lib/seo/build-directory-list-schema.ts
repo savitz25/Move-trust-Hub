@@ -24,7 +24,7 @@ export function buildCompaniesDirectorySchemaGraph(
         '@id': `${pageUrl}#webpage`,
         name: 'Directory of Interstate Moving Companies 2026',
         description:
-          'Search FMCSA-verified interstate movers with active operating authority. Independent directory with no paid placements.',
+          'Search moving companies on file. FMCSA authority status is shown only where a current, matched FMCSA record confirms it. Independent directory with no paid placements.',
         url: pageUrl,
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@type': 'Thing', name: 'Interstate moving companies' },

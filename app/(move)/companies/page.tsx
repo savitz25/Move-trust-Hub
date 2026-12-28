@@ -22,7 +22,7 @@ export const revalidate = 300;
 
 const COMPANIES_TITLE = 'Compare FMCSA-Licensed Interstate Movers | Independent Directory';
 const COMPANIES_DESCRIPTION =
-  'Search FMCSA-licensed interstate movers with active operating authority. Optional sorts include price or years in business. Default order is name. Independent directory — no lead fees.';
+  'Search moving companies on file. FMCSA authority status is shown only where a current, matched FMCSA record confirms it. Optional sorts include price or years in business. Default order is name. Independent directory — no lead fees.';
 
 /** Faceted/param URLs keep a clean canonical (/companies) and stay noindex to prevent index bloat. */
 function directoryHasFacetParams(

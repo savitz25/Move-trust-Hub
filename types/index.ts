@@ -36,6 +36,12 @@ export type DirectoryCoverageFilter = {
 };
 
 export interface Company {
+  /**
+   * A bundled catalog listing (data/active-directory-movers.ts or a county catalog) that no
+   * live company record matched. It carries no regulatory evidence: no USDOT or MC, role,
+   * coverage or authority. See withholdUnmatchedListing in lib/directory/active-directory-snapshot.ts.
+   */
+  catalogListingOnly?: boolean;
   identifierIntegrity?: import("@/lib/fmcsa/association-integrity").AssociationIntegrity;
   id: string;
   slug: string;

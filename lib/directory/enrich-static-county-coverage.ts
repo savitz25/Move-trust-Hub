@@ -3,6 +3,7 @@ import {
   type AssignmentCounty,
 } from '@/lib/directory/coverage-counties-merge';
 import { localMoverToCompany } from '@/lib/directory/local-mover-to-company';
+import { withholdUnmatchedListing } from '@/lib/directory/active-directory-snapshot';
 import { fullMoversCatalog } from '@/lib/local-movers/catalog';
 import { getStaticMoverCountyIndex } from '@/lib/local-movers/static-mover-county-index';
 import { isCuratedMover } from '@/lib/trust/curated-listing-policy';
@@ -115,14 +116,13 @@ export function enrichDirectoryWithStaticCountyCoverage(companies: Company[]): C
       companyCountyLookupKeys(company).concat(aliases)
     );
 
+    // The county catalog holds a name, services and listed numbers. It has no FMCSA check,
+    // and no live row matched it: publish the listing and its county coverage only.
     injected.push({
-      ...company,
-      // The county catalog holds a name, services and listed numbers. It has no FMCSA check.
-      authorityActive: null,
-      outOfService: null,
-      usdotStatus: null,
-      isVerified: false,
-      serviceScope: mover.isLocalOnly ? 'intrastate' : null,
+      ...withholdUnmatchedListing({
+        ...company,
+        serviceScope: mover.isLocalOnly ? 'intrastate' : null,
+      }),
       coverageCounties: mergeCoverageWithAssignments(
         company.coverageCounties,
         staticCounties

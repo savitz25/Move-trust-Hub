@@ -314,8 +314,11 @@ export function resolveCompanyTypeBadgesFromCompany(
     usdotStatus?: string | null;
     saferHhgAuditCategory?: string | null;
     fmcsaLastChecked?: string | null;
+    catalogListingOnly?: boolean;
   }
 ): CompanyTypeBadge[] {
+  // An unmatched catalog listing has no record to take a role or scope from.
+  if (company.catalogListingOnly === true) return [];
   return resolveCompanyTypeBadges({
     serviceScope: company.serviceScope,
     entityType: company.entityType,

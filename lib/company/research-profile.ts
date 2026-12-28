@@ -203,8 +203,13 @@ export function profileSeoDescription(
   const role = researchRole(company);
   const hhgCarrier =
     evidence === 'safer_hhg_audit' || evidence === 'fmcsa_cargo' || evidence === 'reviewed_safer';
+  // Unknown authority is not active authority. It reads as not confirmed.
   const authority =
-    company.authorityActive === false ? 'without active authority' : 'with active authority';
+    company.authorityActive === true
+      ? 'with active authority'
+      : company.authorityActive === false
+        ? 'without active authority'
+        : 'with current authority not confirmed on this record';
 
   let sentence: string;
   if (hhgCarrier && (role === 'Carrier' || role === 'Carrier / Broker')) {

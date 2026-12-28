@@ -295,7 +295,14 @@ export function householdGoodsEvidence(
     if (isStateListedLocalMover(company)) return 'state_listed_local';
   }
 
-  if (!federalAuthorityOff && !isStateListedLocalMover(company) && hasInterstateAuthority(company)) {
+  // Confirmed authority and the operating role: a USDOT and a Carrier or Carrier/Broker
+  // role (isDefaultActiveAuthorityCarrier). A broker-only record is not this evidence.
+  if (
+    !federalAuthorityOff &&
+    !isStateListedLocalMover(company) &&
+    hasInterstateAuthority(company) &&
+    isDefaultActiveAuthorityCarrier(company)
+  ) {
     return 'active_operating_authority';
   }
   return null;

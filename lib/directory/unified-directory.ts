@@ -7,7 +7,10 @@ import {
   companyCountyLookupKeys,
   enrichDirectoryWithStaticCountyCoverage,
 } from '@/lib/directory/enrich-static-county-coverage';
-import { snapshotMoverToDirectoryCompany } from '@/lib/directory/active-directory-snapshot';
+import {
+  snapshotMoverToDirectoryCompany,
+  withholdUnmatchedListing,
+} from '@/lib/directory/active-directory-snapshot';
 import {
   getAssignmentCountiesByCompanyKey,
   mergeCoverageWithAssignments,
@@ -47,7 +50,11 @@ async function buildUnifiedDirectory(
     snapshotMoverToDirectoryCompany
   );
 
-  const merged = mergeDirectoryCompanies(directoryCompanies, activeCatalogCompanies);
+  const snapshotOnly = new Set(activeCatalogCompanies);
+  // A snapshot record still standing as itself after the merge matched no live row.
+  const merged = mergeDirectoryCompanies(directoryCompanies, activeCatalogCompanies).map(
+    (company) => (snapshotOnly.has(company) ? withholdUnmatchedListing(company) : company)
+  );
 
   const withDbAssignments = merged.map((company) => {
     let assigned = assignmentMap.get((company.slug || '').toLowerCase());
@@ -81,7 +88,9 @@ const getUnifiedDirectoryCompaniesCached = unstable_cache(
   () => buildUnifiedDirectory(getCompaniesStrict),
   // v26: a failed company read throws inside the cache instead of storing the seed list.
   // v28: snapshot records carry no authority, verified or interstate claim of their own.
-  ['unified-movers-directory-v29-authority-evidence'],
+  // v30: unmatched catalog listings carry no identifiers, role or coverage, and a live
+  // match takes no evidence field from the snapshot.
+  ['unified-movers-directory-v30-listing-evidence'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 
