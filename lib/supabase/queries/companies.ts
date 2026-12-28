@@ -10,6 +10,7 @@ import type { Database } from '@/types/supabase';
 import { COMPANIES_DIRECTORY_TAG } from '@/lib/directory/revalidate-company';
 import { logger } from '@/lib/logging/logger';
 import { seedCompanies } from '@/data/seed-companies';
+import { CompanyCatalogUnavailableError, seedDataEnabled } from '@/lib/companies/seed-data-mode';
 import { normalizeCompanyForDisplay } from '@/lib/directory/normalize-company';
 import { isCompaniesTableUnavailableError } from '@/lib/suggestions/companies-table-error';
 import { getDirectoryCompanyViaRpc } from '@/lib/suggestions/publish-company-rpc';
@@ -654,17 +655,19 @@ export const getCompaniesStrict = cache(async (): Promise<Company[]> => {
   return (await getCompaniesDataCached()).map(projectCompanyAssociation);
 });
 
-/** Cached server-side company fetch — use in Server Components and generateMetadata. */
+/**
+ * Cached server-side company fetch — use in Server Components and generateMetadata.
+ * Throws CompanyCatalogUnavailableError when the live list cannot be read. The seed list
+ * stands in only when seed data is explicitly enabled (local development and tests).
+ */
 export const getCompaniesCached = cache(async (): Promise<Company[]> => {
   try {
     return await getCompaniesStrict();
   } catch (err) {
-    if (isSupabaseConfigured()) {
-      logger.error('companies.seed_fallback_served', {
-        message: err instanceof Error ? err.message : String(err),
-      });
-    }
-    return [...seedCompanies];
+    const message = err instanceof Error ? err.message : String(err);
+    if (seedDataEnabled()) return [...seedCompanies];
+    logger.error('companies.catalog_unavailable', { message });
+    throw new CompanyCatalogUnavailableError(`company catalog unavailable: ${message}`);
   }
 });
 
@@ -800,7 +803,8 @@ export async function readFirstCompaniesByName(options: {
 export async function getCompanySlugById(companyId: string): Promise<string | null> {
   const id = companyId.trim();
   if (!id) return null;
-  const fromSeed = () => seedCompanies.find((company) => company.id === id)?.slug ?? null;
+  const fromSeed = () =>
+    seedDataEnabled() ? seedCompanies.find((company) => company.id === id)?.slug ?? null : null;
   if (!isSupabaseConfigured()) return fromSeed();
   const supabase = createAnonSupabaseClient();
   if (!supabase) return fromSeed();
@@ -816,6 +820,9 @@ export type CompanySitemapEntry = {
 };
 
 async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntry[]> {
+  if (!isSupabaseConfigured() && !seedDataEnabled()) {
+    throw new CompanyCatalogUnavailableError('company sitemap entries: no database configured');
+  }
   if (!isSupabaseConfigured()) {
     return seedCompanies
       .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug))
@@ -823,6 +830,9 @@ async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntr
   }
   const supabase = createAnonSupabaseClient();
   if (!supabase) {
+    if (!seedDataEnabled()) {
+      throw new CompanyCatalogUnavailableError('company sitemap entries: no database client');
+    }
     return seedCompanies
       .filter((company) => isSeoIndexableCompany(company) && !isSitemapExcludedHoldProfile(company.slug))
       .map((company) => ({ slug: company.slug, lastUpdated: company.lastUpdated }));
@@ -837,7 +847,12 @@ async function fetchIndexableCompanySitemapEntries(): Promise<CompanySitemapEntr
       .order('id', { ascending: true })
       .range(from, to);
     captureStatementTimeout(page.error, 'companies');
-    if (page.error || !page.data) break;
+    // All or nothing: a partial list must not be cached as the sitemap entries.
+    if (page.error || !page.data) {
+      throw new CompanyCatalogUnavailableError(
+        `company sitemap entries read failed: ${page.error?.message ?? 'no data'}`
+      );
+    }
     for (const row of page.data as Array<{
       slug: string;
       last_updated: string | null;

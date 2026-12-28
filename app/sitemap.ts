@@ -29,6 +29,7 @@ import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
 import { readProfileSitemapRows, type ProfileSitemapPage } from '@/lib/seo/profile-sitemap-rows';
+import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 
 const SITE = 'https://www.movetrusthub.com';
 
@@ -94,8 +95,12 @@ const PROFILE_SITEMAP_COLUMNS = [
 async function loadProfileSitemapCompanies(): Promise<Company[]> {
   const url = getSupabaseUrl();
   const anonKey = getSupabaseAnonKey();
-  // Local builds with no database list no profiles.
-  if (!url || !anonKey) return [];
+  // No database configured: list no profiles only in explicit seed mode (local development,
+  // tests). Anywhere else a missing configuration fails the request, never a 200 without them.
+  if (!url || !anonKey) {
+    if (seedDataEnabled()) return [];
+    throw new Error('profile sitemap: no database configured');
+  }
   const supabase = createClient(url, anonKey, {
     auth: { persistSession: false, autoRefreshToken: false },
   });

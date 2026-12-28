@@ -7,6 +7,10 @@ import {
 } from '@/lib/directory/public-company-payload';
 import { getPerformanceFlags } from '@/lib/edge-config/get-performance-flags';
 import { getAllCompanies } from '@/lib/data-server';
+import {
+  CATALOG_UNAVAILABLE_MESSAGE,
+  isCompanyCatalogUnavailable,
+} from '@/lib/companies/seed-data-mode';
 
 export const revalidate = 3600;
 
@@ -38,7 +42,18 @@ export async function GET(request: Request) {
   const offset = parseNonNegInt(searchParams.get('offset'), 0);
   const fields = searchParams.get('fields') === 'directory' ? 'directory' : 'full';
 
-  const [all, flags] = await Promise.all([getAllCompanies(), getPerformanceFlags()]);
+  let all: Awaited<ReturnType<typeof getAllCompanies>>;
+  let flags: Awaited<ReturnType<typeof getPerformanceFlags>>;
+  try {
+    [all, flags] = await Promise.all([getAllCompanies(), getPerformanceFlags()]);
+  } catch (err) {
+    if (!isCompanyCatalogUnavailable(err)) throw err;
+    // No sample companies stand in for the live list, and the failure is not cached.
+    return NextResponse.json(
+      { error: 'catalog_unavailable', message: CATALOG_UNAVAILABLE_MESSAGE },
+      { status: 503, headers: { 'Cache-Control': 'no-store', 'Retry-After': '60' } }
+    );
+  }
 
   const ordered = [...all].sort(comparePublicCompaniesByName);
   const page = ordered.slice(offset, offset + limit);

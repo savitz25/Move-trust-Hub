@@ -16,6 +16,7 @@ import { mergeDirectoryCompanies } from '@/lib/directory/merge-directory';
 import { isConsumerVisibleCompany } from '@/lib/provider/publication';
 import { logger } from '@/lib/logging/logger';
 import { getCompaniesCached, getCompaniesStrict } from '@/lib/supabase/queries/companies';
+import { CompanyCatalogUnavailableError, seedDataEnabled } from '@/lib/companies/seed-data-mode';
 import type { Company } from '@/types';
 
 /**
@@ -92,15 +93,19 @@ const getUnifiedDirectoryCompaniesCached = unstable_cache(
 
 /**
  * Cached directory listing for /companies and slug resolution. When the company read
- * fails, the seed-based directory is built for this request only and never cached.
+ * fails this throws CompanyCatalogUnavailableError, and nothing is cached. Only with seed
+ * data explicitly enabled (local development, tests) is a seed-based directory built,
+ * for that request only.
  */
 export async function getUnifiedDirectoryCompanies(): Promise<Company[]> {
   try {
     return await getUnifiedDirectoryCompaniesCached();
   } catch (err) {
-    logger.error('unified_directory.seed_fallback_served', {
-      message: err instanceof Error ? err.message : String(err),
-    });
+    if (!seedDataEnabled()) {
+      const message = err instanceof Error ? err.message : String(err);
+      logger.error('unified_directory.unavailable', { message });
+      throw new CompanyCatalogUnavailableError(`unified directory unavailable: ${message}`);
+    }
     return buildUnifiedDirectory(getCompaniesCached);
   }
 }

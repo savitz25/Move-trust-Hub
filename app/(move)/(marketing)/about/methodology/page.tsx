@@ -137,17 +137,23 @@ export default async function HowWeScoreMoversPage() {
               </a>
             ))}
           </nav>
-          <div className="mt-6 flex flex-wrap gap-3 text-sm">
-            <span className="rounded-full border bg-background px-3 py-1.5 tabular-nums">
-              {stats.verifiedMovers.toLocaleString()} FMCSA-licensed listings
-            </span>
-            <span className="rounded-full border bg-background px-3 py-1.5">
-              {formatAttributedReviewsLabel(stats.attributableReviews)}
-            </span>
-            <span className="rounded-full border bg-background px-3 py-1.5 tabular-nums">
-              {stats.averageRating}★ directory average
-            </span>
-          </div>
+          {stats ? (
+            <div className="mt-6 flex flex-wrap gap-3 text-sm">
+              <span className="rounded-full border bg-background px-3 py-1.5 tabular-nums">
+                {stats.verifiedMovers.toLocaleString()} FMCSA-licensed listings
+              </span>
+              <span className="rounded-full border bg-background px-3 py-1.5">
+                {formatAttributedReviewsLabel(stats.attributableReviews)}
+              </span>
+              <span className="rounded-full border bg-background px-3 py-1.5 tabular-nums">
+                {stats.averageRating}★ directory average
+              </span>
+            </div>
+          ) : (
+            <p role="status" className="mt-6 text-sm text-muted-foreground">
+              Directory figures are temporarily unavailable. Please try again in a few minutes.
+            </p>
+          )}
           <p className="mt-4 text-sm text-muted-foreground max-w-2xl leading-relaxed">
             <strong className="text-foreground">What is FMCSA?</strong> {FMCSA_ACRONYM_EXPANDED}{' '}
             {FMCSA_PLAIN_ENGLISH}
@@ -327,7 +333,7 @@ export default async function HowWeScoreMoversPage() {
                 <CardTitle className="text-base">Third-party ratings (external)</CardTitle>
               </CardHeader>
               <CardContent className="text-sm text-muted-foreground leading-relaxed">
-                Google, BBB, and similar platforms are shown as <strong className="text-foreground">labeled external references</strong> with outbound links. We do not republish full third-party review body text. Count: {formatAttributedReviewsLabel(stats.attributableReviews)} historical references on file (not schema).
+                Google, BBB, and similar platforms are shown as <strong className="text-foreground">labeled external references</strong> with outbound links. We do not republish full third-party review body text. {stats ? <>Count: {formatAttributedReviewsLabel(stats.attributableReviews)} historical references on file (not schema).</> : null}
               </CardContent>
             </Card>
             <Card>
