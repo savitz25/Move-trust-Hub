@@ -4,7 +4,7 @@ import {
   isAttributableReview,
 } from '@/lib/trust/verified-reviews';
 
-export const NATIVE_REVIEW_VERIFIED_LABEL = 'Submitted to Move Trust Hub';
+export const NATIVE_REVIEW_VERIFIED_LABEL = 'Moderated by Move Trust Hub';
 
 export const REVIEW_TRANSPARENCY_DISCLAIMER =
   'Move Trust Hub shows third-party ratings only as labeled external references with outbound links, and hosts moderated community submissions separately. Industry-reported volumes are never mixed into schema.org AggregateRating or Review markup.';

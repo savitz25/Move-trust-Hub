@@ -39,7 +39,13 @@ export function CompanyFactsAnswer({ facts }: { facts: ProfileFactsModel }) {
         </div>
         <div>
           <dt className="inline font-medium text-[#0A2540]">Insurance on file: </dt>
-          <dd className="inline">{facts.insuranceOnFile ? 'Yes' : 'Not on record'}</dd>
+          <dd className="inline">
+            {facts.insuranceAmounts
+              ? facts.insuranceAmounts
+              : facts.insuranceOnFile
+                ? 'Yes'
+                : 'Not on record'}
+          </dd>
         </div>
         {facts.complaintCount != null ? (
           <div>

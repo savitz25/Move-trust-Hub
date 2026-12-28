@@ -164,6 +164,33 @@ test('complaints stay off the answer model unless a real count is recorded', () 
   assert.equal(shown.complaintCount, 0);
 });
 
+test('facts box lists insurance amounts when filings are on file', () => {
+  const facts = buildProfileFactsModel({
+    company: {
+      name: 'Allied Van Lines',
+      entityType: 'Carrier/Broker',
+      services: ['Carrier / Broker'],
+      usdotNumber: '076235',
+      mcNumber: '15735',
+      fmcsaSafetyRating: 'Satisfactory',
+      authorityActive: true,
+      outOfService: false,
+      fmcsaLastChecked: '2026-12-01T00:00:00.000Z',
+      saferHhgAuditCategory: 'authorized_hhg_mover',
+      householdGoodsCargoListed: true,
+      fmcsaRaw: {
+        dotNumber: '076235',
+        bipdInsuranceOnFile: '750',
+        cargoInsuranceOnFile: '5',
+      },
+    },
+    householdGoodsEvidence: 'safer_hhg_audit',
+    group: 'A',
+  });
+  assert.equal(facts.insuranceOnFile, true);
+  assert.equal(facts.insuranceAmounts, 'liability $750,000 · cargo $5,000');
+});
+
 test('the profile hero no longer shows raw field names', () => {
   const source = fs.readFileSync(
     path.join(__dirname, 'company-research-hero.tsx'),

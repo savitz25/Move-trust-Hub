@@ -5,12 +5,14 @@ import {
   normalizeBbbPublicDisplay,
 } from '@/lib/verification/bbb-public-display';
 import type { PublicScrapeData } from '@/lib/verification/types';
+import { SHOW_SCRAPED_BBB_CONTENT } from '@/lib/verification/third-party-content';
 
 /**
  * BBB block for Licensing & Compliance — only rendered when hasBbbPublicScrapeData() is true.
  * Parent must gate on that helper; returns null if listing is unconfirmed.
  */
 export function BbbPublicDetail({ data }: { data: PublicScrapeData }) {
+  if (!SHOW_SCRAPED_BBB_CONTENT) return null;
   if (!hasBbbPublicScrapeData(data)) {
     return null;
   }
