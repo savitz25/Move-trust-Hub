@@ -203,6 +203,11 @@ function pickMergedProfile(directory: Company, catalog: Company): Company {
     specialties: directory.specialties ?? [],
     fmcsaLegalName:
       directory.fmcsaLegalName ?? catalog.fmcsaLegalName ?? merged.fmcsaLegalName,
+    // A richer snapshot base must not supply the verified flag, a shipment count or a
+    // stale headquarters in place of the live row's.
+    isVerified: directory.isVerified,
+    fmcsaShipments: directory.fmcsaShipments,
+    headquarters: directory.headquarters || merged.headquarters,
     // Keep live scope/type from DB when catalog snapshot is the richer base.
     serviceScope: directory.serviceScope ?? catalog.serviceScope ?? merged.serviceScope,
     entityType: directory.entityType ?? catalog.entityType ?? merged.entityType,
