@@ -5,6 +5,7 @@ import { test } from 'node:test';
 import {
   buildProfileFactsModel,
   profileFactsSentences,
+  profilePeerFromSelectRow,
   selectProfilePeers,
 } from './profile-facts-copy';
 
@@ -199,4 +200,111 @@ test('the profile hero no longer shows raw field names', () => {
   assert.equal(source.includes('authority_active'), false);
   assert.equal(source.includes('fmcsa_last_checked'), false);
   assert.equal(source.includes('Stored authority'), false);
+});
+
+function peerSelectRow(overrides: Record<string, unknown> = {}): Record<string, unknown> {
+  return {
+    id: 'id-alltrust',
+    slug: 'alltrust-moving-storage',
+    name: 'Alltrust Moving & Storage',
+    headquarters: 'Austin, TX',
+    usdot_number: '2206191',
+    mc_number: '123456',
+    fmcsa_legal_name: 'Alltrust Moving & Storage',
+    entity_type: 'Carrier',
+    services: ['Carrier'],
+    authority_active: true,
+    out_of_service: false,
+    fmcsa_last_checked: '2026-12-20T00:00:00.000Z',
+    publication_state: null,
+    indexable: null,
+    service_scope: 'interstate',
+    coverage_counties: [],
+    audit: {
+      category: 'authorized_hhg_mover',
+      hhg_carrier: 'Y',
+      usdot: '2206191',
+      usdot_status: 'ACTIVE',
+      looked_up_at: '2026-12-23T15:12:35-05:00',
+    },
+    cargo: 'Household Goods',
+    broker_status: null,
+    broker_authority: null,
+    ...overrides,
+  };
+}
+
+test('city peers stay group A only when household-goods evidence is confirmed', () => {
+  const confirmed = profilePeerFromSelectRow(peerSelectRow());
+  assert.equal(confirmed?.group, 'A');
+  assert.equal(confirmed?.slug, 'alltrust-moving-storage');
+
+  const freight = profilePeerFromSelectRow(
+    peerSelectRow({
+      slug: 'freight-only',
+      name: 'Freight Only LLC',
+      audit: {
+        category: 'general_freight_only',
+        hhg_carrier: 'N',
+        usdot: '2206191',
+        usdot_status: 'ACTIVE',
+        looked_up_at: '2026-12-23T15:12:35-05:00',
+      },
+      cargo: 'General Freight',
+    })
+  );
+  assert.equal(freight?.group, 'C');
+
+  const broker = profilePeerFromSelectRow(
+    peerSelectRow({
+      slug: 'hhg-broker-co',
+      name: 'HHG Broker Co',
+      entity_type: 'Broker',
+      services: ['Broker'],
+      audit: {
+        category: 'broker_hhg_only',
+        hhg_carrier: 'N',
+        hhg_broker: 'Y',
+        usdot: '2206191',
+        usdot_status: 'ACTIVE',
+        looked_up_at: '2026-12-23T15:12:35-05:00',
+      },
+      cargo: null,
+    })
+  );
+  assert.equal(broker?.group, 'B');
+
+  const shown = selectProfilePeers(
+    [confirmed!, freight!, broker!].filter(Boolean),
+    'self'
+  );
+  assert.deepEqual(
+    shown.map((peer) => peer.slug),
+    ['alltrust-moving-storage']
+  );
+});
+
+test('a SAFER audit for another USDOT does not make a city peer group A', () => {
+  const peer = profilePeerFromSelectRow(
+    peerSelectRow({
+      audit: {
+        category: 'authorized_hhg_mover',
+        hhg_carrier: 'Y',
+        usdot: '9999999',
+        usdot_status: 'ACTIVE',
+        looked_up_at: '2026-12-23T15:12:35-05:00',
+      },
+    })
+  );
+  assert.equal(peer?.group, 'C');
+});
+
+test('city peer classification does not construct a companies.fmcsa_raw write', () => {
+  const links = fs.readFileSync(path.join(__dirname, 'profile-place-links.tsx'), 'utf8');
+  const facts = fs.readFileSync(path.join(__dirname, 'profile-facts-copy.ts'), 'utf8');
+  assert.match(links, /audit:fmcsa_raw->_safer_hhg_audit/);
+  assert.equal(/\bfmcsa_raw\s*:/.test(links), false);
+  assert.equal(/\bfmcsa_raw\s*=/.test(links), false);
+  assert.equal(/\bfmcsa_raw\s*:/.test(facts), false);
+  assert.equal(/\bfmcsa_raw\s*=/.test(facts), false);
 });
