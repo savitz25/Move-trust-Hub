@@ -1,5 +1,6 @@
 import type { Company } from '@/types';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
+import { profileHouseholdGoodsEvidence } from '@/lib/seo/profile-index-policy';
 
 export type ResearchRole = 'Carrier' | 'Broker' | 'Carrier / Broker' | 'Unknown';
 export type AuthorityLabel =
@@ -70,20 +71,122 @@ export function formatObservedRefresh(iso: string | null | undefined): string | 
   return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 }
 
-export function profileSeoTitle(company: Pick<Company, 'name' | 'usdotNumber'>): string {
-  const name = (company.name || 'Moving company').replace(/\s+/g, ' ').trim();
+const PROFILE_TITLE_LIMIT = 65;
+
+type ProfileSeoCompany = Pick<Company, 'name' | 'usdotNumber'> &
+  Partial<
+    Pick<
+      Company,
+      | 'entityType'
+      | 'services'
+      | 'fmcsaRaw'
+      | 'mcNumber'
+      | 'serviceScope'
+      | 'authorityActive'
+      | 'fmcsaLegalName'
+      | 'fmcsaSafetyRating'
+      | 'fmcsaLastChecked'
+      | 'saferHhgAuditLookedUpAt'
+      | 'saferHhgAuditCategory'
+      | 'householdGoodsCargoListed'
+      | 'reviewCount'
+      | 'outOfService'
+      | 'usdotStatus'
+      | 'slug'
+      | 'coverageCounties'
+      | 'id'
+    >
+  >;
+
+function profileRolePhrase(company: ProfileSeoCompany): string {
+  const role = researchRole(company);
   const usdot = company.usdotNumber?.trim();
-  if (usdot) return `${name} — USDOT ${usdot} Moving Company Research`;
-  return `${name} — Moving Company Research`;
+  if (role === 'Broker') return 'Broker, Not a Mover';
+  if (role === 'Carrier / Broker') return 'Mover and Broker';
+  if (role === 'Carrier') {
+    if (company.serviceScope === 'intrastate') return 'In-State Mover';
+    return usdot ? 'Licensed Interstate Mover' : 'Interstate Mover';
+  }
+  return 'Moving Company';
 }
 
-export function profileSeoDescription(company: Pick<Company, 'name' | 'usdotNumber' | 'mcNumber' | 'fmcsaLegalName'>): string {
-  const name = (company.name || 'This mover').replace(/\s+/g, ' ').trim();
-  const bits = [`Independent MoveTrustHub research profile for ${name}.`];
-  if (company.usdotNumber?.trim()) bits.push(`USDOT ${company.usdotNumber.trim()}.`);
-  if (company.mcNumber?.trim()) bits.push(`MC ${company.mcNumber.trim()}.`);
-  bits.push('We organize FMCSA identity evidence. You decide. Not a ranking or endorsement.');
-  return bits.join(' ');
+function fitProfileTitle(name: string, suffix: string): string {
+  const clean = name.replace(/\s+/g, ' ').trim() || 'Moving company';
+  if (clean.length + suffix.length <= PROFILE_TITLE_LIMIT) return `${clean}${suffix}`;
+  const room = PROFILE_TITLE_LIMIT - suffix.length - 1;
+  if (room < 12) return `${clean}${suffix}`;
+  let cut = clean.slice(0, room).trimEnd();
+  const cutMidWord = room < clean.length && clean[room] !== ' ';
+  if (cutMidWord) {
+    const lastSpace = cut.lastIndexOf(' ');
+    if (lastSpace >= 12) cut = cut.slice(0, lastSpace);
+  }
+  return `${cut}…${suffix}`;
+}
+
+export function profileSeoTitle(company: ProfileSeoCompany): string {
+  const phrase = profileRolePhrase(company);
+  const usdot = company.usdotNumber?.trim();
+  const suffix = usdot ? `: ${phrase} · USDOT ${usdot}` : `: ${phrase}`;
+  return fitProfileTitle(company.name || 'Moving company', suffix);
+}
+
+function formatRecordChecked(iso: string | null | undefined): string | null {
+  if (!iso?.trim()) return null;
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return null;
+  return date.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+
+function householdGoodsBrokerText(company: ProfileSeoCompany): boolean {
+  if (company.saferHhgAuditCategory === 'broker_hhg_only') return true;
+  if (company.householdGoodsCargoListed === true) return true;
+  const text = [company.entityType, ...(company.services ?? [])].filter(Boolean).join(' ');
+  return /\bhhg\b|household\s*goods/i.test(text) && /broker/i.test(text);
+}
+
+export function profileSeoDescription(company: ProfileSeoCompany): string {
+  const name = (company.name || 'This company').replace(/\s+/g, ' ').trim();
+  const role = researchRole(company);
+  const evidence = profileHouseholdGoodsEvidence(company as Company);
+  const hhgCarrier =
+    evidence === 'safer_hhg_audit' || evidence === 'fmcsa_cargo' || evidence === 'reviewed_safer';
+  const authority =
+    company.authorityActive === false ? 'without active authority' : 'with active authority';
+
+  let sentence: string;
+  if (hhgCarrier && (role === 'Carrier' || role === 'Carrier / Broker')) {
+    sentence =
+      role === 'Carrier / Broker'
+        ? `FMCSA lists ${name} as a household-goods carrier that also arranges moves, ${authority}.`
+        : `FMCSA lists ${name} as a household-goods carrier ${authority}.`;
+  } else if (role === 'Carrier / Broker') {
+    sentence = `FMCSA lists ${name} as a mover and a broker. Household-goods authority is not confirmed on this record.`;
+  } else if (role === 'Broker') {
+    sentence = householdGoodsBrokerText(company)
+      ? `FMCSA lists ${name} as a household-goods broker, not a mover.`
+      : `FMCSA lists ${name} as a broker, not a mover.`;
+  } else if (evidence === 'state_listed_local') {
+    sentence = `${name} is on file as an in-state mover. Household-goods authority is not confirmed on this record.`;
+  } else if (role === 'Carrier') {
+    sentence = `FMCSA lists ${name} as a carrier. Household-goods authority is not confirmed on this record.`;
+  } else {
+    sentence = `${name} is listed for research. A household-goods role is not confirmed on this record.`;
+  }
+
+  const rating = company.fmcsaSafetyRating;
+  const ratingSentence =
+    rating === 'Satisfactory' || rating === 'Conditional' || rating === 'Unsatisfactory' || rating === 'Not Rated'
+      ? ` Safety rating: ${rating}.`
+      : '';
+  const checked = formatRecordChecked(company.fmcsaLastChecked) ?? formatRecordChecked(company.saferHhgAuditLookedUpAt);
+  const checkedSentence = checked ? ` Record checked ${checked}.` : '';
+  return `${sentence}${ratingSentence}${checkedSentence} You decide.`;
 }
 
 export type EvidenceStatus = 'Available' | 'Partial' | 'Not currently available';

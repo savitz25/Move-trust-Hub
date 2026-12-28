@@ -161,10 +161,13 @@ test('already-published Wave 3 members are excluded from a second insert set', (
   assert.equal(check.reason, 'canonical_usdot_collision');
 });
 
-test('sitemap generator uses the narrow indexable projection, not getAllCompanies', () => {
+test('sitemap profile URLs use the shared index policy, not the narrow projection', () => {
   const src = readFileSync(resolve(process.cwd(), 'app/sitemap.ts'), 'utf8');
-  assert.equal(/getAllCompanies/.test(src), false);
-  assert.equal(/getIndexableCompanySitemapEntries/.test(src), true);
+  assert.match(src, /profileSitemapCompanies/);
+  assert.match(src, /isSitemapExcludedHoldProfile\(company\.slug\)/);
+  assert.equal(/getIndexableCompanySitemapEntries/.test(src), false);
+  assert.equal(/getMovingCompanySlugsForSitemap/.test(src), false);
+  assert.equal(/\/company\/\$\{/.test(src), false);
 });
 
 test('directory JSON-LD stays bounded at Wave 3 scale', () => {

@@ -1,6 +1,6 @@
 import { STATEWIDE_ROUTES } from '@/lib/seo/statewide-routes';
 import { MetadataRoute } from 'next';
-import { getAllAutoTransportCompanies, getIndexableCompanySitemapEntries } from '@/lib/data-server';
+import { getAllAutoTransportCompanies, getAllCompanies } from '@/lib/data-server';
 import { getPublishedCityHubSlugs } from '@/lib/destinations/content';
 import {
   getClusterParentMarkets,
@@ -15,7 +15,6 @@ import {
   CITY_HUBS_CONTENT_UPDATED,
 } from '@/lib/seo/content-dates';
 import { consumerSitemapLastModified } from '@/lib/seo/consumer-sitemap-lastmod';
-import { getMovingCompanySlugsForSitemap } from '@/lib/reviews/bridge';
 import {
   getCityHubSitemapPriority,
   getRouteGuideSitemapPriority,
@@ -23,6 +22,7 @@ import {
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
+import { profileSitemapCompanies } from '@/lib/seo/profile-index-policy';
 
 const SITE = 'https://www.movetrusthub.com';
 
@@ -48,21 +48,50 @@ const PRIORITY_ROUTE_SLUGS = new Set([
   'san-diego-to-houston',
 ]);
 
-// Next prerenders this metadata route during `next build`. The company and
-// review reads can hang on Supabase and fail the deploy. Same URLs are built
-// on request.
+// Next prerenders this metadata route during `next build`. The company
+// read can hang on Supabase and fail the deploy. Same URLs are built
+// on request. /sitemap.xml is the index; profiles are a separate child
+// so Search Console can report them on their own.
 export const dynamic = 'force-dynamic';
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+export async function generateSitemaps() {
+  return [{ id: 'pages' }, { id: 'profiles' }];
+}
+
+export default async function sitemap({
+  id,
+}: {
+  id: string;
+}): Promise<MetadataRoute.Sitemap> {
+  if (id === 'profiles') return profileSitemap();
+  return pageSitemap();
+}
+
+async function profileSitemap(): Promise<MetadataRoute.Sitemap> {
+  let companies: Awaited<ReturnType<typeof getAllCompanies>> = [];
+  try {
+    companies = await getAllCompanies();
+  } catch {
+    companies = [];
+  }
+  return profileSitemapCompanies(
+    companies.filter((company) => !isSitemapExcludedHoldProfile(company.slug)),
+  ).map((company) => {
+    const lastModified = company.lastUpdated ? new Date(company.lastUpdated) : null;
+    const page = {
+      url: `${SITE}/companies/${company.slug}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    };
+    if (!lastModified || Number.isNaN(lastModified.getTime())) return page;
+    return { ...page, lastModified };
+  });
+}
+
+async function pageSitemap(): Promise<MetadataRoute.Sitemap> {
   const extendedRouteSlugs = new Set(getExtendedRouteSlugs());
   // Never fail the whole sitemap (or CI prerender) on a bad local Supabase URL.
-  let companySitemap: Awaited<ReturnType<typeof getIndexableCompanySitemapEntries>> = [];
   let autoTransportCompanies: Awaited<ReturnType<typeof getAllAutoTransportCompanies>> = [];
-  try {
-    companySitemap = await getIndexableCompanySitemapEntries();
-  } catch {
-    companySitemap = [];
-  }
   try {
     autoTransportCompanies = await getAllAutoTransportCompanies();
   } catch {
@@ -148,15 +177,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return { ...page, lastModified };
   });
 
-  const companyPages = companySitemap
-    .filter((company) => !isSitemapExcludedHoldProfile(company.slug))
-    .map((company) => ({
-    url: `${SITE}/companies/${company.slug}`,
-    lastModified: new Date(company.lastUpdated),
-    changeFrequency: 'monthly' as const,
-    priority: 0.7,
-  }));
-
   const destinationPages = getPublishedCityHubSlugs()
     .map((slug) => getMarketBySlug(slug))
     .filter((market): market is NonNullable<typeof market> => Boolean(market))
@@ -177,18 +197,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
-  const reviewCompanyPages = (await getMovingCompanySlugsForSitemap()).map((row) => ({
-    url: `${SITE}/company/${row.slug}`,
-    lastModified: row.updated_at,
-    changeFrequency: 'weekly' as const,
-    priority: 0.75,
-  }));
-
   return [
     ...staticPages,
     ...destinationPages,
-    ...companyPages,
-    ...reviewCompanyPages,
     ...autoTransportPages,
   ];
 }

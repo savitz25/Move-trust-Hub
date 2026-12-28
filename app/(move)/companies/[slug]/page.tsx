@@ -18,7 +18,7 @@ import {
   profileResearchLinks,
 } from '@/components/research/research-next-steps';
 import { shopperBrandFor } from '@/lib/companies/shopper-brand';
-import { assessProfileQuality } from '@/lib/directory/profile-quality';
+import { profileIndexDecision } from '@/lib/seo/profile-index-policy';
 import { getCompanyAttributableReviewCount } from '@/lib/trust/review-display-policy';
 import { countAttributedReviewsForCompany } from '@/lib/trust/attributed-review-count';
 import { LegacyCompanyUserReviews } from '@/components/reviews/legacy-company-user-reviews';
@@ -33,7 +33,7 @@ import {
 } from '@/lib/directory/profile-back-link';
 import { MetricLabel } from '@/components/trust/metric-label';
 import { withheldRatingLabel } from '@/lib/verification/rating-provenance';
-import { FmcsaLastVerified } from '@/components/fmcsa/fmcsa-last-verified';
+
 import {
   authorityFieldsForDisplay,
   companyForRoleDisplay,
@@ -60,7 +60,6 @@ import { profileSeoDescription, profileSeoTitle } from '@/lib/company/research-p
 import { countExactPublicDisplayName } from '@/lib/search/query';
 import { SeeHowWeVetLink } from '@/components/trust/see-how-we-vet-link';
 import { regulatoryCopyForProvider } from '@/lib/provider/copy';
-import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { isAnonymousCompanyNotFound } from '@/lib/provider/anonymous-company-route';
 import { FloridaFdacsEvidenceBlock } from '@/components/company/florida-fdacs-evidence-block';
 import { NjPmwEvidenceBlock } from '@/components/company/nj-pmw-evidence-block';
@@ -107,6 +106,17 @@ import {
 /** Keep aligned with directory ISR + CDN s-maxage (tag revalidation on publish). */
 export const revalidate = 300;
 
+function formatFmcsaCheckedDate(iso: string): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+  return date.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+
 interface Props {
   params: Promise<{ slug: string }>;
 }
@@ -145,14 +155,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     editorialReviewCount: company.reviewCount,
     editorialRating: company.overallRating,
   });
-  const profileQuality = assessProfileQuality(company);
+  const indexDecision = profileIndexDecision(company);
+  const roleCompany = companyForRoleDisplay(company);
   // Absolute self-canonical to clean /companies/{slug} (no query params).
-  // Thin stubs: noindex,follow — still usable if someone lands with a direct URL.
+  // Group C: noindex,follow — the page still loads for a direct URL.
   return buildMovePageMetadata({
-    title: profileSeoTitle(company),
-    description: profileSeoDescription(companyForRoleDisplay(company)),
+    title: profileSeoTitle(roleCompany),
+    description: profileSeoDescription(roleCompany),
     path: `/companies/${company.slug}`,
-    noIndex: !profileQuality.indexable || !isSeoIndexableCompany(company),
+    noIndex: !indexDecision.index,
     contextualImage: true,
     imageAlt: `${company.name} — moving company research on MoveTrustHub`,
   });
@@ -341,7 +352,7 @@ export default async function CompanyProfilePage({ params }: Props) {
                 : ''}
             </p>
             {verification.directoryVerified || verification.fmcsa || verification.bbb === 'verified' ? (
-              <SeeHowWeVetLink className="text-xs" />
+              <SeeHowWeVetLink className="text-xs" label="How we check" />
             ) : null}
             <VerificationBadgeLegend className="mt-2" />
           </div>
@@ -511,8 +522,15 @@ export default async function CompanyProfilePage({ params }: Props) {
               <div className="sm:col-span-2">
                 {authority.citeSnapshot ? (
                   <p className="text-xs text-muted-foreground">{authority.refreshText}</p>
+                ) : company.fmcsaLastChecked ? (
+                  <p className="text-xs text-muted-foreground">
+                    FMCSA record checked{' '}
+                    <time dateTime={company.fmcsaLastChecked}>
+                      {formatFmcsaCheckedDate(company.fmcsaLastChecked)}
+                    </time>
+                  </p>
                 ) : (
-                  <FmcsaLastVerified checkedAt={company.fmcsaLastChecked} />
+                  <p className="text-xs text-muted-foreground">FMCSA record has no check date on file.</p>
                 )}
               </div>
               {showScrapeBbb && scrapeBbb && !bbbSameEntity ? (
@@ -650,8 +668,10 @@ export default async function CompanyProfilePage({ params }: Props) {
               ) : null}
               {company.fmcsaLastChecked ? (
                 <div className="pt-2 border-t text-xs text-muted-foreground">
-                  Regulatory data refreshed:{' '}
-                  <time dateTime={company.fmcsaLastChecked}>{company.fmcsaLastChecked}</time>
+                  FMCSA record checked{' '}
+                  <time dateTime={company.fmcsaLastChecked}>
+                    {formatFmcsaCheckedDate(company.fmcsaLastChecked)}
+                  </time>
                 </div>
               ) : company.lastUpdated ? (
                 <div className="pt-2 border-t text-xs text-muted-foreground">
