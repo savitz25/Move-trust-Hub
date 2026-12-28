@@ -29,6 +29,7 @@ import {
   SAFER_HHG_AUDIT_UNVERIFIED,
   saferHhgAuditFromRaw,
 } from '@/lib/fmcsa/household-goods-cargo';
+import { storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 import { COMPANIES_LIST_PAGE_SIZE } from '@/lib/supabase/company-list-paging';
 import {
@@ -330,7 +331,7 @@ export function mapCompanyRow(
     // The column is an internal estimate (floor 1,000), not a count FMCSA reported.
     fmcsaShipments: null,
     fmcsaLastChecked: (row.fmcsa_last_checked as string) || null,
-    authorityActive: row.authority_active as boolean | null | undefined,
+    authorityActive: storedAuthorityActive(row),
     // False is the column's default, so it means "no order" only after an FMCSA check.
     outOfService:
       row.out_of_service === true

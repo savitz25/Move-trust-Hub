@@ -107,12 +107,17 @@ function recordedHqRoleTypes(services: ServiceType[] | undefined): string[] | nu
 
 const NOT_OUT_OF_SERVICE = 'out_of_service.is.null,out_of_service.eq.false';
 
+/** State-register imports set the authority flag with no FMCSA check (storedAuthorityActive). */
+const FMCSA_CHECK_ON_FILE = 'fmcsa_last_checked.not.is.null,fmcsa_raw.not.is.null';
+
 /**
  * The stored authority flag can outlive the FMCSA record behind it. These match the record facts
  * deriveUsdotStatus reads as inactive or out of service, so the query leaves those rows out
  * instead of the page dropping them after it is counted.
  */
-const FMCSA_RECORD_NOT_AGAINST = [
+const VERIFIED_CONDITIONS = [
+  NOT_OUT_OF_SERVICE,
+  FMCSA_CHECK_ON_FILE,
   'fmcsa_raw->>statusCode.is.null,fmcsa_raw->>statusCode.not.in.(I,INACTIVE)',
   'fmcsa_raw->>allowedToOperate.is.null,fmcsa_raw->>allowedToOperate.neq.N',
   'fmcsa_raw->>outOfService.is.null,fmcsa_raw->>outOfService.neq.Y',
@@ -313,8 +318,11 @@ async function queryRecordedHqPage(options: {
   const types = recordedHqRoleTypes(options.filters.services);
   if (types?.length) query = query.in('entity_type', types);
   if (options.filters.onlyVerified) {
-    query = query.eq('authority_active', true).or(NOT_OUT_OF_SERVICE);
-    for (const condition of FMCSA_RECORD_NOT_AGAINST) query = query.or(condition);
+    query = query
+      .not('usdot_number', 'is', null)
+      .neq('usdot_number', '')
+      .eq('authority_active', true);
+    for (const condition of VERIFIED_CONDITIONS) query = query.or(condition);
   }
 
   const { data, count, error } = await query;
@@ -643,9 +651,8 @@ async function queryViaPostgrest(options: {
     query = query
       .not('usdot_number', 'is', null)
       .neq('usdot_number', '')
-      .or(NOT_OUT_OF_SERVICE)
       .eq('authority_active', true);
-    for (const condition of FMCSA_RECORD_NOT_AGAINST) query = query.or(condition);
+    for (const condition of VERIFIED_CONDITIONS) query = query.or(condition);
   }
   const role = pickRoleFilter(filters.services);
   if (role === 'Local Mover') query = query.eq('service_scope', 'intrastate');

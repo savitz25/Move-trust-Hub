@@ -15,7 +15,7 @@ async function requestsFor(filters: Record<string, unknown>) {
     urls.push(url);
     const row = {
       id: 'row-1', slug: 'row-movers', name: 'Row Movers', headquarters: 'Miami, FL', coverage: 'Continental US',
-      usdot_number: '3999991', authority_active: true, out_of_service: false, publication_state: 'PUBLISHABLE',
+      usdot_number: '3999991', authority_active: true, fmcsa_last_checked: '2026-12-01T00:00:00Z', out_of_service: false, publication_state: 'PUBLISHABLE',
     };
     return new Response(JSON.stringify([row]), {
       status: 200,
@@ -46,6 +46,11 @@ test('a verified listing requires the stored authority flag in the database quer
       urls[0]!.searchParams.getAll('or').some((value) => value.includes('fmcsa_raw->>statusCode.not.in.(I,INACTIVE)')),
       label
     );
+    assert.ok(
+      urls[0]!.searchParams.getAll('or').includes('(fmcsa_last_checked.not.is.null,fmcsa_raw.not.is.null)'),
+      label
+    );
+    assert.ok(urls[0]!.searchParams.getAll('usdot_number').includes('not.is.null'), label);
     assert.equal(page.companies.length, 1, label);
     assert.equal(page.total, 1, label);
     assert.equal(page.hasMore, false, label);

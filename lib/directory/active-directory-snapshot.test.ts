@@ -96,6 +96,7 @@ const liveRow = (extra: Row = {}): Row => ({
   bbb_rating: 'A+',
   bbb_accredited: true,
   authority_active: true,
+  fmcsa_last_checked: '2026-12-01T00:00:00Z',
   is_verified: true,
   google_data: google,
   verification_sources: { google },

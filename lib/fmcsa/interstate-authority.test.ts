@@ -152,7 +152,11 @@ test('county cards: a USDOT number does not set an interstate scope', () => {
   assert.equal(countyCardTypeScope({ ...numbersOnly, authorityActive: true, outOfService: true }).serviceScope, undefined);
   const base = { slug: 'x', name: 'X Movers', usdot_number: '3999991' };
   assert.equal(companyToLocalMover(base).outOfService, undefined);
-  assert.equal(companyToLocalMover({ ...base, out_of_service: false }).outOfService, false);
+  assert.equal(companyToLocalMover({ ...base, out_of_service: false }).outOfService, undefined);
+  assert.equal(
+    companyToLocalMover({ ...base, out_of_service: false, fmcsa_raw: { dotNumber: 3999991 } }).outOfService,
+    false
+  );
   assert.equal(companyToLocalMover({ ...base, out_of_service: true }).outOfService, true);
 });
 
@@ -168,6 +172,16 @@ test('out-of-service status is yes, no, or unknown, through every directory step
     const [sent] = prepareCompaniesForDirectoryClient([normalizeCompanyForDisplay(company({ outOfService: value }))]);
     assert.equal(sent!.outOfService, value);
   }
+});
+
+test('a stored authority flag with no FMCSA check behind it is unknown', () => {
+  // As state-register imports write it: true, never checked, no FMCSA record.
+  assert.equal(mapCompanyRow(row({ authority_active: true })).authorityActive, null);
+  assert.equal(mapCompanyRow(row({ authority_active: true, fmcsa_last_checked: '2026-12-01T00:00:00Z' })).authorityActive, true);
+  assert.equal(mapCompanyRow(row({ authority_active: false })).authorityActive, false);
+  const local = { slug: 'x', name: 'X Movers', usdot_number: '3999991', authority_active: true };
+  assert.equal(companyToLocalMover(local).authorityActive, null);
+  assert.equal(companyToLocalMover({ ...local, fmcsa_raw: { dotNumber: 3999991 } }).authorityActive, true);
 });
 
 test('shipments and complaints stay unknown when no source reports them', () => {

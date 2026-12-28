@@ -177,8 +177,9 @@ test('state-only intrastate movers stay blank and keep profile links', () => {
   assert.equal(mover.regulatoryStanding?.basis, 'state_only');
   assert.equal(mover.regulatoryStanding?.usdotRegistration, 'UNKNOWN');
   assert.equal(mover.regulatoryStanding?.operatingAuthority, 'NONE');
-  assert.equal(mover.outOfService, false);
-  assert.equal(mover.authorityActive, true);
+  // The register import sets both columns with no FMCSA check behind them.
+  assert.equal(mover.outOfService, undefined);
+  assert.equal(mover.authorityActive, null);
   assert.equal(mover.isLocalOnly, true);
   assert.equal(mover.id, 'directory-example-movers');
   assert.equal(mover.profileSlug, 'example-movers');

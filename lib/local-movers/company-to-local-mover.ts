@@ -3,6 +3,7 @@ import {
   deriveUsdotRegistrationStatus,
   hasFmcsaOutOfServiceOrder,
 } from '@/lib/fmcsa/carrier-fields';
+import { storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
 import type { LocalMover, RegulatoryStanding } from '@/lib/local-movers/types';
 
@@ -116,9 +117,10 @@ export function companyToLocalMover(company: CompanyMoverSource): LocalMover {
     lastUpdated: lastUpdated || undefined,
     recentlyAdded: isRecentlyAdded(lastUpdated),
     outOfService:
-      regulatoryStanding.outOfServiceOrder || (company.out_of_service === false ? false : undefined),
-    authorityActive:
-      company.authority_active === undefined ? null : company.authority_active,
+      regulatoryStanding.outOfServiceOrder ||
+      // False is the column's default. It means "no order" only with an FMCSA record stored.
+      (company.out_of_service === false && company.fmcsa_raw ? false : undefined),
+    authorityActive: storedAuthorityActive(company),
     usdotStatus: resolveUsdotStatus(regulatoryStanding),
     regulatoryStanding,
   };
