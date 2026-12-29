@@ -6,6 +6,7 @@ import { resolveCityHubSlug } from '@/lib/destinations/city-hub-slug-aliases';
 import { getMarketBySlug, getMarketPath } from '@/lib/destinations/markets';
 import { buildCityHubMetadata } from '@/lib/seo/destination-seo';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
+import { isIndexDeskNoindexCityHub } from '@/lib/seo/moving-to-index-desk';
 import type { CityHubContent, Market } from '@/lib/destinations/types';
 
 /** Metadata when a city hub slug is unknown — never inherit root ZIP Planner title. */
@@ -73,7 +74,8 @@ export function cityHubMetadataForSlug(slug: string): Metadata {
   if (!content || !market) return CITY_HUB_NOT_FOUND_METADATA;
   const metadata = buildCityHubMetadata(content);
   if (market.isClusterParent) return metadata;
-  if (evaluateCityHubIndexability(market).tier === 'index') return metadata;
+  // Index Desk noindex list (MOVE-GOOGLE-SEO-RECOVERY-001 item 6) comes before the local-data rule.
+  if (!isIndexDeskNoindexCityHub(market) && evaluateCityHubIndexability(market).tier === 'index') return metadata;
   return {
     ...metadata,
     robots: { index: false, follow: true },

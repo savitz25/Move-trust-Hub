@@ -27,6 +27,7 @@ import {
 } from '@/lib/seo/sitemap-priority';
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
+import { isIndexDeskNoindexCityHub } from '@/lib/seo/moving-to-index-desk';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
 import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 import { isRedirectedAutoTransportSlug } from '@/lib/seo/auto-transport-profile-redirects';
@@ -233,6 +234,8 @@ async function pageSitemap(): Promise<MetadataRoute.Sitemap> {
     .map((slug) => getMarketBySlug(slug))
     .filter((market): market is NonNullable<typeof market> => Boolean(market))
     .filter((market) => market.isClusterParent || evaluateCityHubIndexability(market).tier === 'index')
+    // Index Desk noindex URLs are not listed (MOVE-GOOGLE-SEO-RECOVERY-001 item 6).
+    .filter((market) => !isIndexDeskNoindexCityHub(market))
     .map((market) => ({
       url: `${SITE}${getMarketPath(market)}`,
       lastModified: CITY_HUBS_CONTENT_UPDATED,
