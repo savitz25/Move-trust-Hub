@@ -12,7 +12,7 @@ import type { Company } from '@/types';
 
 /** What /compare, /companies, the county pages and the company APIs must never send. */
 const FORBIDDEN =
-  /"googleData"|"googleSummary"|"publicScrapeData"|"ratingProvenance"|"overallRating"|"reviewCount"|"review_count"|"review_snippets"|"place_id"|"rating":\s*[\d"]|"bbb\w*"|"award":"BBB|SECRET_/i;
+  /"googleData"|"googleSummary"|"publicScrapeData"|"ratingProvenance"|"overallRating"|"reviewCount"|"review_count"|"review_snippets"|"place_id"|"rating":\s*[\d"]|"bbb\w*"|"award":"BBB|SECRET_|"fmcsaRaw"|"fmcsa_raw"|"ein":/i;
 
 const google = {
   source: 'google_places_api',
@@ -51,6 +51,7 @@ const row = {
     phyState: 'GA',
     phyZipcode: '31401',
     telephone: '9125550199',
+    ein: '12-3456789',
   },
   verification_sources: {
     google,
@@ -72,6 +73,7 @@ const loaded = {
   bbbAccredited: true,
   bbbBusinessId: 'SECRET_BBB',
   publicScrapeData: row.verification_sources.public_scrape,
+  ein: '12-3456789',
 } as unknown as Company;
 
 const env = { ...process.env };

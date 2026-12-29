@@ -4,6 +4,7 @@ import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
 import { getCompanyByCarrierFromDb } from '@/lib/supabase/queries/companies';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
+import { resolvedMovingCompanyName } from '@/lib/reviews/moving-company-name';
 import { slugFromCarrier } from '@/lib/reviews/schema';
 import { resolveCarrierPreview } from '@/lib/verify-dot/fmcsa';
 
@@ -73,30 +74,25 @@ export async function findOrCreateMovingCompany(params: {
   const legacy = await lookupLegacyCompany(params.parsed);
   const { preview } = await resolveCarrierPreview(params.parsed, null);
 
-  const resolvedName =
-    params.nameOverride?.trim() ||
-    legacy?.name ||
-    preview?.legalName ||
-    null;
-
   if (existing) {
     const current = existing as MovingCompanyRecord;
-    // Upgrade placeholder "DOT 123 Carrier" names when we learn the legal name
-    const isPlaceholder = /^DOT\s+\d+\s+Carrier$/i.test(current.name) ||
-      /^MC\s+\d+\s+Carrier$/i.test(current.name);
-    const betterName =
-      resolvedName &&
-      resolvedName !== current.name &&
-      (isPlaceholder || params.nameOverride?.trim());
+    const nextName = resolvedMovingCompanyName({
+      currentName: current.name,
+      callerName: params.nameOverride,
+      directoryName: legacy?.name,
+      fmcsaLegalName: preview?.legalName,
+      parsedDisplay: params.parsed.display,
+    });
+    const nameChanged = nextName !== current.name;
     if (
-      betterName ||
+      nameChanged ||
       (!current.legacy_company_id && legacy?.id) ||
       (!current.address && (preview?.physicalAddress || legacy?.headquarters))
     ) {
       const { data: updated } = await admin
         .from('moving_companies')
         .update({
-          name: betterName ? resolvedName : current.name,
+          name: nextName,
           address:
             current.address ||
             preview?.physicalAddress ||
@@ -115,8 +111,13 @@ export async function findOrCreateMovingCompany(params: {
     return current;
   }
 
-  const name =
-    resolvedName || `${params.parsed.display} Carrier`;
+  const name = resolvedMovingCompanyName({
+    currentName: null,
+    callerName: params.nameOverride,
+    directoryName: legacy?.name,
+    fmcsaLegalName: preview?.legalName,
+    parsedDisplay: params.parsed.display,
+  });
 
   const row = {
     slug,

@@ -150,6 +150,26 @@ export async function submitReview(raw: unknown): Promise<SubmitReviewResult> {
     return { success: false, error: 'Invalid carrier number.' };
   }
 
+  const headerStore = await headers();
+  const userIp = clientIpFromHeaders(headerStore);
+
+  const existing = await findMovingCompanyByCarrier(carrier);
+  const rateCheck = await checkReviewRateLimit({
+    ip: userIp,
+    email: parsed.data.reviewerEmail,
+    companyId: existing?.id ?? null,
+  });
+
+  if (!rateCheck.allowed) {
+    logger.warn('review.submit_rate_limited', {
+      reason: rateCheck.reason,
+      code: 'code' in rateCheck ? rateCheck.code : undefined,
+      companyId: existing?.id ?? null,
+      hasIp: Boolean(userIp),
+    });
+    return { success: false, error: rateCheck.reason };
+  }
+
   const company = await findOrCreateMovingCompany({
     parsed: carrier,
     nameOverride: parsed.data.companyName,
@@ -157,25 +177,6 @@ export async function submitReview(raw: unknown): Promise<SubmitReviewResult> {
 
   if (!company) {
     return { success: false, error: 'Could not register carrier for this review.' };
-  }
-
-  const headerStore = await headers();
-  const userIp = clientIpFromHeaders(headerStore);
-
-  const rateCheck = await checkReviewRateLimit({
-    ip: userIp,
-    email: parsed.data.reviewerEmail,
-    companyId: company.id,
-  });
-
-  if (!rateCheck.allowed) {
-    logger.warn('review.submit_rate_limited', {
-      reason: rateCheck.reason,
-      code: 'code' in rateCheck ? rateCheck.code : undefined,
-      companyId: company.id,
-      hasIp: Boolean(userIp),
-    });
-    return { success: false, error: rateCheck.reason };
   }
 
   const admin = createAdminClient();

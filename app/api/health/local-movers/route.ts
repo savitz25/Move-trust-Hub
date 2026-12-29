@@ -1,10 +1,10 @@
 import { NextResponse } from 'next/server';
+import { isAdminSession } from '@/lib/admin/auth';
 import { getAllApprovedMoversByCountyForHealth } from '@/lib/local-movers/approved-county-movers';
 import { getMoversForCountyAsync } from '@/lib/local-movers/get-movers-for-county-async';
 import {
   CANONICAL_SUPABASE_PROJECT_REF,
   extractSupabaseProjectRef,
-  FORBIDDEN_SUPABASE_PROJECT_REF,
   isForbiddenSupabaseUrl,
 } from '@/lib/supabase/canonical-project';
 import {
@@ -27,9 +27,17 @@ const SAMPLE_COUNTIES: Array<{ state: string; county: string }> = [
 
 /**
  * GET /api/health/local-movers
- * Ops visibility: which Supabase project, sample county counts, mover source mode.
+ * Admin ops visibility: sample county counts and mover source mode.
+ * Anonymous callers receive 401. The JSON never includes a Supabase project ref.
  */
 export async function GET() {
+  if (!(await isAdminSession())) {
+    return NextResponse.json(
+      { error: 'Unauthorized' },
+      { status: 401, headers: { 'Cache-Control': 'private, no-store' } }
+    );
+  }
+
   const url = getSupabaseUrl();
   const ref = extractSupabaseProjectRef(url);
   const forbidden = isForbiddenSupabaseUrl(process.env.NEXT_PUBLIC_SUPABASE_URL);
@@ -91,11 +99,6 @@ export async function GET() {
       supabase: {
         configured: isSupabaseConfigured(),
         adminConfigured: isSupabaseAdminConfigured(),
-        projectRef: ref,
-        canonicalRef: CANONICAL_SUPABASE_PROJECT_REF,
-        forbiddenRef: FORBIDDEN_SUPABASE_PROJECT_REF,
-        isForbidden: forbidden,
-        isCanonical: ref === CANONICAL_SUPABASE_PROJECT_REF,
       },
       bulkApproved: bulk,
       samples,
