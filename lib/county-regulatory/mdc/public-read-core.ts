@@ -7,6 +7,7 @@
 import type { PublicationState } from '@/lib/provider/types';
 import {
   filterPublishedCountyCredentialRows,
+  storedCountyStatus,
   type CountyCredentialRow,
 } from '@/lib/county-regulatory/shared/public-read-gate';
 import {
@@ -54,7 +55,7 @@ export type MiamiDadePublishedRegistration = {
 export type MiamiDadeCredentialRow = CountyCredentialRow;
 
 /** County statuses that mean the permit was in force on the day the county record was read. */
-const MDC_IN_FORCE_STATUSES = ['ISSUED'] as const;
+export const MDC_IN_FORCE_STATUSES = ['ISSUED'] as const;
 const MDC_CREDENTIAL_NOUN = 'County moving registration';
 
 /**
@@ -88,7 +89,7 @@ export function selectPublishedMiamiDadeRegistrations(input: {
     fetchError: input.fetchError,
   });
   return filtered.map((row) => {
-    const status = String(row.normalized_status || row.source_status || 'UNKNOWN');
+    const status = storedCountyStatus(row);
     const currency = resolveCredentialCurrency(
       {
         storedStatus: status,

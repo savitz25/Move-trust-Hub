@@ -19,8 +19,9 @@ import {
   getServiceRoleSupabaseTarget,
   isSupabaseAdminConfigured,
 } from '@/lib/supabase/config';
-import { credentialStatusLabel, resolveCredentialCurrency } from '@/lib/credentials/credential-currency';
-import { FL_FDACS_CREDENTIAL_NOUN, FL_FDACS_IN_FORCE_STATUSES } from '@/lib/state-hhg/fl/profile-presentation';
+import { credentialStatusLabel, CREDENTIAL_COUNT_GROUPS } from '@/lib/credentials/credential-currency';
+import { readFloridaRegistrationCounts } from '@/lib/intelligence/florida-registration-counts';
+import { FL_FDACS_CREDENTIAL_NOUN, floridaRegistrationCurrency } from '@/lib/state-hhg/fl/profile-presentation';
 import { isIndexablePublication } from '@/lib/provider/publication';
 import type { PublicationState } from '@/lib/provider/types';
 import {
@@ -446,14 +447,19 @@ async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise
 async function counts(parsed: ParsedMoveAsk, started: number): Promise<MoveAskResult> {
   const q = parsed.query;
   if (q.aggregateMetric === 'florida_im_active' || q.floridaIm) {
-    const n = await countIm();
-    return finish(parsed, [], n, started, 'FDACS IM registration rows', [
-      {
-        label: 'Active Florida Intrastate Mover registrations',
-        value: n,
+    const { movers } = await readFloridaRegistrationCounts(db());
+    return finish(
+      parsed,
+      [],
+      movers.total,
+      started,
+      'FDACS IM registration rows',
+      CREDENTIAL_COUNT_GROUPS.map((group) => ({
+        label: `Florida Intrastate Mover registrations: ${group.label}`,
+        value: movers[group.key],
         grain: 'registration row — not unique published profiles',
-      },
-    ]);
+      })),
+    );
   }
   if (q.mode === 'comparison' && q.jurisdiction && q.compareJurisdiction) {
     const a = await countRole(q.role ?? 'carrier', q.jurisdiction.state, true);
@@ -477,16 +483,6 @@ async function counts(parsed: ParsedMoveAsk, started: number): Promise<MoveAskRe
     { label: 'Carrier-only directory profiles', value: carrierOnly, grain: 'directory profile' },
     { label: 'Carrier/Broker dual-role directory profiles', value: dual, grain: 'directory profile — dual role is disclosed, not double-counted as two companies' },
   ]);
-}
-
-async function countIm(): Promise<number> {
-  const { count } = await db()
-    .from('provider_state_authority')
-    .select('id', { count: 'exact', head: true })
-    .eq('state_code', 'FL')
-    .eq('authority_type', 'intrastate_mover_registration')
-    .eq('status', 'active');
-  return count ?? 0;
 }
 
 async function countTypes(types: string[], state?: string, current?: boolean): Promise<number> {
@@ -576,12 +572,7 @@ function floridaRegistrationStatus(row: {
   retrieved_at: string | null;
 }): string {
   return credentialStatusLabel(
-    resolveCredentialCurrency({
-      storedStatus: row.status,
-      inForceStatuses: FL_FDACS_IN_FORCE_STATUSES,
-      expirationDate: row.expiration_date,
-      sourceCheckedAt: row.retrieved_at,
-    }),
+    floridaRegistrationCurrency(row),
     FL_FDACS_CREDENTIAL_NOUN,
     row.status,
   );
@@ -631,7 +622,7 @@ async function listFloridaIm(parsed: ParsedMoveAsk, started: number): Promise<Mo
       'This row matches because FDACS listed it as an active Intrastate Mover registration when it was last checked. That is not federal interstate household-goods authority and not service territory.',
     complaintsNote: null,
   }));
-  return finish(parsed, results, count ?? results.length, started, 'FDACS Intrastate Mover registration rows');
+  return finish(parsed, results, count ?? results.length, started, 'FDACS Intrastate Mover registration rows recorded as active when last checked; each card shows whether its term has ended');
 }
 
 async function listOverlap(parsed: ParsedMoveAsk, started: number): Promise<MoveAskResult> {

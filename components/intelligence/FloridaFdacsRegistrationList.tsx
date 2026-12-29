@@ -6,6 +6,7 @@ import {
   type FdacsListKind,
 } from '@/lib/intelligence/florida-fdacs-routes';
 import type { FdacsListPayload } from '@/lib/intelligence/florida-fdacs-list';
+import { CredentialCountBreakdown } from './CredentialCountBreakdown';
 
 const number = new Intl.NumberFormat('en-US');
 
@@ -81,6 +82,9 @@ export function FloridaFdacsRegistrationList({ list }: { list: FdacsListPayload 
           <h2 id="fdacs-list-heading" className="text-xl font-semibold tracking-tight">
             <span data-fdacs-list={list.kind} data-fdacs-row-count={list.total}>{number.format(list.total)}</span> {copy.countLabel}
           </h2>
+          <div className="max-w-md">
+            <CredentialCountBreakdown counts={list.counts} totalLabel="All rows in this list" />
+          </div>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
             Name, identifier, expiration date, and last check are the stored FDACS row. Status compares the expiration date with today. City is shown when the registration record has one. A company profile appears only when a verified identity link points at a public research profile.
           </p>

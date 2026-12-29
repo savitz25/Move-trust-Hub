@@ -35,7 +35,7 @@ test('READY public metrics never claim all movers or equate inspections with qua
     (m) => m.defaultReadiness === 'READY' && m.publicEligibility === 'public'
   );
   assert.ok(ready.length >= 4);
-  const im = MOVE_FL_METRIC_DICTIONARY.fl_fdacs_im_active_registrations;
+  const im = MOVE_FL_METRIC_DICTIONARY.fl_fdacs_im_current_registrations;
   assert.match(im.limitation, /not .*all florida movers/i);
   assert.equal(im.entityCounted, 'registration');
   assert.equal(MOVE_FL_METRIC_DICTIONARY.fl_hq_publishable_profiles.entityCounted, 'directory_profile');

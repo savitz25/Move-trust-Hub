@@ -22,6 +22,12 @@ export type CountyCredentialRow = {
   evidence_publication_state?: string | null;
 };
 
+export function storedCountyStatus(
+  row: Pick<CountyCredentialRow, 'normalized_status' | 'source_status'>
+): string {
+  return String(row.normalized_status || row.source_status || 'UNKNOWN');
+}
+
 /**
  * Filter credential rows for public presentation.
  * REAL PUBLISHED gate — INTERNAL_ONLY / WITHHELD / wrong program / wrong company never pass.

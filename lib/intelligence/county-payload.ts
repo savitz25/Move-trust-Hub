@@ -2,6 +2,7 @@
  * Pure County Intelligence payload builder.
  * Living numbers are injected by the snapshot loader. Page copy does not hardcode counts.
  */
+import type { CredentialCurrencyCounts } from '@/lib/credentials/credential-currency';
 import { catalogEntryForCounty } from './county-catalog';
 import { COUNTY_MOVE_EDUCATION } from './county-education';
 import {
@@ -40,6 +41,7 @@ export type CountyProgramRow = {
 
 export type CountyLiveCounts = {
   published: number | null;
+  publishedCounts: CredentialCurrencyCounts | null;
   internalOnly: number | null;
   total: number | null;
   program: CountyProgramRow | null;
@@ -84,7 +86,7 @@ function countyDefs(countyName: string): Record<string, MetricDefinition> {
       publicEligibility: 'public',
       defaultReadiness: 'READY',
       limitation:
-        'County credential ≠ FDACS registration. County credential ≠ FMCSA authority. County credential ≠ company. Published rows only.',
+        'County credential ≠ FDACS registration. County credential ≠ FMCSA authority. County credential ≠ company. Published rows of every status, not a count of current permits.',
     },
     county_internal_credentials: {
       id: 'county_internal_credentials',
@@ -431,6 +433,7 @@ export function buildCountyMoveIntelligencePayload(input: {
     sourceUrl,
     total: datasetPresent ? total : null,
     published: datasetPresent ? published : null,
+    publishedCounts: datasetPresent ? (counts?.publishedCounts ?? null) : null,
     internalOnly: datasetPresent ? internalOnly : null,
     asOf: datasetPresent ? asOf : null,
     attribution: datasetPresent ? CREDENTIAL_ATTRIBUTION : NO_DATASET_NOTE,

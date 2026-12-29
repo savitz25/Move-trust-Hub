@@ -8,6 +8,7 @@
 import type { PublicationState } from '@/lib/provider/types';
 import {
   filterPublishedCountyCredentialRows,
+  storedCountyStatus,
   type CountyCredentialRow,
 } from '@/lib/county-regulatory/shared/public-read-gate';
 import {
@@ -42,7 +43,7 @@ export type PalmBeachPublishedPermit = {
 export type PalmBeachCredentialRow = CountyCredentialRow;
 
 /** County statuses that mean the permit was in force on the day the county record was read. */
-const PBC_IN_FORCE_STATUSES = ['LICENSED', 'ACTIVE'] as const;
+export const PBC_IN_FORCE_STATUSES = ['LICENSED', 'ACTIVE'] as const;
 const PBC_CREDENTIAL_NOUN = 'County moving permit';
 
 /**
@@ -78,7 +79,7 @@ export function selectPublishedPalmBeachPermits(input: {
     fetchError: input.fetchError,
   });
   return filtered.map((row) => {
-    const status = String(row.normalized_status || row.source_status || 'UNKNOWN');
+    const status = storedCountyStatus(row);
     const currency = resolveCredentialCurrency(
       {
         storedStatus: status,

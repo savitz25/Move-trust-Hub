@@ -5,6 +5,7 @@ import { SITE_URL } from '@/lib/seo/site-metadata';
 import type { FloridaMoveIntelligencePayload } from '@/lib/intelligence/florida-snapshot';
 import { metricById } from '@/lib/intelligence/florida-snapshot';
 import { CoverageChip } from './CoverageChip';
+import { CredentialCountBreakdown } from './CredentialCountBreakdown';
 import { formatAsOf, formatIntelNumber } from './format';
 
 const TASKS = [
@@ -17,8 +18,7 @@ const TASKS = [
 
 export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntelligencePayload }) {
   const asOf = formatAsOf(payload.asOf);
-  const im = metricById(payload, 'fl_fdacs_im_active_registrations');
-  const mb = metricById(payload, 'fl_fdacs_mb_active_registrations');
+  const registrations = payload.registrationCounts;
   const hq = metricById(payload, 'fl_hq_publishable_profiles');
   const links = metricById(payload, 'fl_fdacs_im_verified_links');
   const contacts = metricById(payload, 'fl_contact_observations');
@@ -101,6 +101,18 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
               ))}
             </ul>
           )}
+          {registrations ? (
+            <div className="mt-6 grid gap-3 sm:grid-cols-2">
+              <div className="rounded-2xl border border-border bg-card px-4 py-4">
+                <h3 className="text-sm font-semibold">Mover (IM) registrations by status</h3>
+                <CredentialCountBreakdown counts={registrations.movers} totalLabel="All stored IM rows" />
+              </div>
+              <div className="rounded-2xl border border-border bg-card px-4 py-4">
+                <h3 className="text-sm font-semibold">Moving-broker (MB) registrations by status</h3>
+                <CredentialCountBreakdown counts={registrations.brokers} totalLabel="All stored MB rows" />
+              </div>
+            </div>
+          ) : null}
           {asOf ? (
             <p className="mt-3 text-xs text-muted-foreground">
               Authority extract as of {asOf}. Not a live FDACS session.
@@ -129,15 +141,19 @@ export function FloridaMoveIntelligence({ payload }: { payload: FloridaMoveIntel
             </li>
             <li>
               <strong className="font-medium">Florida IM registrations:</strong>{' '}
-              <span className="tabular-nums">{formatIntelNumber(im?.value ?? null, payload.timedOut)}</span>{' '}
-              active rows. Company source links:{' '}
+              <span className="tabular-nums">{formatIntelNumber(registrations?.movers.current ?? null, payload.timedOut)}</span>{' '}
+              current as of the last source check, of{' '}
+              <span className="tabular-nums">{formatIntelNumber(registrations?.movers.total ?? null, payload.timedOut)}</span>{' '}
+              stored rows. Company source links:{' '}
               <span className="tabular-nums">{formatIntelNumber(links?.value ?? null, payload.timedOut)}</span>
               . A registration is not automatically a public profile.
             </li>
             <li>
               <strong className="font-medium">Florida moving-broker registrations:</strong>{' '}
-              <span className="tabular-nums">{formatIntelNumber(mb?.value ?? null, payload.timedOut)}</span>{' '}
-              active rows.
+              <span className="tabular-nums">{formatIntelNumber(registrations?.brokers.current ?? null, payload.timedOut)}</span>{' '}
+              current as of the last source check, of{' '}
+              <span className="tabular-nums">{formatIntelNumber(registrations?.brokers.total ?? null, payload.timedOut)}</span>{' '}
+              stored rows.
             </li>
           </ul>
         </section>

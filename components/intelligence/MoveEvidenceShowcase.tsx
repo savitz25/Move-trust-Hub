@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import { loadMoveNetworkMetrics } from '@/lib/metrics/load-network-metrics';
+import { withFloridaRegistrationCounts } from '@/lib/intelligence/florida-registration-measures';
+import type { FloridaRegistrationCounts } from '@/lib/intelligence/florida-registration-counts';
 import { localStates } from '@/lib/local-movers/states';
 import { buildMoveHomepageEvidenceInventory, MOVE_CONSUMER_RULES, MOVE_EVIDENCE_FAMILY_LABELS, MOVE_HOMEPAGE_STATE_CARDS, type MoveHomepageMeasure } from '@/lib/intelligence/move-home-evidence-inventory';
 import { STATEWIDE_ROUTES } from '@/lib/seo/statewide-routes';
@@ -28,8 +30,15 @@ function MeasureTrace({ measure }: { measure: MoveHomepageMeasure }) {
   </div>;
 }
 
-export function MoveEvidenceShowcase() {
-  const inventory = buildMoveHomepageEvidenceInventory(loadMoveNetworkMetrics());
+export function MoveEvidenceShowcase({
+  floridaCounts,
+}: {
+  floridaCounts: FloridaRegistrationCounts | null;
+}) {
+  const inventory = withFloridaRegistrationCounts(
+    buildMoveHomepageEvidenceInventory(loadMoveNetworkMetrics()),
+    floridaCounts,
+  );
   const highlights = inventory.filter((m) => ['federal_publishable_directory_profiles', 'federal_directory_authority_active', 'federal_mc_identities_in_directory', 'published_state_intelligence_pages'].includes(m.key));
   const featuredStates: MoveHomepageMeasure[] = [];
   const featuredDestinations = new Set<string>();

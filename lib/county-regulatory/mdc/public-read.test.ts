@@ -165,7 +165,9 @@ describe('MDC-PROD-003 publication gate fixtures', () => {
       label({ expiration_date: '2026-09-16' }),
       'Recorded term ended September 16, 2026. Renewal needs verification'
     );
-    assert.match(label({ normalized_status: 'EXPIRED' }), /registration expired/);
+    assert.match(label({ normalized_status: 'EXPIRED', expiration_date: '2026-01-31' }), /registration expired/);
+    // "Expired" with a term that still runs is a contradiction.
+    assert.match(label({ normalized_status: 'EXPIRED' }), /status not confirmed/);
     assert.match(label({ normalized_status: 'On Hold' }), /reported by the source as: On Hold/);
     assert.doesNotMatch(label({}), /Licensed|Approved|Certified/i);
   });

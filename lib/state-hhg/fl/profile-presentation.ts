@@ -8,6 +8,7 @@ import {
   credentialStatusLabel,
   resolveCredentialCurrency,
   type CredentialCurrency,
+  type CredentialCurrencyResult,
 } from '@/lib/credentials/credential-currency';
 
 export const FL_005_GOOGLE_PLACES_REQUESTS = 0 as const;
@@ -26,6 +27,26 @@ export const FL_STATE_REGISTRATION_ON_RECORD_COPY =
 
 export const FL_FDACS_IN_FORCE_STATUSES = ['ACTIVE'] as const;
 export const FL_FDACS_CREDENTIAL_NOUN = 'Florida registration';
+
+/** The one reading of a stored FDACS registration: profiles, lists, Move Ask and every count. */
+export function floridaRegistrationCurrency(
+  row: {
+    status?: string | null;
+    expiration_date?: string | null;
+    retrieved_at?: string | null;
+  },
+  now?: Date,
+): CredentialCurrencyResult {
+  return resolveCredentialCurrency(
+    {
+      storedStatus: row.status,
+      inForceStatuses: FL_FDACS_IN_FORCE_STATUSES,
+      expirationDate: row.expiration_date,
+      sourceCheckedAt: row.retrieved_at,
+    },
+    now,
+  );
+}
 
 export const FL_FDACS_SCOPE_EXPLANATION =
   'This Florida registration applies to household-goods moves within Florida. Interstate operating authority is regulated separately at the federal level.';
@@ -81,13 +102,8 @@ export function floridaFdacsEvidenceBlock(input: {
   endorsement: false;
   federalIdClaim: 'NO_FEDERAL_ID_IN_CURRENT_MTH_DATA' | null;
 } {
-  const currency = resolveCredentialCurrency(
-    {
-      storedStatus: input.status,
-      inForceStatuses: FL_FDACS_IN_FORCE_STATUSES,
-      expirationDate: input.expirationDate,
-      sourceCheckedAt: input.retrievedAt,
-    },
+  const currency = floridaRegistrationCurrency(
+    { status: input.status, expiration_date: input.expirationDate, retrieved_at: input.retrievedAt },
     input.now,
   );
   return {

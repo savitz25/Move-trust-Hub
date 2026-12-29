@@ -1,8 +1,7 @@
 /** Public list routes for the four acquired Florida FDACS homepage measures. */
 import { isConsumerVisibleCompany } from '@/lib/provider/publication';
 import type { PublicationState } from '@/lib/provider/types';
-import { resolveCredentialCurrency } from '@/lib/credentials/credential-currency';
-import { FL_FDACS_IN_FORCE_STATUSES } from '@/lib/state-hhg/fl/profile-presentation';
+import { floridaRegistrationCurrency } from '@/lib/state-hhg/fl/profile-presentation';
 
 export const FDACS_LIST_ROUTES = {
   florida_fdacs_im_registrations: '/florida/registrations',
@@ -22,13 +21,8 @@ export function fdacsStatusLabel(
   now?: Date,
 ): string {
   const status = (row.status ?? '').trim();
-  const { currency } = resolveCredentialCurrency(
-    {
-      storedStatus: status,
-      inForceStatuses: FL_FDACS_IN_FORCE_STATUSES,
-      expirationDate: row.expirationDate,
-      sourceCheckedAt: row.retrievedAt,
-    },
+  const { currency } = floridaRegistrationCurrency(
+    { status, expiration_date: row.expirationDate, retrieved_at: row.retrievedAt },
     now,
   );
   switch (currency) {

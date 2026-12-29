@@ -1,3 +1,5 @@
+import type { CredentialCurrencyCounts } from '@/lib/credentials/credential-currency';
+import type { FloridaRegistrationCounts } from './florida-registration-counts';
 import type { ResearchCoverageLevel } from './coverage';
 import type { MetricReadiness } from './readiness';
 import type { EntityCounted, MetricPublicEligibility } from './types';
@@ -59,6 +61,8 @@ export type FloridaMoveIntelligencePayload = {
   generatedAt: string;
   asOf: string | null;
   timedOut: boolean;
+  /** Null when the registration rows could not be read. */
+  registrationCounts: FloridaRegistrationCounts | null;
   metrics: IntelligenceMetricValue[];
   evidenceSources: IntelligenceEvidenceSource[];
   coverage: IntelligenceCoverageItem[];
@@ -93,6 +97,8 @@ export type CountyCredentialCensus = {
   sourceUrl: string | null;
   total: number | null;
   published: number | null;
+  /** Published credentials grouped by currency. Null when the rows could not be read. */
+  publishedCounts: CredentialCurrencyCounts | null;
   internalOnly: number | null;
   asOf: string | null;
   attribution: string;
