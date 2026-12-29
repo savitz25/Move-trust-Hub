@@ -30,5 +30,5 @@ export function resolvedMovingCompanyName(params: {
     return current;
   }
 
-  return caller || directory || fmcsa || fallback;
+  return directory || fmcsa || caller || fallback;
 }

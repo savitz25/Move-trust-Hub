@@ -59,13 +59,33 @@ test('placeholder rows upgrade from directory or FMCSA, never from the caller', 
   );
 });
 
-test('new rows may use the caller name, then directory, then FMCSA, then the stub', () => {
+test('new rows prefer directory, then FMCSA, then caller, then the stub', () => {
   assert.equal(
     resolvedMovingCompanyName({
       currentName: null,
       callerName: 'Shopper Typed Name',
       directoryName: 'Directory Name',
       fmcsaLegalName: 'FMCSA Legal',
+      parsedDisplay: 'DOT 9',
+    }),
+    'Directory Name'
+  );
+  assert.equal(
+    resolvedMovingCompanyName({
+      currentName: null,
+      callerName: 'Shopper Typed Name',
+      directoryName: null,
+      fmcsaLegalName: 'FMCSA Legal',
+      parsedDisplay: 'DOT 9',
+    }),
+    'FMCSA Legal'
+  );
+  assert.equal(
+    resolvedMovingCompanyName({
+      currentName: null,
+      callerName: 'Shopper Typed Name',
+      directoryName: null,
+      fmcsaLegalName: null,
       parsedDisplay: 'DOT 9',
     }),
     'Shopper Typed Name'

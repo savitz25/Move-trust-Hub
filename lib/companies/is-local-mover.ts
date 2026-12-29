@@ -24,6 +24,15 @@ export type LocalMoverInput = {
   outOfService?: boolean | null;
   usdotStatus?: string | null;
   saferHhgAuditCategory?: string | null;
+  /** Public DTO may carry the server-resolved value after `fmcsaRaw` is stripped. */
+  interstateHhgAuthority?:
+    | 'current'
+    | 'not_current'
+    | 'unknown'
+    | 'broker_record'
+    | 'intrastate'
+    | 'inactive'
+    | null;
 };
 
 function usdotDigits(value: string | null | undefined): string {

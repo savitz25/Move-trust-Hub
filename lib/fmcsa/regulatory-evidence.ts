@@ -116,6 +116,9 @@ export type RegulatoryEvidenceInput = {
   powerUnits?: number | null;
   fmcsaRaw?: Record<string, unknown> | null;
   identifierIntegrity?: AssociationIntegrity | null;
+  usdotStatus?: string | null;
+  /** Public DTO may carry the server-resolved value after `fmcsaRaw` is stripped. */
+  interstateHhgAuthority?: RegulatoryEvidence['interstateHhgAuthority'] | null;
 };
 
 type CarrierLike = Record<string, unknown>;
@@ -653,6 +656,18 @@ export function resolveRegulatoryEvidence(
         : 'USDOT registration inactive';
     roleDetail =
       'Matched FMCSA census evidence shows this USDOT is inactive or not allowed to operate. This listing is not a current interstate household-goods carrier record.';
+  } else if (
+    !raw &&
+    (input.interstateHhgAuthority === 'inactive' ||
+      String(input.usdotStatus ?? '').trim().toUpperCase() === 'INACTIVE')
+  ) {
+    authorityActive = false;
+    interstateHhg = 'inactive';
+    authorityStatusText = 'USDOT registration inactive';
+    operatingAuthorityText = authorityStatusText;
+    roleHeadline = 'USDOT registration inactive';
+    roleDetail =
+      'Matched FMCSA census evidence shows this USDOT is inactive or not allowed to operate. This listing is not a current interstate household-goods carrier record.';
   }
 
   const rawSafety = safetyFromRaw(raw);
@@ -761,10 +776,19 @@ export function resolveRegulatoryEvidence(
   };
 }
 
+const PUBLIC_INTERSTATE_HHG: ReadonlySet<RegulatoryEvidence['interstateHhgAuthority']> = new Set([
+  'current',
+  'not_current',
+  'unknown',
+  'broker_record',
+  'intrastate',
+  'inactive',
+]);
+
 export function resolveRegulatoryEvidenceFromCompany(
   company: RegulatoryEvidenceInput & Partial<Company>,
 ): RegulatoryEvidence {
-  return resolveRegulatoryEvidence({
+  const computed = resolveRegulatoryEvidence({
     id: company.id,
     name: company.name,
     usdotNumber: company.usdotNumber,
@@ -781,7 +805,36 @@ export function resolveRegulatoryEvidenceFromCompany(
     powerUnits: company.powerUnits,
     fmcsaRaw: company.fmcsaRaw ?? null,
     identifierIntegrity: company.identifierIntegrity,
+    usdotStatus: company.usdotStatus,
+    interstateHhgAuthority: company.interstateHhgAuthority,
   });
+  const precomputed = company.interstateHhgAuthority;
+  if (
+    !company.fmcsaRaw &&
+    precomputed &&
+    PUBLIC_INTERSTATE_HHG.has(precomputed) &&
+    computed.interstateHhgAuthority !== precomputed
+  ) {
+    return {
+      ...computed,
+      interstateHhgAuthority: precomputed,
+      interstateHhgAuthorityLabel:
+        precomputed === 'current'
+          ? 'Current record'
+          : precomputed === 'not_current'
+            ? 'Confirm before booking'
+            : precomputed === 'inactive'
+              ? 'Inactive'
+              : 'Unknown',
+      interstateHhgAuthorityDetail:
+        precomputed === 'inactive'
+          ? 'Matched FMCSA census evidence shows this USDOT is inactive or not allowed to operate. Stale active-authority flags are not treated as current interstate authority.'
+          : precomputed === 'not_current'
+            ? 'Stored evidence does not show current operating authority.'
+            : computed.interstateHhgAuthorityDetail,
+    };
+  }
+  return computed;
 }
 
 /**
@@ -808,6 +861,7 @@ export function applyRegulatoryEvidenceToCompany<T extends Company>(company: T):
     authorityActive: evidence.authorityActive,
     usdotStatus:
       evidence.interstateHhgAuthority === 'inactive' ? 'INACTIVE' : company.usdotStatus,
+    interstateHhgAuthority: evidence.interstateHhgAuthority,
     coverage: coverageCopyForRegulatoryEvidence(company.coverage, evidence) as T['coverage'],
     powerUnits: evidence.powerUnits ?? company.powerUnits ?? null,
     services,
