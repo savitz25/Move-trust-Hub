@@ -36,6 +36,10 @@ export type CompareSnapshot = {
   website: string;
   lastUpdated: string;
   ratingBreakdown: Company['ratingBreakdown'];
+  /** Public authority fact. Saved so a snapshot can render after fmcsaRaw is stripped. */
+  interstateHhgAuthority?: Company['interstateHhgAuthority'];
+  /** Public role badges. Saved so a snapshot can render after fmcsaRaw is stripped. */
+  publicTypeBadges?: Company['publicTypeBadges'];
 };
 
 function safeNum(v: unknown, fallback = 0): number {
@@ -151,6 +155,12 @@ export function toSnapshot(company: Company): CompareSnapshot {
     ...(company.fmcsaLastChecked ? { fmcsaLastChecked: company.fmcsaLastChecked } : {}),
     ...(company.powerUnits != null ? { powerUnits: company.powerUnits } : {}),
     ...(company.fmcsaLegalName ? { fmcsaLegalName: company.fmcsaLegalName } : {}),
+    ...(company.interstateHhgAuthority
+      ? { interstateHhgAuthority: company.interstateHhgAuthority }
+      : {}),
+    ...(Array.isArray(company.publicTypeBadges)
+      ? { publicTypeBadges: company.publicTypeBadges }
+      : {}),
   } as CompareSnapshot;
 }
 
@@ -263,8 +273,10 @@ function richnessScore(c: Partial<Company> | null | undefined): number {
 }
 
 /**
- * Resolve slugs → companies never returns null entries and never throws.
- * Priority among candidates: richest metrics (live list / snapshot), else placeholder.
+ * Resolve slugs to companies. Never returns null entries and never throws.
+ * The first live row for a slug wins, so the caller can put the API payload
+ * ahead of the opening list. A saved snapshot is used only when that slug
+ * is absent from the live rows.
  */
 export function resolveCompareCompanies(
   slugs: string[],
@@ -274,7 +286,9 @@ export function resolveCompareCompanies(
   const list = Array.isArray(allCompanies) ? allCompanies : [];
   const bySlug = new Map<string, Company>();
   for (const c of list) {
-    if (c?.slug) bySlug.set(c.slug.toLowerCase(), ensureCompany(c));
+    const slug = c?.slug?.trim().toLowerCase();
+    if (!slug || bySlug.has(slug)) continue;
+    bySlug.set(slug, ensureCompany({ ...c, slug }));
   }
 
   const out: Company[] = [];
@@ -282,23 +296,19 @@ export function resolveCompareCompanies(
     const slug = rawSlug?.trim().toLowerCase();
     if (!slug) continue;
     try {
-      const candidates: Company[] = [];
       const fromList = bySlug.get(slug);
-      if (fromList) candidates.push(fromList);
-
-      const snap = snapshots?.[slug] ?? snapshots?.[rawSlug];
-      if (snap && typeof snap === 'object') {
-        candidates.push(ensureCompany({ ...snap, slug: snap.slug || slug }));
-      }
-
-      if (candidates.length === 0) {
-        out.push(placeholderCompanyFromSlug(slug));
+      if (fromList) {
+        out.push(fromList);
         continue;
       }
 
-      // Prefer fullest metrics (not first match)
-      candidates.sort((a, b) => richnessScore(b) - richnessScore(a));
-      out.push(candidates[0]!);
+      const snap = snapshots?.[slug] ?? snapshots?.[rawSlug];
+      if (snap && typeof snap === 'object') {
+        out.push(ensureCompany({ ...snap, slug: snap.slug || slug }));
+        continue;
+      }
+
+      out.push(placeholderCompanyFromSlug(slug));
     } catch (e) {
       console.warn('[resolveCompareCompanies] slug failed, using placeholder', slug, e);
       out.push(placeholderCompanyFromSlug(slug));
