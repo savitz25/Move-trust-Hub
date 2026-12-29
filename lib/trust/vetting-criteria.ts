@@ -50,9 +50,9 @@ export const MOVER_VETTING_CRITERIA: readonly VettingCriterion[] = [
   },
   {
     id: 'reviews',
-    title: 'Attributed reviews kept separate',
+    title: 'Community reviews kept separate',
     detail:
-      'Named Google review excerpts we publish are counted honestly and never mixed with industry-wide review totals from third-party sites.',
+      'Moderated community reviews are read by our team before they appear. Third-party review text is not republished, and it is not mixed into those community reviews.',
   },
 ] as const;
 

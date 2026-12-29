@@ -162,7 +162,9 @@ async function readDirectoryFirstScreen(): Promise<DirectoryPageResult> {
 
 const readDirectoryFirstScreenCached = unstable_cache(
   readDirectoryFirstScreen,
-  ['directory-first-screen-v6-authority-contract'],
+  // google-compliance suffix misses entries stored under v6. The next integer
+  // stays free for the database publication-boundary cache change.
+  ['directory-first-screen-v6-authority-contract-google-compliance'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

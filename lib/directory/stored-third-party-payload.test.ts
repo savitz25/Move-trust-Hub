@@ -41,6 +41,17 @@ const row = {
   bbb_rating: 'A+',
   bbb_accredited: true,
   bbb_business_id: 'SECRET_BBB',
+  phone: 'SECRET_COLUMN_PHONE',
+  website: 'https://SECRET_COLUMN.example',
+  email: 'secret@SECRET_COLUMN.example',
+  physical_address: 'SECRET_COLUMN_STREET',
+  fmcsa_raw: {
+    phyStreet: '400 River Road',
+    phyCity: 'Savannah',
+    phyState: 'GA',
+    phyZipcode: '31401',
+    telephone: '9125550199',
+  },
   verification_sources: {
     google,
     public_scrape: {
@@ -75,7 +86,13 @@ after(() => {
 });
 
 test('a mapped list row holds no Google or BBB value and no place ID', () => {
-  assert.doesNotMatch(JSON.stringify(mapCompanyRow(row)), /SECRET_|3\.4|95|A\+/);
+  const mapped = mapCompanyRow(row);
+  assert.equal(mapped.phone, '9125550199');
+  assert.equal(mapped.website, '');
+  assert.equal(mapped.email, null);
+  assert.match(mapped.physicalAddress ?? '', /400 River Road/);
+  assert.doesNotMatch(mapped.physicalAddress ?? '', /SECRET_COLUMN_STREET/);
+  assert.doesNotMatch(JSON.stringify(mapped), /SECRET_|3\.4|95|A\+/);
 });
 
 test('/companies and /api/directory/companies send none of the keys', () => {

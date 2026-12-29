@@ -327,7 +327,7 @@ export default async function HowWeScoreMoversPage() {
                 <CardTitle className="text-base">Third-party ratings</CardTitle>
               </CardHeader>
               <CardContent className="text-sm text-muted-foreground leading-relaxed">
-                We do not show Google ratings, Google review counts, or BBB grades. A company profile may <strong className="text-foreground">link out to Google Maps</strong>. {stats ? <>Count: {formatAttributedReviewsLabel(stats.attributableReviews)} historical references on file (not schema).</> : null}
+                We do not show Google ratings, Google review counts, or BBB grades. A company profile may <strong className="text-foreground">link out to Google Maps</strong>. {formatAttributedReviewsLabel()}.
               </CardContent>
             </Card>
           </div>

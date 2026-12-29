@@ -40,8 +40,8 @@ export const JOURNEY_STEPS: {
   },
   {
     id: 'review',
-    label: 'Read attributed reviews',
-    coachTip: 'Attributed reviews from verified moves help you spot patterns other sites miss.',
+    label: 'Read community reviews',
+    coachTip: 'Moderated community reviews appear after our team reads them. Third-party review text is not republished.',
     href: '/review',
   },
 ];

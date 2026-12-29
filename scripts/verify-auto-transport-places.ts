@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Fail if >50% of auto-transport brands still lack displayable Google Places data.
  *

@@ -8,7 +8,7 @@ import { absoluteDocumentTitle, formatDocumentTitle } from '@/lib/seo/document-t
 export const DESTINATIONS_INDEX_TITLE =
   'Popular Moving Destinations (2026) — City Guides, Costs & Listed Movers';
 export const DESTINATIONS_INDEX_DESCRIPTION =
-  'Explore 480+ inbound moving guides for Myrtle Beach, South Florida, Texas, Arizona, and fast-growing relocation markets. Compare FMCSA-verified movers, estimate costs with our free calculator, and research carriers in our independent directory — no lead fees.';
+  'Explore 480+ inbound moving guides for Myrtle Beach, South Florida, Texas, Arizona, and fast-growing relocation markets. Research movers using regulatory records, estimate costs with our free calculator, and compare carriers in our independent directory — no lead fees.';
 
 /** Refined homepage meta — brand suffix applied via formatDocumentTitle / absoluteDocumentTitle */
 export const HOMEPAGE_SEO_TITLE = 'Free Moving Company Research';

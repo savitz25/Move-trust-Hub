@@ -547,8 +547,8 @@ function holderReadStatus(
 
 function locationLabel(google: GooglePlacesData): string {
   const place = google.name?.trim() || 'Google listing';
-  const address = google.formatted_address?.trim();
-  return address ? `Location listing · ${place} · ${address}` : `Location listing · ${place}`;
+  // Formatted address is restricted Google contact and stays off public labels.
+  return `Location listing · ${place}`;
 }
 
 function emptyProvenance(
@@ -754,44 +754,36 @@ export function applyRatingProvenance(
     holderEnumeration: input?.holderEnumeration ?? holderContext?.enumeration,
   });
   // An unproven read keeps the snapshot so a later complete read can upgrade it.
-  // The number stays off the card because withheldReason is set.
+  // Public scalars stay empty while withheldReason is set.
   if (
     selected.provenance.withheldReason === OWNERSHIP_UNPROVEN_REASON ||
     selected.provenance.withheldReason === IDENTITY_INCOMPLETE_REASON
   ) {
-    return {
+    return sealWithheldPublicRating({
       ...company,
       overallRating: 0,
       reviewCount: 0,
       googleData: company.googleData ?? null,
       ratingProvenance: selected.provenance,
-    };
+    });
   }
   if (selected.provenance.withheldReason) {
-    return {
+    return sealWithheldPublicRating({
       ...company,
       overallRating: 0,
       reviewCount: 0,
       googleData: null,
-      ratingProvenance: {
-        ...selected.provenance,
-        rating: null,
-        reviewCount: null,
-      },
-    };
+      ratingProvenance: selected.provenance,
+    });
   }
   if (company.ratingProvenance?.withheldReason && !selected.provenance.applicable) {
-    return {
+    return sealWithheldPublicRating({
       ...company,
       overallRating: 0,
       reviewCount: 0,
       googleData: null,
-      ratingProvenance: {
-        ...company.ratingProvenance,
-        rating: null,
-        reviewCount: null,
-      },
-    };
+      ratingProvenance: company.ratingProvenance,
+    });
   }
   return {
     ...company,
@@ -804,6 +796,22 @@ export function applyRatingProvenance(
           : explicitStoredCount,
     googleData: selected.displayGoogle,
     ratingProvenance: selected.provenance,
+  };
+}
+
+/** A withheld decision cannot copy rating numbers onto the public company fields. */
+function sealWithheldPublicRating(company: Company): Company {
+  const provenance = company.ratingProvenance;
+  if (!provenance?.withheldReason) return company;
+  return {
+    ...company,
+    overallRating: 0,
+    reviewCount: 0,
+    ratingProvenance: {
+      ...provenance,
+      rating: null,
+      reviewCount: null,
+    },
   };
 }
 

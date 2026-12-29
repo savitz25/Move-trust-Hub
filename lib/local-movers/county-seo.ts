@@ -114,14 +114,14 @@ export function buildCountyDescription(
   const countyLabel = buildCountyLabel(county);
   const listingLine =
     moverCount > 0
-      ? `Compare ${moverCount} FMCSA-licensed movers serving ${countyLabel}`
+      ? `Compare ${moverCount} movers on file for ${countyLabel}`
       : `No movers are listed for ${countyLabel}`;
   const marketSnippet = sanitizeCountyResearchText(buildCountyMarketNotes(county));
   const localContext = marketSnippet
     ? `${marketSnippet.split('.')[0]}. `
     : '';
 
-  return `${listingLine}, ${county.stateCode}${seat}. ${localContext}Independent directory — FMCSA licensing and moving tips for ${SEO_YEAR}.`;
+  return `${listingLine}, ${county.stateCode}${seat}. ${localContext}Regulatory records and moving tips for ${SEO_YEAR}.`;
 }
 
 export function buildStateTitle(stateName: string, countyCount: number): string {
@@ -388,7 +388,7 @@ export function buildCountyFaqItems(
     movers.length === 0
       ? `No movers are listed for ${countyLabel}. This page does not name a best local mover. Search the mover directory, or confirm credentials on FMCSA.gov (and ${stateCredPhrase}).`
       : localNames.length > 0
-        ? `Move Trust Hub does not rank a best local mover in ${countyLabel}, and there is no TrustHub score. Local-headquarters listings include ${localNameList}. That list is name order, not a quality ranking. Compare FMCSA authority, complaint records, and attributed reviews, then confirm credentials on FMCSA.gov (and ${stateCredPhrase}).`
+        ? `Move Trust Hub does not rank a best local mover in ${countyLabel}, and there is no TrustHub score. Local-headquarters listings include ${localNameList}. That list is name order, not a quality ranking. Compare FMCSA authority and complaint records where a matched record confirms them. Third-party review text is not republished. Confirm credentials on FMCSA.gov (and ${stateCredPhrase}).`
         : `${LOCALITY_POLICY.emptyLocalCopy} We do not name a best local mover. Compare the carriers on this page by licensing and complaint records — then confirm credentials on FMCSA.gov (and ${stateCredPhrase}).`;
 
   const licensingAnswer =

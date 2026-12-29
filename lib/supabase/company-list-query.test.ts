@@ -66,15 +66,17 @@ describe('legacy company list query shape', () => {
       'async function selectCompanyList',
       'async function withTimeout'
     );
-    assert.match(scan, /\.order\('reputation_score', \{ ascending: false \}\)/);
+    assert.match(scan, /\.order\('name', \{ ascending: true \}\)/);
     assert.match(scan, /\.order\('id', \{ ascending: true \}\)/);
+    assert.equal(scan.includes('reputation_score'), false);
     assert.equal(scan.includes('google_data'), false);
 
     const cache = companiesSource.slice(
       companiesSource.indexOf('const getCompaniesDataCached'),
       companiesSource.indexOf('export const getCompaniesCached')
     );
-    assert.match(cache, /companies-directory-v23-authority-evidence/);
+    assert.match(cache, /companies-directory-v23-authority-evidence-google-compliance/);
+    assert.equal(cache.includes("'companies-directory-v23-authority-evidence'"), false);
     assert.match(cache, /revalidate: 300/);
   });
 

@@ -100,6 +100,9 @@ export function getAttributableReviewsForCompany(
   companyId: string,
   limit = 3
 ): AttributableReview[] {
+  void companyId;
+  void limit;
+  return [];
   const company = seedCompanies.find((c) => c.id === companyId);
   return getReviewsForCompany(companyId, limit * 2)
     .filter(isAttributableReview)
@@ -205,6 +208,10 @@ export function buildCountyReviewBlock(
   maxReviews = 3,
   options?: CountyReviewBlockOptions
 ): CountyReviewBlock {
+  void movers;
+  void maxReviews;
+  void options;
+  return { reviews: [], hasLocalSource: false, title: '', summary: '' };
   const countyLabel = options?.countyLabel ?? 'this county';
   // Explicit preferLocalMovers (even empty) means: only treat those as in-market sources.
   // Empty local segment → suppress county-page review quotes entirely (schema-safe).
@@ -330,10 +337,13 @@ export function hasAttributableCountyReviews(movers: LocalMover[]): boolean {
 }
 
 export function countAttributableReviews(): number {
+  return 0;
   return seedReviews.filter(isAttributableReview).length;
 }
 
 export function getHomepageAttributableReviews(limit = 4): AttributableReview[] {
+  void limit;
+  return [];
   return seedReviews
     .filter(isAttributableReview)
     .sort((a, b) => b.date.localeCompare(a.date))

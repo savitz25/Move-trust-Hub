@@ -22,6 +22,7 @@ import {
 } from '@/lib/my-move-plan/shortlist-mover-card';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 import type { Company } from '@/types';
+import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 
 export const runtime = 'nodejs';
@@ -67,77 +68,33 @@ function nonEmptyString(value: unknown): string | null {
   return t.length > 0 ? t : null;
 }
 
-/** Pull phone from Google enrichment (typed or legacy/raw shapes). */
-function phoneFromGoogleData(google: Company['googleData']): string | null {
-  if (!google) return null;
-  const g = google as Record<string, unknown>;
-  const direct = nonEmptyString(g.phone);
-  if (direct) return direct;
-  const raw = g.raw_response;
-  if (raw && typeof raw === 'object') {
-    const r = raw as Record<string, unknown>;
-    return (
-      nonEmptyString(r.nationalPhoneNumber) ||
-      nonEmptyString(r.internationalPhoneNumber) ||
-      nonEmptyString(r.formattedPhoneNumber) ||
-      nonEmptyString(r.phone) ||
-      null
-    );
-  }
-  return null;
-}
-
 function telephoneFromFmcsaRaw(raw: unknown): string | null {
   if (!raw || typeof raw !== 'object') return null;
   const carrier = raw as Record<string, unknown>;
   return nonEmptyString(carrier.telephone) || nonEmptyString(carrier.phone);
 }
 
-function emailFromUnknown(value: unknown): string | null {
-  const s = nonEmptyString(value);
-  if (!s || !s.includes('@')) return null;
-  return s;
-}
-
 function companyToShortlistCard(
   company: Company,
   fmcsaExtras?: { phone?: string | null }
 ): ShortlistMoverCard {
-  const google = company.googleData;
-  // Prefer persisted company columns (filled by onboarding cascade), then enrichment.
-  const phone =
-    nonEmptyString(company.phone) ||
-    phoneFromGoogleData(google) ||
-    nonEmptyString(fmcsaExtras?.phone) ||
-    null;
-  const address =
-    nonEmptyString(company.physicalAddress) ||
-    nonEmptyString(google?.formatted_address) ||
-    nonEmptyString(company.headquarters) ||
-    null;
-  const website =
-    nonEmptyString(company.website) || nonEmptyString(google?.website_url) || null;
-
-  const googleRec = google as Record<string, unknown> | null | undefined;
-  const email =
-    emailFromUnknown(company.email) ||
-    emailFromUnknown(googleRec?.email) ||
-    emailFromUnknown(
-      googleRec?.raw_response && typeof googleRec.raw_response === 'object'
-        ? (googleRec.raw_response as Record<string, unknown>).email
-        : null
-    );
+  // Stored columns and Google snapshots have no provenance on this card.
+  const heldContact = extractContactFromFmcsaRaw(company.fmcsaRaw);
+  const phone = nonEmptyString(fmcsaExtras?.phone) || heldContact.phone || null;
+  const address = heldContact.physicalAddress;
+  const website = null;
+  const email = null;
 
   const evidence = resolveRegulatoryEvidenceFromCompany(company);
   return {
     name: company.name,
     slug: company.slug,
     profileUrl: `${SITE_URL}/companies/${company.slug}`,
-    overallRating: company.overallRating || null,
-    reviewCount: company.reviewCount || null,
-    reputationScore: company.reputationScore || null,
-    googleRating: google?.rating ?? null,
-    googleReviewCount: google?.review_count ?? null,
+    overallRating: null,
+    reviewCount: null,
+    reputationScore: null,
+    googleRating: null,
+    googleReviewCount: null,
     fmcsaSafetyRating: evidence.safetyRating || company.fmcsaSafetyRating || null,
     entityType: evidence.entityType ?? company.entityType ?? null,
     usdotNumber: evidence.usdot || company.usdotNumber || null,

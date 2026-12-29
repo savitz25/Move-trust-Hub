@@ -22,7 +22,7 @@ export function buildCountyHeroIntro(
   if (intelligenceOpener?.trim()) {
     const base =
       moverCount > 0
-        ? ` Below: ${moverCount} verified listing${moverCount === 1 ? '' : 's'} serving ${countyLabel}, plus zone tips, cost drivers, and practical resources.`
+        ? ` Below: ${moverCount} mover${moverCount === 1 ? '' : 's'} on file for ${countyLabel}, plus zone tips, cost drivers, and practical resources.`
         : ` No movers are listed for ${countyLabel}. The sections below cover zone tips, cost drivers, and practical resources.`;
     return `${intelligenceOpener.trim()}${base}`;
   }
@@ -30,9 +30,9 @@ export function buildCountyHeroIntro(
     return `No movers are listed for ${countyLabel}. Search the mover directory or use the moving calculator on this page.`;
   }
   if (isRegionalFallback) {
-    return `Compare ${moverCount} FMCSA-licensed movers serving ${countyLabel}. These regional providers are verified in our independent directory — headquarters may be outside the county.`;
+    return `Compare ${moverCount} movers on file for ${countyLabel}. These regional listings may have headquarters outside the county.`;
   }
-  return `Compare ${moverCount} FMCSA-licensed movers serving ${countyLabel}. Ratings, services, and licensing — with links to full profiles in our interstate directory.`;
+  return `Compare ${moverCount} movers on file for ${countyLabel}. Licensing and services are on each profile in the directory.`;
 }
 
 export function buildMoversSectionHeading(countyLabel: string, moverCount: number): string {

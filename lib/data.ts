@@ -1,7 +1,7 @@
-import { Company, Review, DirectoryFilters } from '@/types';
+import { Company, DirectoryFilters, Review } from '@/types';
 import { filterCompanies } from '@/lib/directory/filter-companies';
 import { seedCompanies, getCompanyBySlug } from '@/data/seed-companies';
-import { seedReviews, getReviewsForCompany } from '@/data/seed-reviews';
+import { publicReviewsFromLegacyRead } from '@/lib/trust/seed-review-quarantine';
 import { seedAutoTransportCompanies, getAutoTransportBySlug } from '@/data/seed-auto-transport';
 import { createBrowserSupabaseClient, isSupabaseConfigured } from '@/lib/supabase/client';
 import { computeReputationScore } from '@/data/seed-companies';
@@ -18,7 +18,8 @@ export async function getAllCompanies(): Promise<Company[]> {
     const { data, error } = await supabase
       .from('companies')
       .select('*')
-      .order('reputation_score', { ascending: false });
+      .order('name', { ascending: true })
+      .order('id', { ascending: true });
 
     if (!error && data) {
       companiesCache = data as unknown as Company[];
@@ -37,30 +38,21 @@ export async function getCompanyBySlugAsync(slug: string): Promise<Company | und
 }
 
 export async function getReviews(companyId: string, limit = 12): Promise<Review[]> {
+  void companyId;
+  void limit;
   const supabase = createBrowserSupabaseClient();
-  if (supabase) {
-    const { data } = await supabase
-      .from('reviews')
-      .select('*')
-      .eq('company_id', companyId)
-      .order('date', { ascending: false })
-      .limit(limit);
-    if (data) return data as unknown as Review[];
-  }
-  return getReviewsForCompany(companyId, limit);
+  if (!supabase) return publicReviewsFromLegacyRead(false, true, null);
+  const { data, error } = await supabase
+    .from('reviews')
+    .select('*')
+    .eq('company_id', companyId)
+    .order('date', { ascending: false })
+    .limit(limit);
+  return publicReviewsFromLegacyRead(true, Boolean(error), (data as Review[] | null) ?? null);
 }
 
 export async function getAllReviewsForCompany(companyId: string): Promise<Review[]> {
-  const supabase = createBrowserSupabaseClient();
-  if (supabase) {
-    const { data } = await supabase
-      .from('reviews')
-      .select('*')
-      .eq('company_id', companyId)
-      .order('date', { ascending: false });
-    if (data) return data as unknown as Review[];
-  }
-  return getReviewsForCompany(companyId);
+  return getReviews(companyId, 500);
 }
 
 // Advanced filtering + sorting (client-side for demo + works great with TanStack Table later)

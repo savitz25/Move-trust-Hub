@@ -26,6 +26,10 @@ function mapReviewRow(row: Record<string, unknown>): Review {
 
 export const getReviewsForCompanyCached = cache(
   async (companyId: string, limit?: number): Promise<Review[]> => {
+    // The legacy reviews table is the seed catalog, not moderated company_reviews.
+    void companyId;
+    void limit;
+    return [];
     if (!isSupabaseConfigured()) return [];
 
     const supabase = await createClient();

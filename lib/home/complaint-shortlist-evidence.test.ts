@@ -177,7 +177,7 @@ test('database rows reach both ZIP and state No complaints filters without the c
 
   assert.equal(
     formatComplaintEvidenceLabel(getComplaintEvidence(failed)),
-    '0 complaints recorded on Dec 26, 2026. The latest check failed.'
+    'FMCSA complaint count is not available. The latest check failed.'
   );
   assert.equal(getComplaintEvidence(unavailable).status, 'not_available');
   assert.equal(formatComplaintEvidenceLabel(getComplaintEvidence(unavailable)), 'Not available');
@@ -238,7 +238,7 @@ test('a failed whole-carrier lookup after a verified zero drops out of both No c
   const hidden = noComplaintsSlugs(failed.raw, '9001001', 'Harbor Zero Movers');
   assert.equal(
     formatComplaintEvidenceLabel(getComplaintEvidence(hidden.company)),
-    '0 complaints recorded on Dec 26, 2026. The latest check failed.'
+    'FMCSA complaint count is not available. The latest check failed.'
   );
   assert.deepEqual(hidden.kept, [[], []]);
   assert.equal(JSON.stringify(hidden.company).includes('_safer_hhg_audit'), false);
@@ -296,7 +296,7 @@ test('a mocked FMCSA outage through fetch-company returns skipped_existing and l
     const hidden = noComplaintsSlugs(failed.raw, '9001001', 'Harbor Zero Movers');
     assert.equal(
       formatComplaintEvidenceLabel(getComplaintEvidence(hidden.company)),
-      '0 complaints recorded on Dec 26, 2026. The latest check failed.'
+      'FMCSA complaint count is not available. The latest check failed.'
     );
     assert.deepEqual(hidden.kept, [[], []]);
   } finally {

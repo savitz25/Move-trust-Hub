@@ -19,7 +19,7 @@ import { slugifyCompanyName } from '@/lib/utils/slugify';
 import { normalizeMc, normalizeUsdot } from '@/lib/trust/license-verification';
 import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
 import { resolveGoogleDataFromRow } from '@/lib/verification/display-enrichment';
-import { extractFmcsaFieldsFromRow } from '@/lib/fmcsa/company-from-row';
+import { extractContactFromFmcsaRaw, extractFmcsaFieldsFromRow } from '@/lib/fmcsa/company-from-row';
 import {
   applyRegulatoryEvidenceToCompany,
   decodeSafetyRating,
@@ -36,7 +36,6 @@ import {
   fmcsaRawBelongsToCanonicalUsdot,
   resolvePublicCompanyNameFromSources,
 } from '@/lib/companies/public-display-name';
-import { normalizeCompanyWebsiteUrl } from '@/lib/verification/normalize-website-url';
 import type { Company } from '@/types';
 import { isMissingEnrichmentColumnError } from '@/lib/suggestions/jsonb-payload';
 import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
@@ -274,12 +273,12 @@ export function mapCompanyRow(
     canonicalUsdot: row.usdot_number as string | null | undefined,
   });
 
-  const phoneResolved =
-    fmcsaFields.phone ||
-    (typeof row.phone === 'string' ? row.phone.trim() : '') ||
-    null;
-  const websiteRaw = typeof row.website === 'string' ? row.website.trim() : '';
-  const websiteResolved = normalizeCompanyWebsiteUrl(websiteRaw) || websiteRaw;
+  // companies.phone, website, email, and physical_address have no source column.
+  // The contact backfill copies Google Places into them when an FMCSA value is missing.
+  // Publish the census telephone and street only. Leave the stored columns unchanged.
+  const heldContact = extractContactFromFmcsaRaw(rawMatchesCanonical ? row.fmcsa_raw : null);
+  const phoneResolved = heldContact.phone;
+  const websiteResolved = '';
 
   // Read only to confirm that the place ID is this company's. Its values are dropped below.
   const googleData = resolveGoogleDataFromRow(row);
@@ -291,7 +290,7 @@ export function mapCompanyRow(
   const fmcsaSafetyRating =
     decodeSafetyRating(row.fmcsa_safety_rating as string | null | undefined) ?? 'Not Rated';
 
-  const physicalAddressResolved = (fmcsaFields.physicalAddress || '').trim() || null;
+  const physicalAddressResolved = (heldContact.physicalAddress || '').trim() || null;
 
   const complaintEvidence = directoryComplaintEvidence(matchedRaw);
   const verifiedComplaints = complaintEvidence?.count ?? null;
@@ -308,7 +307,7 @@ export function mapCompanyRow(
     website: websiteResolved,
     physicalAddress: physicalAddressResolved,
     phone: phoneResolved || null,
-    email: (typeof row.email === 'string' ? row.email.trim() : null) || null,
+    email: null,
     serviceScope:
       row.service_scope === 'intrastate'
         ? 'intrastate'
@@ -415,7 +414,7 @@ async function selectCompanyList(
     const page = await supabase
       .from('companies')
       .select(columns)
-      .order('reputation_score', { ascending: false })
+      .order('name', { ascending: true })
       .order('id', { ascending: true })
       .range(from, to);
     if (page.error) {
@@ -574,8 +573,10 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
 
 const getCompaniesDataCached = unstable_cache(
   fetchCompaniesFromDatabase,
-  // v11: display-enrichment resolver + strict BBB grades + progressive legacy columns
-  ['companies-directory-v23-authority-evidence'],
+  // v11: display-enrichment resolver + strict BBB grades + progressive legacy columns.
+  // google-compliance suffix misses every entry stored under v23. The next integer
+  // stays free for the database publication-boundary cache change.
+  ['companies-directory-v23-authority-evidence-google-compliance'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

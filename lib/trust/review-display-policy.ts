@@ -7,13 +7,13 @@ import {
 export const NATIVE_REVIEW_VERIFIED_LABEL = 'Moderated by Move Trust Hub';
 
 export const REVIEW_TRANSPARENCY_DISCLAIMER =
-  'Move Trust Hub shows third-party ratings only as labeled external references with outbound links, and hosts moderated community submissions separately. Industry-reported volumes are never mixed into schema.org AggregateRating or Review markup.';
+  'Move Trust Hub does not show Google ratings, Google review counts, or BBB grades. A company profile may link out to Google Maps. Moderated community reviews are separate and are not a third-party rating.';
 
 export const EDITORIAL_REVIEW_VOLUME_NOTE =
   'Industry-reported volume from third-party platforms — not independently checked by Move Trust Hub.';
 
 export const EXTERNAL_REVIEW_ATTRIBUTION_NOTE =
-  'External rating references with named reviewers where available. We do not republish full third-party review body text (Google, Trustpilot, BBB, etc.).';
+  'Third-party review excerpts are not published on Move Trust Hub. A missing excerpt is not a count of customer experiences.';
 
 export type ReviewSourceDisplay = {
   label: string;
@@ -44,8 +44,8 @@ export function formatAttributableReviewCount(count: number): string {
 export function getReviewSourceDisplay(review: Review): ReviewSourceDisplay {
   if (isAttributableReview(review)) {
     return {
-      label: `Attributed ${review.source} Review — ${review.author}, ${review.rating}★`,
-      shortLabel: `Attributed ${review.source}`,
+      label: `External ${review.source} reference — text not republished`,
+      shortLabel: 'External reference',
       isAttributable: true,
       isNative: false,
     };

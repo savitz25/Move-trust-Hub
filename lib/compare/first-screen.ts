@@ -25,7 +25,9 @@ const readFirstScreenCached = unstable_cache(
       limit: COMPARE_FIRST_SCREEN_SIZE,
       keep: isCompareFirstScreenCompany,
     }),
-  ['compare-first-screen-v6-authority-contract'],
+  // google-compliance suffix misses entries stored under v6. The next integer
+  // stays free for the database publication-boundary cache change.
+  ['compare-first-screen-v6-authority-contract-google-compliance'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

@@ -66,7 +66,8 @@ test('contact details prefer FMCSA records and skip Google address and phone', (
   assert.equal(contact.phone, '9125550199');
   assert.match(contact.physicalAddress ?? '', /400 River Road/);
   assert.doesNotMatch(contact.physicalAddress ?? '', /Dock Street/);
-  assert.equal(contact.website, 'https://harborgate.example');
+  assert.equal(contact.website, null);
+  assert.equal(contact.email, null);
 });
 
 test('contact does not keep stored phone or street that may have come from Places', () => {

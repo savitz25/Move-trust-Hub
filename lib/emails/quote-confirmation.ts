@@ -94,7 +94,7 @@ export function buildQuoteConfirmationEmail(
 </head>
 <body style="margin:0;padding:0;background-color:#eef2f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;">
   <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;">
-    Your Move Trust Hub inquiry is confirmed. Browse our independent mover directory to research licensed carriers.
+    Your Move Trust Hub inquiry is confirmed. Research movers using federal regulatory records.
   </div>
 
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#eef2f7;">
@@ -147,7 +147,7 @@ export function buildQuoteConfirmationEmail(
                             ${greeting}
                           </h1>
                           <p style="margin:0;font-size:16px;line-height:1.6;color:#64748b;max-width:440px;">
-                            Thanks for choosing Move Trust Hub. Your request is in. Compare licensed interstate movers on FMCSA records and attributed reviews. There is no TrustHub score and no paid ranking.
+                            Thanks for choosing Move Trust Hub. Your request is in. Compare movers using federal regulatory records and moderated community reviews. There is no TrustHub score and no paid ranking.
                           </p>
                         </td>
                       </tr>
@@ -224,7 +224,7 @@ export function buildQuoteConfirmationEmail(
                               </td>
                               <td style="vertical-align:top;padding-left:10px;">
                                 <p style="margin:0 0 2px;font-size:15px;line-height:1.4;color:#0f172a;font-weight:700;">We review your move details</p>
-                                <p style="margin:0;font-size:14px;line-height:1.5;color:#64748b;">Our team vets your request against licensed, interstate carriers.</p>
+                                <p style="margin:0;font-size:14px;line-height:1.5;color:#64748b;">Our team reads your request. A directory listing is a research record, not a booking.</p>
                               </td>
                             </tr>
                           </table>
@@ -239,7 +239,7 @@ export function buildQuoteConfirmationEmail(
                               </td>
                               <td style="vertical-align:top;padding-left:10px;">
                                 <p style="margin:0 0 2px;font-size:15px;line-height:1.4;color:#0f172a;font-weight:700;">Research movers in our directory</p>
-                                <p style="margin:0;font-size:14px;line-height:1.5;color:#64748b;">Compare FMCSA licensing, reviews, and public complaint records before contacting carriers directly.</p>
+                                <p style="margin:0;font-size:14px;line-height:1.5;color:#64748b;">Compare FMCSA authority and public complaint records before contacting carriers directly. Moderated community reviews are separate from third-party ratings.</p>
                               </td>
                             </tr>
                           </table>
@@ -274,9 +274,9 @@ export function buildQuoteConfirmationEmail(
                             Why customers trust us
                           </p>
                           <p style="margin:0;font-size:13px;line-height:1.8;color:#334155;">
-                            <span style="display:inline-block;margin:0 8px;">&#10003; FMCSA Verified</span>
-                            <span style="display:inline-block;margin:0 8px;">&#10003; Licensed Interstate Movers</span>
-                            <span style="display:inline-block;margin:0 8px;">&#10003; Attributed Google Reviews</span>
+                            <span style="display:inline-block;margin:0 8px;">&#10003; FMCSA records</span>
+                            <span style="display:inline-block;margin:0 8px;">&#10003; No paid ranking</span>
+                            <span style="display:inline-block;margin:0 8px;">&#10003; Community reviews are moderated</span>
                           </p>
                         </td>
                       </tr>
@@ -312,7 +312,7 @@ export function buildQuoteConfirmationEmail(
                 Move Trust Hub
               </p>
               <p style="margin:0 0 10px;font-size:12px;line-height:1.6;color:#94a3b8;">
-                Connecting you with trusted, licensed interstate movers.
+                Research movers using regulatory records. No paid ranking.
               </p>
               <p style="margin:0;font-size:11px;line-height:1.6;color:#cbd5e1;">
                 This is an automated confirmation of your quote request.<br>

@@ -42,7 +42,7 @@ function firstName(name: string | null | undefined): string {
 
 function formatEmailRating(data: { overallRating: number; reviewCount: number | null }): string {
   if (data.reviewCount == null) return 'Rating not available';
-  if (data.overallRating === 0 && data.reviewCount === 0) return 'No reviews yet';
+  if (data.overallRating === 0 && data.reviewCount === 0) return 'Rating not available';
   return `${data.overallRating.toFixed(1)} / 5 (${data.reviewCount.toLocaleString()} reviews)`;
 }
 

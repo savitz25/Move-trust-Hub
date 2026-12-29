@@ -1,10 +1,7 @@
 import { isDistinctUsableDba } from '@/lib/companies/public-display-name';
 import { normalizedBusinessName } from '@/lib/fmcsa/reviewed-safer-snapshots';
 import { normalizeCompanyForDisplay } from '@/lib/directory/normalize-company';
-import {
-  isDisplayableGoogleForUi,
-  sanitizeGooglePlacesForDisplay,
-} from '@/lib/verification/display-enrichment';
+import { sanitizeGooglePlacesForDisplay } from '@/lib/verification/display-enrichment';
 import {
   applyRatingProvenance,
   nameIdentityScore,
@@ -13,6 +10,7 @@ import {
 } from '@/lib/verification/rating-provenance';
 import { hasPlaceIdOnly } from '@/lib/verification/stored-third-party-fields';
 import { GOOGLE_PLACES_MIN_ACCEPT_SCORE } from '@/lib/verification/google-places-name-queries';
+import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
 import { displayUsdotNumber } from '@/lib/trust/license-verification';
 import type { GooglePlacesData } from '@/lib/verification/types';
 import type { Company } from '@/types';
@@ -80,21 +78,10 @@ export function mergeEnrichmentOntoProfile(base: Company, enrichment: Company): 
     (!applicableGoogle(enrichG) && enrichG?.name?.trim() ? enrichG : null) ??
     (!applicableGoogle(baseG) && baseG?.name?.trim() ? baseG : null);
 
-  const googleAddr =
-    isDisplayableGoogleForUi(google) && google?.formatted_address?.trim()
-      ? google.formatted_address.trim()
-      : null;
-  const baseAddr = base.physicalAddress?.trim() || '';
-  const enrichAddr = enrichment.physicalAddress?.trim() || '';
-  // Prefer a fuller street address over thin "City, ST" headquarters-only seeds.
-  const physicalAddress =
-    (baseAddr.length > 12 && /\d/.test(baseAddr) ? baseAddr : null) ||
-    (enrichAddr.length > 12 && /\d/.test(enrichAddr) ? enrichAddr : null) ||
-    googleAddr ||
-    baseAddr ||
-    enrichAddr ||
-    base.physicalAddress ||
-    enrichment.physicalAddress;
+  // A merged profile can carry a seed street or a Places formatted_address.
+  // Neither has a stored source. Keep the FMCSA census street only.
+  const heldContact = extractContactFromFmcsaRaw(enrichment.fmcsaRaw ?? base.fmcsaRaw);
+  const physicalAddress = heldContact.physicalAddress;
 
   const mergedWithoutRating = normalizeCompanyForDisplay({
     ...base,
@@ -107,13 +94,10 @@ export function mergeEnrichmentOntoProfile(base: Company, enrichment: Company): 
     publicScrapeData: enrichment.publicScrapeData ?? base.publicScrapeData,
     overallRating: 0,
     reviewCount: 0,
-    physicalAddress: physicalAddress || base.physicalAddress,
-    phone:
-      base.phone?.trim() ||
-      enrichment.phone?.trim() ||
-      (google?.status === 'ok' ? google.phone : null) ||
-      base.phone ||
-      enrichment.phone,
+    physicalAddress,
+    phone: heldContact.phone,
+    website: '',
+    email: null,
     // Prefer confirmed scrape-backed BBB from either side (mapRow already gates grades).
     bbbRating:
       base.bbbRating && base.bbbRating !== 'NR'

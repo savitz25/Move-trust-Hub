@@ -20,6 +20,7 @@ import {
   resolvePublishFmcsaSnapshot,
 } from '@/lib/suggestions/publish-snapshot';
 import { applyPublishedEnrichment } from '@/lib/suggestions/apply-published-enrichment';
+import { placeIdOnlyGoogleData } from '@/lib/verification/third-party-content';
 import { insertCompanyWithFallback } from '@/lib/suggestions/insert-company';
 import { ensurePublishableCompanySlug } from '@/lib/utils/company-slug';
 import { getDirectoryCompanyViaRpc } from '@/lib/suggestions/publish-company-rpc';
@@ -248,24 +249,20 @@ export async function approveSuggestionToCompany(
 
   const resolvedEnrichment = await resolveApprovalEnrichment(suggestion);
   const googleData = resolvedEnrichment.google;
+  const storedGoogle = placeIdOnlyGoogleData(googleData);
   const publicScrape = resolvedEnrichment.publicScrape;
 
   logger.info('approve.enrichment_resolved', {
     suggestionId: suggestion.id,
     slug,
     source: suggestion.google_data || suggestion.public_scrape_data ? 'columns' : 'packed_or_live',
-    hasGoogle: Boolean(googleData?.status === 'ok'),
-    googleRating: googleData?.rating ?? null,
-    googleReviews: googleData?.review_count ?? null,
+    hasGoogle: Boolean(googleData?.place_id),
     hasBbb: Boolean(publicScrape?.bbb_rating),
     bbbRating: publicScrape?.bbb_rating ?? null,
   });
 
-  const overallRating =
-    googleData?.status === 'ok' && googleData.rating && googleData.rating > 0
-      ? googleData.rating
-      : 0;
-  const reviewCount = googleData?.review_count ?? 0;
+  const overallRating = 0;
+  const reviewCount = 0;
   const bbbRating =
     (publicScrape?.bbb_rating as import('@/types').Company['bbbRating']) || 'NR';
 
@@ -301,14 +298,13 @@ export async function approveSuggestionToCompany(
   const resolvedContact = await resolveCompanyContact({
     fmcsaPhone: contactFromSnapshot.phone || suggestion.phone,
     fmcsaAddress: contactFromSnapshot.physicalAddress,
-    googlePhone: googleData?.phone,
-    googleWebsite: googleData?.website_url,
-    googleAddress: googleData?.formatted_address,
+    googlePhone: null,
+    googleWebsite: null,
+    googleAddress: null,
     userPhone: suggestion.phone,
     userEmail: suggestionEmail,
     userWebsite:
       websiteCoverage?.websiteUrl ||
-      googleData?.website_url ||
       null,
     headquarters: headquarters || suggestion.headquarters,
     scrapeWebsite: true,
@@ -354,7 +350,7 @@ export async function approveSuggestionToCompany(
       (suggestion.fmcsa_raw && typeof suggestion.fmcsa_raw === 'object'
         ? (suggestion.fmcsa_raw as Record<string, unknown>)
         : null),
-    google: googleData,
+    google: storedGoogle,
     publicScrape,
   });
 
@@ -369,7 +365,7 @@ export async function approveSuggestionToCompany(
   ) as Json | null;
 
   const enrichmentInput = {
-    googleData,
+    googleData: storedGoogle,
     publicScrape,
     verificationSources,
     overallRating,
@@ -434,7 +430,7 @@ export async function approveSuggestionToCompany(
     bbb_rating: bbbRating,
     bbb_accredited: Boolean(publicScrape?.bbb_accredited),
     // Prefer resolved enrichment objects (not only raw suggestion columns).
-    google_data: (googleData as unknown as Json | null) ?? suggestion.google_data ?? null,
+    google_data: (storedGoogle as unknown as Json | null) ?? null,
     public_scrape_data:
       (publicScrape as unknown as Json | null) ?? suggestion.public_scrape_data ?? null,
     verification_sources: verificationSources,

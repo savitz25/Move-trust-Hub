@@ -318,8 +318,7 @@ export function ReviewSubmissionForm({
         {rating >= 1 ? (
           <p className="text-xs text-muted-foreground leading-relaxed">
             By submitting, you confirm this review reflects your genuine experience. All reviews
-            enter moderation and only appear after Move Trust Hub approval — clearly labeled
-            separately from attributed Google reviews. See our{' '}
+            enter moderation and only appear after Move Trust Hub approval. See our{' '}
             <Link href="/privacy-policy" className="underline text-primary">
               Privacy Policy
             </Link>

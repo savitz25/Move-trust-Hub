@@ -9,7 +9,9 @@ import { portalAdmin } from '@/lib/portal/db';
 import type { ReputationSyncSummary } from '@/lib/portal/types';
 import { revalidatePublishedCompany } from '@/lib/directory/revalidate-company';
 import { refreshSingleCompanyFmcsa } from '@/lib/fmcsa/refresh/single-company';
-import { fetchGooglePlacesData } from '@/lib/verification/google-places';
+import {
+  GOOGLE_PLACES_INGESTION_DISABLED_REASON,
+} from '@/lib/verification/third-party-content';
 import { fetchBbbPublicScrape } from '@/lib/verification/bbb-public-scrape';
 import type { PublicScrapeData } from '@/lib/verification/types';
 
@@ -121,45 +123,11 @@ export async function syncCompanyReputation(params: {
     };
   }
 
-  // Google
-  try {
-    const google = await fetchGooglePlacesData({
-      legalName: String(row.name),
-      headquarters: String(row.headquarters ?? ''),
-    });
-    if (google.status === 'ok') {
-      const updates: Record<string, unknown> = {
-        google_data: google,
-        last_updated: new Date().toISOString().slice(0, 10),
-        updated_at: new Date().toISOString(),
-      };
-      let fieldsUpdated = 1;
-      if (google.rating != null && google.rating > 0) {
-        updates.overall_rating = google.rating;
-        if (google.review_count != null) updates.review_count = google.review_count;
-        fieldsUpdated = 3;
-      }
-      await admin.from('companies').update(updates).eq('id', params.companyId);
-      summary.google = {
-        ok: true,
-        message: `${google.review_count ?? 0} Google reviews`,
-        fieldsUpdated,
-      };
-    } else {
-      summary.google = {
-        ok: false,
-        message:
-          google.status === 'skipped'
-            ? 'Google Places not configured'
-            : google.error ?? 'Google refresh failed',
-      };
-    }
-  } catch (err) {
-    summary.google = {
-      ok: false,
-      message: err instanceof Error ? err.message : 'Google refresh failed',
-    };
-  }
+  summary.google = {
+    ok: false,
+    message: GOOGLE_PLACES_INGESTION_DISABLED_REASON,
+    fieldsUpdated: 0,
+  };
 
   // BBB public scrape
   try {

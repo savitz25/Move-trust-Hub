@@ -43,23 +43,7 @@ function loadEnrichment(): Record<string, EnrichmentFileRow> {
  *  - Prefer live DB googleData when already displayable
  */
 export function applyAutoTransportGoogleEnrichment(company: Company): Company {
-  if (!SHOW_STORED_GOOGLE_PLACES_CONTENT) {
-    if (company.googleData?.place_id) return company;
-    const row = loadEnrichment()[company.slug];
-    const google = row?.google;
-    if (!google?.place_id) return company;
-    return {
-      ...company,
-      googleData: {
-        ...google,
-        rating: null,
-        review_count: null,
-        formatted_address: null,
-        phone: null,
-        review_snippets: [],
-      },
-    };
-  }
+  if (!SHOW_STORED_GOOGLE_PLACES_CONTENT) return company;
 
   if (isDisplayableGooglePlacesRating(company.googleData)) {
     return company;

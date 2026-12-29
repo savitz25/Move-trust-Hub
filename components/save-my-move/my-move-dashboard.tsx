@@ -822,7 +822,7 @@ export function MyMoveDashboard({
                 description={
                   plansPrimary
                     ? 'Optional — movers on your plans are already shortlisted. Save more from the directory anytime.'
-                    : 'Shortlist FMCSA-licensed carriers from the directory — compare ratings side by side.'
+                    : 'Shortlist movers from the directory. Compare records side by side. Order is not a rating.'
                 }
                 ctaLabel="Browse movers"
                 ctaHref="/companies"

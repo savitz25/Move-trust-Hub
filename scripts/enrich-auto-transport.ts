@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Auto-transport (+ optional container) Google Places + BBB enrichment.
  *

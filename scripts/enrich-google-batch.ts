@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Google Places enrichment for a batch of directory companies.
  *

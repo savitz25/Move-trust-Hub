@@ -15,6 +15,7 @@ import {
 } from '@/lib/verification/backfill-helpers';
 import { persistBackfillUpdate } from '@/lib/verification/persist-backfill';
 import { fetchGooglePlacesData } from '@/lib/verification/google-places';
+import { isGooglePlacesIngestionEnabled } from '@/lib/verification/third-party-content';
 import { fetchPublicScrapeData } from '@/lib/verification/public-scrape';
 import type {
   CompanyEnrichmentInput,
@@ -106,7 +107,9 @@ async function fetchEnrichment(
   needsScrape: boolean
 ): Promise<CompanyEnrichmentResult> {
   const [google, publicScrape] = await Promise.all([
-    needsGoogle ? fetchGooglePlacesData(input) : Promise.resolve(null),
+    needsGoogle && isGooglePlacesIngestionEnabled()
+      ? fetchGooglePlacesData(input)
+      : Promise.resolve(null),
     needsScrape ? fetchPublicScrapeData(input) : Promise.resolve(null),
   ]);
 

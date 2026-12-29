@@ -12,11 +12,26 @@ type ReviewHighlightsProps = {
 };
 
 export function ReviewHighlights({
-  title = 'Interstate movers with attributed reviews',
-  subtitle = 'Alphabetical sample of movers with an attributed on-site review. Not a score and not a ranking.',
+  title = 'Movers on file',
+  subtitle = 'Alphabetical list. Not a score and not a ranking. Third-party review text is not republished.',
   className,
   compact = false,
 }: ReviewHighlightsProps) {
+  if (reviewHighlights.length === 0) {
+    return (
+      <section className={cn('container mx-auto px-4', className)} aria-labelledby="review-highlights-heading">
+        <div className={cn(compact ? 'text-left' : 'text-center max-w-2xl mx-auto')}>
+          <h2 id="review-highlights-heading" className="text-2xl md:text-3xl font-semibold tracking-tight">
+            Customer reviews
+          </h2>
+          <p className="mt-2 text-muted-foreground text-sm leading-relaxed">
+            Sample reviews are not shown. Moderated community reviews appear on a company profile after our team reads them.
+          </p>
+        </div>
+      </section>
+    );
+  }
+
   return (
     <section className={cn('container mx-auto px-4', className)} aria-labelledby="review-highlights-heading">
       <div className={cn('mb-8', compact ? 'text-left' : 'text-center max-w-2xl mx-auto')}>

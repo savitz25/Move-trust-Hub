@@ -28,7 +28,7 @@ export async function searchMoversDirectory(input: {
   const matched = filterCompanies(all, {
     search: query,
     scope: input.scope,
-    sort: 'reputation',
+    sort: 'name',
   });
 
   return {

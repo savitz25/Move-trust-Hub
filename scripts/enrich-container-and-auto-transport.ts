@@ -1,3 +1,4 @@
+import './google-places-ingestion-disabled';
 /**
  * Upsert + enrich portable-container and auto-transport brands.
  *
