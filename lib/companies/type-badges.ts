@@ -246,10 +246,16 @@ export function resolveCompanyTypeBadges(input: TypeBadgeInput): CompanyTypeBadg
       ? input.serviceScope
       : null,
     fmcsaRaw: input.fmcsaRaw ?? null,
+    usdotStatus: input.usdotStatus,
+    interstateHhgAuthority: input.interstateHhgAuthority,
   });
   const snapshot = findReviewedSaferSnapshotForListing(input);
   let confirmed = hasConfirmedInterstateAuthority(input);
-  if (snapshot || evidence.source === 'fmcsa_raw') {
+  if (
+    snapshot ||
+    evidence.source === 'fmcsa_raw' ||
+    evidence.interstateHhgAuthority === 'inactive'
+  ) {
     const badges: CompanyTypeBadge[] = [];
     // The matched FMCSA record decides here, unless a stored flag says otherwise.
     confirmed ||=
@@ -317,10 +323,15 @@ export function resolveCompanyTypeBadgesFromCompany(
     saferHhgAuditCategory?: string | null;
     fmcsaLastChecked?: string | null;
     catalogListingOnly?: boolean;
+    interstateHhgAuthority?: Company['interstateHhgAuthority'] | null;
+    publicTypeBadges?: CompanyTypeBadge[] | null;
   }
 ): CompanyTypeBadge[] {
   // An unmatched catalog listing has no record to take a role or scope from.
   if (company.catalogListingOnly === true) return [];
+  if (Array.isArray(company.publicTypeBadges)) {
+    return company.publicTypeBadges;
+  }
   return resolveCompanyTypeBadges({
     name: company.name,
     serviceScope: company.serviceScope,
@@ -333,6 +344,7 @@ export function resolveCompanyTypeBadgesFromCompany(
     outOfService: company.outOfService,
     usdotStatus: company.usdotStatus,
     saferHhgAuditCategory: company.saferHhgAuditCategory,
+    interstateHhgAuthority: company.interstateHhgAuthority,
   });
 }
 

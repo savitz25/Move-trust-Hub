@@ -1,3 +1,8 @@
+import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges';
+import {
+  applyRegulatoryEvidenceToCompany,
+  resolveRegulatoryEvidenceFromCompany,
+} from '@/lib/fmcsa/regulatory-evidence';
 import { omitStoredThirdPartyFields } from '@/lib/verification/stored-third-party-fields';
 import type { Company } from '@/types';
 
@@ -53,6 +58,8 @@ export const PUBLIC_COMPANY_KEYS = [
   'isVerified',
   'lastUpdated',
   'catalogListingOnly',
+  'interstateHhgAuthority',
+  'publicTypeBadges',
 ] as const satisfies readonly (keyof Company)[];
 
 export type PublicCompanyKey = (typeof PUBLIC_COMPANY_KEYS)[number];
@@ -70,9 +77,21 @@ export function comparePublicCompaniesByName(a: NamedCompany, b: NamedCompany): 
  * Keep `reputationScore` on the Company shape for internal callers.
  * Public JSON and client props always send 0 instead of a real 0–100 score, pick
  * only PUBLIC_COMPANY_KEYS, and leave out stored Google/BBB keys, fmcsaRaw, and ein.
+ *
+ * Compare and /auto-transport re-run the regulatory and badge resolvers in the
+ * browser. Compute those derived facts here while `fmcsaRaw` is still on the
+ * record, then send only the public overlay — never ein or the full raw record.
  */
 export function stripPublicReputationScore<T extends { reputationScore?: number }>(company: T): T {
-  const src = omitStoredThirdPartyFields(company) as Record<string, unknown>;
+  const source = company as T & Partial<Company>;
+  const evidence = resolveRegulatoryEvidenceFromCompany(source);
+  const badges = resolveCompanyTypeBadgesFromCompany(source as Company);
+  const applied = applyRegulatoryEvidenceToCompany(source as Company);
+  const src = omitStoredThirdPartyFields({
+    ...applied,
+    interstateHhgAuthority: evidence.interstateHhgAuthority,
+    publicTypeBadges: badges,
+  }) as Record<string, unknown>;
   const next: Record<string, unknown> = {};
   for (const key of PUBLIC_COMPANY_KEYS) {
     if (!Object.prototype.hasOwnProperty.call(src, key)) continue;
@@ -80,6 +99,8 @@ export function stripPublicReputationScore<T extends { reputationScore?: number 
     next[key] = src[key];
   }
   next.reputationScore = 0;
+  next.interstateHhgAuthority = evidence.interstateHhgAuthority;
+  next.publicTypeBadges = badges;
   delete next.fmcsaRaw;
   delete next.ein;
   return next as T;

@@ -207,8 +207,7 @@ export async function scrapeWebsiteContactForOnboarding(input: {
 
 export async function getSuggestionSubmitterDefaults(): Promise<SuggestionSubmitterDefaults> {
   const defaults = getAdminSubmitterDefaults();
-  // Prefill only for logged-in admin sessions. Email-based trust applies at submit
-  // when the form email matches a configured admin address (e.g. info@movetrusthub.com).
+  // Prefill only for logged-in admin sessions. A typed email never grants trust.
   const admin = await isAdminSession();
   return {
     isTrustedSubmitter: admin,
@@ -456,12 +455,10 @@ export async function submitCompanySuggestion(
 
     const headerStore = await headers();
     const userIp = clientIpFromHeaders(headerStore);
-    // Same admin privileges for Interstate AND Intrastate:
-    // - logged-in admin session cookie, OR
-    // - submitter email is info@movetrusthub.com (or ADMIN_SUBMITTER_EMAIL / ADMIN_TRUSTED_EMAILS)
-    // Trusted admins: unlimited submissions + auto-publish to live placement.
+    // Admin privileges for Interstate AND Intrastate require a logged-in admin
+    // session cookie. A typed email never grants unlimited submissions or auto-publish.
     const submitterEmail = parsed.data.suggestedByEmail.trim().toLowerCase();
-    const trust = await resolveTrustedSubmitter(submitterEmail);
+    const trust = await resolveTrustedSubmitter();
     const trustedSubmitter = trust.trusted;
 
     logger.info('suggestion.submit_start', {
@@ -1051,8 +1048,8 @@ export async function submitCompanySuggestion(
         : fmcsa?.usdot ?? (carrierParsed?.type === 'DOT' ? carrierParsed.value : null),
     });
 
-    // Admin / trusted (session OR info@movetrusthub.com): unlimited + skip moderation
-    // for BOTH interstate (main directory) and intrastate (county pages only).
+    // Admin session: unlimited + skip moderation for BOTH interstate (main
+    // directory) and intrastate (county pages only).
     if (trustedSubmitter) {
       logger.info('suggestion.admin_auto_publish_start', {
         suggestionId: insertResult.id,
@@ -1141,7 +1138,7 @@ export async function submitCompanySuggestion(
       try {
         const approved = await approveAndPublishSuggestion(
           rowForPublish as typeof suggestionRow,
-          trust.reason === 'admin_email' ? 'admin_email_direct' : 'admin_direct'
+          'admin_direct'
         );
         if (!approved.ok) {
           logAdminPublish({
