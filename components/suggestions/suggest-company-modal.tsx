@@ -28,11 +28,6 @@ import {
   shouldForceIntrastateFromAuthority,
 } from '@/lib/fmcsa/authority-routing';
 import { preferPublicCompanyName } from '@/lib/companies/public-display-name';
-import {
-  ADMIN_SUBMITTER_DISPLAY_NAME,
-  isTrustedSubmitterEmail,
-  PRIMARY_ADMIN_ONBOARDING_EMAIL,
-} from '@/lib/suggestions/trusted-emails';
 import { US_STATES } from '@/lib/verify-dot/us-states';
 import { normalizeCompanyWebsiteUrl } from '@/lib/verification/normalize-website-url';
 import { toast } from 'sonner';
@@ -161,15 +156,6 @@ export function SuggestCompanyModal({
       }
     });
   }, [open]);
-
-  // Mirror server trust: info@movetrusthub.com (and configured admin emails) →
-  // unlimited + Publish now for BOTH Interstate and Local funnels.
-  useEffect(() => {
-    if (isTrustedSubmitterEmail(suggestedByEmail)) {
-      setIsTrustedSubmitter(true);
-      if (!suggestedByName.trim()) setSuggestedByName(ADMIN_SUBMITTER_DISPLAY_NAME);
-    }
-  }, [suggestedByEmail, suggestedByName]);
 
   function resetForm() {
     setServiceScope(forceScope ?? (initialCarrierQuery ? 'interstate' : null));
@@ -321,8 +307,7 @@ export function SuggestCompanyModal({
 
     startTransition(async () => {
       setSubmitError(null);
-      const adminMode =
-        isTrustedSubmitter || isTrustedSubmitterEmail(suggestedByEmail);
+      const adminMode = isTrustedSubmitter;
       setSubmitPhase(
         adminMode || isLocal ? 'publishing' : 'saving'
       );
@@ -336,11 +321,7 @@ export function SuggestCompanyModal({
           : null,
         stateCode: isLocal ? localState : null,
         details: details || null,
-        suggestedByName:
-          suggestedByName.trim() ||
-          (isTrustedSubmitterEmail(suggestedByEmail)
-            ? ADMIN_SUBMITTER_DISPLAY_NAME
-            : suggestedByName),
+        suggestedByName: suggestedByName.trim(),
         suggestedByEmail: suggestedByEmail.trim().toLowerCase(),
         sourcePage,
         website: '',
@@ -881,14 +862,14 @@ export function SuggestCompanyModal({
                       required
                       maxLength={254}
                       disabled={pending}
-                      placeholder={PRIMARY_ADMIN_ONBOARDING_EMAIL}
+                      placeholder="you@email.com"
                     />
                   </div>
                 </div>
 
-                {isTrustedSubmitter || isTrustedSubmitterEmail(suggestedByEmail) ? (
+                {isTrustedSubmitter ? (
                   <p className="text-xs text-emerald-800 dark:text-emerald-200 rounded-md border border-emerald-200/70 bg-emerald-50/60 px-3 py-2 dark:border-emerald-900/40 dark:bg-emerald-950/30">
-                    Admin mode ({PRIMARY_ADMIN_ONBOARDING_EMAIL}): unlimited onboarding — publishes
+                    Admin session: unlimited onboarding — publishes
                     live immediately
                     {isLocal
                       ? ' to selected county pages only (not the main interstate directory).'
@@ -942,7 +923,7 @@ export function SuggestCompanyModal({
                         ? 'Publishing…'
                         : 'Publishing…'
                       : 'Saving…'
-                    : isTrustedSubmitter || isTrustedSubmitterEmail(suggestedByEmail)
+                    : isTrustedSubmitter
                       ? 'Publish now'
                       : 'Submit for review'}
                 </Button>

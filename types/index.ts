@@ -82,6 +82,27 @@ export interface Company {
    */
   fmcsaRaw?: Record<string, unknown> | null;
   /**
+   * Server-resolved interstate HHG authority for public DTOs after `fmcsaRaw` is stripped.
+   * Not a database column.
+   */
+  interstateHhgAuthority?:
+    | 'current'
+    | 'not_current'
+    | 'unknown'
+    | 'broker_record'
+    | 'intrastate'
+    | 'inactive';
+  /**
+   * Server-resolved role badges for public DTOs after `fmcsaRaw` is stripped.
+   * Not a database column.
+   */
+  publicTypeBadges?: Array<{
+    id: string;
+    label: string;
+    description: string;
+    variant: 'local' | 'carrier' | 'broker' | 'mixed';
+  }>;
+  /**
    * Complaints-API fact for directory and shortlist payloads.
    * Count, source, retrieval time, and failed-check status. Not fmcsa_raw.
    */
