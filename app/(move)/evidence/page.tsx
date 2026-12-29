@@ -7,6 +7,7 @@ import {
 } from '@/components/intelligence/MoveNationalIntelligence';
 import { MoveEvidenceShowcase } from '@/components/intelligence/MoveEvidenceShowcase';
 import { LocalMoversMapLoader } from '@/components/map/local-movers-map-loader';
+import { getFloridaRegistrationCounts } from '@/lib/intelligence/florida-registration-counts-cached';
 import { getMoveHomeIntelligenceSnapshot } from '@/lib/intelligence/home-snapshot';
 import { absoluteDocumentTitle, formatDocumentTitle } from '@/lib/seo/document-title';
 import { JsonLd } from '@/lib/seo/json-ld';
@@ -44,7 +45,10 @@ export const metadata: Metadata = {
 };
 
 export default async function EvidencePage() {
-  const payload = await getMoveHomeIntelligenceSnapshot();
+  const [payload, floridaCounts] = await Promise.all([
+    getMoveHomeIntelligenceSnapshot(),
+    getFloridaRegistrationCounts(),
+  ]);
   return (
     <div className="flex flex-col">
       <JsonLd
@@ -85,8 +89,8 @@ export default async function EvidencePage() {
           </p>
         </div>
       </section>
-      <MoveEvidenceShowcase />
-      <MoveNationalIntelligence payload={payload} />
+      <MoveEvidenceShowcase floridaCounts={floridaCounts} />
+      <MoveNationalIntelligence payload={payload} floridaCounts={floridaCounts} />
       <div id="explore-states" className="scroll-mt-24">
         <div className="move-section-inner pt-10">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">

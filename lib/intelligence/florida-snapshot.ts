@@ -13,6 +13,9 @@ import {
   countyResearchCoverage,
   FLORIDA_RESEARCH_COUNTIES,
 } from './coverage';
+import { floridaDate } from '@/lib/credentials/credential-currency';
+import { FDACS_LIST_ROUTES } from './florida-fdacs-routes';
+import { readFloridaRegistrationCounts } from './florida-registration-counts';
 import { isPublicReady } from './readiness';
 import type {
   FloridaMoveIntelligencePayload,
@@ -77,6 +80,7 @@ async function loadLive(): Promise<FloridaMoveIntelligencePayload> {
     generatedAt,
     asOf: null,
     timedOut,
+    registrationCounts: null,
     metrics: [],
     evidenceSources: FLORIDA_MOVE_SOURCE_CATALOG,
     coverage: coverageItems(),
@@ -92,30 +96,14 @@ async function loadLive(): Promise<FloridaMoveIntelligencePayload> {
   const dict = MOVE_FL_METRIC_DICTIONARY;
 
   const [
-    imActive,
-    mbActive,
+    registrationCounts,
     imVerified,
     hqPublishable,
     contactRows,
     psaAsOf,
     contactAsOf,
   ] = await Promise.all([
-    exactCount(() =>
-      db
-        .from('provider_state_authority')
-        .select('id', { count: 'exact', head: true })
-        .eq('state_code', 'FL')
-        .eq('authority_type', 'intrastate_mover_registration')
-        .eq('status', 'active')
-    ),
-    exactCount(() =>
-      db
-        .from('provider_state_authority')
-        .select('id', { count: 'exact', head: true })
-        .eq('state_code', 'FL')
-        .eq('authority_type', 'intrastate_hhg_broker')
-        .eq('status', 'active')
-    ),
+    readFloridaRegistrationCounts(db).catch(() => null),
     exactCount(() =>
       db
         .from('provider_state_authority')
@@ -154,10 +142,12 @@ async function loadLive(): Promise<FloridaMoveIntelligencePayload> {
     iso((contactAsOf.data as { retrieved_at?: string } | null)?.retrieved_at);
 
   const metrics: IntelligenceMetricValue[] = [
-    metric(dict.fl_fdacs_im_active_registrations, imActive, asOf, {
-      href: '/local-movers/florida',
+    metric(dict.fl_fdacs_im_current_registrations, registrationCounts?.movers.current ?? null, asOf, {
+      href: FDACS_LIST_ROUTES.florida_fdacs_im_registrations,
     }),
-    metric(dict.fl_fdacs_mb_active_registrations, mbActive, asOf),
+    metric(dict.fl_fdacs_mb_current_registrations, registrationCounts?.brokers.current ?? null, asOf, {
+      href: FDACS_LIST_ROUTES.florida_fdacs_mb_active_registrations,
+    }),
     metric(dict.fl_fdacs_im_verified_links, imVerified, asOf),
     metric(dict.fl_hq_publishable_profiles, hqPublishable, asOf, {
       href: '/companies?state=FL',
@@ -167,10 +157,10 @@ async function loadLive(): Promise<FloridaMoveIntelligencePayload> {
 
   const sources = FLORIDA_MOVE_SOURCE_CATALOG.map((s) => {
     if (s.id === 'fdacs_im') {
-      return { ...s, observationCount: imActive, lastExtractedAt: asOf };
+      return { ...s, observationCount: registrationCounts?.movers.total ?? null, lastExtractedAt: asOf };
     }
     if (s.id === 'fdacs_mb') {
-      return { ...s, observationCount: mbActive, lastExtractedAt: asOf };
+      return { ...s, observationCount: registrationCounts?.brokers.total ?? null, lastExtractedAt: asOf };
     }
     if (s.id === 'fmcsa') {
       return { ...s, observationCount: hqPublishable };
@@ -184,6 +174,7 @@ async function loadLive(): Promise<FloridaMoveIntelligencePayload> {
     generatedAt,
     asOf,
     timedOut: false,
+    registrationCounts,
     metrics,
     evidenceSources: sources,
     coverage: coverageItems(),
@@ -198,13 +189,13 @@ function coverageItems() {
       id: 'fdacs_im',
       label: 'FDACS intrastate mover registrations',
       status: 'included' as const,
-      note: 'Active IM rows in the research graph. Not a published profile census.',
+      note: 'Stored IM rows of every status in the research graph. Not a published profile census.',
     },
     {
       id: 'fdacs_mb',
       label: 'FDACS moving-broker registrations',
       status: 'included' as const,
-      note: 'Active MB rows. Public broker presentation is not claimed.',
+      note: 'Stored MB rows of every status. Public broker presentation is not claimed.',
     },
     {
       id: 'fmcsa_directory',
@@ -263,6 +254,7 @@ async function loadWithTimeout(): Promise<FloridaMoveIntelligencePayload> {
           generatedAt: new Date().toISOString(),
           asOf: null,
           timedOut: true,
+          registrationCounts: null,
           metrics: [],
           evidenceSources: FLORIDA_MOVE_SOURCE_CATALOG,
           coverage: coverageItems(),
@@ -278,7 +270,7 @@ async function loadWithTimeout(): Promise<FloridaMoveIntelligencePayload> {
 }
 
 export async function getFloridaMoveIntelligenceSnapshot(): Promise<FloridaMoveIntelligencePayload> {
-  return unstable_cache(loadWithTimeout, ['mth-fl-state-intel-v1'], {
+  return unstable_cache(loadWithTimeout, ['mth-fl-state-intel-v2', floridaDate(new Date())], {
     revalidate: REVALIDATE_SEC,
     tags: ['florida-move-intelligence'],
   })();

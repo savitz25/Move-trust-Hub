@@ -15,7 +15,7 @@ import {
 import type { CountyCredentialRow } from '@/lib/county-regulatory/shared/public-read-gate';
 
 const SELECT_COLS =
-  'credential_number, normalized_status, source_status, regulator, source, retrieved_at, fdacs_im, evidence_publication_state, company_id';
+  'credential_number, normalized_status, source_status, expiration_date, regulator, source, retrieved_at, fdacs_im, evidence_publication_state, company_id';
 
 /** Null during isolated browser auth: no service-role client and no production fallback. */
 export function countyServiceRoleTarget(): { url: string; key: string } | null {

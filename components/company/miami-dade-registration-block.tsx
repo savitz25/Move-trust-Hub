@@ -2,10 +2,10 @@ import { Landmark } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import {
   MDC_SOURCE_LOOKUP_URL,
-  MDC_VERIFICATION_COPY,
   miamiDadeRegistrationBlockHeading,
   type MiamiDadePublishedRegistration,
 } from '@/lib/county-regulatory/mdc/public-read-core';
+import { credentialDateLabel } from '@/lib/credentials/credential-currency';
 import { cn } from '@/lib/utils';
 
 export type MiamiDadeRegistrationBlockProps = {
@@ -73,9 +73,18 @@ export function MiamiDadeRegistrationBlock({
                   {r.statusPublicLabel}
                 </dd>
               </div>
+              <div className="min-w-0">
+                <dt className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+                  Expiration date on record
+                </dt>
+                <dd>{credentialDateLabel(r.expirationDate) ?? 'Not recorded'}</dd>
+              </div>
             </dl>
             <p className="leading-relaxed text-muted-foreground">
-              {MDC_VERIFICATION_COPY} Source:{' '}
+              {r.sourceCheckedOn
+                ? `Registration information last checked against Miami-Dade County records on ${credentialDateLabel(r.sourceCheckedOn)}.`
+                : 'The date of the last Miami-Dade County record check is not recorded.'}{' '}
+              Check the county record for the registration status today. Source:{' '}
               <a
                 href={MDC_SOURCE_LOOKUP_URL}
                 target="_blank"
@@ -91,11 +100,6 @@ export function MiamiDadeRegistrationBlock({
               authority, federal FMCSA/USDOT authority, and Miami-Dade Local Business Tax
               receipts.
             </p>
-            {r.retrievedAt ? (
-              <p className="text-xs text-muted-foreground">
-                Source retrieval: {new Date(r.retrievedAt).toISOString().slice(0, 10)}
-              </p>
-            ) : null}
             <p className="text-xs text-muted-foreground">{r.disclaimer}</p>
           </section>
         ))}

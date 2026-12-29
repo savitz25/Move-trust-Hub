@@ -5,6 +5,8 @@
  */
 import 'server-only';
 import { unstable_cache } from 'next/cache';
+import { countCredentialCurrency, floridaDate, type CredentialCurrencyCounts } from '@/lib/credentials/credential-currency';
+import { floridaRegistrationCurrency } from '@/lib/state-hhg/fl/profile-presentation';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
 import { FDACS_LIST_ROUTES, fdacsProfileHref, fdacsStatusLabel, type FdacsListKind } from './florida-fdacs-routes';
@@ -21,6 +23,8 @@ export type FdacsListRow = {
   dba: string | null;
   identifier: string;
   status: string;
+  expires: string | null;
+  lastChecked: string | null;
   city: string | null;
   profileHref: string | null;
   verifiedWithoutPublicProfile: boolean;
@@ -30,6 +34,7 @@ export type FdacsListPayload = {
   kind: FdacsListKind;
   href: string;
   total: number;
+  counts: CredentialCurrencyCounts;
   rows: FdacsListRow[];
   unavailable: boolean;
 };
@@ -40,6 +45,8 @@ type AuthorityRow = {
   dba_name: string | null;
   authority_number: string | null;
   status: string | null;
+  expiration_date: string | null;
+  retrieved_at: string | null;
   verification_state: string | null;
   company_id: string | null;
   state_hhg_registry_staging:
@@ -73,7 +80,7 @@ type ListClient = {
 };
 
 const SELECT =
-  'id, legal_name, dba_name, authority_number, status, verification_state, company_id, state_hhg_registry_staging(city_norm)';
+  'id, legal_name, dba_name, authority_number, status, expiration_date, retrieved_at, verification_state, company_id, state_hhg_registry_staging(city_norm)';
 
 function text(value: string | null | undefined): string {
   return (value ?? '').trim();
@@ -135,7 +142,7 @@ async function fetchCompanies(db: ListClient, ids: string[]): Promise<Map<string
   return links;
 }
 
-function toPublicRow(row: AuthorityRow, companies: Map<string, CompanyLink>): FdacsListRow {
+function toPublicRow(row: AuthorityRow, companies: Map<string, CompanyLink>, now: Date): FdacsListRow {
   const identifier = text(row.authority_number) || 'Not recorded';
   const name = text(row.legal_name) || identifier;
   const dba = text(row.dba_name) || null;
@@ -153,7 +160,12 @@ function toPublicRow(row: AuthorityRow, companies: Map<string, CompanyLink>): Fd
     name,
     dba,
     identifier,
-    status: fdacsStatusLabel(row.status),
+    status: fdacsStatusLabel(
+      { status: row.status, expirationDate: row.expiration_date, retrievedAt: row.retrieved_at },
+      now,
+    ),
+    expires: row.expiration_date?.slice(0, 10) ?? null,
+    lastChecked: row.retrieved_at?.slice(0, 10) ?? null,
     city: cityOf(row),
     profileHref,
     verifiedWithoutPublicProfile: verified && !profileHref,
@@ -165,6 +177,7 @@ async function loadFloridaFdacsList(kind: FdacsListKind): Promise<FdacsListPaylo
     kind,
     href: FDACS_LIST_ROUTES[kind],
     total: 0,
+    counts: countCredentialCurrency([]),
     rows: [],
     unavailable: true,
   };
@@ -182,14 +195,18 @@ async function loadFloridaFdacsList(kind: FdacsListKind): Promise<FdacsListPaylo
   ];
   const companies = companyIds.length ? await fetchCompanies(db, companyIds) : new Map<string, CompanyLink>();
   if (!companies) return empty;
+  const now = new Date();
+  const counts = countCredentialCurrency(
+    authority.map((row) => floridaRegistrationCurrency(row, now).currency),
+  );
   const rows = authority
-    .map((row) => toPublicRow(row, companies))
+    .map((row) => toPublicRow(row, companies, now))
     .sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }) || a.identifier.localeCompare(b.identifier) || a.id.localeCompare(b.id));
-  return { kind, href: FDACS_LIST_ROUTES[kind], total, rows, unavailable: false };
+  return { kind, href: FDACS_LIST_ROUTES[kind], total, counts, rows, unavailable: false };
 }
 
 export function getFloridaFdacsList(kind: FdacsListKind): Promise<FdacsListPayload> {
-  return unstable_cache(() => loadFloridaFdacsList(kind), ['florida-fdacs-list-v1', kind], {
+  return unstable_cache(() => loadFloridaFdacsList(kind), ['florida-fdacs-list-v3', kind, floridaDate(new Date())], {
     revalidate: REVALIDATE_SEC,
     tags: ['florida-fdacs-list'],
   })();

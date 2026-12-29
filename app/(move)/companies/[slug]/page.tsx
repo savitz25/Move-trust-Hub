@@ -65,6 +65,7 @@ import { PalmBeachCountyPermitBlock } from '@/components/company/palm-beach-coun
 import { MiamiDadeRegistrationBlock } from '@/components/company/miami-dade-registration-block';
 import { getPublishedPalmBeachCountyPermitsForPublicProfile } from '@/lib/county-regulatory/pbc/public-read';
 import { getPublishedMiamiDadeRegistrationsForPublicProfile } from '@/lib/county-regulatory/mdc/public-read';
+import { getFloridaRegistrationForPublicProfile } from '@/lib/state-hhg/fl/public-registration';
 import {
   FL_FDACS_ADDRESS_SOURCE_LABEL,
   FL_FDACS_EMAIL_SOURCE_LABEL,
@@ -129,7 +130,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const chrome = buildStateOnlyProfileChrome({
       displayName: company.name,
       fdacsNumber: member?.fdacsIm ?? '',
-      fdacsStatus: 'active',
       hasFederalId: Boolean(company.usdotNumber?.trim()),
     });
     return buildMovePageMetadata({
@@ -279,7 +279,6 @@ export default async function CompanyProfilePage({ params }: Props) {
     ? buildStateOnlyProfileChrome({
         displayName: company.name,
         fdacsNumber: waveMember.fdacsIm,
-        fdacsStatus: 'active',
         hasFederalId: Boolean(company.usdotNumber?.trim()),
       })
     : null;
@@ -301,6 +300,13 @@ export default async function CompanyProfilePage({ params }: Props) {
 
   // Fail-closed: only PUBLISHED county credentials for anonymously public companies.
   // Not included in JSON-LD / OG (HOLD_FROM_STRUCTURED_DATA_V1).
+  const floridaRegistration = waveMember
+    ? await getFloridaRegistrationForPublicProfile({
+        companyId: company.id,
+        publicationState: company.publicationState,
+        authorityNumber: waveMember.fdacsIm,
+      })
+    : null;
   const palmBeachPermits = await getPublishedPalmBeachCountyPermitsForPublicProfile({
     companyId: company.id,
     publicationState: company.publicationState,
@@ -346,7 +352,10 @@ export default async function CompanyProfilePage({ params }: Props) {
       {waveMember && waveChromeCopy ? (
         <FloridaFdacsEvidenceBlock
           authorityNumber={waveMember.fdacsIm}
-          status="active"
+          status={floridaRegistration?.status ?? null}
+          source={floridaRegistration?.source}
+          expirationDate={floridaRegistration?.expirationDate}
+          retrievedAt={floridaRegistration?.retrievedAt}
           federalCopy={waveChromeCopy.federalCopy}
           phone={company.phone}
           email={company.email}

@@ -10,7 +10,7 @@ import { loadExactCanaryManifests } from '@/lib/state-hhg/canary/manifest';
 import {
   FL_FDACS_INTRASTATE_HEADLINE,
   FL_NO_FEDERAL_ID_IN_MTH_DATA,
-  FL_STATE_ONLY_REGISTRATION_COPY,
+  FL_STATE_REGISTRATION_ON_RECORD_COPY,
 } from '@/lib/state-hhg/fl/profile-presentation';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 
@@ -106,7 +106,6 @@ export function shouldRenderFloridaStateWaveChrome(company: {
 export function buildStateOnlyProfileChrome(input: {
   displayName: string;
   fdacsNumber: string;
-  fdacsStatus: string;
   hasFederalId: boolean;
 }): {
   headline: string;
@@ -120,8 +119,8 @@ export function buildStateOnlyProfileChrome(input: {
   return {
     headline: FL_FDACS_INTRASTATE_HEADLINE,
     title: `${name} — Florida Intrastate Mover`,
-    description: `${name} is registered with Florida FDACS as an intrastate household-goods mover for moves within Florida. Registration ${input.fdacsNumber}. This is Florida state registration, not a MoveTrustHub endorsement.`,
-    detail: FL_STATE_ONLY_REGISTRATION_COPY,
+    description: `${name} has a Florida FDACS intrastate household-goods mover registration on record for moves within Florida. Registration ${input.fdacsNumber}. This is Florida state registration, not a MoveTrustHub endorsement.`,
+    detail: FL_STATE_REGISTRATION_ON_RECORD_COPY,
     federalCopy: input.hasFederalId
       ? 'Federal interstate authority (FMCSA / USDOT) is recorded separately from Florida FDACS registration.'
       : FL_NO_FEDERAL_ID_IN_MTH_DATA,

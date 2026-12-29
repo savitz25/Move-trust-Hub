@@ -1,13 +1,13 @@
 import type { MetricDefinition } from './types';
 
 export const MOVE_FL_METRIC_DICTIONARY: Record<string, MetricDefinition> = {
-  fl_fdacs_im_active_registrations: {
-    id: 'fl_fdacs_im_active_registrations',
-    label: 'Active Florida IM registrations',
+  fl_fdacs_im_current_registrations: {
+    id: 'fl_fdacs_im_current_registrations',
+    label: 'Florida IM registrations current as of last source check',
     entityCounted: 'registration',
     definition:
-      'FDACS Intrastate Mover (IM) registration rows currently stored with status=active.',
-    numerator: 'provider_state_authority rows: state_code=FL, authority_type=intrastate_mover_registration, status=active',
+      'FDACS Intrastate Mover (IM) registration rows that FDACS listed as active, whose recorded term has not ended, and whose source was read within a year.',
+    numerator: 'provider_state_authority rows: state_code=FL, authority_type=intrastate_mover_registration, resolved as current',
     denominator: 'All FDACS IM rows in provider_state_authority (any status)',
     source: 'FDACS mover registration extract via provider_state_authority',
     geographicSemantics: 'Florida state registration. Not headquarters and not service area.',
@@ -16,15 +16,15 @@ export const MOVE_FL_METRIC_DICTIONARY: Record<string, MetricDefinition> = {
     publicEligibility: 'public',
     defaultReadiness: 'READY',
     limitation:
-      'Not “all Florida movers.” Inactive/expired rows are excluded. Most registrations are not public directory profiles.',
+      'Not “all Florida movers.” Expired, renewal-pending and unconfirmed rows are counted separately. Most registrations are not public directory profiles.',
   },
-  fl_fdacs_mb_active_registrations: {
-    id: 'fl_fdacs_mb_active_registrations',
-    label: 'Active Florida moving-broker registrations',
+  fl_fdacs_mb_current_registrations: {
+    id: 'fl_fdacs_mb_current_registrations',
+    label: 'Florida moving-broker registrations current as of last source check',
     entityCounted: 'registration',
     definition:
-      'FDACS Moving Broker (MB) registration rows currently stored with status=active.',
-    numerator: 'provider_state_authority rows: state_code=FL, authority_type=intrastate_hhg_broker, status=active',
+      'FDACS Moving Broker (MB) registration rows that FDACS listed as active, whose recorded term has not ended, and whose source was read within a year.',
+    numerator: 'provider_state_authority rows: state_code=FL, authority_type=intrastate_hhg_broker, resolved as current',
     denominator: 'All FDACS MB rows in provider_state_authority',
     source: 'FDACS moving-broker registration extract',
     geographicSemantics: 'Florida state registration. Not headquarters.',
@@ -41,7 +41,7 @@ export const MOVE_FL_METRIC_DICTIONARY: Record<string, MetricDefinition> = {
     definition:
       'FDACS IM rows with verification_state=VERIFIED and a company_id.',
     numerator: 'VERIFIED IM rows',
-    denominator: 'Active IM registrations',
+    denominator: 'All stored IM registrations, whatever their status',
     source: 'provider_state_authority',
     geographicSemantics: 'State registration identity, not operating geography.',
     dateSemantics: 'As of last match/retrieved_at.',

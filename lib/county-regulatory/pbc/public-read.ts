@@ -24,7 +24,6 @@ export {
   PBC_SOURCE_LOOKUP_URL,
   PBC_REGULATOR,
   selectPublishedPalmBeachPermits,
-  statusPublicLabel,
   palmBeachPermitBlockHeading,
   type PalmBeachPublishedPermit,
   type PalmBeachCredentialRow,

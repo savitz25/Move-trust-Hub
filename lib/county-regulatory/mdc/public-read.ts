@@ -29,7 +29,6 @@ export {
   MDC_DISCLAIMER,
   MDC_VERIFICATION_COPY,
   selectPublishedMiamiDadeRegistrations,
-  statusPublicLabel,
   miamiDadeRegistrationBlockHeading,
   type MiamiDadePublishedRegistration,
   type MiamiDadeCredentialRow,
