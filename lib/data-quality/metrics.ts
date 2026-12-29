@@ -27,14 +27,6 @@ export function shouldShowAvgPrice(avgPrice: number | null | undefined): boolean
   return hasMeaningfulMetric(avgPrice, { min: 0 });
 }
 
-/** Complaint ratio only meaningful with real shipment volume. */
-export function shouldShowComplaintRatio(params: {
-  complaints: number;
-  shipments: number;
-}): boolean {
-  return (params.shipments ?? 0) > 0 && (params.complaints ?? 0) >= 0;
-}
-
 /** Reputation 0 with no reviews is not a useful primary stat. */
 export function shouldShowReputationScore(params: {
   reputationScore: number;

@@ -60,6 +60,14 @@ export function regulatoryCopyForProvider(
     };
   }
 
+  if (roles.has('hhg_carrier_broker') && !eligibility.interstateHhgCarrier) {
+    return {
+      headline: 'Carrier + Broker',
+      badgeLabel: 'Carrier + Broker',
+      detail: `Listed as both a household-goods carrier and a broker. Active interstate authority is not confirmed on this profile. Check the current SAFER record, and confirm in writing who will haul the load.${vanLineNote}${historicalNote}`,
+    };
+  }
+
   if (roles.has('hhg_carrier_broker')) {
     return {
       headline: 'Carrier + Broker',
@@ -70,6 +78,14 @@ export function regulatoryCopyForProvider(
       ),
       detail:
         `This company holds both household-goods carrier and broker authority. Confirm in writing whether it will haul the load itself or arrange a third-party carrier.${vanLineNote}${historicalNote}`,
+    };
+  }
+
+  if (roles.has('hhg_carrier') && !eligibility.interstateHhgCarrier) {
+    return {
+      headline: 'Household-goods carrier',
+      badgeLabel: 'Household-goods carrier',
+      detail: `Listed as a household-goods carrier. Active interstate authority is not confirmed on this profile. Check the current SAFER record before booking.${vanLineNote}${historicalNote}`,
     };
   }
 

@@ -2,12 +2,7 @@ import { NextResponse } from 'next/server';
 import { getCompanyBySlugAsync } from '@/lib/data-server';
 import { isAnonymousPublicProfileAllowed } from '@/lib/provider/publication';
 import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
-import {
-  finalizeCompanyEnrichmentForDisplay,
-  getBbbDisplaySafe,
-  getGoogleDisplayMeta,
-} from '@/lib/verification/company-display-enrichment';
-import { resolveConfirmedPublicScrapeForCompany } from '@/lib/verification/display-enrichment';
+import { finalizeCompanyEnrichmentForDisplay } from '@/lib/verification/company-display-enrichment';
 import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import type { Company } from '@/types';
 
@@ -49,27 +44,9 @@ export async function GET(request: Request) {
           isPubliclyDisplayableCompany(company)
         ) {
           const finalized = finalizeCompanyEnrichmentForDisplay(company);
-          const google = getGoogleDisplayMeta(finalized);
-          const bbb = getBbbDisplaySafe(finalized);
-          const confirmedScrape = resolveConfirmedPublicScrapeForCompany(finalized);
           // Strip huge county arrays from compare payload (profile has full row)
           const { coverageCounties: _c, ...rest } = finalized;
-          return stripPublicReputationScore({
-            ...rest,
-            reputationScore: 0,
-            googleData: finalized.googleData ?? null,
-            publicScrapeData: confirmedScrape,
-            googleSummary: {
-              status: google.available ? 'ok' : google.status ?? null,
-              rating: google.rating,
-              reviewCount: google.reviewCount,
-              placeId: google.placeId,
-              hasSnapshot: google.available,
-              derivedFromColumns: google.derivedFromColumns,
-              mapsUrl: google.mapsUrl,
-            },
-            bbbConfirmed: bbb.confirmed,
-          }) as Company & Record<string, unknown>;
+          return stripPublicReputationScore(rest) as Company;
         }
         return null;
       } catch (e) {

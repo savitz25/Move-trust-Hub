@@ -69,12 +69,6 @@ export async function getFilteredCompanies(filters: Partial<DirectoryFilters>): 
   return filterCompanies(all, filters);
 }
 
-// Utility for complaint ratio display
-export function getComplaintRatio(company: Company): number {
-  if (!company.fmcsaShipments) return 0;
-  return Number(((company.fmcsaComplaints / company.fmcsaShipments) * 1000).toFixed(2));
-}
-
 // For admin: simple in-memory update (replace with real API + Supabase in production)
 export async function saveCompany(company: Company): Promise<Company> {
   // In production: await supabase.from('companies').upsert(...)

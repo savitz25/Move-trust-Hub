@@ -77,7 +77,7 @@ assert(
   'Carrier service matches entity/services'
 );
 
-// Type badge at top of card: USDOT + Full Service only → Carrier (not services array)
+// Type badge at top of card: a USDOT number and service tags do not state a role
 const carrierInferred: Company = {
   ...national,
   id: '3',
@@ -89,8 +89,8 @@ const carrierInferred: Company = {
   serviceScope: null,
 };
 assert(
-  companyMatchesServiceFilter(carrierInferred, 'Carrier'),
-  'Carrier filter matches type badge (USDOT default Carrier)'
+  !companyMatchesServiceFilter(carrierInferred, 'Carrier'),
+  'Carrier filter does not match a company with only a USDOT number'
 );
 assert(
   !companyMatchesServiceFilter(carrierInferred, 'Broker'),

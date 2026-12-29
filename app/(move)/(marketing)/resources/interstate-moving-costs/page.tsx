@@ -415,7 +415,7 @@ export default function InterstateMovingCostsPage() {
                 <Link href="/companies" className="text-primary underline underline-offset-2">
                   Move Trust Hub
                 </Link>{' '}
-                by services and read FMCSA complaint records next to shipment volume. There is no
+                by services and read FMCSA complaint records where they are on file. There is no
                 TrustHub score.
               </p>
             </div>

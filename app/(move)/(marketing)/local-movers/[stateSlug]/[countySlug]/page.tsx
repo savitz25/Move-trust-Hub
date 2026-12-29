@@ -1089,9 +1089,8 @@ export default async function LocalMoversCountyPage({ params }: Props) {
             </li>
             <li>• Names inside each group are alphabetical.</li>
             <li>
-              • USDOT, MC, safety rating, BBB standing, and attributed reviews stay on
-              the card when a source reports them. Move Trust Hub does not calculate a
-              score or a rank.
+              • USDOT, MC and safety rating stay on the card. Move Trust Hub does not
+              calculate a score or a rank.
             </li>
           </ul>
           <p className="text-xs text-muted-foreground mt-3 leading-relaxed">

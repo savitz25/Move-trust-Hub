@@ -229,7 +229,7 @@ export function CompanyEditModal({ companyId, open, onOpenChange, onSaved }: Pro
                   <div>Last checked: {formatTs(detail.fmcsaLastChecked)}</div>
                   <div>Safety rating: {detail.fmcsaSafetyRating}</div>
                   <div>Complaints (12m): {detail.fmcsaComplaints}</div>
-                  <div>Shipments: {detail.fmcsaShipments?.toLocaleString()}</div>
+                  <div>Shipments: {detail.fmcsaShipments?.toLocaleString() ?? 'Unknown'}</div>
                 </dl>
               </section>
               <section className="rounded-lg border p-4">

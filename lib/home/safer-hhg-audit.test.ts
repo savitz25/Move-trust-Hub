@@ -157,7 +157,8 @@ test('the audit overrides cargo, reviewed SAFER, and the fallback, in both direc
   assert.equal(householdGoodsEvidence(cargoSaysHhg, { interstate: true }), null);
 
   // Reviewed SAFER snapshot USDOT 614506, but the newer audit says broker only: excluded.
-  const reviewed = fromRaw({ ...interstate, usdotNumber: '614506' }, audit('broker_hhg_only'));
+  // 001F: the reviewed snapshot attaches to American Van Lines by USDOT and name.
+  const reviewed = fromRaw({ ...interstate, name: 'American Van Lines', usdotNumber: '614506' }, audit('broker_hhg_only'));
   assert.equal(householdGoodsEvidence(reviewed, { interstate: true }), null);
   assert.equal(
     householdGoodsEvidence({ ...reviewed, saferHhgAuditCategory: null }, { interstate: true }),

@@ -80,15 +80,17 @@ function formatUsdotStatus(status: Company['usdotStatus']): string | null {
 }
 
 function formatAuthorityStatus(
-  company: Pick<Company, 'authorityActive' | 'outOfService' | 'usdotStatus'>
+  company: Pick<Company, 'usdotNumber' | 'mcNumber' | 'authorityActive' | 'outOfService' | 'usdotStatus'>
 ): string | null {
   if (company.outOfService) return 'Out of Service';
   if (company.authorityActive === true) return 'Active';
   if (company.authorityActive === false) return 'Inactive';
 
-  const usdotStatus = formatUsdotStatus(company.usdotStatus);
-  if (usdotStatus) return usdotStatus;
-  return null;
+  // An active USDOT registration, or a USDOT or MC number, is not operating authority.
+  if (company.usdotStatus === 'OUT OF SERVICE' || company.usdotStatus === 'INACTIVE') {
+    return formatUsdotStatus(company.usdotStatus);
+  }
+  return normalizeUsdot(company.usdotNumber) || normalizeMc(company.mcNumber) ? 'Unknown' : null;
 }
 
 function hasFmcsaComplianceContext(

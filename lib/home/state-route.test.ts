@@ -15,6 +15,8 @@ function company(partial: Partial<Company> & Pick<Company, 'id' | 'slug' | 'name
     avgPricePerMove: 0, priceRange: '', coverage: 'Northeast', services: [], specialties: [],
     ratingBreakdown: { fiveStar: 0, fourStar: 0, threeStar: 0, twoStar: 0, oneStar: 0 },
     householdGoodsCargoListed: true,
+    // Operating authority on file too: these tests are about place and order.
+    authorityActive: true,
     ...partial,
   } as Company;
 }
