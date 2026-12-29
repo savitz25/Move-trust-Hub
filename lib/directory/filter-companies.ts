@@ -31,8 +31,13 @@ function hasObservedPrice(company: Company): boolean {
   return (company.avgPricePerMove ?? 0) > 0;
 }
 
-function hasObservedShipmentVolume(company: Company): boolean {
-  return (company.fmcsaShipments ?? 0) > 0;
+/**
+ * Sort that actually runs. There is no complaint-ratio order: no source reports shipment
+ * volume, and an unknown complaint count is stored as 0. Old links that ask for it, or for
+ * the retired score, get name order.
+ */
+export function effectiveDirectorySort(sort: DirectoryFilters['sort'] | undefined) {
+  return !sort || sort === 'reputation' || sort === 'complaints' ? 'name' : sort;
 }
 
 function compareObserved(
@@ -50,13 +55,11 @@ function compareBySort(
   b: Company,
   sort: DirectoryFilters['sort'] | undefined
 ): number {
-  const mode = !sort || sort === 'reputation' ? 'name' : sort;
+  const mode = effectiveDirectorySort(sort);
   switch (mode) {
     case 'relevance':
       return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
     case 'name':
-      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
-    case 'reputation':
       return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
     case 'rating':
       return b.overallRating - a.overallRating;
@@ -72,16 +75,6 @@ function compareBySort(
       });
     case 'years':
       return b.yearsInBusiness - a.yearsInBusiness;
-    case 'complaints':
-      return compareObserved(
-        hasObservedShipmentVolume(a),
-        hasObservedShipmentVolume(b),
-        () => {
-          const ratioA = a.fmcsaComplaints / a.fmcsaShipments;
-          const ratioB = b.fmcsaComplaints / b.fmcsaShipments;
-          return ratioA - ratioB;
-        }
-      );
     default:
       return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
   }

@@ -7,9 +7,11 @@ import { stripPublicReputationScore } from '@/lib/directory/public-company-paylo
 import type { Company } from '@/types';
 
 export default async function AutoTransportHubPage() {
-  const companies: Company[] = (await getAllAutoTransportCompanies()).map(
-    stripPublicReputationScore
-  );
+  // Shipment counts here are sample numbers with no source, so none is sent to the page.
+  const companies: Company[] = (await getAllAutoTransportCompanies()).map((company) => ({
+    ...stripPublicReputationScore(company),
+    fmcsaShipments: null,
+  }));
 
   return (
     <div className="flex flex-col">

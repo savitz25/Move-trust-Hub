@@ -9,6 +9,7 @@ import { bbbProfileMatchesCompany } from '@/lib/fmcsa/bbb-entity-match';
 
 test('American Van Lines uses the SAFER MC and does not keep the stored mismatch', () => {
   const auth = authorityFieldsForDisplay({
+    name: 'American Van Lines',
     usdotNumber: '614506',
     mcNumber: '295026',
     serviceScope: 'intrastate',
@@ -29,6 +30,7 @@ test('American Van Lines uses the SAFER MC and does not keep the stored mismatch
   assert.match(auth.refreshText, /not yet recorded/);
   assert.doesNotMatch(`${auth.statusText} ${auth.mcNumber}`, /295026/);
   const shown = companyForRoleDisplay({
+    name: 'American Van Lines',
     usdotNumber: '614506',
     mcNumber: 'MC-295026',
     serviceScope: 'intrastate' as const,
@@ -41,6 +43,7 @@ test('American Van Lines uses the SAFER MC and does not keep the stored mismatch
 
 test('Gentle Giant replaces the mismatched MC and keeps a carrier role', () => {
   const auth = authorityFieldsForDisplay({
+    name: 'Gentle Giant Moving Company',
     usdotNumber: '0373544',
     mcNumber: '228137',
     authorityActive: null,
@@ -53,7 +56,7 @@ test('Gentle Giant replaces the mismatched MC and keeps a carrier role', () => {
 });
 
 test('Allied, United, and Atlas cite household-goods authority without dropping a matching MC', () => {
-  const allied = authorityFieldsForDisplay({ usdotNumber: '76235', mcNumber: '15735' });
+  const allied = authorityFieldsForDisplay({ name: 'Allied Van Lines', usdotNumber: '76235', mcNumber: '15735' });
   assert.equal(allied.withheldStoredMc, null);
   assert.equal(allied.mcFormatted, 'MC-15735');
   assert.equal(allied.entityType, 'Carrier/Broker');
@@ -61,17 +64,24 @@ test('Allied, United, and Atlas cite household-goods authority without dropping 
   assert.match(allied.statusText, /broker of household goods/i);
   assert.match(allied.statusText, /freight forwarder/i);
 
-  const united = authorityFieldsForDisplay({ usdotNumber: '077949', mcNumber: 'MC-67234' });
+  const united = authorityFieldsForDisplay({ name: 'United Van Lines', usdotNumber: '077949', mcNumber: 'MC-67234' });
   assert.equal(united.mcNumber, '67234');
   assert.equal(united.withheldStoredMc, null);
   assert.match(united.refreshText, /outdated/i);
   assert.deepEqual(united.otherDockets, ['FF-9300']);
 
-  const atlas = authorityFieldsForDisplay({ usdotNumber: '125550', mcNumber: '79658' });
+  const atlas = authorityFieldsForDisplay({ name: 'Atlas Van Lines', usdotNumber: '125550', mcNumber: '79658' });
   assert.equal(atlas.withheldStoredMc, null);
   assert.match(atlas.mcFormatted ?? '', /MC-130921/);
   assert.match(atlas.mcFormatted ?? '', /MC-79658/);
   assert.equal(atlas.entityType, 'Carrier/Broker');
+
+  // 001E: the snapshot is Atlas's. An agent on Atlas's USDOT, or a nameless record, cites none of it.
+  for (const name of ['A.C. White Transfer & Storage', undefined]) {
+    const other = authorityFieldsForDisplay({ name, usdotNumber: '125550', mcNumber: '' });
+    assert.equal(other.citeSnapshot, false, String(name));
+    assert.doesNotMatch(other.mcFormatted ?? '', /130921|79658/, String(name));
+  }
 });
 
 test('a profile without a reviewed snapshot stays unknown and keeps its stored MC', () => {

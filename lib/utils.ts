@@ -23,8 +23,3 @@ export function getRatingColor(rating: number): string {
   if (rating >= 3.5) return 'text-amber-600';
   return 'text-rose-600';
 }
-
-export function calculateComplaintRatio(complaints: number, shipments: number): number {
-  if (shipments === 0) return 0;
-  return Number(((complaints / shipments) * 1000).toFixed(2)); // per 1000 shipments
-}

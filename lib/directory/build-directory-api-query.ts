@@ -12,12 +12,9 @@ import { parseDirectoryResearchQuery, queryPlanServices } from '@/lib/directory/
 const SORT_OPTIONS = new Set<SortOption>([
   'relevance',
   'reputation',
-  'rating',
-  'reviews',
   'price-low',
   'price-high',
   'years',
-  'complaints',
 ]);
 
 function firstParam(
@@ -129,7 +126,6 @@ export function directoryFiltersFromSearchParams(
   const services = [...new Set([...explicitServices, ...queryPlanServices(queryPlan)])] as ServiceType[];
 
   const maxPriceRaw = Number(firstParam(searchParams.maxPrice));
-  const minRatingRaw = Number(firstParam(searchParams.minRating));
   const coverageFilter = parseCoverageFilterFromParams(searchParams);
   const state =
     firstParam(searchParams.state) ||
@@ -141,7 +137,8 @@ export function directoryFiltersFromSearchParams(
   return {
     search: queryPlan.identityQuery,
     sort,
-    minRating: Number.isFinite(minRatingRaw) ? minRatingRaw : 0,
+    // Stored Google ratings and BBB grades are not shown, so they do not filter or sort.
+    minRating: 0,
     maxPrice: Number.isFinite(maxPriceRaw) && maxPriceRaw > 0 ? maxPriceRaw : 12000,
     coverage:
       (firstParam(searchParams.coverage) as DirectoryFilters['coverage']) || 'Any',
@@ -151,10 +148,10 @@ export function directoryFiltersFromSearchParams(
     onlyFullService:
       firstParam(searchParams.full) === 'true' ||
       firstParam(searchParams.full) === '1',
-    onlyVerified:
-      firstParam(searchParams.verified) === 'true' ||
-      firstParam(searchParams.verified) === '1',
-    bbbMin: firstParam(searchParams.bbbMin) || undefined,
+    // Withheld (001E): the database query cannot check that a stored FMCSA record names the
+    // row's own USDOT, so its results and counts would not match the evidence contract.
+    // Old ?verified=true links show the unfiltered directory.
+    onlyVerified: false,
     services,
     recordedHqState:
       firstParam(searchParams.hqState)?.trim().toUpperCase() ||

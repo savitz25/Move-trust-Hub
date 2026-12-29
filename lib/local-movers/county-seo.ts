@@ -121,7 +121,7 @@ export function buildCountyDescription(
     ? `${marketSnippet.split('.')[0]}. `
     : '';
 
-  return `${listingLine}, ${county.stateCode}${seat}. ${localContext}Independent directory — FMCSA licensing, industry-reported ratings, and moving tips for ${SEO_YEAR}.`;
+  return `${listingLine}, ${county.stateCode}${seat}. ${localContext}Independent directory — FMCSA licensing and moving tips for ${SEO_YEAR}.`;
 }
 
 export function buildStateTitle(stateName: string, countyCount: number): string {

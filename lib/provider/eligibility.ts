@@ -1,5 +1,6 @@
 import type { CapabilityInput } from '@/lib/provider/infer-capabilities';
 import { classifyProvider } from '@/lib/provider/classification';
+import { hasConfirmedInterstateAuthority } from '@/lib/fmcsa/interstate-authority';
 import type { ProviderEligibility } from '@/lib/provider/types';
 
 function isActiveAuthority(input: CapabilityInput): boolean {
@@ -8,11 +9,7 @@ function isActiveAuthority(input: CapabilityInput): boolean {
     outOfService?: boolean | null;
     usdotStatus?: string | null;
   };
-  if (company.outOfService) return false;
-  const status = (company.usdotStatus ?? '').toUpperCase();
-  if (status === 'OUT OF SERVICE' || status === 'INACTIVE') return false;
-  if (company.authorityActive === false) return false;
-  return true;
+  return hasConfirmedInterstateAuthority(company);
 }
 
 /**
@@ -34,7 +31,7 @@ export function resolveProviderEligibility(
 
   const interstateHhgCarrier = caps.has('hhg_interstate_carrier') && active;
   if (caps.has('hhg_interstate_carrier') && !active) {
-    reasons.push('HHG carrier capability is present but authority is not active.');
+    reasons.push('HHG carrier capability is present but active authority is not confirmed.');
   }
   if (!caps.has('hhg_interstate_carrier') && (input.usdotNumber ?? '').replace(/\D/g, '')) {
     reasons.push('USDOT registration alone does not grant interstate household-goods carrier authority.');

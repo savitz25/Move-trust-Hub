@@ -27,10 +27,7 @@ import {
   METHODOLOGY_PAGE_PATH,
   ATTRIBUTED_REVIEWS_EXPLANATION,
 } from '@/lib/trust/site-stats';
-import {
-  REVIEW_TRANSPARENCY_DISCLAIMER,
-  EDITORIAL_REVIEW_VOLUME_NOTE,
-} from '@/lib/trust/review-display-policy';
+import { REVIEW_TRANSPARENCY_DISCLAIMER } from '@/lib/trust/review-display-policy';
 import { DIRECTORY_INDEPENDENCE_TAGLINE } from '@/lib/trust/site-messaging';
 import {
   FMCSA_ACRONYM_EXPANDED,
@@ -137,17 +134,20 @@ export default async function HowWeScoreMoversPage() {
               </a>
             ))}
           </nav>
-          <div className="mt-6 flex flex-wrap gap-3 text-sm">
-            <span className="rounded-full border bg-background px-3 py-1.5 tabular-nums">
-              {stats.verifiedMovers.toLocaleString()} FMCSA-licensed listings
-            </span>
-            <span className="rounded-full border bg-background px-3 py-1.5">
-              {formatAttributedReviewsLabel(stats.attributableReviews)}
-            </span>
-            <span className="rounded-full border bg-background px-3 py-1.5 tabular-nums">
-              {stats.averageRating}★ directory average
-            </span>
-          </div>
+          {stats ? (
+            <div className="mt-6 flex flex-wrap gap-3 text-sm">
+              <span className="rounded-full border bg-background px-3 py-1.5 tabular-nums">
+                {stats.verifiedMovers.toLocaleString()} FMCSA-licensed listings
+              </span>
+              <span className="rounded-full border bg-background px-3 py-1.5">
+                {formatAttributedReviewsLabel(stats.attributableReviews)}
+              </span>
+            </div>
+          ) : (
+            <p role="status" className="mt-6 text-sm text-muted-foreground">
+              Directory figures are temporarily unavailable. Please try again in a few minutes.
+            </p>
+          )}
           <p className="mt-4 text-sm text-muted-foreground max-w-2xl leading-relaxed">
             <strong className="text-foreground">What is FMCSA?</strong> {FMCSA_ACRONYM_EXPANDED}{' '}
             {FMCSA_PLAIN_ENGLISH}
@@ -247,8 +247,8 @@ export default async function HowWeScoreMoversPage() {
               <h3 className="font-semibold text-foreground mb-2">Intrastate / local movers</h3>
               <p>
                 Many states regulate local movers separately. County and local paths may rely more on
-                state licensing context where available, plus attributed Google/BBB signals when a
-                confirmed listing exists. Local presence is not the same as interstate authority.
+                state licensing context where available. Local presence is not the same as interstate
+                authority.
               </p>
             </div>
           </div>
@@ -291,7 +291,7 @@ export default async function HowWeScoreMoversPage() {
             <ul className="mt-2 list-disc pl-5 space-y-1">
               <li>Paid advertising, sponsorship, or lead-fee relationships (none buy rank)</li>
               <li>Unattributed or fabricated reviews</li>
-              <li>BBB or Google factors when no confirmed public profile is on file</li>
+              <li>Google ratings, Google review counts, or BBB grades</li>
               <li>Private contract terms, final price, or “best mover” guarantees</li>
             </ul>
           </div>
@@ -311,7 +311,7 @@ export default async function HowWeScoreMoversPage() {
             </div>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2">
             <Card>
               <CardHeader className="pb-2">
                 <CardTitle className="text-base">Hosted / moderated reviews</CardTitle>
@@ -324,19 +324,10 @@ export default async function HowWeScoreMoversPage() {
             </Card>
             <Card>
               <CardHeader className="pb-2">
-                <CardTitle className="text-base">Third-party ratings (external)</CardTitle>
+                <CardTitle className="text-base">Third-party ratings</CardTitle>
               </CardHeader>
               <CardContent className="text-sm text-muted-foreground leading-relaxed">
-                Google, BBB, and similar platforms are shown as <strong className="text-foreground">labeled external references</strong> with outbound links. We do not republish full third-party review body text. Count: {formatAttributedReviewsLabel(stats.attributableReviews)} historical references on file (not schema).
-              </CardContent>
-            </Card>
-            <Card>
-              <CardHeader className="pb-2">
-                <CardTitle className="text-base">Industry-reported volume</CardTitle>
-              </CardHeader>
-              <CardContent className="text-sm text-muted-foreground leading-relaxed">
-                <p className="mb-2">{EDITORIAL_REVIEW_VOLUME_NOTE}</p>
-                Display-only context on directory cards — never mixed into AggregateRating schema.
+                We do not show Google ratings, Google review counts, or BBB grades. A company profile may <strong className="text-foreground">link out to Google Maps</strong>. {stats ? <>Count: {formatAttributedReviewsLabel(stats.attributableReviews)} historical references on file (not schema).</> : null}
               </CardContent>
             </Card>
           </div>
@@ -372,7 +363,7 @@ export default async function HowWeScoreMoversPage() {
               Local cost ranges on county pages are <strong className="text-foreground">editorial estimates</strong> from market research, not government price data.
             </li>
             <li>
-              Google Places and BBB snapshots can lag or mismatch; always re-check official sources before booking.
+              Public records can lag; always re-check official sources before booking.
             </li>
             <li>
               This evidence is not a score and not a substitute for multiple written estimates and in-person diligence.
@@ -394,10 +385,6 @@ export default async function HowWeScoreMoversPage() {
             <li>
               <strong className="text-foreground">Editorial copy</strong> (cost ranges, guides) is
               reviewed on a content cadence — not every sentence is live-fed from FMCSA
-            </li>
-            <li>
-              <strong className="text-foreground">Google / BBB snapshots</strong> only appear when a
-              confirmed listing is present; they can lag or mismatch
             </li>
           </ul>
         </section>
@@ -452,20 +439,6 @@ export default async function HowWeScoreMoversPage() {
               <span>
                 <strong className="text-foreground">FMCSA SAFER</strong> — {FMCSA_PLAIN_ENGLISH}{' '}
                 USDOT authority, safety rating, complaints, shipments
-              </span>
-            </li>
-            <li className="flex items-start gap-2">
-              <Scale className="h-4 w-4 shrink-0 mt-0.5 text-primary" aria-hidden="true" />
-              <span>
-                <strong className="text-foreground">BBB public data</strong> — accreditation and
-                letter grade when a confirmed listing exists
-              </span>
-            </li>
-            <li className="flex items-start gap-2">
-              <Star className="h-4 w-4 shrink-0 mt-0.5 text-amber-600" aria-hidden="true" />
-              <span>
-                <strong className="text-foreground">Google Places API</strong> — live rating
-                snapshots as external references (full review bodies not republished)
               </span>
             </li>
           </ul>

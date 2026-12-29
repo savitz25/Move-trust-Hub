@@ -1,3 +1,4 @@
+import { omitStoredThirdPartyFields } from '@/lib/verification/stored-third-party-fields';
 import type { Company } from '@/types';
 
 type NamedCompany = Pick<Company, 'name'> & { id?: string; slug?: string };
@@ -13,9 +14,9 @@ export function comparePublicCompaniesByName(a: NamedCompany, b: NamedCompany): 
 
 /**
  * Keep `reputationScore` on the Company shape for internal callers.
- * Public JSON and client props always send 0 instead of a real 0–100 score.
+ * Public JSON and client props always send 0 instead of a real 0–100 score, and leave out
+ * every stored Google and BBB key.
  */
 export function stripPublicReputationScore<T extends { reputationScore?: number }>(company: T): T {
-  if (company.reputationScore === 0) return company;
-  return { ...company, reputationScore: 0 };
+  return { ...omitStoredThirdPartyFields(company), reputationScore: 0 };
 }

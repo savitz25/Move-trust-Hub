@@ -183,7 +183,8 @@ test('database rows reach both ZIP and state No complaints filters without the c
   assert.equal(formatComplaintEvidenceLabel(getComplaintEvidence(unavailable)), 'Not available');
   assert.equal(getComplaintEvidence(unsourced).status, 'not_available');
 
-  assert.equal(shortlistRatingLabel(zero), 'No reviews yet');
+  // The stored count is not read, so a card does not claim there are no reviews.
+  assert.equal(shortlistRatingLabel(zero), 'Rating not available');
   assert.equal(shortlistRatingLabel(some), 'Rating not available');
   assert.equal(withheldRatingLabel({ withheldReason: 'unsourced_seed' }), 'Rating not available');
   assert.match(withheldRatingLabel({ withheldReason: 'ownership unproven' }), /^Rating withheld · /);
@@ -341,7 +342,8 @@ test('an audit that names another USDOT is unverified, not missing', () => {
       row('9003002', carrierRaw('9009999', authorized('9009999'))),
       row('9003003', carrierRaw('9009999', authorized())),
       row('9003004', carrierRaw('9003004', authorized('9009999')), { service_scope: 'intrastate' }),
-      row('9003005', carrierRaw('9003005', { _safer_hhg_audit: undefined })),
+      // 001E: confirmed by an active authority code on its own record, not by the stored flag.
+      row('9003005', carrierRaw('9003005', { _safer_hhg_audit: undefined, commonAuthorityStatus: 'A' })),
     ].map((item) => mapCompanyRow(item))
   );
   const all = [mismatched, foreignRecord, unlabelled, local, noAudit];

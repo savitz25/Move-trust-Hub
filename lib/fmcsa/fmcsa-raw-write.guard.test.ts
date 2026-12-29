@@ -26,6 +26,8 @@ const NOT_AN_OVERWRITE: Record<string, string> = {
   'scripts/directory-corrections.ts|fmcsa_raw: rawPlan.raw':
     'buildJkMovingFmcsaUpdate return value; the caller moves fmcsa_raw into nextRaw for the guarded writer',
   'lib/move-ask/r1-fixtures.ts|fmcsa_raw: null': 'test fixture object',
+  'lib/move-ask/r1-fixtures.ts|fmcsa_raw: activeAuthorityRecord(7777771)': 'test fixture object',
+  'lib/move-ask/r1-fixtures.ts|fmcsa_raw: activeAuthorityRecord(7777772, true)': 'test fixture object',
   'lib/suggestions/apply-published-enrichment.ts|fmcsa_raw: false': 'copy-log boolean, not a column',
   'lib/suggestions/apply-published-enrichment.ts|log.copied.fmcsa_raw = writesFmcsa':
     'copy-log boolean, not a column',

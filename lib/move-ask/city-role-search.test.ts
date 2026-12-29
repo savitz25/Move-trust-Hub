@@ -15,10 +15,11 @@ function row(partial: Record<string, unknown>) {
   };
 }
 
+// 001E: current authority is the matched FMCSA record's active codes, not the stored flag.
 const austinRows = [
-  row({ id: 'austin-carrier', slug: 'austin-carrier', name: 'Austin Carrier Co', fmcsa_legal_name: 'Austin Carrier Co', headquarters: 'AUSTIN, TX', entity_type: 'CARRIER', usdot_number: '3858001', mc_number: '1408001', authority_active: true }),
-  row({ id: 'austin-broker', slug: 'austin-broker', name: 'Austin Broker Co', fmcsa_legal_name: 'Austin Broker Co', headquarters: 'AUSTIN, TX', entity_type: 'BROKER', usdot_number: '3858002', mc_number: '1408002', authority_active: true }),
-  row({ id: 'austin-dual', slug: 'austin-dual', name: 'Austin Dual Co', fmcsa_legal_name: 'Austin Dual Co', headquarters: 'AUSTIN, TX', entity_type: 'CARRIER/BROKER', usdot_number: '3858003', mc_number: '1408003', authority_active: true }),
+  row({ id: 'austin-carrier', slug: 'austin-carrier', name: 'Austin Carrier Co', fmcsa_legal_name: 'Austin Carrier Co', headquarters: 'AUSTIN, TX', entity_type: 'CARRIER', usdot_number: '3858001', mc_number: '1408001', authority_active: true, fmcsa_raw: { dotNumber: 3858001, statusCode: 'A', allowedToOperate: 'Y', commonAuthorityStatus: 'A' } }),
+  row({ id: 'austin-broker', slug: 'austin-broker', name: 'Austin Broker Co', fmcsa_legal_name: 'Austin Broker Co', headquarters: 'AUSTIN, TX', entity_type: 'BROKER', usdot_number: '3858002', mc_number: '1408002', authority_active: true, fmcsa_raw: { dotNumber: 3858002, statusCode: 'A', allowedToOperate: 'Y', brokerAuthorityStatus: 'A' } }),
+  row({ id: 'austin-dual', slug: 'austin-dual', name: 'Austin Dual Co', fmcsa_legal_name: 'Austin Dual Co', headquarters: 'AUSTIN, TX', entity_type: 'CARRIER/BROKER', usdot_number: '3858003', mc_number: '1408003', authority_active: true, fmcsa_raw: { dotNumber: 3858003, statusCode: 'A', allowedToOperate: 'Y', commonAuthorityStatus: 'A', brokerAuthorityStatus: 'A' } }),
   row({ id: 'austin-unknown', slug: 'austin-unknown', name: 'Austin Unknown Co', fmcsa_legal_name: 'Austin Unknown Co', headquarters: 'AUSTIN, TX', entity_type: 'CARRIER', usdot_number: '3858004', mc_number: '1408004', authority_active: null }),
   row({
     id: 'austin-stale-current',
@@ -32,7 +33,7 @@ const austinRows = [
     authority_active: true,
     fmcsa_raw: { dotNumber: 3858041, statusCode: 'I', allowedToOperate: 'N', legalName: 'Austin Stale Current Co' },
   }),
-  row({ id: 'dallas-carrier', slug: 'dallas-carrier', name: 'Dallas Carrier Co', fmcsa_legal_name: 'Dallas Carrier Co', headquarters: 'DALLAS, TX', entity_type: 'CARRIER', usdot_number: '3858005', mc_number: '1408005', authority_active: true }),
+  row({ id: 'dallas-carrier', slug: 'dallas-carrier', name: 'Dallas Carrier Co', fmcsa_legal_name: 'Dallas Carrier Co', headquarters: 'DALLAS, TX', entity_type: 'CARRIER', usdot_number: '3858005', mc_number: '1408005', authority_active: true, fmcsa_raw: { dotNumber: 3858005, statusCode: 'A', allowedToOperate: 'Y', commonAuthorityStatus: 'A' } }),
 ];
 
 async function withRecords<T>(run: () => Promise<T>, rows = austinRows) {

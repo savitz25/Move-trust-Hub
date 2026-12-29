@@ -65,7 +65,7 @@ export function omitUnsourcedSeedFields<T extends Company>(company: T): T {
     next.fmcsaComplaints = 0;
   }
   if (next.fmcsaShipments && next.fmcsaShipments === seed.fmcsaShipments) {
-    next.fmcsaShipments = 0;
+    next.fmcsaShipments = null;
   }
   const sourced = Boolean(
     next.ratingProvenance?.sourceLabel && next.ratingProvenance?.observedAt

@@ -1,3 +1,4 @@
+import { storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import type { Company } from '@/types';
 import { fmcsaRawBelongsToCanonicalUsdot } from '@/lib/companies/public-display-name';
 import {
@@ -234,7 +235,8 @@ export function profilePeerFromSelectRow(row: Record<string, unknown>): ProfileP
     headquarters: typeof row.headquarters === 'string' ? row.headquarters : '',
     entityType: typeof row.entity_type === 'string' ? row.entity_type : '',
     services: Array.isArray(row.services) ? (row.services as string[]) : [],
-    authorityActive: typeof row.authority_active === 'boolean' ? row.authority_active : null,
+    // The stored flag counts only through the matched FMCSA record (interstate-authority.ts).
+    authorityActive: storedAuthorityActive(row),
     outOfService: Boolean(row.out_of_service),
     fmcsaLastChecked: typeof row.fmcsa_last_checked === 'string' ? row.fmcsa_last_checked : null,
     publicationState:

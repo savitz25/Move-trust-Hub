@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import {
   Shield,
-  Award,
   Users,
   BarChart3,
   Clock,
@@ -9,7 +8,6 @@ import {
   ArrowRight,
   Target,
   Zap,
-  TrendingUp,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -35,8 +33,6 @@ const FACTOR_ICONS: Record<(typeof REPUTATION_SCORE_FACTORS)[number]['id'], Luci
   reviews: BarChart3,
   fmcsa: Shield,
   longevity: Clock,
-  bbb: Award,
-  trend: TrendingUp,
 };
 
 export default function AboutPage() {
@@ -115,7 +111,7 @@ export default function AboutPage() {
                   <div className="mt-1 text-primary"><Shield className="h-6 w-6" /></div>
                   <div>
                     <div className="font-semibold mb-1">Real, aggregated data</div>
-                    <p className="text-sm text-muted-foreground">FMCSA safety ratings, complaint ratios, BBB, and attributable reviews only.</p>
+                    <p className="text-sm text-muted-foreground">FMCSA safety ratings, FMCSA complaint counts where recorded, and attributable reviews only.</p>
                   </div>
                 </div>
                 <div className="flex gap-4">

@@ -74,7 +74,7 @@ export const VERIFICATION_BADGE_LEGEND = [
     id: 'fmcsa',
     label: 'FMCSA record checked',
     description:
-      'Licensed by the U.S. Department of Transportation for interstate (state-to-state) moves. We confirmed active operating authority and a satisfactory FMCSA safety rating on our most recent public SAFER check.',
+      'Active operating authority was on file at our most recent FMCSA check. A USDOT or MC number alone does not earn this badge. The FMCSA safety rating is shown separately.',
   },
   {
     id: 'fmcsa-warning',
@@ -87,16 +87,5 @@ export const VERIFICATION_BADGE_LEGEND = [
     label: 'Authority Alert',
     description:
       'Out-of-service or inactive authority flagged on the latest FMCSA check. Do not treat this carrier as fully cleared for interstate moves until you re-verify on SAFER.',
-  },
-  {
-    id: 'bbb-verified',
-    label: 'BBB listing checked',
-    description:
-      'Confirmed BBB business listing from our most recent public scrape or BBB API check — includes rating when available. When no BBB listing is confirmed, no BBB badge is shown.',
-  },
-  {
-    id: 'google',
-    label: 'Google Rating',
-    description: 'Public Google Business rating snapshot — confirm independently on Google Maps.',
   },
 ] as const;

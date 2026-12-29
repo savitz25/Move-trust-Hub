@@ -581,7 +581,7 @@ export const autoTransportLocalMovers: Record<string, LocalMover> = Object.fromE
       name: c.name,
       profileSlug: c.slug,
       rating: c.overallRating,
-      reviewCount: c.reviewCount,
+      reviewCount: c.reviewCount ?? undefined,
       shortDescription: c.shortDescription,
       services: c.services.map(String),
       specialties: c.specialties,

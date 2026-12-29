@@ -93,16 +93,15 @@ export function toMoveTrustProfile(company: Company): TrustProfileShell {
   const address =
     company.physicalAddress?.trim() || company.headquarters?.trim() || undefined;
 
-  const fmcsaOk = fmcsaStatus === 'verified' || fmcsaStatus === 'warning';
+  // A safety-rating warning alone does not show that authority was checked.
+  const fmcsaOk = verification.directoryVerified;
   const primaryLabel = waveChrome
     ? FL_FDACS_VERIFICATION_WORDING
     : fmcsaStatus === 'critical'
       ? 'FMCSA record reviewed — check authority carefully'
       : fmcsaOk
         ? 'FMCSA authority checked'
-        : verification.directoryVerified
-          ? 'Directory listing verified'
-          : 'Verify USDOT on FMCSA SAFER';
+        : 'Verify USDOT on FMCSA SAFER';
 
   return {
     hub: 'move',
@@ -116,7 +115,7 @@ export function toMoveTrustProfile(company: Company): TrustProfileShell {
       // Wave chrome: styles the FDACS registration-evidence chip (same visual
       // language as "FMCSA authority checked"). Visible/SR text is
       // FL_FDACS_VERIFICATION_WORDING — not "TrustHub Verified" / "Approved".
-      isVerified: waveChrome ? true : Boolean(verification.directoryVerified || fmcsaOk),
+      isVerified: waveChrome ? true : fmcsaOk,
       sources,
     },
     // No proprietary 0–100 score. Authority evidence stays on the sources above.
@@ -134,14 +133,15 @@ export function toMoveTrustProfile(company: Company): TrustProfileShell {
         usdot: company.usdotNumber || undefined,
         mcNumber: company.mcNumber || undefined,
         authorityStatus:
-          company.usdotStatus ||
-          (company.authorityActive === true
-            ? 'ACTIVE'
-            : company.authorityActive === false
-              ? 'INACTIVE'
-              : undefined),
+          company.usdotStatus === 'OUT OF SERVICE' || company.usdotStatus === 'INACTIVE'
+            ? company.usdotStatus
+            : company.authorityActive === true
+              ? 'ACTIVE'
+              : company.authorityActive === false
+                ? 'INACTIVE'
+                : undefined,
         fmcsaSafetyRating: company.fmcsaSafetyRating,
-        outOfService: company.outOfService,
+        outOfService: company.outOfService ?? undefined,
       },
     },
   };
