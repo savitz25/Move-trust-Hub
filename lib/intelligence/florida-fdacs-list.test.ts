@@ -29,8 +29,18 @@ test('a verified link points at a public company profile only', () => {
   assert.equal(fdacsProfileHref({ slug: 'kept-internal', publicationState: 'INGESTED' }), null);
   assert.equal(fdacsProfileHref({ slug: '../admin', publicationState: 'PUBLISHABLE' }), null);
   assert.equal(fdacsProfileHref(null), null);
-  assert.equal(fdacsStatusLabel('active'), 'Active');
-  assert.equal(fdacsStatusLabel(' '), 'Not recorded');
+});
+
+test('a stored active FDACS status is never shown as current past its expiration date', () => {
+  const now = new Date('2026-12-29T17:00:00Z');
+  const label = (status: string | null, expirationDate: string | null) =>
+    fdacsStatusLabel({ status, expirationDate, retrievedAt: '2026-08-21T17:11:52Z' }, now);
+  assert.equal(label('active', '2027-02-26'), 'Current as of last source check');
+  assert.equal(label('active', '2026-10-01'), 'Term ended, renewal needs verification');
+  assert.equal(label('active', '2026-01-01'), 'Expired');
+  assert.equal(label('active', null), 'Not confirmed');
+  assert.equal(label(' ', '2027-02-26'), 'Not confirmed');
+  assert.equal(label('revoked', '2027-02-26'), 'Revoked');
 });
 
 test('FDACS list pages state the registration grain and do not sell quotes', () => {

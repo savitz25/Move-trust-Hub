@@ -29,9 +29,9 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
   const status = first(params.status);
   const active = status === searchValue(ACTIVE_STATUS_SEARCH);
   return buildMovePageMetadata({
-    title: active ? 'Active Florida FDACS mover registrations' : 'Florida FDACS mover registrations',
+    title: active ? 'Florida FDACS mover registrations recorded as active' : 'Florida FDACS mover registrations',
     description: active
-      ? `Active stored FDACS intrastate mover registrations. ${FDACS_LIST_GRAIN}`
+      ? `FDACS intrastate mover registrations recorded as active when last checked. ${FDACS_LIST_GRAIN}`
       : `Stored FDACS intrastate mover registrations. ${FDACS_LIST_GRAIN}`,
     path: '/florida/registrations',
     noIndex: hasAnySearchParam(params),

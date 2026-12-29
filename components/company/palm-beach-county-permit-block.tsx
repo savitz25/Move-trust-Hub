@@ -5,6 +5,7 @@ import {
   palmBeachPermitBlockHeading,
   type PalmBeachPublishedPermit,
 } from '@/lib/county-regulatory/pbc/public-read';
+import { credentialDateLabel } from '@/lib/credentials/credential-currency';
 import { cn } from '@/lib/utils';
 
 export type PalmBeachCountyPermitBlockProps = {
@@ -71,9 +72,18 @@ export function PalmBeachCountyPermitBlock({
                   {p.statusPublicLabel}
                 </dd>
               </div>
+              <div className="min-w-0">
+                <dt className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+                  Expiration date on record
+                </dt>
+                <dd>{credentialDateLabel(p.expirationDate) ?? 'Not recorded'}</dd>
+              </div>
             </dl>
             <p className="leading-relaxed text-muted-foreground">
-              Permit information verified against Palm Beach County records. Source:{' '}
+              {p.sourceCheckedOn
+                ? `Permit information last checked against Palm Beach County records on ${credentialDateLabel(p.sourceCheckedOn)}.`
+                : 'The date of the last Palm Beach County record check is not recorded.'}{' '}
+              Check the county lookup for the permit status today. Source:{' '}
               <a
                 href={PBC_SOURCE_LOOKUP_URL}
                 target="_blank"
@@ -88,11 +98,6 @@ export function PalmBeachCountyPermitBlock({
               County permit status is separate from Florida FDACS household goods
               authority and federal FMCSA/USDOT authority.
             </p>
-            {p.retrievedAt ? (
-              <p className="text-xs text-muted-foreground">
-                Source retrieval: {new Date(p.retrievedAt).toISOString().slice(0, 10)}
-              </p>
-            ) : null}
             <p className="text-xs text-muted-foreground">
               Regulatory record verification is not a MoveTrustHub endorsement.
             </p>

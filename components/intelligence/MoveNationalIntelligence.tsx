@@ -4,6 +4,8 @@ import {
   MOVE_HOME_ASK_THE_MARKET,
   MOVE_HOME_MARKET_ROLES,
 } from '@/lib/intelligence/home-education';
+import type { FloridaRegistrationCounts } from '@/lib/intelligence/florida-registration-counts';
+import { CredentialCountBreakdown } from './CredentialCountBreakdown';
 import { loadMoveNetworkMetrics } from '@/lib/metrics/load-network-metrics';
 import { metricByKey } from '@/lib/metrics/move-network-metrics-v1';
 import type {
@@ -255,8 +257,10 @@ function FreshnessBars({ payload }: { payload: MoveHomeIntelligencePayload }) {
 
 export function MoveNationalIntelligence({
   payload,
+  floridaCounts,
 }: {
   payload: MoveHomeIntelligencePayload;
+  floridaCounts: FloridaRegistrationCounts | null;
 }) {
   const asOf = formatAsOf(payload.asOf);
   const profiles = metricById(payload, 'dir_publishable_profiles');
@@ -318,18 +322,31 @@ export function MoveNationalIntelligence({
               ) : null}
               {payload.authority ? (
                 <li className="rounded-2xl border border-border bg-card px-4 py-4">
-                  <p className="text-sm font-semibold uppercase tracking-wider text-primary">Current authority</p>
+                  <p className="text-sm font-semibold uppercase tracking-wider text-primary">Stored authority flag</p>
                   <ul className="mt-2 space-y-1 text-sm">
-                    <li className="flex justify-between gap-3"><span>Current / active flag</span><span className="tabular-nums font-medium">{formatIntelNumber(payload.authority.active, payload.timedOut)}</span></li>
+                    <li className="flex justify-between gap-3"><span>Stored as active</span><span className="tabular-nums font-medium">{formatIntelNumber(payload.authority.active, payload.timedOut)}</span></li>
                     <li className="flex justify-between gap-3"><span>Not current</span><span className="tabular-nums font-medium">{formatIntelNumber(payload.authority.notCurrent, payload.timedOut)}</span></li>
                     <li className="flex justify-between gap-3"><span>Unknown</span><span className="tabular-nums font-medium">{formatIntelNumber(payload.authority.unknown, payload.timedOut)}</span></li>
                   </ul>
                   <p className="mt-2 text-xs text-muted-foreground">
-                    Null is unknown, not inactive. Active is not an endorsement.
+                    A stored flag is not a confirmed current authority. Null is unknown, not inactive. Active is not an endorsement.
                   </p>
                 </li>
               ) : null}
-              {flIm.valueState === 'KNOWN' && flIm.value !== null ? (
+              {floridaCounts ? (
+                <li className="rounded-2xl border border-border bg-card px-4 py-4">
+                  <p className="text-3xl font-semibold tabular-nums tracking-tight text-[#0A2540]">
+                    {formatIntelNumber(floridaCounts.movers.current, false)}
+                  </p>
+                  <p className="mt-1 text-sm font-medium">
+                    Florida FDACS mover registrations current as of last source check
+                  </p>
+                  <CredentialCountBreakdown counts={floridaCounts.movers} totalLabel="All stored registrations" />
+                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                    Florida intrastate registrations. Not FMCSA interstate records and not a national mover total.
+                  </p>
+                </li>
+              ) : flIm.valueState === 'KNOWN' && flIm.value !== null ? (
                 <li className="rounded-2xl border border-border bg-card px-4 py-4">
                   <p className="text-3xl font-semibold tabular-nums tracking-tight text-[#0A2540]">
                     {formatIntelNumber(flIm.value, false)}

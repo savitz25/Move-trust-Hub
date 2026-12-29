@@ -313,12 +313,12 @@
     {
       "unit": "count",
       "key": "federal_directory_authority_active",
-      "label": "Directory profiles with current/active authority flag",
+      "label": "Directory profiles with a stored active-authority flag",
       "value": 4715,
       "valueState": "KNOWN",
       "grain": "directory_profile_authority_active",
       "denominator": "PUBLISHABLE companies with authority_active=true",
-      "description": "Subset of the publishable directory whose stored FMCSA-derived authority_active flag is true.",
+      "description": "Subset of the publishable directory whose stored FMCSA-derived authority_active flag is true. A stored flag is not a confirmed current authority.",
       "coverage": "National research directory",
       "contributingSourceSystems": [
         "companies",
@@ -412,12 +412,12 @@
     {
       "unit": "count",
       "key": "florida_fdacs_im_active_registrations",
-      "label": "Active Florida FDACS IM registrations",
+      "label": "Florida FDACS IM registrations recorded as active when last checked",
       "value": 1099,
       "valueState": "KNOWN",
       "grain": "fdacs_intrastate_mover_registration_active",
       "denominator": "FDACS IM rows with status=active",
-      "description": "Active Florida intrastate mover registrations. A federal carrier with Florida HQ is not automatically this population.",
+      "description": "Florida intrastate mover registrations stored as active when the source was read. Some terms have ended since, so this is not a count of current registrations. A federal carrier with Florida HQ is not automatically this population.",
       "coverage": "Florida",
       "contributingSourceSystems": [
         "provider_state_authority",
@@ -444,12 +444,12 @@
     {
       "unit": "count",
       "key": "florida_fdacs_mb_active_registrations",
-      "label": "Active Florida moving-broker registrations",
+      "label": "Florida moving-broker registrations recorded as active when last checked",
       "value": 26,
       "valueState": "KNOWN",
       "grain": "fdacs_moving_broker_registration_active",
       "denominator": "provider_state_authority FL authority_type=intrastate_hhg_broker status=active",
-      "description": "FDACS Moving Broker registrations currently stored as active.",
+      "description": "FDACS Moving Broker registrations stored as active when the source was read. Some terms have ended since, so this is not a count of current registrations.",
       "coverage": "Florida",
       "contributingSourceSystems": [
         "provider_state_authority",
@@ -712,12 +712,12 @@
     {
       "unit": "count",
       "key": "wa_utc_active_household_goods_directory_results",
-      "label": "Washington UTC active household-goods directory results",
+      "label": "Washington UTC household-goods directory results listed as active when last checked",
       "value": 276,
       "valueState": "PARTIAL",
       "grain": "utc_active_household_goods_directory_result",
       "denominator": "Official UTC HTML directory filtered to Household Goods Carriers and Active",
-      "description": "The displayed active-result count in the UTC directory. Not a bulk roster, historical universe, or federal mover count.",
+      "description": "The active-result count displayed when the directory was read in the UTC directory. Not a bulk roster, historical universe, or federal mover count.",
       "coverage": "Washington",
       "contributingSourceSystems": [
         "washington_utc_directory"
@@ -772,12 +772,12 @@
     {
       "unit": "count",
       "key": "co_puc_active_household_goods_permit_listings",
-      "label": "Active Colorado PUC household-goods permit listings",
+      "label": "Colorado PUC household-goods permits listed as active in the June 27, 2025 list",
       "value": 203,
       "valueState": "KNOWN",
       "grain": "co_puc_hhg_active_permit_listing",
       "denominator": "Official OPR Total Permits on the ACTIVE household-goods listing",
-      "description": "Active Colorado PUC household-goods permit listings. Not all moving companies in Colorado and not federal directory profiles.",
+      "description": "Permits the Colorado PUC printed as active in its June 27, 2025 list, not rechecked since. Not all moving companies in Colorado and not federal directory profiles.",
       "coverage": "Colorado",
       "contributingSourceSystems": [
         "co_puc_opr"
@@ -947,12 +947,12 @@
     {
       "unit": "count",
       "key": "pa_puc_hhg_operator_list_rows",
-      "label": "Pennsylvania PUC active Household Goods operator list rows",
+      "label": "Pennsylvania PUC Household Goods operator list rows, as listed when last checked",
       "value": 269,
       "valueState": "KNOWN",
       "grain": "pa_puc_hhg_operator_list_row",
       "denominator": "Official PA PUC Household Goods Operators List rows",
-      "description": "Active Pennsylvania Household Goods Carrier list rows. Not unique companies, not brokers, and not FMCSA interstate movers.",
+      "description": "Pennsylvania Household Goods Carrier rows on the PUC list when it was read. Not unique companies, not brokers, and not FMCSA interstate movers.",
       "coverage": "Pennsylvania",
       "contributingSourceSystems": [
         "pa_puc_hhg_operators_list"
