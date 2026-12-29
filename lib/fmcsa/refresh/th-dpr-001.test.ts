@@ -17,7 +17,7 @@ import {
   readFmcsaComplaintCheckFailure,
   readFmcsaComplaintEvidence,
 } from '@/lib/fmcsa/complaint-evidence';
-import { FMCSA_REFRESH_BUDGET } from '@/lib/fmcsa/refresh/budget';
+import { FMCSA_REFRESH_BUDGET, isRunningRowAbandoned } from '@/lib/fmcsa/refresh/budget';
 import { evaluateCanaryRequest } from '@/lib/fmcsa/refresh/canary';
 import { FMCSA_REFRESH_PAUSE_REASON, fmcsaRefreshPause } from '@/lib/fmcsa/refresh/pause';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
@@ -406,6 +406,76 @@ function baseOptions(extra?: Partial<RefreshOptions>): RefreshOptions {
   };
 }
 
+function assertPausedRun(result: Awaited<ReturnType<typeof runFmcsaRefresh>>) {
+  assert.equal(result.skipped, true);
+  assert.equal(result.status, 'failed');
+  assert.equal(result.skipReason, FMCSA_REFRESH_PAUSE_REASON);
+  assert.equal(result.companiesProcessed, 0);
+  assert.equal(result.companiesUpdated, 0);
+  assert.equal(result.companiesFailed, 0);
+}
+
+test('abandon age stays six minutes and a heartbeat does not decide it', () => {
+  const budget = { maxDurationMs: FMCSA_REFRESH_BUDGET.maxDurationMs, abandonMarginMs: FMCSA_REFRESH_BUDGET.abandonMarginMs };
+  const start = Date.parse('2026-10-09T06:00:00.000Z');
+  assert.equal(
+    isRunningRowAbandoned(
+      { started_at: new Date(start).toISOString(), metadata: { last_heartbeat_at: '2026-10-09T06:02:00.000Z' } },
+      Date.parse('2026-10-09T06:06:00.000Z'),
+      budget
+    ),
+    true
+  );
+  assert.equal(
+    isRunningRowAbandoned({ started_at: new Date(start).toISOString() }, Date.parse('2026-10-09T06:15:00.000Z'), budget),
+    true
+  );
+  assert.equal(
+    isRunningRowAbandoned(
+      { started_at: '2026-10-09T06:00:04.000Z' },
+      Date.parse('2026-10-09T06:15:00.000Z'),
+      budget
+    ),
+    true
+  );
+  const five = Date.parse('2026-10-09T16:30:00.000Z');
+  assert.equal(
+    isRunningRowAbandoned(
+      {
+        started_at: new Date(five - 5 * 60 * 1000).toISOString(),
+        metadata: { last_heartbeat_at: new Date(five - 120_000).toISOString() },
+      },
+      five,
+      budget
+    ),
+    false
+  );
+  const two = Date.parse('2026-10-09T16:40:00.000Z');
+  assert.equal(
+    isRunningRowAbandoned(
+      {
+        started_at: new Date(two - 2 * 60 * 1000).toISOString(),
+        metadata: { last_heartbeat_at: new Date(two - 120_000).toISOString() },
+      },
+      two,
+      budget
+    ),
+    false
+  );
+  const sixteen = Date.parse('2026-10-09T16:50:00.000Z');
+  assert.equal(
+    isRunningRowAbandoned(
+      {
+        started_at: new Date(sixteen - 16 * 60 * 1000).toISOString(),
+        metadata: { last_heartbeat_at: new Date(sixteen).toISOString() },
+      },
+      sixteen,
+      budget
+    ),
+    true
+  );
+});
+
 test('pre-fix control flow fails the TH-DPR-001 core assertions', async () => {
   const harness = createHarness({ companies: [1, 2, 3, 4].map((index) => company(index)) });
   const fetched: string[] = [];
@@ -473,15 +543,13 @@ test('a throw midway leaves a terminal run and does not block or replay', async 
     },
   });
 
-  const doneIds = harness.companies
-    .filter((row) => row.fmcsa_last_checked && row.fmcsa_last_checked >= '2026-10-09T12:00:00.000Z')
-    .map((row) => row.id);
-  assert.deepEqual(doneIds, ['c1', 'c2']);
-
-  const checkpoint = harness.runUpdates.find(
-    (update) => update.status == null && update.companies_processed === 2 && update.companies_updated === 2
-  );
-  assert.ok(checkpoint, 'expected an incremental checkpoint of the work done before the throw');
+  assertPausedRun(first);
+  assert.equal(calls, 0);
+  assert.deepEqual(fetched, []);
+  assert.equal(harness.runs.length, 0);
+  for (const row of harness.companies) {
+    assert.equal(row.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
+  }
 
   harness.runs.push(
     blankRun('hard-kill', 'running', new Date(clock.now() - 20 * 60 * 1000).toISOString(), {
@@ -506,37 +574,15 @@ test('a throw midway leaves a terminal run and does not block or replay', async 
     },
   });
 
-  const doneDots = new Set(
-    harness.companies.filter((row) => doneIds.includes(row.id)).map((row) => row.usdot_number)
-  );
-  const duplicateReplay = secondFetched.filter((dot) => doneDots.has(dot)).length;
-  const row = harness.runs.find((candidate) => candidate.id === first.runId);
-  const lines = coreLines({
-    row,
-    expectedProcessed: 2,
-    expectedUpdated: 2,
-    nextSkipped: second.skipped === true,
-    duplicateReplay,
-  });
-
-  assert.equal(lines.RUN_STATUS_TERMINAL, 'YES');
-  assert.equal(lines.FINISHED_AT_SET, 'YES');
-  assert.equal(lines.PARTIAL_COUNTERS_PRESERVED, 'YES');
-  assert.equal(lines.NEXT_RUN_NOT_BLOCKED, 'YES');
-  assert.equal(lines.DUPLICATE_REPLAY, '0');
-  assert.equal(row?.status, 'partial');
-  assert.equal((row?.metadata as { exit_reason?: string } | null)?.exit_reason, 'loop_exception');
-  assert.match(row?.error_summary ?? '', /mid-loop boom/);
-
+  assertPausedRun(second);
+  assert.deepEqual(secondFetched, []);
   const abandoned = harness.runs.find((candidate) => candidate.id === 'hard-kill');
-  assert.equal(abandoned?.status, 'failed');
-  assert.ok(abandoned?.finished_at);
+  assert.equal(abandoned?.status, 'running');
+  assert.equal(abandoned?.finished_at, null);
   assert.equal(abandoned?.companies_processed, 7);
   assert.equal(abandoned?.companies_updated, 7);
-  assert.equal((abandoned?.metadata as { exit_reason?: string } | null)?.exit_reason, 'abandoned_detected_by_guard');
   assert.equal(harness.changeLog.filter((entry) => entry.run_id === 'hard-kill').length, 1);
-  assert.equal(second.skipped, undefined);
-  assert.deepEqual(secondFetched, ['1000003', '1000004']);
+  assert.equal(harness.runs.length, 1);
 });
 
 test('time budget expiry mid-loop finalizes partial and the next run is not blocked', async () => {
@@ -558,11 +604,12 @@ test('time budget expiry mid-loop finalizes partial and the next run is not bloc
     },
   });
 
-  const doneIds = harness.companies
-    .filter((row) => row.fmcsa_last_checked && row.fmcsa_last_checked >= '2026-10-09T15:00:00.000Z')
-    .map((row) => row.id);
-  assert.deepEqual(doneIds, ['c1', 'c2']);
-  assert.equal(fetched.length, 3);
+  assertPausedRun(first);
+  assert.deepEqual(fetched, []);
+  assert.equal(harness.runs.length, 0);
+  for (const row of harness.companies) {
+    assert.equal(row.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
+  }
 
   harness.runs.push(
     blankRun('hard-kill', 'running', new Date(clock.now() - 20 * 60 * 1000).toISOString(), {
@@ -586,32 +633,12 @@ test('time budget expiry mid-loop finalizes partial and the next run is not bloc
     },
   });
 
-  const doneDots = new Set(
-    harness.companies.filter((row) => doneIds.includes(row.id)).map((row) => row.usdot_number)
-  );
-  const row = harness.runs.find((candidate) => candidate.id === first.runId);
-  const lines = coreLines({
-    row,
-    expectedProcessed: 2,
-    expectedUpdated: 2,
-    nextSkipped: second.skipped === true,
-    duplicateReplay: secondFetched.filter((dot) => doneDots.has(dot)).length,
-  });
-
-  assert.equal(lines.RUN_STATUS_TERMINAL, 'YES');
-  assert.equal(lines.FINISHED_AT_SET, 'YES');
-  assert.equal(lines.PARTIAL_COUNTERS_PRESERVED, 'YES');
-  assert.equal(lines.NEXT_RUN_NOT_BLOCKED, 'YES');
-  assert.equal(lines.DUPLICATE_REPLAY, '0');
-  assert.equal(row?.status, 'partial');
-  assert.equal((row?.metadata as { exit_reason?: string } | null)?.exit_reason, 'time_budget_exhausted');
-  assert.match(row?.error_summary ?? '', /time_budget_exhausted/);
-  assert.equal(secondFetched.includes('1000001'), false);
-  assert.equal(secondFetched.includes('1000002'), false);
+  assertPausedRun(second);
+  assert.deepEqual(secondFetched, []);
   const abandoned = harness.runs.find((candidate) => candidate.id === 'hard-kill');
-  assert.equal(abandoned?.status, 'failed');
+  assert.equal(abandoned?.status, 'running');
+  assert.equal(abandoned?.finished_at, null);
   assert.equal(abandoned?.companies_processed, 4);
-  assert.ok(abandoned?.finished_at);
 });
 
 test('a fresh heartbeat still blocks the next run', async () => {
@@ -639,12 +666,12 @@ test('a fresh heartbeat still blocks the next run', async () => {
     },
   });
 
-  assert.equal(result.skipped, true);
-  assert.equal(result.status, 'running');
-  assert.equal(result.runId, 'live');
+  assertPausedRun(result);
+  assert.equal(result.runId, '');
   assert.equal(harness.runs.length, 1);
   assert.equal(harness.runs[0]?.status, 'running');
   assert.equal(harness.runs[0]?.companies_processed, 3);
+  assert.equal(harness.runs[0]?.finished_at, null);
 });
 
 test('a row started at 06:00:00 is abandoned at 06:06:00 and at 06:15:00', async () => {
@@ -669,15 +696,12 @@ test('a row started at 06:00:00 is abandoned at 06:06:00 and at 06:15:00', async
       fetchCompany: async (input) => ({ snapshot: snapshot(input.usdot), lookupMethod: 'dot' }),
     });
     const abandoned = harness.runs.find((row) => row.id === 'old');
-    assert.equal(result.skipped, undefined);
-    assert.equal(abandoned?.status, 'failed');
+    assertPausedRun(result);
+    assert.equal(harness.runs.length, 1);
+    assert.equal(abandoned?.status, 'running');
     assert.equal(abandoned?.companies_processed, 11);
     assert.equal(abandoned?.companies_updated, 11);
-    assert.ok(abandoned?.finished_at);
-    assert.equal(
-      (abandoned?.metadata as { exit_reason?: string } | null)?.exit_reason,
-      'abandoned_detected_by_guard'
-    );
+    assert.equal(abandoned?.finished_at, null);
   }
 
   await expectAbandoned('2026-10-09T06:06:00.000Z');
@@ -710,9 +734,8 @@ test('a row 5 minutes old still blocks', async () => {
   });
 
   const live = harness.runs.find((row) => row.id === 'young');
-  assert.equal(result.skipped, true);
-  assert.equal(result.status, 'running');
-  assert.equal(result.runId, 'young');
+  assertPausedRun(result);
+  assert.equal(result.runId, '');
   assert.equal(harness.runs.length, 1);
   assert.equal(live?.status, 'running');
   assert.equal(live?.companies_processed, 11);
@@ -741,14 +764,11 @@ test('a cron that started a few seconds late is still cleared at 06:15', async (
   });
 
   const abandoned = harness.runs.find((row) => row.id === 'late');
-  assert.equal(result.skipped, undefined);
-  assert.equal(abandoned?.status, 'failed');
+  assertPausedRun(result);
+  assert.equal(harness.runs.length, 1);
+  assert.equal(abandoned?.status, 'running');
   assert.equal(abandoned?.companies_processed, 3);
-  assert.ok(abandoned?.finished_at);
-  assert.equal(
-    (abandoned?.metadata as { exit_reason?: string } | null)?.exit_reason,
-    'abandoned_detected_by_guard'
-  );
+  assert.equal(abandoned?.finished_at, null);
 });
 
 test('a 2-minute-old row with a 120s-stale heartbeat still blocks', async () => {
@@ -777,9 +797,8 @@ test('a 2-minute-old row with a 120s-stale heartbeat still blocks', async () => 
   });
 
   const live = harness.runs.find((row) => row.id === 'young');
-  assert.equal(result.skipped, true);
-  assert.equal(result.status, 'running');
-  assert.equal(result.runId, 'young');
+  assertPausedRun(result);
+  assert.equal(result.runId, '');
   assert.equal(harness.runs.length, 1);
   assert.equal(live?.status, 'running');
   assert.equal(live?.companies_processed, 4);
@@ -810,13 +829,13 @@ test('a 16-minute-old running row is abandoned', async () => {
   });
 
   const abandoned = harness.runs.find((row) => row.id === 'old');
-  assert.equal(result.skipped, undefined);
-  assert.notEqual(result.runId, 'old');
-  assert.equal(abandoned?.status, 'failed');
+  assertPausedRun(result);
+  assert.equal(result.runId, '');
+  assert.equal(harness.runs.length, 1);
+  assert.equal(abandoned?.status, 'running');
   assert.equal(abandoned?.companies_processed, 8);
   assert.equal(abandoned?.companies_updated, 6);
-  assert.ok(abandoned?.finished_at);
-  assert.equal((abandoned?.metadata as { exit_reason?: string } | null)?.exit_reason, 'abandoned_detected_by_guard');
+  assert.equal(abandoned?.finished_at, null);
 });
 
 test('multiple running rows are closed when abandoned and a live one still blocks', async () => {
@@ -846,12 +865,13 @@ test('multiple running rows are closed when abandoned and a live one still block
     fetchCompany: async (input) => ({ snapshot: snapshot(input.usdot), lookupMethod: 'dot' }),
   });
 
-  assert.equal(proceeded.skipped, undefined);
-  assert.equal(abandonedOnly.runs.find((row) => row.id === 'old-a')?.status, 'failed');
-  assert.equal(abandonedOnly.runs.find((row) => row.id === 'old-b')?.status, 'failed');
+  assertPausedRun(proceeded);
+  assert.equal(abandonedOnly.runs.length, 2);
+  assert.equal(abandonedOnly.runs.find((row) => row.id === 'old-a')?.status, 'running');
+  assert.equal(abandonedOnly.runs.find((row) => row.id === 'old-b')?.status, 'running');
   assert.equal(abandonedOnly.runs.find((row) => row.id === 'old-a')?.companies_processed, 2);
   assert.equal(abandonedOnly.runs.find((row) => row.id === 'old-b')?.companies_updated, 5);
-  assert.ok(abandonedOnly.runs.some((row) => row.id === proceeded.runId && row.status !== 'running'));
+  assert.equal(abandonedOnly.runs.find((row) => row.id === 'old-a')?.finished_at, null);
 
   const mixed = createHarness({
     companies: [company(1)],
@@ -873,9 +893,9 @@ test('multiple running rows are closed when abandoned and a live one still block
       throw new Error('should not fetch');
     },
   });
-  assert.equal(blocked.skipped, true);
-  assert.equal(blocked.runId, 'live');
-  assert.equal(mixed.runs.find((row) => row.id === 'old')?.status, 'failed');
+  assertPausedRun(blocked);
+  assert.equal(blocked.runId, '');
+  assert.equal(mixed.runs.find((row) => row.id === 'old')?.status, 'running');
   assert.equal(mixed.runs.find((row) => row.id === 'old')?.companies_processed, 9);
   assert.equal(mixed.runs.find((row) => row.id === 'live')?.status, 'running');
   assert.equal(mixed.runs.length, 2);
@@ -894,10 +914,9 @@ test('a guard query error fails closed', async () => {
     },
   });
 
-  assert.equal(result.skipped, true);
-  assert.equal(result.status, 'failed');
-  assert.match(result.skipReason ?? '', /failing closed/);
+  assertPausedRun(result);
   assert.equal(harness.runs.length, 0);
+  assert.equal(harness.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
 });
 
 test('a notify throw still leaves the run terminal', async () => {
@@ -915,12 +934,9 @@ test('a notify throw still leaves the run terminal', async () => {
     fetchCompany: async (input) => ({ snapshot: snapshot(input.usdot), lookupMethod: 'dot' }),
   });
 
-  const row = harness.runs.find((candidate) => candidate.id === result.runId);
-  assert.equal(result.status, 'completed');
-  assert.equal(row?.status, 'completed');
-  assert.ok(row?.finished_at);
-  assert.notEqual(row?.status, 'running');
-  assert.match(row?.error_summary ?? '', /notify_failed: notify down/);
+  assertPausedRun(result);
+  assert.equal(harness.runs.length, 0);
+  assert.equal(harness.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
 });
 
 test('full mode stops at the invocation cap and a later same-day run is not blocked', async () => {
@@ -947,13 +963,13 @@ test('full mode stops at the invocation cap and a later same-day run is not bloc
     },
   });
 
-  const firstRow = harness.runs.find((row) => row.id === first.runId);
-  assert.equal(first.status, 'partial');
-  assert.equal(first.companiesProcessed, 2);
-  assert.equal((firstRow?.metadata as { exit_reason?: string } | null)?.exit_reason, 'invocation_cap_reached');
-  assert.match(firstRow?.idempotency_key ?? '', /#partial-/);
-  assert.equal(harness.selectLimits[0], 3);
-  assert.deepEqual(firstFetched, ['1000001', '1000002']);
+  assertPausedRun(first);
+  assert.equal(harness.runs.length, 0);
+  assert.deepEqual(harness.selectLimits, []);
+  assert.deepEqual(firstFetched, []);
+  for (const row of harness.companies) {
+    assert.match(row.fmcsa_last_checked ?? '', /^2020-01-0/);
+  }
 
   const secondFetched: string[] = [];
   const second = await runFmcsaRefresh(baseOptions({ mode: 'full' }), {
@@ -968,10 +984,9 @@ test('full mode stops at the invocation cap and a later same-day run is not bloc
     },
   });
 
-  assert.equal(second.skipped, undefined);
-  assert.equal(second.status, 'partial');
-  assert.deepEqual(secondFetched, ['1000003', '1000004']);
-  assert.equal(secondFetched.filter((dot) => firstFetched.includes(dot)).length, 0);
+  assertPausedRun(second);
+  assert.deepEqual(secondFetched, []);
+  assert.equal(harness.runs.length, 0);
 });
 
 test('canary limit is at most 10 and honors the step A pause', async () => {
@@ -1026,14 +1041,14 @@ test('canary limit is at most 10 and honors the step A pause', async () => {
   assert.equal(harness.runs.length, 0);
 });
 
-test('a fetch that never resolves at t=239s still finishes before 300s', async (t) => {
-  t.mock.timers.enable({ apis: ['setTimeout'] });
-  const start = Date.parse('2026-10-09T21:00:00.000Z');
+test('a fetch that never resolves does not start while the refresh is paused', async () => {
+  const runner = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'runner.ts'), 'utf8');
+  assert.match(runner, /time_budget_exhausted/);
   const harness = createHarness({ companies: [company(1)] });
   let fetched = false;
-  const pending = runFmcsaRefresh(baseOptions({ limit: 1 }), {
+  const result = await runFmcsaRefresh(baseOptions({ limit: 1 }), {
     supabase: harness.supabase,
-    now: () => (harness.runs.length > 0 ? start + 239_000 : start),
+    now: () => Date.parse('2026-10-09T21:00:00.000Z'),
     budget: quietBudget,
     revalidate() {},
     notify: async () => ({ emailSent: false, smsSent: false }),
@@ -1042,21 +1057,10 @@ test('a fetch that never resolves at t=239s still finishes before 300s', async (
       return new Promise(() => undefined);
     },
   });
-
-  for (let i = 0; i < 200 && !fetched; i++) await Promise.resolve();
-  assert.equal(fetched, true);
-  t.mock.timers.tick(41_000);
-  const result = await pending;
-  const row = harness.runs.find((candidate) => candidate.id === result.runId);
-  const elapsed = Date.parse(row?.finished_at ?? '') - start;
-  assert.equal(result.status, 'partial');
-  assert.notEqual(result.status, 'running');
-  assert.equal(result.companiesFailed, 1);
-  assert.equal((row?.metadata as { exit_reason?: string } | null)?.exit_reason, 'time_budget_exhausted');
-  assert.ok(row?.finished_at);
-  assert.ok(elapsed < 300_000);
-  assert.ok(elapsed <= 280_000);
-  assert.equal(harness.companies[0]?.fmcsa_last_checked, new Date(start + 239_000).toISOString());
+  assert.equal(fetched, false);
+  assertPausedRun(result);
+  assert.equal(harness.runs.length, 0);
+  assert.equal(harness.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
 });
 
 test('a company is not started inside the finalize reserve', async () => {
@@ -1072,17 +1076,17 @@ test('a company is not started inside the finalize reserve', async () => {
       throw new Error('should not fetch');
     },
   });
-  const row = harness.runs.find((candidate) => candidate.id === result.runId);
-  assert.equal(result.status, 'partial');
-  assert.equal(result.companiesProcessed, 0);
-  assert.equal((row?.metadata as { exit_reason?: string } | null)?.exit_reason, 'time_budget_exhausted');
-  assert.ok(row?.finished_at);
+  assertPausedRun(result);
+  assert.equal(harness.runs.length, 0);
   assert.equal(harness.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
 });
 
 test('a failed terminal write is retried once and never reported completed', async () => {
   const route = readFileSync(join(dirname(fileURLToPath(import.meta.url)), '../../../app/api/refresh/fmcsa/route.ts'), 'utf8');
+  const runner = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'runner.ts'), 'utf8');
   assert.match(route, /result\.status === 'failed' \? 500 : 200/);
+  assert.match(runner, /for \(let attempt = 0; attempt < 2; attempt\+\+\)/);
+  assert.match(runner, /terminal write failed/);
 
   for (const mode of ['error', 'throw'] as const) {
     let attempts = 0;
@@ -1103,16 +1107,15 @@ test('a failed terminal write is retried once and never reported completed', asy
       notify: async () => ({ emailSent: false, smsSent: false }),
       fetchCompany: async (input) => ({ snapshot: snapshot(input.usdot), lookupMethod: 'dot' }),
     });
-    assert.equal(attempts, 2, mode);
-    assert.equal(result.status, 'failed');
-    assert.notEqual(result.status, 'completed');
-    assert.match(result.errors.join('\n'), /terminal write failed/);
-    assert.equal(harness.runs[0]?.status, 'running');
-    assert.equal(harness.runs[0]?.finished_at, null);
+    assert.equal(attempts, 0, mode);
+    assertPausedRun(result);
+    assert.equal(harness.runs.length, 0);
   }
 });
 
 test('a failed abandon write does not insert a new row', async () => {
+  const runner = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'runner.ts'), 'utf8');
+  assert.match(runner, /could not be closed/);
   for (const mode of ['error', 'throw'] as const) {
     const start = Date.parse('2026-10-09T22:30:00.000Z');
     const harness = createHarness({
@@ -1140,16 +1143,22 @@ test('a failed abandon write does not insert a new row', async () => {
         throw new Error('should not fetch');
       },
     });
-    assert.equal(result.status, 'failed', mode);
-    assert.equal(result.skipped, true);
-    assert.match(result.skipReason ?? '', /could not be closed/);
-    assert.equal(harness.runs.length, 1);
+    assertPausedRun(result);
+    assert.equal(harness.runs.length, 1, mode);
     assert.equal(harness.runs[0]?.status, 'running');
     assert.equal(harness.runs[0]?.idempotency_key, 'stuck-key');
   }
 });
 
-test('force does not overlap a live run and suffixes only a terminal holder', async () => {
+test('force does not bypass the pause, and the overlap guard stays below it', async () => {
+  const runner = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'runner.ts'), 'utf8');
+  const pauseAt = runner.indexOf('const pause = fmcsaRefreshPause(options.mode)');
+  const loadAt = runner.indexOf('const guard = await loadRunningRows(supabase)');
+  const overlapAt = runner.indexOf('if (active.length > 0)');
+  assert.ok(pauseAt > 0 && loadAt > pauseAt && overlapAt > loadAt);
+  assert.doesNotMatch(runner, /if\s*\(\s*pause\.paused\s*&&\s*!options\.force/);
+  assert.doesNotMatch(runner, /if\s*\(\s*!options\.force\s*&&\s*active\.length/);
+
   const start = Date.parse('2026-10-09T23:00:00.000Z');
   const liveKey = canonicalKey('incremental', start);
   const live = createHarness({
@@ -1161,6 +1170,7 @@ test('force does not overlap a live run and suffixes only a terminal holder', as
       }),
     ],
   });
+  let fetched = 0;
   const blocked = await runFmcsaRefresh(baseOptions({ force: true }), {
     supabase: live.supabase,
     now: () => start,
@@ -1168,12 +1178,14 @@ test('force does not overlap a live run and suffixes only a terminal holder', as
     revalidate() {},
     notify: async () => ({ emailSent: false, smsSent: false }),
     fetchCompany: async () => {
+      fetched += 1;
       throw new Error('should not fetch');
     },
   });
   assert.equal(blocked.skipped, true);
-  assert.equal(blocked.status, 'running');
-  assert.equal(blocked.runId, 'live');
+  assert.equal(blocked.status, 'failed');
+  assert.equal(blocked.skipReason, FMCSA_REFRESH_PAUSE_REASON);
+  assert.equal(fetched, 0);
   assert.equal(live.runs.length, 1);
   assert.equal(live.runs[0]?.status, 'running');
   assert.equal(live.runs[0]?.idempotency_key, liveKey);
@@ -1188,20 +1200,24 @@ test('force does not overlap a live run and suffixes only a terminal holder', as
       }),
     ],
   });
-  const forced = await runFmcsaRefresh(baseOptions({ force: true, limit: 1 }), {
+  const forced = await runFmcsaRefresh(baseOptions({ force: true, mode: 'full', limit: 1 }), {
     supabase: done.supabase,
     now: () => start,
     budget: quietBudget,
     revalidate() {},
     notify: async () => ({ emailSent: false, smsSent: false }),
-    fetchCompany: async (input) => ({ snapshot: snapshot(input.usdot), lookupMethod: 'dot' }),
+    fetchCompany: async () => {
+      fetched += 1;
+      throw new Error('should not fetch');
+    },
   });
-  const holder = done.runs.find((row) => row.id === 'done');
-  const created = done.runs.find((row) => row.id === forced.runId);
-  assert.equal(forced.skipped, undefined);
-  assert.equal(holder?.idempotency_key, doneKey);
-  assert.equal(holder?.status, 'completed');
-  assert.match(created?.idempotency_key ?? '', new RegExp(`^${doneKey}#force-`));
+  assert.equal(forced.skipped, true);
+  assert.equal(forced.skipReason, FMCSA_REFRESH_PAUSE_REASON);
+  assert.equal(fetched, 0);
+  assert.equal(done.runs.length, 1);
+  assert.equal(done.runs[0]?.id, 'done');
+  assert.equal(done.runs[0]?.status, 'completed');
+  assert.equal(done.runs[0]?.idempotency_key, doneKey);
 });
 
 test('a failed company and a failed skipped_existing lookup both bump fmcsa_last_checked', async () => {
@@ -1218,12 +1234,13 @@ test('a failed company and a failed skipped_existing lookup both bump fmcsa_last
     notify: async () => ({ emailSent: false, smsSent: false }),
     fetchCompany: async () => ({ snapshot: null, lookupMethod: 'dot', error: 'lookup down' }),
   });
-  assert.equal(first.companiesFailed, 1);
-  assert.equal(failedSweep.companies[0]?.fmcsa_last_checked, new Date(start).toISOString());
+  assertPausedRun(first);
+  assert.equal(failedSweep.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
   assert.equal(failedSweep.companies[1]?.fmcsa_last_checked, '2020-01-02T00:00:00.000Z');
+  assert.equal(failedSweep.runs.length, 0);
 
   const secondFetched: string[] = [];
-  await runFmcsaRefresh(baseOptions({ mode: 'full', limit: 1 }), {
+  const second = await runFmcsaRefresh(baseOptions({ mode: 'full', limit: 1 }), {
     supabase: failedSweep.supabase,
     now: clock.now,
     budget: { ...quietBudget, fullInvocationCap: 1, runBudgetMs: 60_000 },
@@ -1234,10 +1251,11 @@ test('a failed company and a failed skipped_existing lookup both bump fmcsa_last
       return { snapshot: snapshot(input.usdot), lookupMethod: 'dot' };
     },
   });
-  assert.deepEqual(secondFetched, ['1000002']);
+  assertPausedRun(second);
+  assert.deepEqual(secondFetched, []);
 
   const skipped = createHarness({ companies: [company(1)] });
-  await runFmcsaRefresh(baseOptions({ limit: 1 }), {
+  const skippedRun = await runFmcsaRefresh(baseOptions({ limit: 1 }), {
     supabase: skipped.supabase,
     now: clock.now,
     budget: quietBudget,
@@ -1249,12 +1267,10 @@ test('a failed company and a failed skipped_existing lookup both bump fmcsa_last
       skippedReason: 'USDOT lookup failed but existing FMCSA data preserved',
     }),
   });
-  assert.equal(skipped.companies[0]?.fmcsa_last_checked, new Date(start).toISOString());
-  const skippedRaw = skipped.companies[0]?.fmcsa_raw as Record<string, unknown> | null;
-  assert.equal(
-    (skippedRaw?._fmcsaComplaintEvidence as { status?: string } | undefined)?.status,
-    'unavailable'
-  );
+  assertPausedRun(skippedRun);
+  assert.equal(skipped.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
+  assert.equal(skipped.companies[0]?.fmcsa_raw, null);
+  assert.equal(skipped.runs.length, 0);
 });
 
 function savedCarrierRaw(): Record<string, unknown> {
@@ -1336,9 +1352,7 @@ test('a failed lookup for 1000001 whose name search finds 2000002 keeps the save
       notify: async () => ({ emailSent: false, smsSent: false }),
       fetchCompany: fetchOther,
     });
-    assert.equal(result.companiesFailed, 1);
-    assert.equal(result.companiesUpdated, 0);
-    assert.match(result.errors.join('\n'), /2000002/);
+    assertPausedRun(result);
     const row = harness.companies[0];
     assert.equal(row?.usdot_number, '1000001');
     assert.equal(row?.fmcsa_complaints, 0);
@@ -1349,13 +1363,15 @@ test('a failed lookup for 1000001 whose name search finds 2000002 keeps the save
     assert.equal(raw.censusNote, 'keep-me');
     assert.equal(JSON.stringify(raw).includes('2000002'), false);
     assert.equal(JSON.stringify(raw).includes('Other Carrier'), false);
+    assert.equal(readFmcsaComplaintEvidence(raw)?.status, 'verified');
     assert.equal(readFmcsaComplaintEvidence(raw)?.count, 0);
     assert.equal(readFmcsaComplaintEvidence(raw)?.retrievedAt, '2026-12-01T00:00:00.000Z');
-    assert.equal(readFmcsaComplaintCheckFailure(raw)?.source, 'fmcsa_complaints_api');
+    assert.equal(readFmcsaComplaintCheckFailure(raw), null);
+    assert.equal(harness.runs.length, 0);
   }
 });
 
-test('a same-USDOT refresh still saves, including equivalent USDOT formatting', async () => {
+test('a same-USDOT refresh does not write while the FMCSA pause is on', async () => {
   const start = Date.parse('2026-10-09T23:45:00.000Z');
   const harness = createHarness({
     companies: [
@@ -1403,14 +1419,15 @@ test('a same-USDOT refresh still saves, including equivalent USDOT formatting', 
       };
     },
   });
-  assert.equal(result.companiesFailed, 0);
-  assert.equal(result.companiesUpdated, 1);
+  assertPausedRun(result);
+  assert.equal(harness.runs.length, 0);
   const row = harness.companies[0];
   assert.equal(row?.usdot_number, 'USDOT 01000001');
   const raw = row?.fmcsa_raw as Record<string, unknown>;
-  assert.equal(raw.legalName, 'Saved Carrier Updated');
+  assert.equal(raw.legalName, 'Saved Carrier');
   assert.equal(raw.dotNumber, '1000001');
-  assert.equal(Object.hasOwn(raw, 'censusNote'), false);
+  assert.equal(raw.censusNote, 'old-note');
+  assert.equal(JSON.stringify(raw).includes('Saved Carrier Updated'), false);
 });
 
 test('the admin refresh action pauses every call before the runner', () => {

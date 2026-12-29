@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import type { Company, Region, ServiceType } from '@/types';
+import { isIdentityHeldCompany, isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 
 export const MAX_COMPARE = 4;
 export const COMPARE_STORAGE_KEY = 'im-compare-storage';
@@ -272,22 +273,38 @@ function richnessScore(c: Partial<Company> | null | undefined): number {
   return s;
 }
 
+export type CompareResolveOptions = {
+  /**
+   * Slugs present in a successful live /api/compare/companies response.
+   * A requested slug that is absent was omitted and must not be restored.
+   */
+  successfulLiveSlugs?: readonly string[];
+};
+
 /**
  * Resolve slugs to companies. Never returns null entries and never throws.
  * The first live row for a slug wins, so the caller can put the API payload
  * ahead of the opening list. A saved snapshot is used only when that slug
  * is absent from the live rows.
+ * A successful live response that omitted the slug is not filled from a snapshot.
+ * An identity-held record is not restored.
  */
 export function resolveCompareCompanies(
   slugs: string[],
   allCompanies: Company[],
-  snapshots: Record<string, CompareSnapshot | undefined>
+  snapshots: Record<string, CompareSnapshot | undefined>,
+  options?: CompareResolveOptions
 ): Company[] {
   const list = Array.isArray(allCompanies) ? allCompanies : [];
+  const liveSlugs = options?.successfulLiveSlugs
+    ? new Set(options.successfulLiveSlugs.map((slug) => slug.trim().toLowerCase()).filter(Boolean))
+    : null;
   const bySlug = new Map<string, Company>();
   for (const c of list) {
     const slug = c?.slug?.trim().toLowerCase();
     if (!slug || bySlug.has(slug)) continue;
+    if (isIdentityHeldCompany(c)) continue;
+    if (liveSlugs && !liveSlugs.has(slug)) continue;
     bySlug.set(slug, ensureCompany({ ...c, slug }));
   }
 
@@ -295,6 +312,7 @@ export function resolveCompareCompanies(
   for (const rawSlug of slugs.slice(0, MAX_COMPARE)) {
     const slug = rawSlug?.trim().toLowerCase();
     if (!slug) continue;
+    if (liveSlugs && !liveSlugs.has(slug)) continue;
     try {
       const fromList = bySlug.get(slug);
       if (fromList) {
@@ -303,11 +321,12 @@ export function resolveCompareCompanies(
       }
 
       const snap = snapshots?.[slug] ?? snapshots?.[rawSlug];
-      if (snap && typeof snap === 'object') {
+      if (snap && typeof snap === 'object' && !isIdentityHeldUsdot(snap.usdotNumber)) {
         out.push(ensureCompany({ ...snap, slug: snap.slug || slug }));
         continue;
       }
 
+      if (snap && isIdentityHeldUsdot(snap.usdotNumber)) continue;
       out.push(placeholderCompanyFromSlug(slug));
     } catch (e) {
       console.warn('[resolveCompareCompanies] slug failed, using placeholder', slug, e);
@@ -326,6 +345,8 @@ interface CompareState {
   addSlugWithOptionalCompany: (slug: string, company?: Company | null) => void;
   /** Merge live/profile companies into snapshots (upgrade thin placeholders). */
   hydrateCompanies: (companies: Company[]) => void;
+  /** Forget snapshots a successful live response did not return, and held snapshots. */
+  dropOmittedSnapshots: (slugs: string[]) => void;
   removeCompany: (slug: string) => void;
   clearAll: () => void;
   isSelected: (slug: string) => boolean;
@@ -392,7 +413,7 @@ export const useCompareStore = create<CompareState>()(
         const next = { ...snapshots };
         let changed = false;
         for (const raw of companies) {
-          if (!raw?.slug) continue;
+          if (!raw?.slug || isIdentityHeldCompany(raw)) continue;
           const slug = raw.slug.toLowerCase();
           const rich = ensureCompany({ ...raw, slug });
           if (isThinCompanyMetrics(rich)) continue;
@@ -407,6 +428,20 @@ export const useCompareStore = create<CompareState>()(
           }
         }
         if (changed) set({ snapshots: next });
+      },
+
+      dropOmittedSnapshots: (slugs) => {
+        set((state) => {
+          const next = { ...state.snapshots };
+          for (const raw of slugs) {
+            const slug = raw?.trim().toLowerCase();
+            if (slug) delete next[slug];
+          }
+          for (const [slug, snap] of Object.entries(next)) {
+            if (isIdentityHeldUsdot(snap?.usdotNumber)) delete next[slug];
+          }
+          return { snapshots: next };
+        });
       },
 
       removeCompany: (slug) => {

@@ -257,3 +257,54 @@ test('leading zeros, and a company with no USDOT on file, are not a mismatch', a
     assert.equal(admin.updates.length, 1, String(usdot));
   }
 });
+
+test('published enrichment does not copy third-party content or derive ratings from it', async () => {
+  const storedGoogle = { source: 'google_places_api', place_id: 'stored-place', rating: 4.1, review_count: 12 };
+  const storedScrape = { confidence: 'public', bbb_rating: 'A', trustpilot_rating: 4.4, yelp_rating: 3.2 };
+  const admin = fakeAdmin({
+    data: {
+      id: 'harbor-movers',
+      slug: 'harbor-movers',
+      usdot_number: '9001001',
+      fmcsa_raw: { dotNumber: '9001001', legalName: 'Harbor', allowedToOperate: 'Y' },
+      verification_sources: { google: storedGoogle, public_scrape: storedScrape },
+      overall_rating: 4.1,
+      review_count: 12,
+      bbb_rating: 'A',
+    },
+    error: null,
+  });
+  const log = await applyPublishedEnrichment(admin.client, 'harbor-movers', {
+    ...enrichment({ dotNumber: '9001001', legalName: 'Harbor Movers', allowedToOperate: 'Y' }),
+    overallRating: 4.9,
+    reviewCount: 80,
+    bbbRating: 'A+',
+    bbbAccredited: true,
+    googleData: { source: 'google_places_api', place_id: 'incoming-place', rating: 4.9, review_count: 80 } as never,
+    publicScrape: { confidence: 'public', bbb_rating: 'A+', trustpilot_rating: 1, yelp_rating: 1 } as never,
+    verificationSources: {
+      google: { place_id: 'incoming-place', rating: 4.9 },
+      public_scrape: { bbb_rating: 'A+', yelp_rating: 1 },
+      fmcsa: { source: 'fmcsa_api', dot_number: '9001001' },
+    } as never,
+  });
+  assert.equal(log.copied.google_data, false);
+  assert.equal(log.copied.public_scrape_data, false);
+  assert.equal(log.copied.overall_rating, false);
+  assert.equal(log.copied.review_count, false);
+  assert.equal(log.copied.bbb_rating, false);
+  assert.equal(admin.updates.length, 1);
+  const patch = admin.updates[0] as Record<string, unknown>;
+  for (const column of ['overall_rating', 'review_count', 'bbb_rating', 'bbb_accredited', 'google_data', 'public_scrape_data']) {
+    assert.equal(column in patch, false, column);
+  }
+  const sources = patch.verification_sources as {
+    google?: { place_id?: string };
+    public_scrape?: { bbb_rating?: string; trustpilot_rating?: number };
+  };
+  assert.equal(sources.google?.place_id, 'stored-place');
+  assert.equal(sources.public_scrape?.bbb_rating, 'A');
+  assert.equal(sources.public_scrape?.trustpilot_rating, 4.4);
+  assert.equal(JSON.stringify(sources).includes('incoming-place'), false);
+  assert.equal(JSON.stringify(patch).includes('4.9'), false);
+});

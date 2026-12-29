@@ -3,6 +3,7 @@ import { hasExplicitCountyAssignment } from '@/lib/local-movers/index';
 import { mergeApprovedMovers } from '@/lib/local-movers/merge-approved-movers';
 import { segmentCountyMovers } from '@/lib/local-movers/segment-county-movers';
 import type { LocalCounty, LocalMover } from '@/lib/local-movers/types';
+import { isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 
 const MAX_MOVERS_PER_COUNTY = 10;
 const LARGE_MARKET_MAX_MOVERS = 40;
@@ -17,7 +18,10 @@ export function assembleShownCountyMovers(
   approved: LocalMover[],
   canary: LocalMover[]
 ): { movers: LocalMover[]; directoryCount: number } {
-  const directoryLocals = mergeApprovedMovers(approved, canary, 80);
+  const visible = (movers: LocalMover[]) =>
+    movers.filter((mover) => !isIdentityHeldUsdot(mover.usdotNumber));
+  const directoryLocals = mergeApprovedMovers(visible(approved), visible(canary), 80);
+  seed = visible(seed);
   if (!directoryLocals.length) {
     return { movers: seed, directoryCount: 0 };
   }

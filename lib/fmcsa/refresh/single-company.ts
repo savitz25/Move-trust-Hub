@@ -16,6 +16,7 @@ import {
 import { fetchFmcsaCarrierForCompany } from '@/lib/fmcsa/refresh/fetch-company';
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import { INACTIVE_DOT_NO_MATCH_REASON } from '@/lib/fmcsa/refresh/inactive-dot';
+import { fmcsaRefreshPause } from '@/lib/fmcsa/refresh/pause';
 import type { CompanyRefreshRow } from '@/lib/fmcsa/refresh/types';
 import { supportsEntityTypeColumn } from '@/lib/fmcsa/refresh/entity-type-column';
 import { resolvePublicCompanyNameFromSources } from '@/lib/companies/public-display-name';
@@ -171,6 +172,11 @@ export async function refreshSingleCompanyFmcsa(
   options?: { force?: boolean },
   deps?: SingleFmcsaRefreshDeps
 ): Promise<SingleFmcsaRefreshResult> {
+  const pause = fmcsaRefreshPause('incremental');
+  if (pause.paused) {
+    return { success: false, error: pause.reason };
+  }
+
   if (!deps?.supabase && !isSupabaseAdminConfigured()) {
     return { success: false, error: 'Database not configured' };
   }

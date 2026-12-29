@@ -27,6 +27,7 @@ import {
   type RankedCompany,
 } from '@/lib/home/rank-movers-for-route';
 import type { Company } from '@/types';
+import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
 import type { RatingProvenance } from '@/lib/verification/rating-provenance';
 
 export type { CountyMatchMethod };
@@ -162,7 +163,9 @@ export async function buildStateRouteResult(
   from: UsZipPlace,
   to: UsZipPlace | null
 ): Promise<HomeRouteResult> {
-  const all = prepareCompaniesForDirectoryClient(await getUnifiedDirectoryCompanies());
+  const all = prepareCompaniesForDirectoryClient(await getUnifiedDirectoryCompanies()).filter(
+    isContainedPublicCompany
+  );
   const { collectShortlist } = await import('@/lib/home/rank-movers-for-route');
   const interstate = Boolean(to && to.stateCode !== from.stateCode);
   const pools = collectShortlist(all, from, null, {
@@ -210,7 +213,7 @@ export async function buildHomeRouteResult(
 
   const all = prepareCompaniesForDirectoryClient(
     await getUnifiedDirectoryCompanies()
-  );
+  ).filter(isContainedPublicCompany);
 
   // Prefer companies assigned to this county when available (true "local" set).
   let localSlugs: Set<string> | undefined;

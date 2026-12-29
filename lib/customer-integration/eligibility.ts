@@ -1,5 +1,5 @@
 import type { Company } from "@/types";
-import { isAnonymousPublicProfileAllowed } from "@/lib/provider/publication";
+import { isContainedPublicCompany } from "@/lib/verification/identity-hold";
 
 const UUID =
   /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
@@ -16,7 +16,7 @@ export function moveClaimProfile(company: Company): MoveClaimProfile | null {
     (!UUID.test(company.id) && LEGACY_USDOT_ID.exec(company.id)?.[1] !== usdot) ||
     !company.slug.trim() ||
     !/^\d{5,8}$/.test(usdot) ||
-    !isAnonymousPublicProfileAllowed(company)
+    !isContainedPublicCompany(company)
   )
     return null;
   return {

@@ -218,10 +218,13 @@ describe('listing reputation rank', () => {
       row('null-state', 9, { publicationState: null }),
       row('local', 100, { serviceScope: 'intrastate' }),
       row('other-scope', 8, { serviceScope: 'regional' }),
+      row('held', 100, { usdotNumber: 'USDOT 72029' }),
     ];
     const page = pageReputationListing(rows, 0, 10);
     assert.deepEqual(page.ids, ['null-state', 'other-scope', 'visible']);
     assert.equal(page.total, 3);
+    assert.match(PLAIN_REPUTATION_LISTING_SQL, /72029/);
+    assert.match(PLAIN_REPUTATION_LISTING_SQL, /publication_state IS NULL/);
   });
 
   it('orders by name and ignores reputation score', () => {

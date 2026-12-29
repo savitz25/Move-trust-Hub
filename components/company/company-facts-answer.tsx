@@ -47,12 +47,14 @@ export function CompanyFactsAnswer({ facts }: { facts: ProfileFactsModel }) {
                 : 'Not on record'}
           </dd>
         </div>
-        {facts.complaintCount != null ? (
-          <div>
-            <dt className="inline font-medium text-[#0A2540]">FMCSA complaints: </dt>
-            <dd className="inline">{facts.complaintCount.toLocaleString('en-US')}</dd>
-          </div>
-        ) : null}
+        <div>
+          <dt className="inline font-medium text-[#0A2540]">FMCSA complaints: </dt>
+          <dd className="inline">
+            {facts.complaintCount != null
+              ? facts.complaintCount.toLocaleString('en-US')
+              : 'Not available'}
+          </dd>
+        </div>
         {facts.recordChecked ? (
           <div>
             <dt className="inline font-medium text-[#0A2540]">Record checked: </dt>

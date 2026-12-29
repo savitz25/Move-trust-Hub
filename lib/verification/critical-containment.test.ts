@@ -6,16 +6,26 @@ import { omitUnrecordedPublicComplaints } from '@/lib/provider/public-complaints
 import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
 import {
   IDENTITY_HOLD_USDOTS,
+  isContainedPublicCompany,
+  isDirectoryListedCompany,
   isIdentityHeldCompany,
   isIdentityHeldUsdot,
 } from '@/lib/verification/identity-hold';
+import { PLAIN_REPUTATION_LISTING_SQL } from '@/lib/directory/listing-rank';
+import { parseEstimatePasteText } from '@/lib/move-quote-check/paste-parse';
 import { parseCarrierNumber } from '@/lib/verify-dot/schema';
 import { enrichmentSnapshotSchema } from '@/lib/suggestions/enrichment-snapshot-schema';
 
-test('identity hold matches the five named USDOTs and ignores other numbers', () => {
-  assert.deepEqual([...IDENTITY_HOLD_USDOTS], ['72029', '173472', '4431487', '2972001', '2861433']);
+test('identity hold matches the seven named USDOTs and ignores other numbers', () => {
+  assert.deepEqual(
+    [...IDENTITY_HOLD_USDOTS].sort(),
+    ['173472', '2861433', '2972001', '4099070', '4431487', '716970', '72029']
+  );
+  assert.equal(IDENTITY_HOLD_USDOTS.length, 7);
   assert.equal(isIdentityHeldUsdot('USDOT 72029'), true);
   assert.equal(isIdentityHeldUsdot('0173472'), true);
+  assert.equal(isIdentityHeldUsdot('USDOT 4099070'), true);
+  assert.equal(isIdentityHeldUsdot('716970'), true);
   assert.equal(isIdentityHeldCompany({ usdotNumber: '4431487' }), true);
   assert.equal(isIdentityHeldUsdot('76235'), false);
   assert.equal(isIdentityHeldUsdot(''), false);
@@ -145,4 +155,80 @@ test('portal sync, admin refresh, and contact scripts cannot copy third-party co
   assert.equal(journey.includes('complaint ratios'), false);
   const carrier = readFileSync('lib/supabase/queries/companies.ts', 'utf8');
   assert.equal(carrier.includes("ilike('name'"), false);
+});
+
+test('directory, home, county, verify, share, and claims keep holds off the public page', () => {
+  assert.equal(isContainedPublicCompany({ publicationState: null, usdotNumber: '111' }), false);
+  assert.equal(isContainedPublicCompany({ publicationState: 'PUBLISHABLE', usdotNumber: '72029' }), false);
+  assert.equal(isContainedPublicCompany({ publicationState: 'PUBLISHABLE', usdotNumber: '111' }), true);
+  assert.equal(isDirectoryListedCompany({ publicationState: null, usdotNumber: '111' }), true);
+  assert.equal(isDirectoryListedCompany({ publicationState: 'REVIEW_REQUIRED', usdotNumber: '111' }), false);
+  assert.equal(isDirectoryListedCompany({ publicationState: null, usdotNumber: '0173472' }), false);
+
+  for (const dot of ['72029', '2861433', '4099070', '2972001', '716970', '4431487', '173472']) {
+    assert.match(PLAIN_REPUTATION_LISTING_SQL, new RegExp(dot));
+  }
+  assert.match(PLAIN_REPUTATION_LISTING_SQL, /publication_state IS NULL/);
+
+  const directory = readFileSync('lib/directory/query-db-directory-page.ts', 'utf8');
+  assert.equal(directory.includes(".rpc('directory_query_page')"), false);
+  assert.ok(directory.indexOf('HELD_USDOT_OR') < directory.indexOf('.range('));
+  const home = readFileSync('lib/home/resolve-route-from-zip.ts', 'utf8');
+  assert.match(home, /isContainedPublicCompany/);
+  const county = readFileSync('lib/local-movers/approved-county-movers.ts', 'utf8');
+  assert.match(county, /isIdentityHeldUsdot\(mover\.usdotNumber\)/);
+  assert.equal(county.includes("listingSource === 'directory'") , false);
+  const lookup = readFileSync('lib/verify-dot/directory-lookup.ts', 'utf8');
+  assert.match(lookup, /isContainedPublicCompany/);
+  const share = readFileSync('app/(move)/companies/[slug]/share-og/route.tsx', 'utf8');
+  assert.match(share, /isContainedPublicCompany/);
+  const claim = readFileSync('lib/customer-integration/eligibility.ts', 'utf8');
+  assert.match(claim, /isContainedPublicCompany/);
+  const hub = readFileSync('lib/destinations/get-movers-for-market-async.ts', 'utf8');
+  assert.match(hub, /isContainedPublicCompany/);
+});
+
+test('search responses are stripped, quote links keep MC, and missing complaints say Not available', () => {
+  const search = readFileSync('actions/search-movers-directory.ts', 'utf8');
+  const stripAt = search.indexOf('stripPublicReputationScore(');
+  const omitAt = search.indexOf('omitUnrecordedPublicComplaints(');
+  assert.ok(omitAt >= 0 && stripAt > omitAt);
+  const quote = readFileSync('actions/move-quote-check-match.ts', 'utf8');
+  assert.match(quote, /encodeURIComponent\(parsed\.display\)/);
+  const pasted = parseEstimatePasteText('Household goods estimate for a local move. MC: 123456.');
+  assert.ok(pasted.notices.includes('MC-123456'));
+  const stats = readFileSync('components/company/company-profile-stats.tsx', 'utf8');
+  assert.match(stats, /Not available/);
+  const facts = readFileSync('components/company/company-facts-answer.tsx', 'utf8');
+  assert.match(facts, /FMCSA complaints:/);
+  assert.match(facts, /Not available/);
+  const compare = readFileSync('components/compare/compare-client.tsx', 'utf8');
+  assert.match(compare, /setSuccessfulLiveSlugs\(null\)/);
+  assert.ok(compare.indexOf('dropOmittedSnapshots') < compare.indexOf('hydrateCompanies('));
+});
+
+test('both FMCSA writers pause before fetch, delete, or a run insert, and force does not bypass', () => {
+  const single = readFileSync('lib/fmcsa/refresh/single-company.ts', 'utf8');
+  const pauseAt = single.indexOf('fmcsaRefreshPause(');
+  const deleteAt = single.indexOf(".from('companies').delete()");
+  assert.ok(pauseAt > 0 && pauseAt < deleteAt);
+  assert.equal(single.includes('pause.paused &&'), false);
+  const runner = readFileSync('lib/fmcsa/refresh/runner.ts', 'utf8');
+  const runnerPause = runner.indexOf('const pause = fmcsaRefreshPause(options.mode)');
+  const loadAt = runner.indexOf('const guard = await loadRunningRows(supabase)');
+  const overlapAt = runner.indexOf('if (active.length > 0)');
+  assert.ok(runnerPause > 0 && loadAt > runnerPause && overlapAt > loadAt);
+  assert.doesNotMatch(runner, /if\s*\(\s*pause\.paused\s*&&\s*!options\.force/);
+  assert.doesNotMatch(runner, /if\s*\(\s*!options\.force\s*&&\s*active\.length/);
+  assert.match(runner, /guardedCompanyFmcsaUpdate/);
+  assert.match(runner, /abandoned_detected_by_guard/);
+  assert.match(runner, /Refresh guard query failed; failing closed/);
+  assert.match(runner, /time_budget_exhausted/);
+  assert.match(runner, /invocation_cap_reached/);
+  assert.match(runner, /notify_failed/);
+  assert.match(runner, /lookupMethod === 'name_search'/);
+  const pause = readFileSync('lib/fmcsa/refresh/pause.ts', 'utf8');
+  assert.match(pause, /FMCSA_REFRESH_PAUSED = true/);
+  assert.equal(pause.includes('process.env'), false);
+  assert.match(pause, /MOVE-DATA-WRITE-INTEGRITY-002 writer fix pending/);
 });

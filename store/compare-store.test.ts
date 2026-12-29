@@ -103,3 +103,51 @@ test('the first live row wins and a snapshot is only the fallback', () => {
   assert.equal(resolved[1]?.publicTypeBadges?.[0]?.label, 'Broker');
   assert.equal(resolved[2]?.id, 'placeholder:gamma');
 });
+
+test('a successful live response does not restore an omitted or held record', () => {
+  const omitted = toSnapshot(
+    company({ slug: 'omitted', name: 'Omitted Snapshot', usdotNumber: '1111111' })
+  );
+  const held = toSnapshot(
+    company({ slug: 'held', name: 'Held Snapshot', usdotNumber: '72029' })
+  );
+  const kept = company({
+    slug: 'kept',
+    name: 'Kept Live',
+    usdotNumber: '3333333',
+    publicationState: 'PUBLISHABLE',
+  });
+  const resolved = resolveCompareCompanies(
+    ['omitted', 'held', 'kept', 'held-live'],
+    [
+      kept,
+      company({
+        slug: 'held-live',
+        name: 'Held Live',
+        usdotNumber: '173472',
+        publicationState: 'PUBLISHABLE',
+      }),
+    ],
+    { omitted, held },
+    { successfulLiveSlugs: ['kept'] }
+  );
+  assert.deepEqual(
+    resolved.map((row) => row.slug),
+    ['kept']
+  );
+  assert.equal(
+    resolveCompareCompanies(['omitted'], [kept], { omitted }, { successfulLiveSlugs: [] }).length,
+    0
+  );
+});
+
+test('an identity hold is not restored when the live request failed', () => {
+  const held = toSnapshot(
+    company({ slug: 'held', name: 'Held Snapshot', usdotNumber: '2861433' })
+  );
+  const saved = toSnapshot(
+    company({ slug: 'alpha', name: 'Saved Alpha', usdotNumber: '1111111' })
+  );
+  assert.equal(resolveCompareCompanies(['held'], [], { held }).length, 0);
+  assert.equal(resolveCompareCompanies(['alpha'], [], { alpha: saved })[0]?.name, 'Saved Alpha');
+});

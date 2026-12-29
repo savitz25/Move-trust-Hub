@@ -11,6 +11,7 @@ import type { ParsedCarrierNumber } from '@/lib/verify-dot/schema';
 import type { Company } from '@/types';
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 import { quoteCheckRoleFromCompany, type QuoteCheckDirectoryRole } from '@/lib/move-quote-check/directory-role';
+import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
 
 function censusText(raw: Record<string, unknown> | null | undefined, keys: string[]): string | undefined {
   if (!raw) return undefined;
@@ -86,6 +87,7 @@ export async function findCompanyByCarrierNumber(
   authorityStatus?: string;
 }> {
   const fromDb = await getCompanyByCarrierFromDb(parsed, legalNameHint);
+  if (fromDb && !isContainedPublicCompany(fromDb)) return { preview: null };
   if (fromDb) {
     const preview = companyToPreview(fromDb);
     return {
@@ -104,7 +106,7 @@ export async function findCompanyByCarrierNumber(
     !isSupabaseConfigured() && seedDataEnabled()
       ? companyFromListMatch(seedCompanies, parsed)
       : undefined;
-  if (!fromList) return { preview: null };
+  if (!fromList || !isContainedPublicCompany(fromList)) return { preview: null };
 
   const preview = companyToPreview(fromList);
   return {

@@ -269,15 +269,16 @@ export async function runFmcsaRefresh(
         errors: [reason],
       });
     }
-    const pause = fmcsaRefreshPause('incremental');
-    if (pause.paused) {
-      return emptyResult(options, started, now, {
-        status: 'failed',
-        skipped: true,
-        skipReason: pause.reason,
-        errors: [pause.reason],
-      });
-    }
+  }
+
+  const pause = fmcsaRefreshPause(options.mode);
+  if (pause.paused) {
+    return emptyResult(options, started, now, {
+      status: 'failed',
+      skipped: true,
+      skipReason: pause.reason,
+      errors: [pause.reason],
+    });
   }
 
   const supabase = deps?.supabase ?? (createAdminClient() as unknown as FmcsaRefreshDb);

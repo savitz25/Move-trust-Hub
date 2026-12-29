@@ -623,7 +623,7 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
   }
 
   // MC
-  const mcMatch = text.match(/\bMC[-\s#:]?(\d{3,8})\b/i);
+  const mcMatch = text.match(/\bMC(?:[-\s#:]+)?(\d{3,8})\b/i);
   if (mcMatch) {
     suggestions.push({
       field: 'mcNumber',

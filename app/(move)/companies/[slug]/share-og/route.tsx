@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server';
 import { getCompanyBySlugAsync } from '@/lib/data-server';
 import { getCompanyBySlug as getSeedCompanyBySlug } from '@/data/seed-companies';
-import { isAnonymousPublicProfileAllowed } from '@/lib/provider/publication';
 import { isAnonymousCompanyNotFound } from '@/lib/provider/anonymous-company-route';
+import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
 import { renderMoveFallbackImage, renderMoveShareImage } from '@/lib/og/move-share-card';
 import { moveEntityShareModel, moverProfileLabel } from '@/lib/seo/share-card-model';
 import { canShowLicenseNumbers } from '@/lib/trust/company-display-policy';
@@ -35,7 +35,7 @@ export async function GET(
   try {
     const { slug } = await context.params;
     const company = await getCompanyForShareCard(decodeURIComponent(String(slug ?? '').trim()));
-    if (!company?.name?.trim() || isAnonymousCompanyNotFound(company) || !isAnonymousPublicProfileAllowed(company)) {
+    if (!company?.name?.trim() || isAnonymousCompanyNotFound(company) || !isContainedPublicCompany(company)) {
       return renderMoveFallbackImage();
     }
     const showUsdot = canShowLicenseNumbers(company.usdotNumber, company.mcNumber);
