@@ -615,14 +615,6 @@ export function computeAutoTransportReputationScore(
 ): number {
   const ratingWeight = (company.overallRating || 0) * 20;
   const reviewWeight = Math.min((company.reviewCount || 0) / 500, 20);
-  const bbbWeight =
-    company.bbbRating === 'A+'
-      ? 15
-      : company.bbbRating?.startsWith('A')
-        ? 12
-        : company.bbbRating?.startsWith('B')
-          ? 8
-          : 4;
   const complaintRatio = company.fmcsaShipments
     ? (company.fmcsaComplaints || 0) / company.fmcsaShipments
     : 0.01;
@@ -637,7 +629,6 @@ export function computeAutoTransportReputationScore(
         50,
         ratingWeight +
           reviewWeight +
-          bbbWeight +
           complaintWeight +
           yearsWeight +
           verifiedWeight

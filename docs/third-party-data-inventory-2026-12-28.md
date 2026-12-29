@@ -73,21 +73,22 @@ BBB:
 - Official `https://api.bbb.org/api/orgs` ingestion is disabled. `/api/refresh/bbb` returns 410. Vercel crons and `.github/workflows/bbb-refresh.yml` are removed. Stored `companies.bbb_*` columns and `verification_sources.public_scrape` BBB fields stay.
 - `lib/verification/public-scrape.ts` still scrapes Trustpilot/Yelp and preserves stored BBB fields on write.
 - `actions/refresh-company-verification.ts` applies `preserveStoredBbbInScrape` before writing `verification_sources.public_scrape` / `public_scrape_data`, because production BBB scrape lives in `verification_sources.public_scrape` (359 rows) while the legacy column is empty.
+- `computeReputationScore` and `computeAutoTransportReputationScore` ignore stored BBB grades. FMCSA, suggestion, and script writers that recalculate `reputation_score` do not add a BBB bonus. Historical `reputation_score` rows stay until a later authorized rewrite. Public directory payloads already send `reputationScore: 0`.
 
 ## MOVE-REMOVE-BBB-API-001A coordination
 
 - `vercel.json` delta is BBB crons only: remove `/api/refresh/bbb?mode=incremental` (`30 7 * * *`) and `mode=full` (`0 4 * * 0`). FMCSA crons, headers, redirects, and unrelated config stay.
 - Stale draft PR #253 (`c5/move-fl-county-cache-tags-001`) also edits `vercel.json`, adding only `git.deploymentEnabled` for that C5 branch. This candidate does not touch `git.deploymentEnabled`. Overlap is the same file; reconcilers should keep both hunks.
-- Shared with B1 (Google persist / seed-review stay for B1; this candidate must not reactivate Google ingestion and B1 must not reactivate BBB):
-  - `actions/admin-refresh-company.ts` — BBB action is a no-op; Google still calls `persistGoogleSnapshot`.
-  - `actions/refresh-company-verification.ts` — Google persist left for B1; scrape persist preserves stored BBB.
-  - `lib/portal/reputation-sync.ts` — BBB scrape/write skipped; FMCSA + Google remain.
-  - `lib/verification/backfill-helpers.ts` / `run-production-backfill.ts` / `persist-backfill.ts` — scrape merge preserves stored BBB; Google persist gated by B1 flag.
+- Shared with released #311 (Google persist and seed-review stay disabled; this candidate must not reactivate Google ingestion):
+  - `actions/admin-refresh-company.ts` — BBB action is a no-op; Google stays gated by `isGooglePlacesIngestionEnabled()`.
+  - `actions/refresh-company-verification.ts` — Google persist stays gated; scrape persist preserves stored BBB.
+  - `lib/portal/reputation-sync.ts` — BBB and Google writes skipped; FMCSA refresh remains (scheduled modes still paused by #314).
+  - `lib/verification/backfill-helpers.ts` / `run-production-backfill.ts` / `persist-backfill.ts` — scrape merge preserves stored BBB; Google persist stays gated.
   - Suggestion publish (`apply-published-enrichment.ts`) keeps an existing scrape when it has `bbb_rating` and incoming does not.
 - Scheduled BBB jobs and the admin BBB refresh cannot recreate stored BBB observations. Manual “refresh verification” updates Trustpilot/Yelp only and keeps stored BBB blob fields.
 - Historical `companies.bbb_*` columns, `bbb_refresh_runs`, credentials (`BBB_API_KEY` and related keys in `.env.example`), and SQL migrations stay. No production env change, purge SQL, or historical deletion in this candidate.
 - FMCSA/SAFER ingestion and `lib/fmcsa/bbb-entity-match.ts` stay.
-- Final release acceptance still requires reconciliation with accepted #307, #310, and B1 Google-disablement.
+- Reconciled onto production main `3b444137` which already contains #307, #310, #314, #315, and #311.
 
 ## Draft SQL (not applied)
 
