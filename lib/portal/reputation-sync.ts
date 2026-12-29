@@ -9,6 +9,7 @@ import { portalAdmin } from '@/lib/portal/db';
 import type { ReputationSyncSummary } from '@/lib/portal/types';
 import { revalidatePublishedCompany } from '@/lib/directory/revalidate-company';
 import { refreshSingleCompanyFmcsa } from '@/lib/fmcsa/refresh/single-company';
+import { fmcsaRefreshPause } from '@/lib/fmcsa/refresh/pause';
 import { GOOGLE_PLACES_INGESTION_DISABLED_REASON } from '@/lib/verification/third-party-content';
 import { BBB_INGESTION_DISABLED_MESSAGE } from '@/lib/verification/bbb-ingestion';
 
@@ -96,19 +97,25 @@ export async function syncCompanyReputation(params: {
     syncedAt: new Date().toISOString(),
   };
 
-  // FMCSA
-  try {
-    const fmcsa = await refreshSingleCompanyFmcsa(params.companyId, { force: true });
-    summary.fmcsa = {
-      ok: fmcsa.success,
-      message: fmcsa.message ?? fmcsa.error,
-      fieldsUpdated: fmcsa.fieldsUpdated,
-    };
-  } catch (err) {
-    summary.fmcsa = {
-      ok: false,
-      message: err instanceof Error ? err.message : 'FMCSA refresh failed',
-    };
+  // The portal force flag does not bypass the FMCSA pause, and this call
+  // does not pass force into the single-company writer.
+  const pause = fmcsaRefreshPause('incremental');
+  if (pause.paused) {
+    return { success: false, error: pause.reason };
+  } else {
+    try {
+      const fmcsa = await refreshSingleCompanyFmcsa(params.companyId);
+      summary.fmcsa = {
+        ok: fmcsa.success,
+        message: fmcsa.message ?? fmcsa.error,
+        fieldsUpdated: fmcsa.fieldsUpdated,
+      };
+    } catch (err) {
+      summary.fmcsa = {
+        ok: false,
+        message: err instanceof Error ? err.message : 'FMCSA refresh failed',
+      };
+    }
   }
 
   summary.google = {

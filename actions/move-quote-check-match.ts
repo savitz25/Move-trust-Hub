@@ -79,7 +79,7 @@ async function lookupCarrier(
       const complaints =
         typeof hit.complaintsLast12m === 'number'
           ? ` Complaints in the last 12 months: ${hit.complaintsLast12m}.`
-          : '';
+          : ' FMCSA complaints: Not available.';
       return {
         matched: true,
         slug: hit.slug,

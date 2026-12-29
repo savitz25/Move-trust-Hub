@@ -28,6 +28,7 @@ import {
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 import { readProfileSitemapRows, type ProfileSitemapPage } from '@/lib/seo/profile-sitemap-rows';
 import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 
@@ -122,7 +123,9 @@ async function profileSitemap(): Promise<MetadataRoute.Sitemap> {
   // search engines the profile URLs are gone; after a 500 they keep the last good copy.
   const companies = await loadProfileSitemapCompanies();
   return profileSitemapCompanies(
-    companies.filter((company) => !isSitemapExcludedHoldProfile(company.slug)),
+    companies.filter(
+      (company) => !isSitemapExcludedHoldProfile(company.slug) && !isIdentityHeldCompany(company)
+    ),
   ).map((company) => {
     const lastModified = company.lastUpdated ? new Date(company.lastUpdated) : null;
     const page = {

@@ -8,6 +8,8 @@ import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 import { isSupabaseConfigured } from '@/lib/supabase/config';
 import { compareCompanyNames, readFirstCompaniesByName } from '@/lib/supabase/queries/companies';
 import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy';
+import { isApiComparePublishable } from '@/lib/provider/api-publication';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 import type { Company } from '@/types';
 
 export const COMPARE_FIRST_SCREEN_SIZE = 12;
@@ -15,7 +17,11 @@ const RETRY_AFTER_MS = 60_000;
 
 /** Companies the first screen may list. */
 export function isCompareFirstScreenCompany(company: Company): boolean {
-  return isPubliclyDisplayableCompany(company);
+  return (
+    isApiComparePublishable(company) &&
+    !isIdentityHeldCompany(company) &&
+    isPubliclyDisplayableCompany(company)
+  );
 }
 
 /** Only the companies on the screen are stored, so the entry stays far below the 2 MB limit. */
@@ -27,7 +33,7 @@ const readFirstScreenCached = unstable_cache(
     }),
   // google-compliance suffix misses entries stored under v6. The next integer
   // stays free for the database publication-boundary cache change.
-  ['compare-first-screen-v6-authority-contract-google-compliance'],
+  ['compare-first-screen-v7-publishable-identity-hold'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

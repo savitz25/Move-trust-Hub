@@ -33,6 +33,8 @@ import { authorityLabel, researchRole } from '@/lib/company/research-profile';
 import { formatAuthorityStatus } from '@/lib/fmcsa/carrier-fields';
 import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 import { fmcsaRawBelongsToCanonicalUsdot } from '@/lib/companies/public-display-name';
+import { isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
+import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
 
 const INTERNAL_PUBLICATION_STATES = 'REVIEW_REQUIRED,INACTIVE,INGESTED,CLASSIFIED';
 const VISIBLE_OR = `publication_state.is.null,publication_state.not.in.(${INTERNAL_PUBLICATION_STATES})`;
@@ -260,6 +262,16 @@ function cardFromCompany(row: CompanyRow, why: string, extra?: Partial<AskCard>)
   };
 }
 
+/** Missing FMCSA complaint evidence is Not available. A column default of 0 is not a stored count. */
+function complaintsNoteForAsk(row: CompanyRow, evidenceFamily: string | undefined): string | null {
+  if (evidenceFamily !== 'complaint') return null;
+  const count = directoryComplaintEvidence(row.fmcsa_raw)?.count;
+  if (typeof count !== 'number' || !Number.isFinite(count)) {
+    return 'FMCSA complaints: Not available.';
+  }
+  return `FMCSA complaints: ${count}. These are not findings of wrongdoing.`;
+}
+
 export async function executeMoveAsk(raw: string, page = 1): Promise<MoveAskResult> {
   return executeMoveRequest({ q: raw, page });
 }
@@ -408,12 +420,11 @@ async function lookupIdentifier(parsed: ParsedMoveAsk, started: number): Promise
     const labels = fields.map((f) => `${f.field === 'usdot_number' ? 'USDOT' : 'MC'} ${f.returned}`).join(' and ');
     const id = ids[0]!;
     const why = `Exact identifier match: the published directory identity records ${labels}. ${ids.length > 1 ? 'Both identifiers are recorded on this same identity. ' : ''}Identifier equality does not establish service territory, authority eligibility or a recommendation.`;
-    const complaint = row.fmcsa_complaints ?? row.complaints_last_12m;
     return cardFromCompany(row, why, {
       ...(official?.length ? { mc: official.join(', ') } : {}),
       matchEvidence: { method: 'exact_identifier', fields, normalization: ids.flatMap((v) => v.normalization) },
       officialVerificationUrl: buildSaferLookupUrl({ type: id.type === 'usdot' ? 'DOT' : 'MC', value: id.value, display: labels }),
-      complaintsNote: parsed.query.evidenceFamily === 'complaint' ? complaint == null ? 'No stored complaint observation is available. Missing is not no complaints or a clean record.' : `Stored complaint observations: ${complaint}. These are not findings of wrongdoing.` : null,
+      complaintsNote: complaintsNoteForAsk(row, parsed.query.evidenceFamily),
     });
   });
   for (const constraint of parsed.query.constraints ?? []) {
@@ -695,7 +706,12 @@ function finish(
   grain: string,
   counts: AskCountRow[] = [],
 ): MoveAskResult {
+  const visible = results.filter((row) => !isIdentityHeldUsdot(row.usdot));
+  const dropped = results.length - visible.length;
   const page = parsed.query.page;
+  const nextTotal = Math.max(0, total - dropped);
+  results = visible;
+  total = nextTotal;
   return {
     contract: MOVE_ASK_CONTRACT,
     queryText: parsed.raw,

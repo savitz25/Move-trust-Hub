@@ -17,6 +17,8 @@ import {
 } from '@/lib/portal/schema';
 import type { CompanyClaim, SubmitClaimInput, VerificationMethod } from '@/lib/portal/types';
 import { getCompanyBySlugAsync } from '@/lib/data-server';
+import { isApiComparePublishable } from '@/lib/provider/api-publication';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 
 function hashValue(value: string): string {
   return createHash('sha256').update(value.toLowerCase().trim()).digest('hex');
@@ -207,6 +209,14 @@ export async function submitCompanyClaim(
   if (!company) {
     logClaim('company_not_found', { slug: input.companySlug });
     return { success: false, error: 'Company profile not found.' };
+  }
+
+  if (!isApiComparePublishable(company) || isIdentityHeldCompany(company)) {
+    logClaim('profile_not_live', { slug: company.slug });
+    return {
+      success: false,
+      error: 'This public profile is not live, so it cannot be claimed.',
+    };
   }
 
   const companyDot = normalizeDot(company.usdotNumber ?? '');

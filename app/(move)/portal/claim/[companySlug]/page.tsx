@@ -8,6 +8,8 @@ import { ClaimStarted } from '@/components/analytics/posthog-beacons';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { PORTAL_NAME, PORTAL_TAGLINE } from '@/lib/portal/messaging';
+import { isApiComparePublishable } from '@/lib/provider/api-publication';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,8 +20,11 @@ type Props = {
 export async function generateMetadata({ params }: Props) {
   const { companySlug } = await params;
   const company = await getCompanyBySlugAsync(companySlug);
+  const live = Boolean(
+    company && isApiComparePublishable(company) && !isIdentityHeldCompany(company)
+  );
   return {
-    title: company ? `Claim ${company.name}` : 'Claim company',
+    title: live && company ? `Claim ${company.name}` : 'Claim company',
     robots: { index: false, follow: false },
   };
 }
@@ -28,6 +33,16 @@ export default async function ClaimCompanyPage({ params }: Props) {
   const { companySlug } = await params;
   const company = await getCompanyBySlugAsync(companySlug);
   if (!company) notFound();
+  if (!isApiComparePublishable(company) || isIdentityHeldCompany(company)) {
+    return (
+      <div className="container mx-auto px-4 py-10 max-w-2xl">
+        <h1 className="text-3xl font-semibold tracking-tight">This profile cannot be claimed</h1>
+        <p className="mt-4 text-sm text-muted-foreground">
+          This public profile is not live, so it cannot be claimed.
+        </p>
+      </div>
+    );
+  }
 
   const user = await getAuthenticatedUser();
   const claimed = await companyIsClaimed(company.id);

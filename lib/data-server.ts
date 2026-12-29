@@ -25,10 +25,17 @@ import { displayUsdotNumber } from '@/lib/trust/license-verification';
 import { applyShopperBrand } from '@/lib/companies/shopper-brand';
 import { omitUnsourcedSeedFields } from '@/lib/companies/omit-unsourced-seed';
 import { normalizeCompanyUsdot } from '@/lib/utils/company-slug';
+import { isApiComparePublishable } from '@/lib/provider/api-publication';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 import type { Company, Review } from '@/types';
 
 /** Server Component / Route Handler entry point — React cache() dedupes per request. */
-export const getAllCompanies = getCompaniesCached;
+export async function getAllCompanies(): Promise<Company[]> {
+  const companies = await getCompaniesCached();
+  return companies.filter(
+    (company) => isApiComparePublishable(company) && !isIdentityHeldCompany(company)
+  );
+}
 export { getIndexableCompanySitemapEntries };
 
 /**

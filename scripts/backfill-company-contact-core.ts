@@ -2,7 +2,7 @@
  * Backfill core contact fields on active companies:
  * public name (DBA prefer), physical_address, phone, email, website.
  *
- * Cascade uses stored FMCSA raw + verification_sources.google + optional website scrape
+ * Cascade uses stored FMCSA contact fields. Stored Google content is not copied.
  * when phone or email is still missing. Never overwrites good values with empty results.
  *
  * Usage:
@@ -22,10 +22,6 @@ import {
   resolveCompanyContact,
 } from '../lib/suggestions/resolve-company-contact';
 import { preferGoodContactField } from '../lib/suggestions/onboarding-guards';
-import {
-  parseGoogleData,
-  parseVerificationSources,
-} from '../lib/verification/backfill-helpers';
 
 function loadEnv() {
   try {
@@ -166,9 +162,6 @@ async function main() {
   for (const row of rows.slice(0, limit)) {
     process.stdout.write(`→ ${row.slug} … `);
     try {
-      const google =
-        parseGoogleData(row.google_data) ||
-        parseGoogleData(parseVerificationSources(row.verification_sources).google);
       const fmcsaContact = extractContactFromFmcsaRaw(row.fmcsa_raw);
 
       const names = resolvePublicCompanyNameFromSources({
@@ -180,12 +173,12 @@ async function main() {
       const resolved = await resolveCompanyContact({
         fmcsaPhone: fmcsaContact.phone || row.phone,
         fmcsaAddress: fmcsaContact.physicalAddress || row.physical_address,
-        googlePhone: google?.phone,
-        googleWebsite: google?.website_url,
-        googleAddress: google?.formatted_address,
+        googlePhone: null,
+        googleWebsite: null,
+        googleAddress: null,
         userPhone: row.phone,
         userEmail: row.email,
-        userWebsite: row.website || google?.website_url,
+        userWebsite: row.website,
         headquarters: row.headquarters,
         scrapeWebsite: scrape,
         forceScrape: scrape && (!row.phone || !row.email),

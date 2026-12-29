@@ -1093,10 +1093,12 @@ function legitimateLead(
   if (typeof record.complaintsLast12m === 'number') {
     parts.push(`Public complaint count, last 12 months: ${record.complaintsLast12m}.`);
   } else {
-    parts.push('A 12-month complaint count was not on the matched record.');
+    parts.push('FMCSA complaints: Not available.');
   }
   if (typeof record.complaintsLast36m === 'number') {
     parts.push(`Public complaint count, last 36 months: ${record.complaintsLast36m}.`);
+  } else {
+    parts.push('FMCSA complaints, last 36 months: Not available.');
   }
   return parts.join(' ');
 }

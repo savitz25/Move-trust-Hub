@@ -29,6 +29,7 @@ import {
 } from '@/lib/directory/profile-back-link';
 import { MetricLabel } from '@/components/trust/metric-label';
 import { withheldRatingLabel } from '@/lib/verification/rating-provenance';
+import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
 
 import {
   authorityFieldsForDisplay,
@@ -109,7 +110,16 @@ interface Props {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const company = await getCompanyBySlugAsync(slug);
-  if (!company || isAnonymousCompanyNotFound(company)) {
+  if (!company) notFound();
+  if (isIdentityHeldCompany(company)) {
+    return buildMovePageMetadata({
+      title: 'Profile under review',
+      description: 'This listing is under review.',
+      path: `/companies/${company.slug}`,
+      noIndex: true,
+    });
+  }
+  if (isAnonymousCompanyNotFound(company)) {
     notFound();
   }
 
@@ -174,9 +184,21 @@ export default async function CompanyProfilePage({ params }: Props) {
 
   const resolved = await getCompanyBySlugAsync(slug);
 
+  if (!resolved) notFound();
+  if (isIdentityHeldCompany(resolved)) {
+    return (
+      <main className="mx-auto max-w-xl px-4 py-16">
+        <h1 className="text-2xl font-semibold text-[#0A2540]">This profile is under review</h1>
+        <p className="mt-4 text-base text-[#0A2540]/80">
+          This listing is under review. No public record is shown on this page.
+        </p>
+      </main>
+    );
+  }
+
   // True unknown movers → 404. Never soft-redirect valid misses to the directory index.
   // INGESTED / other internal publication states are not anonymously reachable (FL-005).
-  if (!resolved || isAnonymousCompanyNotFound(resolved)) notFound();
+  if (isAnonymousCompanyNotFound(resolved)) notFound();
 
   // Alias slug → canonical slug only when we have a *different* non-empty profile path.
   // Historical bug: buildCompanyProfileHref('') → '/companies', which bounced every

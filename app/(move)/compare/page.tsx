@@ -8,6 +8,7 @@ import {
 import { getCompareFirstScreen } from '@/lib/compare/first-screen';
 import { CATALOG_UNAVAILABLE_MESSAGE } from '@/lib/companies/seed-data-mode';
 import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
+import { omitUnrecordedPublicComplaints } from '@/lib/provider/public-complaints';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { SITE_URL } from '@/lib/seo/site-metadata';
@@ -53,7 +54,11 @@ export const metadata: Metadata = buildMovePageMetadata({
 export default async function ComparePage() {
   const firstScreen = await getCompareFirstScreen();
   const featured =
-    firstScreen.status === 'ok' ? firstScreen.companies.map(stripPublicReputationScore) : [];
+    firstScreen.status === 'ok'
+      ? firstScreen.companies.map((company) =>
+          omitUnrecordedPublicComplaints(stripPublicReputationScore(company))
+        )
+      : [];
 
   return (
     <div className="container mx-auto px-4 py-8">

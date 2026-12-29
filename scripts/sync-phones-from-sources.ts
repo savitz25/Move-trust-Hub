@@ -8,10 +8,7 @@
 import { createClient } from '@supabase/supabase-js';
 import { readFileSync, existsSync } from 'fs';
 import { resolve } from 'path';
-import {
-  extractContactFromFmcsaRaw,
-  phoneFromGoogleData,
-} from '../lib/fmcsa/company-from-row';
+import { extractContactFromFmcsaRaw } from '../lib/fmcsa/company-from-row';
 import { normalizePhoneDisplay } from '../lib/verification/website-contact-scrape';
 
 function loadEnv() {
@@ -59,10 +56,8 @@ async function main() {
       already++;
       continue;
     }
-    const vs = row.verification_sources as { google?: unknown } | null;
-    const fromGoogle = phoneFromGoogleData(vs?.google);
     const fromFmcsa = extractContactFromFmcsaRaw(row.fmcsa_raw).phone;
-    const raw = fromGoogle || fromFmcsa;
+    const raw = fromFmcsa;
     const phone = raw ? normalizePhoneDisplay(raw) || raw.trim() : null;
     if (!phone) {
       missing++;

@@ -24,7 +24,7 @@ const CURRENT = {
   catalog: 'companies-directory-v23-authority-evidence-google-compliance',
   unified: 'unified-movers-directory-v31-authority-contract-google-compliance',
   directory: 'directory-first-screen-v6-authority-contract-google-compliance',
-  compare: 'compare-first-screen-v6-authority-contract-google-compliance',
+  compare: 'compare-first-screen-v7-publishable-identity-hold',
 } as const;
 
 const SOURCES = [
@@ -60,7 +60,7 @@ describe('google-compliance cache generation', () => {
     assert.equal(combined.includes('companies-directory-v24'), false);
     assert.equal(combined.includes('unified-movers-directory-v32'), false);
     assert.equal(combined.includes('directory-first-screen-v7'), false);
-    assert.equal(combined.includes('compare-first-screen-v7'), false);
+    assert.equal(combined.includes('compare-first-screen-v8'), false);
     assert.match(readFileSync('lib/local-movers/approved-county-movers.ts', 'utf8'), /approved-county-movers-all-v13-no-third-party/);
     assert.match(readFileSync('lib/local-movers/approved-county-movers.ts', 'utf8'), /approved-county-movers-state-v14-authority-contract/);
     assert.match(readFileSync('lib/local-movers/approved-county-movers.ts', 'utf8'), /approved-county-movers-one-v13/);

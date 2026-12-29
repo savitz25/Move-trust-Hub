@@ -7,13 +7,8 @@ import { revalidatePublishedCompany } from '@/lib/directory/revalidate-company';
 import { refreshSingleCompanyFmcsa } from '@/lib/fmcsa/refresh/single-company';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { isSupabaseAdminConfigured } from '@/lib/supabase/config';
-import { fetchGooglePlacesData } from '@/lib/verification/google-places';
-import {
-  GOOGLE_PLACES_INGESTION_DISABLED_REASON,
-  isGooglePlacesIngestionEnabled,
-} from '@/lib/verification/third-party-content';
+import { GOOGLE_PLACES_INGESTION_DISABLED_REASON } from '@/lib/verification/third-party-content';
 import { BBB_INGESTION_DISABLED_MESSAGE } from '@/lib/verification/bbb-ingestion';
-import { logger } from '@/lib/logging/logger';
 
 async function fetchCompanyRow(companyId: string) {
   const admin = createAdminClient();
@@ -71,61 +66,11 @@ export async function refreshCompanyGoogleAction(companyId: string): Promise<Adm
   const row = await fetchCompanyRow(companyId);
   if (!row) return { success: false, error: 'Company not found' };
 
-  if (!isGooglePlacesIngestionEnabled()) {
-    return {
-      success: true,
-      fieldsUpdated: 0,
-      message: GOOGLE_PLACES_INGESTION_DISABLED_REASON,
-    };
-  }
-
-  const displayName = String(row.name ?? '').trim();
-  const fmcsaLegal = String(row.fmcsa_legal_name ?? '').trim();
-  const legalName = fmcsaLegal || displayName;
-  const dbaName =
-    displayName && fmcsaLegal && displayName !== fmcsaLegal ? displayName : null;
-  const google = await fetchGooglePlacesData({
-    legalName,
-    dbaName,
-    headquarters: String(row.headquarters ?? ''),
-  });
-
-  if (google.status === 'skipped') {
-    return { success: false, error: 'GOOGLE_PLACES_API_KEY not configured' };
-  }
-
-  if (google.status === 'error') {
-    return { success: false, error: google.error ?? 'Google Places request failed' };
-  }
-
-  const admin = createAdminClient();
-  // Always write verification_sources.google (profile read path) + google_data when present.
-  const { persistGoogleSnapshot } = await import(
-    '@/lib/verification/persist-google-snapshot'
-  );
-  const persisted = await persistGoogleSnapshot(admin, companyId, google, {
-    existingRow: row,
-  });
-
-  if (!persisted.ok) {
-    logger.error('admin.refresh_google_failed', { companyId, error: persisted.error });
-    return { success: false, error: persisted.error ?? 'Failed to save Google data' };
-  }
-
-  const fieldsUpdated = persisted.applied ? (google.rating != null ? 3 : 1) : 0;
-
-  revalidatePublishedCompany(String(row.slug));
-  const refreshed = await fetchCompanyRow(companyId);
-
   return {
     success: true,
-    fieldsUpdated,
-    message: persisted.review
-      ? `Google listing was not attached (${persisted.review.reason})`
-      : persisted.applied
-        ? `Google data refreshed — ${google.review_count ?? 0} reviews (rating ${google.rating ?? '—'})`
-        : `Kept existing Google snapshot (incoming status: ${google.status})`,
-    company: refreshed ? mapAdminListItem(refreshed) : undefined,
+    fieldsUpdated: 0,
+    message: GOOGLE_PLACES_INGESTION_DISABLED_REASON,
+    company: mapAdminListItem(row),
   };
 }
 
