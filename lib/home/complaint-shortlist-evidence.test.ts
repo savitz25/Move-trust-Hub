@@ -269,7 +269,7 @@ test('a failed whole-carrier lookup after a verified zero drops out of both No c
   assert.deepEqual(missing.kept, [[], []]);
 });
 
-test('a mocked FMCSA outage through fetch-company returns skipped_existing and leaves both shortlists', async () => {
+test('a mocked FMCSA outage through fetch-company is a source error and leaves both shortlists', async () => {
   const stored = carrierRaw('9001001', {
     _fmcsaComplaintEvidence: verifiedComplaintEvidence(0, earlier),
   });
@@ -282,12 +282,9 @@ test('a mocked FMCSA outage through fetch-company returns skipped_existing and l
       usdot: '9001001',
       companyName: 'Harbor Zero Movers',
       headquarters: 'Miami, FL',
-      fmcsaLastChecked: earlier,
-      fmcsaRaw: stored,
-      batchMode: false,
     });
-    assert.equal(result.lookupMethod, 'skipped_existing');
-    assert.match(result.skippedReason ?? '', /USDOT lookup failed/);
+    assert.equal(result.failureKind, 'source_error');
+    assert.match(result.error ?? '', /Stored data was kept/);
     assert.equal(result.snapshot, null);
     const failed = recordCarrierLookupFailure(stored, later, {
       currentUsdot: '9001001',

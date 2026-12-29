@@ -42,6 +42,12 @@ async function selectTargets() {
 
 async function main() {
   const { dryRun } = parseArgs(process.argv.slice(2));
+
+  // MOVE-DATA-WRITE-INTEGRITY-002: a missing check date or a stale flag can come from a failed
+  // lookup, so it cannot justify deleting a company. This script only reports.
+  if (!dryRun) {
+    throw new Error('Deleting companies from FMCSA status is disabled. Run without --confirm for the review list.');
+  }
   const targets = await selectTargets();
 
   const outDir = resolve(process.cwd(), 'scripts/output');

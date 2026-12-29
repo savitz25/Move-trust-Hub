@@ -23,6 +23,7 @@ import { FMCSA_REFRESH_PAUSE_REASON, fmcsaRefreshPause } from '@/lib/fmcsa/refre
 import { computeFmcsaDataHash } from '@/lib/fmcsa/refresh/hash';
 import { FMCSA_REFRESH_CONFIG } from '@/lib/fmcsa/refresh/rate-limit';
 import { runFmcsaRefresh, type FmcsaRefreshDb } from '@/lib/fmcsa/refresh/runner';
+import { readRefreshAttempt } from '@/lib/fmcsa/refresh/write-plan';
 import type { CompanyRefreshRow, FmcsaCarrierSnapshot, RefreshOptions } from '@/lib/fmcsa/refresh/types';
 
 type RunRow = {
@@ -91,7 +92,6 @@ function snapshot(dot: string): FmcsaCarrierSnapshot {
     outOfService: false,
     safetyRating: 'Satisfactory',
     complaintsLast12m: 1,
-    shipments: 20,
     revocationDate: null,
     raw: { legalName: `Legal ${dot}`, allowedToOperate: 'Y', dotNumber: dot },
   };
@@ -120,9 +120,9 @@ function createHarness(options?: {
         op: 'select' | 'insert' | 'update';
         payload: Record<string, unknown> | Record<string, unknown>[] | null;
         filters: Array<{ col: string; val: unknown }>;
-        orExpr: string | null;
+        orExprs: string[];
         limit: number | null;
-      } = { op: 'select', payload: null, filters: [], orExpr: null, limit: null };
+      } = { op: 'select', payload: null, filters: [], orExprs: [], limit: null };
 
       const execute = async () => {
         if (table === 'fmcsa_refresh_runs' && state.op === 'select') {
@@ -182,9 +182,14 @@ function createHarness(options?: {
         if (table === 'companies' && state.op === 'select') {
           if (state.limit != null) selectLimits.push(state.limit);
           let rows = companies.filter((row) => row.usdot_number);
-          if (state.orExpr) {
-            const cutoff = state.orExpr.match(/lt\."([^"]+)"/)?.[1];
-            rows = rows.filter((row) => !row.fmcsa_last_checked || (cutoff ? row.fmcsa_last_checked < cutoff : false));
+          for (const expr of state.orExprs) {
+            const cutoff = expr.match(/lt\."([^"]+)"/)?.[1];
+            const read = (row: CompanyRefreshRow) =>
+              expr.includes('retryAfter') ? readRefreshAttempt(row.fmcsa_raw)?.retryAfter : row.fmcsa_last_checked;
+            rows = rows.filter((row) => {
+              const value = read(row);
+              return !value || (cutoff ? value < cutoff : false);
+            });
           }
           rows = [...rows].sort((a, b) => {
             if (!a.fmcsa_last_checked && !b.fmcsa_last_checked) return 0;
@@ -253,7 +258,7 @@ function createHarness(options?: {
           return api;
         },
         or(expr: string) {
-          state.orExpr = expr;
+          state.orExprs.push(expr);
           return api;
         },
         order() {
@@ -1056,7 +1061,9 @@ test('a fetch that never resolves at t=239s still finishes before 300s', async (
   assert.ok(row?.finished_at);
   assert.ok(elapsed < 300_000);
   assert.ok(elapsed <= 280_000);
-  assert.equal(harness.companies[0]?.fmcsa_last_checked, new Date(start + 239_000).toISOString());
+  // The attempt is recorded. The last successful check date does not move.
+  assert.equal(harness.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
+  assert.equal(readRefreshAttempt(harness.companies[0]?.fmcsa_raw)?.at, new Date(start + 239_000).toISOString());
 });
 
 test('a company is not started inside the finalize reserve', async () => {
@@ -1204,7 +1211,7 @@ test('force does not overlap a live run and suffixes only a terminal holder', as
   assert.match(created?.idempotency_key ?? '', new RegExp(`^${doneKey}#force-`));
 });
 
-test('a failed company and a failed skipped_existing lookup both bump fmcsa_last_checked', async () => {
+test('a failed lookup keeps fmcsa_last_checked, and the next run moves on to another company', async () => {
   const start = Date.parse('2026-10-09T23:30:00.000Z');
   const clock = clockFrom(start);
   const failedSweep = createHarness({
@@ -1219,7 +1226,8 @@ test('a failed company and a failed skipped_existing lookup both bump fmcsa_last
     fetchCompany: async () => ({ snapshot: null, lookupMethod: 'dot', error: 'lookup down' }),
   });
   assert.equal(first.companiesFailed, 1);
-  assert.equal(failedSweep.companies[0]?.fmcsa_last_checked, new Date(start).toISOString());
+  assert.equal(failedSweep.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
+  assert.equal(readRefreshAttempt(failedSweep.companies[0]?.fmcsa_raw)?.outcome, 'failed');
   assert.equal(failedSweep.companies[1]?.fmcsa_last_checked, '2020-01-02T00:00:00.000Z');
 
   const secondFetched: string[] = [];
@@ -1249,7 +1257,7 @@ test('a failed company and a failed skipped_existing lookup both bump fmcsa_last
       skippedReason: 'USDOT lookup failed but existing FMCSA data preserved',
     }),
   });
-  assert.equal(skipped.companies[0]?.fmcsa_last_checked, new Date(start).toISOString());
+  assert.equal(skipped.companies[0]?.fmcsa_last_checked, '2020-01-01T00:00:00.000Z');
   const skippedRaw = skipped.companies[0]?.fmcsa_raw as Record<string, unknown> | null;
   assert.equal(
     (skippedRaw?._fmcsaComplaintEvidence as { status?: string } | undefined)?.status,
@@ -1281,7 +1289,6 @@ function nameSearchForOtherCarrier(): FmcsaCarrierSnapshot {
     outOfService: false,
     safetyRating: 'Satisfactory',
     complaintsLast12m: 4,
-    shipments: 50,
     revocationDate: null,
     raw: {
       dotNumber: '2000002',
@@ -1308,8 +1315,6 @@ test('a failed lookup for 1000001 whose name search finds 2000002 keeps the save
         score: 0.91,
         runnerUpScore: 0.4,
       },
-      dotCorrected: true,
-      previousDot: '1000001',
     };
   };
 
@@ -1391,8 +1396,7 @@ test('a same-USDOT refresh still saves, including equivalent USDOT formatting', 
           outOfService: false,
           safetyRating: 'Satisfactory',
           complaintsLast12m: 0,
-          shipments: 20,
-          revocationDate: null,
+                revocationDate: null,
           raw: {
             dotNumber: '1000001',
             legalName: 'Saved Carrier Updated',

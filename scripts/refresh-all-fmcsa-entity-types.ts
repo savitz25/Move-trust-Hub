@@ -1,6 +1,6 @@
 /**
  * Full-directory FMCSA refresh focused on accurate Entity Type.
- * Safe mode: does NOT remove inactive-DOT companies (batchMode off).
+ * Never removes a company. Inactive or unmatched USDOTs are held for review.
  *
  * Dry run (first 25):
  *   npx tsx --require ./scripts/stub-server-only.cjs scripts/refresh-all-fmcsa-entity-types.ts --dry-run
@@ -58,7 +58,7 @@ async function main() {
   console.log(`Batch size: ${batch}`);
   console.log(`Start offset: ${startOffset}`);
   console.log(`Dry run: ${dryRun}`);
-  console.log('Safe mode: inactive DOT companies are NOT auto-removed.');
+  console.log('No company is removed. Inactive or unmatched USDOTs are held for review.');
   console.log('Entity types: Carrier | Broker | Carrier/Broker | Not Available\n');
 
   let offset = startOffset;
@@ -68,8 +68,7 @@ async function main() {
     updated: 0,
     unchanged: 0,
     failed: 0,
-    removed: 0,
-    dotCorrected: 0,
+    held: 0,
     changesDetected: 0,
     nameRecovered: 0,
     skippedExisting: 0,
@@ -93,7 +92,6 @@ async function main() {
       batch,
       offset,
       dryRun,
-      batchMode: false,
     });
 
     if (result.errors.length && result.companiesSelected === 0) {
@@ -107,8 +105,7 @@ async function main() {
     aggregate.updated += result.companiesUpdated;
     aggregate.unchanged += result.companiesUnchanged;
     aggregate.failed += result.companiesFailed;
-    aggregate.removed += result.companiesRemoved;
-    aggregate.dotCorrected += result.companiesDotCorrected;
+    aggregate.held += result.companiesHeld;
     aggregate.changesDetected += result.changesDetected;
     aggregate.errors.push(...result.errors);
     aggregate.nameRecovered += result.outcomes.filter((o) => o.lookupMethod === 'name_search').length;
@@ -139,8 +136,7 @@ async function main() {
   console.log(`Updated: ${aggregate.updated}`);
   console.log(`Unchanged: ${aggregate.unchanged}`);
   console.log(`Failed: ${aggregate.failed}`);
-  console.log(`Removed: ${aggregate.removed}`);
-  console.log(`DOT corrected via name search: ${aggregate.dotCorrected}`);
+  console.log(`Held for review: ${aggregate.held}`);
   console.log(`Field changes detected: ${aggregate.changesDetected}`);
   console.log(`Recovered via name search: ${aggregate.nameRecovered}`);
   console.log(`Skipped (existing preserved): ${aggregate.skippedExisting}`);

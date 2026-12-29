@@ -1,14 +1,11 @@
 /**
- * Full-directory FMCSA refresh + remove companies without active operating authority.
+ * Report: companies whose stored FMCSA facts say no active authority, out of service, or not
+ * allowed to operate. Writes nothing to the database and deletes nothing.
  *
- * Dry run (refresh writes, no deletes):
  *   npx tsx --require ./scripts/stub-server-only.cjs scripts/fmcsa-authority-cleanup.ts --dry-run
  *
- * Live:
- *   npx tsx --require ./scripts/stub-server-only.cjs scripts/fmcsa-authority-cleanup.ts --confirm
- *
- * Skip refresh (only scan + remove from current DB state):
- *   npx tsx --require ./scripts/stub-server-only.cjs scripts/fmcsa-authority-cleanup.ts --confirm --skip-refresh
+ * Skip the lookup preview and only scan stored facts:
+ *   npx tsx --require ./scripts/stub-server-only.cjs scripts/fmcsa-authority-cleanup.ts --dry-run --skip-refresh
  */
 import { mkdirSync, writeFileSync } from 'fs';
 import { resolve } from 'path';
@@ -75,7 +72,7 @@ async function runFullRefresh() {
     const result = await runFmcsaBatchRefresh({
       batch: BATCH_SIZE,
       offset,
-      dryRun: false,
+      dryRun: true,
     });
 
     totalWithUsdot = result.totalWithUsdot;
@@ -201,6 +198,12 @@ async function tryRevalidate(slugs: string[]) {
 
 async function main() {
   const { dryRun, skipRefresh } = parseArgs(process.argv.slice(2));
+
+  // MOVE-DATA-WRITE-INTEGRITY-002: a missing check date or a stale flag can come from a failed
+  // lookup, so it cannot justify deleting a company. This script only reports.
+  if (!dryRun) {
+    throw new Error('Deleting companies from FMCSA status is disabled. Run without --confirm for the review list.');
+  }
   const admin = createAdminClient();
 
   if (!process.env.FMCSA_WEB_KEY?.trim() && !skipRefresh) {

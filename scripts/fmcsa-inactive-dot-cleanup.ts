@@ -1,5 +1,6 @@
 /**
- * Full-directory FMCSA batch refresh with inactive DOT cleanup rule.
+ * Full-directory FMCSA batch refresh, with a CSV of companies held for review.
+ * It never deletes a company. --confirm writes FMCSA facts and review holds only.
  *
  * Dry run:
  *   npx tsx --require ./scripts/stub-server-only.cjs scripts/fmcsa-inactive-dot-cleanup.ts --dry-run
@@ -29,15 +30,14 @@ async function main() {
   const { dryRun } = parseArgs(process.argv.slice(2));
   const { runFmcsaBatchRefresh } = await import('../lib/fmcsa/refresh/batch-runner');
 
-  console.log('=== FMCSA Inactive DOT Cleanup ===');
+  console.log('=== FMCSA Inactive DOT Review List ===');
   console.log(`Mode: ${dryRun ? 'DRY RUN' : 'LIVE'}\n`);
 
   let offset = 0;
   let totalWithUsdot = 0;
-  const allRemovals: Array<Record<string, unknown>> = [];
+  const allHolds: Array<Record<string, unknown>> = [];
   const batchSummaries: Array<Record<string, unknown>> = [];
-  let totalRemoved = 0;
-  let totalDotCorrected = 0;
+  let totalHeld = 0;
   let totalUpdated = 0;
 
   do {
@@ -48,25 +48,23 @@ async function main() {
     });
 
     totalWithUsdot = result.totalWithUsdot;
-    totalRemoved += result.companiesRemoved;
-    totalDotCorrected += result.companiesDotCorrected;
+    totalHeld += result.companiesHeld;
     totalUpdated += result.companiesUpdated;
 
-    for (const removal of result.removals) {
-      allRemovals.push({ ...removal, dryRun });
+    for (const hold of result.holds) {
+      allHolds.push({ ...hold, dryRun });
     }
 
     batchSummaries.push({
       offset,
       processed: result.companiesProcessed,
       updated: result.companiesUpdated,
-      removed: result.companiesRemoved,
-      dotCorrected: result.companiesDotCorrected,
+      heldForReview: result.companiesHeld,
       failed: result.companiesFailed,
     });
 
     console.log(
-      `Batch offset ${offset}: ${result.companiesProcessed} processed, ${result.companiesUpdated} updated, ${result.companiesRemoved} removed, ${result.companiesDotCorrected} DOT corrected`
+      `Batch offset ${offset}: ${result.companiesProcessed} processed, ${result.companiesUpdated} updated, ${result.companiesHeld} held for review`
     );
 
     if (result.companiesSelected === 0) break;
@@ -78,16 +76,16 @@ async function main() {
   const date = new Date().toISOString().slice(0, 10);
   const csvPath = resolve(
     outDir,
-    `inactive-dot-removed-${dryRun ? 'dry-run-' : ''}${date}.csv`
+    `inactive-dot-review-${dryRun ? 'dry-run-' : ''}${date}.csv`
   );
   const jsonPath = resolve(
     outDir,
-    `inactive-dot-cleanup-${dryRun ? 'dry-run-' : ''}${date}.json`
+    `inactive-dot-review-${dryRun ? 'dry-run-' : ''}${date}.json`
   );
 
   const header =
-    'id,slug,name,usdot_number,mc_number,headquarters,inactive_dot,reason,inactive_safer_message,status';
-  const csvLines = allRemovals.map((r) =>
+    'id,slug,name,usdot_number,mc_number,headquarters,reason,detail,status';
+  const csvLines = allHolds.map((r) =>
     [
       r.id,
       r.slug,
@@ -95,10 +93,9 @@ async function main() {
       r.usdot_number,
       r.mc_number,
       r.headquarters,
-      r.inactiveDot,
       r.reason,
-      r.inactiveSaferMessage,
-      dryRun ? 'would_delete' : 'deleted',
+      r.detail,
+      dryRun ? 'would_hold' : 'held_for_review',
     ]
       .map((v) => csvEscape(String(v ?? '')))
       .join(',')
@@ -110,19 +107,17 @@ async function main() {
     dryRun,
     totalWithUsdot,
     totalUpdated,
-    totalRemoved,
-    totalDotCorrected,
+    totalHeld,
     batchSummaries,
-    removals: allRemovals,
+    holds: allHolds,
   };
   writeFileSync(jsonPath, JSON.stringify(log, null, 2), 'utf8');
 
   console.log('\n=== Summary ===');
   console.log(`Companies scanned (with USDOT): ${totalWithUsdot}`);
   console.log(`Updated: ${totalUpdated}`);
-  console.log(`Removed (Inactive DOT with no name match): ${totalRemoved}`);
-  console.log(`DOT corrected via name search: ${totalDotCorrected}`);
-  console.log(`Removal CSV: ${csvPath}`);
+  console.log(`Held for review: ${totalHeld}`);
+  console.log(`Review CSV: ${csvPath}`);
   console.log(`Change log: ${jsonPath}`);
 
   if (dryRun) {

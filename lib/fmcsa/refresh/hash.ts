@@ -31,7 +31,6 @@ export function computeFmcsaDataHash(snapshot: FmcsaCarrierSnapshot): string {
       snapshot.complaintEvidence?.status === 'unavailable'
         ? null
         : verifiedComplaintCount(snapshot) ?? snapshot.complaintsLast12m,
-    shipments: snapshot.shipments,
     revoked: snapshot.revocationDate ?? '',
     commonAuth: snapshot.commonAuthorityStatus ?? '',
     brokerAuth: snapshot.brokerAuthorityStatus ?? '',

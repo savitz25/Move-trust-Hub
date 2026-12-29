@@ -42,7 +42,7 @@ test('a failed supplemental request is marked and is not stored as an empty list
       content: { operationClassification: [{ operationClassDesc: 'Exempt For Hire' }] },
     },
     authority: { content: { authority: [{ authority: 'Contract' }] } },
-    oos: { content: {} },
+    oos: { content: [] },
   });
   assert.equal(Object.hasOwn(fetched, 'cargoCarried'), false);
   assert.equal(fetched.failedRequests?.cargoCarried, true);

@@ -10,8 +10,8 @@ function severityForField(field: string, oldVal: string | null, newVal: string |
     if (newVal === 'Conditional' && oldVal === 'Satisfactory') return 'warning' as const;
   }
   if (field === 'revocation_date' && newVal) return 'critical' as const;
-  if (field === 'complaints_last_12m') {
-    const oldN = Number(oldVal ?? 0);
+  if (field === 'complaints_last_12m' && oldVal !== null) {
+    const oldN = Number(oldVal);
     const newN = Number(newVal ?? 0);
     if (newN > oldN + 5) return 'warning' as const;
   }
@@ -30,8 +30,9 @@ export function detectFieldChanges(
       : verifiedComplaints ?? snapshot.complaintsLast12m;
   const next = {
     fmcsa_safety_rating: snapshot.safetyRating,
-    authority_active: String(snapshot.authorityActive),
-    out_of_service: String(snapshot.outOfService),
+    // An unknown observation is not a change.
+    ...(snapshot.authorityActive === null ? {} : { authority_active: String(snapshot.authorityActive) }),
+    ...(snapshot.outOfService === null ? {} : { out_of_service: String(snapshot.outOfService) }),
     ...(complaintValue == null
       ? {}
       : {
@@ -43,12 +44,13 @@ export function detectFieldChanges(
     fmcsa_legal_name: snapshot.legalName ?? '',
   };
 
-  const prev = {
+  const storedComplaints = before.complaints_last_12m ?? before.fmcsa_complaints ?? null;
+  const prev: Record<string, string | null> = {
     fmcsa_safety_rating: before.fmcsa_safety_rating ?? 'Not Rated',
-    authority_active: String(before.authority_active ?? false),
-    out_of_service: String(before.out_of_service ?? false),
-    complaints_last_12m: String(before.complaints_last_12m ?? before.fmcsa_complaints ?? 0),
-    fmcsa_complaints: String(before.fmcsa_complaints ?? 0),
+    authority_active: before.authority_active == null ? null : String(before.authority_active),
+    out_of_service: before.out_of_service == null ? null : String(before.out_of_service),
+    complaints_last_12m: storedComplaints === null ? null : String(storedComplaints),
+    fmcsa_complaints: before.fmcsa_complaints == null ? null : String(before.fmcsa_complaints),
     revocation_date: before.revocation_date ?? '',
     data_hash: before.data_hash ?? '',
     fmcsa_legal_name: '',
@@ -57,7 +59,7 @@ export function detectFieldChanges(
   const changes: FieldChange[] = [];
 
   for (const [field, newValue] of Object.entries(next)) {
-    const oldValue = prev[field as keyof typeof prev] ?? null;
+    const oldValue = prev[field] ?? null;
     if (oldValue === newValue) continue;
     if (field === 'data_hash') continue;
     changes.push({

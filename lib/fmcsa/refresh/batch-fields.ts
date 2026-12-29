@@ -36,6 +36,7 @@ export function extractDisplayFieldsFromRow(
   company: CompanyRefreshRow
 ): FmcsaDisplayFields {
   const carrier = asCarrier(company.fmcsa_raw);
+  const storedComplaints = company.complaints_last_12m ?? company.fmcsa_complaints;
 
   return {
     entityType: carrier
@@ -53,9 +54,7 @@ export function extractDisplayFieldsFromRow(
     mcNumber: formatMc(company.mc_number),
     authorityStatus: carrier ? formatAuthorityStatus(carrier) : null,
     safetyRating: company.fmcsa_safety_rating ?? 'Not Rated',
-    complaintsLast12m: String(
-      company.complaints_last_12m ?? company.fmcsa_complaints ?? 0
-    ),
+    complaintsLast12m: storedComplaints == null ? null : String(storedComplaints),
   };
 }
 
@@ -95,8 +94,8 @@ function severityForBatchField(
     if (newVal === 'Unsatisfactory') return 'critical' as const;
     if (newVal === 'Conditional' && oldVal === 'Satisfactory') return 'warning' as const;
   }
-  if (field === 'complaintsLast12m') {
-    const oldN = Number(oldVal ?? 0);
+  if (field === 'complaintsLast12m' && oldVal !== null) {
+    const oldN = Number(oldVal);
     const newN = Number(newVal ?? 0);
     if (newN > oldN + 5) return 'warning' as const;
   }
@@ -126,7 +125,8 @@ export function detectBatchFieldChanges(
     const oldValue = prev[key];
     const newValue = next[key];
     if (oldValue === newValue) continue;
-    if (oldValue === null && newValue === null) continue;
+    // A complaints lookup that gave no count is not a change to the stored count.
+    if (key === 'complaintsLast12m' && newValue === null) continue;
     changes.push({
       field,
       oldValue,
@@ -135,25 +135,19 @@ export function detectBatchFieldChanges(
     });
   }
 
-  const authorityChanged =
-    String(before.authority_active ?? false) !== String(snapshot.authorityActive);
-  if (authorityChanged) {
+  // An unknown observation is not a change.
+  const flags = [
+    { field: 'authority_active', before: before.authority_active, after: snapshot.authorityActive, critical: false },
+    { field: 'out_of_service', before: before.out_of_service, after: snapshot.outOfService, critical: true },
+  ];
+  for (const { field, before: stored, after, critical } of flags) {
+    if (after === null || after === stored) continue;
+    const alarming = critical ? after === true : stored === true && after === false;
     changes.push({
-      field: 'authority_active',
-      oldValue: String(before.authority_active ?? false),
-      newValue: String(snapshot.authorityActive),
-      severity: before.authority_active && !snapshot.authorityActive ? 'critical' : 'info',
-    });
-  }
-
-  const oosChanged =
-    String(before.out_of_service ?? false) !== String(snapshot.outOfService);
-  if (oosChanged) {
-    changes.push({
-      field: 'out_of_service',
-      oldValue: String(before.out_of_service ?? false),
-      newValue: String(snapshot.outOfService),
-      severity: snapshot.outOfService ? 'critical' : 'info',
+      field,
+      oldValue: stored == null ? null : String(stored),
+      newValue: String(after),
+      severity: alarming ? 'critical' : 'info',
     });
   }
 
