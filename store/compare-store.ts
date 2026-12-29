@@ -150,7 +150,6 @@ export function toSnapshot(company: Company): CompareSnapshot {
       : {}),
     ...(company.fmcsaLastChecked ? { fmcsaLastChecked: company.fmcsaLastChecked } : {}),
     ...(company.powerUnits != null ? { powerUnits: company.powerUnits } : {}),
-    ...(company.fmcsaRaw ? { fmcsaRaw: company.fmcsaRaw } : {}),
     ...(company.fmcsaLegalName ? { fmcsaLegalName: company.fmcsaLegalName } : {}),
   } as CompareSnapshot;
 }
