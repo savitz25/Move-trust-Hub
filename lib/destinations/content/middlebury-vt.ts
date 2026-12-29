@@ -109,7 +109,7 @@ export const middleburyVtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Middlebury delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Addison County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, studio equipment, and patio furniture common among college-town relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Addison County and Middlebury village logistics. College hill walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks. University semester closing clusters (May–September) compress carrier availability on Route 7 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Vermont-bound shipments from Massachusetts, New York, Rhode Island, and beyond.',
@@ -118,7 +118,7 @@ export const middleburyVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Middlebury corridor',
       paragraphs: [
-        'Addison County is the primary jurisdiction for Middlebury town (ZIP 05753), Vergennes, Bristol, and surrounding western Vermont communities. Our Addison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian walk-up deliveries, Town Green shuttle accessorial protocols, and village staging.',
+        'Addison County is the primary jurisdiction for Middlebury town (ZIP 05753), Vergennes, Bristol, and surrounding western Vermont communities. Our Addison County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Victorian walk-up deliveries, Town Green shuttle accessorial protocols, and village staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Middlebury Addison County corridor. Pair a reputable interstate linehaul carrier with an Addison County local crew for final-mile shuttle service when your walk-up, Victorian, or narrow village street requires it. Households still weighing Vermont corridors should cross-link to our Burlington guide for Champlain Valley comparison, our Montpelier guide for capital-city living, our Rutland guide for affordable mountain access, our Brattleboro guide for southern gateway corridors, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05753.',
         'Middlebury College hiring, nonprofit sector demand, and Massachusetts-New York arts spillover shape neighborhood preferences across Middlebury. University faculty often target college hill and Town Green corridors for campus proximity. Creative professionals frequently choose East Middlebury and village walkable inventory. Farmland-lifestyle buyers gravitate toward Route 7 corridor properties with agricultural views. Wherever you land in Middlebury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const middleburyVtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

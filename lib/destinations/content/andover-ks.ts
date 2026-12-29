@@ -109,7 +109,7 @@ export const andoverKsContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Andover delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-35 and K-96 corridor routes into Butler County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, patio furniture, garage storage, and golf-club equipment common among St. Andrews households and Texas spillover buyers. Send the same inventory to every carrier you compare.',
         'Ask about Butler County and Andover suburban logistics. Andover Central corridor and Meadows subdivisions frequently require HOA move-day reservations, gate codes, and driveway weight restrictions that can add half a day to delivery coordination. St. Andrews golf-community deliveries may need gate coordination and cart-path accessorials. Augusta spillover rural properties often need shuttle trucks or extended driveway carries. Summer builder closing season and USD 385 move-in windows (May–September) compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kansas-bound shipments from Missouri, Illinois, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const andoverKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Andover corridor',
       paragraphs: [
-        'Butler County is the primary jurisdiction for Andover (ZIP 67002), Augusta, Rose Hill, and surrounding Wichita metro spillover communities. Our Butler County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Andover Central corridor HOA protocols, Meadows cul-de-sac shuttle staging, and Augusta spillover rural driveway accessorials.',
+        'Butler County is the primary jurisdiction for Andover (ZIP 67002), Augusta, Rose Hill, and surrounding Wichita metro spillover communities. Our Butler County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Andover Central corridor HOA protocols, Meadows cul-de-sac shuttle staging, and Augusta spillover rural driveway accessorials.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Great Plains and Sun Belt lanes from Missouri, Illinois, Texas, California, New York, and Florida into Butler County. Pair a reputable interstate linehaul carrier with a Butler County local crew for final-mile shuttle service when your Meadows cul-de-sac, St. Andrews townhome, or Augusta spillover property requires it. Households still weighing Kansas destinations should cross-link to our Wichita guide for Air Capital urban comparison, our Topeka guide for capital-region stability, our Lawrence guide for KU cultural capital, our Manhattan guide for KSU campus-town living, our Overland Park guide for Johnson County corporate corridors, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 67002.',
         'School-district demand, Wichita employment spillover, and Texas buyer volume shape neighborhood preferences across Andover. Families prioritizing Andover USD 385 outcomes often target the Andover Central corridor and Meadows for master-planned amenities. Golf-community buyers frequently choose St. Andrews for recreation access with short Wichita commutes. Texas spillover households gravitate toward new-build inventory along K-96. Wherever you land in Andover, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const andoverKsContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

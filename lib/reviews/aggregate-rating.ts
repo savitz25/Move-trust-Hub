@@ -171,7 +171,6 @@ export function buildAggregateRatingSchema(params: AggregateRatingSchemaParams) 
     '@id': `${canonical}#company`,
     name: safeName,
     url: canonical,
-    parentOrganization: { '@id': `${SITE_URL}/#organization` },
   };
 
   if (itemReviewedBase.address) business.address = itemReviewedBase.address;

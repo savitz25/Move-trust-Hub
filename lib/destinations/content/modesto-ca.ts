@@ -109,7 +109,7 @@ export const modestoCaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate or intrastate mover for a Modesto delivery',
       paragraphs: [
-        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. For pure California intrastate moves — for example, San Jose to Modesto — verify the carrier\'s California Public Utilities Commission authority in addition to FMCSA credentials when applicable. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. For pure California intrastate moves — for example, San Jose to Modesto — verify the carrier\'s California Public Utilities Commission authority in addition to FMCSA credentials when applicable. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on Highway 99 corridors into Stanislaus County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Modesto deliveries into Ceres new-builds, Turlock university-area housing, downtown Modesto apartments near the Gallo Center, and rural agribusiness properties each create different accessorial profiles — disclose them early.',
         'Ask about agribusiness and Central Valley accessorials. Agricultural properties may involve orchard setbacks, gravel driveways, shop equipment, and long carries from paved road to residence — inventory categories that generic phone estimates routinely miss. New construction in Ceres and Riverbank may prohibit 53-foot trailers, requiring shuttle trucks from staging areas on Highway 99 or Hatch Road frontage. Summer heat above 100°F from June through September pushes reputable carriers toward early-morning loading windows. Yosemite-seasonal households may have second-home or cabin contents requiring separate inventory documentation. Confirm whether your quote includes direct Stanislaus County delivery or warehouse consolidation. Tight closing-date windows are common in competitive Ceres subdivisions — get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Modesto-bound shipments.',
@@ -118,7 +118,7 @@ export const modestoCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Modesto metro',
       paragraphs: [
-        'Stanislaus County is the primary jurisdiction for Modesto, Turlock, Ceres, Riverbank, and Oakdale. San Joaquin County immediately north and Merced County south share regional mover networks — many Modesto relocations compare quotes across county lines when choosing between Riverbank, Manteca, and Merced-area addresses. Our Stanislaus County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Stanislaus County is the primary jurisdiction for Modesto, Turlock, Ceres, Riverbank, and Oakdale. San Joaquin County immediately north and Merced County south share regional mover networks — many Modesto relocations compare quotes across county lines when choosing between Riverbank, Manteca, and Merced-area addresses. Our Stanislaus County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from the Bay Area, Los Angeles, Sacramento, Texas, and Arizona into the Central Valley. Pair a reputable interstate linehaul carrier with a Stanislaus County local crew for final-mile shuttle service when your Ceres subdivision or agribusiness property requires it. Compare Modesto against Stockton for Delta and port-adjacent Bay Area spillover, Fresno for southern Central Valley healthcare and Clovis schools, and Sacramento for state-capital employment — all linked from /moving-to/california.',
       ],
     },
@@ -156,7 +156,7 @@ export const modestoCaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

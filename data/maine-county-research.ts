@@ -107,7 +107,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   oxford: {
@@ -124,7 +124,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hancock: {
@@ -141,7 +141,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value coastal homes and seasonal properties.',
       'Book early for peak tourist seasons (June–October) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   somerset: {
@@ -158,7 +158,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   knox: {
@@ -175,7 +175,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value coastal homes and seasonal properties.',
       'Book early for peak tourist seasons (June–October) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   waldo: {
@@ -192,7 +192,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and coastal properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sagadahoc: {
@@ -209,7 +209,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and coastal properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lincoln: {
@@ -226,7 +226,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and coastal properties.',
       'Book early for peak seasons (May–September) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washington: {
@@ -243,7 +243,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   franklin: {
@@ -260,7 +260,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   piscataquis: {
@@ -277,7 +277,7 @@ export const maineCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and seasonal properties.',
       'Book early for peak tourist seasons (June–October) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

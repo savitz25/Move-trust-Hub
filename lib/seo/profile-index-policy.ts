@@ -14,6 +14,7 @@ import {
 import { resolveRegulatoryEvidenceFromCompany } from '@/lib/fmcsa/regulatory-evidence';
 import { shopperBrandFor } from '@/lib/companies/shopper-brand';
 import { isSeoIndexableCompany } from '@/lib/provider/publication';
+import { projectCompanyAssociation } from '@/lib/fmcsa/association-integrity';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
 import { shouldRenderFloridaStateWaveChrome } from '@/lib/state-hhg/fl/wave-1';
 
@@ -283,8 +284,24 @@ export function profileIndexDecision(
   return decide('C', 'not_confirmed_hhg');
 }
 
+/**
+ * Index decision for a profile page, on the same basis as the profile sitemap: the published
+ * database record's own facts (association-projected, as the sitemap reads it). Seed or
+ * snapshot catalog fields merged onto a profile for display never make it indexable, and a
+ * profile with no published record is not indexed (MOVE-GOOGLE-SEO-RECOVERY-001).
+ */
+export function profileIndexDecisionForPublishedRecord(
+  record: Company | null | undefined,
+  flags?: ProfileIndexFlags,
+): ProfileIndexDecision {
+  if (!record) return decide('C', 'no_published_record');
+  return profileIndexDecision(projectCompanyAssociation(record), flags);
+}
+
 /** Canonical /companies slug. Brand aliases redirect, so the sitemap lists the brand once. */
-export function canonicalProfileSlug(company: Pick<Company, 'slug' | 'usdotNumber'>): string {
+export function canonicalProfileSlug(
+  company: Pick<Company, 'slug' | 'usdotNumber'> & Partial<Pick<Company, 'name' | 'fmcsaLegalName'>>,
+): string {
   return shopperBrandFor(company)?.slug || (company.slug || '').trim();
 }
 

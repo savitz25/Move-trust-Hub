@@ -107,7 +107,7 @@ export const murrellsInletScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Murrells Inlet delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on southern Grand Strand routes. Use our room-by-room calculator to document cubic feet and estimated weight — include screened-porch furniture, garage fishing equipment, and outdoor marsh-view setups that Northeast homes often under-report. Send the same inventory to every carrier you compare.',
         'Ask about MarshWalk and inlet logistics. Properties near the boardwalk and along marsh-front roads may require shuttle trucks because full-size trailers cannot navigate tight dock roads or restaurant-district traffic during peak dining hours. Golf communities in Prince Creek and similar developments may need HOA move certificates, gate coordination, and time-limited delivery windows. Tide cycles can affect access on some marsh-adjacent driveways — experienced local crews know to schedule morning deliveries when water levels are favorable.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how picturesque your Murrells Inlet destination may look.',
@@ -116,7 +116,7 @@ export const murrellsInletScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Murrells Inlet corridor',
       paragraphs: [
-        'Murrells Inlet spans Georgetown County and Horry County, making dual-county mover research worthwhile. Georgetown County covers the marsh-front Waccamaw Neck and much of the MarshWalk corridor; Horry County serves Garden City Beach spillover and northern inlet neighborhoods. Our Georgetown County and Horry County directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Murrells Inlet spans Georgetown County and Horry County, making dual-county mover research worthwhile. Georgetown County covers the marsh-front Waccamaw Neck and much of the MarshWalk corridor; Horry County serves Garden City Beach spillover and northern inlet neighborhoods. Our Georgetown County and Horry County directories list checked local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Georgetown or Horry County local crew for final-mile shuttle service when your marsh-front or gated community requires it.',
         'Confirm your closing address ZIP code (29576) and which county your property falls under before booking — it affects which local movers are best positioned for final delivery and which HOA rules apply to your move-in window.',
       ],
@@ -150,7 +150,7 @@ export const murrellsInletScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

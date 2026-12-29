@@ -106,7 +106,7 @@ export const boyntonBeachFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Boynton Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on South Florida routes. Use our room-by-room calculator to document cubic feet and estimated weight — include lanai sets, garage storage, and downsizing contents from larger Northeast homes. Send the same inventory to every carrier you compare.',
         'Ask about condo and 55+ community logistics. Oceanfront buildings along A1A require elevator reservations and COI filings. Active-adult communities often restrict move days and truck sizes. These accessorials are standard in Boynton Beach — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -115,7 +115,7 @@ export const boyntonBeachFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in Boynton Beach',
       paragraphs: [
-        'Palm Beach County is the primary jurisdiction for Boynton Beach, with neighboring Delray Beach to the south and Lake Worth Beach to the north sharing many of the same regional carriers. Our Palm Beach County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Palm Beach County is the primary jurisdiction for Boynton Beach, with neighboring Delray Beach to the south and Lake Worth Beach to the north sharing many of the same regional carriers. Our Palm Beach County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. Pair a reputable interstate linehaul carrier with a Palm Beach County local crew for final-mile service when your building or community requires it.',
       ],
     },
@@ -138,7 +138,7 @@ export const boyntonBeachFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

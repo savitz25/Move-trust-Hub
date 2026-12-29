@@ -106,7 +106,7 @@ export const hollywoodFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hollywood delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Family moves to Hollywood often include garage workshops, Broadwalk patio furniture, and kids\' room contents that phone estimates miss. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Broadwalk and beach-condo logistics. Buildings along the Hollywood Beach Broadwalk frequently restrict move days to weekdays and require elevator reservations. Street parking for loading zones can be limited during tourist season. These accessorials are legitimate cost drivers — they should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -115,7 +115,7 @@ export const hollywoodFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Hollywood corridor',
       paragraphs: [
-        'Broward County is the primary jurisdiction for Hollywood, Fort Lauderdale, and Pompano Beach. Miami-Dade County to the south serves Miami and Hallandale Beach spillover. Our Broward County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with Broadwalk and beach-condo protocols.',
+        'Broward County is the primary jurisdiction for Hollywood, Fort Lauderdale, and Pompano Beach. Miami-Dade County to the south serves Miami and Hallandale Beach spillover. Our Broward County directory lists local and regional movers with public registration records where available and county cost guides — including teams familiar with Broadwalk and beach-condo protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. A Broward County local crew can handle final-mile shuttle service when your building or street restricts full-size trailer access.',
       ],
     },
@@ -148,7 +148,7 @@ export const hollywoodFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

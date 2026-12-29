@@ -109,7 +109,7 @@ export const eugeneOrContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Eugene delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western I-5 corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Eugene deliveries into historic bungalows with tight staircases, South Hills homes on sloped lots, and downtown loft conversions each create different accessorial profiles — disclose them early.',
         'Ask about Lane County logistics. Rainy-season loading from October through April is routine in the Willamette Valley; confirm whether your carrier provides covered truck access and whether your building requires move-in certificates or COI paperwork. University-area apartments near campus may have strict elevator reservations and move-day time slots. Properties on gravel lanes in the South Hills or near Spencer Butte may need shuttle trucks or long carries from the street.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oregon-bound shipments.',
@@ -119,7 +119,7 @@ export const eugeneOrContent: CityHubContent = {
       heading: 'County-level mover coverage across the Eugene metro',
       paragraphs: [
         'Lane County is the primary jurisdiction for Eugene, Springfield, Cottage Grove, Florence on the coast, and the broader southern Willamette Valley. Interstate carriers serving Oregon frequently run I-5 lanes from California through Eugene toward Portland, making Eugene a well-served midpoint rather than a remote delivery.',
-        'Our Lane County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into the Willamette Valley. Compare Eugene against Corvallis for OSU research-corridor living or Salem for state-capital affordability, each linked from /moving-to/oregon.',
+        'Our Lane County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Washington, Colorado, and Texas into the Willamette Valley. Compare Eugene against Corvallis for OSU research-corridor living or Salem for state-capital affordability, each linked from /moving-to/oregon.',
         'Springfield residents should confirm delivery addresses explicitly — some carriers default to Eugene city limits pricing while Springfield ZIP codes fall under the same county mover market. Florence and coastal Lane County deliveries may involve longer final-mile routing off I-5; disclose exact destination ZIP codes when requesting quotes.',
       ],
     },
@@ -145,7 +145,7 @@ export const eugeneOrContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

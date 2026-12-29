@@ -7,6 +7,7 @@ import {
   OUTPUT_FILE_TRACING_EXCLUDES,
   ROUTER_STALE_TIMES,
 } from './lib/performance/build-config';
+import { autoTransportProfileRedirects } from './lib/seo/auto-transport-profile-redirects';
 
 const withBundleAnalyzer = bundleAnalyzer({
   enabled: process.env.ANALYZE === 'true',
@@ -99,6 +100,8 @@ const nextConfig: NextConfig = {
   // Legacy/wrong GSC submissions used /sitemap-local/{state}.xml — canonical path is /sitemap-local/sitemap/{state}.xml
   async redirects() {
     return [
+      // MOVE-GOOGLE-SEO-RECOVERY-001: duplicate auto-transport pages → the same company's profile.
+      ...autoTransportProfileRedirects(),
       // Phase 0: permanent domain separation — never keep lender/insurance equity on Move.
       // Doubled hub prefixes (GSC cleanup) → specialist apexes directly.
       {

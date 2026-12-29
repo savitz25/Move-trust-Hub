@@ -107,7 +107,7 @@ export const clarksvilleTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Clarksville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Fort Campbell corridor routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage tools, outdoor equipment, and military household goods that affect weight allowances. Send the same inventory to every carrier you compare.',
         'Ask about military and suburban logistics. PCS moves require coordination with housing offices, strict delivery windows, and weight-allowance documentation. New-construction subdivisions in Sango and New Providence may need shuttle trucks when 53-foot trailers cannot navigate fresh cul-de-sacs. Off-base rentals often have landlord move-in rules that compress delivery timing. These accessorials are standard in Montgomery County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For military relocations, confirm whether your carrier accepts government bill-of-lading terms and understands TSP and PPM documentation requirements.',
@@ -116,7 +116,7 @@ export const clarksvilleTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Clarksville metro',
       paragraphs: [
-        'Montgomery County is the primary jurisdiction for Clarksville, Sango, St. Bethlehem, New Providence, and the city\'s full suburban footprint. Stewart County to the west covers rural addresses and Kentucky-border communities with spillover demand from Fort Campbell-adjacent relocations. Our Montgomery County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with PCS protocols, off-base housing deliveries, and new-construction subdivision access.',
+        'Montgomery County is the primary jurisdiction for Clarksville, Sango, St. Bethlehem, New Providence, and the city\'s full suburban footprint. Stewart County to the west covers rural addresses and Kentucky-border communities with spillover demand from Fort Campbell-adjacent relocations. Our Montgomery County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with PCS protocols, off-base housing deliveries, and new-construction subdivision access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Texas, California, Georgia, and Kentucky into north Middle Tennessee. Pair a reputable interstate linehaul carrier with a Montgomery County local crew for final-mile shuttle service when your subdivision street or off-base rental requires it. Cross-link to our Nashville guide if you are comparing Clarksville affordability against Music City employment options.',
       ],
     },
@@ -167,7 +167,7 @@ export const clarksvilleTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

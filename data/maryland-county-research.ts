@@ -23,7 +23,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Heavy DC metro traffic on I-495, I-270, and Route 355 significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes, townhome communities, and multi-floor loading zones.',
       'Book early for peak seasons (May–September), federal transfer windows, and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'prince-georges': {
@@ -41,7 +41,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Heavy DC metro traffic on I-495, Route 50, and Baltimore-Washington Parkway significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes, townhome communities, and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   baltimore: {
@@ -59,7 +59,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Baltimore-area traffic on I-695, I-83, and I-95 significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes, rowhome-adjacent communities, and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'anne-arundel': {
@@ -77,7 +77,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic and Bay Bridge crossings significantly impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value waterfront homes, townhome communities, and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'baltimore-city': {
@@ -95,7 +95,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Historic rowhomes and walk-up buildings may require tight stairwell coordination — confirm crew equipment fit.',
       'Confirm insurance for high-value urban and historic properties, condos, and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   howard: {
@@ -113,7 +113,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Heavy regional traffic on I-95, Route 29, and Route 32 significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes, townhome communities, and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   frederick: {
@@ -131,7 +131,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural and mountain-adjacent properties may require longer drive times — confirm access roads and parking.',
       'Confirm insurance for high-value suburban homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   harford: {
@@ -149,7 +149,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Military and government-adjacent moves near Aberdeen may require flexible scheduling — confirm crew availability.',
       'Confirm insurance for high-value suburban homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   charles: {
@@ -167,7 +167,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Fast-growing Waldorf and Brandywine communities may involve new-construction access — confirm site readiness.',
       'Confirm insurance for high-value suburban homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   carroll: {
@@ -185,7 +185,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural and acreage properties may require longer drive times — confirm access roads and parking.',
       'Confirm insurance for high-value suburban homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washington: {
@@ -203,7 +203,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Cross-border moves toward Pennsylvania may require additional coordination — confirm service area.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'st-marys': {
@@ -221,7 +221,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic on Route 235 and Route 4 impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and waterfront properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cecil: {
@@ -239,7 +239,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Cross-border moves to Delaware or Pennsylvania may require additional coordination — confirm service area.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wicomico: {
@@ -257,7 +257,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'University and hospital corridor moves may require flexible scheduling — confirm crew availability.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   calvert: {
@@ -275,7 +275,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Waterfront properties may require tide or access coordination — confirm loading conditions.',
       'Confirm insurance for high-value waterfront homes and elevated properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   allegany: {
@@ -293,7 +293,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural and hillside properties may require longer drive times — confirm access and parking.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'queen-annes': {
@@ -311,7 +311,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Waterfront and vacation properties may involve seasonal access — confirm availability.',
       'Confirm insurance for high-value waterfront homes and elevated properties.',
       'Book early for peak seasons (May–September) and summer tourist traffic.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   worcester: {
@@ -329,7 +329,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Beach condos and vacation homes often involve seasonal access windows — confirm peak and off-season availability.',
       'Confirm insurance for high-value coastal homes and vacation properties.',
       'Book early for peak tourist seasons (May–September) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   talbot: {
@@ -347,7 +347,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Historic waterfront homes may require careful handling — confirm packing and access needs.',
       'Confirm insurance for high-value waterfront homes and vacation properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   caroline: {
@@ -365,7 +365,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Agricultural and rural properties may require longer drive times — confirm access and parking.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dorchester: {
@@ -383,7 +383,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Waterfront and flood-zone properties may require access coordination — confirm loading conditions.',
       'Confirm insurance for high-value homes and elevated properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   garrett: {
@@ -401,7 +401,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Vacation homes and lake properties may involve seasonal access — confirm off-season and peak-season availability.',
       'Confirm insurance for high-value mountain homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and ski-season turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   somerset: {
@@ -419,7 +419,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Waterfront and rural properties may require longer drive times — confirm access and parking.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   kent: {
@@ -437,7 +437,7 @@ export const marylandCountyResearch: Record<string, CuratedCountyResearch> = {
       'Historic waterfront homes may require careful handling — confirm packing and access needs.',
       'Confirm insurance for high-value homes and waterfront properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

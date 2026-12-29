@@ -107,7 +107,7 @@ export const irvingTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Irving delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Irving routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and international household goods common in corporate transferee moves. Send the same inventory to every carrier you compare.',
         'Ask about Las Colinas, airport-corridor, and suburban logistics. Las Colinas high-rises require COI filings, freight elevator reservations, and loading-dock scheduling. Canal-lined streets in the urban village may need shuttle trucks. Valley Ranch and south Irving typically allow straightforward suburban access but still require HOA coordination. These accessorials are standard in Irving — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const irvingTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Irving metro',
       paragraphs: [
-        'Dallas County is the primary jurisdiction for Irving, Las Colinas, Valley Ranch, and the city\'s full urban and suburban footprint. Tarrant County to the west serves Arlington and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Dallas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Las Colinas high-rise protocols and DFW Airport corridor scheduling.',
+        'Dallas County is the primary jurisdiction for Irving, Las Colinas, Valley Ranch, and the city\'s full urban and suburban footprint. Tarrant County to the west serves Arlington and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Dallas County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Las Colinas high-rise protocols and DFW Airport corridor scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, New York, and Florida into north Texas with corporate relocation expertise. Pair a reputable interstate linehaul carrier with a Dallas County local crew for final-mile shuttle service when your Las Colinas building, canal-district street, or HOA-gated community requires it. Cross-link to our Arlington and Grand Prairie guides if you are still deciding between central DFW alternatives.',
       ],
     },
@@ -167,7 +167,7 @@ export const irvingTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

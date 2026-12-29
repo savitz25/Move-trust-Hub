@@ -107,7 +107,7 @@ export const sanAntonioTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a San Antonio delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on San Antonio routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage storage, patio furniture, home-office setups, and military household goods when applicable. Send the same inventory to every carrier you compare.',
         'Ask about historic, military, and suburban logistics. River Walk and King William properties may need shuttle trucks on narrow historic streets. Joint Base San Antonio deliveries require coordination with housing office timelines and base access protocols. Stone Oak and suburban master-planned communities often need HOA move-in scheduling. These accessorials are standard in the San Antonio metro — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For military PCS moves, confirm whether your carrier understands government bill of lading requirements and weight allowance documentation.',
@@ -116,7 +116,7 @@ export const sanAntonioTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the San Antonio metro',
       paragraphs: [
-        'Bexar County is the primary jurisdiction for San Antonio, the River Walk, Alamo Heights, Stone Oak, and the consolidated city\'s full urban and suburban footprint. Comal County to the northeast serves New Braunfels and Canyon Lake spillover for families prioritizing Hill Country access and growing suburban inventory along I-35. Guadalupe County to the east covers Schertz, Cibolo, and Seguin for households comparing affordable suburban alternatives east of the metro core. Our Bexar County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military PCS deliveries and historic-district protocols.',
+        'Bexar County is the primary jurisdiction for San Antonio, the River Walk, Alamo Heights, Stone Oak, and the consolidated city\'s full urban and suburban footprint. Comal County to the northeast serves New Braunfels and Canyon Lake spillover for families prioritizing Hill Country access and growing suburban inventory along I-35. Guadalupe County to the east covers Schertz, Cibolo, and Seguin for households comparing affordable suburban alternatives east of the metro core. Our Bexar County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with military PCS deliveries and historic-district protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, Florida, and Colorado into South Texas. Pair a reputable interstate linehaul carrier with a Bexar County local crew for final-mile shuttle service when your River Walk property, base housing area, or Stone Oak gated community requires it. Cross-link to our Austin and Houston guides if you are still deciding between San Antonio affordability and other Texas metros.',
       ],
     },
@@ -167,7 +167,7 @@ export const sanAntonioTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

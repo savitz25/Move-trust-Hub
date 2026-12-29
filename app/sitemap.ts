@@ -29,6 +29,7 @@ import { isSeoIndexableCompany } from '@/lib/provider/publication';
 import { evaluateCityHubIndexability } from '@/lib/seo/city-indexability';
 import { isSitemapExcludedHoldProfile } from '@/lib/seo/sitemap-hold-profiles';
 import { isIdentityHeldCompany } from '@/lib/verification/identity-hold';
+import { isRedirectedAutoTransportSlug } from '@/lib/seo/auto-transport-profile-redirects';
 import { readProfileSitemapRows, type ProfileSitemapPage } from '@/lib/seo/profile-sitemap-rows';
 import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 
@@ -188,7 +189,8 @@ async function pageSitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   // Only the two Quote Check tools are indexable. A pasted report is not a URL.
-  const indexableCoreRoutes = coreStaticRoutes.filter((route) => {
+  // One entry per URL: the guide list and the explicit list both carry /resources/routes.
+  const indexableCoreRoutes = [...new Set(coreStaticRoutes)].filter((route) => {
     if (!route.startsWith('/tools/move-quote-check')) return true;
     return route === '/tools/move-quote-check' || route === '/tools/move-quote-check/compare';
   });
@@ -238,8 +240,9 @@ async function pageSitemap(): Promise<MetadataRoute.Sitemap> {
       priority: getCityHubSitemapPriority(market.priority, market.slug),
     }));
 
+  // Redirected duplicates (MOVE-GOOGLE-SEO-RECOVERY-001) are not listed: a sitemap URL must resolve.
   const autoTransportPages = autoTransportCompanies
-    .filter((company) => isSeoIndexableCompany(company))
+    .filter((company) => isSeoIndexableCompany(company) && !isRedirectedAutoTransportSlug(company.slug))
     .map((company) => ({
     url: `${SITE}/auto-transport/${company.slug}`,
     lastModified: new Date(company.lastUpdated),

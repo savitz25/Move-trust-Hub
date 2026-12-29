@@ -455,8 +455,8 @@ export function buildMoverSchemaNode(
     url: buildMoverUrl(mover, pageUrl),
   };
 
-  const description = mover.shortDescription?.trim();
-  if (description) node.description = description;
+  // A mover's own marketing blurb is not emitted as structured data
+  // (MOVE-GOOGLE-SEO-RECOVERY-001): it is self-description, not a recorded fact.
 
   if (mover.website) node.sameAs = mover.website;
 

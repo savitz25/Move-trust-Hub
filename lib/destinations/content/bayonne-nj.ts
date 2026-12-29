@@ -109,7 +109,7 @@ export const bayonneNjContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bayonne delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on NYC-metro corridors into Hudson County. Use our room-by-room calculator to document cubic feet and estimated weight — include basement storage, rooftop deck furniture, and compact urban layouts common among Brooklyn spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Hudson County and Bayonne peninsula logistics. Row homes on Broadway and side streets may require shuttle trucks when 53-foot trailers cannot navigate block corners. Third-floor walk-ups without elevators frequently trigger stair carries. Waterfront condos may require building elevator reservations and COI documentation. Goethals Bridge and Route 440 commuter peaks affect delivery scheduling May–September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Jersey-bound shipments.',
@@ -118,7 +118,7 @@ export const bayonneNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bayonne corridor',
       paragraphs: [
-        'Hudson County is the primary jurisdiction for Bayonne (ZIP 07002), Jersey City spillover, and the greater peninsula waterfront corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with NYC-metro deliveries, row-home shuttle protocols, and walk-up stair-carry requirements.',
+        'Hudson County is the primary jurisdiction for Bayonne (ZIP 07002), Jersey City spillover, and the greater peninsula waterfront corridor. Our Hudson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with NYC-metro deliveries, row-home shuttle protocols, and walk-up stair-carry requirements.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Hudson County corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your row home, narrow peninsula street, or waterfront condo access requires it. Households still weighing New Jersey corridors should cross-link to our Union City guide for density-and-commute comparison, our Passaic & Elizabeth guide for transportation-hub alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07002.',
         'Bayonne\'s waterfront redevelopment, Hudson-Bergen Light Rail connectivity, and Hudson County\'s position as a NYC-metro affordability anchor shape neighborhood demand across the peninsula. NYC commuters often target row homes within walking distance of light-rail stations. Waterfront buyers cluster in Military Ocean Terminal redevelopment zones. Staten Island spillover households choose Bergen Point for bridge proximity. Wherever you land in Bayonne, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const bayonneNjContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -107,7 +107,7 @@ export const elPasoTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an El Paso delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on El Paso routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common in desert households. Send the same inventory to every carrier you compare.',
         'Ask about military, desert, and hillside logistics. Fort Bliss PCS moves require weight-allowance documentation and coordinated delivery windows with base housing or off-base landlords. Hillside homes on the Northeast and West Side may need shuttle trucks or long carries. Summer loading should be scheduled for morning slots when temperatures exceed 95°F. These accessorials are standard in El Paso — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For PCS relocations, confirm whether your carrier understands government weight allowances and binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const elPasoTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the El Paso metro',
       paragraphs: [
-        'El Paso County is the primary jurisdiction for downtown El Paso, the West Side, East Side, Northeast, and the city\'s full urban and suburban footprint. Hudspeth County to the east serves far West Texas border communities and rural spillover for households in desert ranch properties outside the city core. Our El Paso County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Fort Bliss PCS protocols and desert hillside deliveries.',
+        'El Paso County is the primary jurisdiction for downtown El Paso, the West Side, East Side, Northeast, and the city\'s full urban and suburban footprint. Hudspeth County to the east serves far West Texas border communities and rural spillover for households in desert ranch properties outside the city core. Our El Paso County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Fort Bliss PCS protocols and desert hillside deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Arizona, New Mexico, and Colorado into West Texas on I-10. Pair a reputable interstate linehaul carrier with an El Paso County local crew for final-mile shuttle service when your hillside driveway, narrow desert street, or military housing complex requires it. Cross-link to our Texas statewide hub and Lubbock guide if you are still deciding between border affordability and other West Texas alternatives.',
       ],
     },
@@ -167,7 +167,7 @@ export const elPasoTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

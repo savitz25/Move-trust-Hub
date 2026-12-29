@@ -107,7 +107,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Jacksonville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on northeast Florida routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, boat accessories, porch furniture, and home-office setups common in Jacksonville\'s suburban inventory. Send the same inventory to every carrier you compare.',
         'Ask about military, river, and beach logistics. PCS moves require coordination with housing offices and strict delivery windows. Riverside and San Marco historic homes may need shuttle trucks on narrow oak-canopied streets. Jacksonville Beach, Atlantic Beach, and Neptune Beach deliveries often involve parking permits, tight coastal street access, and weekend traffic on Butler Boulevard and Beach Boulevard. These accessorials are standard in Duval County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For military relocations, confirm whether your carrier accepts government bill-of-lading terms and understands weight-allowance documentation.',
@@ -116,7 +116,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Jacksonville metro',
       paragraphs: [
-        'Duval County is the primary jurisdiction for Jacksonville, Jacksonville Beach, Atlantic Beach, Neptune Beach, and the consolidated city\'s full suburban footprint. St. Johns County to the south serves St. Augustine, Ponte Vedra, and Nocatee spillover for families comparing both sides of the northeast Florida coast. Clay County to the southwest covers Orange Park, Fleming Island, and Middleburg suburbs popular with military and healthcare workers commuting into Jacksonville. Our Duval County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with military housing protocols and beach-community deliveries.',
+        'Duval County is the primary jurisdiction for Jacksonville, Jacksonville Beach, Atlantic Beach, Neptune Beach, and the consolidated city\'s full suburban footprint. St. Johns County to the south serves St. Augustine, Ponte Vedra, and Nocatee spillover for families comparing both sides of the northeast Florida coast. Clay County to the southwest covers Orange Park, Fleming Island, and Middleburg suburbs popular with military and healthcare workers commuting into Jacksonville. Our Duval County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with military housing protocols and beach-community deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Georgia, and Midwest into northeast Florida. Pair a reputable interstate linehaul carrier with a Duval County local crew for final-mile shuttle service when your Riverside historic street, gated community, or beach condo requires it.',
       ],
     },
@@ -162,7 +162,7 @@ export const jacksonvilleFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

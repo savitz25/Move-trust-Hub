@@ -106,7 +106,7 @@ export const meridianIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Meridian delivery',
       paragraphs: [
-        'Verify FMCSA licensing and complaint ratios before booking. Use our room-by-room calculator so every carrier prices the same inventory — the single most effective step to prevent moving-day disputes on popular inbound routes.',
+        'Verify FMCSA registration and the complaint record before booking. Use our room-by-room calculator so every carrier prices the same inventory — the single most effective step to prevent moving-day disputes on popular inbound routes.',
         'Confirm subdivision access early. Meridian\'s rapid growth means many destination addresses sit on streets not yet rated for 53-foot trailers. Reputable carriers will note shuttle truck requirements or long carries from a staging point. Ask your builder or HOA for written move-in rules including approved hours, gate codes, and parking.',
         'Plan around school calendars if you have children. Late-summer delivery windows compete with peak inbound volume across Ada County. A binding not-to-exceed estimate after a virtual walkthrough protects your budget when inventory is complete. Read our scam avoidance guide before paying more than a modest booking deposit.',
       ],
@@ -137,7 +137,7 @@ export const meridianIdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

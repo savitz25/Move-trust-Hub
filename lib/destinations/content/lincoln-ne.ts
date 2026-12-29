@@ -109,7 +109,7 @@ export const lincolnNeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lincoln delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 and Lancaster County corridor routes into Lincoln. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, garage workshop equipment, patio furniture, and outdoor recreation gear common among UNL relocations and Iowa spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Lancaster County and Lincoln logistics. Haymarket walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow blocks near the Pinnacle Bank Arena district. Near South historic streets often need HOA move-day coordination and tree-canopy clearance planning. UNL semester closing clusters (August and December) and summer family relocations (May–September) compress carrier availability along O Street and 27th Street corridors — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Nebraska-bound shipments from Iowa, Kansas, South Dakota, Colorado, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const lincolnNeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lincoln corridor',
       paragraphs: [
-        'Lancaster County is the primary jurisdiction for Lincoln (ZIP 68508) and surrounding capital-city communities along the UNL and I-80 corridors. Our Lancaster County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Haymarket walk-up deliveries, Near South shuttle staging, and Irvingdale corridor suburban accessorial protocols.',
+        'Lancaster County is the primary jurisdiction for Lincoln (ZIP 68508) and surrounding capital-city communities along the UNL and I-80 corridors. Our Lancaster County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Haymarket walk-up deliveries, Near South shuttle staging, and Irvingdale corridor suburban accessorial protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled Great Plains lanes from Iowa, Kansas, Colorado, and Texas into the Lincoln Lancaster corridor. Pair a reputable interstate linehaul carrier with a Lancaster County local crew for final-mile shuttle service when your Haymarket walk-up, Near South narrow street, or Irvingdale cul-de-sac requires it. Households still weighing Nebraska destinations should cross-link to our Omaha guide for economic powerhouse comparison, our Papillion guide for top-ranked Sarpy County suburb inventory, our Gretna guide for explosive growth gateway corridors, our Kearney guide for central I-80 hub stability, our Hastings guide for college-town value comparison, and our Nebraska statewide hub at /moving-to/nebraska for side-by-side comparison before you commit to ZIP 68508.',
         'UNL employment density, state-government stability, and Iowa-Kansas affordable-housing spillover shape neighborhood preferences across Lincoln. University professionals often target Near South and Haymarket for walk-to-campus proximity and downtown retail culture. Families prioritizing suburban inventory gravitate toward Irvingdale and Bethany while preserving Lancaster County school catchments. Texas and California transferees frequently choose corridor ranches for newer-build inventory at lower carrying costs than coastal metros. Wherever you land in Lincoln, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -177,7 +177,7 @@ export const lincolnNeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

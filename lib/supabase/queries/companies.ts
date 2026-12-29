@@ -1,6 +1,7 @@
 import { captureStatementTimeout } from '@/lib/observability/pg-timeout-capture';
 import { associationIntegrity, projectCompanyAssociation } from '@/lib/fmcsa/association-integrity';
 import 'server-only';
+import { bundledSaferHhgAuditForListing } from '@/lib/fmcsa/safer-hhg-audit-20261223';
 
 import { cache } from 'react';
 import { unstable_cache } from 'next/cache';
@@ -232,9 +233,14 @@ function noteProjectionOutcome(columns: string, error: { message?: string; code?
 function saferHhgAuditFields(
   raw: unknown,
   usdot: string | null | undefined,
-  rawMatchesCanonical: boolean
+  rawMatchesCanonical: boolean,
+  listing?: { name?: string | null; fmcsaLegalName?: string | null }
 ): Pick<Company, 'saferHhgAuditCategory' | 'saferHhgAuditOutOfService' | 'saferHhgAuditLookedUpAt'> {
-  const audit = saferHhgAuditFromRaw(raw, usdot ?? null);
+  // No stored audit: the bundled Dec 23 SAFER audit, for this USDOT's own business only
+  // (MOVE-GOOGLE-SEO-RECOVERY-001).
+  const audit =
+    saferHhgAuditFromRaw(raw, usdot ?? null) ??
+    bundledSaferHhgAuditForListing({ usdot, fmcsaRaw: raw, ...listing });
   // An audit with no USDOT of its own takes the carrier record's. Another carrier's is unverified.
   if (audit && !audit.usdot && !rawMatchesCanonical) {
     return {
@@ -365,7 +371,11 @@ export function mapCompanyRow(
     ...saferHhgAuditFields(
       row.fmcsa_raw,
       row.usdot_number as string | null | undefined,
-      rawMatchesCanonical
+      rawMatchesCanonical,
+      {
+        name: typeof row.name === 'string' ? row.name : null,
+        fmcsaLegalName: typeof row.fmcsa_legal_name === 'string' ? row.fmcsa_legal_name : null,
+      }
     ),
     services: fmcsaFields.services,
     entityType: fmcsaFields.entityType,

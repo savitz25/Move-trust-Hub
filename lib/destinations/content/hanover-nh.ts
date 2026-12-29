@@ -109,7 +109,7 @@ export const hanoverNhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hanover delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Grafton County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, academic library collections, and patio furniture common among Dartmouth faculty and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Hanover and Upper Valley logistics — especially winter delivery. College Hill walk-ups frequently require stairwell equipment constraints and shuttle trucks on narrow historic blocks. Rural Etna and Lyme driveways may need long carries and smaller shuttle vehicles. Harsh Upper Valley winters add ice-and-snow accessorials, heated-truck considerations, and rescheduling risk on steep hillside deliveries — confirm your carrier\'s winter protocols in writing. Dartmouth semester closing clusters (May–September) compress carrier availability on I-89 — book early and confirm delivery spread windows.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Hampshire-bound shipments from Massachusetts, New York, Connecticut, and California.',
@@ -118,7 +118,7 @@ export const hanoverNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hanover corridor',
       paragraphs: [
-        'Grafton County is the primary jurisdiction for Hanover town (ZIP 03755), Lebanon, and surrounding Upper Valley communities. Our Grafton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with College Hill walk-up deliveries, rural Upper Valley shuttle accessorial protocols, and winter driveway staging.',
+        'Grafton County is the primary jurisdiction for Hanover town (ZIP 03755), Lebanon, and surrounding Upper Valley communities. Our Grafton County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with College Hill walk-up deliveries, rural Upper Valley shuttle accessorial protocols, and winter driveway staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Hanover and Upper Valley corridor. Pair a reputable interstate linehaul carrier with a Grafton County local crew for final-mile shuttle service when your walk-up, village home, or narrow rural driveway requires it. Households still weighing New Hampshire corridors should cross-link to our Lebanon guide for Dartmouth-Hitchcock Medical Center and tech-corridor comparison, our Dover guide for Seacoast riverside living, our Amherst guide for Hillsborough County school-district prestige, our Merrimack guide for Nashua–Manchester corridor suburbs, our Massachusetts statewide hub, our New York statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03755.',
         'Dartmouth College hiring, Upper Valley healthcare demand, and Massachusetts-New York academic spillover shape neighborhood preferences across Hanover. Faculty and staff often target College Hill and downtown for campus proximity. Families frequently choose Etna and Lyme corridors for village character and school access. Remote workers from California and Connecticut gravitate toward scenic Upper Valley inventory with tax-advantaged carrying costs. Wherever you land in Hanover, equal cubic-footage quotes and written accessorial disclosure — including winter delivery protocols — remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const hanoverNhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

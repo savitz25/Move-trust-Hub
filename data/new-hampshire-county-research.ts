@@ -107,7 +107,7 @@ export const newHampshireCountyResearch: Record<string, CuratedCountyResearch> =
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and multi-floor loading zones.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   belknap: {
@@ -124,7 +124,7 @@ export const newHampshireCountyResearch: Record<string, CuratedCountyResearch> =
       'Tourist traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value lakeside homes and multi-floor loading zones.',
       'Book early for peak tourist seasons (June–August) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   carroll: {
@@ -141,7 +141,7 @@ export const newHampshireCountyResearch: Record<string, CuratedCountyResearch> =
       'Tourist traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and seasonal properties.',
       'Book early for peak tourist seasons (June–October) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sullivan: {
@@ -158,7 +158,7 @@ export const newHampshireCountyResearch: Record<string, CuratedCountyResearch> =
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and rural properties.',
       'Book early for peak seasons (May–September) and month-end lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   coos: {
@@ -175,7 +175,7 @@ export const newHampshireCountyResearch: Record<string, CuratedCountyResearch> =
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and seasonal properties.',
       'Book early for peak tourist seasons (June–October) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
 };

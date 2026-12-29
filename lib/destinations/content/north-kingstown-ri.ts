@@ -109,7 +109,7 @@ export const northKingstownRiContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a North Kingstown delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Washington County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, patio furniture, dock equipment, and basement storage common among coastal-suburban relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Washington County and North Kingstown coastal logistics. Wickford Village harbor streets frequently require shuttle trucks and long carries from narrow blocks. Saunderstown waterfront properties often need dock access coordination. Summer closing clusters (May–September) compress carrier availability on Route 1 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Rhode Island-bound shipments from New York, New Jersey, Massachusetts, and beyond.',
@@ -118,7 +118,7 @@ export const northKingstownRiContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the North Kingstown corridor',
       paragraphs: [
-        'Washington County is the primary jurisdiction for North Kingstown town (ZIP 02852), South Kingstown, and Narragansett. Our Washington County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wickford Village harbor deliveries, Saunderstown waterfront accessorial protocols, and Quonset corridor staging.',
+        'Washington County is the primary jurisdiction for North Kingstown town (ZIP 02852), South Kingstown, and Narragansett. Our Washington County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Wickford Village harbor deliveries, Saunderstown waterfront accessorial protocols, and Quonset corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the North Kingstown Washington County corridor. Pair a reputable interstate linehaul carrier with a Washington County local crew for final-mile shuttle service when your harbor village property, waterfront estate, or narrow coastal street requires it. Households still weighing Rhode Island corridors should cross-link to our East Greenwich guide for upscale Main Street living, our Warwick guide for airport-corridor practicality, our Bristol guide for historic patriotic waterfront, our Newport guide for Gilded Age resort prestige, our New Jersey statewide hub, our New York statewide hub, our Massachusetts statewide hub, and our Rhode Island statewide hub at /moving-to/rhode-island for side-by-side comparison before you commit to ZIP 02852.',
         'Excellent school demand, Wickford Village revitalization, and New York-New Jersey coastal-suburban inbound demand shape neighborhood preferences across North Kingstown. School-focused families often target Saunderstown and Davisville for district access. Harbor-focused buyers gravitate toward Wickford Village waterfront inventory. Quonset corridor professionals frequently choose innovation-corridor neighborhoods for employment proximity. Wherever you land in North Kingstown, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const northKingstownRiContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

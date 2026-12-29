@@ -107,7 +107,7 @@ export const mountJulietTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Mount Juliet delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Middle Tennessee routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage storage, patio furniture, kids\' play equipment, and home-office setups common in Mount Juliet\'s family-oriented inventory. Send the same inventory to every carrier you compare.',
         'Ask about Providence corridor and new-construction logistics. Mount Juliet\'s fastest-growing subdivisions often cannot accommodate 53-foot trailers on interior cul-de-sacs. Providence marketplace weekend traffic on Mt. Juliet Road can delay staging and delivery windows. Lake-community properties may involve longer carries from highway staging points. HOA move-in rules and builder closing-date alignment are standard in Wilson County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For family relocations timed to school-year starts, confirm delivery dates align with enrollment deadlines and utility activation schedules.',
@@ -116,7 +116,7 @@ export const mountJulietTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Mount Juliet area',
       paragraphs: [
-        'Wilson County is the primary jurisdiction for Mount Juliet, Providence, and the I-40 corridor communities east of Nashville. Davidson County to the west serves households commuting into Nashville or requiring staging coordination from a closer urban hub. Our Wilson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with new-construction deliveries, Providence corridor scheduling, and lake-community access.',
+        'Wilson County is the primary jurisdiction for Mount Juliet, Providence, and the I-40 corridor communities east of Nashville. Davidson County to the west serves households commuting into Nashville or requiring staging coordination from a closer urban hub. Our Wilson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with new-construction deliveries, Providence corridor scheduling, and lake-community access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, California, Georgia, and Ohio into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Wilson County local crew for final-mile shuttle service when your subdivision street, lake-access driveway, or Providence townhome complex requires it.',
       ],
     },
@@ -162,7 +162,7 @@ export const mountJulietTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

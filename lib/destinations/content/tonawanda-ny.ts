@@ -109,7 +109,7 @@ export const tonawandaNyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Tonawanda delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-90 corridor routes into Erie County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, kayaks and outdoor gear common among Niagara River corridor relocations, and home-office setups. Send the same inventory to every carrier you compare.',
         'Ask about Erie County and Tonawanda suburban logistics. Sheridan Park, Brighton, and Ken-Ton cul-de-sacs frequently prohibit 53-foot trailers, requiring shuttle trucks staged on arterial roads. North Tonawanda canal-side streets may need narrow-access coordination. Niagara River waterfront blocks can involve long carries from the nearest paved staging point. Winter weather on Western New York corridors (November–March) may extend transit windows — confirm delivery spread clauses in writing. Summer peak when Downstate buyers flood Upstate markets compresses carrier schedules May–September — book early.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New York-bound shipments.',
@@ -118,7 +118,7 @@ export const tonawandaNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Tonawanda corridor',
       paragraphs: [
-        'Erie County is the primary jurisdiction for Tonawanda (ZIP 14150), North Tonawanda, Kenmore, Cheektowaga, Buffalo, and the greater Niagara River Buffalo-metro corridor. Our Erie County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle protocols, winter-weather scheduling, and Buffalo healthcare-corridor corporate relocations.',
+        'Erie County is the primary jurisdiction for Tonawanda (ZIP 14150), North Tonawanda, Kenmore, Cheektowaga, Buffalo, and the greater Niagara River Buffalo-metro corridor. Our Erie County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with suburban shuttle protocols, winter-weather scheduling, and Buffalo healthcare-corridor corporate relocations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the I-90 Western New York corridor. Pair a reputable interstate linehaul carrier with an Erie County local crew for final-mile shuttle service when your cul-de-sac, canal-side street, or waterfront block requires it. Households still weighing Upstate corridors should cross-link to our Cheektowaga guide for budget-friendly Buffalo suburb comparison, our Greece guide for Rochester-area Lake Ontario alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 14150.',
         'Tonawanda\'s Niagara River greenway, Ellicott Creek trail networks, and Buffalo employment spillover shape neighborhood demand across Erie County. Downstate spillover buyers often target Ken-Ton and Brighton school corridors. Waterfront-oriented households cluster near Niagara River blocks and North Tonawanda canal villages. Healthcare professionals frequently choose Sheridan Park and Kenmore for Buffalo hospital commute access. Wherever you land in Erie County, equal cubic-footage quotes and written shuttle and winter-weather accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const tonawandaNyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -124,7 +124,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tulsa-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   payne: {
@@ -141,7 +141,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'University traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and student-related moves before booking.',
       'Book early for peak seasons and semester turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   creek: {
@@ -158,7 +158,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tulsa-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pottawatomie: {
@@ -175,7 +175,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Oklahoma City-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   muskogee: {
@@ -192,7 +192,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   garfield: {
@@ -209,7 +209,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and harvest-season windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   grady: {
@@ -226,7 +226,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Oklahoma City-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   logan: {
@@ -243,7 +243,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Oklahoma City-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washington: {
@@ -260,7 +260,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   bryan: {
@@ -277,7 +277,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and student-related moves before booking.',
       'Book early for peak seasons and semester turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mcclain: {
@@ -294,7 +294,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Oklahoma City-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'le-flore': {
@@ -311,7 +311,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cherokee: {
@@ -328,7 +328,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'University traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and student-related moves before booking.',
       'Book early for peak seasons and semester turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   carter: {
@@ -345,7 +345,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   osage: {
@@ -362,7 +362,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   stephens: {
@@ -379,7 +379,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   kay: {
@@ -396,7 +396,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pittsburg: {
@@ -413,7 +413,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   delaware: {
@@ -430,7 +430,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Lake access and seasonal tourism traffic require advance planning — confirm crew arrival windows.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak tourist seasons and summer relocation windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sequoyah: {
@@ -447,7 +447,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mayes: {
@@ -464,7 +464,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pontotoc: {
@@ -481,7 +481,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'University traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and student-related moves before booking.',
       'Book early for peak seasons and semester turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   okmulgee: {
@@ -498,7 +498,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lincoln: {
@@ -515,7 +515,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Oklahoma City-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mccurtain: {
@@ -532,7 +532,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural and lake access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes and flood/tornado coverage before booking.',
       'Book early for peak tourist seasons and summer relocation windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   ottawa: {
@@ -549,7 +549,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   custer: {
@@ -566,7 +566,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and student-related moves before booking.',
       'Book early for peak seasons and semester turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   garvin: {
@@ -583,7 +583,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   caddo: {
@@ -600,7 +600,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   jackson: {
@@ -617,7 +617,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Military base traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and military relocations before booking.',
       'Book early for peak seasons and PCS windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   seminole: {
@@ -634,7 +634,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   beckham: {
@@ -651,7 +651,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   texas: {
@@ -668,7 +668,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and harvest-season windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   adair: {
@@ -685,7 +685,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mcintosh: {
@@ -702,7 +702,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Lake access and seasonal tourism traffic require advance planning — confirm crew arrival windows.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak seasons and summer relocation windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   woodward: {
@@ -719,7 +719,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   marshall: {
@@ -736,7 +736,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Lake access considerations apply — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak seasons and summer relocation windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pawnee: {
@@ -753,7 +753,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   kingfisher: {
@@ -770,7 +770,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   atoka: {
@@ -787,7 +787,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   craig: {
@@ -804,7 +804,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   choctaw: {
@@ -821,7 +821,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   murray: {
@@ -838,7 +838,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Lake and tourism traffic impacts scheduling — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak tourist seasons and summer relocation windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hughes: {
@@ -855,7 +855,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   haskell: {
@@ -872,7 +872,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   okfuskee: {
@@ -889,7 +889,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   love: {
@@ -906,7 +906,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washita: {
@@ -923,7 +923,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   noble: {
@@ -940,7 +940,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pushmataha: {
@@ -957,7 +957,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   johnston: {
@@ -974,7 +974,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   latimer: {
@@ -991,7 +991,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   nowata: {
@@ -1008,7 +1008,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   blaine: {
@@ -1025,7 +1025,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   woods: {
@@ -1042,7 +1042,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   kiowa: {
@@ -1059,7 +1059,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   major: {
@@ -1076,7 +1076,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   tillman: {
@@ -1093,7 +1093,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   alfalfa: {
@@ -1109,7 +1109,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Cherokee before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1126,7 +1126,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Waurika before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1143,7 +1143,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Coalgate before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1160,7 +1160,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Walters before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1177,7 +1177,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Mangum before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1194,7 +1194,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Beaver before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1211,7 +1211,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Taloga before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1228,7 +1228,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Medford before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1245,7 +1245,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Arnett before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1262,7 +1262,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Cheyenne before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1279,7 +1279,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Buffalo before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1296,7 +1296,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Hollis before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1313,7 +1313,7 @@ export const oklahomaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm route feasibility before booking.',
       'Verify explicit regional service to Boise City before booking.',
       'Storage is very limited — confirm availability if needed.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },

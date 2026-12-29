@@ -109,7 +109,7 @@ export const cliftonNjContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Clifton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on northern New Jersey routes into Clifton. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, basement storage, and home-office setups common among family relocations and NJ Transit commuter households. Send the same inventory to every carrier you compare.',
         'Ask about Passaic County and Clifton corridor logistics. Hillside properties near Garret Mountain may require shuttle trucks when 53-foot trailers cannot navigate narrow grades. Route 3 and Garden State Parkway corridor congestion affects delivery scheduling during rush hour and summer peak season. Denser Main Avenue and Botany Village blocks may need street-parking permits and shuttle staging. School-district-aligned summer closings compress carrier availability May–September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Jersey-bound shipments.',
@@ -118,7 +118,7 @@ export const cliftonNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Clifton corridor',
       paragraphs: [
-        'Passaic County is the primary jurisdiction for Clifton (ZIP 07011), Paterson, Wayne, Little Falls, and the greater Route 3 northern New Jersey corridor. Our Passaic County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with suburban shuttle protocols, hillside staging requirements, and school-season closing coordination.',
+        'Passaic County is the primary jurisdiction for Clifton (ZIP 07011), Paterson, Wayne, Little Falls, and the greater Route 3 northern New Jersey corridor. Our Passaic County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with suburban shuttle protocols, hillside staging requirements, and school-season closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the northern New Jersey corridor. Pair a reputable interstate linehaul carrier with a Passaic County local crew for final-mile shuttle service when your hillside property, narrow subdivision street, or multi-family building requires it. Households still weighing Passaic County corridors should cross-link to our Montclair guide for Essex County arts-suburb comparison, our Morristown guide for Morris County alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07011.',
         'Clifton\'s St. Joseph\'s Health campus adjacency, Route 3 retail and logistics corridor, and Passaic County\'s position between Bergen County premiums and Morris County pricing shape neighborhood demand across the city. Healthcare professionals often target established neighborhoods near major corridors. NJ Transit commuters frequently choose Delawanna and Lakeview for transit proximity. School-focused families cluster in Allwood, Richfield, and tree-lined cul-de-sac blocks. Wherever you land in Passaic County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,7 +157,7 @@ export const cliftonNjContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -107,7 +107,7 @@ export const grandPrairieTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Grand Prairie delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Grand Prairie routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and kids\' play equipment common in family households. Send the same inventory to every carrier you compare.',
         'Ask about lake-area, new-build, and suburban logistics. Joe Pool Lake neighborhoods may need shuttle trucks on narrow winding streets. New-build master-planned communities often prohibit 53-foot trailers on interior cul-de-sacs. Established south Grand Prairie neighborhoods typically allow straightforward trailer access but still require HOA move-in scheduling. These accessorials are standard in central DFW suburbs — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For family relocations timed to the school year, confirm delivery windows in writing and understand binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const grandPrairieTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Grand Prairie metro',
       paragraphs: [
-        'Grand Prairie spans both Dallas County and Tarrant County — placing households within reach of Dallas County movers serving Irving and Dallas proper, and Tarrant County movers serving Arlington and Fort Worth corridors. Ellis County to the south serves far-south suburban spillover for households in growing master-planned communities. Our Dallas and Tarrant County directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with lake-area shuttles and new-build community deliveries.',
+        'Grand Prairie spans both Dallas County and Tarrant County — placing households within reach of Dallas County movers serving Irving and Dallas proper, and Tarrant County movers serving Arlington and Fort Worth corridors. Ellis County to the south serves far-south suburban spillover for households in growing master-planned communities. Our Dallas and Tarrant County directories list checked local and regional movers with public registration records where available and county cost guides — including teams experienced with lake-area shuttles and new-build community deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, Louisiana, and Oklahoma into north Texas. Pair a reputable interstate linehaul carrier with a Dallas or Tarrant County local crew for final-mile shuttle service when your lake-area street, new-build cul-de-sac, or HOA-gated community requires it. Cross-link to our Arlington and Irving guides if you are still deciding between central DFW alternatives.',
       ],
     },
@@ -167,7 +167,7 @@ export const grandPrairieTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

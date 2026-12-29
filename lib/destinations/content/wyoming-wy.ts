@@ -143,7 +143,7 @@ export const wyomingClusterContent: WyomingClusterContent = {
     {
       heading: 'How to choose a mover for your Wyoming relocation',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 and I-25 routes into Wyoming. Use our room-by-room calculator to document cubic feet and estimated weight — include snowmobiles, horse tack, patio furniture, gun safes, and home-office setups common among Western relocations. Send the same inventory to every carrier you compare.',
         'Ask about corridor-specific logistics. F.E. Warren military transfer clusters, Jackson Hole valley shuttle constraints, Powder River Basin scheduling, UW semester peaks, and Yellowstone summer tourism accessorials are legitimate cost drivers that should appear in writing before you book. Reputable carriers disclose mountain-pass experience and winter protocols upfront; vague phone estimates are a red flag.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Wyoming-bound shipments from Colorado, Montana, Utah, Idaho, Texas, California, New York, and Florida.',
@@ -188,7 +188,7 @@ export const wyomingClusterContent: WyomingClusterContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

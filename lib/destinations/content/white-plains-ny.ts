@@ -109,7 +109,7 @@ export const whitePlainsNyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a White Plains delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-287 corridor routes into White Plains. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and corporate relocation contents common among executive transfers and remote-work households. Send the same inventory to every carrier you compare.',
         'Ask about Westchester County and White Plains urban logistics. Downtown high-rises require COI filings, freight elevator reservations, and loading-dock scheduling — often with strict move-in windows and building management coordination. Gedney Way and residential blocks may need shuttle trucks on narrower streets where 53-foot trailers cannot access. Metro-North commuter peak parking limits and month-end corporate relocation turnover compress delivery scheduling May–September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New York-bound shipments.',
@@ -118,7 +118,7 @@ export const whitePlainsNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the White Plains corridor',
       paragraphs: [
-        'Westchester County is the primary jurisdiction for White Plains (ZIP 10601), New Rochelle, Yonkers, and the greater Metro-North corporate corridor. Our Westchester County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise COI protocols, downtown shuttle staging, and historic residential final-mile deliveries.',
+        'Westchester County is the primary jurisdiction for White Plains (ZIP 10601), New Rochelle, Yonkers, and the greater Metro-North corporate corridor. Our Westchester County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with high-rise COI protocols, downtown shuttle staging, and historic residential final-mile deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New Jersey, Pennsylvania, Florida, and California into the Westchester NYC-metro corridor. Pair a reputable interstate linehaul carrier with a Westchester County local crew for final-mile shuttle service when your high-rise building, historic Tudor block, or tight downtown street requires it. Households still weighing Downstate corridors should cross-link to our New Rochelle guide for coastal revitalization alternatives, our Massapequa Park guide for Long Island LIRR comparison, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 10601.',
         'White Plains\' Fortune 500 regional headquarters density, Metro-North express connectivity, and Westchester County\'s position as Manhattan\'s premier corporate suburban market shape neighborhood demand across the county. Corporate executives often target downtown high-rise and Metro-North-adjacent inventory. Healthcare professionals cluster near Westchester Medical Center corridors. Remote workers from California and Florida frequently choose walkable downtown condos with home-office capacity. Wherever you land in Westchester County, equal cubic-footage quotes and written COI and accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,7 +157,7 @@ export const whitePlainsNyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

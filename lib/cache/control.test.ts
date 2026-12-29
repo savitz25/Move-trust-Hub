@@ -30,6 +30,12 @@ test('Florida HTML CDN TTL is 60s, not the 86400 default', () => {
 
 test('New Jersey HTML CDN TTL matches Florida force-dynamic snapshot pages', () => {
   assert.equal(htmlCacheSecondsForPath('/new-jersey', 86_400), 60);
+  // MOVE-GOOGLE-SEO-RECOVERY-001: /florida subpages follow the hub's 60s policy; share-og keeps 3600.
+  for (const sub of ['/florida/registrations', '/florida/verified-links', '/florida/moving-brokers']) {
+    assert.equal(htmlCacheSecondsForPath(sub, 86_400), 60, sub);
+  }
+  assert.equal(htmlCacheSecondsForPath('/florida/share-og', 86_400), 3600);
+  assert.equal(htmlCacheSecondsForPath('/floridaville', 86_400), 86_400);
 });
 
 test('homepage and other public HTML keep the default CDN TTL', () => {

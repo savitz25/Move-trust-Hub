@@ -109,7 +109,7 @@ export const venturaOxnardCaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Ventura County delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on Highway 101 corridors into Ventura County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Ventura hillside homes, Oxnard agricultural properties, and Camarillo HOA communities each create different accessorial profiles — disclose them early.',
         'Ask about Ventura County logistics and coastal accessorials. New construction in Camarillo, Santa Paula, and Port Hueneme may prohibit 53-foot trailers, requiring shuttle trucks from 101 frontage staging areas. Port-adjacent Oxnard neighborhoods can involve industrial-traffic delivery windows. Coastal properties along PCH may require smaller equipment and tide-aware scheduling. Confirm whether your quote includes direct Ventura County delivery or Los Angeles warehouse consolidation with a final-mile shuttle. Corporate relocations and military transfers often involve tight closing-date windows — get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Ventura County-bound shipments.',
@@ -118,7 +118,7 @@ export const venturaOxnardCaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Ventura County metro',
       paragraphs: [
-        'Ventura County is the primary jurisdiction for Ventura, Oxnard, Camarillo, Thousand Oaks, Simi Valley, Fillmore, and Santa Paula — a county that stretches from the Santa Monica Mountains to the Los Padres National Forest foothills. Many inbound households compare quotes across the coastal cities and Conejo Valley suburbs before choosing a final address. Our Ventura County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Ventura County is the primary jurisdiction for Ventura, Oxnard, Camarillo, Thousand Oaks, Simi Valley, Fillmore, and Santa Paula — a county that stretches from the Santa Monica Mountains to the Los Padres National Forest foothills. Many inbound households compare quotes across the coastal cities and Conejo Valley suburbs before choosing a final address. Our Ventura County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Arizona, intrastate California, and the Pacific Northwest into Ventura County via I-5 and Highway 101. Pair a reputable interstate linehaul carrier with a Ventura County local crew for final-mile shuttle service when your Camarillo subdivision, Ventura hillside property, or Oxnard agricultural lot requires it. Compare Ventura/Oxnard against San Diego for biotech-and-beach South County living, Palmdale/Lancaster for high-desert LA County affordability, and Redding for Northern California outdoor gateway lifestyle — all linked from /moving-to/california.',
       ],
     },
@@ -150,7 +150,7 @@ export const venturaOxnardCaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

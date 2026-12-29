@@ -107,7 +107,7 @@ export const chattanoogaTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Chattanooga delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast Tennessee routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, kayak and bike gear, porch furniture, and home-office setups common in Chattanooga\'s outdoor-oriented inventory. Send the same inventory to every carrier you compare.',
         'Ask about mountain and riverfront logistics. Lookout Mountain and Signal Mountain homes may need shuttle trucks on steep grades with limited turnaround space. North Shore and downtown riverfront condos often involve parking permits, elevator reservations, and weekend festival traffic on the Walnut Street Bridge corridor. St. Elmo\'s historic streets reward carriers who understand narrow oak-canopied access. These accessorials are standard in Hamilton County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations into Volkswagen or Amazon-adjacent employment centers, confirm delivery windows align with lease start dates and building move-in rules.',
@@ -116,7 +116,7 @@ export const chattanoogaTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Chattanooga metro',
       paragraphs: [
-        'Hamilton County is the primary jurisdiction for Chattanooga, East Brainerd, Hixson, Ooltewah, and Lookout Mountain communities on both sides of the Tennessee–Georgia line. Bradley County to the northeast serves Cleveland and Charleston spillover for families comparing the greater Chattanooga employment basin. Our Hamilton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mountain-grade shuttle protocols and riverfront downtown deliveries.',
+        'Hamilton County is the primary jurisdiction for Chattanooga, East Brainerd, Hixson, Ooltewah, and Lookout Mountain communities on both sides of the Tennessee–Georgia line. Bradley County to the northeast serves Cleveland and Charleston spillover for families comparing the greater Chattanooga employment basin. Our Hamilton County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with mountain-grade shuttle protocols and riverfront downtown deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Atlanta, Chicago, Detroit, and the Northeast into Southeast Tennessee. Pair a reputable interstate linehaul carrier with a Hamilton County local crew for final-mile shuttle service when your Lookout Mountain driveway, gated Ooltewah subdivision, or North Shore condo requires it.',
       ],
     },
@@ -162,7 +162,7 @@ export const chattanoogaTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

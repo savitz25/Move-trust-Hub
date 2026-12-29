@@ -106,7 +106,7 @@ export const eagleIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Eagle delivery',
       paragraphs: [
-        'Premium destinations demand careful checking. Start with FMCSA verification, then filter for carriers experienced with shuttle logistics, fragile goods handling, and multi-crew unload days. Move Trust Hub combines federal safety data with Google, BBB, and Trustpilot signals so you can research before sales calls begin.',
+        'Premium destinations demand careful checking. Start with FMCSA verification, then filter for carriers experienced with shuttle logistics, fragile goods handling, and multi-crew unload days. Move Trust Hub shows federal safety data so you can research before sales calls begin.',
         'Walk your access path before quoting. Gated communities, curved foothill driveways, low tree canopies, and gravel approaches may prevent 53-foot trailers from reaching the garage. Reputable carriers document shuttle truck needs, long carries, and piano or safe handling in writing. Under-disclosed access is the leading cause of invoice disputes on Eagle deliveries.',
         'Consider valuation and packing tiers carefully. High-end furnishings justify full-value protection and professional packing for antiques, wine collections, and oversized art. Binding not-to-exceed estimates after a video survey are especially valuable when inventory volume and accessorials are both elevated. Read our scam avoidance guide before paying more than a modest booking deposit.',
       ],
@@ -137,7 +137,7 @@ export const eagleIdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

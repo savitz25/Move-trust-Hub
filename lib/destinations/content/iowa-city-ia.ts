@@ -109,7 +109,7 @@ export const iowaCityIaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Iowa City delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 corridor routes into Johnson County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, book collections, and patio furniture common among academic relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Johnson County and Iowa City university-town logistics. Northside and Goosetown narrow streets frequently need street-parking permits and shuttle trucks when 53-foot trailers cannot access historic blocks. University of Iowa August move-in season compresses carrier availability across Johnson County — book early and confirm delivery spread windows in writing. Hickory Hill cul-de-sacs may require shuttle staging on Melrose Avenue corridors. Faculty hiring cycles (May–August) align with peak demand — document academic start dates when scheduling delivery.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Iowa-bound shipments from Illinois, New York, California, and beyond.',
@@ -118,7 +118,7 @@ export const iowaCityIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Iowa City corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Iowa City (ZIP 52240), Coralville, North Liberty, and surrounding university-corridor communities. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Northside historic-district carries, Goosetown narrow-street accessorials, and University of Iowa calendar scheduling.',
+        'Johnson County is the primary jurisdiction for Iowa City (ZIP 52240), Coralville, North Liberty, and surrounding university-corridor communities. Our Johnson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Northside historic-district carries, Goosetown narrow-street accessorials, and University of Iowa calendar scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Northside Victorian, Goosetown duplex, or Hickory Hill cul-de-sac requires it. Households still weighing Iowa destinations should cross-link to our Des Moines guide for capital-city insurance-sector comparison, our Ankeny guide for Polk County school-suburb growth, our West Des Moines guide for Jordan Creek corporate corridors, our Waukee guide for Dallas County trail inventory, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 52240.',
         'University hiring volume, literary-community culture, and Illinois academic spillover shape neighborhood preferences across Iowa City. Faculty and staff often target Northside for walkable Victorian living near campus. Young professionals frequently choose Goosetown and downtown-adjacent corridors for duplex density and pedestrian-mall access. Families prioritizing schools gravitate toward Hickory Hill and Devonian corridor inventory. Wherever you land in Iowa City, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const iowaCityIaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

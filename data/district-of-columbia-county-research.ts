@@ -22,7 +22,7 @@ export const districtOfColumbiaCountyResearch: Record<string, CuratedCountyResea
       'Government and diplomatic relocations may require security clearances, ID checks, and restricted loading windows — verify crew credentials and scheduling with building management early.',
       'High-rise apartment moves in Navy Yard, NoMa, and downtown often need COI (certificate of insurance) and freight-elevator booking; request these documents from your mover upfront.',
       'Joint Base Anacostia-Bolling and federal PCS turnover drive peak demand May-September — book 4-6 weeks ahead for military and agency relocations.',
-      'Rowhouse moves in Georgetown, Capitol Hill, and Adams Morgan require narrow-street logistics; confirm shuttle-truck or parking solutions and obtain multiple FMCSA-verified estimates.',
+      'Rowhouse moves in Georgetown, Capitol Hill, and Adams Morgan require narrow-street logistics; confirm shuttle-truck or parking solutions and obtain multiple written estimates.',
     ],
   },
 };

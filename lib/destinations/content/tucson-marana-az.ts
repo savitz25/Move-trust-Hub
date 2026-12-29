@@ -107,7 +107,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Tucson or Marana delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors. Use our room-by-room calculator — prefill destination ZIP 85701 for Tucson context — to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Tucson deliveries into downtown lofts, historic adobe homes with narrow doorways, Catalina Foothills properties on graded driveways, and Marana new-build streets with HOA move-in rules each create different accessorial profiles — disclose them early.',
         'Ask about southern Arizona logistics. Summer heat limits loading to early-morning hours; monsoon season can delay I-10 deliveries — confirm spread windows in your contract. Foothills driveways, Marana HOA move-in rules, and downtown elevator reservations are legitimate cost drivers that should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arizona-bound shipments.',
@@ -117,7 +117,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
       heading: 'County-level mover coverage across the Tucson metro and Marana corridor',
       paragraphs: [
         'Pima County covers Tucson, Marana, Oro Valley, and southern suburbs from desert floor to Catalina Foothills elevations. Marana\'s northwest I-10 corridor adds fast-growing master-planned options for families seeking newer construction below Phoenix price tags.',
-        'Our county directories list checked movers with FMCSA licensing, Google ratings, and cost guides. Compare Tucson against Phoenix, Scottsdale, and Gilbert guides at /moving-to/arizona — Tucson wins on mountain scenery and lower costs; Phoenix wins on job density. Interstate shipments crossing state lines require FMCSA-licensed carriers; verify licensing before deposit.',
+        'Our county directories list checked movers with public registration records where available and cost guides. Compare Tucson against Phoenix, Scottsdale, and Gilbert guides at /moving-to/arizona — Tucson wins on mountain scenery and lower costs; Phoenix wins on job density. Interstate shipments crossing state lines require FMCSA-licensed carriers; verify licensing before deposit.',
       ],
     },
   ],
@@ -148,7 +148,7 @@ export const tucsonMaranaAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

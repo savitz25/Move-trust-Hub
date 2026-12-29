@@ -108,7 +108,7 @@ export const centertonArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Centerton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-49 corridors into Benton County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Centerton deliveries into brand-new subdivisions, Decatur-area acreage properties, and Highfill-adjacent developments each create different accessorial profiles — disclose them early.',
         'Ask about NWA new-build logistics. Centerton subdivisions in active construction phases frequently prohibit 53-foot trailers on unfinished streets, requiring shuttle trucks from I-49 frontage roads or nearby staging lots. HOA communities require advance move-in scheduling, gate codes, and certificate-of-insurance paperwork naming the property manager. Builder closings often cluster on Fridays — confirm whether your carrier can accommodate tight delivery windows without overtime surcharges. Summer Saturday traffic between Centerton and Bentonville retail corridors can affect crew arrival times. Fewer carriers operate dedicated Arkansas lanes than Texas routes; verify direct Benton County delivery versus regional hub consolidation.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -118,7 +118,7 @@ export const centertonArContent: CityHubContent = {
       heading: 'County-level mover coverage across the Centerton area',
       paragraphs: [
         'Centerton sits in Benton County alongside Bentonville, Rogers, Bella Vista, Cave Springs, and Highfill — all sharing carrier lanes on I-49 and Highway 102. Washington County, south and east, covers Fayetteville and Springdale where many Centerton commuters work; confirm whether your carrier prices final delivery in Benton or Washington County when your employer address differs from your home closing.',
-        'Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Centerton new-build subdivision requires it. Compare Centerton against Bentonville for corporate corridor proximity, Rogers for Pinnacle Hills family amenities, and Bella Vista for recreational lake-and-golf lifestyle — all linked from /moving-to/arkansas.',
+        'Our Benton County directory lists local and regional movers with public registration records where available and county cost guides. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Centerton new-build subdivision requires it. Compare Centerton against Bentonville for corporate corridor proximity, Rogers for Pinnacle Hills family amenities, and Bella Vista for recreational lake-and-golf lifestyle — all linked from /moving-to/arkansas.',
       ],
     },
   ],
@@ -155,7 +155,7 @@ export const centertonArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

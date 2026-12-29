@@ -110,7 +110,7 @@ export const flowoodMsContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Flowood delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast corridors into Rankin County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Louisiana and Alabama spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Flowood and Jackson Metro logistics. Newer subdivisions frequently require shuttle trucks and careful staging on cul-de-sac streets. Gated communities may need long carries from street parking and HOA move-in scheduling. Louisiana and Alabama corporate transfer clusters (May–September) compress carrier availability on I-55 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Mississippi-bound shipments from Louisiana, Alabama, Tennessee, and beyond.',
@@ -119,7 +119,7 @@ export const flowoodMsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Flowood corridor',
       paragraphs: [
-        'Rankin County is the primary jurisdiction for Flowood city (ZIP 39232), Brandon, Pearl, and surrounding Jackson Metro east-side communities. Our Rankin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with subdivision shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
+        'Rankin County is the primary jurisdiction for Flowood city (ZIP 39232), Brandon, Pearl, and surrounding Jackson Metro east-side communities. Our Rankin County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with subdivision shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Louisiana and Alabama origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Louisiana, Alabama, Tennessee, Texas, and Florida into the Flowood Jackson Metro corridor. Pair a reputable interstate linehaul carrier with a Rankin County local crew for final-mile shuttle service when your subdivision property, gated community, or narrow street requires it. Households still weighing Mississippi corridors should cross-link to our Brandon guide for lakeside family community comparison, our Madison guide for A+ school suburb prestige, our Ridgeland guide for upscale reservoir living, our Jackson guide for state-capital employment density, and our Mississippi statewide hub at /moving-to/mississippi for side-by-side comparison before you commit to ZIP 39232.',
         'Healthcare-commercial convenience, Lakeland Drive retail access, and short Jackson commutes shape neighborhood preferences across Flowood. Medical professionals often target Merit Health River Oaks-adjacent subdivisions for employment proximity. Families gravitate toward Dogwood and Lakeland Commons for Rankin County school access and retail walkability. Corporate professionals frequently choose Flowood Drive corridors for I-55 and Lakeland Drive commute flexibility. Wherever you land in Flowood, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -173,7 +173,7 @@ export const flowoodMsContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

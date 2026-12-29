@@ -109,7 +109,7 @@ export const elkinsWvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Elkins delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on US-33 and US-219 corridors into Randolph County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, outdoor gear collections common among mountain relocations, antique furniture typical of historic-home purchases, and home-office setups among Ascend WV remote-work households. Send the same inventory to every carrier you compare.',
         'Ask about Randolph County and Elkins-specific logistics. Historic downtown streets may prohibit 53-foot trailers, requiring shuttle staging on US-33 or US-219 commercial lots. Hillside and forest-adjacent properties frequently involve long carries from the nearest paved road. Mountain-grade driveways cannot always accommodate full-size linehaul equipment — confirm truck size limits before booking. Winter weather on US-33 can delay deliveries November through March; summer and fall tourism peaks compress carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for West Virginia-bound shipments.',
@@ -118,7 +118,7 @@ export const elkinsWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Elkins corridor',
       paragraphs: [
-        'Randolph County is the primary jurisdiction for Elkins (ZIP 26241), Beverly, Mill Creek, Harman, and the greater US-33 Monongahela National Forest corridor. Our Randolph County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-home deliveries, mountain-road shuttle staging, and forest-adjacent long-carry protocols.',
+        'Randolph County is the primary jurisdiction for Elkins (ZIP 26241), Beverly, Mill Creek, Harman, and the greater US-33 Monongahela National Forest corridor. Our Randolph County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with historic-home deliveries, mountain-road shuttle staging, and forest-adjacent long-carry protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Pennsylvania, Ohio, Maryland, and North Carolina into the central Appalachian highlands. Pair a reputable interstate linehaul carrier with a Randolph County local crew for final-mile shuttle service when your historic downtown property, hillside home, or rural acreage requires it. Households still weighing mountain corridors should cross-link to our Lewisburg guide for Greenbrier Valley arts-and-resort comparison, our Morgantown guide for WVU research-market alternatives, our Bridgeport guide for I-79 suburban schools, our Roanoke guide for Blue Ridge valley pricing context, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 26241.',
         'Elkins\' Davis Medical Center, mountain-tourism economy, and Randolph County government employment shape neighborhood demand across the county. Healthcare professionals often target established neighborhoods near the hospital campus. Remote workers cluster in downtown historic inventory and renovated homes with fiber-ready access. Retirees frequently choose walkable Randolph Avenue proximity. Outdoor-oriented families target Mill Creek and Beverly for school-community balance with forest access. Wherever you land in Randolph County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -217,7 +217,7 @@ export const elkinsWvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

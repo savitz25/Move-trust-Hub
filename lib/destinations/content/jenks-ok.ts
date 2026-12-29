@@ -108,7 +108,7 @@ export const jenksOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Jenks delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on popular inbound routes into Tulsa County\'s premium suburbs. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Jenks deliveries into riverfront custom homes with long driveways, HOA-governed communities with strict move windows, and multi-level properties with finished basements each require different accessorial planning.',
         'Ask about Jenks-specific logistics before booking. Riverwalk-area condos and townhomes may require elevator reservations and COI paperwork. Waterfront HOAs frequently mandate advance scheduling, approved move-in hours, and gate escort protocols. Summer heat limits loading productivity June through August. Tornado season (April–June) warrants flexible delivery language. Reputable carriers disclose shuttle requirements when 53-foot trailers cannot reach cul-de-sac or river-lot driveways.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments into premium suburban destinations.',
@@ -118,7 +118,7 @@ export const jenksOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Jenks area',
       paragraphs: [
         'Jenks sits in Tulsa County along the Arkansas River, with immediate proximity to Creek County communities like Bixby that share commute patterns and carrier lanes. Tulsa County handles the majority of Jenks deliveries including Riverwalk, aquarium-adjacent neighborhoods, and established south-side streets. Creek County covers southern growth corridors where some Jenks commuters work or where dual-location households store overflow goods.',
-        'Our Tulsa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the Tulsa metro. Compare Jenks against Broken Arrow for Rose District affordability and against Tulsa for urban loft and Deco District constraints, each linked from /moving-to/oklahoma.',
+        'Our Tulsa County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the Tulsa metro. Compare Jenks against Broken Arrow for Rose District affordability and against Tulsa for urban loft and Deco District constraints, each linked from /moving-to/oklahoma.',
         'Premium Jenks households often have larger inventories — finished basements, patio kitchens, garage gym equipment, and boat or water-sport gear stored near the river. Document all of these in your calculator inventory. If your destination sits in a gated riverfront community, request written HOA move rules and share them with every carrier you compare so quotes reflect the same accessorial assumptions.',
       ],
     },
@@ -144,7 +144,7 @@ export const jenksOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

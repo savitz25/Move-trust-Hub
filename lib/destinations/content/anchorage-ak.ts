@@ -113,7 +113,7 @@ export const anchorageAkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Anchorage delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Alaska-bound corridors into Anchorage. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, outdoor gear, and home-office setups common among Washington and California spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Anchorage and Alaska Highway logistics. Lower 48 shipments transit Canada via the Alaska Highway or consolidate at Pacific Northwest ports for marine connectors — confirm whether your quote includes Canada transit permits, border-crossing scheduling, and summer-window delivery commitments. Hillside properties frequently require shuttle trucks and careful staging on steep driveways. Joint Base PCS peaks (May–August) compress carrier availability on Washington and California routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alaska-bound shipments from Washington, California, Texas, and Colorado.',
@@ -124,7 +124,7 @@ export const anchorageAkContent: CityHubContent = {
     {
       heading: 'Borough-level mover coverage across the Anchorage corridor',
       paragraphs: [
-        'The Municipality of Anchorage is the primary jurisdiction for Anchorage city (ZIP 99501) and Eagle River. Our Anchorage Borough directory lists local and regional movers with FMCSA licensing, Google ratings, and borough cost guides — including teams experienced with Hillside shuttle deliveries, Alaska Highway cross-state coordination, and Joint Base PCS closing alignment from Washington and California origins.',
+        'The Municipality of Anchorage is the primary jurisdiction for Anchorage city (ZIP 99501) and Eagle River. Our Anchorage Borough directory lists local and regional movers with public registration records where available and borough cost guides — including teams experienced with Hillside shuttle deliveries, Alaska Highway cross-state coordination, and Joint Base PCS closing alignment from Washington and California origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Washington, California, Texas, and Colorado into the Anchorage Road System corridor. Pair a reputable interstate linehaul carrier with a Municipality local crew for final-mile shuttle service when your Hillside property, steep driveway, or winter access window requires it. Households still weighing Alaska corridors should cross-link to our Wasilla guide for Mat-Su Valley family affordability, our Palmer guide for agricultural charm, our Fairbanks guide for Interior university culture, our Juneau guide for state-capital government employment, and our Alaska statewide hub at /moving-to/alaska for side-by-side comparison before you commit to ZIP 99501.',
         'Urban-suburban living, medical-hub employment, and defense-sector hiring shape neighborhood preferences across Anchorage. Families often target South Anchorage and Turnagain for school access and practical final-mile logistics. Healthcare professionals gravitate toward midtown and hospital-adjacent blocks for Providence and ANTHC proximity. Outdoor-oriented households frequently choose Hillside inventory with Chugach trail connectivity despite steeper accessorial requirements. Wherever you land in Anchorage, equal cubic-footage quotes and written Alaska Highway transit disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -173,7 +173,7 @@ export const anchorageAkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

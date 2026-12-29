@@ -107,7 +107,7 @@ export const arlingtonTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Arlington delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Arlington routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common in suburban DFW households. Send the same inventory to every carrier you compare.',
         'Ask about entertainment-district, suburban, and event-traffic logistics. Properties near AT&T Stadium may face parking and access restrictions during game weekends. New-build subdivisions in north Arlington may need shuttle trucks on narrow streets. Established south Arlington neighborhoods often allow straightforward trailer access but still require HOA move-in scheduling. These accessorials are standard in central DFW — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For corporate relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const arlingtonTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Arlington metro',
       paragraphs: [
-        'Tarrant County is the primary jurisdiction for Arlington, the entertainment district, south and north Arlington, and central DFW\'s suburban footprint. Dallas County to the east serves Irving and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Tarrant County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with entertainment-district scheduling and suburban new-build deliveries.',
+        'Tarrant County is the primary jurisdiction for Arlington, the entertainment district, south and north Arlington, and central DFW\'s suburban footprint. Dallas County to the east serves Irving and Grand Prairie spillover for households straddling the Dallas–Tarrant border. Our Tarrant County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with entertainment-district scheduling and suburban new-build deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Illinois, Louisiana, and Oklahoma into north Texas. Pair a reputable interstate linehaul carrier with a Tarrant County local crew for final-mile shuttle service when your new-build street, HOA-gated community, or entertainment-district property requires it. Cross-link to our Irving and Grand Prairie guides if you are still deciding between central Tarrant County alternatives.',
       ],
     },
@@ -167,7 +167,7 @@ export const arlingtonTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

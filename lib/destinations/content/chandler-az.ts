@@ -107,7 +107,7 @@ export const chandlerAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Chandler delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Chandler deliveries into downtown historic properties, Ocotillo lakefront homes with garage workshops, and Intel-corridor townhomes each create different accessorial profiles — disclose home office equipment, lab-adjacent electronics, and patio living sets early.',
         'Ask about Silicon Desert and Chandler-specific logistics. Corporate relocation windows tied to Intel and tech-campus start dates compress delivery scheduling — confirm your carrier\'s flexibility for employer-mandated move dates. Summer heat from June through August limits loading and unloading to early-morning windows when pavement temperatures exceed safe working limits. HOA-governed subdivisions in Ocotillo, Fulton Ranch, and Andersen Springs require move-in certificates, COI paperwork, designated weekday windows, and sometimes shuttle trucks when streets prohibit 53-foot trailers. Downtown Chandler infill properties may involve narrow access and parking permits. Monsoon-season contingency language protects both parties when July–September storms delay delivery.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arizona-bound shipments into Chandler\'s engineering-focused housing market.',
@@ -116,7 +116,7 @@ export const chandlerAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Chandler corridor',
       paragraphs: [
-        'Chandler sits within Maricopa County in the East Valley, bordered by Tempe to the west, Mesa and Gilbert to the north, and Queen Creek to the southeast. The Intel Ocotillo campus and Price Road tech corridor form the economic spine of the Silicon Desert. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle corporate relocations and HOA logistics common in Chandler\'s master-planned communities.',
+        'Chandler sits within Maricopa County in the East Valley, bordered by Tempe to the west, Mesa and Gilbert to the north, and Queen Creek to the southeast. The Intel Ocotillo campus and Price Road tech corridor form the economic spine of the Silicon Desert. Our Maricopa County directory lists local and regional movers with public registration records where available and cost guides — many handle corporate relocations and HOA logistics common in Chandler\'s master-planned communities.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Chandler against Gilbert for top-ranked school districts minutes north, Queen Creek for fast-growing upscale suburban alternatives, Tempe for ASU corridor urban energy, and Phoenix for major-metro downtown scale — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your Ocotillo gated community, downtown historic property, or new-build subdivision requires final-mile shuttle service.',
       ],
     },
@@ -154,7 +154,7 @@ export const chandlerAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

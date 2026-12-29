@@ -106,7 +106,7 @@ export const stAugustineFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a St. Augustine delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on northeast Florida coastal routes. Use our room-by-room calculator to document cubic feet and estimated weight — include porch furniture, antique case goods, and garage storage common in Northeast homes headed to Florida retirement communities. Send the same inventory to every carrier you compare.',
         'Ask about historic-district and beach logistics. Colonial-era streets around the Plaza de la Constitución and St. George Street frequently require shuttle trucks, hand-carry distances, and morning delivery windows before pedestrian crowds peak. Anastasia Island and Vilano Beach condos may require certificates of insurance naming the building and freight elevator reservations. Ponte Vedra gated communities often restrict trailer access at entrance gates. These accessorials are standard in St. Johns County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how valuable your household antiques may be.',
@@ -115,7 +115,7 @@ export const stAugustineFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the St. Augustine corridor',
       paragraphs: [
-        'St. Johns County is the primary jurisdiction for St. Augustine, Ponte Vedra, Nocatee, and World Golf Village, with Flagler County to the south serving Palm Coast and Marineland spillover for families comparing both sides of the northeast Florida coast. Our St. Johns County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with historic-district shuttle protocols and beach-condo elevator rules.',
+        'St. Johns County is the primary jurisdiction for St. Augustine, Ponte Vedra, Nocatee, and World Golf Village, with Flagler County to the south serving Palm Coast and Marineland spillover for families comparing both sides of the northeast Florida coast. Our St. Johns County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with historic-district shuttle protocols and beach-condo elevator rules.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Georgia, and Midwest into northeast Florida. Pair a reputable interstate linehaul carrier with a St. Johns County local crew for final-mile shuttle service when your historic-district address or gated community requires it.',
       ],
     },
@@ -148,7 +148,7 @@ export const stAugustineFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

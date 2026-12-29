@@ -109,7 +109,7 @@ export const portsmouthNhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Portsmouth delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Rockingham County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage contents, patio furniture, and waterfront equipment common among Seacoast prestige relocations. Send the same inventory to every carrier you compare.',
         'Ask about Portsmouth Seacoast logistics. Historic-district properties frequently require shuttle trucks on narrow downtown blocks. Waterfront deliveries may need dock or long-carry accessorials. Summer tourism peaks (June–August) compress carrier availability on I-95 and Route 1 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Hampshire-bound shipments from Massachusetts, New York, Connecticut, and beyond.',
@@ -118,7 +118,7 @@ export const portsmouthNhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Portsmouth corridor',
       paragraphs: [
-        'Rockingham County is the primary jurisdiction for Portsmouth city (ZIP 03801) and surrounding Seacoast communities. Our Rockingham County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Portsmouth historic-district shuttle deliveries, waterfront accessorial protocols, and summer tourism scheduling coordination.',
+        'Rockingham County is the primary jurisdiction for Portsmouth city (ZIP 03801) and surrounding Seacoast communities. Our Rockingham County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Portsmouth historic-district shuttle deliveries, waterfront accessorial protocols, and summer tourism scheduling coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, Connecticut, and California into the Portsmouth Seacoast corridor. Pair a reputable interstate linehaul carrier with a Rockingham County local crew for final-mile shuttle service when your historic walk-up, narrow downtown street, or waterfront property requires it. Households still weighing New Hampshire corridors should cross-link to our Nashua guide for border-commuter comparison, our Manchester guide for urban Millyard living, our Concord guide for capital-region stability, our Rhode Island statewide hub for coastal comparison, our Massachusetts statewide hub, and our New Hampshire statewide hub at /moving-to/new-hampshire for side-by-side comparison before you commit to ZIP 03801.',
         'Seacoast lifestyle demand, biotech corridor hiring, and Massachusetts North Shore spillover shape neighborhood preferences across Portsmouth. Waterfront buyers often target South End and downtown-adjacent inventory. Families frequently choose West End Victorians for school proximity and neighborhood character. Hybrid commuters gravitate toward Pease Tradeport corridor subdivisions. Wherever you land in Portsmouth, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const portsmouthNhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

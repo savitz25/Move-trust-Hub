@@ -107,7 +107,7 @@ export const gardenCityBeachScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Garden City Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on coastal Carolina routes. Use our room-by-room calculator to document cubic feet and estimated weight — include rental furniture, beach chairs, outdoor dining sets, and garage workshop contents that Midwest and Northeast households often bring south. Send the same inventory to every carrier you compare.',
         'Ask about pier-village and dual-county logistics. Garden City Beach streets near the pier have limited truck parking during summer weekends, and properties on the Georgetown County side may be served by different local crews than Horry County addresses. Many deliveries require a shuttle truck staged on Kings Highway or US-17 with smaller box trucks into the neighborhood. Rental properties may need property-manager gate codes, specific elevator or stair protocols, and turnover-day scheduling. These accessorials are standard — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of whether your destination sits in Horry County, Georgetown County, or spans the line between both.',
@@ -116,7 +116,7 @@ export const gardenCityBeachScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Garden City Beach corridor',
       paragraphs: [
-        'Horry County covers the northern portion of Garden City Beach, while Georgetown County governs the southern end of the community and the approach toward Murrells Inlet. Our Horry County directory lists 10+ checked local and regional movers with FMCSA licensing, Google ratings, and Grand Strand cost guides. Our Georgetown County directory covers Murrells Inlet, Pawleys Island spillover, and southern Strand communities — essential when your closing address falls south of the county line.',
+        'Horry County covers the northern portion of Garden City Beach, while Georgetown County governs the southern end of the community and the approach toward Murrells Inlet. Our Horry County directory lists 10+ checked local and regional movers with public registration records where available and Grand Strand cost guides. Our Georgetown County directory covers Murrells Inlet, Pawleys Island spillover, and southern Strand communities — essential when your closing address falls south of the county line.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry or Georgetown County local crew for final-mile shuttle service when your pier-village street cannot accommodate a 53-foot trailer.',
         'Compare Garden City Beach with sibling Grand Strand hubs — Surfside Beach for Family Beach living to the north, North Myrtle Beach for Main Street and Cherry Grove, and Murrells Inlet for MarshWalk waterfront dining — using our Myrtle Beach cluster guides before you finalize a destination neighborhood.',
       ],
@@ -150,7 +150,7 @@ export const gardenCityBeachScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

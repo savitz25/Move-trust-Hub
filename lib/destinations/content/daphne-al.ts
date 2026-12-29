@@ -108,7 +108,7 @@ export const daphneAlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Daphne delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-10 and Mobile Bay Causeway corridors into Baldwin County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Daphne deliveries into bluff-top homes, bay-view townhouses, and HOA-governed neighborhoods along the eastern shore each create different accessorial profiles — disclose driveway grade, stair counts, and gate restrictions early.',
         'Ask about eastern-shore logistics and Gulf Coast accessorials. Bluff properties along Mobile Bay may require long carries from the street when driveways cannot accommodate 53-foot trailers. Bay-adjacent subdivisions may need shuttle staging from US-98 or I-10 frontage roads. Summer peak season and hurricane contingency windows (June–November) can delay deliveries — confirm whether your quote includes weather-delay provisions. Causeway traffic during summer weekends and tropical evacuations affects scheduling — get delivery spread language in writing for tight closing dates.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alabama-bound shipments.',
@@ -117,7 +117,7 @@ export const daphneAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Daphne eastern shore',
       paragraphs: [
-        'Baldwin County is the primary jurisdiction for Daphne, Spanish Fort, Fairhope, Foley, and Gulf Shores — Alabama\'s coastal growth powerhouse. Our Baldwin County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides. Daphne\'s established neighborhoods and premium subdivisions often involve HOA move-in certificates, COI requirements, and bluff-top access challenges that differ from Foley\'s inland retail corridor or Gulf Shores\' beachfront condo logistics.',
+        'Baldwin County is the primary jurisdiction for Daphne, Spanish Fort, Fairhope, Foley, and Gulf Shores — Alabama\'s coastal growth powerhouse. Our Baldwin County directory lists local and regional movers with public registration records where available and county cost guides. Daphne\'s established neighborhoods and premium subdivisions often involve HOA move-in certificates, COI requirements, and bluff-top access challenges that differ from Foley\'s inland retail corridor or Gulf Shores\' beachfront condo logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, Georgia, Texas, and the Northeast into coastal Alabama. Pair a reputable interstate linehaul carrier with a Baldwin County local crew for final-mile shuttle service when your Daphne bluff property or gated bay neighborhood requires it. Compare Daphne against Foley for inland retail-growth value, and Fairhope & Gulf Shores for artistic downtown culture and resort beach living — all linked from /moving-to/alabama.',
       ],
     },
@@ -143,7 +143,7 @@ export const daphneAlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

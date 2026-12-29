@@ -107,7 +107,7 @@ export const houstonTxContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Houston delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Houston routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, home-office setups, and specialty items common in internationally diverse Houston households. Send the same inventory to every carrier you compare.',
         'Ask about urban, suburban, and Gulf Coast logistics. Medical Center and downtown towers require COI filings, freight elevator reservations, and loading-dock scheduling. Katy and Woodlands master-planned communities often need shuttle trucks on interior streets. Flood-mitigated properties may require long carries from staging areas. Hurricane season demands flexible delivery windows in your contract. These accessorials are standard in the Houston metro — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For energy-sector relocations, confirm whether your carrier coordinates with employer relocation vendors and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const houstonTxContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Houston metro',
       paragraphs: [
-        'Harris County is the primary jurisdiction for Houston, the Medical Center, Montrose, the Heights, and the consolidated city\'s full urban and inner-suburban footprint. Fort Bend County to the southwest serves Sugar Land, Missouri City, and Richmond spillover for families prioritizing top-rated schools and master-planned communities. Montgomery County to the north covers the Woodlands, Conroe, and Spring for households comparing north-metro suburban alternatives with strong corporate corridor access. Our Harris County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Medical Center high-rise protocols and suburban shuttle deliveries.',
+        'Harris County is the primary jurisdiction for Houston, the Medical Center, Montrose, the Heights, and the consolidated city\'s full urban and inner-suburban footprint. Fort Bend County to the southwest serves Sugar Land, Missouri City, and Richmond spillover for families prioritizing top-rated schools and master-planned communities. Montgomery County to the north covers the Woodlands, Conroe, and Spring for households comparing north-metro suburban alternatives with strong corporate corridor access. Our Harris County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Medical Center high-rise protocols and suburban shuttle deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, Louisiana, Illinois, and New York into the Gulf Coast. Pair a reputable interstate linehaul carrier with a Harris or Fort Bend County local crew for final-mile shuttle service when your Katy cul-de-sac, gated community, or Medical Center loft requires it. Cross-link to our Dallas–Fort Worth and Austin guides if you are still deciding between Houston energy density and other Texas metros.',
       ],
     },
@@ -167,7 +167,7 @@ export const houstonTxContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

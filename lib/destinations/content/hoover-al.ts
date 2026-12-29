@@ -108,7 +108,7 @@ export const hooverAlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hoover delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-65 and I-459 corridors into Jefferson County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Hoover deliveries into Ross Bridge townhomes, Greystone custom homes on steep driveways, and Riverchase high-rise-adjacent condos each create different accessorial profiles — disclose them early.',
         'Ask about Birmingham-metro logistics and hillside accessorials. New construction streets in expanding Greystone and Ross Bridge communities may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area on Highway 150 or I-459 frontage roads. Bluff Park and Oak Mountain hillside properties can limit trailer turnaround on winding residential roads. HOA-governed communities often need move-in certificates, COI paperwork naming the association, and gate-code scheduling. Summer humidity in Alabama can limit loading hours — confirm whether your carrier schedules early-morning crews. Corporate relocations may involve tight closing-date windows; get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alabama-bound shipments.',
@@ -117,7 +117,7 @@ export const hooverAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hoover metro',
       paragraphs: [
-        'Jefferson County is the primary jurisdiction for Hoover, Vestavia Hills, Homewood, and portions of the core Birmingham metro. Shelby County, immediately south, covers Greystone, Chelsea spillover, and portions of the Ross Bridge corridor — many Hoover commuters and corporate transferees compare quotes across both counties when choosing a final address. Our Jefferson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Jefferson County is the primary jurisdiction for Hoover, Vestavia Hills, Homewood, and portions of the core Birmingham metro. Shelby County, immediately south, covers Greystone, Chelsea spillover, and portions of the Ross Bridge corridor — many Hoover commuters and corporate transferees compare quotes across both counties when choosing a final address. Our Jefferson County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Georgia, Florida, Texas, Tennessee, and California into the Birmingham metro on I-20, I-59, and I-65. Pair a reputable interstate linehaul carrier with a Jefferson or Shelby County local crew for final-mile shuttle service when your Greystone hillside property or Ross Bridge gated community requires it. Compare Hoover against Huntsville for aerospace corridor jobs, Madison for Rocket City family suburbs, and Auburn & Opelika for university-manufacturing lifestyle — all linked from /moving-to/alabama.',
       ],
     },
@@ -149,7 +149,7 @@ export const hooverAlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

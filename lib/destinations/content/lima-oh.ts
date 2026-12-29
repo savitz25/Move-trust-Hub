@@ -110,7 +110,7 @@ export const limaOhContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Lima delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Midwest corridors into Allen County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Illinois and Michigan spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Lima and I-75 corridor logistics. Downtown walk-ups frequently require shuttle trucks on narrow blocks. Rural Allen County properties may need long driveway carries from staging areas. Manufacturing employment transfer windows (year-round) compress carrier availability during corporate relocation clusters — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Ohio-bound shipments from Illinois, Michigan, Pennsylvania, Florida, and California.',
@@ -119,7 +119,7 @@ export const limaOhContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Lima corridor',
       paragraphs: [
-        'Allen County is the primary jurisdiction for Lima city (ZIP 45801), Delphos, Spencerville spillover, and the greater I-75 Northwest Ohio market. Our Allen County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Lima downtown shuttle deliveries, Shawnee suburban accessorial protocols, and rural Allen County long-driveway coordination.',
+        'Allen County is the primary jurisdiction for Lima city (ZIP 45801), Delphos, Spencerville spillover, and the greater I-75 Northwest Ohio market. Our Allen County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Lima downtown shuttle deliveries, Shawnee suburban accessorial protocols, and rural Allen County long-driveway coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Michigan, Pennsylvania, Florida, and California into the Lima I-75 corridor. Pair a reputable interstate linehaul carrier with an Allen County local crew for final-mile shuttle service when your walk-up, rural property, or cul-de-sac requires it. Households still weighing Ohio corridors should cross-link to our Hamilton guide for Butler County creative-river comparison, our Springfield guide for Clark County historic affordability, our Lorain guide for Lake Erie waterfront living, our Sandusky guide for maritime tourism corridors, our Pennsylvania statewide hub, and our Ohio statewide hub at /moving-to/ohio for side-by-side comparison before you commit to ZIP 45801.',
         'Manufacturing anchor employment, Rhodes State College workforce pipelines, and Ohio Silicon Heartland spillover shape neighborhood preferences across Lima. Manufacturing professionals often target Shawnee and Elmwood inventory for plant-campus proximity. Budget-conscious families gravitate toward ranch and colonial inventory at Allen County\'s lowest price points. Rural buyers prioritize acreage with Lima amenity access. Wherever you land in Lima, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -178,7 +178,7 @@ export const limaOhContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

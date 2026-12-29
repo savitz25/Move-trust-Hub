@@ -108,7 +108,7 @@ export const bentonvilleArContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bentonville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-49 corridors into Northwest Arkansas. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Bentonville deliveries into downtown lofts near the square, Crystal Bridges-adjacent townhomes, and Centerton new-builds with unfinished streets each create different accessorial profiles — disclose them early.',
         'Ask about NWA logistics and Ozark accessorials. New construction streets in Bentonville, Centerton, and Pea Ridge may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area on Highway 102 or I-49 frontage roads. Ozark foothill properties can limit trailer turnaround on steep gravel driveways. Fewer carriers operate dedicated Arkansas lanes than Texas or Florida routes — confirm whether your quote includes direct Benton County delivery or warehouse consolidation. Corporate relocations may involve tight closing-date windows; get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arkansas-bound shipments.',
@@ -117,7 +117,7 @@ export const bentonvilleArContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bentonville metro',
       paragraphs: [
-        'Benton County is the primary jurisdiction for Bentonville, Centerton, Pea Ridge, Bella Vista, and portions of the western NWA corridor. Washington County, immediately south and east, covers Fayetteville and Springdale — many Bentonville commuters and corporate transferees compare quotes across both counties when choosing a final address. Our Benton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Benton County is the primary jurisdiction for Bentonville, Centerton, Pea Ridge, Bella Vista, and portions of the western NWA corridor. Washington County, immediately south and east, covers Fayetteville and Springdale — many Bentonville commuters and corporate transferees compare quotes across both counties when choosing a final address. Our Benton County directory lists local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Tennessee, Missouri, and California into Northwest Arkansas. Pair a reputable interstate linehaul carrier with a Benton County local crew for final-mile shuttle service when your Centerton subdivision or Pea Ridge foothill property requires it. Compare Bentonville against Rogers for family suburban demand, Fayetteville for college-town culture, and Springdale for affordable NWA entry — all linked from /moving-to/arkansas.',
       ],
     },
@@ -149,7 +149,7 @@ export const bentonvilleArContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

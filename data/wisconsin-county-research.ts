@@ -158,7 +158,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   marathon: {
@@ -175,7 +175,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   washington: {
@@ -192,7 +192,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "I-43, I-94, and I-41 congestion significantly impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value suburban homes, condos, and townhomes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   'la-crosse': {
@@ -209,7 +209,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   sheboygan: {
@@ -226,7 +226,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   'eau-claire': {
@@ -243,7 +243,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   walworth: {
@@ -260,7 +260,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   'fond-du-lac': {
@@ -277,7 +277,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   'st-croix': {
@@ -294,7 +294,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "I-94 and St. Croix River bridge corridor congestion significantly impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value suburban homes, condos, and townhomes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   ozaukee: {
@@ -311,7 +311,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "I-43, I-94, and I-41 congestion significantly impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value suburban homes, condos, and townhomes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   dodge: {
@@ -328,7 +328,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   jefferson: {
@@ -345,7 +345,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   manitowoc: {
@@ -362,7 +362,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   wood: {
@@ -379,7 +379,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   portage: {
@@ -396,7 +396,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "University-area turnover (semester start/end) may affect scheduling — confirm peak-season crew availability.",
       "Confirm coverage for student housing, off-campus apartments, and family homes before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   chippewa: {
@@ -413,7 +413,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   sauk: {
@@ -430,7 +430,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   columbia: {
@@ -447,7 +447,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   calumet: {
@@ -464,7 +464,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   grant: {
@@ -481,7 +481,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   waupaca: {
@@ -498,7 +498,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   monroe: {
@@ -515,7 +515,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   dunn: {
@@ -532,7 +532,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "University-area turnover (semester start/end) may affect scheduling — confirm peak-season crew availability.",
       "Confirm coverage for student housing, off-campus apartments, and family homes before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   barron: {
@@ -549,7 +549,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   polk: {
@@ -566,7 +566,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   douglas: {
@@ -583,7 +583,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   pierce: {
@@ -600,7 +600,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "I-94 and St. Croix River bridge corridor congestion significantly impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value suburban homes, condos, and townhomes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   marinette: {
@@ -617,7 +617,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   shawano: {
@@ -634,7 +634,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   oconto: {
@@ -651,7 +651,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   oneida: {
@@ -668,7 +668,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   green: {
@@ -685,7 +685,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   trempealeau: {
@@ -702,7 +702,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   door: {
@@ -719,7 +719,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   lincoln: {
@@ -736,7 +736,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   juneau: {
@@ -753,7 +753,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   waushara: {
@@ -770,7 +770,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   iowa: {
@@ -787,7 +787,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   vilas: {
@@ -804,7 +804,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   adams: {
@@ -821,7 +821,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   jackson: {
@@ -838,7 +838,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   kewaunee: {
@@ -855,7 +855,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   taylor: {
@@ -872,7 +872,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   langlade: {
@@ -889,7 +889,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   'green-lake': {
@@ -906,7 +906,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   sawyer: {
@@ -923,7 +923,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   lafayette: {
@@ -940,7 +940,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   burnett: {
@@ -957,7 +957,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   washburn: {
@@ -974,7 +974,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   richland: {
@@ -991,7 +991,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   bayfield: {
@@ -1008,7 +1008,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   ashland: {
@@ -1025,7 +1025,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   marquette: {
@@ -1042,7 +1042,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   crawford: {
@@ -1059,7 +1059,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   rusk: {
@@ -1076,7 +1076,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   price: {
@@ -1093,7 +1093,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   buffalo: {
@@ -1110,7 +1110,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   forest: {
@@ -1127,7 +1127,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Tourist-season congestion and vacation-rental turnover may affect scheduling — confirm peak-season crew availability.",
       "Confirm insurance for high-value gateway homes, seasonal properties, and vacation rentals before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   pepin: {
@@ -1144,7 +1144,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   iron: {
@@ -1161,7 +1161,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   florence: {
@@ -1178,7 +1178,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   menominee: {
@@ -1195,7 +1195,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   clark: {
@@ -1212,7 +1212,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Regional traffic impacts scheduling — confirm crew arrival windows.",
       "Confirm insurance for high-value homes before move day.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
   vernon: {
@@ -1229,7 +1229,7 @@ export const wisconsinCountyResearch: Record<string, CuratedCountyResearch> = {
       "Rural travel distances and limited crew availability may affect scheduling — confirm arrival windows and route access.",
       "Confirm coverage for ranch properties, long driveways, and outbuildings before booking.",
       "Book early for peak seasons (May–September) and month-end lease changeover.",
-      "Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.",
+      "Obtain multiple estimates and re-verify FMCSA authority and current reviews.",
     ],
   },
 };

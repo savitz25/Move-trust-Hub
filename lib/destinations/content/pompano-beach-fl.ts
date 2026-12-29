@@ -106,7 +106,7 @@ export const pompanoBeachFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Pompano Beach delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Pompano Beach moves often include dock equipment, outdoor furniture, and garage contents that phone estimates miss. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about waterfront and boating logistics. Properties near the Hillsboro Inlet and beach-access streets may have narrow driveways, dock paths, or HOA rules restricting truck size. Beach condos require elevator reservations. These accessorials should appear in writing before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -115,7 +115,7 @@ export const pompanoBeachFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Pompano Beach corridor',
       paragraphs: [
-        'Pompano Beach is primarily served by Broward County movers, with Palm Beach County teams in Deerfield Beach and Boca Raton covering northern spillover. Our Broward and Palm Beach county directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides.',
+        'Pompano Beach is primarily served by Broward County movers, with Palm Beach County teams in Deerfield Beach and Boca Raton covering northern spillover. Our Broward and Palm Beach county directories list checked local and regional movers with public registration records where available and county cost guides.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into South Florida. A local Broward or Palm Beach crew can handle final-mile shuttle service when your street or boating community restricts full-size trailer access.',
       ],
     },
@@ -153,7 +153,7 @@ export const pompanoBeachFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

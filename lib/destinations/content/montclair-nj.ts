@@ -109,7 +109,7 @@ export const montclairNjContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Montclair delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Essex County routes into Montclair. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, basement storage, and home-office setups common among creative professionals and Midtown Direct commuter households. Send the same inventory to every carrier you compare.',
         'Ask about Essex County and Montclair suburban logistics. South End and Watchung Avenue Victorian streets may require shuttle trucks on narrow tree-lined blocks. Upper Montclair hillside properties frequently involve long carries from the nearest paved staging area. Bloomfield Avenue mixed-use buildings may need COI filings and elevator coordination. NJ Transit station-adjacent parking limits affect delivery scheduling. Summer school-district closings compress carrier availability May–September — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Jersey-bound shipments.',
@@ -118,7 +118,7 @@ export const montclairNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Montclair corridor',
       paragraphs: [
-        'Essex County is the primary jurisdiction for Montclair (ZIP 07042), Newark, South Orange, Maplewood, and the greater Midtown Direct commuter corridor. Our Essex County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Victorian street shuttle protocols, Upper Montclair hillside staging, and school-season closing coordination.',
+        'Essex County is the primary jurisdiction for Montclair (ZIP 07042), Newark, South Orange, Maplewood, and the greater Midtown Direct commuter corridor. Our Essex County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Victorian street shuttle protocols, Upper Montclair hillside staging, and school-season closing coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Essex County suburban corridor. Pair a reputable interstate linehaul carrier with an Essex County local crew for final-mile shuttle service when your Victorian street, hillside property, or mixed-use building requires it. Households still weighing Essex County corridors should cross-link to our Morristown guide for Morris County corporate-suburb comparison, our Jersey City guide for Hudson County PATH alternatives, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07042.',
         'Montclair\'s Montclair Art Museum campus, Wellmont Theater programming, and Essex County\'s position as a creative-economy and Midtown Direct commuter hub shape neighborhood demand across the town. Creative and media professionals often target South End and Watchung Plaza walkable districts. Midtown Direct commuters frequently choose Upper Montclair and station-adjacent blocks. School-focused families cluster in established Victorian neighborhoods across the South End and Mountainside. Wherever you land in Essex County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,7 +157,7 @@ export const montclairNjContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

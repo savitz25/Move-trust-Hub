@@ -107,7 +107,7 @@ export const socasteeScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Socastee delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Grand Strand routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop contents, shed storage, and patio furniture that suburban Northeast and Midwest homes often accumulate. Send the same inventory to every carrier you compare.',
         'Ask about US-501 and inland delivery logistics. Most Socastee single-family homes accommodate 53-foot trailers on residential streets, but cul-de-sacs, low tree canopies, and soft driveways can still require shuttle trucks or smaller box trucks. Properties near the Intracoastal may have narrower access roads. Townhome communities may require HOA move certificates and time-limited windows. Summer traffic on US-501 can delay crews arriving from staging areas — confirm delivery spread windows in your estimate.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how accessible your Socastee neighborhood may appear.',
@@ -116,7 +116,7 @@ export const socasteeScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Socastee corridor',
       paragraphs: [
-        'Horry County is the sole jurisdiction for Socastee (ZIP 29588), with regional carrier networks shared across Myrtle Beach, Conway, and Carolina Forest. Our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams familiar with US-501 corridor logistics and inland Grand Strand delivery patterns.',
+        'Horry County is the sole jurisdiction for Socastee (ZIP 29588), with regional carrier networks shared across Myrtle Beach, Conway, and Carolina Forest. Our Horry County directory lists local and regional movers with public registration records where available and county cost guides — including teams familiar with US-501 corridor logistics and inland Grand Strand delivery patterns.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Socastee\'s inland location means fewer final-mile complications than oceanfront high-rises, but pairing an interstate linehaul carrier with a Horry County local crew still helps when cul-de-sac access or HOA rules require shuttle service.',
         'If you are comparing Socastee movers with Conway or Carolina Forest options, note that all three fall within Horry County — the same local mover directory applies, but drive times and traffic patterns along US-501 versus Highway 501/22 vary by specific neighborhood.',
       ],
@@ -145,7 +145,7 @@ export const socasteeScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

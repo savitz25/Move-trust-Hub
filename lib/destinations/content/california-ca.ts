@@ -133,7 +133,7 @@ export const californiaClusterContent: CaliforniaClusterContent = {
     {
       heading: 'How to choose an interstate or intrastate mover for a California delivery',
       paragraphs: [
-        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. For pure California intrastate moves (for example, San Jose to Fresno), verify the carrier\'s California PUC authority in addition to FMCSA credentials when applicable.',
+        'Start with FMCSA verification for any shipment crossing state lines. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. For pure California intrastate moves (for example, San Jose to Fresno), verify the carrier\'s California PUC authority in addition to FMCSA credentials when applicable.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-5, I-80, and I-10 corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about California-specific accessorials. Master-planned HOA communities across the Inland Empire, Antelope Valley, and Sacramento suburbs may require move-in certificates, COI paperwork, and shuttle staging. Central Valley agricultural properties can involve long driveway carries. San Diego high-rises and downtown Sacramento condos need elevator reservations. Wildfire season (late summer through fall) may affect northern corridor delivery windows — confirm contingency language in your bill of lading.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -150,7 +150,7 @@ export const californiaClusterContent: CaliforniaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

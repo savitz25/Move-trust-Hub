@@ -108,7 +108,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Auburn–Opelika delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-85 corridors into Lee County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Auburn deliveries into campus-adjacent bungalows with narrow staircases, Opelika historic-district homes with limited street parking, and new Smiths Station subdivisions with unfinished streets each create different accessorial profiles — disclose them early.',
         'Ask about college-town and dual-city logistics. Late July through August compresses delivery windows as thousands of university-area leases turn over simultaneously — book early and confirm spread dates in your bill of lading. Off-campus rentals and multi-unit buildings near Auburn\'s campus often need landlord coordination and elevator reservations. Opelika\'s expanding master-planned communities may prohibit 53-foot trailers, requiring shuttle trucks from I-85 frontage staging areas. Summer humidity in Alabama can limit loading hours — confirm early-morning crew scheduling. Manufacturing relocations tied to Kia supplier start dates may involve tight windows; get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alabama-bound shipments.',
@@ -117,7 +117,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Auburn–Opelika corridor',
       paragraphs: [
-        'Lee County is the primary jurisdiction for Auburn, Opelika, Notasulga, and Smiths Station — the full Auburn–Opelika dual-city market and its I-85 manufacturing spillover. Many commuters and university hires compare delivery logistics between Auburn\'s campus-adjacent neighborhoods and Opelika\'s historic downtown or Rail District redevelopment when finalizing an address. Our Lee County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with university-area turnover and historic-district access.',
+        'Lee County is the primary jurisdiction for Auburn, Opelika, Notasulga, and Smiths Station — the full Auburn–Opelika dual-city market and its I-85 manufacturing spillover. Many commuters and university hires compare delivery logistics between Auburn\'s campus-adjacent neighborhoods and Opelika\'s historic downtown or Rail District redevelopment when finalizing an address. Our Lee County directory lists local and regional movers with public registration records where available and county cost guides, including teams experienced with university-area turnover and historic-district access.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Georgia, Florida, Texas, Tennessee, and California into East Alabama on I-85 and connecting interstates. Pair a reputable interstate linehaul carrier with a Lee County local crew for final-mile shuttle service when your Opelika historic property or Auburn campus-adjacent rental requires it. Compare Auburn & Opelika against Hoover for Birmingham-metro affluence, Huntsville for Rocket City aerospace jobs, and Madison for premier North Alabama family suburbs — all linked from /moving-to/alabama.',
       ],
     },
@@ -149,7 +149,7 @@ export const auburnOpelikaAlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

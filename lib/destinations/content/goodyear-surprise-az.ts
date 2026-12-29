@@ -115,7 +115,7 @@ export const goodyearSurpriseAzContent: CityHubContent = {
     {
       heading: 'Maricopa County mover coverage across Goodyear and Surprise',
       paragraphs: [
-        'Goodyear and Surprise fall within Maricopa County for local mover searches — browse /local-movers/arizona/maricopa for checked companies with FMCSA data, Google ratings, and county cost context. Neighboring Avondale, Litchfield Park, and El Mirage share the same West Valley logistics profile and often appear on the same carrier route maps from California and Texas origins.',
+        'Goodyear and Surprise fall within Maricopa County for local mover searches — browse /local-movers/arizona/maricopa for checked companies with public FMCSA data where available and county cost context. Neighboring Avondale, Litchfield Park, and El Mirage share the same West Valley logistics profile and often appear on the same carrier route maps from California and Texas origins.',
         'Interstate carriers serving Goodyear and Surprise run well-traveled Sunbelt lanes with frequent consolidation through Phoenix metro warehouses. Summer remains the tightest season across the entire Valley of the Sun. Link back to /moving-to/arizona for Buckeye hyper-growth context, Phoenix urban delivery logistics, and Pinal County affordability alternatives if you are still comparing corridors before you lock a closing date.',
       ],
     },
@@ -141,7 +141,7 @@ export const goodyearSurpriseAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

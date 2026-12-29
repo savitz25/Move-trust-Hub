@@ -109,7 +109,7 @@ export const ocalaFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Ocala delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on central Florida routes — especially when barn tack, saddles, arena panels, and garage workshop equipment go uncounted. Use our room-by-room calculator to document cubic feet and estimated weight, then add outbuildings, stable gear, and patio or lanai furniture common in Marion County homes. Send the same inventory to every carrier you compare.',
         'Ask about equestrian and rural property logistics. Horse farms often have gravel driveways, gate codes, livestock proximity rules, and equipment that cannot travel in standard household cartons. Reputable carriers will note shuttle-truck needs when 53-foot trailers cannot reach the barn complex, and they will schedule morning loads during summer months when afternoon heat slows crews. Suburban Ocala deliveries are simpler, but long cul-de-sacs in newer subdivisions can still require smaller trucks — confirm access before booking.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For moves into active-adult communities near The Villages, share HOA move-in documentation with your carrier early — missing paperwork is a frequent cause of rescheduled deliveries and storage-in-transit fees.',
@@ -118,7 +118,7 @@ export const ocalaFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Ocala corridor',
       paragraphs: [
-        'Marion County is the primary jurisdiction for Ocala, Belleview, Dunnellon, and Silver Springs. Sumter County to the south — including The Villages corridor — shares inbound demand with Marion and appears frequently in retiree relocation searches. Our Marion County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with equestrian properties, farm-road access, and I-75 corridor scheduling.',
+        'Marion County is the primary jurisdiction for Ocala, Belleview, Dunnellon, and Silver Springs. Sumter County to the south — including The Villages corridor — shares inbound demand with Marion and appears frequently in retiree relocation searches. Our Marion County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with equestrian properties, farm-road access, and I-75 corridor scheduling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Midwest, and Southeast into central Florida via I-75 and I-95 connectors. Pair a reputable interstate linehaul carrier with a Marion County local crew for final-mile shuttle service when your property cannot accommodate a full-size trailer. Alachua County to the north (Gainesville) and Lake County to the southeast provide regional backup coverage when Marion-based crews are booked during peak retiree season.',
       ],
     },
@@ -151,7 +151,7 @@ export const ocalaFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

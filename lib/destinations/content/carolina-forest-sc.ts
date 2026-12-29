@@ -107,7 +107,7 @@ export const carolinaForestScContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Carolina Forest delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on master-planned community routes. Use our room-by-room calculator to document cubic feet and estimated weight — include basement storage, garage workshop contents, patio furniture, and kids\' play equipment that suburban Northeast and Midwest households often accumulate. Send the same inventory to every carrier you compare.',
         'Ask about gated-community and golf-course logistics. Carolina Forest Plantation, Waterway Village, and similar developments frequently require shuttle trucks because 53-foot interstate trailers cannot clear entrance gates or navigate tight cul-de-sacs on new-build streets. HOAs may require move certificates, COI filings naming the community, and weekday-only delivery windows. New construction homes may have soft driveways or landscaping that restricts heavy truck placement — confirm staging areas with your builder and carrier before delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency, regardless of how polished your Carolina Forest closing may look.',
@@ -116,7 +116,7 @@ export const carolinaForestScContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Carolina Forest corridor',
       paragraphs: [
-        'Horry County is the sole jurisdiction for Carolina Forest (ZIP 29579), with regional carrier networks shared across Myrtle Beach, Conway, and Socastee. Our Horry County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with gated golf communities, shuttle service, and HOA move protocols.',
+        'Horry County is the sole jurisdiction for Carolina Forest (ZIP 29579), with regional carrier networks shared across Myrtle Beach, Conway, and Socastee. Our Horry County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with gated golf communities, shuttle service, and HOA move protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into the Carolinas. Pair a reputable interstate linehaul carrier with a Horry County local crew for final-mile shuttle service when your gated community requires it — this is standard practice in Carolina Forest, not an optional upgrade.',
         'If your closing involves a new-build home still under builder warranty, coordinate delivery timing with your superintendent. Active construction zones, unpaved secondary roads, and landscaping restrictions can delay or redirect truck access in ways that experienced Grand Strand movers anticipate but out-of-area brokers often miss.',
       ],
@@ -145,7 +145,7 @@ export const carolinaForestScContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

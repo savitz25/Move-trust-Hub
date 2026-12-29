@@ -109,7 +109,7 @@ export const pellaIaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Pella delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on central Iowa routes into Marion County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, workshop equipment, patio furniture, and garage contents common among corporate relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Marion County and Pella heritage-town logistics. Molengracht canal-district condos frequently need street-parking permits and shuttle trucks when 53-foot trailers cannot access narrow canal-adjacent blocks. Downtown Pella brick streets may require long carries from staging points on Main Street or Franklin Street. Vermeer campus corridor deliveries compress during corporate transfer season (May–September) — book early and confirm delivery spread windows in writing. Avoid scheduling delivery during Tulip Time festival week in early May when downtown traffic restrictions apply.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Iowa-bound shipments from Illinois, Minnesota, Wisconsin, and beyond.',
@@ -118,7 +118,7 @@ export const pellaIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Pella corridor',
       paragraphs: [
-        'Marion County is the primary jurisdiction for Pella (ZIP 50219), Knoxville, and surrounding central Iowa communities along the Vermeer and Pella Windows corporate corridors. Our Marion County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Molengracht canal-district access constraints, Downtown Pella shuttle staging, and Vermeer campus corridor driveway logistics.',
+        'Marion County is the primary jurisdiction for Pella (ZIP 50219), Knoxville, and surrounding central Iowa communities along the Vermeer and Pella Windows corporate corridors. Our Marion County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Molengracht canal-district access constraints, Downtown Pella shuttle staging, and Vermeer campus corridor driveway logistics.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-80 corridor lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Marion County. Pair a reputable interstate linehaul carrier with a Marion County local crew for final-mile shuttle service when your Molengracht condo, Downtown Pella brick street, or Vermeer corridor cul-de-sac requires it. Households still weighing Iowa destinations should cross-link to our Des Moines guide for capital-city corporate corridor comparison, our Decorah guide for Driftless Region outdoor living, our Iowa City guide for university-town culture, our Cedar Rapids guide for Five Seasons affordability, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50219.',
         'Corporate transfer volume, Dutch-heritage community appeal, and Des Moines metro spillover demand shape neighborhood preferences across Pella. Manufacturing professionals often target the Vermeer campus corridor for employment proximity. Heritage seekers and young families frequently choose Molengracht and Downtown Pella for walkable canal-and-brick-street character. Illinois spillover buyers gravitate toward established single-family inventory east of downtown. Wherever you land in Pella, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const pellaIaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

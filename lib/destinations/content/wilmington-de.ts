@@ -109,7 +109,7 @@ export const wilmingtonDeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Wilmington delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-95 corridor routes into New Castle County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, wine collections, and patio furniture common among corporate relocations and Philadelphia spillover households. Send the same inventory to every carrier you compare.',
         'Ask about New Castle County and Wilmington urban logistics. Riverfront towers require COI filings, freight elevator reservations, and loading-dock scheduling that can add half a day to delivery coordination. Trolley Square and Little Italy rowhomes frequently need street-parking permits and shuttle trucks when 53-foot trailers cannot access narrow blocks. Highlands and Brandywine Village suburban streets may require long carries from staging points on Route 202. Corporate transfer season (May–September) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Delaware-bound shipments from Pennsylvania, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const wilmingtonDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Wilmington corridor',
       paragraphs: [
-        'New Castle County is the primary jurisdiction for Wilmington (ZIP 19801), Newark, Hockessin, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Riverfront tower protocols, Trolley Square street-access constraints, and Highlands shuttle staging.',
+        'New Castle County is the primary jurisdiction for Wilmington (ZIP 19801), Newark, Hockessin, Middletown, and surrounding northern Delaware communities. Our New Castle County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Riverfront tower protocols, Trolley Square street-access constraints, and Highlands shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 corridor lanes from Pennsylvania, New Jersey, New York, Florida, California, and Texas into New Castle County. Pair a reputable interstate linehaul carrier with a New Castle County local crew for final-mile shuttle service when your Riverfront tower, Trolley Square rowhome, or Highlands cul-de-sac requires it. Households still weighing northern Delaware destinations should cross-link to our Newark guide for University of Delaware college-town comparison, our Hockessin guide for affluent wooded-estate inventory, our Middletown guide for Appoquinimink school-district growth, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19801.',
         'Corporate transfer volume, Philadelphia commuter demand, and no-sales-tax buying shape neighborhood preferences across Wilmington. Finance professionals often target the Riverfront and Trolley Square for walkable tower and condo living. Philadelphia spillover buyers frequently choose Brandywine Village and Highlands colonials for space at lower per-square-foot costs. Families prioritizing schools gravitate toward Highlands and Brandywine Village inventory. Wherever you land in Wilmington, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const wilmingtonDeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

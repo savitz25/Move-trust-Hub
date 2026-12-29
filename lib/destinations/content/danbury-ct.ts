@@ -109,7 +109,7 @@ export const danburyCtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Danbury delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into western Fairfield County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, lake dock gear, patio furniture, basement storage, and home-office setups common among hybrid-commuter relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Danbury-specific logistics. Candlewood Lake waterfront properties frequently require long carries from driveways that cannot accommodate 53-foot trailers and dock-adjacent inventory documentation. Fairfield Hills ridge roads often need graded driveway staging. Downtown Danbury lofts may involve elevator reservations and COI filings. Summer lake-season move-ins (May–September) compress carrier availability on I-84 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Connecticut-bound shipments from New York, New Jersey, and beyond.',
@@ -118,7 +118,7 @@ export const danburyCtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Danbury corridor',
       paragraphs: [
-        'Fairfield County is the primary jurisdiction for Danbury city (ZIP 06810), Stamford, Norwalk, Greenwich, and western Connecticut communities including Bethel and New Fairfield. Our Fairfield County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Candlewood Lake waterfront deliveries, hillside driveway long carries, and downtown Danbury loft protocols.',
+        'Fairfield County is the primary jurisdiction for Danbury city (ZIP 06810), Stamford, Norwalk, Greenwich, and western Connecticut communities including Bethel and New Fairfield. Our Fairfield County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Candlewood Lake waterfront deliveries, hillside driveway long carries, and downtown Danbury loft protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the western Fairfield County I-84 corridor. Pair a reputable interstate linehaul carrier with a Fairfield County local crew for final-mile long-carry service when your Candlewood Lake waterfront property, Fairfield Hills driveway, or downtown loft requires it. Households still weighing Connecticut corridors should cross-link to our Stamford guide for Harbor Point corporate comparison, our Norwalk guide for affordable coastal Gold Coast living, our Glastonbury guide for Hartford Valley family suburbs, our West Hartford guide for Blue Back Square walkability, our New York statewide hub, our New Jersey statewide hub, and our Connecticut statewide hub at /moving-to/connecticut for side-by-side comparison before you commit to ZIP 06810.',
         'Candlewood Lake recreation demand, I-84 corridor employment, and New York border hybrid-commuter volume shape neighborhood preferences across Danbury. Lake-focused buyers often target Candlewood Lake waterfront inventory. Hybrid commuters gravitate toward King Street corridors with Brewster Metro-North access. Value seekers frequently choose downtown Danbury lofts and Bethel spillover villages. Wherever you land in Danbury, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -170,7 +170,7 @@ export const danburyCtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

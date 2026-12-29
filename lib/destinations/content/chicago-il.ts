@@ -116,7 +116,7 @@ export const chicagoIlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Chicago delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on Midwest corridors into Chicago. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Chicago deliveries into downtown high-rises, vintage walk-ups, and lakefront condos each create different accessorial profiles — disclose them early.',
         'Ask about Cook County urban logistics. High-rise COI filings and elevator reservations are standard in the Loop, River North, and South Loop — they should be line items on your estimate. Winter lake-effect snow on I-90 and I-294 can widen delivery spreads from November through March. Street parking permits and shuttle trucks on narrow North Side blocks are legitimate cost drivers, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Illinois-bound shipments.',
@@ -125,7 +125,7 @@ export const chicagoIlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Chicago metro',
       paragraphs: [
-        'Cook County is the primary jurisdiction for Chicago, Evanston-adjacent North Shore spillover, and inner-ring suburbs served by CTA and Metra. Our Cook County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise, brownstone, and urban move protocols.',
+        'Cook County is the primary jurisdiction for Chicago, Evanston-adjacent North Shore spillover, and inner-ring suburbs served by CTA and Metra. Our Cook County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with high-rise, brownstone, and urban move protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, the Northeast, and the Upper Midwest into Chicago on I-80, I-90, and I-94. Compare Chicago against Naperville for nationally ranked suburban schools, Arlington Heights for Metra walkability, or Schaumburg for corporate-campus proximity — all linked from /moving-to/illinois. Pair a reputable interstate linehaul carrier with a Cook County local crew when your high-rise, walk-up, or permit-restricted block requires final-mile shuttle service.',
       ],
     },
@@ -163,7 +163,7 @@ export const chicagoIlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

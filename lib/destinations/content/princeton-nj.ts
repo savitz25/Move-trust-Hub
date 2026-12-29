@@ -109,7 +109,7 @@ export const princetonNjContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Princeton delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Mercer County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among academic relocations and Route 1 corporate transfers. Send the same inventory to every carrier you compare.',
         'Ask about Mercer County and Princeton borough logistics. Nassau Street and historic borough properties may require shuttle trucks on narrower colonial-era streets. Tree-lined residential blocks frequently involve long carries from the nearest paved staging area. Academic-year turnover in late August compresses carrier availability. Route 1 and Princeton Junction rail-adjacent deliveries may require parking permits and coordinated staging — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Jersey-bound shipments.',
@@ -118,7 +118,7 @@ export const princetonNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Princeton corridor',
       paragraphs: [
-        'Mercer County is the primary jurisdiction for Princeton (ZIP 08540), Princeton Junction, Lawrence Township, West Windsor, and the greater Route 1 corridor. Our Mercer County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Northeast corridor deliveries, historic-borough shuttle protocols, and academic relocation timing.',
+        'Mercer County is the primary jurisdiction for Princeton (ZIP 08540), Princeton Junction, Lawrence Township, West Windsor, and the greater Route 1 corridor. Our Mercer County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Northeast corridor deliveries, historic-borough shuttle protocols, and academic relocation timing.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, Pennsylvania, Florida, and California into the Central Jersey corridor. Pair a reputable interstate linehaul carrier with a Mercer County local crew for final-mile shuttle service when your historic property, tree-lined street, or tight borough access requires it. Households still weighing New Jersey corridors should cross-link to our Union City guide for Hudson County comparison, our Vineland guide for South Jersey affordability, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 08540.',
         'Princeton\'s university campus, expanding Route 1 corporate footprint, and Mercer County\'s position as Central Jersey\'s academic prestige anchor shape neighborhood demand across the county. Healthcare and research professionals often target established neighborhoods near Princeton Medical Center. Corporate commuters frequently choose West Windsor and Plainsboro subdivisions for Route 1 access. University affiliates cluster in borough walkable districts and Lawrence Township. Wherever you land in Mercer County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const princetonNjContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

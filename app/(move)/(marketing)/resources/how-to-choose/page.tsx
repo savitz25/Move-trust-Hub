@@ -132,7 +132,7 @@ export default function HowToChoose() {
       <ul>
         <li><Link href="/moving-calculator">Our moving calculator</Link> helps you estimate volume and weight accurately</li>
         <li><Link href="/tools/move-quote-check">Move Quote Check</Link> reviews a written estimate for deposits, valuation, packing, and related terms. <Link href="/tools/move-quote-check/compare">Compare Two Estimates</Link> normalizes assumptions. Neither tool ranks a winner or stores an estimate by default.</li>
-        <li>Our <Link href="/companies">directory</Link> lets you filter by evidence such as services, BBB letter when confirmed, and price range. It does not rank by a TrustHub score</li>
+        <li>Our <Link href="/companies">directory</Link> lets you filter by evidence such as services and recorded headquarters. It does not rank by a TrustHub score</li>
         <li><Link href="/local-movers">Local mover guides by county</Link> list companies with public records for in-state and short-distance research</li>
         <li>Shortlist 2–3 companies from the directory and request written estimates directly</li>
       </ul>

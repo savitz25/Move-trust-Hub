@@ -110,7 +110,7 @@ export const miamiFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Miami delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on urban South Florida routes. Use our room-by-room calculator to document cubic feet and estimated weight — include balcony furniture, art collections, and home-office equipment common in Miami relocations. Send the same inventory to every carrier you compare.',
         'Ask about high-rise and causeway logistics. Brickell and Miami Beach towers require certificates of insurance, freight elevator reservations, and time-limited loading zones. Causeway traffic on MacArthur and Julia Tuttle can delay crews. Downtown parking permits may be mandatory. These accessorials are standard in Miami — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -119,7 +119,7 @@ export const miamiFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Miami metro',
       paragraphs: [
-        'Miami-Dade County is the primary jurisdiction for Miami, Miami Beach, Coral Gables, Hialeah, and Kendall. Broward County to the north serves Fort Lauderdale, Hollywood, and Pompano Beach for families comparing both sides of the metro. Our Miami-Dade County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with high-rise and international move protocols.',
+        'Miami-Dade County is the primary jurisdiction for Miami, Miami Beach, Coral Gables, Hialeah, and Kendall. Broward County to the north serves Fort Lauderdale, Hollywood, and Pompano Beach for families comparing both sides of the metro. Our Miami-Dade County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with high-rise and international move protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast, Midwest, and West Coast into South Florida. Pair a reputable interstate linehaul carrier with a Miami-Dade local crew for final-mile shuttle service when your building requires it.',
       ],
     },
@@ -168,7 +168,7 @@ export const miamiFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

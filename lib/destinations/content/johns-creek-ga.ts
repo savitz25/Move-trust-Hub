@@ -109,7 +109,7 @@ export const johnsCreekGaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Johns Creek delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Southeast corridors into North Fulton. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Florida and Northeast spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Johns Creek and North Fulton logistics. Estate properties frequently require shuttle trucks and careful staging on cul-de-sac streets. Gated communities may need long carries from street parking and HOA move-in scheduling. Florida and Northeast corporate transfer clusters (May–September) compress carrier availability on I-75 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Georgia-bound shipments from Florida, New York, California, and beyond.',
@@ -118,7 +118,7 @@ export const johnsCreekGaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Johns Creek corridor',
       paragraphs: [
-        'Fulton County is the primary jurisdiction for Johns Creek city (ZIP 30097), Alpharetta, Roswell, and Atlanta. Our Fulton County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with estate shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
+        'Fulton County is the primary jurisdiction for Johns Creek city (ZIP 30097), Alpharetta, Roswell, and Atlanta. Our Fulton County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with estate shuttle deliveries, gated-community accessorial protocols, and cross-state corporate closing coordination from Florida and Northeast origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Florida, New York, California, and the Carolinas into the Johns Creek North Fulton corridor. Pair a reputable interstate linehaul carrier with a Fulton County local crew for final-mile shuttle service when your estate property, gated community, or narrow street requires it. Households still weighing Georgia corridors should cross-link to our Alpharetta guide for Technology City comparison, our Roswell guide for Canton Street river-community living, our Atlanta guide for BeltLine capital-city density, our Decatur guide for MARTA-connected progressive neighborhoods, and our Georgia statewide hub at /moving-to/georgia for side-by-side comparison before you commit to ZIP 30097.',
         'Elite suburban living, medical-facility employment, and top-rated school reputation shape neighborhood preferences across Johns Creek. Families often target Country Club of the South and St. Ives for Fulton County Schools access and Chattahoochee greenway connectivity. Medical professionals gravitate toward GA-141 corridor subdivisions for Northside Hospital and Emory Johns Creek Hospital proximity. Corporate professionals frequently choose established blocks near Alpharetta tech employment with Johns Creek school-zone benefits. Wherever you land in Johns Creek, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const johnsCreekGaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

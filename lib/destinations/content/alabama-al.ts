@@ -118,7 +118,7 @@ export const alabamaClusterContent: AlabamaClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Alabama delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-65 and I-59 corridors into Huntsville and Baldwin County. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Alabama-specific accessorials. Redstone Arsenal-adjacent deliveries may need security clearance lead time. Gulf Coast moves during hurricane season (June–November) should include contingency language in your bill of lading. Madison and Foley master-planned communities may require HOA move-in certificates and shuttle staging. Hoover hillside lots and Fairhope bluff properties can involve long carries from the street.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency.',
@@ -136,7 +136,7 @@ export const alabamaClusterContent: AlabamaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

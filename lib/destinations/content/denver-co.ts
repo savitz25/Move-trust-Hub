@@ -107,7 +107,7 @@ export const denverCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Denver delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Denver routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage ski equipment, patio furniture, home-office setups, and basement storage common in Colorado households. Send the same inventory to every carrier you compare.',
         'Ask about Denver-specific logistics. LoDo and downtown high-rises require COI filings, freight elevator reservations, and loading-dock scheduling. RiNo warehouse conversions may have alley access only. Capitol Hill and Highlands historic blocks frequently need shuttle trucks on streets that cannot accommodate 53-foot trailers. Jefferson County foothill properties add long carries and graded driveway staging. These accessorials are standard in the Denver metro — they should be line items on your estimate, not surprises on delivery day.',
       ],
@@ -116,7 +116,7 @@ export const denverCoContent: CityHubContent = {
       heading: 'County-level mover coverage across the Denver metro',
       paragraphs: [
         'Denver County covers the city proper — RiNo, Capitol Hill, Highlands, LoDo, Cherry Creek, and the full urban footprint within ZIP 80202 and surrounding city ZIP codes. Jefferson County to the west serves Golden, Lakewood, Wheat Ridge, and foothill communities where California transplants often land for mountain proximity. Arapahoe County to the southeast covers Aurora, Greenwood Village, Centennial, and Denver Tech Center spillover for corporate transferees prioritizing top-rated schools and newer suburban inventory.',
-        'Our county directories list checked local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown high-rise protocols, historic-district shuttle logistics, and foothill driveway deliveries. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, New York, Texas, and Florida into the Front Range.',
+        'Our county directories list checked local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown high-rise protocols, historic-district shuttle logistics, and foothill driveway deliveries. For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, New York, Texas, and Florida into the Front Range.',
         'Pair a reputable interstate linehaul carrier with a Denver-area local crew for final-mile shuttle service when your RiNo alley, Capitol Hill block, or Jefferson County cul-de-sac requires it. Cross-link to our Boulder, Colorado Springs, and Castle Rock guides if you are still deciding between urban Denver energy and suburban or mountain-adjacent alternatives along I-25.',
       ],
     },
@@ -167,7 +167,7 @@ export const denverCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

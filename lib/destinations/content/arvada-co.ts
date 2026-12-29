@@ -108,7 +108,7 @@ export const arvadaCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Arvada delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on west-metro routes into Arvada. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, basement storage, and home-office setups common among California and Washington spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Jefferson County foothills and Olde Town logistics. West-Arvada properties frequently require long carries from street parking and careful staging on graded driveways where 53-foot trailers cannot turn around. Olde Town historic-district deliveries may need shuttle trucks and festival-weekend traffic coordination. Adams County spillover neighborhoods can involve different access patterns than foothills blocks. Book early during summer peak season and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Colorado-bound shipments from California, Texas, Washington, and Illinois.',
@@ -117,7 +117,7 @@ export const arvadaCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Arvada corridor',
       paragraphs: [
-        'Jefferson County is the primary jurisdiction for Arvada (ZIP 80002), Olde Town Square, west-Arvada foothills neighborhoods, and the Ralston Road G-Line corridor. Adams County covers eastern Arvada spillover east of Sheridan Boulevard. Our Jefferson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with foothills long carries, Olde Town shuttle coordination, and RTD-corridor delivery scheduling from California and Pacific Northwest origins.',
+        'Jefferson County is the primary jurisdiction for Arvada (ZIP 80002), Olde Town Square, west-Arvada foothills neighborhoods, and the Ralston Road G-Line corridor. Adams County covers eastern Arvada spillover east of Sheridan Boulevard. Our Jefferson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with foothills long carries, Olde Town shuttle coordination, and RTD-corridor delivery scheduling from California and Pacific Northwest origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Washington, and Illinois into the Denver west-metro corridor. Pair a reputable interstate linehaul carrier with a Jefferson or Adams County local crew for final-mile shuttle service when your foothills driveway, Olde Town historic block, or narrow side street requires it. Households still weighing Colorado corridors should cross-link to our Denver guide for urban density, our Boulder guide for Flatirons premium markets, our Golden guide for foothills gateway alternatives, and our Colorado statewide hub at /moving-to/colorado for side-by-side comparison before you commit to ZIP 80002.',
         'Urban-suburban relocation preferences shape delivery logistics across Arvada. Remote workers and creatives often target Olde Town for walkable culture and G-Line access. Outdoor-oriented households gravitate toward west-Arvada foothills inventory with trail proximity. Budget-conscious families explore Adams County spillover for flatter driveways and different school boundaries. Wherever you land in Arvada, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -169,7 +169,7 @@ export const arvadaCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

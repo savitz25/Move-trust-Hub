@@ -110,7 +110,7 @@ export const williamsportPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Williamsport delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Lycoming County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Lycoming County and Susquehanna corridor logistics. Downtown Williamsport properties on Market Street and riverfront blocks may need shuttle trucks on narrower streets. Hillside neighborhoods in South Williamsport and Montoursville frequently involve long carries from paved roads. Rural townships east of the city often cannot accommodate 53-foot trailer turnaround. Late-summer Little League tournament traffic and New Jersey spillover closing-date clusters (May–September) compress carrier availability on I-180 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from New York, New Jersey, and beyond.',
@@ -119,7 +119,7 @@ export const williamsportPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Williamsport corridor',
       paragraphs: [
-        'Lycoming County is the primary jurisdiction for Williamsport city (ZIP 17701), South Williamsport, Loyalsock Township, Montoursville, and the greater I-80 and I-180 Susquehanna corridor. Our Lycoming County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside deliveries, downtown shuttle staging, and rural township protocols.',
+        'Lycoming County is the primary jurisdiction for Williamsport city (ZIP 17701), South Williamsport, Loyalsock Township, Montoursville, and the greater I-80 and I-180 Susquehanna corridor. Our Lycoming County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with hillside deliveries, downtown shuttle staging, and rural township protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the north-central Pennsylvania corridor. Pair a reputable interstate linehaul carrier with a Lycoming County local crew for final-mile shuttle service when your subdivision, hillside property, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Lancaster guide, our Chambersburg guide for Cumberland Valley comparison, our Altoona guide for Allegheny Mountains affordability, our Erie guide for Great Lakes waterfront, our Bethlehem guide, our Pittsburgh guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 17701.',
         'UPMC Williamsport, Little League heritage, and the county\'s position as a north-central Pennsylvania commercial hub shape neighborhood demand across Lycoming County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Loyalsock Township and Montoursville subdivisions for school quality and commute convenience. Remote workers cluster in downtown Williamsport and walkable boroughs. Rural township buyers prioritize acreage and Susquehanna access. Wherever you land in Lycoming County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -183,7 +183,7 @@ export const williamsportPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

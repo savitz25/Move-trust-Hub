@@ -1,4 +1,3 @@
-import { moveOrganizationRef } from '@/lib/seo/schemas';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 import { parseHeadquarters } from '@/lib/local-movers/parse-headquarters';
 import { resolveCompanyTypeBadgesFromCompany } from '@/lib/companies/type-badges';
@@ -26,11 +25,8 @@ export function buildCompanyDirectorySchemaGraph(
     : (['LocalBusiness', 'MovingCompany'] as const);
 
   const supplied = options?.description?.replace(/\s+/g, ' ').trim();
-  const baseDescription =
-    supplied ||
-    company.shortDescription?.trim() ||
-    company.description?.trim() ||
-    `${publicName} research profile on Move Trust Hub.`;
+  // Never the company's own marketing copy (MOVE-GOOGLE-SEO-RECOVERY-001).
+  const baseDescription = supplied || `${publicName} research profile on Move Trust Hub.`;
 
   const roleNote =
     supplied
@@ -66,7 +62,6 @@ export function buildCompanyDirectorySchemaGraph(
     name: publicName,
     url: canonical,
     description: `${baseDescription}${roleNote}`.trim(),
-    parentOrganization: moveOrganizationRef,
   };
 
   if (company.fmcsaLegalName?.trim() && company.fmcsaLegalName.trim() !== publicName) {

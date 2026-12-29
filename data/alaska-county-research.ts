@@ -73,7 +73,7 @@ export const alaskaCountyResearch: Record<string, CuratedCountyResearch> = {
       'Seasonal weather and tourist traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value coastal homes and seasonal properties.',
       'Book early for peak tourist seasons (June–August) and summer lease changeover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   juneau: {

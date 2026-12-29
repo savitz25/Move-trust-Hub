@@ -110,7 +110,7 @@ export const altoonaPaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Altoona delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Appalachian corridors into Blair County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work relocations and Northeast spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Blair County and Allegheny Mountains logistics. Hillside neighborhoods in Hollidaysburg and Tyrone frequently involve long carries and grade-restricted trailer access. Downtown Altoona properties on 11th Avenue and Pleasant Valley corridors may need shuttle trucks on narrower streets. Rural Blair townships on gravel driveways often cannot accommodate 53-foot trailers. Winter weather windows on I-99 affect mountain corridor scheduling November–March — book early during May–September peak season and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Pennsylvania-bound shipments from New York, New Jersey, and beyond.',
@@ -119,7 +119,7 @@ export const altoonaPaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Altoona corridor',
       paragraphs: [
-        'Blair County is the primary jurisdiction for Altoona city (ZIP 16601), Hollidaysburg, Duncansville, Tyrone, and the greater I-99 Allegheny Mountains corridor. Our Blair County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside deliveries, mountain-grade shuttle staging, and rural township protocols.',
+        'Blair County is the primary jurisdiction for Altoona city (ZIP 16601), Hollidaysburg, Duncansville, Tyrone, and the greater I-99 Allegheny Mountains corridor. Our Blair County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with hillside deliveries, mountain-grade shuttle staging, and rural township protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Maryland, Virginia, and Pennsylvania into the Blair County corridor. Pair a reputable interstate linehaul carrier with a Blair County local crew for final-mile shuttle service when your hillside property, historic borough street, or rural acreage requires it. Households still weighing Pennsylvania corridors should cross-link to our Pittsburgh guide for Western PA comparison, our Williamsport guide for north-central affordability, our Erie guide for Great Lakes waterfront, our Lancaster guide, our Chambersburg guide, and our Pennsylvania statewide hub at /moving-to/pennsylvania for side-by-side comparison before you commit to ZIP 16601.',
         'UPMC Altoona, Penn State Altoona, and the county\'s position as an Allegheny Mountains logistics and healthcare hub shape neighborhood demand across Blair County. Healthcare professionals often target established neighborhoods near the hospital campus. New York and New Jersey spillover buyers frequently choose Logan Township and Duncansville subdivisions for space and value. Outdoor-recreation households cluster in Hollidaysburg and Tyrone. Rural foothill buyers prioritize acreage and mountain access. Wherever you land in Blair County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -183,7 +183,7 @@ export const altoonaPaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

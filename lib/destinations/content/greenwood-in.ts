@@ -109,7 +109,7 @@ export const greenwoodInContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Greenwood delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Indianapolis southside corridors into Johnson County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, and patio furniture common among Illinois and Kentucky spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Greenwood and Johnson County logistics. Old Town properties frequently require shuttle trucks and careful staging on narrow main-street blocks. Suburban cul-de-sacs may need long carries from street parking. Illinois and Kentucky corporate transfer clusters (May–September) compress carrier availability on I-65 routes — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Indiana-bound shipments from Illinois, Kentucky, Ohio, and beyond.',
@@ -118,7 +118,7 @@ export const greenwoodInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Greenwood corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Greenwood city (ZIP 46142) and surrounding southside communities. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Old Town shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and Kentucky origins.',
+        'Johnson County is the primary jurisdiction for Greenwood city (ZIP 46142) and surrounding southside communities. Our Johnson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Old Town shuttle deliveries, suburban cul-de-sac accessorial protocols, and cross-state corporate closing coordination from Illinois and Kentucky origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Kentucky, Ohio, and Florida into the Greenwood Indianapolis southside corridor. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Old Town property, narrow street, or cul-de-sac requires it. Households still weighing Indiana corridors should cross-link to our Indianapolis guide for capital-city living, our Carmel guide for #1-ranked master-planned comparison, our Fishers guide for tech-entrepreneurial suburban living, our Columbus guide for Ohio Silicon Heartland comparison, and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 46142.',
         'Southside commercial employment, park-and-trail lifestyle, and short Indy commute shape neighborhood preferences across Greenwood. Families often target Smoky Row and central corridor subdivisions for school access and commercial proximity. Park-oriented buyers gravitate toward Craig Park corridor inventory with trail connectivity. Professionals frequently choose Old Town blocks for walkable main-street character with I-65 employment reach. Wherever you land in Greenwood, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const greenwoodInContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

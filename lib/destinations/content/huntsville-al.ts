@@ -109,7 +109,7 @@ export const huntsvilleAlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Huntsville delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-565 and I-65 corridors into the Huntsville metro. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Huntsville deliveries into downtown lofts near the square, Research Park townhomes, and Jones Valley hillside properties each create different accessorial profiles — disclose them early.',
         'Ask about Rocket City logistics and Arsenal accessorials. Redstone Arsenal-adjacent deliveries may require security clearance coordination, visitor escort protocols, or delivery windows that differ from standard residential moves — confirm lead times with your carrier and sponsor contact before booking. New construction streets in west Huntsville and Research Park expansions may prohibit 53-foot trailers, requiring shuttle trucks from staging areas on Memorial Parkway or I-565 frontage roads. Monte Sano and Jones Valley hillside properties can limit trailer turnaround on steep driveways. Fewer carriers operate dedicated North Alabama lanes than Texas or Florida routes — confirm whether your quote includes direct Madison County delivery or warehouse consolidation. Corporate relocations may involve tight closing-date windows; get delivery spread language in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Alabama-bound shipments.',
@@ -118,7 +118,7 @@ export const huntsvilleAlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Huntsville metro',
       paragraphs: [
-        'Madison County is the primary jurisdiction for Huntsville and Madison — the two largest cities in the Rocket City corridor. Limestone County, immediately west, covers Athens and affordable spillover subdivisions where many Huntsville commuters settle. Morgan County to the south includes Decatur and additional Research Park-adjacent communities. Our Madison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides experienced with defense-area deliveries and Research Park corporate relocations.',
+        'Madison County is the primary jurisdiction for Huntsville and Madison — the two largest cities in the Rocket City corridor. Limestone County, immediately west, covers Athens and affordable spillover subdivisions where many Huntsville commuters settle. Morgan County to the south includes Decatur and additional Research Park-adjacent communities. Our Madison County directory lists local and regional movers with public registration records where available and county cost guides experienced with defense-area deliveries and Research Park corporate relocations.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from California, Texas, Florida, and Georgia into North Alabama. Pair a reputable interstate linehaul carrier with a Madison County local crew for final-mile shuttle service when your Research Park subdivision or Jones Valley hillside property requires it. Compare Huntsville against Madison for premier family suburbs, Athens for affordable historic charm, and coastal Baldwin County markets if you are weighing Alabama corridors statewide — all linked from /moving-to/alabama.',
       ],
     },
@@ -156,7 +156,7 @@ export const huntsvilleAlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

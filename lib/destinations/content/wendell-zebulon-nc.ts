@@ -107,7 +107,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Wendell or Zebulon delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on eastern Wake County routes. Use our room-by-room calculator to document cubic feet and estimated weight — include garage storage, patio furniture, home-office setups, and nursery equipment common in Wendell Falls family households. Send the same inventory to every carrier you compare.',
         'Ask about new-build and mega-development logistics. Wendell Falls and similar master-planned communities often restrict 53-foot trailers on interior streets, require HOA or community-management move-day scheduling, and mandate shuttle staging on collector roads. Zebulon historic downtown properties may need extra handling on older stairwells. These accessorials are standard in eastern Wake County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For new-construction closings, confirm whether your carrier coordinates with your builder\'s move-in window and understands binding versus non-binding estimate rules.',
@@ -116,7 +116,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Wendell / Zebulon corridor',
       paragraphs: [
-        'Wake County is the primary jurisdiction for Wendell, Zebulon, Wendell Falls, and eastern Wake County\'s full new-construction footprint. Johnston County to the south serves Clayton, Smithfield, and rural properties for households comparing eastern Wake spillover against more affordable Johnston inventory. Our Wake County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Wendell Falls community protocols and new-build subdivision deliveries.',
+        'Wake County is the primary jurisdiction for Wendell, Zebulon, Wendell Falls, and eastern Wake County\'s full new-construction footprint. Johnston County to the south serves Clayton, Smithfield, and rural properties for households comparing eastern Wake spillover against more affordable Johnston inventory. Our Wake County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Wendell Falls community protocols and new-build subdivision deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from New York, New Jersey, Florida, and California into the Research Triangle. Pair a reputable interstate linehaul carrier with a Wake County local crew for final-mile shuttle service when your Wendell Falls street, narrow subdivision entrance, or Johnston County rural driveway requires it. Cross-link to our Raleigh & Durham and Apex guides if you are still deciding between eastern Wake and other Triangle alternatives.',
       ],
     },
@@ -162,7 +162,7 @@ export const wendellZebulonNcContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

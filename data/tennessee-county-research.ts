@@ -22,7 +22,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Major logistics and urban traffic significantly impact scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value urban, suburban, and commercial properties before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   davidson: {
@@ -39,7 +39,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Heavy urban and tourist traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value urban, entertainment, and corporate properties before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   knox: {
@@ -56,7 +56,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'University and urban traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and corporate relocations before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hamilton: {
@@ -73,7 +73,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'River valley and urban traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and commercial properties before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   rutherford: {
@@ -90,7 +90,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Nashville-area traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban and corporate properties before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   williamson: {
@@ -107,7 +107,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Nashville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban properties before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   montgomery: {
@@ -124,7 +124,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Military moves require specific experience and documentation — confirm PCS and base-access credentials.',
       'Confirm insurance for high-value and military relocations before booking.',
       'Book early for peak seasons and deployment windows.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sumner: {
@@ -141,7 +141,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Nashville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wilson: {
@@ -158,7 +158,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Nashville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sullivan: {
@@ -175,7 +175,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional Tri-Cities traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   blount: {
@@ -192,7 +192,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Knoxville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes near the mountains before booking.',
       'Book early for peak tourist seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washington: {
@@ -209,7 +209,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tri-Cities traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   maury: {
@@ -226,7 +226,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Nashville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   bradley: {
@@ -243,7 +243,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sevier: {
@@ -260,7 +260,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist traffic and mountain access require advance planning — confirm crew arrival windows.',
       'Confirm insurance for high-value vacation and mountain properties before booking.',
       'Book early for peak tourist seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   madison: {
@@ -277,7 +277,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   putnam: {
@@ -294,7 +294,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   anderson: {
@@ -311,7 +311,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Knoxville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and lab-related relocations before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   robertson: {
@@ -328,7 +328,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Nashville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   greene: {
@@ -345,7 +345,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hamblen: {
@@ -362,7 +362,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cumberland: {
@@ -379,7 +379,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Plateau access considerations apply — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   loudon: {
@@ -396,7 +396,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Knoxville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   coffee: {
@@ -413,7 +413,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   tipton: {
@@ -430,7 +430,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Memphis-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   jefferson: {
@@ -447,7 +447,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hawkins: {
@@ -464,7 +464,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tri-Cities traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dickson: {
@@ -481,7 +481,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Nashville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mcminn: {
@@ -498,7 +498,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   roane: {
@@ -515,7 +515,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Knoxville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   carter: {
@@ -532,7 +532,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tri-Cities traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   bedford: {
@@ -549,7 +549,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   gibson: {
@@ -566,7 +566,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   monroe: {
@@ -583,7 +583,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lawrence: {
@@ -600,7 +600,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   franklin: {
@@ -617,7 +617,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   fayette: {
@@ -634,7 +634,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Memphis-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   warren: {
@@ -651,7 +651,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cheatham: {
@@ -668,7 +668,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Nashville-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   campbell: {
@@ -685,7 +685,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   marshall: {
@@ -702,7 +702,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cocke: {
@@ -719,7 +719,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak tourist seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lincoln: {
@@ -736,7 +736,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dyer: {
@@ -753,7 +753,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   rhea: {
@@ -770,7 +770,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   claiborne: {
@@ -787,7 +787,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   weakley: {
@@ -804,7 +804,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   henry: {
@@ -821,7 +821,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Lake-area access considerations apply — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   giles: {
@@ -838,7 +838,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   white: {
@@ -855,7 +855,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Plateau access considerations apply — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   obion: {
@@ -872,7 +872,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   marion: {
@@ -889,7 +889,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   carroll: {
@@ -906,7 +906,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   henderson: {
@@ -923,7 +923,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hardin: {
@@ -940,7 +940,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'River access considerations apply — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   macon: {
@@ -957,7 +957,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hickman: {
@@ -974,7 +974,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   grainger: {
@@ -991,7 +991,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mcnairy: {
@@ -1008,7 +1008,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hardeman: {
@@ -1024,7 +1024,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Bolivar before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1041,7 +1041,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Ripley before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1058,7 +1058,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Livingston before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1076,7 +1076,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   morgan: {
@@ -1093,7 +1093,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   dekalb: {
@@ -1110,7 +1110,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   union: {
@@ -1127,7 +1127,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   smith: {
@@ -1144,7 +1144,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   fentress: {
@@ -1161,7 +1161,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   humphreys: {
@@ -1178,7 +1178,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   johnson: {
@@ -1195,7 +1195,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   polk: {
@@ -1212,7 +1212,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   chester: {
@@ -1229,7 +1229,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sequatchie: {
@@ -1246,7 +1246,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   unicoi: {
@@ -1263,7 +1263,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   haywood: {
@@ -1280,7 +1280,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   wayne: {
@@ -1296,7 +1296,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Waynesboro before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1314,7 +1314,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   benton: {
@@ -1331,7 +1331,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Lake access considerations apply — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cannon: {
@@ -1348,7 +1348,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   stewart: {
@@ -1365,7 +1365,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Lake access considerations apply — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   meigs: {
@@ -1382,7 +1382,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Lake access considerations apply — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   grundy: {
@@ -1399,7 +1399,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Mountain roads and weather conditions require specialized experience — confirm crew arrival windows.',
       'Confirm insurance for high-value mountain homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   crockett: {
@@ -1415,7 +1415,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Alamo before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1432,7 +1432,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Hohenwald before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1449,7 +1449,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Hartsville before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1466,7 +1466,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Gainesboro before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1483,7 +1483,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Decaturville before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1500,7 +1500,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Linden before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1517,7 +1517,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Erin before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1534,7 +1534,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Celina before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1551,7 +1551,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Sneedville before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1568,7 +1568,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Spencer before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1586,7 +1586,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lake: {
@@ -1602,7 +1602,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Tiptonville before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },
@@ -1619,7 +1619,7 @@ export const tennesseeCountyResearch: Record<string, CuratedCountyResearch> = {
       'Rural access challenges are common — confirm crew arrival windows and route planning.',
       'Verify explicit regional service to Byrdstown before booking.',
       'Storage is very limited — confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
       'Confirm credentials for rural moves before booking.',
     ],
   },

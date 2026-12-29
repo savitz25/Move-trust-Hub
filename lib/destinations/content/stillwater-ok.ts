@@ -108,7 +108,7 @@ export const stillwaterOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Stillwater delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-35 corridor routes into north-central Oklahoma. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Stillwater deliveries into campus-adjacent apartments with move-in protocols, historic bungalows near downtown, and rural Payne County properties with gravel driveways each require different accessorial planning.',
         'Ask about Payne County logistics and the OSU academic calendar. August move-ins tighten carrier availability even as summer heat limits loading productivity. Tornado season (April–June) warrants flexible delivery language in your bill of lading. Some carriers route Stillwater deliveries from Oklahoma City or Tulsa terminals — confirm whether your shipment runs direct or incurs additional linehaul staging. Rural acreage deliveries may need shuttle trucks from paved county roads to private drives.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments.',
@@ -118,7 +118,7 @@ export const stillwaterOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Stillwater area',
       paragraphs: [
         'Payne County is the primary jurisdiction for Stillwater, Perkins, Glencoe, and unincorporated communities across the OSU corridor. Interstate carriers serving Oklahoma frequently route north from I-35 via US-177 or connect through the Cimarron Turnpike from Tulsa, making Stillwater accessible from both OKC and Tulsa origin metros as well as Texas inbound lanes.',
-        'Our Payne County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into north-central Oklahoma. Compare Stillwater against Norman for another major university corridor or Tulsa for metro cultural depth, each linked from /moving-to/oklahoma.',
+        'Our Payne County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into north-central Oklahoma. Compare Stillwater against Norman for another major university corridor or Tulsa for metro cultural depth, each linked from /moving-to/oklahoma.',
         'OSU-area housing may have strict move-in windows aligned with the academic calendar — especially for campus-adjacent apartments and rental homes that turn over between semesters. Include building name, property manager requirements, and approved delivery hours in your quote request. Rural Payne County addresses should be confirmed explicitly when requesting quotes; some carriers price to Stillwater city center by default while acreage deliveries involve additional final-mile time.',
       ],
     },
@@ -144,7 +144,7 @@ export const stillwaterOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

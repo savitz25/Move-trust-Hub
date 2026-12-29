@@ -109,7 +109,7 @@ export const hobokenNjContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Hoboken delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Hudson River corridor routes into Hoboken. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and home-office setups common among remote-work households and NYC spillover professionals. Send the same inventory to every carrier you compare.',
         'Ask about Hoboken mile-square urban logistics. Washington Street walk-ups and pre-war buildings frequently require long carries up narrow staircases with no freight elevator access. Mile-square grid streets may need shuttle trucks when 53-foot trailers cannot navigate tight corners or find legal staging. Waterfront towers require COI filings and elevator reservations. PATH-adjacent parking permit limits and month-end lease turnover compress delivery scheduling May–September — confirm arrival clauses and shuttle fees in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New Jersey-bound shipments.',
@@ -118,7 +118,7 @@ export const hobokenNjContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Hoboken corridor',
       paragraphs: [
-        'Hudson County is the primary jurisdiction for Hoboken (ZIP 07030), Jersey City, Union City, Weehawken, and the greater Gold Coast PATH corridor. Our Hudson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with mile-square shuttle protocols, walk-up long carries, and waterfront COI deliveries.',
+        'Hudson County is the primary jurisdiction for Hoboken (ZIP 07030), Jersey City, Union City, Weehawken, and the greater Gold Coast PATH corridor. Our Hudson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with mile-square shuttle protocols, walk-up long carries, and waterfront COI deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated NYC-metro lanes from New York, Pennsylvania, Florida, and California into the Hudson River corridor. Pair a reputable interstate linehaul carrier with a Hudson County local crew for final-mile shuttle service when your walk-up building, narrow brownstone street, or waterfront tower requires it. Households still weighing Hudson County corridors should cross-link to our Jersey City guide for high-rise waterfront alternatives, our Montclair guide for Essex County suburban-arts comparison, and our New Jersey statewide hub at /moving-to/new-jersey for side-by-side comparison before you commit to ZIP 07030.',
         'Hoboken\'s Stevens Institute campus, expanding waterfront residential inventory, and Hudson County\'s position as Manhattan\'s most walkable neighbor shape neighborhood demand across the mile square. Young professionals often target Washington Street and waterfront corridors for restaurant-and-transit proximity. Finance and tech commuters cluster near PATH stations. Stevens Institute affiliates land in Castle Point and uptown blocks. Wherever you land in Hoboken, equal cubic-footage quotes and written shuttle and long-carry disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -157,7 +157,7 @@ export const hobokenNjContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

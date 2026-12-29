@@ -106,7 +106,7 @@ export const tempeAzContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Tempe delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on western Sunbelt corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Tempe deliveries into downtown high-rises, walk-up apartments near Mill Avenue, and South Tempe HOA subdivisions each create different accessorial profiles — disclose building floor, elevator availability, and parking constraints early.',
         'Ask about Tempe-specific logistics. August move-in season around ASU compresses delivery windows and increases parking competition downtown — book early and confirm your carrier\'s contingency plan for semester-week congestion. Summer heat from June through August limits loading and unloading to early-morning slots when pavement temperatures exceed safe working limits. Downtown Tempe and Mill Avenue buildings frequently require loading-zone permits, elevator reservations, and COI paperwork. South Tempe master-planned communities need HOA move-in certificates and designated weekday windows. Apartment complexes near campus may restrict move hours to reduce disruption — legitimate constraints that should appear in your estimate.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Arizona-bound shipments.',
@@ -115,7 +115,7 @@ export const tempeAzContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Tempe corridor',
       paragraphs: [
-        'Tempe sits within Maricopa County, bordered by Phoenix to the west and north, Scottsdale to the northeast, Mesa to the east, and Chandler to the southeast. Our Maricopa County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides — many handle the apartment and downtown logistics common in Tempe\'s urban core.',
+        'Tempe sits within Maricopa County, bordered by Phoenix to the west and north, Scottsdale to the northeast, Mesa to the east, and Chandler to the southeast. Our Maricopa County directory lists local and regional movers with public registration records where available and cost guides — many handle the apartment and downtown logistics common in Tempe\'s urban core.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers operating California, Midwest, Pacific Northwest, and Texas lanes into Arizona. Compare Tempe against Phoenix for major-metro downtown scale, Scottsdale for luxury golf-community deliveries, and Chandler or Gilbert for East Valley family suburban demand — all linked from /moving-to/arizona. Pair a reputable interstate linehaul carrier with a Maricopa County local crew when your downtown apartment, HOA-governed subdivision, or campus-adjacent complex requires final-mile coordination.',
       ],
     },
@@ -153,7 +153,7 @@ export const tempeAzContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

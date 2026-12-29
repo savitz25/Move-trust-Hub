@@ -134,7 +134,7 @@ export const alaskaClusterContent: AlaskaClusterContent = {
     {
       heading: 'How to choose an interstate mover for an Alaska delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings and low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm acceptable safety ratings. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on Alaska-bound shipments. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Alaska linehaul from Washington, California, or Texas involves among the longest domestic distances — incomplete inventory creates the largest price-gap risk.',
         'Ask about Alaska-specific accessorials. Road System communities (Anchorage, Mat-Su, Fairbanks, Kenai Peninsula) typically receive truck delivery via the Alaska Highway or marine highway connectors, but driveway grade, winter mud season, and new-build Mat-Su acreage access may require shuttle trucks. Southeast island communities (Juneau, Sitka, Ketchikan) often need barge or ferry final-mile coordination from Pacific Northwest ports — confirm whether your quote includes port-to-door service or stops at a regional hub.',
         'Plan around Alaska\'s seasonal windows. May through September offers the most reliable Road System access and marine shipping schedules. Winter moves face shorter daylight, icy driveway conditions, and compressed carrier availability. Read our scam avoidance guide before paying more than a modest booking deposit.',
@@ -153,7 +153,7 @@ export const alaskaClusterContent: AlaskaClusterContent = {
   resourceLinks: [
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

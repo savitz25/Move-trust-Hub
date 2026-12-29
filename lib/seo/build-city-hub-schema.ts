@@ -21,7 +21,6 @@ function buildDestinationMoverNode(
     '@type': ['MovingCompany', 'LocalBusiness'],
     '@id': `${canonical}#mover-${mover.id}`,
     name: mover.name,
-    description: mover.shortDescription,
     url: canonical,
     ...(mover.city
       ? {
@@ -165,7 +164,7 @@ export function buildCityHubSchemaGraph(
           '@type': 'HowToStep',
           position: 2,
           name: 'Verify FMCSA licensing',
-          text: "Check each carrier's USDOT and MC numbers on FMCSA.gov and review complaint ratios before booking.",
+          text: "Check each carrier's USDOT and MC numbers on FMCSA.gov and review the complaint record before booking.",
         },
         {
           '@type': 'HowToStep',

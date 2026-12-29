@@ -109,7 +109,7 @@ export const desMoinesIaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Des Moines delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-80 corridor routes into Polk County. Use our room-by-room calculator to document cubic feet and estimated weight — include home-office setups, wine collections, and patio furniture common among corporate relocations and Illinois spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Polk County and Des Moines urban logistics. Downtown and Riverwalk towers require COI filings, freight elevator reservations, and loading-dock scheduling that can add half a day to delivery coordination. East Village and Sherman Hill narrow streets frequently need street-parking permits and shuttle trucks when 53-foot trailers cannot access historic blocks. Beaverdale tree-canopy streets may involve long carries from staging points on University Avenue. Insurance-sector transfer season (May–September) compresses carrier availability — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Iowa-bound shipments from Illinois, California, Minnesota, and beyond.',
@@ -118,7 +118,7 @@ export const desMoinesIaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Des Moines corridor',
       paragraphs: [
-        'Polk County is the primary jurisdiction for Des Moines (ZIP 50309), West Des Moines, Ankeny, and surrounding metro communities. Our Polk County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Downtown tower protocols, East Village street-access constraints, and Sherman Hill historic-district carries.',
+        'Polk County is the primary jurisdiction for Des Moines (ZIP 50309), West Des Moines, Ankeny, and surrounding metro communities. Our Polk County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Downtown tower protocols, East Village street-access constraints, and Sherman Hill historic-district carries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Upper Midwest lanes from Illinois, Minnesota, Wisconsin, California, Texas, New York, and Florida into Polk County. Pair a reputable interstate linehaul carrier with a Polk County local crew for final-mile shuttle service when your Downtown tower, East Village loft, or Sherman Hill Victorian requires it. Households still weighing Iowa destinations should cross-link to our West Des Moines guide for Jordan Creek corporate-corridor comparison, our Ankeny guide for nationally ranked school-suburb growth, our Waukee guide for Dallas County trail inventory, our Iowa City guide for university-town culture, and our Iowa statewide hub at /moving-to/iowa for side-by-side comparison before you commit to ZIP 50309.',
         'Insurance-sector transfer volume, capital-city commuter demand, and Illinois spillover buying shape neighborhood preferences across Des Moines. Finance professionals often target Downtown and the Riverwalk for walkable tower living. Young professionals frequently choose the East Village for loft density and Farmers Market walkability. Families prioritizing neighborhood character gravitate toward Sherman Hill and Beaverdale inventory. Wherever you land in Des Moines, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const desMoinesIaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

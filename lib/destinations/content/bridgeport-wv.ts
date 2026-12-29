@@ -109,7 +109,7 @@ export const bridgeportWvContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bridgeport delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-79 corridors into Harrison County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, patio furniture, and playroom contents common among family relocations and NoVA spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Harrison County and Bridgeport suburban logistics. Master-planned subdivisions in Charles Pointe and White Oaks may require HOA move-in certificates, gate codes, and shuttle staging when 53-foot trailers cannot navigate cul-de-sacs. New-construction streets may prohibit large trailers until completion. Summer peak season and school-calendar closing clusters (May–August) compress carrier availability — book early and confirm delivery spread windows in writing. Rural Harrison County properties often involve long carries from the nearest paved road.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for West Virginia-bound shipments.',
@@ -118,7 +118,7 @@ export const bridgeportWvContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bridgeport corridor',
       paragraphs: [
-        'Harrison County is the primary jurisdiction for Bridgeport (ZIP 26330), Clarksburg, Anmoore, Nutter Fort, and the greater north-central West Virginia I-79 corridor. Our Harrison County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with gated-subdivision deliveries, aerospace-corridor family relocations, and rural acreage shuttle staging.',
+        'Harrison County is the primary jurisdiction for Bridgeport (ZIP 26330), Clarksburg, Anmoore, Nutter Fort, and the greater north-central West Virginia I-79 corridor. Our Harrison County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with gated-subdivision deliveries, aerospace-corridor family relocations, and rural acreage shuttle staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Virginia, Maryland, Pennsylvania, and Ohio into the I-79 Appalachian corridor. Pair a reputable interstate linehaul carrier with a Harrison County local crew for final-mile shuttle service when your subdivision, gated community, or rural property requires it. Households still weighing Appalachian suburban corridors should cross-link to our Morgantown guide for WVU research-market comparison, our Charleston guide for state-capital employment, our Hurricane & Teays Valley guide for I-64 family growth, our Leesburg & Fairfax guide for NoVA pricing context, and our West Virginia statewide hub at /moving-to/west-virginia for side-by-side comparison before you commit to ZIP 26330.',
         'Bridgeport\'s United Hospital Center campus, aerospace supply-chain employers, and I-79 retail corridor shape neighborhood demand across Harrison County. Healthcare professionals often target established Bridgeport neighborhoods near the hospital. Aerospace and defense-contract families cluster in Charles Pointe and White Oaks subdivisions. NoVA spillover buyers frequently choose Lakeside and southern Harrison County for school-district value. Wherever you land in the county, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -182,7 +182,7 @@ export const bridgeportWvContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

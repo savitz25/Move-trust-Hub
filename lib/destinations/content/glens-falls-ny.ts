@@ -109,7 +109,7 @@ export const glensFallsNyContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Glens Falls delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-87 Hudson River corridor routes into Warren County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, ski and outdoor recreation gear, patio furniture, and home-office setups common among remote-work Adirondacks relocations. Send the same inventory to every carrier you compare.',
         'Ask about Warren County and Glens Falls gateway logistics. Downtown Warren Street historic properties may require narrow-street shuttle trucks and limited loading-window coordination with building management. Queensbury and South Glens Falls hillside driveways frequently cannot accommodate 53-foot trailers. Adirondacks gateway roads on NY-9N and rural Warren County approaches may need smaller shuttle vehicles. Lake George corridor summer tourism (June–August) compresses carrier availability — book early and confirm delivery spread windows in writing. Winter weather on I-87 (November–April) may extend transit windows.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for New York-bound shipments.',
@@ -118,7 +118,7 @@ export const glensFallsNyContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Glens Falls corridor',
       paragraphs: [
-        'Warren County is the primary jurisdiction for Glens Falls (ZIP 12801), Queensbury, South Glens Falls, Lake George corridor communities, and the greater Adirondacks gateway Hudson River corridor. Our Warren County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle protocols, historic downtown deliveries, and Adirondacks gateway mountain-road staging.',
+        'Warren County is the primary jurisdiction for Glens Falls (ZIP 12801), Queensbury, South Glens Falls, Lake George corridor communities, and the greater Adirondacks gateway Hudson River corridor. Our Warren County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with hillside shuttle protocols, historic downtown deliveries, and Adirondacks gateway mountain-road staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from New York, New Jersey, Massachusetts, and Florida into the I-87 Hudson River and Adirondacks gateway corridor. Pair a reputable interstate linehaul carrier with a Warren County local crew for final-mile shuttle service when your hillside property, historic downtown address, or rural driveway requires it. Households still weighing Upstate corridors should cross-link to our Elmira guide for Southern Tier affordability comparison, our Tonawanda guide for Buffalo-metro waterfront alternatives, and our New York statewide hub at /moving-to/new-york for side-by-side comparison before you commit to ZIP 12801.',
         'Glens Falls\' Charles R. Wood Theater, Hyde Collection, and Lake George outdoor recreation economy shape neighborhood demand across Warren County. Arts-oriented remote workers often target downtown Warren Street and walkable historic blocks. Outdoor enthusiasts cluster in Queensbury and Lake George corridor communities with Gore Mountain and trail access. Retirees frequently choose South Glens Falls and Glens Falls bungalow inventory for Hudson River proximity at manageable price points. Wherever you land in Warren County, equal cubic-footage quotes and written hillside and mountain-road accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const glensFallsNyContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

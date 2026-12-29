@@ -109,7 +109,7 @@ export const smyrnaDeContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Smyrna delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Route 1 corridor routes into Smyrna. Use our room-by-room calculator to document cubic feet and estimated weight — include garage contents, home-office setups, and outdoor furniture common among commuter-family relocations. Send the same inventory to every carrier you compare.',
         'Ask about Kent County and Route 1 corridor logistics. Summer beach traffic on Route 1 can add hours to delivery windows between Memorial Day and Labor Day — confirm whether your carrier adjusts scheduling accordingly. Downtown Smyrna historic streets frequently need shuttle trucks when 53-foot trailers cannot navigate brick lanes. Clayton subdivision deliveries may require HOA gate coordination. Dover-area military rotation periods occasionally affect US-13 routing — experienced carriers document these contingencies rather than treating Smyrna as generic suburban Delaware.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Delaware-bound shipments from Pennsylvania, Maryland, and beyond.',
@@ -118,7 +118,7 @@ export const smyrnaDeContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Smyrna corridor',
       paragraphs: [
-        'Kent County is the primary jurisdiction for Smyrna (ZIP 19977), Dover, and surrounding central Delaware communities. Our Kent County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with downtown Smyrna narrow-street deliveries, Clayton subdivision HOA coordination, and Route 1 corridor staging.',
+        'Kent County is the primary jurisdiction for Smyrna (ZIP 19977), Dover, and surrounding central Delaware communities. Our Kent County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with downtown Smyrna narrow-street deliveries, Clayton subdivision HOA coordination, and Route 1 corridor staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated I-95 and Route 1 corridor lanes from Pennsylvania, Maryland, New Jersey, Florida, California, and Texas into Kent County. Pair a reputable interstate linehaul carrier with a Kent County local crew for final-mile shuttle service when your downtown Smyrna property, Clayton cul-de-sac, or Route 1 townhome requires it. Households still weighing Delaware growth corridors should cross-link to our Middletown guide for Appoquinimink school-district comparison, our Wilmington guide for corporate urban living, our Dover guide for state-capital employment, and our Delaware statewide hub at /moving-to/delaware for side-by-side comparison before you commit to ZIP 19977.',
         'Route 1 commuter demand, remote-work affordability, and Clayton subdivision growth shape neighborhood preferences across Smyrna. Budget-conscious families often target Clayton proximity for newer construction value. Buyers seeking walkable small-town character gravitate toward downtown Smyrna renovations. Commuters wanting retail convenience choose Route 1 corridor townhomes. Wherever you land in Smyrna, equal cubic-footage quotes, beach-season routing disclosure, and written accessorial line items remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const smyrnaDeContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

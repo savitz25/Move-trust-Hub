@@ -108,7 +108,7 @@ export const edmondOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for an Edmond delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-35 and cross-country corridors into Oklahoma. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Edmond deliveries into HOA-governed subdivisions, custom homes with steep driveways, and downtown Edmond townhomes with limited street parking each create different accessorial profiles — disclose them early.',
         'Ask about Edmond-specific logistics. New construction streets in expanding north Edmond communities may prohibit 53-foot trailers, requiring shuttle trucks from a nearby staging area. Gated neighborhoods in Oak Tree and Coffee Creek often require advance move-in scheduling, gate codes, and certificate-of-insurance paperwork naming the HOA. Summer heat in Oklahoma can limit loading hours — confirm whether your carrier schedules early-morning crews. Tornado season (April–June) warrants flexible delivery language in your bill of lading.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments.',
@@ -118,7 +118,7 @@ export const edmondOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Edmond area',
       paragraphs: [
         'Edmond sits in Oklahoma County — the same jurisdiction as Oklahoma City — so our Oklahoma County local mover directory is your primary resource for last-mile and intrastate jobs. Many Edmond commuters work in OKC\'s aerospace corridor along I-40, healthcare campuses in the metro, or energy-sector offices downtown, making dual-location planning common for households storing goods between closings.',
-        'Our Oklahoma County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the OKC metro on I-35 and I-40. Compare Edmond against Oklahoma City for urban delivery constraints, Norman for University of Oklahoma proximity, and Tulsa for northeast Oklahoma cultural depth — each linked from /moving-to/oklahoma.',
+        'Our Oklahoma County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the OKC metro on I-35 and I-40. Compare Edmond against Oklahoma City for urban delivery constraints, Norman for University of Oklahoma proximity, and Tulsa for northeast Oklahoma cultural depth — each linked from /moving-to/oklahoma.',
         'Deer Creek, Piedmont, and Guthrie spillover addresses north and west of Edmond should be confirmed explicitly when requesting quotes — some carriers price to Edmond city center by default while rural or semi-rural deliveries involve additional final-mile time. If your destination is in a master-planned community, include HOA move-in office contact information and approved delivery hours in your quote request to avoid rescheduling fees.',
       ],
     },
@@ -150,7 +150,7 @@ export const edmondOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

@@ -22,7 +22,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Major urban and interstate traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and flood/tornado coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   benton: {
@@ -39,7 +39,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Heavy regional and corporate traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   washington: {
@@ -56,7 +56,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'University and regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and student-related moves before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   faulkner: {
@@ -73,7 +73,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Little Rock-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   saline: {
@@ -90,7 +90,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Little Rock-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   sebastian: {
@@ -107,7 +107,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic significantly impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   craighead: {
@@ -124,7 +124,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'University and regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   garland: {
@@ -141,7 +141,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Tourist and regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and flood/tornado coverage before booking.',
       'Book early for peak tourist seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   white: {
@@ -158,7 +158,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lonoke: {
@@ -175,7 +175,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Little Rock-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   pope: {
@@ -192,7 +192,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'University and regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   crawford: {
@@ -209,7 +209,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Fort Smith-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   jefferson: {
@@ -226,7 +226,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   greene: {
@@ -243,7 +243,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   crittenden: {
@@ -260,7 +260,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Memphis-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   baxter: {
@@ -277,7 +277,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Lake access and seasonal traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value lakeside homes before booking.',
       'Book early for peak tourist seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   miller: {
@@ -294,7 +294,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional and interstate traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   independence: {
@@ -311,7 +311,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   boone: {
@@ -328,7 +328,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional and tourist traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak tourist seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   mississippi: {
@@ -345,7 +345,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   union: {
@@ -362,7 +362,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Industrial traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   'hot-spring': {
@@ -379,7 +379,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Little Rock-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   carroll: {
@@ -600,7 +600,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Little Rock-area traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value suburban homes and tornado/flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   hempstead: {
@@ -838,7 +838,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Delta and regional traffic impacts scheduling — confirm crew arrival windows.',
       'Confirm insurance for high-value homes and flood coverage before booking.',
       'Book early for peak seasons and month-end lease turnover.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   izard: {
@@ -855,7 +855,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Verify explicit regional service to Melbourne before booking.',
       'Storage is very limited — confirm availability if needed.',
       'Confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   clay: {
@@ -940,7 +940,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Verify explicit regional service to Salem before booking.',
       'Storage is very limited — confirm availability if needed.',
       'Confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   howard: {
@@ -1093,7 +1093,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Verify explicit regional service to Mount Ida before booking.',
       'Storage is very limited — confirm availability if needed.',
       'Confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   lee: {
@@ -1110,7 +1110,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Verify explicit regional service to Marianna before booking.',
       'Storage is very limited — confirm availability if needed.',
       'Confirm insurance for high-value homes and flood coverage before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   prairie: {
@@ -1127,7 +1127,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Verify explicit regional service to Des Arc before booking.',
       'Storage is very limited — confirm availability if needed.',
       'Confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   nevada: {
@@ -1144,7 +1144,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Verify explicit regional service to Prescott before booking.',
       'Storage is very limited — confirm availability if needed.',
       'Confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   searcy: {
@@ -1161,7 +1161,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Verify explicit regional service to Marshall before booking.',
       'Storage is very limited — confirm availability if needed.',
       'Confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   cleveland: {
@@ -1263,7 +1263,7 @@ export const arkansasCountyResearch: Record<string, CuratedCountyResearch> = {
       'Verify explicit regional service to Augusta before booking.',
       'Storage is very limited — confirm availability if needed.',
       'Confirm insurance for high-value homes before booking.',
-      'Obtain multiple estimates and re-verify FMCSA authority, BBB rating, and current reviews.',
+      'Obtain multiple estimates and re-verify FMCSA authority and current reviews.',
     ],
   },
   calhoun: {

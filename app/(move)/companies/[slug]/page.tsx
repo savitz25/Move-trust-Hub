@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
 import { notFound, permanentRedirect, redirect } from 'next/navigation';
-import { getCompanyBySlugAsync, getReviews } from '@/lib/data-server';
+import { getCompanyBySlugAsync, getPublishedProfileRecordAsync, getReviews } from '@/lib/data-server';
 import { JsonLd } from '@/lib/seo/json-ld';
 import { buildCompanyDirectorySchemaGraph } from '@/lib/seo/build-company-directory-schema';
 import { buildMovePageMetadata } from '@/lib/seo/move-metadata';
@@ -150,10 +150,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     editorialRating: company.overallRating,
   });
   // Loaded on request so the company page bundle does not include the shortlist ranker.
-  const { profileHouseholdGoodsEvidence, profileIndexDecision } = await import(
+  const { profileHouseholdGoodsEvidence, profileIndexDecisionForPublishedRecord } = await import(
     '@/lib/seo/profile-index-policy'
   );
-  const indexDecision = profileIndexDecision(company);
+  // Same basis as the profile sitemap: the published record, never seed catalog fields.
+  const indexDecision = profileIndexDecisionForPublishedRecord(
+    await getPublishedProfileRecordAsync(slug)
+  );
   const roleCompany = companyForRoleDisplay(company);
   const evidence = profileHouseholdGoodsEvidence(roleCompany);
   // The title already drops "| Move Trust Hub", then USDOT, then the role
@@ -250,10 +253,12 @@ export default async function CompanyProfilePage({ params }: Props) {
     foundedYear: company.foundedYear,
     yearsInBusiness: company.yearsInBusiness,
   });
-  const { profileHouseholdGoodsEvidence, profileIndexDecision } = await import(
+  const { profileHouseholdGoodsEvidence, profileIndexDecisionForPublishedRecord } = await import(
     '@/lib/seo/profile-index-policy'
   );
-  const indexDecision = profileIndexDecision(company);
+  const indexDecision = profileIndexDecisionForPublishedRecord(
+    await getPublishedProfileRecordAsync(slug)
+  );
   const householdGoodsEvidence = profileHouseholdGoodsEvidence(roleCompany);
   const facts = buildProfileFactsModel({
     company: roleCompany,

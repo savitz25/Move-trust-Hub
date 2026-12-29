@@ -108,7 +108,7 @@ export const twinFallsIdContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Twin Falls delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-84 western corridors. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare.',
         'Ask about Magic Valley-specific logistics. Canyon-rim homes near Perrine Bridge, Centennial Waterfront, and Snake River Canyon overlooks may require long carries, stair fees, or smaller equipment that cannot navigate narrow rim roads. Agricultural properties in Jerome and Cassia counties can involve soft-driveway or equipment-shed access. Summer heat may affect morning-only delivery preferences — confirm scheduling in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates protect you when your inventory is accurate and complete.',
@@ -118,7 +118,7 @@ export const twinFallsIdContent: CityHubContent = {
       heading: 'County-level mover coverage across the Magic Valley',
       paragraphs: [
         'Twin Falls County is the primary jurisdiction for Twin Falls, Kimberly, Filer, and Hansen. Jerome County covers Jerome, Hazelton, and I-84 corridor industrial-residential communities. Cassia County includes Burley, Oakley, and agricultural towns along US-30 toward the Utah border.',
-        'Our county directories list 5–10 checked local and regional movers per county with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Utah into southern Idaho via I-84.',
+        'Our county directories list 5–10 checked local and regional movers per county with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from California, the Pacific Northwest, and Utah into southern Idaho via I-84.',
         'If your destination is a canyon-rim custom home or rural agricultural property, confirm whether your carrier has experience with Snake River accessorials and whether local storage is available near Twin Falls if your closing date shifts. Magic Valley specialists understand valley logistics — generic national brokers sometimes underestimate canyon long-carry and driveway access costs.',
       ],
     },
@@ -132,7 +132,7 @@ export const twinFallsIdContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

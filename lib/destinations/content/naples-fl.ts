@@ -107,7 +107,7 @@ export const naplesFlContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Naples delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on luxury Florida routes. Use our room-by-room calculator to document cubic feet and estimated weight — include wine cellars, golf cart garages, outdoor kitchen equipment, art collections, and lanai furnishings that Northeast estates accumulate. Send the same inventory to every carrier you compare.',
         'Ask about gated-community and high-rise logistics. Pelican Bay, Grey Oaks, Mediterra, and similar enclaves frequently require shuttle trucks because full-size trailers cannot clear entrance gates or navigate golf-cart paths. Downtown Naples towers along 5th Avenue South require certificates of insurance naming the building, freight elevator reservations, and padded hallway protection. These accessorials are standard in Collier County — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. For high-value households, confirm whether your carrier offers full-value protection and documents specialty items with explicit inventory descriptions before loading.',
@@ -116,7 +116,7 @@ export const naplesFlContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Naples corridor',
       paragraphs: [
-        'Collier County is the primary jurisdiction for Naples, Marco Island, Immokalee spillover, and the county\'s extensive gated golf communities. Lee County to the north serves Fort Myers, Bonita Springs, and Estero for families comparing southwest Florida markets or splitting time between Naples dining and Fort Myers airport access. Our Collier County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with luxury high-rise protocols, gated-community shuttle rules, and white-glove specialty handling.',
+        'Collier County is the primary jurisdiction for Naples, Marco Island, Immokalee spillover, and the county\'s extensive gated golf communities. Lee County to the north serves Fort Myers, Bonita Springs, and Estero for families comparing southwest Florida markets or splitting time between Naples dining and Fort Myers airport access. Our Collier County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with luxury high-rise protocols, gated-community shuttle rules, and white-glove specialty handling.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from the Northeast and Midwest into southwest Florida. Pair a reputable interstate linehaul carrier with a Collier County local crew for final-mile shuttle service when your gated community or beachfront tower requires it. Peak snowbird season books premium local crews months in advance — confirm final-mile availability when you sign your interstate contract.',
       ],
     },
@@ -167,7 +167,7 @@ export const naplesFlContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

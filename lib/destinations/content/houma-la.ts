@@ -109,7 +109,7 @@ export const houmaLaContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Houma delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on US-90 corridors into Terrebonne Parish. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, boat and outdoor gear common in bayou-country relocations, and home-office setups. Send the same inventory to every carrier you compare.',
         'Ask about Houma and Terrebonne Parish logistics. Elevated homes in flood-adjacent zones frequently require stair carries and limited trailer staging on narrow bayou roads. Offshore-industry transfer clusters (May–September) compress carrier availability — book early and confirm delivery spread windows in writing. Hurricane-season policies should appear as explicit line items, not verbal assurances.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Louisiana-bound shipments from Texas, Florida, California, and beyond.',
@@ -118,7 +118,7 @@ export const houmaLaContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Houma corridor',
       paragraphs: [
-        'Terrebonne Parish is the primary jurisdiction for Houma (ZIP 70360), Bayou Cane, Gray, Bourg, and surrounding bayou communities. Our Terrebonne Parish directory lists local and regional movers with FMCSA licensing, Google ratings, and parish cost guides — including teams experienced with elevated-home shuttle deliveries, bayou-road accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
+        'Terrebonne Parish is the primary jurisdiction for Houma (ZIP 70360), Bayou Cane, Gray, Bourg, and surrounding bayou communities. Our Terrebonne Parish directory lists local and regional movers with public registration records where available and parish cost guides — including teams experienced with elevated-home shuttle deliveries, bayou-road accessorial protocols, and cross-state corporate closing coordination from Texas and Florida origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, Florida, California, and Mississippi into the Houma US-90 corridor. Pair a reputable interstate linehaul carrier with a Terrebonne Parish local crew for final-mile shuttle service when your elevated bayou home, narrow parish road, or downtown Houma block requires it. Households still weighing Louisiana corridors should cross-link to our Lafayette guide for Cajun Country comparison, our Lake Charles guide for energy-boom employment, our Baton Rouge guide for capital-region jobs, our Metairie guide for Greater New Orleans suburban value, and our Louisiana statewide hub at /moving-to/louisiana for side-by-side comparison before you commit to ZIP 70360.',
         'Offshore energy employment, seafood-industry heritage, and bayou-country affordability shape neighborhood preferences across Houma. Families often target Bayou Cane and Gray for Terrebonne Parish school access and suburban curb convenience. Energy-sector professionals gravitate toward Houma and Gray for offshore-support corridor proximity. Households prioritizing authentic Louisiana character frequently choose Bourg and east-parish bayou communities. Wherever you land in Houma, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const houmaLaContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

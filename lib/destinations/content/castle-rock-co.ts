@@ -107,7 +107,7 @@ export const castleRockCoContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Castle Rock delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-25 south-metro routes into Douglas County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage storage, patio furniture, playset disassembly, and home-office setups common in family relocations. Send the same inventory to every carrier you compare.',
         'Ask about Castle Rock and Douglas County logistics. Master-planned communities like The Meadows and Crystal Valley Ranch require HOA move-in appointments, gate-access coordination, and sometimes shuttle trucks on interior cul-de-sacs that cannot fit 53-foot trailers. New-construction homes may restrict heavy truck access on freshly poured driveways. Peak summer family-relocation season compresses delivery windows — book early and confirm HOA requirements in writing before loading day.',
       ],
@@ -115,7 +115,7 @@ export const castleRockCoContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Castle Rock corridor',
       paragraphs: [
-        'Douglas County is the primary jurisdiction for Castle Rock (ZIP 80104), Parker, Lone Tree, Larkspur, and the full south-metro suburban footprint between Denver and Colorado Springs. Our Douglas County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with HOA move-day coordination, master-planned community shuttle logistics, and new-construction delivery protocols.',
+        'Douglas County is the primary jurisdiction for Castle Rock (ZIP 80104), Parker, Lone Tree, Larkspur, and the full south-metro suburban footprint between Denver and Colorado Springs. Our Douglas County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with HOA move-day coordination, master-planned community shuttle logistics, and new-construction delivery protocols.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled I-25 lanes from California, Texas, Florida, and New York into the Castle Rock corridor. Pair a reputable interstate linehaul carrier with a Douglas County local crew for final-mile shuttle service when your Meadows cul-de-sac, Crystal Valley interior street, or downtown Castle Rock townhome requires it.',
         'Households still weighing south-metro options should cross-link to our Parker guide for upscale Douglas County alternatives, our Denver guide for urban employment access 30 miles north, and our Colorado Springs guide for aerospace and military corridors 40 miles south. Colorado\'s statewide hub at /moving-to/colorado offers side-by-side comparison before you commit to ZIP 80104.',
       ],
@@ -167,7 +167,7 @@ export const castleRockCoContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

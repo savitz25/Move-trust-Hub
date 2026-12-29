@@ -109,7 +109,7 @@ export const normanOkContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Norman delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, if operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball estimates based on phone guesses are the leading cause of moving-day price disputes on I-35 corridors into Oklahoma. Use our room-by-room calculator to document cubic feet and estimated weight, then send the same inventory to every carrier you compare. Norman deliveries into Campus Corner apartments with elevator reservations, historic near-campus bungalows with narrow staircases, and Lake Thunderbird homes with long driveways each require different accessorial planning.',
         'Ask about Cleveland County logistics. Summer heat in Oklahoma can limit loading hours — confirm whether your carrier schedules early-morning crews. OU-area housing may have strict move-in windows aligned with the academic calendar. Downtown Norman and Campus Corner streets can be congested on game weekends and move-in weekends, occasionally requiring shuttle trucks from a staging lot. Tornado season (April–June) warrants flexible delivery language in your bill of lading.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Oklahoma-bound shipments.',
@@ -119,7 +119,7 @@ export const normanOkContent: CityHubContent = {
       heading: 'County-level mover coverage across the Norman area',
       paragraphs: [
         'Norman sits in Cleveland County — distinct from Oklahoma County, which covers Edmond and Oklahoma City proper — so our Cleveland County local mover directory is your primary resource for last-mile and intrastate jobs. Many Norman residents commute north on I-35 to OKC aerospace and healthcare employers, making dual-location planning common for households coordinating closings across county lines.',
-        'Our Cleveland County directory lists local and regional movers with FMCSA licensing, Google ratings, and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the OKC metro on I-35. Compare Norman against Edmond for top-ranked suburban schools, Oklahoma City for urban MAPS-district living, and Stillwater for Oklahoma State University stability — each linked from /moving-to/oklahoma.',
+        'Our Cleveland County directory lists local and regional movers with public registration records where available and cost guides. For interstate moves, also browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Texas, California, Colorado, and Missouri into the OKC metro on I-35. Compare Norman against Edmond for top-ranked suburban schools, Oklahoma City for urban MAPS-district living, and Stillwater for Oklahoma State University stability — each linked from /moving-to/oklahoma.',
         'Moore, Noble, and Lexington spillover addresses in Cleveland County should be confirmed explicitly when requesting quotes — some carriers price to Norman city center by default while south-county or lake-area deliveries involve additional final-mile time. If your destination is near OU or in a managed apartment community, include building name, move-in office contact, and elevator reservation requirements in your quote request to avoid rescheduling fees.',
       ],
     },
@@ -151,7 +151,7 @@ export const normanOkContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

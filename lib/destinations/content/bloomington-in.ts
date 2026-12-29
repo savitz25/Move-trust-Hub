@@ -109,7 +109,7 @@ export const bloomingtonInContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Bloomington delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on I-69 corridors into Monroe County. Use our room-by-room calculator to document cubic feet and estimated weight — include bookshelves, academic office setups, garage workshop equipment, and patio furniture common among faculty and Illinois spillover relocations. Send the same inventory to every carrier you compare.',
         'Ask about Bloomington and Monroe County logistics. Hillside bungalows frequently require shuttle trucks and careful driveway staging on steep limestone-country grades. Kirkwood corridor walk-ups may need long carries from street parking. IU academic-calendar peaks — especially August move-in — compress carrier availability on regional routes; book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Indiana-bound shipments from Illinois, Ohio, Kentucky, and beyond.',
@@ -118,7 +118,7 @@ export const bloomingtonInContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Bloomington corridor',
       paragraphs: [
-        'Monroe County is the primary jurisdiction for Bloomington city (ZIP 47401), Ellettsville, and Stinesville. Our Monroe County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with hillside shuttle deliveries, campus-adjacent accessorial protocols, and academic-calendar closing coordination from Illinois and Ohio origins.',
+        'Monroe County is the primary jurisdiction for Bloomington city (ZIP 47401), Ellettsville, and Stinesville. Our Monroe County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with hillside shuttle deliveries, campus-adjacent accessorial protocols, and academic-calendar closing coordination from Illinois and Ohio origins.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Illinois, Ohio, Kentucky, and California into the Bloomington IU corridor. Pair a reputable interstate linehaul carrier with a Monroe County local crew for final-mile shuttle service when your hillside property, narrow historic street, or walk-up requires it. Households still weighing Indiana corridors should cross-link to our Columbus IN guide for Cummins corporate comparison, our Fort Wayne guide for second-city riverfront living, our Muncie guide for affordable Ball State comparison, our Ohio statewide hub at /moving-to/ohio — including our Columbus OH guide for capital-city comparison — and our Indiana statewide hub at /moving-to/indiana for side-by-side comparison before you commit to ZIP 47401.',
         'Indiana University hiring, arts-and-culture density, and Hoosier National Forest access shape neighborhood preferences across Bloomington. Faculty and researchers often target Elm Heights and Near West Side for walkable campus proximity. Outdoor enthusiasts gravitate toward southern Monroe County inventory with trail access. Young professionals frequently choose Kirkwood corridor condos with downtown walkability. Wherever you land in Monroe County, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -162,7 +162,7 @@ export const bloomingtonInContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

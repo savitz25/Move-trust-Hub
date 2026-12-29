@@ -109,7 +109,7 @@ export const willistonVtContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Williston delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Northeast corridors into Chittenden County. Use our room-by-room calculator to document cubic feet and estimated weight — include garage workshop equipment, home-office setups, ski gear, and patio furniture common among executive relocations and Massachusetts spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Chittenden County and Williston upscale suburban logistics. Estate properties on Old Stage Road frequently require shuttle trucks and extended long carries on private driveways. Subdivision cul-de-sacs often need staging away from narrow access points. School-year closing clusters (May–September) compress carrier availability on I-89 — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Vermont-bound shipments from Massachusetts, New York, Rhode Island, and beyond.',
@@ -118,7 +118,7 @@ export const willistonVtContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Williston corridor',
       paragraphs: [
-        'Chittenden County is the primary jurisdiction for Williston town (ZIP 05495), South Burlington, Burlington, Essex, and Colchester. Our Chittenden County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with estate-property shuttle deliveries, subdivision accessorial protocols, and Taft Corners staging.',
+        'Chittenden County is the primary jurisdiction for Williston town (ZIP 05495), South Burlington, Burlington, Essex, and Colchester. Our Chittenden County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with estate-property shuttle deliveries, subdivision accessorial protocols, and Taft Corners staging.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate well-traveled lanes from Massachusetts, New York, and Rhode Island into the Champlain Valley corridor. Pair a reputable interstate linehaul carrier with a Chittenden County local crew for final-mile shuttle service when your estate property, subdivision, or retail-corridor townhome requires it. Households still weighing Vermont corridors should cross-link to our South Burlington guide for suburban school comparison, our Burlington guide for college-town living, our Essex guide for family-friendly village corridors, our Colchester guide for lakeside suburban value, our Massachusetts statewide hub, our New York statewide hub, our Rhode Island statewide hub, and our Vermont statewide hub at /moving-to/vermont for side-by-side comparison before you commit to ZIP 05495.',
         'Top-ranked school demand, executive hiring spillover, and Massachusetts-New York upscale suburban relocations shape neighborhood preferences across Williston. Families with school-age children often target South Brownell Road and Taft Corners corridors for district access. Executive professionals frequently choose Old Stage Road estate inventory. Retail-convenience buyers gravitate toward Maple Tree Place and Taft Corners corridor properties. Wherever you land in Williston, equal cubic-footage quotes and written accessorial disclosure remain the best defense against delivery-day disputes.',
       ],
@@ -172,7 +172,7 @@ export const willistonVtContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

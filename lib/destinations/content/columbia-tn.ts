@@ -107,7 +107,7 @@ export const columbiaTnContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Columbia delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on Middle Tennessee routes. Use our room-by-room calculator to document cubic feet and estimated weight — include barn equipment, workshop tools, porch furniture, and basement storage common in Midwest homes headed to Maury County acreage. Send the same inventory to every carrier you compare.',
         'Ask about historic-district and rural logistics. Downtown Columbia\'s Mule Town square features narrow streets and mature trees that may require shuttle trucks when 53-foot trailers cannot navigate safely. Rural Maury County properties often have gravel driveways, gate access, and limited turnaround space. Spring Hill spillover subdivisions may have HOA move-day restrictions. These accessorials are standard in the Columbia corridor — they should be line items on your estimate, not surprises on delivery day.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Confirm binding or not-to-exceed estimate terms in writing before your load leaves origin.',
@@ -116,7 +116,7 @@ export const columbiaTnContent: CityHubContent = {
     {
       heading: 'County-level mover coverage in the Columbia corridor',
       paragraphs: [
-        'Maury County is the primary jurisdiction for Columbia, Mount Pleasant, and southern Middle Tennessee communities along the Duck River. Williamson County to the north serves Spring Hill spillover and families comparing Franklin and Brentwood against Columbia\'s affordability — our Maury County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides, including teams experienced with historic-district shuttle protocols and rural property deliveries.',
+        'Maury County is the primary jurisdiction for Columbia, Mount Pleasant, and southern Middle Tennessee communities along the Duck River. Williamson County to the north serves Spring Hill spillover and families comparing Franklin and Brentwood against Columbia\'s affordability — our Maury County directory lists local and regional movers with public registration records where available and county cost guides, including teams experienced with historic-district shuttle protocols and rural property deliveries.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated lanes from Illinois, Georgia, Ohio, and Kentucky into Middle Tennessee. Pair a reputable interstate linehaul carrier with a Maury County local crew for final-mile shuttle service when your historic downtown street, gated subdivision, or rural driveway requires it.',
       ],
     },
@@ -162,7 +162,7 @@ export const columbiaTnContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {

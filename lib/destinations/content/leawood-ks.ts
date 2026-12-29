@@ -109,7 +109,7 @@ export const leawoodKsContent: CityHubContent = {
     {
       heading: 'How to choose an interstate mover for a Leawood delivery',
       paragraphs: [
-        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating with low complaint ratios. Move Trust Hub surfaces this data alongside Google, BBB, and Trustpilot reviews so you can research before anyone calls you.',
+        'Start with FMCSA verification. Every interstate carrier must have a USDOT number and, when operating as a for-hire carrier, an MC number. Look up both on FMCSA.gov and confirm a Satisfactory safety rating or acceptable conditional rating. Move Trust Hub shows the public federal record so you can research before anyone calls you.',
         'Demand inventory-based quotes. Lowball phone estimates are the leading cause of moving-day price disputes on routes into Johnson County\'s premium corridors — and estate inventory magnifies the risk. Use our room-by-room calculator to document cubic feet and estimated weight — include wine cellars, home gyms, art collections, and patio furniture common among executive relocations and New York spillover households. Send the same inventory to every carrier you compare.',
         'Ask about Johnson County and Leawood estate logistics. Hallbrook and State Line corridor properties frequently require long carries from shuttle staging points, specialty crating, and tree-canopy clearance coordination that can add a full day to delivery scheduling. Town Center Plaza towers require COI filings and freight elevator reservations. Mission Farms HOA move-day rules compress summer availability. Executive transfer season (May–September) tightens premium-carrier windows — book early and confirm delivery spread windows in writing.',
         'Read our scam avoidance guide before paying more than a modest booking deposit. Reputable interstate carriers do not demand large upfront cash payments via wire transfer or cryptocurrency. Binding not-to-exceed estimates, when supported by an accurate virtual or in-home survey, offer the strongest price protection for Kansas-bound shipments from Missouri, Illinois, Texas, California, New York, and Florida.',
@@ -118,7 +118,7 @@ export const leawoodKsContent: CityHubContent = {
     {
       heading: 'County-level mover coverage across the Leawood corridor',
       paragraphs: [
-        'Johnson County is the primary jurisdiction for Leawood (ZIP 66206), Overland Park, Olathe, Lenexa, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with FMCSA licensing, Google ratings, and county cost guides — including teams experienced with Hallbrook estate protocols, Town Center Plaza tower deliveries, and Mission Farms HOA coordination.',
+        'Johnson County is the primary jurisdiction for Leawood (ZIP 66206), Overland Park, Olathe, Lenexa, Shawnee, and surrounding Kansas City metro communities on the Kansas side of the line. Our Johnson County directory lists local and regional movers with public registration records where available and county cost guides — including teams experienced with Hallbrook estate protocols, Town Center Plaza tower deliveries, and Mission Farms HOA coordination.',
         'For interstate moves, browse our national directory of 25+ major long-distance carriers — many operate dedicated Midwest lanes from Missouri, Illinois, Texas, California, New York, and Florida into Johnson County. Pair a reputable interstate linehaul carrier with a Johnson County local crew for final-mile shuttle service when your Hallbrook estate, Town Center Plaza high-rise, or State Line corridor property requires it. Households still weighing Kansas destinations should cross-link to our Overland Park guide for Corporate Woods and Blue Valley comparison, our Olathe guide for Olathe USD 233 family inventory, our Lenexa guide for City Center walkability, our Shawnee guide for accessible west-side value, and our Kansas statewide hub at /moving-to/kansas for side-by-side comparison before you commit to ZIP 66206.',
         'Executive transfer volume, estate closing demand, and State Line corridor prestige shape neighborhood preferences across Leawood. Finance and legal professionals often target Hallbrook and the State Line corridor for estate living with Prairie Village adjacency. Young executives frequently choose Mission Farms and Town Center Plaza for walkable town-center energy. Established families gravitate toward Leawood Gardens for mature neighborhood character with premium school access. Wherever you land in Leawood, equal cubic-footage quotes, specialty-item disclosure, and written accessorial line items remain the best defense against delivery-day disputes.',
       ],
@@ -167,7 +167,7 @@ export const leawoodKsContent: CityHubContent = {
     },
     {
       title: 'Verify any mover\'s USDOT & MC number',
-      description: 'Step-by-step FMCSA lookup and complaint-ratio interpretation.',
+      description: 'Step-by-step FMCSA lookup and how to read the federal safety record.',
       href: '/resources/fmcsa',
     },
     {
