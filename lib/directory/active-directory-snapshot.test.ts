@@ -159,10 +159,14 @@ describe('Google website', () => {
     assertNoWithheldValues(prepareCompaniesForDirectoryClient([mapCompanyRow(liveRow())]), 'directory DTO');
   });
 
-  it("the company's own website is kept", () => {
+  it('a stored website column is withheld because it has no source', () => {
+    // companies.website can be a Places copy. There is no source column, so the
+    // public map does not treat a stored URL as an independently sourced site.
     const { mapCompanyRow } = load<Queries>('../supabase/queries/companies');
     const company = mapCompanyRow(liveRow({ website: 'https://www.redaction-test-movers.example' }));
-    assert.equal(company.website, 'https://www.redaction-test-movers.example');
+    assert.equal(company.website, '');
+    assert.doesNotMatch(JSON.stringify(company), /redaction-test-movers\.example/);
+    assert.doesNotMatch(JSON.stringify(company), /injected-places-site/);
   });
 });
 

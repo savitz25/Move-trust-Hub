@@ -49,7 +49,7 @@ export function CountyInternalLinks({
     {
       href: '/compare',
       label: 'Compare Movers',
-      description: 'Side-by-side licensing, complaints, and attributed reviews',
+      description: 'Side-by-side licensing and complaint records. Third-party review text is not republished',
       icon: Scale,
     },
     {

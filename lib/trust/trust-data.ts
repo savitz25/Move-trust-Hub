@@ -47,7 +47,7 @@ export function buildTrustBadges(stats: DirectoryTrustStats | null): TrustBadgeI
     {
       id: 'methodology',
       label: 'No proprietary score',
-      description: 'FMCSA records and attributed reviews are shown. There is no TrustHub score and no paid ranking.',
+      description: 'FMCSA records are shown. Moderated community reviews are separate. There is no TrustHub score and no paid ranking. Third-party review text is not republished.',
       href: methodologyHref('reputationScore'),
     },
   ];
@@ -76,16 +76,13 @@ export const reviewHighlights = verifiedDirectoryCompanies
   .sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id))
   .slice(0, 3)
   .map((company) => {
-    const sample = homepageReviews.find((r) => r.companySlug === company.slug);
     return {
       companyName: company.name,
       slug: company.slug,
       rating: company.overallRating,
       attributableOnSite: homepageReviews.filter((r) => r.companySlug === company.slug).length,
-      highlight: sample
-        ? `"${sample.quote.slice(0, 120)}${sample.quote.length > 120 ? '…' : ''}" — ${sample.name}, Attributed ${sample.source}`
-        : `FMCSA USDOT ${company.usdotNumber} · ${company.headquarters}`,
-      source: sample ? `Attributed ${sample.source} review` : 'FMCSA directory',
+      highlight: `FMCSA USDOT ${company.usdotNumber} · ${company.headquarters}`,
+      source: 'FMCSA directory',
     };
   });
 
@@ -96,13 +93,13 @@ export const neutralTrustSignals = [
     href: '/resources/fmcsa',
   },
   {
-    title: 'Attributed customer reviews only',
+    title: 'Moderated community reviews',
     body: 'Moderated community reviews appear on company profiles. Third-party review text is not republished.',
     href: methodologyHref('reviewAttribution'),
   },
   {
     title: 'Independent research directory',
-    body: 'Move Trust Hub is not affiliated with listed movers. Compare licensing, complaints, and reviews before booking any carrier.',
+    body: 'Move Trust Hub is not affiliated with listed movers. Compare licensing and complaint records before booking any carrier.',
     href: '/about#disclaimer',
   },
 ] as const;

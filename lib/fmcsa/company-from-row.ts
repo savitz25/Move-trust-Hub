@@ -26,7 +26,10 @@ export type FmcsaFieldsFromRow = {
   usdotStatus: UsdotStatusLabel | null;
   powerUnits: number | null;
   services: ServiceType[];
-  /** Prefer persisted columns; fall back to fmcsa_raw */
+  /**
+   * Column, then FMCSA raw. The column is not provenance: a contact backfill
+   * can copy Google Places into it. Public display uses extractContactFromFmcsaRaw.
+   */
   physicalAddress: string | null;
   phone: string | null;
 };
@@ -91,7 +94,7 @@ export function extractFmcsaFieldsFromRow(
       stringOrNull(row.physical_address) ||
       fromRawContact.physicalAddress ||
       stringOrNull(row.headquarters),
-    // Column, then FMCSA raw. Never a stored Google value.
+    // Column, then FMCSA raw. Not safe to publish: the column may be a Places copy.
     phone:
       stringOrNull(row.phone) ||
       fromRawContact.phone,

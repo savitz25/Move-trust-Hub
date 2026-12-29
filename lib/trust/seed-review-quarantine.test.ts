@@ -43,7 +43,12 @@ test('review highlights use a neutral empty state', () => {
 test('default site description does not rank movers by reviews, pricing, or reputation', () => {
   const metadata = readFileSync('lib/seo/site-metadata.ts', 'utf8');
   const policy = readFileSync('lib/trust/review-display-policy.ts', 'utf8');
-  assert.match(metadata, /Compare FMCSA-licensed interstate movers in an independent directory/);
+  assert.match(
+    metadata,
+    /Research moving companies using federal, state and local regulatory records\. Compare movers and use our free moving tools at Move Trust Hub\./
+  );
+  assert.doesNotMatch(metadata, /Compare FMCSA-licensed interstate movers/);
+  assert.doesNotMatch(metadata, /trusted movers/);
   assert.doesNotMatch(metadata, /by reviews, pricing, and reputation/);
   assert.doesNotMatch(metadata, /trusted long-distance carrier research/);
   assert.doesNotMatch(policy, /shows third-party ratings only/);
@@ -66,6 +71,8 @@ test('public review headings and quote email do not claim attributed Google revi
   assert.doesNotMatch(heading, /Attributed Google Reviews/);
   assert.match(heading, /External review references/);
   assert.doesNotMatch(email, /Attributed Google Reviews/);
+  assert.doesNotMatch(email, /trusted, licensed interstate movers/);
+  assert.doesNotMatch(email, /research licensed carriers/);
   assert.match(email, /Community reviews are moderated/);
   assert.match(community, /Be the first to share your experience\. Our team reads every review before it appears\./);
   assert.match(community, /Moderated by Move Trust Hub/);

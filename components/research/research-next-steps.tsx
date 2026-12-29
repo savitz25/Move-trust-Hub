@@ -146,7 +146,7 @@ export function profileResearchLinks(companySlug: string): ResearchNextLink[] {
     {
       href: `/compare?add=${encodeURIComponent(companySlug)}`,
       label: 'Add this mover to Compare',
-      description: 'Side-by-side licensing, complaints, and attributed reviews.',
+      description: 'Side-by-side licensing and complaint records. Third-party review text is not republished.',
       icon: 'compare',
     },
     {

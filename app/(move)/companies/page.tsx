@@ -20,7 +20,7 @@ import { parseDirectoryResearchQuery } from '@/lib/directory/parse-directory-res
  */
 export const revalidate = 300;
 
-const COMPANIES_TITLE = 'Compare FMCSA-Licensed Interstate Movers | Independent Directory';
+const COMPANIES_TITLE = 'Research Interstate Movers | Independent Directory';
 const COMPANIES_DESCRIPTION =
   'Search moving companies on file. FMCSA authority status is shown only where a current, matched FMCSA record confirms it. Optional sorts include price or years in business. Default order is name. Independent directory — no lead fees.';
 
@@ -89,7 +89,7 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
                 : 'Auto Transport research'
               : researchMode
               ? `Research results for “${researchQuery || originalSearch}”`
-              : 'Compare FMCSA-Licensed Interstate Movers'}
+              : 'Research interstate movers'}
           </h1>
           <p className="mt-2 max-w-2xl text-muted-foreground">
             {queryPlan.researchMode
@@ -102,13 +102,13 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
               ? 'These are identity matches, not a ranking. Brand name is not the FMCSA legal entity. Headquarters is not service territory. If several operators share a name, use the legal name, city or USDOT on your paperwork.'
               : (
                 <>
-                  Your shortlist starts here. Search interstate movers licensed by the U.S. Department of
-                  Transportation (FMCSA) for state-to-state moves — filter by Local Mover, coverage
-                  (national / state / county), services, and price. Every profile includes{' '}
+                  Your shortlist starts here. Search movers on file for state-to-state moves — filter by
+                  Local Mover, coverage (national / state / county), services, and price. A profile shows{' '}
                   <Link href="/resources/fmcsa" className="text-primary underline underline-offset-2">
-                    FMCSA licensing
+                    FMCSA authority
                   </Link>{' '}
-                  context and attributed customer reviews. This is a curated directory —{' '}
+                  only where a matched record confirms it. Moderated community reviews are separate, and
+                  third-party review text is not republished. This is a research directory —{' '}
                   <Link
                     href="/about/methodology#how-we-vet"
                     className="text-primary underline underline-offset-2"
@@ -136,8 +136,8 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
         <ReviewHighlights
           className="py-16 mt-8 border-t"
           compact
-          title="Movers with attributed reviews"
-          subtitle="Alphabetical sample of movers with an attributed on-site review. Not a score and not a ranking."
+          title="Movers on file"
+          subtitle="Alphabetical list. Not a score and not a ranking. Third-party review text is not republished."
         />
 
         <InternalLinkHub className="mt-12" />

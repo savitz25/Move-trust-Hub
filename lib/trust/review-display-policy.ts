@@ -44,8 +44,8 @@ export function formatAttributableReviewCount(count: number): string {
 export function getReviewSourceDisplay(review: Review): ReviewSourceDisplay {
   if (isAttributableReview(review)) {
     return {
-      label: `Attributed ${review.source} Review — ${review.author}, ${review.rating}★`,
-      shortLabel: `Attributed ${review.source}`,
+      label: `External ${review.source} reference — text not republished`,
+      shortLabel: 'External reference',
       isAttributable: true,
       isNative: false,
     };

@@ -15,7 +15,7 @@ import type { GooglePlacesData } from '@/lib/verification/types';
 
 export const PROFILE_METRIC_TOOLTIPS = {
   overallRating:
-    'Editorial star rating from third-party review platforms (Google, BBB, industry surveys). Not collected or independently checked on Move Trust Hub.',
+    'Not shown. Move Trust Hub does not publish Google ratings, Google review counts, or BBB grades.',
   editorialVolume: EDITORIAL_REVIEW_VOLUME_NOTE,
   reputationScore:
     'Not shown. Move Trust Hub does not publish a proprietary 0–100 score or a quality ranking.',
@@ -30,9 +30,9 @@ export const PROFILE_METRIC_TOOLTIPS = {
   fmcsaSafety:
     'Federal Motor Carrier Safety Administration safety rating from the latest SAFER snapshot. "Not Rated" means FMCSA has not assigned a rating yet — verify on FMCSA.gov.',
   googlePlaces:
-    'Stored snapshot from the Google Places API, refreshed periodically — not a live feed. Separate from Move Trust Hub community reviews.',
+    'A company profile may link out to Google Maps. Stored Google ratings and review text are not published.',
   onSiteReviews:
-    'Named third-party reviews (e.g. Google) republished on Move Trust Hub with reviewer attribution and an outbound link. Full review text is not republished. A small curated set — not the full third-party feed, and not the same as Move Trust Hub community reviews.',
+    'Move Trust Hub does not republish third-party review text. A profile may link out. Moderated community reviews are separate.',
 } as const;
 
 /**

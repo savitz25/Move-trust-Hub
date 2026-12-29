@@ -12,8 +12,8 @@ type ReviewHighlightsProps = {
 };
 
 export function ReviewHighlights({
-  title = 'Interstate movers with attributed reviews',
-  subtitle = 'Alphabetical sample of movers with an attributed on-site review. Not a score and not a ranking.',
+  title = 'Movers on file',
+  subtitle = 'Alphabetical list. Not a score and not a ranking. Third-party review text is not republished.',
   className,
   compact = false,
 }: ReviewHighlightsProps) {

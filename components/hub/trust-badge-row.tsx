@@ -12,9 +12,9 @@ type TrustBadgeRowProps = {
 const HUB_BADGES: Record<HubId, { label: string; detail: string; href?: string }[]> = {
   move: [
     {
-      label: 'FMCSA Licensed',
+      label: 'FMCSA records',
       detail:
-        'Licensed by the U.S. Department of Transportation for interstate (state-to-state) moves. We check USDOT/MC on every interstate carrier.',
+        'USDOT and MC numbers are shown when a matched FMCSA record confirms them. A listing is not itself a license.',
       href: '/resources/fmcsa',
     },
     {
@@ -24,7 +24,7 @@ const HUB_BADGES: Record<HubId, { label: string; detail: string; href?: string }
     },
     {
       label: 'No proprietary score',
-      detail: 'FMCSA records and attributed reviews are shown. There is no TrustHub score and no paid ranking.',
+      detail: 'FMCSA records are shown. Moderated community reviews are separate. There is no TrustHub score and no paid ranking. Third-party review text is not republished.',
       href: methodologyHref('vetting'),
     },
     { label: 'Verify Yourself', detail: 'Confirm licensing on FMCSA.gov before booking', href: '/verify-dot' },

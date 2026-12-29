@@ -50,6 +50,10 @@ function compareObserved(
   return whenBoth();
 }
 
+function compareByNameThenId(a: Company, b: Company): number {
+  return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
+}
+
 function compareBySort(
   a: Company,
   b: Company,
@@ -58,25 +62,29 @@ function compareBySort(
   const mode = effectiveDirectorySort(sort);
   switch (mode) {
     case 'relevance':
-      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
+      return compareByNameThenId(a, b);
     case 'name':
-      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
+      return compareByNameThenId(a, b);
     case 'rating':
-      return b.overallRating - a.overallRating;
+      return b.overallRating - a.overallRating || compareByNameThenId(a, b);
     case 'reviews':
-      return (b.reviewCount ?? 0) - (a.reviewCount ?? 0);
+      return (b.reviewCount ?? 0) - (a.reviewCount ?? 0) || compareByNameThenId(a, b);
     case 'price-low':
-      return compareObserved(hasObservedPrice(a), hasObservedPrice(b), () => {
-        return a.avgPricePerMove - b.avgPricePerMove;
-      });
+      return (
+        compareObserved(hasObservedPrice(a), hasObservedPrice(b), () => {
+          return a.avgPricePerMove - b.avgPricePerMove;
+        }) || compareByNameThenId(a, b)
+      );
     case 'price-high':
-      return compareObserved(hasObservedPrice(a), hasObservedPrice(b), () => {
-        return b.avgPricePerMove - a.avgPricePerMove;
-      });
+      return (
+        compareObserved(hasObservedPrice(a), hasObservedPrice(b), () => {
+          return b.avgPricePerMove - a.avgPricePerMove;
+        }) || compareByNameThenId(a, b)
+      );
     case 'years':
-      return b.yearsInBusiness - a.yearsInBusiness;
+      return b.yearsInBusiness - a.yearsInBusiness || compareByNameThenId(a, b);
     default:
-      return a.name.localeCompare(b.name) || String(a.id).localeCompare(String(b.id));
+      return compareByNameThenId(a, b);
   }
 }
 

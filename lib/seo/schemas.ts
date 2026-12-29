@@ -33,7 +33,7 @@ export const organizationSchema = {
     availableLanguage: 'English',
   },
   description:
-    'Specialist research directory for FMCSA-licensed interstate and long-distance moving companies in the United States. Part of the Ask Trust Hub network under common ownership with separated research and listing order. No lead fees, no paid placements.',
+    'Research directory for moving companies in the United States, using federal, state and local regulatory records. Part of the Ask Trust Hub network under common ownership with separated research and listing order. No lead fees, no paid placements.',
   parentOrganization: { '@id': ASK_PARENT_ORGANIZATION['@id'] },
   sameAs: [
     'https://www.asktrusthub.com',
@@ -84,7 +84,7 @@ export const homepageFaqItems = [
   {
     question: 'How does Move Trust Hub help me compare long-distance movers?',
     answer:
-      'Move Trust Hub organizes attributed customer reviews where available, FMCSA licensing and authority identifiers, and a side-by-side comparison tool so you can research movers independently before contacting carriers. The homepage does not rank movers.',
+      'Move Trust Hub shows FMCSA authority and complaint records where a matched record confirms them, plus a side-by-side comparison tool. Moderated community reviews are separate. Third-party review text is not republished. The homepage does not rank movers.',
   },
   {
     question: 'Why should I use the moving calculator before contacting movers?',
@@ -168,7 +168,7 @@ export function buildAboutPageSchemaGraph() {
         url: aboutUrl,
         name: 'About Move Trust Hub & Trust Center',
         description:
-          'Our mission, how we present FMCSA records and attributed reviews, data sources, tools we offer, and important disclaimers. No proprietary score.',
+          'Our mission, how we present regulatory records, data sources, tools we offer, and important disclaimers. Third-party review text is not republished. No proprietary score.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${SITE_URL}/#organization` },
         inLanguage: 'en-US',
