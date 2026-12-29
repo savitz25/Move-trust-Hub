@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { MapPin } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { getCountyPath, getStatePath } from '@/lib/local-movers/index';
+import { getCountyPath, getStatePath } from '@/lib/local-movers/paths';
 import { getLocalState } from '@/lib/local-movers/states';
 
 export type CompanyCountyCoverage = {

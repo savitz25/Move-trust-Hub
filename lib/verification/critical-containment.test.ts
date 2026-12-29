@@ -174,7 +174,9 @@ test('directory, home, county, verify, share, and claims keep holds off the publ
   assert.equal(directory.includes(".rpc('directory_query_page')"), false);
   assert.ok(directory.indexOf('HELD_USDOT_OR') < directory.indexOf('.range('));
   const home = readFileSync('lib/home/resolve-route-from-zip.ts', 'utf8');
-  assert.match(home, /isContainedPublicCompany/);
+  const homeGate = readFileSync('lib/home/home-route-companies.ts', 'utf8');
+  assert.equal(home.split('companiesForHomeRoute(await getUnifiedDirectoryCompanies())').length, 3);
+  assert.match(homeGate, /prepareCompaniesForDirectoryClient\(companies\.filter\(isContainedPublicCompany\)\)/);
   const county = readFileSync('lib/local-movers/approved-county-movers.ts', 'utf8');
   assert.match(county, /isIdentityHeldUsdot\(mover\.usdotNumber\)/);
   assert.equal(county.includes("listingSource === 'directory'") , false);
@@ -231,4 +233,17 @@ test('both FMCSA writers pause before fetch, delete, or a run insert, and force 
   assert.match(pause, /FMCSA_REFRESH_PAUSED = true/);
   assert.equal(pause.includes('process.env'), false);
   assert.match(pause, /MOVE-DATA-WRITE-INTEGRITY-002 writer fix pending/);
+});
+
+test('the manual FMCSA batch writer pauses before the admin client and a missing key check', () => {
+  const batch = readFileSync('lib/fmcsa/refresh/batch-runner.ts', 'utf8');
+  const fn = batch.slice(batch.indexOf('export async function runFmcsaBatchRefresh'));
+  const pauseAt = fn.indexOf("fmcsaRefreshPause('full')");
+  const configuredAt = fn.indexOf('isSupabaseAdminConfigured(');
+  const keyAt = fn.indexOf('FMCSA_WEB_KEY');
+  const adminAt = fn.indexOf('createAdminClient(');
+  assert.ok(pauseAt >= 0 && configuredAt > pauseAt && keyAt > pauseAt && adminAt > pauseAt);
+  assert.doesNotMatch(fn, /if\s*\(\s*pause\.paused\s*&&/);
+  assert.match(fn, /Dry-run and force do not bypass it/);
+  assert.match(fn, /errors: \[pause\.reason\]/);
 });

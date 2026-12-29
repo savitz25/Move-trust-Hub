@@ -127,6 +127,28 @@ test('scheduled triggers stay in place and treat paused as success', () => {
   assert.match(vercel, /"schedule": "0 5 \* \* 0"/);
 });
 
+test('manual batch writer returns the pause reason and does not open an admin client', async () => {
+  process.env.FMCSA_WEB_KEY = 'present-for-pause-test';
+  process.env.SUPABASE_SERVICE_ROLE_KEY = 'present-for-pause-test';
+  process.env.NEXT_PUBLIC_SUPABASE_URL = 'https://example.supabase.co';
+  const { runFmcsaBatchRefresh } = await import('@/lib/fmcsa/refresh/batch-runner');
+  const result = await runFmcsaBatchRefresh({ batch: 5, offset: 3, dryRun: true });
+  assert.deepEqual(result.errors, [EXPECTED_REASON]);
+  assert.equal(result.dryRun, true);
+  assert.equal(result.offset, 3);
+  assert.equal(result.nextOffset, 3);
+  assert.equal(result.totalWithUsdot, 0);
+  assert.equal(result.companiesSelected, 0);
+  assert.equal(result.companiesProcessed, 0);
+  assert.equal(result.companiesUpdated, 0);
+  assert.equal(result.companiesRemoved, 0);
+  assert.equal(invocations.supabase, 0);
+  assert.equal(invocations.runner, 0);
+  delete process.env.FMCSA_WEB_KEY;
+  delete process.env.SUPABASE_SERVICE_ROLE_KEY;
+  delete process.env.NEXT_PUBLIC_SUPABASE_URL;
+});
+
 test('runner and Supabase mocks are the modules the route loads', async () => {
   const runner = await runnerPromise;
   const admin = await adminPromise;

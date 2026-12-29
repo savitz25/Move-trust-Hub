@@ -112,9 +112,9 @@ export function toSnapshot(company: Company): CompareSnapshot {
     id: safeStr(company.id, company.slug),
     slug: safeStr(company.slug),
     name: safeStr(company.name, titleFromSlug(company.slug)),
-    overallRating: safeNum(company.overallRating),
-    reviewCount: safeNum(company.reviewCount),
-    reputationScore: safeNum(company.reputationScore),
+    overallRating: 0,
+    reviewCount: 0,
+    reputationScore: 0,
     avgPricePerMove: safeNum(company.avgPricePerMove),
     priceRange: safeStr(company.priceRange, '—'),
     yearsInBusiness: safeNum(company.yearsInBusiness),
@@ -122,8 +122,8 @@ export function toSnapshot(company: Company): CompareSnapshot {
     fmcsaSafetyRating: company.fmcsaSafetyRating || 'Not Rated',
     fmcsaComplaints: safeNum(company.fmcsaComplaints),
     fmcsaShipments: null,
-    bbbRating: company.bbbRating || 'NR',
-    bbbAccredited: Boolean(company.bbbAccredited),
+    bbbRating: 'NR',
+    bbbAccredited: false,
     coverage: (company.coverage as Region) || 'Continental US',
     services: safeStrArr(company.services) as ServiceType[],
     specialties: safeStrArr(company.specialties),
@@ -319,15 +319,9 @@ export function resolveCompareCompanies(
         out.push(fromList);
         continue;
       }
-
-      const snap = snapshots?.[slug] ?? snapshots?.[rawSlug];
-      if (snap && typeof snap === 'object' && !isIdentityHeldUsdot(snap.usdotNumber)) {
-        out.push(ensureCompany({ ...snap, slug: snap.slug || slug }));
-        continue;
-      }
-
-      if (snap && isIdentityHeldUsdot(snap.usdotNumber)) continue;
-      out.push(placeholderCompanyFromSlug(slug));
+      // Saved snapshots stay off the page until a live public row is in the pool.
+      void snapshots;
+      void rawSlug;
     } catch (e) {
       console.warn('[resolveCompareCompanies] slug failed, using placeholder', slug, e);
       out.push(placeholderCompanyFromSlug(slug));
@@ -415,13 +409,8 @@ export const useCompareStore = create<CompareState>()(
         for (const raw of companies) {
           if (!raw?.slug || isIdentityHeldCompany(raw)) continue;
           const slug = raw.slug.toLowerCase();
-          const rich = ensureCompany({ ...raw, slug });
-          if (isThinCompanyMetrics(rich)) continue;
-          const existing = next[slug];
-          if (!existing || richnessScore(rich) > richnessScore(existing)) {
-            next[slug] = toSnapshot(rich);
-            changed = true;
-          }
+          next[slug] = toSnapshot(ensureCompany({ ...raw, slug }));
+          changed = true;
           // Ensure slug is selected if we hydrated from deep link list
           if (!selectedSlugs.includes(slug) && selectedSlugs.length < MAX_COMPARE) {
             // do not auto-add — only upgrade snapshots for existing selection
@@ -432,15 +421,21 @@ export const useCompareStore = create<CompareState>()(
 
       dropOmittedSnapshots: (slugs) => {
         set((state) => {
+          const dropped = new Set(
+            slugs.map((raw) => raw?.trim().toLowerCase()).filter((slug): slug is string => Boolean(slug)),
+          );
           const next = { ...state.snapshots };
-          for (const raw of slugs) {
-            const slug = raw?.trim().toLowerCase();
-            if (slug) delete next[slug];
-          }
+          for (const slug of dropped) delete next[slug];
           for (const [slug, snap] of Object.entries(next)) {
-            if (isIdentityHeldUsdot(snap?.usdotNumber)) delete next[slug];
+            if (isIdentityHeldUsdot(snap?.usdotNumber)) {
+              delete next[slug];
+              dropped.add(slug);
+            }
           }
-          return { snapshots: next };
+          return {
+            snapshots: next,
+            selectedSlugs: state.selectedSlugs.filter((slug) => !dropped.has(slug.trim().toLowerCase())),
+          };
         });
       },
 

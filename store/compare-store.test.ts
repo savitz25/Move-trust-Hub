@@ -28,6 +28,10 @@ test('toSnapshot keeps public authority and badges and drops the raw FMCSA recor
   );
   assert.equal(snap.interstateHhgAuthority, 'inactive');
   assert.equal(snap.publicTypeBadges?.[0]?.label, 'Local');
+  assert.equal(snap.overallRating, 0);
+  assert.equal(snap.reviewCount, 0);
+  assert.equal(snap.bbbRating, 'NR');
+  assert.equal(snap.reputationScore, 0);
   assert.equal('fmcsaRaw' in snap, false);
   assert.equal(JSON.stringify(snap).includes('12-3456789'), false);
   assert.equal(JSON.stringify(snap).includes('400 River Road'), false);
@@ -98,10 +102,7 @@ test('the first live row wins and a snapshot is only the fallback', () => {
   });
   assert.equal(resolved[0]?.name, 'API Alpha');
   assert.equal(resolved[0]?.interstateHhgAuthority, 'inactive');
-  assert.equal(resolved[1]?.name, 'Saved Beta');
-  assert.equal(resolved[1]?.interstateHhgAuthority, 'broker_record');
-  assert.equal(resolved[1]?.publicTypeBadges?.[0]?.label, 'Broker');
-  assert.equal(resolved[2]?.id, 'placeholder:gamma');
+  assert.deepEqual(resolved.map((row) => row.slug), ['alpha']);
 });
 
 test('a successful live response does not restore an omitted or held record', () => {
@@ -149,5 +150,5 @@ test('an identity hold is not restored when the live request failed', () => {
     company({ slug: 'alpha', name: 'Saved Alpha', usdotNumber: '1111111' })
   );
   assert.equal(resolveCompareCompanies(['held'], [], { held }).length, 0);
-  assert.equal(resolveCompareCompanies(['alpha'], [], { alpha: saved })[0]?.name, 'Saved Alpha');
+  assert.equal(resolveCompareCompanies(['alpha'], [], { alpha: saved }).length, 0);
 });

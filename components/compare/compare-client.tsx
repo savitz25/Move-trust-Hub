@@ -176,6 +176,7 @@ export function CompareClient({ allCompanies }: Props) {
       })
       .catch((e) => {
         console.warn('[CompareClient] live hydrate failed', e);
+        if (!cancelled) setSuccessfulLiveSlugs([]);
       })
       .finally(() => {
         if (!cancelled) setLiveLoading(false);
@@ -214,6 +215,19 @@ export function CompareClient({ allCompanies }: Props) {
         <p className="text-sm text-muted-foreground">
           {liveLoading ? 'Loading company metrics…' : 'Loading your compare list…'}
         </p>
+      </Card>
+    );
+  }
+
+  if (selected.length === 0 && selectedSlugs.length > 0) {
+    return (
+      <Card className="p-8 text-center">
+        <p className="mb-4 text-muted-foreground">
+          Saved companies stay hidden until a live public listing confirms them.
+        </p>
+        <Link href="/companies">
+          <Button>Browse the Directory and Add Companies</Button>
+        </Link>
       </Card>
     );
   }

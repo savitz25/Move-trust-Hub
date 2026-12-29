@@ -250,7 +250,9 @@ export async function approveSuggestionToCompany(
   const resolvedEnrichment = await resolveApprovalEnrichment(suggestion);
   const googleData = resolvedEnrichment.google;
   const storedGoogle = placeIdOnlyGoogleData(googleData);
-  const publicScrape = resolvedEnrichment.publicScrape;
+  // An older suggestion can still hold BBB, Yelp, and Trustpilot scrape.
+  // Approval must not copy that stored scrape onto the new company.
+  const publicScrape = null;
 
   logger.info('approve.enrichment_resolved', {
     suggestionId: suggestion.id,
@@ -431,8 +433,7 @@ export async function approveSuggestionToCompany(
     bbb_accredited: Boolean(publicScrape?.bbb_accredited),
     // Prefer resolved enrichment objects (not only raw suggestion columns).
     google_data: (storedGoogle as unknown as Json | null) ?? null,
-    public_scrape_data:
-      (publicScrape as unknown as Json | null) ?? suggestion.public_scrape_data ?? null,
+    public_scrape_data: null,
     verification_sources: verificationSources,
     verification_last_synced_at: new Date().toISOString(),
     overall_rating: overallRating,

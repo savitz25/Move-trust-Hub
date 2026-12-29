@@ -9,7 +9,7 @@ import {
   ShieldCheck,
   Scale,
 } from 'lucide-react';
-import { getCountyPath, getStatePath } from '@/lib/local-movers/index';
+import { getCountyPath, getStatePath } from '@/lib/local-movers/paths';
 import type { NearbyCountyLink } from '@/lib/local-movers/nearby-types';
 import { getDestinationHubLinkForCounty } from '@/lib/destinations/county-destination-links';
 import { getRouteLinksForDestinationState } from '@/lib/destinations/hub-route-linking';

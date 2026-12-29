@@ -7,6 +7,7 @@ import { activeDirectoryMovers } from '@/data/active-directory-movers';
 import { localMoversCatalog, metroMoverPools } from '@/data/local-movers-seed';
 import { sanitizeMoverDescription } from '@/lib/local-movers/sanitize-mover-description';
 import type { LocalMover } from '@/lib/local-movers/types';
+import { isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 
 /**
  * Scrub placeholder / scrape descriptions, and drop catalog ratings and BBB grades,
@@ -17,6 +18,7 @@ function scrubCatalog(
 ): Record<string, LocalMover> {
   const out: Record<string, LocalMover> = {};
   for (const [id, entry] of Object.entries(catalog)) {
+    if (isIdentityHeldUsdot(entry.usdotNumber)) continue;
     const { rating: _rating, reviewCount: _reviewCount, bbbRating: _bbbRating, ...mover } = entry;
     out[id] = {
       ...mover,

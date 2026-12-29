@@ -16,6 +16,7 @@ import {
 } from '@/lib/emails/inventory-report';
 import { logMyMoveActivity } from '@/lib/save-my-move/activity-log';
 import { getCompanyBySlugAsync } from '@/lib/data-server';
+import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
 import {
   emptyShortlistMoverCard,
   type ShortlistMoverCard,
@@ -153,7 +154,7 @@ async function resolveShortlistMovers(
     const slug = unique[i]!;
     try {
       const company = await getCompanyBySlugAsync(slug);
-      if (company) {
+      if (company && isContainedPublicCompany(company)) {
         cards.push(
           companyToShortlistCard(company, {
             phone: fmcsaPhones.get(slug) ?? null,

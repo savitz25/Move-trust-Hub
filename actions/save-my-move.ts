@@ -16,6 +16,7 @@ import type {
 import { logMyMoveActivity } from '@/lib/save-my-move/activity-log';
 import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
 import { fmcsaRawBelongsToCanonicalUsdot } from '@/lib/companies/public-display-name';
+import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
 import { inventoryToJson, type SavedInventoryPayload } from '@/lib/save-my-move/types';
 import type { MoveAccountCounts } from '@/lib/save-my-move/account-activity';
 import {
@@ -135,13 +136,40 @@ export type SaveMoverResult =
       error: string;
       code?: string;
       /** Client should still keep local shortlist */
-      allowLocal: true;
+      allowLocal: boolean;
     };
 
 /**
  * Cloud upsert for shortlist. Soft-fails with structured error — client keeps local save.
  * Empty session is not thrown as hard error (allowLocal).
  */
+type PublicCompanyRow = {
+  slug: string;
+  publication_state?: string | null;
+  usdot_number?: string | null;
+};
+
+function isPublicSavedRow(row: PublicCompanyRow): boolean {
+  return isContainedPublicCompany({
+    publicationState: row.publication_state,
+    usdotNumber: row.usdot_number,
+  });
+}
+
+async function publicSlugs(
+  supabase: Awaited<ReturnType<typeof createClient>>,
+  slugs: string[],
+): Promise<Set<string> | null> {
+  const unique = [...new Set(slugs.map((slug) => slug.trim()).filter(Boolean))];
+  if (!unique.length) return new Set();
+  const { data, error } = await supabase
+    .from('companies')
+    .select('slug, publication_state, usdot_number')
+    .in('slug', unique);
+  if (error || !data) return null;
+  return new Set(data.filter((row) => isPublicSavedRow(row)).map((row) => row.slug));
+}
+
 export async function saveMoverAction(input: {
   companySlug: string;
   notes?: string;
@@ -177,6 +205,16 @@ export async function saveMoverAction(input: {
       await ensureUserProfile(supabase, user);
     } catch (e) {
       console.warn('[saveMoverAction] ensureUserProfile', e);
+    }
+
+    const visible = await publicSlugs(supabase, [slug]);
+    if (!visible || !visible.has(slug)) {
+      return {
+        ok: false,
+        error: 'That mover is not available to save.',
+        code: 'NOT_PUBLIC',
+        allowLocal: false,
+      };
     }
 
     const { data, error } = await supabase
@@ -352,12 +390,17 @@ export async function saveComparisonAction(input: {
   const user = await requireAuthenticatedUser();
   await refuseStaleSpecialistSession(user);
   const supabase = await createClient();
-  const name = input.name?.trim() || `Comparison (${input.companySlugs.length} movers)`;
+  const companySlugs = [...new Set(input.companySlugs.map((slug) => slug.trim()).filter(Boolean))];
+  const visible = await publicSlugs(supabase, companySlugs);
+  if (!visible || companySlugs.some((slug) => !visible.has(slug))) {
+    throw new Error('That comparison includes a mover that is not publicly listed.');
+  }
+  const name = input.name?.trim() || `Comparison (${companySlugs.length} movers)`;
 
   if (input.id) {
     const { data, error } = await supabase
       .from('saved_comparisons')
-      .update({ company_slugs: input.companySlugs, name })
+      .update({ company_slugs: companySlugs, name })
       .eq('id', input.id)
       .eq('user_id', user.id)
       .select('id')
@@ -366,7 +409,7 @@ export async function saveComparisonAction(input: {
     revalidatePath('/my-move');
     await logMyMoveActivity(user.id, 'save_comparison', {
       comparisonId: data.id,
-      companySlugs: input.companySlugs,
+      companySlugs,
     });
     return { id: data.id };
   }
@@ -375,7 +418,7 @@ export async function saveComparisonAction(input: {
     .from('saved_comparisons')
     .insert({
       user_id: user.id,
-      company_slugs: input.companySlugs,
+      company_slugs: companySlugs,
       name,
       ...(input.importAttemptId ? { import_attempt_id: input.importAttemptId } : {}),
     })
@@ -385,7 +428,7 @@ export async function saveComparisonAction(input: {
   revalidatePath('/my-move');
   await logMyMoveActivity(user.id, 'save_comparison', {
     comparisonId: data.id,
-    companySlugs: input.companySlugs,
+    companySlugs,
   });
   return { id: data.id };
 }
@@ -699,7 +742,7 @@ export async function getCompanySummariesBySlugs(
   const { data, error } = await supabase
     .from('companies')
     .select(
-      'slug, name, overall_rating, review_count, reputation_score, avg_price_per_move, fmcsa_safety_rating, is_verified, usdot_number, mc_number, service_scope, authority_active, fmcsa_last_checked, fmcsa_raw, fmcsa_legal_name'
+      'slug, name, avg_price_per_move, fmcsa_safety_rating, is_verified, usdot_number, mc_number, service_scope, authority_active, fmcsa_last_checked, fmcsa_raw, fmcsa_legal_name, publication_state'
     )
     .in('slug', unique);
 
@@ -710,12 +753,13 @@ export async function getCompanySummariesBySlugs(
 
   const summaries: Record<string, CompanySummary> = {};
   for (const row of data ?? []) {
+    if (!isPublicSavedRow(row)) continue;
     summaries[row.slug] = {
       slug: row.slug,
       name: row.name,
-      overallRating: Number(row.overall_rating) || 0,
-      reviewCount: Number(row.review_count) || 0,
-      reputationScore: Number(row.reputation_score) || 0,
+      overallRating: 0,
+      reviewCount: 0,
+      reputationScore: 0,
       avgPricePerMove: Number(row.avg_price_per_move) || 0,
       fmcsaSafetyRating: resolveRegulatoryEvidence({
         usdotNumber: row.usdot_number,
@@ -737,22 +781,6 @@ export async function getCompanySummariesBySlugs(
     };
   }
 
-  for (const slug of unique) {
-    if (!summaries[slug]) {
-      summaries[slug] = {
-        slug,
-        name: slug.replace(/-/g, ' '),
-        overallRating: 0,
-        reviewCount: 0,
-        reputationScore: 0,
-        avgPricePerMove: 0,
-        fmcsaSafetyRating: 'Not Rated',
-        isVerified: false,
-        usdotNumber: '',
-      };
-    }
-  }
-
   return summaries;
 }
 
@@ -765,17 +793,13 @@ export async function getCompanyNamesBySlugs(
   const supabase = await createClient();
   const { data } = await supabase
     .from('companies')
-    .select('slug, name')
+    .select('slug, name, publication_state, usdot_number')
     .in('slug', unique);
 
   const names: Record<string, string> = {};
   for (const row of data ?? []) {
+    if (!isPublicSavedRow(row)) continue;
     names[row.slug] = row.name;
-  }
-  for (const slug of unique) {
-    if (!names[slug]) {
-      names[slug] = slug.replace(/-/g, ' ');
-    }
   }
   return names;
 }
