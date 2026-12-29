@@ -1,12 +1,18 @@
 // Public snapshot verified through the production exact lookup on 2026-09-11.
 // Every other record is synthetic, used only behind an in-memory HTTP adapter.
 export const publishedIdentity = { id: 'snapshot-shifl', name: 'SHIFL INC', slug: 'shifl-inc', usdot_number: '3244649', mc_number: '1019808', entity_type: 'BROKER', headquarters: 'AIRMONT, NY', authority_active: true, publication_state: 'INDEXABLE', fmcsa_last_checked: '2026-08-20T13:52:59.596+00:00', fmcsa_legal_name: 'SHIFL INC', fmcsa_raw: null };
+/** In-memory FMCSA carrier record with active authority for a synthetic USDOT (001E). */
+function activeAuthorityRecord(dotNumber: number, broker = false) {
+  return { dotNumber, statusCode: 'A', allowedToOperate: 'Y', commonAuthorityStatus: 'A', ...(broker ? { brokerAuthorityStatus: 'A' } : {}) };
+}
+
 export const records = [
   publishedIdentity,
   { ...publishedIdentity, id: 'fixture-prefix', name: 'Prefix fixture', usdot_number: '3244', mc_number: '649', slug: 'fixture-prefix' },
   { ...publishedIdentity, id: 'fixture-near', name: 'Near fixture', usdot_number: '3244801', mc_number: '8888888' },
-  { ...publishedIdentity, id: 'fixture-carrier', name: 'NJ current carrier fixture', entity_type: 'CARRIER', headquarters: 'NEWARK, NJ', usdot_number: '7777771', mc_number: '777771' },
-  { ...publishedIdentity, id: 'fixture-dual', name: 'NJ current dual fixture', entity_type: 'CARRIER/BROKER', headquarters: 'TRENTON, NJ 08601', usdot_number: '7777772', mc_number: '777772' },
+  // 001E: "current" is the matched FMCSA record's active authority, not the stored flag.
+  { ...publishedIdentity, id: 'fixture-carrier', name: 'NJ current carrier fixture', entity_type: 'CARRIER', headquarters: 'NEWARK, NJ', usdot_number: '7777771', mc_number: '777771', fmcsa_raw: activeAuthorityRecord(7777771) },
+  { ...publishedIdentity, id: 'fixture-dual', name: 'NJ current dual fixture', entity_type: 'CARRIER/BROKER', headquarters: 'TRENTON, NJ 08601', usdot_number: '7777772', mc_number: '777772', fmcsa_raw: activeAuthorityRecord(7777772, true) },
   { ...publishedIdentity, id: 'fixture-unknown', name: 'NJ unknown authority fixture', entity_type: 'CARRIER', headquarters: 'NEWARK, NJ', usdot_number: '7777773', mc_number: '777773', authority_active: null },
   { ...publishedIdentity, id: 'fixture-broker', name: 'NJ broker fixture', headquarters: 'NEWARK, NJ', usdot_number: '7777774', mc_number: '777774' },
   { ...publishedIdentity, id: 'fixture-inactive', name: 'NJ not current fixture', entity_type: 'CARRIER', headquarters: 'NEWARK, NJ', usdot_number: '7777775', mc_number: '777775', authority_active: false },

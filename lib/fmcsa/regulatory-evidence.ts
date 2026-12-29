@@ -6,9 +6,14 @@
  * about the same mover on the same evidence date.
  *
  * Precedence (never fabricate):
- * 1. Reviewed SAFER snapshot for a matching USDOT
- * 2. Matched companies.fmcsa_raw (USDOT on the payload matches the profile)
+ * 1. Reviewed SAFER snapshot for this business: matching USDOT and the listing name is the
+ *    snapshot's legal name or DBA (another business on the same USDOT gets none)
+ * 2. Matched companies.fmcsa_raw: a carrier record that names this USDOT. A failed-lookup
+ *    object or another USDOT's record is not matched.
  * 3. Stored top-level columns
+ *
+ * Authority follows interstate-authority.ts: a stored flag, check date or raw object never
+ * establishes current authority alone.
  *
  * Missing evidence stays Unknown / Needs confirmation. This module does not
  * score, rank, or recommend movers.
@@ -23,7 +28,11 @@ import {
   deriveOperatingAuthorityStatus,
 } from '@/lib/fmcsa/carrier-fields';
 import { formatEntityTypeLabel } from '@/lib/fmcsa/entity-type-display';
-import { findReviewedSaferSnapshot } from '@/lib/fmcsa/reviewed-safer-snapshots';
+import {
+  findReviewedSaferSnapshot,
+  findReviewedSaferSnapshotForListing,
+} from '@/lib/fmcsa/reviewed-safer-snapshots';
+import { fmcsaRecordAuthority, matchedFmcsaCarrierRecord } from '@/lib/fmcsa/interstate-authority';
 import {
   extractLegalFromFmcsaRaw,
   fmcsaRawBelongsToCanonicalUsdot,
@@ -91,6 +100,8 @@ export type RegulatoryEvidence = {
 
 export type RegulatoryEvidenceInput = {
   id?: string | null;
+  /** Listing name, for the reviewed-snapshot identity check. */
+  name?: string | null;
   usdotNumber?: string | null;
   mcNumber?: string | null;
   fmcsaLegalName?: string | null;
@@ -166,18 +177,6 @@ export function unwrapFmcsaCarrier(raw: unknown): CarrierLike | null {
   return root;
 }
 
-function digitsFromUnknown(value: unknown): string {
-  return String(value ?? '').replace(/\D/g, '').replace(/^0+/, '');
-}
-
-function usdotFromCarrierLike(carrier: CarrierLike | null): string {
-  if (!carrier) return '';
-  return (
-    digitsFromUnknown(carrier.dotNumber) ||
-    digitsFromUnknown(carrier.dot_number) ||
-    digitsFromUnknown(carrier.usdot)
-  );
-}
 
 function matchedRaw(
   raw: unknown,
@@ -185,13 +184,8 @@ function matchedRaw(
 ): CarrierLike | null {
   if (!raw || typeof raw !== 'object') return null;
   if (!fmcsaRawBelongsToCanonicalUsdot(raw, usdot)) return null;
-  const carrier = unwrapFmcsaCarrier(raw);
-  const canonical = usdotDigits(usdot);
-  const nestedDot = usdotFromCarrierLike(carrier);
-  if (canonical && canonical !== '0' && nestedDot && nestedDot !== canonical) {
-    return null;
-  }
-  return carrier;
+  // The carrier record must name this USDOT. A failed lookup stores no carrier record.
+  return matchedFmcsaCarrierRecord(raw, usdot);
 }
 
 function isActiveAuthorityCode(code: string | null | undefined): boolean {
@@ -478,7 +472,10 @@ export function resolveRegulatoryEvidence(
   input: RegulatoryEvidenceInput,
 ): RegulatoryEvidence {
   const usdot = usdotDigits(input.usdotNumber);
-  const snapshot = findReviewedSaferSnapshot(input.usdotNumber);
+  const snapshot = findReviewedSaferSnapshotForListing({
+    usdotNumber: input.usdotNumber,
+    name: input.name,
+  });
   const raw = matchedRaw(input.fmcsaRaw, input.usdotNumber);
   const saferUrl = snapshot
     ? snapshot.url
@@ -575,19 +572,22 @@ export function resolveRegulatoryEvidence(
           ? fromCensus
           : roleFromStored(input.entityType, input.services));
     operatingAuthorityText = rawAuthorityText;
+    // The matched record decides. With no authority code on it, a stored true flag stays
+    // unknown: the record does not support it.
+    const recordAuthority = fmcsaRecordAuthority(input.fmcsaRaw, input.usdotNumber).active;
     if (input.outOfService) {
       authorityActive = false;
       authorityStatusText = 'Out-of-service order reported';
-    } else if (rawOperating === 'ACTIVE') {
+    } else if (recordAuthority === true && rawOperating === 'ACTIVE') {
       authorityActive = true;
       authorityStatusText = rawAuthorityText ?? 'Active';
-    } else if (rawOperating === 'INACTIVE' || rawHasAuthorityFields) {
+    } else if (recordAuthority === false || rawOperating === 'INACTIVE' || rawHasAuthorityFields) {
       authorityActive = false;
       authorityStatusText = rawAuthorityText ?? 'Inactive or revoked';
-    } else if (authorityActive === true) {
-      authorityStatusText = 'Active';
     } else if (authorityActive === false) {
       authorityStatusText = 'Inactive or revoked';
+    } else {
+      authorityActive = null;
     }
 
     const interstateSignal =
@@ -766,6 +766,7 @@ export function resolveRegulatoryEvidenceFromCompany(
 ): RegulatoryEvidence {
   return resolveRegulatoryEvidence({
     id: company.id,
+    name: company.name,
     usdotNumber: company.usdotNumber,
     mcNumber: company.mcNumber,
     fmcsaLegalName: company.fmcsaLegalName,
@@ -803,10 +804,8 @@ export function applyRegulatoryEvidenceToCompany<T extends Company>(company: T):
     fmcsaLegalName: evidence.legalName ?? company.fmcsaLegalName,
     dbaName: evidence.dbaName ?? company.dbaName ?? null,
     fmcsaSafetyRating: evidence.safetyRating,
-    authorityActive:
-      evidence.authorityActive === true || evidence.authorityActive === false
-        ? evidence.authorityActive
-        : company.authorityActive,
+    // The resolver's answer, unknown included. A stored flag never fills it in.
+    authorityActive: evidence.authorityActive,
     usdotStatus:
       evidence.interstateHhgAuthority === 'inactive' ? 'INACTIVE' : company.usdotStatus,
     coverage: coverageCopyForRegulatoryEvidence(company.coverage, evidence) as T['coverage'],

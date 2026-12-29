@@ -68,11 +68,6 @@ export function moverQualityScore(mover: LocalMover): number {
   if (mover.mcNumber) score += 5;
   if (mover.fmcsaSafetyRating === 'Satisfactory') score += 12;
   else if (mover.fmcsaSafetyRating === 'Conditional') score += 2;
-  if (mover.bbbRating) {
-    const g = mover.bbbRating.trim().toUpperCase();
-    if (g === 'F' || g === 'F+' || g === 'F-') score -= 40;
-    else score += 4;
-  }
   if (mover.outOfService) score -= 80;
   if (mover.authorityActive === false) score -= 50;
   if (mover.listingSource === 'directory') score += 6;

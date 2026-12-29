@@ -26,6 +26,8 @@ const NOT_AN_OVERWRITE: Record<string, string> = {
   'scripts/directory-corrections.ts|fmcsa_raw: rawPlan.raw':
     'buildJkMovingFmcsaUpdate return value; the caller moves fmcsa_raw into nextRaw for the guarded writer',
   'lib/move-ask/r1-fixtures.ts|fmcsa_raw: null': 'test fixture object',
+  'lib/move-ask/r1-fixtures.ts|fmcsa_raw: activeAuthorityRecord(7777771)': 'test fixture object',
+  'lib/move-ask/r1-fixtures.ts|fmcsa_raw: activeAuthorityRecord(7777772, true)': 'test fixture object',
   'lib/suggestions/apply-published-enrichment.ts|fmcsa_raw: false': 'copy-log boolean, not a column',
   'lib/suggestions/apply-published-enrichment.ts|log.copied.fmcsa_raw = writesFmcsa':
     'copy-log boolean, not a column',
@@ -121,6 +123,17 @@ test('no source file overwrites companies.fmcsa_raw outside the shared guarded w
   assert.deepEqual(offenders, [], `fmcsa_raw written directly:\n${offenders.join('\n')}`);
   const stale = Object.keys(NOT_AN_OVERWRITE).filter((key) => !usedAllowlist.has(key));
   assert.deepEqual(stale, [], 'allowlist entries that no longer match anything');
+});
+
+test('profile city peers do not construct a companies.fmcsa_raw write', () => {
+  assert.deepEqual(
+    scanFileForFmcsaRawWrites(ROOT, 'components/company/profile-place-links.tsx'),
+    []
+  );
+  assert.deepEqual(
+    scanFileForFmcsaRawWrites(ROOT, 'components/company/profile-facts-copy.ts'),
+    []
+  );
 });
 
 test('every known fmcsa_raw writer imports the shared guarded writer', () => {

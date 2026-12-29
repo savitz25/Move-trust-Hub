@@ -1,3 +1,4 @@
+import { STORED_THIRD_PARTY_KEYS } from '@/lib/verification/stored-third-party-fields';
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import { performance } from 'node:perf_hooks';
@@ -44,7 +45,7 @@ describe('listing field projection', () => {
     }
   });
 
-  it('a row without legacy JSON keeps the Google snapshot and withholds the BBB letter', () => {
+  it('a row with Google and BBB in verification_sources maps neither', () => {
     const company = mapCompanyRow({
       id: 'co-1',
       slug: 'example-mover',
@@ -64,15 +65,15 @@ describe('listing field projection', () => {
         },
       },
     });
-    assert.equal(company.googleData?.rating, 4.6);
-    assert.equal(company.googleData?.review_count, 12);
+    assert.equal(company.googleData ?? null, null);
+    assert.equal(company.overallRating, 0);
+    assert.equal(company.reviewCount, null);
     assert.equal(company.reputationScore, 70);
     assert.equal(company.bbbRating, 'NR');
-    assert.equal(company.publicScrapeData?.bbb_rating, null);
     assert.equal(company.id, 'co-1');
   });
 
-  it('legacy JSON keeps the Google snapshot rating and withholds the BBB letter', () => {
+  it('Google and BBB that exist only in legacy JSON stay off the directory card', () => {
     const company = mapCompanyRow({
       id: 'legacy-1',
       slug: 'legacy-mover',
@@ -97,17 +98,13 @@ describe('listing field projection', () => {
         sources: { bbb: { status: 'ok', method: 'profile' } },
       },
     });
-    assert.equal(company.overallRating, 4.2);
-    assert.equal(company.reviewCount, 8);
+    assert.equal(company.overallRating, 0);
+    assert.equal(company.reviewCount, null);
     assert.equal(company.bbbRating, 'NR');
-    assert.equal(company.googleData?.rating, 4.2);
-    assert.equal(company.publicScrapeData?.bbb_rating, null);
+    assert.equal(company.googleData ?? null, null);
     const [card] = prepareCompaniesForDirectoryClient([company]);
     assert.ok(card);
-    assert.equal(card?.overallRating, 4.2);
-    assert.equal(card?.reviewCount, 8);
-    assert.equal(card?.bbbRating, 'NR');
-    assert.equal(card?.publicScrapeData?.bbb_rating, null);
+    for (const key of STORED_THIRD_PARTY_KEYS) assert.equal(key in card, false, key);
     const hydration = companyListProjectionCandidates(true)[0] ?? '';
     assert.equal(hydration.includes('google_data'), true);
     assert.equal(hydration.includes('public_scrape_data'), true);

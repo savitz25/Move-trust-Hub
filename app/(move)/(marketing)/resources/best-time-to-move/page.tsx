@@ -184,7 +184,7 @@ const planningSteps = [
     items: [
       'Confirm active USDOT and MC numbers on FMCSA.gov',
       'Check that authority includes Household Goods',
-      'Review complaint history relative to shipment volume',
+      'Review the FMCSA complaint history',
     ],
   },
 ];
@@ -193,7 +193,7 @@ const fmcsaSteps = [
   'Get the company\'s USDOT and MC numbers before signing anything',
   'Visit the FMCSA Company Snapshot at fmcsa.dot.gov (or protectyourmove.gov)',
   'Verify operating authority status shows "Authorized" for Household Goods',
-  'Review complaint ratios, safety ratings, and fleet size',
+  'Review complaint history, safety rating, and fleet size',
   'Cross-reference the same USDOT on Move Trust Hub and read attributed reviews. There is no TrustHub score',
 ];
 
@@ -573,7 +573,7 @@ export default function BestTimeToMovePage() {
                             >
                               comparison tool
                             </Link>{' '}
-                            to review FMCSA licensing, complaint ratios, and reviews
+                            to review FMCSA licensing, complaint counts, and reviews
                           </>
                         ) : (
                           item
@@ -593,8 +593,8 @@ export default function BestTimeToMovePage() {
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Move Trust Hub is a completely independent directory — we do not accept paid
-              placements from moving carriers. Compare interstate movers using attributable reviews,
-              reported shipment volume, and FMCSA complaint records. We do not publish a score.
+              placements from moving carriers. Compare interstate movers using attributable reviews
+              and FMCSA complaint records. We do not publish a score.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg" className="shadow-sm">

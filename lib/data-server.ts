@@ -83,7 +83,8 @@ async function attachStoredCensus(company: Company, requestedSlug: string): Prom
       fmcsaComplaintsRecorded: fromDb.fmcsaComplaintsRecorded === true,
       powerUnits: fromDb.powerUnits ?? merged.powerUnits ?? null,
       fmcsaLastChecked: fromDb.fmcsaLastChecked ?? merged.fmcsaLastChecked ?? null,
-      authorityActive: fromDb.authorityActive ?? merged.authorityActive,
+      // The live row's resolved authority, unknown included. The catalog side never fills it.
+      authorityActive: fromDb.authorityActive ?? null,
       entityType: fromDb.entityType ?? merged.entityType,
       usdotNumber: fromDb.usdotNumber || merged.usdotNumber,
     },
@@ -163,8 +164,18 @@ export const getAllReviewsForCompany = cache(async (companyId: string): Promise<
   return getReviews(companyId, 500);
 });
 
+/**
+ * The bundled seed states authority and out-of-service status with no FMCSA record behind them.
+ * They stay unknown unless the live row supplies them (mergeEnrichmentOntoProfile).
+ */
+function withoutSeedAuthority(seed: Company): Company {
+  return { ...seed, authorityActive: null, outOfService: null };
+}
+
 export const getAllAutoTransportCompanies = cache(async (): Promise<Company[]> => {
-  const seeds = seedAutoTransportCompanies.filter(isPubliclyDisplayableCompany);
+  const seeds = seedAutoTransportCompanies
+    .filter(isPubliclyDisplayableCompany)
+    .map(withoutSeedAuthority);
   if (!isSupabaseConfigured()) {
     return seeds.map(applyAutoTransportGoogleEnrichment);
   }
@@ -183,9 +194,10 @@ export const getAllAutoTransportCompanies = cache(async (): Promise<Company[]> =
 export async function getAutoTransportBySlugAsync(
   slug: string
 ): Promise<Company | undefined> {
-  const seed =
+  const found =
     seedAutoTransportCompanies.find((c) => c.slug === slug) || getAutoTransportBySlug(slug);
-  if (!seed || !isPubliclyDisplayableCompany(seed)) return undefined;
+  if (!found || !isPubliclyDisplayableCompany(found)) return undefined;
+  const seed = withoutSeedAuthority(found);
 
   const fromDb = await getCompanyBySlugOrUsdotFromDb(slug);
   if (!fromDb) return applyAutoTransportGoogleEnrichment(seed);

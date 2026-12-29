@@ -16,7 +16,7 @@ function readCached(stateSlug: string) {
       }
       return snapshot;
     },
-    ['state-county-complete-v1', stateSlug],
+    ['state-county-complete-v2', stateSlug],
     {
       revalidate: 86_400,
       tags: [APPROVED_COUNTY_MOVERS_TAG, 'state-county-complete'],

@@ -10,9 +10,6 @@ import type { LocalCounty, LocalMover } from '@/lib/local-movers/types';
 
 export type CountyMarketInsights = {
   moverCount: number;
-  avgRating: number;
-  /** Sum of industry-reported review counts — not verified on Move Trust Hub */
-  editorialReviewVolume: number;
   usdotVerifiedCount: number;
   attributableReviewCount: number;
   topServices: string[];
@@ -110,19 +107,12 @@ export function buildCountyMarketInsights(
   movers: LocalMover[]
 ): CountyMarketInsights {
   const moverCount = movers.length;
-  const editorialReviewVolume = movers.reduce((sum, m) => sum + m.reviewCount, 0);
-  const avgRating =
-    moverCount > 0
-      ? Math.round((movers.reduce((sum, m) => sum + m.rating, 0) / moverCount) * 10) / 10
-      : 0;
   const usdotVerifiedCount = movers.filter((m) => Boolean(m.usdotNumber)).length;
   const attributableReviewCount = buildAttributableCountyReviews(movers, 10).length;
   const costs = getCountyResearchCosts(stateSlug, countySlug);
 
   return {
     moverCount,
-    avgRating,
-    editorialReviewVolume,
     usdotVerifiedCount,
     attributableReviewCount,
     topServices: topServicesFromMovers(movers),

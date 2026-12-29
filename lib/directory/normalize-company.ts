@@ -47,7 +47,8 @@ export function normalizeCompanyForDisplay(company: Company): Company {
     foundedYear: Number(company.foundedYear) > 0 ? Number(company.foundedYear) : 0,
     fmcsaSafetyRating: company.fmcsaSafetyRating || 'Not Rated',
     fmcsaComplaints: Number(company.fmcsaComplaints) || 0,
-    fmcsaShipments: Math.max(Number(company.fmcsaShipments) || 0, 1),
+    // Unknown stays unknown. It used to become 1, which made every complaint a ratio of 1,000.
+    fmcsaShipments: Number(company.fmcsaShipments) > 0 ? Number(company.fmcsaShipments) : null,
     bbbRating: company.bbbRating || 'NR',
     overallRating: Number(company.overallRating) || 0,
     reviewCount:
@@ -69,7 +70,7 @@ export function normalizeCompanyForDisplay(company: Company): Company {
     lastUpdated: company.lastUpdated || '',
     isVerified,
     bbbAccredited: Boolean(company.bbbAccredited),
-    outOfService: Boolean(company.outOfService),
+    outOfService: typeof company.outOfService === 'boolean' ? company.outOfService : null,
     // Explicit pass-through so enrichment is never dropped by partial rebuilds
     googleData: company.googleData ?? null,
     publicScrapeData: company.publicScrapeData ?? null,

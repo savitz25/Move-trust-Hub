@@ -11,17 +11,6 @@ export type RecommendationEligibility = {
   reasons: string[];
 };
 
-/** Normalize BBB letter grades (e.g. "F", "F-", "NR"). */
-export function isSevereBbbGrade(bbbRating?: string | null): boolean {
-  if (!bbbRating) return false;
-  const g = bbbRating.trim().toUpperCase();
-  if (!g) return false;
-  // Exact F grades (not A-F composite strings)
-  if (g === 'F' || g === 'F+' || g === 'F-') return true;
-  if (g.startsWith('F/') || g.startsWith('F ')) return true;
-  return false;
-}
-
 export function isOutOfServiceMover(mover: LocalMover): boolean {
   if (mover.outOfService === true) return true;
   const status = (mover.usdotStatus ?? '').toUpperCase();
@@ -44,15 +33,8 @@ export function evaluateRecommendationEligibility(
   if (isOutOfServiceMover(mover)) {
     reasons.push('out_of_service_or_inactive_authority');
   }
-  if (isSevereBbbGrade(mover.bbbRating)) {
-    reasons.push('severe_bbb_grade');
-  }
   if (mover.fmcsaSafetyRating === 'Unsatisfactory') {
     reasons.push('fmcsa_unsatisfactory');
-  }
-  // Thin rating basis — never “top-rated” from shells
-  if ((mover.reviewCount ?? 0) < 5 || (mover.rating ?? 0) < 4.0) {
-    reasons.push('insufficient_review_basis');
   }
 
   return { eligible: reasons.length === 0, reasons };
@@ -63,7 +45,7 @@ export function isRecommendationEligible(mover: LocalMover): boolean {
 }
 
 /**
- * Evidence exclusions only (out of service, unsatisfactory authority, severe BBB grade, thin review basis).
+ * Evidence exclusions only (out of service, inactive authority, unsatisfactory safety rating).
  * Returned names are A–Z. This is not a quality rank.
  * When requireLocal is true, only true-local movers are considered.
  */
@@ -99,9 +81,6 @@ export function assertSafeRecommendationSet(
   for (const m of movers) {
     if (isOutOfServiceMover(m)) {
       failures.push(`${m.name}: out-of-service in recommendation set`);
-    }
-    if (isSevereBbbGrade(m.bbbRating)) {
-      failures.push(`${m.name}: BBB F-grade in recommendation set`);
     }
     // Callers that claim “local” must pass requireLocal — this checks badge honesty
     // when a list is labeled local-only.

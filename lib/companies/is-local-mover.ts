@@ -10,6 +10,8 @@ import {
 import type { Company, ServiceType } from '@/types';
 
 export type LocalMoverInput = {
+  /** Listing name. A reviewed SAFER snapshot counts only for the business it names. */
+  name?: string | null;
   serviceScope?: string | null;
   entityType?: string | null;
   services?: Array<string | ServiceType> | null;
@@ -17,6 +19,11 @@ export type LocalMoverInput = {
   usdotNumber?: string | null;
   mcNumber?: string | null;
   isLocalOnly?: boolean;
+  /** Authority facts on file. Omitted or null means unknown, never active. */
+  authorityActive?: boolean | null;
+  outOfService?: boolean | null;
+  usdotStatus?: string | null;
+  saferHhgAuditCategory?: string | null;
 };
 
 function usdotDigits(value: string | null | undefined): string {

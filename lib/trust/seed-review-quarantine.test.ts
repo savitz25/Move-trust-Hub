@@ -40,6 +40,17 @@ test('review highlights use a neutral empty state', () => {
   assert.doesNotMatch(html, /Attributed Google|industry-reported/);
 });
 
+test('default site description does not rank movers by reviews, pricing, or reputation', () => {
+  const metadata = readFileSync('lib/seo/site-metadata.ts', 'utf8');
+  const policy = readFileSync('lib/trust/review-display-policy.ts', 'utf8');
+  assert.match(metadata, /Compare FMCSA-licensed interstate movers in an independent directory/);
+  assert.doesNotMatch(metadata, /by reviews, pricing, and reputation/);
+  assert.doesNotMatch(metadata, /trusted long-distance carrier research/);
+  assert.doesNotMatch(policy, /shows third-party ratings only/);
+  assert.doesNotMatch(policy, /named reviewers where available/);
+  assert.match(policy, /does not show Google ratings, Google review counts, or BBB grades/);
+});
+
 test('site statistics do not show an attributed Google review count', () => {
   const zero = formatAttributedReviewsLabel(0);
   const nonzero = formatAttributedReviewsLabel(12);

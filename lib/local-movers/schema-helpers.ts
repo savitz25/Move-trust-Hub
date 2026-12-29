@@ -463,12 +463,8 @@ export function buildMoverSchemaNode(
   const address = buildMoverHeadquartersAddress(mover);
   if (address) node.address = address;
 
-  // Never emit AggregateRating from industry-reported volumes (Google/BBB scrape totals).
+  // Never emit AggregateRating from third-party review totals.
   // Hosted/moderated community ratings live only on /company/{slug} JSON-LD.
-
-  if (mover.bbbRating) {
-    node.award = `BBB ${mover.bbbRating}`;
-  }
 
   if (mover.usdotNumber) {
     node.identifier = {

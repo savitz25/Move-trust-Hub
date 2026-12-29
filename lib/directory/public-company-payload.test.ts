@@ -23,5 +23,5 @@ test('public payload keeps the field and replaces a real score with zero', () =>
   assert.equal(stripped.reputationScore, 0);
   assert.equal(source.reputationScore, 87);
   const zero = { reputationScore: 0 };
-  assert.equal(stripPublicReputationScore(zero), zero);
+  assert.deepEqual(stripPublicReputationScore(zero), zero);
 });

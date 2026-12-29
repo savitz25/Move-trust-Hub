@@ -165,7 +165,9 @@ test('supported state cohorts larger than one database response remain complete'
   assert.ok(calls.some((url) => url.searchParams.get('offset') === '1000'));
   const page = await executeMoveRequest({q:'current carriers headquartered in Florida',page:'51'});
   assert.equal(page.results.length, 1); assert.equal(page.pagination.total, 1001);
-}, Array.from({length:1001}, (_,i)=>({...publishedIdentity,id:`fixture-large-${i}`,entity_type:'CARRIER',headquarters:'ORLANDO, FL'}))));
+}, Array.from({length:1001}, (_,i)=>({...publishedIdentity,id:`fixture-large-${i}`,entity_type:'CARRIER',headquarters:'ORLANDO, FL',
+  // 001E: current means an active code on the matched FMCSA record.
+  fmcsa_raw:{dotNumber:3244649,statusCode:'A',allowedToOperate:'Y',commonAuthorityStatus:'A'}}))));
 
 test('duplicate observations of one identity do not inflate the identity count', async () => source(async () => {
   const result = await executeMoveRequest({q:'USDOT 3244649'}); assert.equal(result.results.length, 1); assert.equal(result.pagination.total, 1);

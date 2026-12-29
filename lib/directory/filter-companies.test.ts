@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { filterCompanies } from '@/lib/directory/filter-companies';
+import { effectiveDirectorySort, filterCompanies } from '@/lib/directory/filter-companies';
 import type { Company } from '@/types';
 
 function company(partial: Partial<Company>): Company {
@@ -103,7 +103,7 @@ test('default and legacy reputation sorts are name order, not score order', () =
   }
 });
 
-test('complaint sort does not treat missing shipment volume as a perfect record', () => {
+test('a complaint-ratio sort request gets name order, never a rate', () => {
   const known = company({
     id: 'known',
     slug: 'known',
@@ -111,6 +111,9 @@ test('complaint sort does not treat missing shipment volume as a perfect record'
     fmcsaShipments: 1000,
   });
   const unknown = company({ id: 'unknown', slug: 'unknown', fmcsaComplaints: 0, fmcsaShipments: 0 });
-  const result = filterCompanies([unknown, known], { sort: 'complaints' });
-  assert.equal(result[0]?.id, 'known');
+  assert.equal(effectiveDirectorySort('complaints'), 'name');
+  assert.deepEqual(
+    filterCompanies([unknown, known], { sort: 'complaints' }).map((row) => row.id),
+    filterCompanies([unknown, known], { sort: 'name' }).map((row) => row.id)
+  );
 });

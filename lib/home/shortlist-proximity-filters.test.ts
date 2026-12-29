@@ -204,10 +204,13 @@ test('(b) missing or empty cargo list with active interstate authority is kept',
     householdGoodsCargoListed: undefined,
   });
   assert.equal(emptyList.householdGoodsCargoListed, null);
-  for (const c of [missing, emptyList, unknownFlag]) {
+  for (const c of [missing, emptyList]) {
     assert.equal(householdGoodsEvidence(c, { interstate: true }), 'active_operating_authority', c.slug);
     assert.equal(householdGoodsEvidence(c, { interstate: false }), 'active_operating_authority', c.slug);
   }
+  // A USDOT number with an unknown authority flag is not active authority.
+  assert.equal(householdGoodsEvidence(unknownFlag, { interstate: true }), null);
+  assert.equal(householdGoodsEvidence(unknownFlag, { interstate: false }), null);
   const ranked = rankMoversForPickup([missing, emptyList, unknownFlag], miami, null, { interstate: true });
   assert.deepEqual(ranked.map((row) => row.slug), ['empty-cargo', 'missing-cargo']);
   const included = rankMoversForPickup([missing, emptyList, unknownFlag], miami, null, {
@@ -215,6 +218,7 @@ test('(b) missing or empty cargo list with active interstate authority is kept',
     includeUnconfirmed: true,
   });
   assert.equal(included.length, 3);
+  assert.equal(included.find((row) => row.slug === 'unknown-authority-flag')?.householdGoodsEvidence, null);
 
   // Authority off, or no interstate authority on file, is not a fallback.
   const authorityOff = { ...missing, slug: 'authority-off', authorityActive: false };
@@ -330,9 +334,18 @@ test('same-state routes keep state-listed local movers and county assignments, n
   assert.equal(householdGoodsEvidence(tagged, { interstate: false }), 'state_listed_local');
   // Interstate needs federal household-goods evidence; state listings are not enough.
   assert.equal(householdGoodsEvidence(local, { interstate: true }), null);
-  // The county-assigned record has no cargo list but interstate authority: temporary fallback.
+  // Interstate: a USDOT number is not enough. With active authority on file, the temporary fallback applies.
+  assert.equal(householdGoodsEvidence(assigned, { interstate: true, localSlugs }), null);
+  // The fallback also needs the operating role: a Carrier or Carrier/Broker (001D).
   assert.equal(
-    householdGoodsEvidence(assigned, { interstate: true, localSlugs }),
+    householdGoodsEvidence({ ...assigned, authorityActive: true }, { interstate: true, localSlugs }),
+    null
+  );
+  assert.equal(
+    householdGoodsEvidence(
+      { ...assigned, authorityActive: true, entityType: 'Carrier' },
+      { interstate: true, localSlugs }
+    ),
     'active_operating_authority'
   );
 
@@ -375,6 +388,7 @@ function hhg(id: string, name: string, headquarters: string, extra: Partial<Comp
     serviceScope: 'interstate',
     usdotNumber: String(3000000 + [...id].reduce((sum, ch) => sum * 31 + ch.charCodeAt(0), 7) % 999999),
     householdGoodsCargoListed: true,
+    authorityActive: true,
     ...extra,
   });
 }

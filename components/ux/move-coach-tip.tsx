@@ -19,7 +19,7 @@ const PAGE_TIPS: Record<string, string> = {
     'Pro tip: room-by-room inventory beats guessing. Movers price on cubic feet, not vibes.',
   '/companies':
     'Compare at least three carriers. Check FMCSA authority, complaints, years on file, and attributed reviews. There is no TrustHub score.',
-  '/compare': 'Look past the lowest bid — check FMCSA complaint ratios and insurance options too.',
+  '/compare': 'Look past the lowest bid — check FMCSA complaint counts and insurance options too.',
   '/verify-dot': 'If the DOT number doesn’t match the company name, walk away. Seriously.',
   '/review': 'Real moves, real feedback. Attributed reviews help the whole community.',
   '/local-movers': 'County guides show who actually operates where you’re headed — not just who advertises.',

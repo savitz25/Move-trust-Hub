@@ -36,6 +36,12 @@ export type DirectoryCoverageFilter = {
 };
 
 export interface Company {
+  /**
+   * A bundled catalog listing (data/active-directory-movers.ts or a county catalog) that no
+   * live company record matched. It carries no regulatory evidence: no USDOT or MC, role,
+   * coverage or authority. See withholdUnmatchedListing in lib/directory/active-directory-snapshot.ts.
+   */
+  catalogListingOnly?: boolean;
   identifierIntegrity?: import("@/lib/fmcsa/association-integrity").AssociationIntegrity;
   id: string;
   slug: string;
@@ -84,11 +90,13 @@ export interface Company {
   fmcsaComplaints: number; // last 2 years reported. 0 is a stored zero, not a missing count.
   /** False when the complaints column is null. Missing is not zero. */
   fmcsaComplaintsRecorded?: boolean;
-  fmcsaShipments: number; // approx reported
+  /** Null when unknown. No FMCSA source reports it, so it is never a rate denominator. */
+  fmcsaShipments: number | null;
   /** FMCSA automated refresh fields */
   fmcsaLastChecked?: string | null;
   authorityActive?: boolean | null;
-  outOfService?: boolean;
+  /** True: an order is on file. False: an FMCSA check found none. Null: never checked. */
+  outOfService?: boolean | null;
   complaintsLast12m?: number;
   revocationDate?: string | null;
   fmcsaDataHash?: string | null;

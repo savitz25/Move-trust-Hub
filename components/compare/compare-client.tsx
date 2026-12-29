@@ -13,7 +13,6 @@ import {
 import { useSearchParams } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
-import { StarRating } from '@/components/ui/star-rating';
 import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
 import { X } from 'lucide-react';
@@ -25,7 +24,6 @@ import {
 } from '@/lib/fmcsa/regulatory-evidence';
 import { resolveCompanyCoverageDisplay } from '@/lib/map/resolve-company-coverage-display';
 import { SaveComparisonButton } from '@/components/save-my-move/save-comparison-button';
-import { displayedRatingValue, withheldRatingLabel } from '@/lib/verification/rating-provenance';
 import { BeforeYouReachOut } from '@/components/research/before-you-reach-out';
 
 interface Props {
@@ -218,49 +216,6 @@ export function CompareClient({ allCompanies }: Props) {
   }
 
   const fields: { label: string; get: (c: Company) => React.ReactNode }[] = [
-    {
-      label: 'Customer Rating',
-      get: (c) => {
-        if (c.ratingProvenance?.withheldReason) {
-          return (
-            <span className="text-xs text-muted-foreground">
-              {withheldRatingLabel(c.ratingProvenance)}
-            </span>
-          );
-        }
-        const stars = displayedRatingValue(c);
-        if (stars == null) return '—';
-        const verifiedGoogle =
-          c.ratingProvenance?.source === 'google_places_api' &&
-          c.ratingProvenance.applicable === true;
-        return (
-          <span className="inline-flex flex-col gap-0.5">
-            <StarRating rating={stars} />
-            {verifiedGoogle ? (
-              <span className="text-[10px] text-muted-foreground">
-                {c.ratingProvenance?.sourceLabel} · {c.ratingProvenance?.scopeLabel}
-              </span>
-            ) : c.ratingProvenance ? (
-              <span className="text-[10px] text-muted-foreground">
-                {c.ratingProvenance.sourceLabel} · {c.ratingProvenance.scopeLabel}
-              </span>
-            ) : null}
-          </span>
-        );
-      },
-    },
-    {
-      label: 'Review Count',
-      get: (c) => {
-        const g = c.googleData;
-        const googleOk =
-          g?.status === 'ok' &&
-          g.review_count != null &&
-          g.review_count > 0;
-        const n = googleOk ? Number(g!.review_count) : 0;
-        return n > 0 ? n.toLocaleString() : '—';
-      },
-    },
     { label: 'Avg. Price', get: () => '—' },
     { label: 'Price Tier', get: () => '—' },
     {
@@ -287,18 +242,6 @@ export function CompareClient({ allCompanies }: Props) {
     {
       label: 'Shipments Reported',
       get: () => '—',
-    },
-    {
-      label: 'BBB Rating',
-      get: (c) => {
-        // Only surface a grade when column has a real value (not NR) —
-        // confirmed scrape grades are merged into bbbRating in mapRow.
-        const grade = c.bbbRating && c.bbbRating !== 'NR' ? c.bbbRating : null;
-        if (!grade) {
-          return <span className="text-muted-foreground text-xs">No confirmed BBB profile</span>;
-        }
-        return `${grade}${c.bbbAccredited ? ' (Accredited)' : ''}`;
-      },
     },
     {
       label: 'Coverage',

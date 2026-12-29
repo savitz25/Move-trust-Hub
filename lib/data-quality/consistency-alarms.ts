@@ -123,7 +123,7 @@ export function evaluateCompanyAlarms(company: Company): DataQualityAlarm[] {
     usdotNumber: company.usdotNumber,
     mcNumber: company.mcNumber,
     authorityActive: company.authorityActive,
-    outOfService: company.outOfService,
+    outOfService: company.outOfService ?? undefined,
     usdotStatus: company.usdotStatus,
     overallRating: company.overallRating,
     reviewCount: company.reviewCount,
@@ -157,7 +157,7 @@ export function allowVerifiedPresentation(company: {
   usdotNumber?: string | null;
   mcNumber?: string | null;
   authorityActive?: boolean | null;
-  outOfService?: boolean;
+  outOfService?: boolean | null;
   usdotStatus?: string | null;
   isVerified?: boolean;
 }): boolean {

@@ -41,7 +41,7 @@ export function CountyMarketInsightsPanel({
         </h2>
       ) : null}
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-5">
+      <div className="grid sm:grid-cols-3 gap-3 mb-5">
         <div className="rounded-xl border bg-card p-4">
           <div className="text-xs font-medium text-muted-foreground uppercase tracking-wider mb-1">
             Movers serving area
@@ -52,17 +52,6 @@ export function CountyMarketInsightsPanel({
               {localCount} local/in-state · {nationalCount} national
             </div>
           ) : null}
-        </div>
-        <div className="rounded-xl border bg-card p-4">
-          <div className="text-xs font-medium text-muted-foreground uppercase tracking-wider mb-1">
-            Avg. rating
-          </div>
-          <div className="text-2xl font-semibold tabular-nums">
-            {insights.avgRating > 0 ? `${insights.avgRating}★` : '—'}
-          </div>
-          <div className="text-xs text-muted-foreground mt-0.5">
-            {insights.editorialReviewVolume.toLocaleString()} industry-reported (third-party)
-          </div>
         </div>
         <div className="rounded-xl border bg-card p-4">
           <div className="text-xs font-medium text-muted-foreground uppercase tracking-wider mb-1">

@@ -34,6 +34,38 @@ export function findReviewedSaferSnapshot(
   return reviewedSaferSnapshots.find((row) => usdotKey(row.usdot) === key) ?? null;
 }
 
+const LEGAL_FORM_TOKENS = new Set(['inc', 'incorporated', 'llc', 'l', 'c', 'co', 'corp', 'corporation', 'company', 'ltd', 'the', 'dba']);
+
+/** Business name reduced for an identity comparison: case, punctuation, "&" and legal forms. */
+export function normalizedBusinessName(value: string | null | undefined): string {
+  return String(value ?? '')
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .split(/[^a-z0-9]+/)
+    .filter((token) => token && !LEGAL_FORM_TOKENS.has(token))
+    .join('');
+}
+
+/**
+ * The reviewed snapshot for a listing, only when the listing is that business.
+ *
+ * A USDOT number alone does not tie a listing to a snapshot: catalog and live rows carry
+ * another company's USDOT (a van line's agent lists the van line's number). The listing's
+ * name must be the snapshot's legal name or DBA. An agent, affiliate or unrelated row on the
+ * same number gets no snapshot, so no authority, role or MC from it.
+ */
+export function findReviewedSaferSnapshotForListing(input: {
+  usdotNumber?: string | null;
+  name?: string | null;
+}): ReviewedSaferSnapshot | null {
+  const snapshot = findReviewedSaferSnapshot(input.usdotNumber);
+  if (!snapshot) return null;
+  const listing = normalizedBusinessName(input.name);
+  if (!listing) return null;
+  const names = [snapshot.legalName, snapshot.dbaName].map(normalizedBusinessName).filter(Boolean);
+  return names.includes(listing) ? snapshot : null;
+}
+
 export const reviewedSaferSnapshots: readonly ReviewedSaferSnapshot[] = [
   {
     usdot: '614506',

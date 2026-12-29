@@ -9,6 +9,7 @@ import { isPubliclyDisplayableCompany } from '@/lib/trust/company-display-policy
 import { getUnifiedDirectoryCompanies } from '@/lib/directory/unified-directory';
 import { countAttributableReviews } from '@/lib/trust/verified-reviews';
 import { getVerifiedDirectoryCompaniesSeed } from '@/lib/trust/verified-directory-seed';
+import { seedDataEnabled } from '@/lib/companies/seed-data-mode';
 
 export {
   METHODOLOGY_PAGE_PATH,
@@ -40,26 +41,18 @@ export function getVerifiedDirectoryCompanies() {
 export type DirectoryTrustStats = {
   verifiedMovers: number;
   attributableReviews: number;
-  averageRating: number;
   fmcsaLicensed: number;
 };
 
 function buildStatsFromCompanies(
-  companies: { overallRating: number; isVerified?: boolean }[],
+  companies: readonly unknown[],
   attributableReviews: number
 ): DirectoryTrustStats {
   const verifiedMovers = companies.length;
-  const averageRating =
-    verifiedMovers > 0
-      ? Math.round(
-          (companies.reduce((sum, c) => sum + (c.overallRating || 0), 0) / verifiedMovers) * 10
-        ) / 10
-      : 0;
 
   return {
     verifiedMovers,
     attributableReviews,
-    averageRating,
     fmcsaLicensed: verifiedMovers,
   };
 }
@@ -76,7 +69,7 @@ export function getDirectoryTrustStats(): DirectoryTrustStats {
  * Live directory metrics for trust badges, methodology, homepage.
  * Revalidated with the companies directory cache (~5 min + tag on publish).
  */
-export async function getDirectoryTrustStatsAsync(): Promise<DirectoryTrustStats> {
+export async function getDirectoryTrustStatsAsync(): Promise<DirectoryTrustStats | null> {
   try {
     const [companies, attributableReviews] = await Promise.all([
       getUnifiedDirectoryCompanies().then((rows) => rows.filter(isPubliclyDisplayableCompany)),
@@ -88,7 +81,8 @@ export async function getDirectoryTrustStatsAsync(): Promise<DirectoryTrustStats
   } catch {
     // fall through
   }
-  return getDirectoryTrustStats();
+  // No live figures: show none. Seed figures (sample ratings) only with seed data enabled.
+  return seedDataEnabled() ? getDirectoryTrustStats() : null;
 }
 
 export const ATTRIBUTED_REVIEWS_EXPLANATION =
@@ -101,9 +95,4 @@ export const ATTRIBUTED_REVIEWS_EXPLANATION =
 export function formatAttributedReviewsLabel(count?: number): string {
   void (count ?? getSiteAttributableReviewCount());
   return 'Third-party review excerpts are not published on Move Trust Hub';
-}
-
-export function formatDirectoryAvgRating(rating?: number): string {
-  const n = rating ?? getDirectoryTrustStats().averageRating;
-  return `${n}★ Directory Avg`;
 }

@@ -88,13 +88,13 @@ export default function FmcsaPage() {
 
       <h3>Key Metrics to Understand</h3>
       <ul>
-        <li><strong>Complaint count next to shipment volume</strong>: Shown only when both records exist. This is not a score.</li>
+        <li><strong>Complaint count</strong>: Shown only when a dated FMCSA complaint check is on file. This is not a score.</li>
         <li><strong>Types of complaints</strong>: Look for patterns — repeated “lost items,” “damage,” or “price increases on delivery day.”</li>
         <li><strong>Trend over time</strong>: Is the company improving or getting worse?</li>
       </ul>
 
       <p>
-        Our directory shows complaint counts alongside shipment volume. We do not turn those records into a TrustHub score.
+        Our directory shows the recorded complaint count. FMCSA does not report how many shipments a mover handles, so we show no complaint rate and no TrustHub score.
       </p>
 
       <h2>How We Use This Data at Move Trust Hub</h2>

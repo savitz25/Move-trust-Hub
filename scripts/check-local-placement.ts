@@ -27,8 +27,6 @@ const localMover = companyToLocalMover({
   short_description: 'Local OR movers',
   headquarters: 'Winston, OR',
   usdot_number: null,
-  overall_rating: 5,
-  review_count: 25,
   services: ['Full Service'],
 });
 assert(localMover.id === 'directory-otterly-elite-movers', 'directory id prefix');

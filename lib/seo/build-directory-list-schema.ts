@@ -24,7 +24,7 @@ export function buildCompaniesDirectorySchemaGraph(
         '@id': `${pageUrl}#webpage`,
         name: 'Directory of Interstate Moving Companies 2026',
         description:
-          'Search FMCSA-verified interstate movers with active operating authority. Independent directory with no paid placements.',
+          'Search moving companies on file. FMCSA authority status is shown only where a current, matched FMCSA record confirms it. Independent directory with no paid placements.',
         url: pageUrl,
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@type': 'Thing', name: 'Interstate moving companies' },
@@ -33,7 +33,8 @@ export function buildCompaniesDirectorySchemaGraph(
       {
         '@type': 'ItemList',
         '@id': `${pageUrl}#itemlist`,
-        name: 'FMCSA-licensed interstate movers',
+        // Unmatched catalog listings appear here too; the list name claims no license.
+        name: 'Moving companies on file',
         itemListOrder: 'https://schema.org/ItemListOrderAscending',
         numberOfItems: top.length,
         itemListElement: top.map((company, index) => ({
