@@ -4,16 +4,22 @@
  */
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
+import React, { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { PalmBeachCountyPermitBlock } from '@/components/company/palm-beach-county-permit-block';
 import { isAnonymousPublicProfileAllowed } from '@/lib/provider/publication';
 import {
   PBC_REGULATOR,
   PBC_SOURCE_KEY,
   palmBeachPermitBlockHeading,
   selectPublishedPalmBeachPermits,
-  statusPublicLabel,
   type PalmBeachCredentialRow,
 } from '@/lib/county-regulatory/pbc/public-read-core';
 
+// tsx compiles the component's JSX to React.createElement.
+(globalThis as { React?: typeof React }).React = React;
+
+const NOW = new Date('2026-12-29T17:00:00Z');
 const COMPANY = 'america-s-family-moving-and-storage-llc';
 
 function row(
@@ -27,6 +33,7 @@ function row(
     regulator: PBC_REGULATOR,
     source: PBC_SOURCE_KEY,
     retrieved_at: '2026-08-21T17:36:35.678Z',
+    expiration_date: '2027-05-31',
     fdacs_im: 'IM2089',
     evidence_publication_state: 'PUBLISHED',
     ...overrides,
@@ -39,10 +46,14 @@ describe('PBC-PROD-003 publication gate fixtures', () => {
       companyId: COMPANY,
       publicationState: 'PUBLISHABLE',
       rows: [row()],
+      now: NOW,
     });
     assert.equal(out.length, 1);
     assert.equal(out[0].credentialNumber, 'MV1029');
-    assert.equal(out[0].statusPublicLabel, 'Active county moving-business permit');
+    assert.equal(out[0].statusPublicLabel, 'County moving permit current as of last source check');
+    assert.equal(out[0].currency, 'current');
+    assert.equal(out[0].expirationDate, '2027-05-31');
+    assert.equal(out[0].sourceCheckedOn, '2026-08-21');
     assert.equal(out[0].regulator, PBC_REGULATOR);
     assert.equal(out[0].sourceKey, PBC_SOURCE_KEY);
   });
@@ -139,11 +150,51 @@ describe('PBC-PROD-003 publication gate fixtures', () => {
   });
 
   it('status semantics: LICENSED → permit label, not endorsement', () => {
-    assert.equal(
-      statusPublicLabel('LICENSED'),
-      'Active county moving-business permit'
-    );
-    assert.match(statusPublicLabel('SUSPEND'), /Permit status reported by Palm Beach County/);
+    const label = (over: Partial<PalmBeachCredentialRow>) =>
+      selectPublishedPalmBeachPermits({
+        companyId: COMPANY,
+        publicationState: 'PUBLISHABLE',
+        rows: [row(over)],
+        now: NOW,
+      })[0].statusPublicLabel;
+    assert.equal(label({}), 'County moving permit current as of last source check');
+    assert.equal(label({ normalized_status: 'SUSPEND' }), 'County moving permit reported by the source as: SUSPEND');
+    assert.equal(label({ expiration_date: null }), 'County moving permit status not confirmed');
+  });
+
+  // Production rows of 2026-08-21: stored LICENSED, term already over when the county was read.
+  for (const [company, permit, expires, shown] of [
+    ['fl-im-1399', 'MV802', '2014-07-15', 'July 15, 2014'],
+    ['usdot-1568346', 'MV1108', '2025-05-30', 'May 30, 2025'],
+    ['usdot-1917905', 'MV3', '2025-05-31', 'May 31, 2025'],
+  ]) {
+    it(`${permit}: stored LICENSED, expired ${expires} → shown as expired, never active`, () => {
+      const [out] = selectPublishedPalmBeachPermits({
+        companyId: company,
+        publicationState: 'PUBLISHABLE',
+        rows: [row({ company_id: company, credential_number: permit, expiration_date: expires })],
+        now: NOW,
+      });
+      assert.equal(out.credentialNumber, permit);
+      assert.equal(out.status, 'LICENSED');
+      assert.equal(out.currency, 'expired');
+      assert.equal(out.statusPublicLabel, `County moving permit expired ${shown}`);
+      const html = renderToStaticMarkup(createElement(PalmBeachCountyPermitBlock, { permits: [out] }));
+      assert.match(html, new RegExp(`expired ${shown}`));
+      assert.match(html, /last checked against Palm Beach County records on August 21, 2026/);
+      assert.match(html, /Palm Beach County licensed moving companies lookup/);
+      assert.doesNotMatch(html, /\bactive\b|\bcurrent as of\b/i);
+    });
+  }
+
+  it('a permit whose term ended after the county was read needs renewal verification', () => {
+    const [out] = selectPublishedPalmBeachPermits({
+      companyId: COMPANY,
+      publicationState: 'PUBLISHABLE',
+      rows: [row({ expiration_date: '2026-10-01' })],
+      now: NOW,
+    });
+    assert.equal(out.currency, 'renewal_verification_required');
   });
 
   it('plural heading for multi-MV DTO; singular for one', () => {

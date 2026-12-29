@@ -6,13 +6,16 @@ import {
   FL_FDACS_PHONE_SOURCE_LABEL,
   floridaFdacsEvidenceBlock,
 } from '@/lib/state-hhg/fl/profile-presentation';
+import { credentialDateLabel } from '@/lib/credentials/credential-currency';
 import { cn } from '@/lib/utils';
 
 export type FloridaFdacsEvidenceBlockProps = {
   authorityNumber: string;
-  status: string;
+  /** Stored source status. Null when the registration row could not be read. */
+  status: string | null;
   source?: string | null;
   retrievedAt?: string | null;
+  expirationDate?: string | null;
   federalCopy: string;
   phone?: string | null;
   email?: string | null;
@@ -29,6 +32,7 @@ export function FloridaFdacsEvidenceBlock({
   status,
   source,
   retrievedAt,
+  expirationDate,
   federalCopy,
   phone,
   email,
@@ -40,6 +44,7 @@ export function FloridaFdacsEvidenceBlock({
     status,
     source,
     retrievedAt,
+    expirationDate,
   });
   return (
     <Card className={cn('mb-6 border-primary/20', className)}>
@@ -78,13 +83,20 @@ export function FloridaFdacsEvidenceBlock({
               {block.status}
             </dd>
           </div>
+          <div className="min-w-0">
+            <dt className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+              Expiration date on record
+            </dt>
+            <dd>{credentialDateLabel(block.expirationDate) ?? 'Not recorded'}</dd>
+          </div>
         </dl>
         <p className="leading-relaxed text-muted-foreground">{block.detail}</p>
         <p className="leading-relaxed text-muted-foreground">{block.scope}</p>
         <p className="text-xs leading-relaxed">{block.verificationWording}. {federalCopy}</p>
-        {block.freshness ? (
-          <p className="text-xs text-muted-foreground">Source retrieval: {block.freshness}</p>
-        ) : null}
+        <p className="text-xs text-muted-foreground">
+          Last checked against Florida FDACS records:{' '}
+          {credentialDateLabel(block.freshness) ?? 'date not recorded'}
+        </p>
         <p className="text-xs text-muted-foreground">
           This is evidence of Florida registration, not a MoveTrustHub endorsement.
         </p>

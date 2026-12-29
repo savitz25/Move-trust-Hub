@@ -16,10 +16,10 @@ import {
   MDC_VERIFICATION_COPY,
   miamiDadeRegistrationBlockHeading,
   selectPublishedMiamiDadeRegistrations,
-  statusPublicLabel,
   type MiamiDadeCredentialRow,
 } from '@/lib/county-regulatory/mdc/public-read-core';
 
+const NOW = new Date('2026-12-29T17:00:00Z');
 const COMPANY = 'fl-im-27';
 
 function row(
@@ -33,6 +33,7 @@ function row(
     regulator: MDC_REGULATOR,
     source: MDC_SOURCE_KEY,
     retrieved_at: '2026-08-21T20:28:27.536Z',
+    expiration_date: '2028-01-02',
     fdacs_im: 'IM27',
     evidence_publication_state: 'PUBLISHED',
     ...overrides,
@@ -45,12 +46,13 @@ describe('MDC-PROD-003 publication gate fixtures', () => {
       companyId: COMPANY,
       publicationState: 'PUBLISHABLE',
       rows: [row()],
+      now: NOW,
     });
     assert.equal(out.length, 1);
     assert.equal(out[0].credentialNumber, 'MR-00002');
     assert.equal(
       out[0].statusPublicLabel,
-      'Issued county moving-business registration'
+      'County moving registration current as of last source check'
     );
     assert.equal(out[0].regulator, MDC_REGULATOR);
     assert.equal(out[0].sourceKey, MDC_SOURCE_KEY);
@@ -149,19 +151,23 @@ describe('MDC-PROD-003 publication gate fixtures', () => {
   });
 
   it('status semantics: ISSUED → registration label, not Licensed/Approved', () => {
+    const label = (over: Partial<MiamiDadeCredentialRow>) =>
+      selectPublishedMiamiDadeRegistrations({
+        companyId: COMPANY,
+        publicationState: 'PUBLISHABLE',
+        rows: [row(over)],
+        now: NOW,
+      })[0].statusPublicLabel;
+    assert.equal(label({}), 'County moving registration current as of last source check');
+    assert.equal(label({ normalized_status: 'Issued' }), 'County moving registration current as of last source check');
+    // Real row shape: issued, term ended 2026-09-16, county last read 2026-08-21.
     assert.equal(
-      statusPublicLabel('ISSUED'),
-      'Issued county moving-business registration'
+      label({ expiration_date: '2026-09-16' }),
+      'Recorded term ended September 16, 2026. Renewal needs verification'
     );
-    assert.equal(
-      statusPublicLabel('Issued'),
-      'Issued county moving-business registration'
-    );
-    assert.match(
-      statusPublicLabel('EXPIRED'),
-      /Registration status reported by Miami-Dade County/
-    );
-    assert.doesNotMatch(statusPublicLabel('ISSUED'), /Licensed|Approved|Certified/i);
+    assert.match(label({ normalized_status: 'EXPIRED' }), /registration expired/);
+    assert.match(label({ normalized_status: 'On Hold' }), /reported by the source as: On Hold/);
+    assert.doesNotMatch(label({}), /Licensed|Approved|Certified/i);
   });
 
   it('plural heading for multi; singular for one', () => {

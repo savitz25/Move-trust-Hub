@@ -8,8 +8,8 @@ export const dynamic = 'force-dynamic';
 
 export function generateMetadata(): Metadata {
   return buildMovePageMetadata({
-    title: 'Active Florida FDACS moving-broker registrations',
-    description: `Active stored FDACS moving-broker registrations. ${FDACS_LIST_GRAIN}`,
+    title: 'Florida FDACS moving-broker registrations recorded as active',
+    description: `FDACS moving-broker registrations recorded as active when last checked. ${FDACS_LIST_GRAIN}`,
     path: '/florida/moving-brokers',
   });
 }

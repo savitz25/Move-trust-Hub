@@ -21,6 +21,8 @@ export type FdacsListRow = {
   dba: string | null;
   identifier: string;
   status: string;
+  expires: string | null;
+  lastChecked: string | null;
   city: string | null;
   profileHref: string | null;
   verifiedWithoutPublicProfile: boolean;
@@ -40,6 +42,8 @@ type AuthorityRow = {
   dba_name: string | null;
   authority_number: string | null;
   status: string | null;
+  expiration_date: string | null;
+  retrieved_at: string | null;
   verification_state: string | null;
   company_id: string | null;
   state_hhg_registry_staging:
@@ -73,7 +77,7 @@ type ListClient = {
 };
 
 const SELECT =
-  'id, legal_name, dba_name, authority_number, status, verification_state, company_id, state_hhg_registry_staging(city_norm)';
+  'id, legal_name, dba_name, authority_number, status, expiration_date, retrieved_at, verification_state, company_id, state_hhg_registry_staging(city_norm)';
 
 function text(value: string | null | undefined): string {
   return (value ?? '').trim();
@@ -153,7 +157,13 @@ function toPublicRow(row: AuthorityRow, companies: Map<string, CompanyLink>): Fd
     name,
     dba,
     identifier,
-    status: fdacsStatusLabel(row.status),
+    status: fdacsStatusLabel({
+      status: row.status,
+      expirationDate: row.expiration_date,
+      retrievedAt: row.retrieved_at,
+    }),
+    expires: row.expiration_date?.slice(0, 10) ?? null,
+    lastChecked: row.retrieved_at?.slice(0, 10) ?? null,
     city: cityOf(row),
     profileHref,
     verifiedWithoutPublicProfile: verified && !profileHref,
@@ -189,7 +199,7 @@ async function loadFloridaFdacsList(kind: FdacsListKind): Promise<FdacsListPaylo
 }
 
 export function getFloridaFdacsList(kind: FdacsListKind): Promise<FdacsListPayload> {
-  return unstable_cache(() => loadFloridaFdacsList(kind), ['florida-fdacs-list-v1', kind], {
+  return unstable_cache(() => loadFloridaFdacsList(kind), ['florida-fdacs-list-v2', kind], {
     revalidate: REVALIDATE_SEC,
     tags: ['florida-fdacs-list'],
   })();

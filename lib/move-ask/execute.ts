@@ -18,6 +18,8 @@ import {
   getServiceRoleSupabaseTarget,
   isSupabaseAdminConfigured,
 } from '@/lib/supabase/config';
+import { credentialStatusLabel, resolveCredentialCurrency } from '@/lib/credentials/credential-currency';
+import { FL_FDACS_CREDENTIAL_NOUN, FL_FDACS_IN_FORCE_STATUSES } from '@/lib/state-hhg/fl/profile-presentation';
 import { isIndexablePublication } from '@/lib/provider/publication';
 import type { PublicationState } from '@/lib/provider/types';
 import {
@@ -564,13 +566,30 @@ async function listCompanies(parsed: ParsedMoveAsk, started: number): Promise<Mo
   );
 }
 
+function floridaRegistrationStatus(row: {
+  status: string | null;
+  expiration_date: string | null;
+  retrieved_at: string | null;
+}): string {
+  return credentialStatusLabel(
+    resolveCredentialCurrency({
+      storedStatus: row.status,
+      inForceStatuses: FL_FDACS_IN_FORCE_STATUSES,
+      expirationDate: row.expiration_date,
+      sourceCheckedAt: row.retrieved_at,
+    }),
+    FL_FDACS_CREDENTIAL_NOUN,
+    row.status,
+  );
+}
+
 async function listFloridaIm(parsed: ParsedMoveAsk, started: number): Promise<MoveAskResult> {
   const page = parsed.query.page;
   const from = (page - 1) * MOVE_ASK_PAGE_SIZE;
   const to = from + MOVE_ASK_PAGE_SIZE - 1;
   const { data, count } = await db()
     .from('provider_state_authority')
-    .select('id, authority_number, status, company_id, verification_state, retrieved_at, legal_name, source', { count: 'exact' })
+    .select('id, authority_number, status, company_id, verification_state, expiration_date, retrieved_at, legal_name, source', { count: 'exact' })
     .eq('state_code', 'FL')
     .eq('authority_type', 'intrastate_mover_registration')
     .eq('status', 'active')
@@ -582,6 +601,7 @@ async function listFloridaIm(parsed: ParsedMoveAsk, started: number): Promise<Mo
     status: string | null;
     company_id: string | null;
     verification_state: string | null;
+    expiration_date: string | null;
     retrieved_at: string | null;
     legal_name: string | null;
     source: string | null;
@@ -594,7 +614,7 @@ async function listFloridaIm(parsed: ParsedMoveAsk, started: number): Promise<Mo
     usdot: null,
     mc: null,
     role: 'Florida Intrastate Mover registration',
-    fmcsaStatus: row.status,
+    fmcsaStatus: floridaRegistrationStatus(row),
     headquarters: null,
     floridaIm: row.authority_number,
     operatingAuthority: null,
@@ -604,7 +624,7 @@ async function listFloridaIm(parsed: ParsedMoveAsk, started: number): Promise<Mo
         ? 'Linked to a company via VERIFIED company_id — not a name merge.'
         : 'Registration grain. Not a published FMCSA interstate profile. Unlinked rows are not federal identities.',
     whyMatched:
-      'This row matches because FDACS stores it as an active Intrastate Mover registration. That is not federal interstate household-goods authority and not service territory.',
+      'This row matches because FDACS listed it as an active Intrastate Mover registration when it was last checked. That is not federal interstate household-goods authority and not service territory.',
     complaintsNote: null,
   }));
   return finish(parsed, results, count ?? results.length, started, 'FDACS Intrastate Mover registration rows');

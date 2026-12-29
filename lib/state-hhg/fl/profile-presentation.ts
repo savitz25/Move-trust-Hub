@@ -4,6 +4,12 @@
  * Google Places requests: 0.
  */
 
+import {
+  credentialStatusLabel,
+  resolveCredentialCurrency,
+  type CredentialCurrency,
+} from '@/lib/credentials/credential-currency';
+
 export const FL_005_GOOGLE_PLACES_REQUESTS = 0 as const;
 
 export const FL_FDACS_INTRASTATE_HEADLINE = 'Florida Intrastate Mover';
@@ -13,6 +19,13 @@ export const FL_FDACS_INTRASTATE_DETAIL =
 
 export const FL_STATE_ONLY_REGISTRATION_COPY =
   'Registered with Florida FDACS as an intrastate household-goods mover for moves within Florida.';
+
+/** Used unless the registration is shown as current. */
+export const FL_STATE_REGISTRATION_ON_RECORD_COPY =
+  'Florida FDACS has a registration on record for this company as an intrastate household-goods mover for moves within Florida.';
+
+export const FL_FDACS_IN_FORCE_STATUSES = ['ACTIVE'] as const;
+export const FL_FDACS_CREDENTIAL_NOUN = 'Florida registration';
 
 export const FL_FDACS_SCOPE_EXPLANATION =
   'This Florida registration applies to household-goods moves within Florida. Interstate operating authority is regulated separately at the federal level.';
@@ -47,14 +60,18 @@ export function isUnsafeEndorsementCopy(text: string): boolean {
 
 export function floridaFdacsEvidenceBlock(input: {
   authorityNumber: string;
-  status: string;
+  status: string | null;
   source?: string | null;
   retrievedAt?: string | null;
+  expirationDate?: string | null;
+  now?: Date;
 }): {
   regulator: string;
   registrationNumber: string;
   registrationType: string;
   status: string;
+  currency: CredentialCurrency;
+  expirationDate: string | null;
   source: string;
   freshness: string | null;
   headline: string;
@@ -64,17 +81,29 @@ export function floridaFdacsEvidenceBlock(input: {
   endorsement: false;
   federalIdClaim: 'NO_FEDERAL_ID_IN_CURRENT_MTH_DATA' | null;
 } {
-  const statusLabel =
-    String(input.status).toLowerCase() === 'active' ? 'Registered / Active' : input.status;
+  const currency = resolveCredentialCurrency(
+    {
+      storedStatus: input.status,
+      inForceStatuses: FL_FDACS_IN_FORCE_STATUSES,
+      expirationDate: input.expirationDate,
+      sourceCheckedAt: input.retrievedAt,
+    },
+    input.now,
+  );
   return {
     regulator: 'Florida Department of Agriculture and Consumer Services',
     registrationNumber: input.authorityNumber,
     registrationType: 'Intrastate Mover',
-    status: statusLabel,
+    status: credentialStatusLabel(currency, FL_FDACS_CREDENTIAL_NOUN, input.status),
+    currency: currency.currency,
+    expirationDate: currency.expirationDate,
     source: input.source ?? 'Florida FDACS',
-    freshness: input.retrievedAt ?? null,
+    freshness: currency.sourceCheckedOn,
     headline: FL_FDACS_INTRASTATE_HEADLINE,
-    detail: FL_STATE_ONLY_REGISTRATION_COPY,
+    detail:
+      currency.currency === 'current'
+        ? FL_STATE_ONLY_REGISTRATION_COPY
+        : FL_STATE_REGISTRATION_ON_RECORD_COPY,
     scope: FL_FDACS_SCOPE_EXPLANATION,
     verificationWording: FL_FDACS_VERIFICATION_WORDING,
     endorsement: false,

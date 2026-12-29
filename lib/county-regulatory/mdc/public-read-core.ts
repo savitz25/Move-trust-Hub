@@ -9,6 +9,11 @@ import {
   filterPublishedCountyCredentialRows,
   type CountyCredentialRow,
 } from '@/lib/county-regulatory/shared/public-read-gate';
+import {
+  credentialStatusLabel,
+  resolveCredentialCurrency,
+  type CredentialCurrency,
+} from '@/lib/credentials/credential-currency';
 
 export const MDC_PUBLIC_READ_GOOGLE_PLACES_REQUESTS = 0 as const;
 export const MDC_SOURCE_KEY = 'mdc-moving-business-registration' as const;
@@ -33,6 +38,10 @@ export type MiamiDadePublishedRegistration = {
   credentialNumber: string;
   status: string;
   statusPublicLabel: string;
+  /** Never read from the stored status alone. */
+  currency: CredentialCurrency;
+  expirationDate: string | null;
+  sourceCheckedOn: string | null;
   sourceName: string;
   sourceReferenceUrl: string;
   sourceKey: string;
@@ -44,12 +53,9 @@ export type MiamiDadePublishedRegistration = {
 /** Raw row shape used by fixture DB / service-role query results. */
 export type MiamiDadeCredentialRow = CountyCredentialRow;
 
-export function statusPublicLabel(status: string): string {
-  if (/^ISSUED$/i.test(status) || /^Issued$/i.test(status)) {
-    return 'Issued county moving-business registration';
-  }
-  return `Registration status reported by Miami-Dade County: ${status}`;
-}
+/** County statuses that mean the permit was in force on the day the county record was read. */
+const MDC_IN_FORCE_STATUSES = ['ISSUED'] as const;
+const MDC_CREDENTIAL_NOUN = 'County moving registration';
 
 /**
  * Singular vs plural card heading for one or more published registrations.
@@ -72,6 +78,7 @@ export function selectPublishedMiamiDadeRegistrations(input: {
   rows: MiamiDadeCredentialRow[] | null | undefined;
   /** Simulated fetch failure — omit evidence, do not throw. */
   fetchError?: boolean;
+  now?: Date;
 }): MiamiDadePublishedRegistration[] {
   const filtered = filterPublishedCountyCredentialRows({
     companyId: input.companyId,
@@ -82,13 +89,25 @@ export function selectPublishedMiamiDadeRegistrations(input: {
   });
   return filtered.map((row) => {
     const status = String(row.normalized_status || row.source_status || 'UNKNOWN');
+    const currency = resolveCredentialCurrency(
+      {
+        storedStatus: status,
+        inForceStatuses: MDC_IN_FORCE_STATUSES,
+        expirationDate: row.expiration_date,
+        sourceCheckedAt: row.retrieved_at,
+      },
+      input.now
+    );
     return {
       jurisdiction: MDC_JURISDICTION,
       regulator: String(row.regulator || MDC_REGULATOR),
       credentialType: MDC_CREDENTIAL_TYPE_PUBLIC,
       credentialNumber: String(row.credential_number),
       status,
-      statusPublicLabel: statusPublicLabel(status),
+      statusPublicLabel: credentialStatusLabel(currency, MDC_CREDENTIAL_NOUN, status),
+      currency: currency.currency,
+      expirationDate: currency.expirationDate,
+      sourceCheckedOn: currency.sourceCheckedOn,
       sourceName: MDC_SOURCE_NAME,
       sourceReferenceUrl: MDC_SOURCE_LOOKUP_URL,
       sourceKey: MDC_SOURCE_KEY,

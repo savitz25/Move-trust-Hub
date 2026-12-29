@@ -13,6 +13,8 @@ export type CountyCredentialRow = {
   credential_number: string;
   normalized_status?: string | null;
   source_status?: string | null;
+  /** Recorded end of the credential's term. Decides display with resolveCredentialCurrency. */
+  expiration_date?: string | null;
   regulator?: string | null;
   source?: string | null;
   retrieved_at?: string | null;
