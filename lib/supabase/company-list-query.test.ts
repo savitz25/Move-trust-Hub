@@ -75,7 +75,8 @@ describe('legacy company list query shape', () => {
       companiesSource.indexOf('const getCompaniesDataCached'),
       companiesSource.indexOf('export const getCompaniesCached')
     );
-    assert.match(cache, /companies-directory-v23-authority-evidence/);
+    assert.match(cache, /companies-directory-v23-authority-evidence-google-compliance/);
+    assert.equal(cache.includes("'companies-directory-v23-authority-evidence'"), false);
     assert.match(cache, /revalidate: 300/);
   });
 

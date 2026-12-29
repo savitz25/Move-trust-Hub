@@ -91,7 +91,9 @@ const getUnifiedDirectoryCompaniesCached = unstable_cache(
   // v28: snapshot records carry no authority, verified or interstate claim of their own.
   // v30: unmatched catalog listings carry no identifiers, role or coverage, and a live
   // match takes no evidence field from the snapshot.
-  ['unified-movers-directory-v31-authority-contract'],
+  // google-compliance suffix misses entries stored under v31. The next integer
+  // stays free for the database publication-boundary cache change.
+  ['unified-movers-directory-v31-authority-contract-google-compliance'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 

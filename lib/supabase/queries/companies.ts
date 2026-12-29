@@ -573,8 +573,10 @@ async function fetchCompaniesFromDatabase(): Promise<Company[]> {
 
 const getCompaniesDataCached = unstable_cache(
   fetchCompaniesFromDatabase,
-  // v11: display-enrichment resolver + strict BBB grades + progressive legacy columns
-  ['companies-directory-v23-authority-evidence'],
+  // v11: display-enrichment resolver + strict BBB grades + progressive legacy columns.
+  // google-compliance suffix misses every entry stored under v23. The next integer
+  // stays free for the database publication-boundary cache change.
+  ['companies-directory-v23-authority-evidence-google-compliance'],
   { tags: [COMPANIES_DIRECTORY_TAG], revalidate: 300 }
 );
 
