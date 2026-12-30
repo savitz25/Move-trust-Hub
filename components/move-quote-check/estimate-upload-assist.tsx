@@ -94,6 +94,14 @@ export function EstimateUploadAssist({ className, onExtracted, onClear }: Props)
             fileName: result.fileName,
             quality: result.quality,
           });
+        } else {
+          onExtracted({
+            text: result.text,
+            suggestions: [],
+            notices: [result.message],
+            fileName: result.fileName,
+            quality: result.quality,
+          });
         }
       }
     },

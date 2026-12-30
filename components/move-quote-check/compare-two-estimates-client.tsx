@@ -388,7 +388,7 @@ export function CompareTwoEstimatesClient() {
                       No, don't compare
                     </Button>
                     <Button type="button" size="sm" variant="outline" asChild>
-                      <Link href="/moving-calculator">Update inventory</Link>
+                      <Link href="/moving-calculator">Update your saved inventory</Link>
                     </Button>
                   </div>
                 </div>
@@ -422,6 +422,13 @@ export function CompareTwoEstimatesClient() {
             </p>
             <p className="mt-2 text-xs text-muted-foreground">{report.educationalDisclaimer}</p>
             <p className="mt-3 text-sm leading-relaxed">{report.tradeoffSummary}</p>
+            <div className="mt-4">
+              <Button type="button" onClick={saveSummary}>
+                <BookmarkPlus className="mr-1.5 h-4 w-4" aria-hidden />
+                Save to My Move
+              </Button>
+              {saveMsg ? <p className="mt-2 text-xs text-muted-foreground">{saveMsg}</p> : null}
+            </div>
           </div>
 
           {/* Callouts */}
@@ -583,7 +590,7 @@ export function CompareTwoEstimatesClient() {
                   No, don't compare
                 </Button>
                 <Button type="button" size="sm" variant="outline" asChild>
-                  <Link href="/moving-calculator">Update inventory</Link>
+                  <Link href="/moving-calculator">Update your saved inventory</Link>
                 </Button>
               </div>
               {report.inventory.inventoryLine ? (
@@ -651,7 +658,7 @@ export function CompareTwoEstimatesClient() {
               </li>
               <li>
                 <Link href="/moving-calculator" className="font-semibold text-primary hover:underline">
-                  Update inventory
+                  Update your saved inventory
                 </Link>
               </li>
               <li>

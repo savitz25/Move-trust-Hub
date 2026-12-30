@@ -1008,9 +1008,10 @@ export function parseEstimatePasteText(raw: string): PasteParseResult {
     });
   }
 
-  // Company name — first line-ish with Moving/Movers/Van
+  // Company name — one line containing Moving, Movers, Van Lines, Relocation, or Transport.
+  // The name stops at the line end so the next sentence is not treated as the company.
   const companyLine = text.match(
-    /(?:^|\n)\s*([A-Z][A-Za-z0-9&.'\-\s]{2,60}(?:Moving|Movers|Van\s+Lines|Relocation|Transport)[A-Za-z0-9&.'\-\s]{0,40})/
+    /(?:^|\n)[ \t]*([A-Z][A-Za-z0-9&.'\-]*(?:[ \t]+[A-Za-z0-9&.'\-]+){0,6}[ \t]+(?:Moving|Movers|Van[ \t]+Lines|Relocation|Transport)(?:[ \t]+(?:Services|Service|Company|Co|LLC|Inc|Lines|Group|Corp|Ltd)\.?){0,3})/
   );
   if (companyLine) {
     const name = companyLine[1].replace(/\s+/g, ' ').trim().slice(0, 80);

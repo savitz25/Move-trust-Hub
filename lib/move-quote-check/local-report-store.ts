@@ -85,6 +85,8 @@ export function clearQuoteCheckSummaries(): void {
 export type QuoteCheckDraft = {
   step: string;
   answers: QuoteCheckAnswers;
+  /** How much of the pasted or uploaded file could be read. Raw text is not stored. */
+  documentRead?: 'readable' | 'incomplete' | 'unreadable' | 'manual';
 };
 
 /** This tab only. Answers, not the raw paste. */
@@ -104,7 +106,18 @@ export function loadQuoteCheckDraft(): QuoteCheckDraft | null {
     if (!raw) return null;
     const parsed = JSON.parse(raw) as Partial<QuoteCheckDraft>;
     if (!parsed?.answers || typeof parsed.step !== 'string') return null;
-    return { step: parsed.step, answers: parsed.answers };
+    const documentRead =
+      parsed.documentRead === 'readable' ||
+      parsed.documentRead === 'incomplete' ||
+      parsed.documentRead === 'unreadable' ||
+      parsed.documentRead === 'manual'
+        ? parsed.documentRead
+        : undefined;
+    return {
+      step: parsed.step,
+      answers: parsed.answers,
+      ...(documentRead ? { documentRead } : {}),
+    };
   } catch {
     return null;
   }
