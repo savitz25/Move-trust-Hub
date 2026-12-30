@@ -74,7 +74,11 @@ export function resolveCompanyCoverageDisplay(input: {
     input.role === 'Broker' ||
     input.interstateHhgAuthority === 'broker_record' ||
     /^broker$/i.test((input.entityType ?? '').trim());
-  if (input.interstateHhgAuthority === 'inactive') {
+  if (
+    input.interstateHhgAuthority === 'inactive' &&
+    !/usdot not authorized to operate|usdot registration inactive/i.test(coverageRaw)
+  ) {
+    // Keep the resolver's "not authorized" wording when it already chose it.
     coverageRaw =
       'USDOT registration inactive — confirm current operating authority with FMCSA';
   } else if (brokerOnly && (!coverageRaw || /interstate household-goods authority/i.test(coverageRaw))) {
@@ -85,7 +89,7 @@ export function resolveCompanyCoverageDisplay(input: {
   // Do not paint headquarters or the continental US as served.
   if (
     /interstate household-goods authority/i.test(coverageRaw) ||
-    /usdot registration inactive|usdot not authorized to operate|no active operating authority|broker authority only/i.test(
+    /usdot registration inactive|usdot not authorized to operate|no active operating authority|broker authority only|on safer —/i.test(
       coverageRaw,
     )
   ) {

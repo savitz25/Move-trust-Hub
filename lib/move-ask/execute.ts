@@ -32,6 +32,7 @@ import {
 import { authorityLabel, researchRole } from '@/lib/company/research-profile';
 import { formatAuthorityStatus } from '@/lib/fmcsa/carrier-fields';
 import { resolveRegulatoryEvidence } from '@/lib/fmcsa/regulatory-evidence';
+import { saferHhgAuditForRow } from '@/lib/fmcsa/safer-hhg-audit-20261223';
 import { fmcsaRawBelongsToCanonicalUsdot } from '@/lib/companies/public-display-name';
 import { IDENTITY_HOLD_USDOT_MATCH, isIdentityHeldUsdot } from '@/lib/verification/identity-hold';
 import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
@@ -226,6 +227,23 @@ function matchesResolvedAuthority(row: CompanyRow, current: ParsedMoveAsk['query
   return current === true ? resolved === true : resolved === false;
 }
 
+/** Same SAFER household-goods audit rule as the directory (MOVE-GOOGLE-SEO-RECOVERY-001 item 2). */
+function askRowAuditFields(row: CompanyRow) {
+  const audit = fmcsaRawBelongsToCanonicalUsdot(row.fmcsa_raw, row.usdot_number)
+    ? saferHhgAuditForRow({
+        usdot: row.usdot_number,
+        fmcsaRaw: row.fmcsa_raw,
+        name: row.name,
+        fmcsaLegalName: row.fmcsa_legal_name,
+      })
+    : null;
+  return {
+    saferHhgAuditCategory: audit?.category ?? null,
+    saferHhgAuditOutOfService: audit?.outOfService ?? null,
+    saferHhgAuditLookedUpAt: audit?.lookedUpAt ?? null,
+  };
+}
+
 function evidenceFromAskRow(row: CompanyRow) {
   const rawMatches = fmcsaRawBelongsToCanonicalUsdot(row.fmcsa_raw, row.usdot_number);
   return resolveRegulatoryEvidence({
@@ -246,6 +264,7 @@ function evidenceFromAskRow(row: CompanyRow) {
     fmcsaLastChecked: row.fmcsa_last_checked,
     fmcsaSafetyRating: row.fmcsa_safety_rating,
     fmcsaRaw: rawMatches ? row.fmcsa_raw ?? null : null,
+    ...askRowAuditFields(row),
   });
 }
 
@@ -260,6 +279,9 @@ function cardFromCompany(row: CompanyRow, why: string, extra?: Partial<AskCard>)
     fmcsaLegalName: evidence.legalName ?? row.fmcsa_legal_name,
     usdotNumber: row.usdot_number ?? '',
     fmcsaRaw: row.fmcsa_raw ?? null,
+    // authorityLabel re-resolves: give it the same audit and check date.
+    fmcsaLastChecked: row.fmcsa_last_checked ?? null,
+    ...askRowAuditFields(row),
   };
   const role = evidence.role === 'Unknown' ? researchRole(company) : evidence.role;
   const pub = (row.publication_state ?? 'PUBLISHABLE') as PublicationState;

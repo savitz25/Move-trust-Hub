@@ -3,6 +3,7 @@ import 'server-only';
 import bundle from '@/data/fmcsa/safer-hhg-audit-20261223.json';
 import {
   SAFER_HHG_AUDIT_CATEGORIES,
+  saferHhgAuditFromRaw,
   type SaferHhgAudit,
   type SaferHhgAuditCategory,
 } from '@/lib/fmcsa/household-goods-cargo';
@@ -78,6 +79,19 @@ export function bundledSaferHhgAuditForListing(input: {
   const listingNames = [input.name, input.fmcsaLegalName].map(normalizedBusinessName).filter(Boolean);
   if (!listingNames.some((name) => recordNames.includes(name))) return null;
   return bundledSaferHhgAudit(input.usdot);
+}
+
+/**
+ * The audit for a stored row: its own `_safer_hhg_audit` when present, otherwise the bundled
+ * Dec 23 audit for this USDOT's own business. One rule for the directory and for Ask.
+ */
+export function saferHhgAuditForRow(input: {
+  usdot: string | null | undefined;
+  fmcsaRaw: unknown;
+  name?: string | null;
+  fmcsaLegalName?: string | null;
+}): SaferHhgAudit | null {
+  return saferHhgAuditFromRaw(input.fmcsaRaw, input.usdot ?? null) ?? bundledSaferHhgAuditForListing(input);
 }
 
 /** The `_safer_hhg_audit` object the backfill would have stored, for code that reads fmcsa_raw. */

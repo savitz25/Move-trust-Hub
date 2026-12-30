@@ -1,7 +1,7 @@
 import { captureStatementTimeout } from '@/lib/observability/pg-timeout-capture';
 import { associationIntegrity, projectCompanyAssociation } from '@/lib/fmcsa/association-integrity';
 import 'server-only';
-import { bundledSaferHhgAuditForListing } from '@/lib/fmcsa/safer-hhg-audit-20261223';
+import { saferHhgAuditForRow } from '@/lib/fmcsa/safer-hhg-audit-20261223';
 
 import { cache } from 'react';
 import { unstable_cache } from 'next/cache';
@@ -27,7 +27,6 @@ import {
 import {
   householdGoodsCargoListedFromRaw,
   SAFER_HHG_AUDIT_UNVERIFIED,
-  saferHhgAuditFromRaw,
 } from '@/lib/fmcsa/household-goods-cargo';
 import { storedAuthorityActive } from '@/lib/fmcsa/interstate-authority';
 import { directoryComplaintEvidence } from '@/lib/fmcsa/complaint-evidence';
@@ -238,9 +237,7 @@ function saferHhgAuditFields(
 ): Pick<Company, 'saferHhgAuditCategory' | 'saferHhgAuditOutOfService' | 'saferHhgAuditLookedUpAt'> {
   // No stored audit: the bundled Dec 23 SAFER audit, for this USDOT's own business only
   // (MOVE-GOOGLE-SEO-RECOVERY-001).
-  const audit =
-    saferHhgAuditFromRaw(raw, usdot ?? null) ??
-    bundledSaferHhgAuditForListing({ usdot, fmcsaRaw: raw, ...listing });
+  const audit = saferHhgAuditForRow({ usdot, fmcsaRaw: raw, ...listing });
   // An audit with no USDOT of its own takes the carrier record's. Another carrier's is unverified.
   if (audit && !audit.usdot && !rawMatchesCanonical) {
     return {

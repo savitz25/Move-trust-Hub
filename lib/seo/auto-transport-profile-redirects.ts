@@ -1,11 +1,14 @@
 /**
- * MOVE-GOOGLE-SEO-RECOVERY-001 item 7: the 12 /auto-transport/{slug} pages duplicate a
- * /companies/{slug} profile for the same business. Each redirects permanently to that profile.
+ * MOVE-GOOGLE-SEO-RECOVERY-001 item 7: /auto-transport/{slug} pages that duplicate a
+ * /companies/{slug} profile for the same business redirect permanently to that profile.
+ * Only identity-verified pairs are listed: both pages show the same USDOT.
  *
  * Destinations were checked on production (2026-12-29, base 3b444137): each /companies page
  * returned 200 with the same business name. `usdot` is the identifier the auto-transport
- * listing and the destination profile both show; null means the match is by slug and name only
- * (the listing carries no USDOT). The redirect changes no indexing rule: the destination keeps
+ * listing and the destination profile both show.
+ *
+ * Deferred, not redirected: nexus-auto-transport, roadrunner-auto-transport, uship and
+ * mercury-auto-transport. Their listings carry no USDOT, so the match is by name only. The redirect changes no indexing rule: the destination keeps
  * its own profile index decision, and these URLs leave the sitemap.
  *
  * Dependency-free so next.config.ts can import it.
@@ -13,7 +16,7 @@
 export type AutoTransportProfileRedirect = {
   slug: string;
   name: string;
-  usdot: string | null;
+  usdot: string;
 };
 
 export const AUTO_TRANSPORT_PROFILE_REDIRECTS: readonly AutoTransportProfileRedirect[] = [
@@ -25,12 +28,6 @@ export const AUTO_TRANSPORT_PROFILE_REDIRECTS: readonly AutoTransportProfileRedi
   { slug: 'ship-a-car-direct', name: 'Ship A Car Direct', usdot: '2241272' },
   { slug: 'reliable-carriers', name: 'Reliable Carriers', usdot: '242599' },
   { slug: 'intercity-lines', name: 'Intercity Lines', usdot: '223672' },
-  // The listing has no USDOT; the destination profile shows USDOT 2801954 under the same name.
-  { slug: 'nexus-auto-transport', name: 'Nexus Auto Transport', usdot: null },
-  // No USDOT on either page: matched by slug and name. Both destinations are noindex.
-  { slug: 'roadrunner-auto-transport', name: 'RoadRunner Auto Transport', usdot: null },
-  { slug: 'uship', name: 'uShip', usdot: null },
-  { slug: 'mercury-auto-transport', name: 'Mercury Auto Transport', usdot: null },
 ];
 
 const REDIRECTED = new Set(AUTO_TRANSPORT_PROFILE_REDIRECTS.map((row) => row.slug));

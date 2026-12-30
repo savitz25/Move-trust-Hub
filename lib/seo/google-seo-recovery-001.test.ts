@@ -9,7 +9,17 @@ import { join } from 'node:path';
 import { describe, it } from 'node:test';
 
 import { resolveDirectOrShopperBrand, shopperBrandForRequestedSlug } from '@/lib/companies/shopper-brand';
+import { authorityLabel } from '@/lib/company/research-profile';
+import { stripPublicReputationScore } from '@/lib/directory/public-company-payload';
+import {
+  applyRegulatoryEvidenceToCompany,
+  coverageCopyForRegulatoryEvidence,
+  resolveRegulatoryEvidence,
+  resolveRegulatoryEvidenceFromCompany,
+  SAFER_AUDIT_COVERAGE,
+} from '@/lib/fmcsa/regulatory-evidence';
 import { bundledSaferHhgAudit } from '@/lib/fmcsa/safer-hhg-audit-20261223';
+import { resolveCompanyCoverageDisplay } from '@/lib/map/resolve-company-coverage-display';
 import { buildCompanyDirectorySchemaGraph } from '@/lib/seo/build-company-directory-schema';
 import {
   AUTO_TRANSPORT_PROFILE_REDIRECTS,
@@ -133,19 +143,25 @@ describe('item 5: brand routes use the released #316 resolver', () => {
 });
 
 describe('item 7: duplicate auto-transport pages', () => {
-  it('twelve permanent redirects, each to the same slug profile', () => {
-    assert.equal(AUTO_TRANSPORT_PROFILE_REDIRECTS.length, 12);
+  it('eight USDOT-verified permanent redirects, each to the same slug profile', () => {
+    assert.equal(AUTO_TRANSPORT_PROFILE_REDIRECTS.length, 8);
+    for (const row of AUTO_TRANSPORT_PROFILE_REDIRECTS) assert.match(row.usdot, /^\d+$/, row.slug);
     for (const row of autoTransportProfileRedirects()) {
       assert.equal(row.permanent, true);
       assert.equal(row.destination, row.source.replace('/auto-transport/', '/companies/'));
     }
-    assert.equal(new Set(AUTO_TRANSPORT_PROFILE_REDIRECTS.map((row) => row.slug)).size, 12);
+    assert.equal(new Set(AUTO_TRANSPORT_PROFILE_REDIRECTS.map((row) => row.slug)).size, 8);
   });
 
   it('internal links go straight to the profile; other slugs are unchanged', () => {
     assert.equal(autoTransportProfileHref('montway-auto-transport'), '/companies/montway-auto-transport');
     assert.equal(autoTransportProfileHref('some-new-carrier'), '/auto-transport/some-new-carrier');
-    assert.equal(isRedirectedAutoTransportSlug('UShip'), true);
+    assert.equal(isRedirectedAutoTransportSlug('Montway-Auto-Transport'), true);
+    // Name-only matches are deferred, not guessed.
+    for (const slug of ['nexus-auto-transport', 'roadrunner-auto-transport', 'uship', 'mercury-auto-transport']) {
+      assert.equal(isRedirectedAutoTransportSlug(slug), false, slug);
+      assert.equal(autoTransportProfileHref(slug), `/auto-transport/${slug}`);
+    }
   });
 
   it('the redirected pages leave the sitemap and next.config wires the redirects', () => {
@@ -193,5 +209,138 @@ describe('item 2: Dec 23 SAFER household-goods audit', () => {
       mapCompanyRow({ ...stale, fmcsa_raw: { ...stale.fmcsa_raw, dotNumber: 9999999 } }).saferHhgAuditCategory,
       null
     );
+  });
+
+  // Production rows (Ask baseline 2026-12-29): stale census says not allowed to operate.
+  const PRODUCTION_ROWS = [
+    {
+      id: 'a', slug: 'the-interstate-movers', name: 'Interstate Movers', usdot_number: '3701446',
+      mc_number: '1295304', fmcsa_legal_name: 'CREDO ENTERPRISE LLC', entity_type: 'Carrier',
+      fmcsa_last_checked: '2026-11-10T06:01:40.674+00:00', coverage: null,
+      fmcsa_raw: {
+        dotNumber: 3701446, legalName: 'CREDO ENTERPRISE LLC', dbaName: 'INTERSTATE MOVERS',
+        allowedToOperate: 'N', commonAuthorityStatus: 'A',
+      },
+    },
+    {
+      id: 'b', slug: 'nlj-logisitics-llc', name: 'Nlj Logisitics LLC', usdot_number: '3509254',
+      mc_number: '1161008', fmcsa_legal_name: 'NLJ LOGISITICS LLC', entity_type: 'Carrier',
+      fmcsa_last_checked: '2026-11-10T06:01:40.674+00:00', coverage: null,
+      fmcsa_raw: { dotNumber: 3509254, legalName: 'NLJ LOGISITICS LLC', allowedToOperate: 'N' },
+    },
+  ];
+
+  it('3701446 and 3509254: current household-goods carrier on every public surface', () => {
+    for (const row of PRODUCTION_ROWS) {
+      const company = applyRegulatoryEvidenceToCompany(mapCompanyRow(row));
+      const evidence = resolveRegulatoryEvidenceFromCompany(company);
+      assert.equal(evidence.interstateHhgAuthority, 'current', row.usdot_number);
+      assert.equal(evidence.authorityActive, true);
+      assert.equal(evidence.role, 'Carrier');
+      assert.equal(evidence.roleHeadline, null);
+      assert.match(evidence.interstateHhgAuthorityDetail, /SAFER household-goods check, Dec 23, 2026/);
+      assert.equal(authorityLabel(company), 'Current authority recorded');
+      // Profile service coverage and Compare coverage.
+      const coverage = resolveCompanyCoverageDisplay({
+        coverage: coverageCopyForRegulatoryEvidence(company.coverage, evidence),
+        headquarters: company.headquarters,
+        role: evidence.role,
+        interstateHhgAuthority: evidence.interstateHhgAuthority,
+      }).description;
+      assert.doesNotMatch(coverage, /inactive|not authorized|no active/i);
+      // Public DTO (directory cards, Compare, Quote Check): no fmcsaRaw, same answer.
+      const dto = stripPublicReputationScore(company) as Company;
+      assert.equal(dto.fmcsaRaw, undefined);
+      assert.equal(dto.saferHhgAuditCategory, 'authorized_hhg_mover');
+      assert.equal(resolveRegulatoryEvidenceFromCompany(dto).interstateHhgAuthority, 'current');
+      assert.equal(resolveRegulatoryEvidenceFromCompany(dto).authorityActive, true);
+      // Mover-details email reads resolveRegulatoryEvidence(company).
+      assert.equal(resolveRegulatoryEvidence(company).interstateHhgAuthority, 'current');
+    }
+  });
+
+  it('a census check newer than the audit decides again; an unlisted USDOT stays as it was', () => {
+    const later = mapCompanyRow({ ...PRODUCTION_ROWS[1], fmcsa_last_checked: '2027-01-05T00:00:00Z' });
+    assert.equal(resolveRegulatoryEvidenceFromCompany(later).interstateHhgAuthority, 'inactive');
+    const unlisted = mapCompanyRow({
+      ...PRODUCTION_ROWS[1], usdot_number: '1', fmcsa_raw: { ...PRODUCTION_ROWS[1].fmcsa_raw, dotNumber: 1 },
+    });
+    assert.equal(unlisted.saferHhgAuditCategory, null);
+    assert.equal(resolveRegulatoryEvidenceFromCompany(unlisted).interstateHhgAuthority, 'inactive');
+  });
+
+  const base = {
+    name: 'Example Movers', usdotNumber: '123', fmcsaLastChecked: '2026-11-01T00:00:00Z',
+    saferHhgAuditLookedUpAt: '2026-12-23T15:00:00-05:00', saferHhgAuditOutOfService: false,
+  };
+  const activeCarrierRaw = { dotNumber: 123, commonAuthorityStatus: 'A', carrierOperation: 'Interstate' };
+
+  it('carrier and broker stay distinct', () => {
+    const broker = resolveRegulatoryEvidence({ ...base, saferHhgAuditCategory: 'broker_hhg_only' });
+    assert.equal(broker.role, 'Broker');
+    assert.equal(broker.interstateHhgAuthority, 'broker_record');
+    assert.match(coverageCopyForRegulatoryEvidence('', broker), /^Broker authority only/);
+    const carrier = resolveRegulatoryEvidence({ ...base, saferHhgAuditCategory: 'authorized_hhg_mover' });
+    assert.equal(carrier.role, 'Carrier');
+    assert.equal(carrier.interstateHhgAuthority, 'current');
+  });
+
+  it('freight-only, forwarder and unknown records withdraw a claim and never grant one', () => {
+    const freight = resolveRegulatoryEvidence({
+      ...base, fmcsaRaw: activeCarrierRaw, saferHhgAuditCategory: 'general_freight_only',
+    });
+    assert.notEqual(freight.interstateHhgAuthority, 'current');
+    assert.equal(coverageCopyForRegulatoryEvidence('Continental US', freight), SAFER_AUDIT_COVERAGE.generalFreight);
+    assert.equal(coverageCopyForRegulatoryEvidence('Northeast', freight), 'Northeast');
+    const forwarder = resolveRegulatoryEvidence({ ...base, saferHhgAuditCategory: 'hhg_freight_forwarder' });
+    assert.notEqual(forwarder.interstateHhgAuthority, 'current');
+    assert.notEqual(forwarder.authorityActive, true);
+    const unknown = resolveRegulatoryEvidence({
+      ...base, fmcsaRaw: activeCarrierRaw, saferHhgAuditCategory: 'unknown_inactive_record',
+    });
+    assert.equal(unknown.interstateHhgAuthority, 'unknown');
+    assert.equal(unknown.interstateHhgAuthorityLabel, 'Unknown');
+  });
+
+  it('not authorized or out of service: not current, with matching coverage', () => {
+    const none = resolveRegulatoryEvidence({
+      ...base, fmcsaRaw: activeCarrierRaw, saferHhgAuditCategory: 'not_authorized_or_oos',
+    });
+    assert.equal(none.authorityActive, false);
+    assert.equal(none.interstateHhgAuthority, 'not_current');
+    assert.equal(coverageCopyForRegulatoryEvidence('Northeast', none), SAFER_AUDIT_COVERAGE.notAuthorized);
+    const oos = resolveRegulatoryEvidence({
+      ...base, saferHhgAuditCategory: 'authorized_hhg_mover', saferHhgAuditOutOfService: true,
+    });
+    assert.equal(oos.authorityActive, false);
+    assert.equal(oos.authorityStatusText, 'Out-of-service order reported');
+    const display = resolveCompanyCoverageDisplay({
+      coverage: coverageCopyForRegulatoryEvidence('Continental US', oos),
+      interstateHhgAuthority: oos.interstateHhgAuthority,
+    });
+    assert.equal(display.description, SAFER_AUDIT_COVERAGE.outOfService);
+    assert.equal(display.coveredStateSlugs.size, 0);
+  });
+
+  it('an unverified audit or none changes nothing', () => {
+    const plain = resolveRegulatoryEvidence({ ...base, saferHhgAuditCategory: null });
+    const unverified = resolveRegulatoryEvidence({ ...base, saferHhgAuditCategory: 'unverified' });
+    assert.equal(plain.interstateHhgAuthority, 'unknown');
+    assert.equal(unverified.interstateHhgAuthority, 'unknown');
+    assert.equal(unverified.saferAuditCoverage, null);
+  });
+
+  it('the bundled audit stays server-side; Ask and the directory share one row rule', () => {
+    assert.match(read('lib/fmcsa/safer-hhg-audit-20261223.ts'), /^import 'server-only';/);
+    assert.doesNotMatch(read('lib/fmcsa/regulatory-evidence.ts'), /safer-hhg-audit-20261223|safer-hhg-audit-20261223\.json/);
+    for (const dir of ['components', 'app']) {
+      const hits = readdirSync(join(ROOT, dir), { recursive: true })
+        .map(String)
+        .filter((file) => /\.(ts|tsx)$/.test(file))
+        .filter((file) => /safer-hhg-audit-20261223/.test(read(join(dir, file))));
+      assert.deepEqual(hits, [], dir);
+    }
+    assert.match(read('lib/supabase/queries/companies.ts'), /saferHhgAuditForRow\(/);
+    assert.match(read('lib/move-ask/execute.ts'), /saferHhgAuditForRow\(/);
   });
 });
