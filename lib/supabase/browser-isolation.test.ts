@@ -36,6 +36,7 @@ const KEYS = [
   'CI',
   'NEXT_PUBLIC_MOVE_QA_AUTH_APPROVED',
   'NEXT_PUBLIC_MOVE_QA_AUTH_ORIGIN',
+  'MOVE_QA_SUPABASE_APPROVED',
 ] as const;
 
 function jwt(ref: string, role: string): string {
