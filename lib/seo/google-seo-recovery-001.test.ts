@@ -136,9 +136,9 @@ describe('item 5: brand routes use the released #316 resolver', () => {
 
   it('the published-record lookup delegates to the released resolver; no second brand lookup', () => {
     const source = read('lib/data-server.ts');
-    assert.match(source, /getPublishedProfileRecordAsync[\s\S]*resolveDirectOrShopperBrand\(requested/);
-    assert.match(source, /const fromDb = await getPublishedProfileRecordAsync\(requested\)/);
-    assert.equal((source.match(/resolveDirectOrShopperBrand\(/g) ?? []).length, 1);
+    // Both the profile and its index decision call the released resolver with one cached loader.
+    assert.equal((source.match(/resolveDirectOrShopperBrand\(requested, loadPublishedRow\)/g) ?? []).length, 2);
+    assert.doesNotMatch(source, /shopperBrandForRequestedSlug|shopperBrandFor\(/);
   });
 });
 
