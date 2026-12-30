@@ -227,4 +227,12 @@ describe('finding 3: unresolved auto-transport pages', () => {
     assert.ok(guard > 0 && load > guard);
     assert.match(page, /isUnresolvedAutoTransportSlug\(slug\)\) \{\n\s+return \{ title: 'Company Not Found', robots: \{ index: false, follow: true \} \};/);
   });
+
+  it('the directory shows the four without a profile link; other links are unchanged', () => {
+    const client = read('components/directory/auto-transport-directory-client.tsx');
+    const links = client.match(/href=\{autoTransportProfileHref\(/g) ?? [];
+    const guards = client.match(/isUnresolvedAutoTransportSlug\((company|c)\.slug\) \?/g) ?? [];
+    assert.equal(links.length, 4);
+    assert.equal(guards.length, 4);
+  });
 });

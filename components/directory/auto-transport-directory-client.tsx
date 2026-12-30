@@ -18,7 +18,10 @@ import {
   EmptyCoveragePanel,
   FMCSA_SAFER_SEARCH_URL,
 } from '@/components/research/empty-coverage-panel';
-import { autoTransportProfileHref } from '@/lib/seo/auto-transport-profile-redirects';
+import {
+  autoTransportProfileHref,
+  isUnresolvedAutoTransportSlug,
+} from '@/lib/seo/auto-transport-profile-redirects';
 
 const SORT_OPTIONS: { value: SortOption; label: string }[] = [
   { value: 'name', label: 'Name (A → Z)' },
@@ -249,9 +252,14 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
               <Card key={company.id} className="p-5 hover:shadow-md transition-shadow">
                 <div className="flex justify-between items-start gap-2">
                   <div className="min-w-0">
-                    <Link href={autoTransportProfileHref(company.slug)} className="font-semibold text-xl hover:text-primary">
-                      {company.name}
-                    </Link>
+                    {/* Deferred pages answer 404: show the name without a profile link. */}
+                    {isUnresolvedAutoTransportSlug(company.slug) ? (
+                      <span className="font-semibold text-xl">{company.name}</span>
+                    ) : (
+                      <Link href={autoTransportProfileHref(company.slug)} className="font-semibold text-xl hover:text-primary">
+                        {company.name}
+                      </Link>
+                    )}
                     <div className="text-sm text-muted-foreground mt-0.5">{company.headquarters}</div>
                     <div className="mt-1.5 flex flex-wrap items-center gap-1">
                       <CompanyTypeBadges company={company} size="compact" />
@@ -292,7 +300,9 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                     })()}
                   </div>
                   <div className="flex gap-2">
-                    <Link href={autoTransportProfileHref(company.slug)} className="text-primary hover:underline">View Profile</Link>
+                    {isUnresolvedAutoTransportSlug(company.slug) ? null : (
+                      <Link href={autoTransportProfileHref(company.slug)} className="text-primary hover:underline">View Profile</Link>
+                    )}
                     <Link href={`/compare?add=${company.slug}`} className="text-primary hover:underline flex items-center gap-1">
                       <Plus className="h-3 w-3" /> Compare
                     </Link>
@@ -338,7 +348,11 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
               {companies.map((c) => (
                 <tr key={c.id} className="border-b hover:bg-muted/20">
                   <td className="p-3 font-medium">
-                    <Link href={autoTransportProfileHref(c.slug)}>{c.name}</Link>
+                    {isUnresolvedAutoTransportSlug(c.slug) ? (
+                      <span>{c.name}</span>
+                    ) : (
+                      <Link href={autoTransportProfileHref(c.slug)}>{c.name}</Link>
+                    )}
                     <div className="text-xs text-muted-foreground">{c.headquarters}</div>
                     <div className="mt-1.5 flex flex-wrap items-center gap-1">
                       <CompanyTypeBadges company={c} size="compact" />
@@ -355,7 +369,9 @@ export function AutoTransportDirectoryClient({ initialCompanies }: Props) {
                     {resolveYearsInBusiness(c.yearsInBusiness, c.foundedYear) ?? '—'}
                   </td>
                   <td className="p-3 text-right space-x-2">
-                    <Link href={autoTransportProfileHref(c.slug)} className="text-primary hover:underline">Profile</Link>
+                    {isUnresolvedAutoTransportSlug(c.slug) ? null : (
+                      <Link href={autoTransportProfileHref(c.slug)} className="text-primary hover:underline">Profile</Link>
+                    )}
                     <Link href={`/compare?add=${c.slug}`} className="text-primary hover:underline">Compare</Link>
                   </td>
                 </tr>
