@@ -17,10 +17,7 @@ import {
 import { logMyMoveActivity } from '@/lib/save-my-move/activity-log';
 import { getCompanyBySlugAsync } from '@/lib/data-server';
 import { isContainedPublicCompany } from '@/lib/verification/identity-hold';
-import {
-  emptyShortlistMoverCard,
-  type ShortlistMoverCard,
-} from '@/lib/my-move-plan/shortlist-mover-card';
+import { type ShortlistMoverCard } from '@/lib/my-move-plan/shortlist-mover-card';
 import { SITE_URL } from '@/lib/seo/site-metadata';
 import type { Company } from '@/types';
 import { extractContactFromFmcsaRaw } from '@/lib/fmcsa/company-from-row';
@@ -133,45 +130,39 @@ async function loadFmcsaPhoneBySlug(
   return map;
 }
 
-async function resolveShortlistMovers(
+export type ShortlistLoadDeps = {
+  loadCompany?: (slug: string) => Promise<Company | null>;
+  loadPhones?: (slugs: string[]) => Promise<Map<string, string>>;
+};
+
+/** Names on the email come only from movers that resolved to a public company. */
+export function verifiedShortlistNames(cards: ShortlistMoverCard[]): string[] {
+  return cards.map((card) => card.name.trim()).filter((name) => name.length > 0);
+}
+
+export async function resolveShortlistMovers(
   slugs: string[],
-  nameFallback: string[]
+  deps?: ShortlistLoadDeps
 ): Promise<ShortlistMoverCard[]> {
   const unique = [...new Set(slugs.map((s) => s.trim()).filter(Boolean))].slice(0, 3);
-  if (!unique.length && nameFallback.length) {
-    return nameFallback.slice(0, 3).map((name) =>
-      emptyShortlistMoverCard({
-        name,
-        slug: '',
-        profileUrl: `${SITE_URL}/companies`,
-      })
-    );
-  }
+  if (!unique.length) return [];
 
-  const fmcsaPhones = await loadFmcsaPhoneBySlug(unique);
+  const loadCompany = deps?.loadCompany ?? getCompanyBySlugAsync;
+  const loadPhones = deps?.loadPhones ?? loadFmcsaPhoneBySlug;
+  const fmcsaPhones = await loadPhones(unique);
   const cards: ShortlistMoverCard[] = [];
-  for (let i = 0; i < unique.length; i++) {
-    const slug = unique[i]!;
+  for (const slug of unique) {
     try {
-      const company = await getCompanyBySlugAsync(slug);
-      if (company && isContainedPublicCompany(company)) {
-        cards.push(
-          companyToShortlistCard(company, {
-            phone: fmcsaPhones.get(slug) ?? null,
-          })
-        );
-        continue;
-      }
+      const company = await loadCompany(slug);
+      if (!company || !isContainedPublicCompany(company)) continue;
+      cards.push(
+        companyToShortlistCard(company, {
+          phone: fmcsaPhones.get(slug) ?? null,
+        })
+      );
     } catch {
-      // fall through to name fallback
+      // A failed load is omitted. Caller-supplied names are not a substitute.
     }
-    cards.push(
-      emptyShortlistMoverCard({
-        name: nameFallback[i] || slug.replace(/-/g, ' '),
-        slug,
-        profileUrl: `${SITE_URL}/companies/${slug}`,
-      })
-    );
   }
   return cards;
 }
@@ -238,7 +229,6 @@ export async function POST(request: Request) {
       routeFrom?: string | null;
       routeTo?: string | null;
       drivingMiles?: number | null;
-      shortlistNames?: string[];
       shortlistSlugs?: string[];
       isMovePlan?: boolean;
     };
@@ -263,14 +253,12 @@ export async function POST(request: Request) {
     const presetLabel = body.movePreset
       ? MOVE_PRESETS.find((p) => p.id === body.movePreset)?.label ?? null
       : null;
-    const shortlistNames = Array.isArray(body.shortlistNames)
-      ? body.shortlistNames.filter((n): n is string => typeof n === 'string' && n.trim().length > 0)
-      : [];
     const shortlistSlugs = Array.isArray(body.shortlistSlugs)
       ? body.shortlistSlugs.filter((s): s is string => typeof s === 'string' && s.trim().length > 0)
       : [];
 
-    const shortlistMovers = await resolveShortlistMovers(shortlistSlugs, shortlistNames);
+    const shortlistMovers = await resolveShortlistMovers(shortlistSlugs);
+    const shortlistNames = verifiedShortlistNames(shortlistMovers);
 
     const emailData = {
       recipientName: resolveRecipientName(user),
