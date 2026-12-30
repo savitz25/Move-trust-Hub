@@ -94,14 +94,6 @@ function coverageFilterFromUrl(searchParams: URLSearchParams): DirectoryCoverage
     searchParams.get('state') || searchParams.get('coverageState') || null;
   const counties = parseCountiesFromSearchParams(searchParams);
   const modeHint = modeFromUrl(searchParams);
-  const regionParam =
-    searchParams.get('coverageRegion') ||
-    (searchParams.get('coverage') &&
-    !['any', 'national', 'nationwide', 'regional', 'region', 'state', 'county'].includes(
-      (searchParams.get('coverage') || '').toLowerCase()
-    )
-      ? searchParams.get('coverage')
-      : null);
 
   // Direct links: ?coverage=state&state=AZ&counties=maricopa
   if (modeHint === 'state' || state || counties.length > 0) {
@@ -120,25 +112,14 @@ function coverageFilterFromUrl(searchParams: URLSearchParams): DirectoryCoverage
     return { mode: 'national' };
   }
 
-  if (modeHint === 'regional') {
-    return {
-      mode: 'regional',
-      region: (regionParam as DirectoryCoverageFilter['region']) || 'South',
-    };
-  }
-
-  if (modeHint === 'any') {
+  // Regional coverage is retired; old links fall back to Any.
+  if (modeHint === 'regional' || modeHint === 'any') {
     return { mode: 'any' };
   }
 
   return normalizeCoverageFilter({
     coverage: searchParams.get('coverage') || 'Any',
-    coverageFilter: {
-      mode: 'any',
-      region: (searchParams.get('coverageRegion') as DirectoryCoverageFilter['region']) || null,
-      stateCode: null,
-      countySlugs: [],
-    },
+    coverageFilter: { mode: 'any' },
   });
 }
 const SORT_OPTIONS: { value: SortOption; label: string }[] = [
@@ -335,15 +316,12 @@ export function DirectoryClient({
       if (selectedServices.length) params.set('services', selectedServices.join(','));
 
       const cf = normalizeCoverageFilter(filters);
-      if (cf.mode !== 'any') {
+      if (cf.mode !== 'any' && cf.mode !== 'regional') {
         // Canonical: ?coverage=state&state=AZ&counties=maricopa
         params.set('coverage', cf.mode);
         params.set('coverageMode', cf.mode);
         if (cf.mode === 'national') {
           // keep legacy synonym
-        }
-        if (cf.mode === 'regional' && cf.region) {
-          params.set('coverageRegion', cf.region);
         }
         if (cf.mode === 'state' && cf.stateCode) {
           params.set('state', cf.stateCode.toUpperCase());
@@ -383,11 +361,7 @@ export function DirectoryClient({
       coverageFilter,
       // Legacy region field; mode + state live on coverageFilter (and URL coverage=state)
       coverage:
-        coverageFilter.mode === 'national'
-          ? 'National'
-          : coverageFilter.mode === 'regional' && coverageFilter.region
-            ? coverageFilter.region
-            : 'Any',
+        coverageFilter.mode === 'national' ? 'National' : 'Any',
     }));
   };
 
@@ -535,6 +509,7 @@ export function DirectoryClient({
           <DirectoryCoverageFilterControl
             value={coverageFilter}
             onChange={setCoverageFilter}
+            busy={loadingFilter}
           />
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 pt-1 border-t border-border/60">
@@ -656,7 +631,13 @@ export function DirectoryClient({
 
       {placeMatch && !showEmptyState ? <PlaceCoverageBanner place={placeMatch} compact /> : null}
 
-      <div className={`relative ${RESULTS_MIN_HEIGHT}`} aria-busy={isBusy}>
+      <div
+        className={`relative ${RESULTS_MIN_HEIGHT} transition-opacity ${
+          loadingFilter && companies.length > 0 ? 'pointer-events-none opacity-50' : ''
+        }`}
+        aria-busy={isBusy}
+        data-testid="directory-results"
+      >
         {loadingFilter && companies.length === 0 ? (
           <div
             className="h-[480px] rounded-xl border bg-muted/30 animate-pulse"

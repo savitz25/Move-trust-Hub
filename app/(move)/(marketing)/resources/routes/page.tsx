@@ -86,7 +86,10 @@ export default function RoutesHubPage() {
           ))}
         </div>
 
-        <GuideFooter relatedSlugs={['how-to-choose', 'move-size-weight', 'fmcsa', 'scams', 'packing-checklist']} />
+        <GuideFooter
+          relatedSlugs={['how-to-choose', 'move-size-weight', 'fmcsa', 'scams', 'packing-checklist']}
+          showReviewLink={false}
+        />
       </div>
     </>
   );

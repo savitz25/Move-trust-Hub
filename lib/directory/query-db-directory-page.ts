@@ -11,6 +11,7 @@ import {
   recordedCitiesMatch,
 } from '@/lib/directory/coverage-filter';
 import { prepareCompaniesForDirectoryClient } from '@/lib/directory/directory-client-payload';
+import { resolvedHeadquartersCountySlugs } from '@/lib/directory/headquarters-county-resolver';
 import type { DirectoryFilterInput } from '@/lib/directory/filter-companies';
 import { effectiveDirectorySort, filterCompanies } from '@/lib/directory/filter-companies';
 import { canShowVerifiedBadge } from '@/lib/trust/company-display-policy';
@@ -299,6 +300,135 @@ async function fetchCompaniesByIds(
   }
 
   return attributeDirectoryPageCompanies(hydrateListingPage(ids, [...byId.values()]));
+}
+
+const COUNTY_CANDIDATE_PAGE_ROWS = 1000;
+const COUNTY_CANDIDATE_MAX_ROWS = 12000;
+const COUNTY_ID_FETCH_CHUNK = 150;
+
+type CountyCandidateRow = {
+  id: string;
+  headquarters: string | null;
+  coverage_counties: unknown;
+};
+
+/**
+ * REST filter for a county search: rows assigned to a selected county, plus rows with a recorded
+ * headquarters in the state and no county list (resolved by headquarters city afterwards).
+ */
+export function countyCandidateOr(
+  stateCode: string | null | undefined,
+  countySlugs: readonly string[] | null | undefined,
+  options?: { narrowUnassigned?: boolean }
+): string | null {
+  const code = stateCode?.trim().toUpperCase() ?? '';
+  if (!/^[A-Z]{2}$/.test(code)) return null;
+  const slug = stateCodeToSlug(code);
+  const counties = (countySlugs ?? [])
+    .map((c) => c.trim().toLowerCase())
+    .filter((c) => /^[a-z0-9-]+$/.test(c));
+  if (!slug || !counties.length) return null;
+  return [
+    ...counties.map(
+      (county) =>
+        `coverage_counties.cs."[{\\"stateSlug\\":\\"${slug}\\",\\"countySlug\\":\\"${county}\\"}]"`
+    ),
+    options?.narrowUnassigned === false
+      ? `headquarters.ilike."*, ${code}*"`
+      : `and(headquarters.ilike."*, ${code}*",or(coverage_counties.is.null,coverage_counties.eq.[]))`,
+  ].join(',');
+}
+
+/** True when a light candidate row can match the county filter (the full filter runs later). */
+export function countyCandidateRowMatches(
+  row: CountyCandidateRow,
+  stateCode: string,
+  countySlugs: readonly string[]
+): boolean {
+  const slug = stateCodeToSlug(stateCode);
+  if (!slug) return false;
+  const want = new Set(countySlugs.map((c) => c.toLowerCase()));
+  const assigned = Array.isArray(row.coverage_counties)
+    ? (row.coverage_counties as Array<{ stateSlug?: unknown; countySlug?: unknown }>)
+    : [];
+  if (
+    assigned.some(
+      (c) =>
+        String(c?.stateSlug ?? '').toLowerCase() === slug &&
+        want.has(String(c?.countySlug ?? '').toLowerCase())
+    )
+  ) {
+    return true;
+  }
+  if (assigned.length > 0) return false;
+  return resolvedHeadquartersCountySlugs({ headquarters: row.headquarters ?? '' }, stateCode).some((c) =>
+    want.has(c)
+  );
+}
+
+/**
+ * Every candidate id for a county search, before pagination. The county match is applied to the
+ * whole state/county pool, so totals and pages do not depend on an alphabetical pre-cap.
+ */
+async function queryCountyCandidateIds(
+  stateCode: string,
+  countySlugs: readonly string[]
+): Promise<string[] | null> {
+  const narrowed = await readCountyCandidateIds(stateCode, countySlugs, true);
+  // The narrowed form nests and()/or(); if PostgREST rejects it, read the wider pool instead.
+  // countyCandidateRowMatches gives the same result on either pool.
+  return narrowed ?? readCountyCandidateIds(stateCode, countySlugs, false);
+}
+
+async function readCountyCandidateIds(
+  stateCode: string,
+  countySlugs: readonly string[],
+  narrowUnassigned: boolean
+): Promise<string[] | null> {
+  const supabase = createAnonClient();
+  const or = countyCandidateOr(stateCode, countySlugs, { narrowUnassigned });
+  if (!supabase || !or) return null;
+
+  const ids: string[] = [];
+  for (let from = 0; from < COUNTY_CANDIDATE_MAX_ROWS; from += COUNTY_CANDIDATE_PAGE_ROWS) {
+    const { data, error } = await supabase
+      .from('companies')
+      .select('id, headquarters, coverage_counties')
+      .or(DIRECTORY_PUBLICATION_OR)
+      .or(HELD_USDOT_OR)
+      .or(or)
+      .order('name', { ascending: true })
+      .order('id', { ascending: true })
+      .range(from, from + COUNTY_CANDIDATE_PAGE_ROWS - 1);
+    if (error) {
+      captureStatementTimeout(error, 'companies');
+      logger.warn('directory.county_candidates.fetch_failed', {
+        stateCode,
+        narrowUnassigned,
+        code: error.code,
+        message: error.message,
+      });
+      return null;
+    }
+    const rows = (data ?? []) as unknown as CountyCandidateRow[];
+    for (const row of rows) {
+      if (row.id && countyCandidateRowMatches(row, stateCode, countySlugs)) ids.push(row.id);
+    }
+    if (rows.length < COUNTY_CANDIDATE_PAGE_ROWS) return ids;
+  }
+  logger.error('directory.county_candidates.bound_exceeded', {
+    stateCode,
+    max: COUNTY_CANDIDATE_MAX_ROWS,
+  });
+  return ids;
+}
+
+async function fetchCompaniesByIdChunks(ids: string[]): Promise<Company[]> {
+  const out: Company[] = [];
+  for (const chunk of chunkValues(ids, COUNTY_ID_FETCH_CHUNK)) {
+    out.push(...(await fetchCompaniesByIds(chunk)));
+  }
+  return out;
 }
 
 async function queryRecordedHqPage(options: {
@@ -808,57 +938,38 @@ export async function queryDbDirectoryPage(options: {
     };
   }
 
-  // Hybrid county: bounded DB candidates + client coverage/static filter.
-  // Must NOT hydrate the full ~4k universe. Plain state uses SQL pagination below.
+  // County search: the state/county pool is read in full (light columns), matched, then
+  // paginated, so the count and pages cover every assigned mover, not an alphabetical slice.
   if (hybrid) {
-    const candidateCap = Math.min(800, DIRECTORY_MAX_PAGE_LIMIT);
-    const t0 = Date.now();
-    // Do not push p_state into SQL here — county match needs coverage_counties /
-    // assignments after map. Fetch a bounded pool in name order, not by score.
-    const rpc = await queryViaRpc({
-      offset: 0,
-      limit: candidateCap,
-      filters: {
-        ...filters,
-        state: undefined,
-        counties: undefined,
-        search: search || undefined,
-      },
-      excludeLocal: false,
-      usdot,
-      mc,
+    const coverage = normalizeCoverageFilter({
+      coverage: filters.coverage,
+      coverageFilter: filters.coverageFilter,
+      state: filters.state,
+      counties: filters.counties,
     });
-    const post =
-      rpc ??
-      (await queryViaPostgrest({
-        offset: 0,
-        limit: candidateCap,
-        filters: {
-          ...filters,
-          state: undefined,
-          counties: undefined,
-          search: search || undefined,
-        },
-        excludeLocal: false,
-        usdot,
-        mc,
-      }));
+    const t0 = Date.now();
+    const candidateIds = await queryCountyCandidateIds(
+      coverage.stateCode ?? '',
+      coverage.countySlugs ?? []
+    );
     const dbMs = Date.now() - t0;
-    if (!post) {
+    if (!candidateIds) {
       return { companies: [], total: 0, offset, limit, hasMore: false };
     }
     const tMap = Date.now();
-    const mapped = await fetchCompaniesByIds(post.ids);
+    const mapped = await fetchCompaniesByIdChunks(candidateIds);
     const mapMs = Date.now() - tMap;
     const prepared = prepareCompaniesForDirectoryClient(mapped);
-    const filtered = filterCompanies(prepared, filters).filter(isDirectoryListedCompany);
+    const filtered = filterCompanies(prepared, filters, {
+      headquartersCounties: resolvedHeadquartersCountySlugs,
+    }).filter(isDirectoryListedCompany);
     const page = filtered.slice(offset, offset + limit);
     lastDiagnostics = {
       engine: 'db',
       path: 'hybrid-local',
       dbMs,
       mapMs,
-      rowsFetched: post.ids.length,
+      rowsFetched: candidateIds.length,
       total: filtered.length,
       materializedIntoNode: mapped.length,
     };

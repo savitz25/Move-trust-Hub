@@ -109,7 +109,7 @@ export default async function RouteGuidePage({ params }: Props) {
           destinationHubPath={route.destinationHubPath}
         />
 
-        <TrustToolsBar className="mb-6" />
+        <TrustToolsBar className="mb-6" showReviewLink={false} />
 
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
@@ -286,6 +286,7 @@ export default async function RouteGuidePage({ params }: Props) {
         <EditorialTeamPanel contentType="route" className="mb-10" compact />
 
         <GuideFooter
+          showReviewLink={false}
           relatedSlugs={['how-to-choose', 'move-size-weight', 'interstate-moving-costs', 'scams', 'packing-checklist']}
           prefilledNotes={`Route guide quote: ${route.from} to ${route.to}`}
         />

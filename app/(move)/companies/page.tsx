@@ -113,7 +113,7 @@ export default async function CompaniesDirectoryPage({ searchParams }: PageProps
                     href="/about/methodology#how-we-vet"
                     className="text-primary underline underline-offset-2"
                   >
-                    see how we vet our movers
+                    see how we research movers
                   </Link>
                   .
                 </>

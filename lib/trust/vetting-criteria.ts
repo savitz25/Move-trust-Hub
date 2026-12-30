@@ -56,7 +56,7 @@ export const MOVER_VETTING_CRITERIA: readonly VettingCriterion[] = [
   },
 ] as const;
 
-export const HOW_WE_VET_LABEL = 'See how we check movers';
+export const HOW_WE_VET_LABEL = 'See how we research movers';
 
 export const HOW_WE_VET_INTRO =
   'Move Trust Hub is a curated research directory. Before a mover appears in the directory, we apply the checks below using public FMCSA data and editorial filters.';

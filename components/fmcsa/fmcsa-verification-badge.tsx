@@ -171,7 +171,7 @@ export function FmcsaVerificationBadge({
       href={href}
       className={cn(verificationBadgeLinkClass(), 'hover:ring-1 hover:ring-primary/20 transition-shadow')}
       title={`${accessibleTitle} — see how we check movers`}
-      aria-label={`${status === 'verified' ? verifiedText : LABELS[status]}: ${tooltip}. See how we check movers.`}
+      aria-label={`${status === 'verified' ? verifiedText : LABELS[status]}: ${tooltip}. See how we research movers.`}
     >
       {badge}
     </Link>
